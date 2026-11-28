@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97478,
-  "pending": [
-    {
-      "id": 97478,
-      "source_post_url": "https://t.me/jirum/97478",
-      "original_purchase_url": "https://link.coupang.com/a/i3IoPJF5Ns",
-      "source_text": "☆특가 45,020원 (18.1% 할인)\n베이블퓨어리 트라이크 유모차 T2\n📌 가격 현황\n- 정상가: 55,000원\n- 할인: 9,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i3IoPJF5Ns\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-28T22:29:48+00:00",
-      "title": "베이블퓨어리 트라이크 유모차 T2",
-      "sale_price_krw": 45020
-    }
-  ],
-  "in_flight": {
-    "id": 97478,
-    "status": "CLAIMED",
-    "run_id": "46196982942",
-    "at": "2026-11-28T22:31:08.004916+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10711,6 +10696,16 @@
       "vendor_item_id": null,
       "at": "2026-11-28T22:28:43.063498+00:00",
       "run_id": "46196774826"
+    },
+    "97478": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B2%A0%EC%9D%B4%EB%B8%94%ED%93%A8%EC%96%B4%EB%A6%AC-%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%81%AC-%EC%9C%A0%EB%AA%A8%EC%B0%A8-T2-%EB%B8%94%EB%9E%99-20%ED%95%A0%EC%9D%B8-jbEVmZ6d?from=write",
+      "posted_at_utc": "2026-11-28T22:29:48+00:00",
+      "product_id": "2045552663",
+      "item_id": "3477601465",
+      "vendor_item_id": null,
+      "at": "2026-11-28T22:31:26.240011+00:00",
+      "run_id": "46196982942"
     }
   },
   "skipped_non_coupang": 1296,
