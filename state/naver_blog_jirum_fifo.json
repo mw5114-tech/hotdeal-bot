@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97484,
-  "pending": [
-    {
-      "id": 97484,
-      "source_message_id": 97484,
-      "source_post_url": "https://t.me/jirum/97484",
-      "original_purchase_url": "https://link.coupang.com/a/i3KkePUvRI",
-      "title": "프렌치카페 카페오레 컵커피, 200ml",
-      "source_text": "☆특가 7,020원 (29.1% 할인)\n프렌치카페 카페오레 컵커피, 200ml\n📌 가격 현황\n- 정상가: 9,900원\n- 할인: 2,880원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i3KkePUvRI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7020,
-      "posted_at_utc": "2026-11-28T22:56:45+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3023,6 +3012,10 @@
     "97483": {
       "url": "https://blog.naver.com/mw5114/224496583128",
       "at": "2026-11-28T22:56:51.996511+00:00"
+    },
+    "97484": {
+      "url": "https://blog.naver.com/mw5114/224496583620",
+      "at": "2026-11-28T22:57:57.717972+00:00"
     }
   },
   "skipped": {
@@ -3623,12 +3616,7 @@
       "at": "2026-11-28T14:20:42.901979+00:00"
     }
   },
-  "in_flight": {
-    "id": 97484,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46199038227",
-    "at": "2026-11-28T22:57:14.631936+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
