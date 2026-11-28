@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97482,
-  "pending": [
-    {
-      "id": 97482,
-      "source_post_url": "https://t.me/jirum/97482",
-      "original_purchase_url": "https://link.coupang.com/a/i3J5n3ZaDc",
-      "source_text": "☆특가 33,900원 (17.3% 할인)\n아띠래빗 첫 놀이 학습책 마이 퍼니북 헝겁책\n📌 가격 현황\n- 정상가: 41,000원\n- 할인: 7,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i3J5n3ZaDc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-28T22:53:23+00:00",
-      "title": "아띠래빗 첫 놀이 학습책 마이 퍼니북 헝겁책",
-      "sale_price_krw": 33900
-    }
-  ],
-  "in_flight": {
-    "id": 97482,
-    "status": "CLAIMED",
-    "run_id": "46198932675",
-    "at": "2026-11-28T22:54:32.234606+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10751,6 +10736,16 @@
       "vendor_item_id": null,
       "at": "2026-11-28T22:42:44.401070+00:00",
       "run_id": "46197950587"
+    },
+    "97482": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%9D%A0%EB%9E%98%EB%B9%97-%EC%B2%AB-%EB%86%80%EC%9D%B4-%ED%95%99%EC%8A%B5%EC%B1%85-%EB%A7%88%EC%9D%B4-%ED%8D%BC%EB%8B%88%EB%B6%81-%ED%97%9D%EA%B2%81%EC%B1%85-%EB%A0%88%EB%93%9C%EC%9D%BC%EC%83%81%EB%86%80%EC%9D%B4-25%ED%95%A0%EC%9D%B8-d9aZMa8d?from=write",
+      "posted_at_utc": "2026-11-28T22:53:23+00:00",
+      "product_id": "7772401928",
+      "item_id": "20986811016",
+      "vendor_item_id": null,
+      "at": "2026-11-28T22:54:55.521457+00:00",
+      "run_id": "46198932675"
     }
   },
   "skipped_non_coupang": 1296,
