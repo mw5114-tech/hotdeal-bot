@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97599,
-  "pending": [
-    {
-      "id": 97599,
-      "source_post_url": "https://t.me/jirum/97599",
-      "original_purchase_url": "https://link.coupang.com/a/i5qrYpT8w0",
-      "source_text": "☆특가 5,580원 (17.9% 할인)\n비오오가니카 유기농 바질 페스토, 140g\n📌 가격 현황\n- 정상가: 6,800원\n- 할인: 1,220원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5qrYpT8w0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T23:13:50+00:00",
-      "title": "비오오가니카 유기농 바질 페스토, 140g",
-      "sale_price_krw": 5580
-    }
-  ],
-  "in_flight": {
-    "id": 97599,
-    "status": "CLAIMED",
-    "run_id": "46322275384",
-    "at": "2026-11-29T23:15:38.986817+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11301,6 +11286,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T23:14:36.828804+00:00",
       "run_id": "46322155545"
+    },
+    "97599": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EC%98%A4%EC%98%A4%EA%B0%80%EB%8B%88%EC%B9%B4-%EC%9C%A0%EA%B8%B0%EB%86%8D-%EB%B0%94%EC%A7%88-%ED%8E%98%EC%8A%A4%ED%86%A0-140g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dpYaGEqj?from=write",
+      "posted_at_utc": "2026-11-29T23:13:50+00:00",
+      "product_id": "8026318542",
+      "item_id": "22001660553",
+      "vendor_item_id": null,
+      "at": "2026-11-29T23:15:56.780795+00:00",
+      "run_id": "46322275384"
     }
   },
   "skipped_non_coupang": 1351,
