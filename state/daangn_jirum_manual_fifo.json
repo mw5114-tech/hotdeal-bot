@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97562,
-  "pending": [
-    {
-      "id": 97562,
-      "source_post_url": "https://t.me/jirum/97562",
-      "original_purchase_url": "https://link.coupang.com/a/i4OJl4Gi5Y",
-      "source_text": "☆특가 3,520원 (12.0% 할인)\n에치와이 메치니코프 오곡 씨리얼, 140ml\n📌 가격 현황\n- 정상가: 4,000원\n- 할인: 480원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4OJl4Gi5Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T14:26:00+00:00",
-      "title": "에치와이 메치니코프 오곡 씨리얼, 140ml",
-      "sale_price_krw": 3520
-    }
-  ],
-  "in_flight": {
-    "id": 97562,
-    "status": "CLAIMED",
-    "run_id": "46272844340",
-    "at": "2026-11-29T14:26:58.582591+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11131,6 +11116,16 @@
       "vendor_item_id": "75225497860",
       "at": "2026-11-29T12:36:15.557045+00:00",
       "run_id": "46263079254"
+    },
+    "97562": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EC%B9%98%EC%99%80%EC%9D%B4-%EB%A9%94%EC%B9%98%EB%8B%88%EC%BD%94%ED%94%84-%EC%98%A4%EA%B3%A1-%EC%94%A8%EB%A6%AC%EC%96%BC-140ml-1%EA%B0%9C%EC%9E%85-4%EA%B0%9C-20%ED%95%A0%EC%9D%B8-P2n5R9XP?from=write",
+      "posted_at_utc": "2026-11-29T14:26:00+00:00",
+      "product_id": "9552669204",
+      "item_id": "28502890083",
+      "vendor_item_id": null,
+      "at": "2026-11-29T14:27:16.461261+00:00",
+      "run_id": "46272844340"
     }
   },
   "skipped_non_coupang": 1331,
