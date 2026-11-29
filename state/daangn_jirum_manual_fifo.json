@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97508,
-  "pending": [
-    {
-      "id": 97506,
-      "source_post_url": "https://t.me/jirum/97506",
-      "original_purchase_url": "https://link.coupang.com/a/i33NoZxnhI",
-      "source_text": "☆특가 11,400원\n맛있는두유GT 고단백 두유 190ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i33NoZxnhI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T03:29:12+00:00",
-      "title": "☆특가 11,400원",
-      "sale_price_krw": 11400
-    }
-  ],
-  "in_flight": {
-    "id": 97506,
-    "status": "CLAIMED",
-    "run_id": "46220641335",
-    "at": "2026-11-29T03:34:34.819095+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10890,6 +10875,16 @@
       "item_id": "22509449032",
       "vendor_item_id": null,
       "at": "2026-11-29T03:34:24.637468+00:00",
+      "run_id": "46220641335"
+    },
+    "97506": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%9B%EC%9E%88%EB%8A%94%EB%91%90%EC%9C%A0GT-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EB%91%90%EC%9C%A0-190ml-24%EA%B0%9C-10%ED%95%A0%EC%9D%B8-A6aMBX8j?from=write",
+      "posted_at_utc": "2026-11-29T03:29:12+00:00",
+      "product_id": "7675286754",
+      "item_id": "20486046958",
+      "vendor_item_id": null,
+      "at": "2026-11-29T03:34:56.589269+00:00",
       "run_id": "46220641335"
     }
   },
