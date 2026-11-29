@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97555,
-  "pending": [
-    {
-      "id": 97555,
-      "source_post_url": "https://t.me/jirum/97555",
-      "original_purchase_url": "https://link.coupang.com/a/i4GLnLeHBI",
-      "source_text": "☆특가 19,000원\n안동 간고등어 (냉동) 400g x 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4GLnLeHBI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T12:34:30+00:00",
-      "title": "☆특가 19,000원",
-      "sale_price_krw": 19000
-    }
-  ],
-  "in_flight": {
-    "id": 97555,
-    "status": "CLAIMED",
-    "run_id": "46263079254",
-    "at": "2026-11-29T12:35:55.473210+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11121,6 +11106,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T12:23:12.871707+00:00",
       "run_id": "46261925504"
+    },
+    "97555": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%88%EB%8F%99-%EA%B0%84%EA%B3%A0%EB%93%B1%EC%96%B4-%EB%83%89%EB%8F%99-400g-3%EA%B0%9C-40%ED%95%A0%EC%9D%B8-jKa0obMP?from=write",
+      "posted_at_utc": "2026-11-29T12:34:30+00:00",
+      "product_id": "5367763274",
+      "item_id": "7936319615",
+      "vendor_item_id": "75225497860",
+      "at": "2026-11-29T12:36:15.557045+00:00",
+      "run_id": "46263079254"
     }
   },
   "skipped_non_coupang": 1325,
