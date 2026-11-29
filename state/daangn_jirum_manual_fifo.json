@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97564,
-  "pending": [
-    {
-      "id": 97564,
-      "source_post_url": "https://t.me/jirum/97564",
-      "original_purchase_url": "https://link.coupang.com/a/i4OYi7Dek8",
-      "source_text": "☆특가 4,360원 (27.3% 할인)\n호밍스 사골진곰탕, 500g, 5개\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,640원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4OYi7Dek8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T14:29:22+00:00",
-      "title": "호밍스 사골진곰탕, 500g, 5개",
-      "sale_price_krw": 4360
-    }
-  ],
-  "in_flight": {
-    "id": 97564,
-    "status": "CLAIMED",
-    "run_id": "46273158037",
-    "at": "2026-11-29T14:30:34.942600+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11151,6 +11136,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T14:28:28.824854+00:00",
       "run_id": "46272952323"
+    },
+    "97564": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%98%B8%EB%B0%8D%EC%8A%A4-%EC%82%AC%EA%B3%A8%EC%A7%84%EA%B3%B0%ED%83%95-500g-5%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AO3xV7bA?from=write",
+      "posted_at_utc": "2026-11-29T14:29:22+00:00",
+      "product_id": "6467679904",
+      "item_id": "19610917052",
+      "vendor_item_id": null,
+      "at": "2026-11-29T14:30:54.003694+00:00",
+      "run_id": "46273158037"
     }
   },
   "skipped_non_coupang": 1331,
