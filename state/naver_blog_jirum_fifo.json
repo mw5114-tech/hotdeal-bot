@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97589,
-  "pending": [
-    {
-      "id": 97589,
-      "source_message_id": 97589,
-      "source_post_url": "https://t.me/jirum/97589",
-      "original_purchase_url": "https://link.coupang.com/a/i4Ud3XuPTM",
-      "title": "☆특가 34,360원",
-      "source_text": "☆특가 34,360원\n에이투밀크 A2 단백질 우유 200ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4Ud3XuPTM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 34360,
-      "posted_at_utc": "2026-11-29T15:42:53+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3211,6 +3200,10 @@
     "97588": {
       "url": "https://blog.naver.com/mw5114/224497523795",
       "at": "2026-11-29T15:44:27.055369+00:00"
+    },
+    "97589": {
+      "url": "https://blog.naver.com/mw5114/224497524541",
+      "at": "2026-11-29T15:45:25.136669+00:00"
     }
   },
   "skipped": {
@@ -3840,12 +3833,7 @@
       "at": "2026-11-29T08:15:47.627943+00:00"
     }
   },
-  "in_flight": {
-    "id": 97589,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46279919357",
-    "at": "2026-11-29T15:44:41.285807+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
