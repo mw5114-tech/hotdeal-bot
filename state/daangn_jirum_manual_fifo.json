@@ -3,15 +3,6 @@
   "last_scanned_id": 97514,
   "pending": [
     {
-      "id": 97513,
-      "source_post_url": "https://t.me/jirum/97513",
-      "original_purchase_url": "https://link.coupang.com/a/i35pEwa3jw",
-      "source_text": "☆특가 15,030원\n광동제약 돼지감자차 1.5L x 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i35pEwa3jw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T03:51:50+00:00",
-      "title": "☆특가 15,030원",
-      "sale_price_krw": 15030
-    },
-    {
       "id": 97514,
       "source_post_url": "https://t.me/jirum/97514",
       "original_purchase_url": "https://link.coupang.com/a/i35q1BJdwO",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7190
     }
   ],
-  "in_flight": {
-    "id": 97513,
-    "status": "CLAIMED",
-    "run_id": "46222287406",
-    "at": "2026-11-29T03:52:44.246582+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10950,6 +10936,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T03:42:26.553989+00:00",
       "run_id": "46221509918"
+    },
+    "97513": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B4%91%EB%8F%99%EC%A0%9C%EC%95%BD-%EB%8F%BC%EC%A7%80%EA%B0%90%EC%9E%90%EC%B0%A8-15L-12%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PMlemM2A?from=write",
+      "posted_at_utc": "2026-11-29T03:51:50+00:00",
+      "product_id": "9257730801",
+      "item_id": "8333571650",
+      "vendor_item_id": null,
+      "at": "2026-11-29T03:53:03.318123+00:00",
+      "run_id": "46222287406"
     }
   },
   "skipped_non_coupang": 1305,
