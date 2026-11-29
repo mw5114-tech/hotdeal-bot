@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97514,
-  "pending": [
-    {
-      "id": 97514,
-      "source_message_id": 97514,
-      "source_post_url": "https://t.me/jirum/97514",
-      "original_purchase_url": "https://link.coupang.com/a/i35q1BJdwO",
-      "title": "☆특가 7,190원",
-      "source_text": "☆특가 7,190원\n바닐라코 클린 잇 제로 오리지널 트래블 클렌징밤 3ml x 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i35q1BJdwO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7190,
-      "posted_at_utc": "2026-11-29T03:52:08+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3099,6 +3088,10 @@
     "97513": {
       "url": "https://blog.naver.com/mw5114/224496824223",
       "at": "2026-11-29T03:53:32.330835+00:00"
+    },
+    "97514": {
+      "url": "https://blog.naver.com/mw5114/224496824954",
+      "at": "2026-11-29T03:54:30.196139+00:00"
     }
   },
   "skipped": {
@@ -3708,12 +3701,7 @@
       "at": "2026-11-29T03:34:40.277287+00:00"
     }
   },
-  "in_flight": {
-    "id": 97514,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46222287406",
-    "at": "2026-11-29T03:53:47.027949+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
