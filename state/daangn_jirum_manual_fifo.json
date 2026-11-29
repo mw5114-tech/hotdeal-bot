@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97587,
-  "pending": [
-    {
-      "id": 97587,
-      "source_post_url": "https://t.me/jirum/97587",
-      "original_purchase_url": "https://link.coupang.com/a/i4TYRAoLtc",
-      "source_text": "☆특가 8,450원\n이니스프리 애플 씨드 클렌징 오일 150ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4TYRAoLtc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T15:39:28+00:00",
-      "title": "☆특가 8,450원",
-      "sale_price_krw": 8450
-    }
-  ],
-  "in_flight": {
-    "id": 97587,
-    "status": "CLAIMED",
-    "run_id": "46279733531",
-    "at": "2026-11-29T15:40:56.278499+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11211,6 +11196,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T15:37:21.458290+00:00",
       "run_id": "46279366516"
+    },
+    "97587": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%8B%88%EC%8A%A4%ED%94%84%EB%A6%AC-%EC%95%A0%ED%94%8C-%EC%94%A8%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-150ml-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-Pxq3OrQd?from=write",
+      "posted_at_utc": "2026-11-29T15:39:28+00:00",
+      "product_id": "4360502895",
+      "item_id": "5127825026",
+      "vendor_item_id": null,
+      "at": "2026-11-29T15:41:16.609775+00:00",
+      "run_id": "46279733531"
     }
   },
   "skipped_non_coupang": 1348,
