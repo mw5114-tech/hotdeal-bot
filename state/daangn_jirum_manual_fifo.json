@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97568,
-  "pending": [
-    {
-      "id": 97568,
-      "source_post_url": "https://t.me/jirum/97568",
-      "original_purchase_url": "https://link.coupang.com/a/i4QBEjSsJo",
-      "source_text": "☆특가 3,290원\n광식이농장 완숙 토마토 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4QBEjSsJo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T14:52:14+00:00",
-      "title": "☆특가 3,290원",
-      "sale_price_krw": 3290
-    }
-  ],
-  "in_flight": {
-    "id": 97568,
-    "status": "CLAIMED",
-    "run_id": "46275203061",
-    "at": "2026-11-29T14:53:07.214488+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11190,6 +11175,16 @@
       "item_id": "28883568279",
       "vendor_item_id": null,
       "at": "2026-11-29T14:52:58.134418+00:00",
+      "run_id": "46275203061"
+    },
+    "97568": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B4%91%EC%8B%9D%EC%9D%B4%EB%86%8D%EC%9E%A5-%EC%99%84%EC%88%99-%ED%86%A0%EB%A7%88%ED%86%A0-1kg-1%ED%8C%A9-35%ED%95%A0%EC%9D%B8-dE3JXopA?from=write",
+      "posted_at_utc": "2026-11-29T14:52:14+00:00",
+      "product_id": "7217231257",
+      "item_id": "13051028811",
+      "vendor_item_id": "80313833615",
+      "at": "2026-11-29T14:53:27.112105+00:00",
       "run_id": "46275203061"
     }
   },
