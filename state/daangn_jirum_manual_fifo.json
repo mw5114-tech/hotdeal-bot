@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97600,
-  "pending": [
-    {
-      "id": 97600,
-      "source_post_url": "https://t.me/jirum/97600",
-      "original_purchase_url": "https://link.coupang.com/a/i5q8EchaCq",
-      "source_text": "☆특가 14,900원\n에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5q8EchaCq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T23:23:28+00:00",
-      "title": "☆특가 14,900원",
-      "sale_price_krw": 14900
-    }
-  ],
-  "in_flight": {
-    "id": 97600,
-    "status": "CLAIMED",
-    "run_id": "46323138368",
-    "at": "2026-11-29T23:24:49.415348+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11311,6 +11296,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T23:15:56.780795+00:00",
       "run_id": "46322275384"
+    },
+    "97600": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EC%8A%A4%ED%8A%B8%EB%9D%BC-%ED%85%8C%EB%9D%BC%ED%81%AC%EB%84%A4365-%ED%81%B4%EB%A6%AC%EC%96%B4-%EB%94%A5-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-200g-2%EA%B0%9C-50%ED%95%A0%EC%9D%B8-AO3x2enA?from=write",
+      "posted_at_utc": "2026-11-29T23:23:28+00:00",
+      "product_id": "6248879245",
+      "item_id": "26973116390",
+      "vendor_item_id": null,
+      "at": "2026-11-29T23:25:09.399336+00:00",
+      "run_id": "46323138368"
     }
   },
   "skipped_non_coupang": 1351,
