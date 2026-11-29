@@ -3,16 +3,6 @@
   "last_scanned_id": 97508,
   "pending": [
     {
-      "id": 97503,
-      "source_post_url": "https://t.me/jirum/97503",
-      "original_purchase_url": "https://link.coupang.com/a/i33pMGcz6G",
-      "source_text": "☆특가 12,800원\n곰곰 국내산 딸기 중과 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i33pMGcz6G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T03:23:52+00:00",
-      "title": "☆특가 12,800원",
-      "sale_price_krw": 12800,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97504,
       "source_post_url": "https://t.me/jirum/97504",
       "original_purchase_url": "https://link.coupang.com/a/i33uFgRsLA",
@@ -40,12 +30,7 @@
       "sale_price_krw": 11400
     }
   ],
-  "in_flight": {
-    "id": 97503,
-    "status": "CLAIMED",
-    "run_id": "46220641335",
-    "at": "2026-11-29T03:33:07.141127+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10889,6 +10874,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T02:24:19.429904+00:00",
       "run_id": "46215566699"
+    },
+    "97503": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EA%B5%AD%EB%82%B4%EC%82%B0-%EB%94%B8%EA%B8%B0-500g%EC%A4%91%EA%B3%BC-1%ED%8C%A9-15%ED%95%A0%EC%9D%B8-PnnaRkDP?from=write",
+      "posted_at_utc": "2026-11-29T03:23:52+00:00",
+      "product_id": "4650530853",
+      "item_id": "2078182300",
+      "vendor_item_id": null,
+      "at": "2026-11-29T03:33:26.145509+00:00",
+      "run_id": "46220641335"
     }
   },
   "skipped_non_coupang": 1305,
