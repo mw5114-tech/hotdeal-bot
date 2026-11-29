@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97601,
-  "pending": [
-    {
-      "id": 97601,
-      "source_post_url": "https://t.me/jirum/97601",
-      "original_purchase_url": "https://link.coupang.com/a/i5rC8GbrWK",
-      "source_text": "☆특가 27,720원\n프렌치카페 로스터리 카페오레, 200ml, 50개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5rC8GbrWK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T23:30:20+00:00",
-      "title": "☆특가 27,720원",
-      "sale_price_krw": 27720
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2300,6 +2290,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-11-29T23:15:28.326487+00:00"
+    },
+    "97601": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 45,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-11-29T23:31:57.558253+00:00"
     }
   }
 }
