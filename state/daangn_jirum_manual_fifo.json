@@ -3,16 +3,6 @@
   "last_scanned_id": 97541,
   "pending": [
     {
-      "id": 97539,
-      "source_post_url": "https://t.me/jirum/97539",
-      "original_purchase_url": "https://link.coupang.com/a/i4l4Pqgr8e",
-      "source_text": "☆특가 8,380원\n던킨도너츠 대파크림치즈 팝콘 15g x 30봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4l4Pqgr8e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T07:45:01+00:00",
-      "title": "☆특가 8,380원",
-      "sale_price_krw": 8380,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97540,
       "source_post_url": "https://t.me/jirum/97540",
       "original_purchase_url": "https://link.coupang.com/a/i4mPhLiAaO",
@@ -31,12 +21,7 @@
       "sale_price_krw": 4990
     }
   ],
-  "in_flight": {
-    "id": 97539,
-    "status": "CLAIMED",
-    "run_id": "46240257962",
-    "at": "2026-11-29T07:56:55.955420+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11030,6 +11015,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T06:47:50.041603+00:00",
       "run_id": "46235038523"
+    },
+    "97539": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%98%ED%82%A8%EB%8F%84%EB%84%88%EC%B8%A0-%EB%8C%80%ED%8C%8C%ED%81%AC%EB%A6%BC%EC%B9%98%EC%A6%88-%ED%8C%9D%EC%BD%98-15g-30%EA%B0%9C-35%ED%95%A0%EC%9D%B8-AL1gVVQP?from=write",
+      "posted_at_utc": "2026-11-29T07:45:01+00:00",
+      "product_id": "8789200211",
+      "item_id": "25531668946",
+      "vendor_item_id": null,
+      "at": "2026-11-29T07:57:17.322042+00:00",
+      "run_id": "46240257962"
     }
   },
   "skipped_non_coupang": 1321,
