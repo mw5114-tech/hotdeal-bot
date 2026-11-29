@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97520,
-  "pending": [
-    {
-      "id": 97520,
-      "source_post_url": "https://t.me/jirum/97520",
-      "original_purchase_url": "https://link.coupang.com/a/i4bhgzFzky",
-      "source_text": "☆특가 7,900원\n쁘띠 치즈 피자 170g x 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4bhgzFzky\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T05:13:54+00:00",
-      "title": "☆특가 7,900원",
-      "sale_price_krw": 7900
-    }
-  ],
-  "in_flight": {
-    "id": 97520,
-    "status": "CLAIMED",
-    "run_id": "46228269734",
-    "at": "2026-11-29T05:14:59.992053+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10961,6 +10946,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T03:53:26.455467+00:00",
       "run_id": "46222287406"
+    },
+    "97520": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%81%98%EB%9D%A0-%EC%B9%98%EC%A6%88-%ED%94%BC%EC%9E%90-%EB%83%89%EB%8F%99-170g-2%EA%B0%9C%EC%9E%85-1%EA%B0%9C-PN2ZDkKP?from=write",
+      "posted_at_utc": "2026-11-29T05:13:54+00:00",
+      "product_id": "8339880098",
+      "item_id": "24084229114",
+      "vendor_item_id": null,
+      "at": "2026-11-29T05:15:19.327914+00:00",
+      "run_id": "46228269734"
     }
   },
   "skipped_non_coupang": 1310,
