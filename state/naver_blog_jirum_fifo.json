@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97600,
-  "pending": [
-    {
-      "id": 97600,
-      "source_message_id": 97600,
-      "source_post_url": "https://t.me/jirum/97600",
-      "original_purchase_url": "https://link.coupang.com/a/i5q8EchaCq",
-      "title": "☆특가 14,900원",
-      "source_text": "☆특가 14,900원\n에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5q8EchaCq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14900,
-      "posted_at_utc": "2026-11-29T23:23:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3243,6 +3232,10 @@
     "97599": {
       "url": "https://blog.naver.com/mw5114/224497728096",
       "at": "2026-11-29T23:16:15.289741+00:00"
+    },
+    "97600": {
+      "url": "https://blog.naver.com/mw5114/224497735608",
+      "at": "2026-11-29T23:25:34.590334+00:00"
     }
   },
   "skipped": {
@@ -3872,12 +3865,7 @@
       "at": "2026-11-29T08:15:47.627943+00:00"
     }
   },
-  "in_flight": {
-    "id": 97600,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46323138368",
-    "at": "2026-11-29T23:24:51.090670+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
