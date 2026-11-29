@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97568,
-  "pending": [
-    {
-      "id": 97568,
-      "source_message_id": 97568,
-      "source_post_url": "https://t.me/jirum/97568",
-      "original_purchase_url": "https://link.coupang.com/a/i4QBEjSsJo",
-      "title": "☆특가 3,290원",
-      "source_text": "☆특가 3,290원\n광식이농장 완숙 토마토 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4QBEjSsJo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3290,
-      "posted_at_utc": "2026-11-29T14:52:14+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3195,6 +3184,10 @@
     "97567": {
       "url": "https://blog.naver.com/mw5114/224497478255",
       "at": "2026-11-29T14:53:32.120964+00:00"
+    },
+    "97568": {
+      "url": "https://blog.naver.com/mw5114/224497479223",
+      "at": "2026-11-29T14:54:29.469936+00:00"
     }
   },
   "skipped": {
@@ -3824,12 +3817,7 @@
       "at": "2026-11-29T08:15:47.627943+00:00"
     }
   },
-  "in_flight": {
-    "id": 97568,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46275203061",
-    "at": "2026-11-29T14:53:46.278605+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
