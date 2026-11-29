@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97523,
-  "pending": [
-    {
-      "id": 97523,
-      "source_message_id": 97523,
-      "source_post_url": "https://t.me/jirum/97523",
-      "original_purchase_url": "https://link.coupang.com/a/i4b7S1cKf6",
-      "title": "☆특가 7,210원",
-      "source_text": "☆특가 7,210원\n다슈 데일리 비타플렉스 올인원 바디워시 500ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4b7S1cKf6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7210,
-      "posted_at_utc": "2026-11-29T05:25:47+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3111,6 +3100,10 @@
     "97522": {
       "url": "https://blog.naver.com/mw5114/224496912098",
       "at": "2026-11-29T05:31:18.294799+00:00"
+    },
+    "97523": {
+      "url": "https://blog.naver.com/mw5114/224496913091",
+      "at": "2026-11-29T05:32:21.555753+00:00"
     }
   },
   "skipped": {
@@ -3725,12 +3718,7 @@
       "at": "2026-11-29T05:30:23.627747+00:00"
     }
   },
-  "in_flight": {
-    "id": 97523,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46229203118",
-    "at": "2026-11-29T05:31:38.370496+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
