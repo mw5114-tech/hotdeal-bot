@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97568,
-  "pending": [],
+  "last_scanned_id": 97586,
+  "pending": [
+    {
+      "id": 97586,
+      "source_post_url": "https://t.me/jirum/97586",
+      "original_purchase_url": "https://link.coupang.com/a/i4TGvM8vv2",
+      "source_text": "☆특가 9,290원\n더단백 드링크 딸기 250ml 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4TGvM8vv2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-11-29T15:35:19+00:00",
+      "title": "☆특가 9,290원",
+      "sale_price_krw": 9290
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11188,7 +11198,7 @@
       "run_id": "46275203061"
     }
   },
-  "skipped_non_coupang": 1331,
+  "skipped_non_coupang": 1348,
   "skipped_expired": {
     "94789": {
       "status": "POSTED_AT_UNKNOWN",
