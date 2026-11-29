@@ -3,16 +3,6 @@
   "last_scanned_id": 97605,
   "pending": [
     {
-      "id": 97603,
-      "source_post_url": "https://t.me/jirum/97603",
-      "original_purchase_url": "https://link.coupang.com/a/i5s0rved9E",
-      "source_text": "☆특가 10,650원 (18.1% 할인)\n어메이징오트 언스위트, 190ml, 24개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 2,350원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5s0rved9E\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T23:49:36+00:00",
-      "title": "어메이징오트 언스위트, 190ml, 24개",
-      "sale_price_krw": 10650,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97604,
       "source_post_url": "https://t.me/jirum/97604",
       "original_purchase_url": "https://link.coupang.com/a/i5s5R64zOT",
@@ -31,12 +21,7 @@
       "sale_price_krw": 13530
     }
   ],
-  "in_flight": {
-    "id": 97603,
-    "status": "CLAIMED",
-    "run_id": "46325592102",
-    "at": "2026-11-29T23:54:17.200744+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11360,6 +11345,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T23:49:21.041725+00:00",
       "run_id": "46325298716"
+    },
+    "97603": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%96%B4%EB%A9%94%EC%9D%B4%EC%A7%95%EC%98%A4%ED%8A%B8-%EC%96%B8%EC%8A%A4%EC%9C%84%ED%8A%B8-190ml-24%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dYLNol2P?from=write",
+      "posted_at_utc": "2026-11-29T23:49:36+00:00",
+      "product_id": "7234890895",
+      "item_id": "18631933209",
+      "vendor_item_id": null,
+      "at": "2026-11-29T23:54:35.584063+00:00",
+      "run_id": "46325592102"
     }
   },
   "skipped_non_coupang": 1351,
