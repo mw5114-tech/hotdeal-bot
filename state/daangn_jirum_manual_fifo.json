@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97554,
-  "pending": [
-    {
-      "id": 97554,
-      "source_post_url": "https://t.me/jirum/97554",
-      "original_purchase_url": "https://link.coupang.com/a/i4FQuuIWJw",
-      "source_text": "☆특가 2,880원\n오리온 초코칩쿠키 말차라떼맛, 104g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4FQuuIWJw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T12:21:40+00:00",
-      "title": "☆특가 2,880원",
-      "sale_price_krw": 2880
-    }
-  ],
-  "in_flight": {
-    "id": 97554,
-    "status": "CLAIMED",
-    "run_id": "46261925504",
-    "at": "2026-11-29T12:22:52.546329+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11111,6 +11096,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T12:15:21.197194+00:00",
       "run_id": "46261225952"
+    },
+    "97554": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EC%B4%88%EC%BD%94%EC%B9%A9%EC%BF%A0%ED%82%A4-%EB%A7%90%EC%B0%A8%EB%9D%BC%EB%96%BC%EB%A7%9B-2%EA%B0%9C-104g-25%ED%95%A0%EC%9D%B8-d9anqbDd?from=write",
+      "posted_at_utc": "2026-11-29T12:21:40+00:00",
+      "product_id": "9156282638",
+      "item_id": "26965471870",
+      "vendor_item_id": null,
+      "at": "2026-11-29T12:23:12.871707+00:00",
+      "run_id": "46261925504"
     }
   },
   "skipped_non_coupang": 1325,
