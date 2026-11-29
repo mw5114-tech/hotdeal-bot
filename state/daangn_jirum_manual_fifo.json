@@ -3,15 +3,6 @@
   "last_scanned_id": 97589,
   "pending": [
     {
-      "id": 97588,
-      "source_post_url": "https://t.me/jirum/97588",
-      "original_purchase_url": "https://link.coupang.com/a/i4UamJGVxc",
-      "source_text": "☆특가 29,420원\n조선호텔 포기김치 프레시 4kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4UamJGVxc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T15:42:03+00:00",
-      "title": "☆특가 29,420원",
-      "sale_price_krw": 29420
-    },
-    {
       "id": 97589,
       "source_post_url": "https://t.me/jirum/97589",
       "original_purchase_url": "https://link.coupang.com/a/i4Ud3XuPTM",
@@ -21,12 +12,7 @@
       "sale_price_krw": 34360
     }
   ],
-  "in_flight": {
-    "id": 97588,
-    "status": "CLAIMED",
-    "run_id": "46279919357",
-    "at": "2026-11-29T15:43:41.454341+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11230,6 +11216,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T15:41:16.609775+00:00",
       "run_id": "46279733531"
+    },
+    "97588": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A1%B0%EC%84%A0%ED%98%B8%ED%85%94-%ED%8F%AC%EA%B8%B0%EA%B9%80%EC%B9%98-%ED%94%84%EB%A0%88%EC%8B%9C-4kg-1%EA%B0%9C-1%ED%95%A0%EC%9D%B8-dXnp578A?from=write",
+      "posted_at_utc": "2026-11-29T15:42:03+00:00",
+      "product_id": "8769231747",
+      "item_id": "25381315025",
+      "vendor_item_id": null,
+      "at": "2026-11-29T15:44:00.492904+00:00",
+      "run_id": "46279919357"
     }
   },
   "skipped_non_coupang": 1348,
