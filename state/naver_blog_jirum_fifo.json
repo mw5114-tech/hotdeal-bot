@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97542,
-  "pending": [
-    {
-      "id": 97542,
-      "source_message_id": 97542,
-      "source_post_url": "https://t.me/jirum/97542",
-      "original_purchase_url": "https://link.coupang.com/a/i4nZnsvtkW",
-      "title": "☆특가 38,860원",
-      "source_text": "☆특가 38,860원\n하이뮨 프로틴 밸런스 액티브 딸기, 250ml, 36개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4nZnsvtkW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 38860,
-      "posted_at_utc": "2026-11-29T08:11:47+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3131,6 +3120,10 @@
     "97540": {
       "url": "https://blog.naver.com/mw5114/224497066878",
       "at": "2026-11-29T07:58:33.601327+00:00"
+    },
+    "97542": {
+      "url": "https://blog.naver.com/mw5114/224497084373",
+      "at": "2026-11-29T08:16:35.935962+00:00"
     }
   },
   "skipped": {
@@ -3760,12 +3753,7 @@
       "at": "2026-11-29T08:15:47.627943+00:00"
     }
   },
-  "in_flight": {
-    "id": 97542,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46241498855",
-    "at": "2026-11-29T08:15:51.560746+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
