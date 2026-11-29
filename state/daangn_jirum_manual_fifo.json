@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97586,
-  "pending": [
-    {
-      "id": 97586,
-      "source_post_url": "https://t.me/jirum/97586",
-      "original_purchase_url": "https://link.coupang.com/a/i4TGvM8vv2",
-      "source_text": "☆특가 9,290원\n더단백 드링크 딸기 250ml 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4TGvM8vv2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T15:35:19+00:00",
-      "title": "☆특가 9,290원",
-      "sale_price_krw": 9290
-    }
-  ],
-  "in_flight": {
-    "id": 97586,
-    "status": "CLAIMED",
-    "run_id": "46279366516",
-    "at": "2026-11-29T15:37:01.481693+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11201,6 +11186,16 @@
       "vendor_item_id": "80313833615",
       "at": "2026-11-29T14:53:27.112105+00:00",
       "run_id": "46275203061"
+    },
+    "97586": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%8B%A8%EB%B0%B1-%EB%93%9C%EB%A7%81%ED%81%AC-%EB%94%B8%EA%B8%B0-250ml-6%EA%B0%9C-5%ED%95%A0%EC%9D%B8-AO3xbQnA?from=write",
+      "posted_at_utc": "2026-11-29T15:35:19+00:00",
+      "product_id": "7814209814",
+      "item_id": "29302612088",
+      "vendor_item_id": null,
+      "at": "2026-11-29T15:37:21.458290+00:00",
+      "run_id": "46279366516"
     }
   },
   "skipped_non_coupang": 1348,
