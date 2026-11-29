@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97536,
-  "pending": [
-    {
-      "id": 97536,
-      "source_message_id": 97536,
-      "source_post_url": "https://t.me/jirum/97536",
-      "original_purchase_url": "https://link.coupang.com/a/i4hTWTW0aG",
-      "title": "☆특가 12,500원",
-      "source_text": "☆특가 12,500원\n리첼 강아지 자연에서 온 고구마 건조 1kg x 2개 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4hTWTW0aG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12500,
-      "posted_at_utc": "2026-11-29T06:46:36+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3119,6 +3108,10 @@
     "97525": {
       "url": "https://blog.naver.com/mw5114/224496920243",
       "at": "2026-11-29T05:39:28.157863+00:00"
+    },
+    "97536": {
+      "url": "https://blog.naver.com/mw5114/224496991738",
+      "at": "2026-11-29T06:48:23.335988+00:00"
     }
   },
   "skipped": {
@@ -3738,12 +3731,7 @@
       "at": "2026-11-29T05:49:47.870608+00:00"
     }
   },
-  "in_flight": {
-    "id": 97536,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46235038523",
-    "at": "2026-11-29T06:47:40.892635+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
