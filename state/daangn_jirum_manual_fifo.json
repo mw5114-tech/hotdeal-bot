@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97525,
-  "pending": [
-    {
-      "id": 97525,
-      "source_post_url": "https://t.me/jirum/97525",
-      "original_purchase_url": "https://link.coupang.com/a/i4cV0hV8SW",
-      "source_text": "☆특가 6,890원\n산리오 캐릭터즈 3D 입체 스티커 야광 다꾸 DIY\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4cV0hV8SW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T05:37:05+00:00",
-      "title": "☆특가 6,890원",
-      "sale_price_krw": 6890
-    }
-  ],
-  "in_flight": {
-    "id": 97525,
-    "status": "CLAIMED",
-    "run_id": "46229951851",
-    "at": "2026-11-29T05:38:42.019576+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -10991,6 +10976,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T05:31:57.064563+00:00",
       "run_id": "46229109876"
+    },
+    "97525": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%B0%EB%A6%AC%EC%98%A4-%EC%BA%90%EB%A6%AD%ED%84%B0%EC%A6%88-3D-%EC%9E%85%EC%B2%B4-%EC%8A%A4%ED%8B%B0%EC%BB%A4-%EC%95%BC%EA%B4%91-%EB%8B%A4%EA%BE%B8-DIY-1%EC%84%B8%ED%8A%B8-25%ED%95%A0%EC%9D%B8-PMlelbYA?from=write",
+      "posted_at_utc": "2026-11-29T05:37:05+00:00",
+      "product_id": "9581656984",
+      "item_id": "28601508653",
+      "vendor_item_id": null,
+      "at": "2026-11-29T05:39:01.665152+00:00",
+      "run_id": "46229951851"
     }
   },
   "skipped_non_coupang": 1311,
