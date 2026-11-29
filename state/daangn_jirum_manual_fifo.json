@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97563,
-  "pending": [
-    {
-      "id": 97563,
-      "source_post_url": "https://t.me/jirum/97563",
-      "original_purchase_url": "https://link.coupang.com/a/i4OOEy7nO0",
-      "source_text": "👍대박 8,710원 (33.0% 할인)\n삼립 리얼 미니 생크림 파운드 20개입\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 4,290원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4OOEy7nO0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T14:27:11+00:00",
-      "title": "삼립 리얼 미니 생크림 파운드 20개입",
-      "sale_price_krw": 8710
-    }
-  ],
-  "in_flight": {
-    "id": 97563,
-    "status": "CLAIMED",
-    "run_id": "46272952323",
-    "at": "2026-11-29T14:28:10.123450+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11141,6 +11126,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T14:27:16.461261+00:00",
       "run_id": "46272844340"
+    },
+    "97563": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-%EB%A6%AC%EC%96%BC-%EB%AF%B8%EB%8B%88-%EC%83%9D%ED%81%AC%EB%A6%BC-%ED%8C%8C%EC%9A%B4%EB%93%9C-36g-20%EA%B0%9C%EC%9E%85-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-d9anRp9d?from=write",
+      "posted_at_utc": "2026-11-29T14:27:11+00:00",
+      "product_id": "192137566",
+      "item_id": "549656315",
+      "vendor_item_id": null,
+      "at": "2026-11-29T14:28:28.824854+00:00",
+      "run_id": "46272952323"
     }
   },
   "skipped_non_coupang": 1331,
