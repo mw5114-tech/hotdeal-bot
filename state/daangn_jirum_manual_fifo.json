@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97598,
-  "pending": [
-    {
-      "id": 97598,
-      "source_post_url": "https://t.me/jirum/97598",
-      "original_purchase_url": "https://link.coupang.com/a/i5qlN4wT0e",
-      "source_text": "☆특가 5,370원\n메디필 그린 시카 콜라겐 클리어 젤클렌저 2.0, 300ml, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5qlN4wT0e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T23:12:26+00:00",
-      "title": "☆특가 5,370원",
-      "sale_price_krw": 5370
-    }
-  ],
-  "in_flight": {
-    "id": 97598,
-    "status": "CLAIMED",
-    "run_id": "46322155545",
-    "at": "2026-11-29T23:14:15.089920+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11291,6 +11276,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T23:13:16.360340+00:00",
       "run_id": "46322030559"
+    },
+    "97598": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%94%EB%94%94%ED%95%84-%EA%B7%B8%EB%A6%B0-%EC%8B%9C%EC%B9%B4-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%B4%EB%A6%AC%EC%96%B4-%EC%A0%A4%ED%81%B4%EB%A0%8C%EC%A0%80-20-300ml-55%ED%95%A0%EC%9D%B8-Aeea4rZA?from=write",
+      "posted_at_utc": "2026-11-29T23:12:26+00:00",
+      "product_id": "7204040158",
+      "item_id": "18329727468",
+      "vendor_item_id": null,
+      "at": "2026-11-29T23:14:36.828804+00:00",
+      "run_id": "46322155545"
     }
   },
   "skipped_non_coupang": 1351,
