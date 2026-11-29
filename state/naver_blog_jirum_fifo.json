@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97587,
-  "pending": [
-    {
-      "id": 97587,
-      "source_message_id": 97587,
-      "source_post_url": "https://t.me/jirum/97587",
-      "original_purchase_url": "https://link.coupang.com/a/i4TYRAoLtc",
-      "title": "☆특가 8,450원",
-      "source_text": "☆특가 8,450원\n이니스프리 애플 씨드 클렌징 오일 150ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4TYRAoLtc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8450,
-      "posted_at_utc": "2026-11-29T15:39:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3203,6 +3192,10 @@
     "97586": {
       "url": "https://blog.naver.com/mw5114/224497518847",
       "at": "2026-11-29T15:37:48.190218+00:00"
+    },
+    "97587": {
+      "url": "https://blog.naver.com/mw5114/224497521865",
+      "at": "2026-11-29T15:41:53.395500+00:00"
     }
   },
   "skipped": {
@@ -3832,12 +3825,7 @@
       "at": "2026-11-29T08:15:47.627943+00:00"
     }
   },
-  "in_flight": {
-    "id": 97587,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46279733531",
-    "at": "2026-11-29T15:41:09.574402+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
