@@ -3,17 +3,6 @@
   "last_scanned_id": 97539,
   "pending": [
     {
-      "id": 97538,
-      "source_message_id": 97538,
-      "source_post_url": "https://t.me/jirum/97538",
-      "original_purchase_url": "https://link.coupang.com/a/i4jIJG7Z3A",
-      "title": "☆특가 2,880원",
-      "source_text": "☆특가 2,880원\n오리온 초코칩쿠키 말차라떼맛, 104g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4jIJG7Z3A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2880,
-      "posted_at_utc": "2026-11-29T07:12:03+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97539,
       "source_message_id": 97539,
       "source_post_url": "https://t.me/jirum/97539",
@@ -3751,6 +3740,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-11-29T05:49:47.870608+00:00"
+    },
+    "97538": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-11-29T07:50:35.560345+00:00"
     }
   },
   "in_flight": null,
