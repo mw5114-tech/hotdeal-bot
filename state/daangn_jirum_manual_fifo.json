@@ -3,16 +3,6 @@
   "last_scanned_id": 97547,
   "pending": [
     {
-      "id": 97546,
-      "source_post_url": "https://t.me/jirum/97546",
-      "original_purchase_url": "https://link.coupang.com/a/i4x81zQ7To",
-      "source_text": "☆특가 7,980원\n사푸토 스트링 치즈, 28.3g, 12개입, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i4x81zQ7To\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-29T10:33:54+00:00",
-      "title": "☆특가 7,980원",
-      "sale_price_krw": 7980,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97547,
       "source_post_url": "https://t.me/jirum/97547",
       "original_purchase_url": "https://link.coupang.com/a/i4yigmOrqC",
@@ -22,12 +12,7 @@
       "sale_price_krw": 3830
     }
   ],
-  "in_flight": {
-    "id": 97546,
-    "status": "CLAIMED",
-    "run_id": "46253156971",
-    "at": "2026-11-29T10:37:46.004053+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11061,6 +11046,16 @@
       "vendor_item_id": null,
       "at": "2026-11-29T09:43:14.999136+00:00",
       "run_id": "46248727896"
+    },
+    "97546": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%ED%91%B8%ED%86%A0-%EC%8A%A4%ED%8A%B8%EB%A7%81-%EC%B9%98%EC%A6%88-283g-12%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-Arn358zA?from=write",
+      "posted_at_utc": "2026-11-29T10:33:54+00:00",
+      "product_id": "8497522258",
+      "item_id": "26416449101",
+      "vendor_item_id": "93392435635",
+      "at": "2026-11-29T10:38:04.886657+00:00",
+      "run_id": "46253156971"
     }
   },
   "skipped_non_coupang": 1323,
