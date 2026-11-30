@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97658,
-  "pending": [
-    {
-      "id": 97658,
-      "source_post_url": "https://t.me/jirum/97658",
-      "original_purchase_url": "https://link.coupang.com/a/i58rj13Yce",
-      "source_text": "☆특가 14,850원\n이니스프리 레티놀 그린티 PDRN 스킨부스터 앰플 25ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/i58rj13Yce\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T09:29:24+00:00",
-      "title": "☆특가 14,850원",
-      "sale_price_krw": 14850
-    }
-  ],
-  "in_flight": {
-    "id": 97658,
-    "status": "CLAIMED",
-    "run_id": "46390945011",
-    "at": "2026-11-30T09:30:27.575712+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11680,6 +11665,16 @@
       "item_id": "24119951058",
       "vendor_item_id": null,
       "at": "2026-11-30T09:30:17.689060+00:00",
+      "run_id": "46390945011"
+    },
+    "97658": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%8B%88%EC%8A%A4%ED%94%84%EB%A6%AC-%EB%A0%88%ED%8B%B0%EB%86%80-%EA%B7%B8%EB%A6%B0%ED%8B%B0-PDRN-%EC%8A%A4%ED%82%A8%EB%B6%80%EC%8A%A4%ED%84%B0-%EC%95%B0%ED%94%8C-25ml-35%ED%95%A0%EC%9D%B8-AROQmYQP?from=write",
+      "posted_at_utc": "2026-11-30T09:29:24+00:00",
+      "product_id": "8238107525",
+      "item_id": "23710558163",
+      "vendor_item_id": null,
+      "at": "2026-11-30T09:30:48.025025+00:00",
       "run_id": "46390945011"
     }
   },
