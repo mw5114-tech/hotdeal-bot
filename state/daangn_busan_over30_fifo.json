@@ -3,15 +3,6 @@
   "last_scanned_id": 97629,
   "pending": [
     {
-      "id": 97628,
-      "source_post_url": "https://t.me/jirum/97628",
-      "original_purchase_url": "https://link.coupang.com/a/i5NwsYd6Y0",
-      "source_text": "☆특가 8,530원\n탐사 벤토나이트 고양이 모래 10 L(6 kg), 10L, 라벤더향, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5NwsYd6Y0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T04:36:42+00:00",
-      "title": "☆특가 8,530원",
-      "sale_price_krw": 8530
-    },
-    {
       "id": 97629,
       "source_post_url": "https://t.me/jirum/97629",
       "original_purchase_url": "https://link.coupang.com/a/i5Nwxl0HMz",
@@ -21,12 +12,7 @@
       "sale_price_krw": 10380
     }
   ],
-  "in_flight": {
-    "id": 97628,
-    "status": "CLAIMED",
-    "run_id": "46354437624",
-    "at": "2026-11-30T04:37:59.217851+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -756,6 +742,16 @@
       "vendor_item_id": "92778871442",
       "at": "2026-11-30T01:03:06.657543+00:00",
       "run_id": "46332301649"
+    },
+    "97628": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%83%90%EC%82%AC-%EB%B2%A4%ED%86%A0%EB%82%98%EC%9D%B4%ED%8A%B8-%EA%B3%A0%EC%96%91%EC%9D%B4-%EB%AA%A8%EB%9E%98-10-L6-kg-10L-3-45%ED%95%A0%EC%9D%B8-dgxL3Rpj?from=write",
+      "posted_at_utc": "2026-11-30T04:36:42+00:00",
+      "product_id": "6201931343",
+      "item_id": "24928017171",
+      "vendor_item_id": null,
+      "at": "2026-11-30T04:38:17.671715+00:00",
+      "run_id": "46354437624"
     }
   },
   "skipped_non_coupang": 277,
