@@ -3,15 +3,6 @@
   "last_scanned_id": 97665,
   "pending": [
     {
-      "id": 97663,
-      "source_post_url": "https://t.me/jirum/97663",
-      "original_purchase_url": "https://link.coupang.com/a/i6ccBK1jDE",
-      "source_text": "☆특가 9,160원\n서울우유 더진한 순수 플레인 2.45L\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6ccBK1jDE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T10:22:03+00:00",
-      "title": "☆특가 9,160원",
-      "sale_price_krw": 9160
-    },
-    {
       "id": 97664,
       "source_post_url": "https://t.me/jirum/97664",
       "original_purchase_url": "https://link.coupang.com/a/i6ccHpVtue",
@@ -30,12 +21,7 @@
       "sale_price_krw": 7420
     }
   ],
-  "in_flight": {
-    "id": 97663,
-    "status": "CLAIMED",
-    "run_id": "46399399989",
-    "at": "2026-11-30T10:23:05.000555+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11739,6 +11725,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T09:35:42.423741+00:00",
       "run_id": "46391887605"
+    },
+    "97663": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-%EB%8D%94%EC%A7%84%ED%95%9C-%EC%88%9C%EC%88%98-%ED%94%8C%EB%A0%88%EC%9D%B8-%EC%9A%94%EA%B1%B0%ED%8A%B8-245L-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-j8a22OkA?from=write",
+      "posted_at_utc": "2026-11-30T10:22:03+00:00",
+      "product_id": "296352196",
+      "item_id": "9541396741",
+      "vendor_item_id": null,
+      "at": "2026-11-30T10:23:24.223635+00:00",
+      "run_id": "46399399989"
     }
   },
   "skipped_non_coupang": 1365,
