@@ -3,16 +3,6 @@
   "last_scanned_id": 97654,
   "pending": [
     {
-      "id": 97653,
-      "source_post_url": "https://t.me/jirum/97653",
-      "original_purchase_url": "https://link.coupang.com/a/i53IPi8RlQ",
-      "source_text": "☆특가 4,480원\n마니커에프앤지 버팔로봉골드 (냉동) 400g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i53IPi8RlQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T08:23:23+00:00",
-      "title": "☆특가 4,480원",
-      "sale_price_krw": 4480,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97654,
       "source_post_url": "https://t.me/jirum/97654",
       "original_purchase_url": "https://link.coupang.com/a/i534G7WG5c",
@@ -22,12 +12,7 @@
       "sale_price_krw": 58400
     }
   ],
-  "in_flight": {
-    "id": 97653,
-    "status": "CLAIMED",
-    "run_id": "46382057997",
-    "at": "2026-11-30T08:33:59.044948+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11651,6 +11636,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T07:49:27.877038+00:00",
       "run_id": "46376596206"
+    },
+    "97653": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%EB%B2%84%ED%8C%94%EB%A1%9C%EB%B4%89%EA%B3%A8%EB%93%9C-%EB%83%89%EB%8F%99-400g-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dE37QG0A?from=write",
+      "posted_at_utc": "2026-11-30T08:23:23+00:00",
+      "product_id": "7755492216",
+      "item_id": "20901545899",
+      "vendor_item_id": null,
+      "at": "2026-11-30T08:34:17.610983+00:00",
+      "run_id": "46382057997"
     }
   },
   "skipped_non_coupang": 1364,
