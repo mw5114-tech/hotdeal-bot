@@ -588,8 +588,8 @@ def checkpoint_pre_submit_title_failure(store: Store, source_id: int) -> str:
     """One fresh-run retry for a proven pre-submit SmartEditor title failure.
 
     The NaverPreSubmitTitleError class is raised exclusively BEFORE the
-    publish button is clicked. This is the only post-claim error allowed to
-    release the claim; uncertain or other exceptions remain review-locked.
+    publish button is clicked. Only explicitly typed pre-submit errors may
+    release a claim; uncertain or other exceptions remain review-locked.
     Never re-publish a historically skipped source.
     """
     for attempt in range(5):
@@ -635,6 +635,56 @@ def checkpoint_pre_submit_title_failure(store: Store, source_id: int) -> str:
         }))
         return status
     raise RuntimeError("NAVER_TITLE_PRE_SUBMIT_409_EXHAUSTED")
+
+
+class NaverPreSubmitEditorDeferred(RuntimeError):
+    def __init__(self, source_id: int, http_status):
+        self.source_id = source_id
+        self.http_status = http_status
+        super().__init__("NAVER_PRE_SUBMIT_EDITOR_ACCESS_DEFERRED")
+
+
+def checkpoint_pre_submit_editor_access(store: Store, source_id: int, http_status) -> None:
+    """Release only our exact claim after a typed, pre-click navigation error.
+
+    Editor access is a channel-wide issue, not a defective product. Keep
+    the fresh FIFO head for a future normal run; do not skip newer products
+    or try multiple articles against a denied editor. Normal expiry applies.
+    """
+    run_id = os.environ.get("GITHUB_RUN_ID", "unknown")
+    if http_status is not None and (type(http_status) is not int or not 100 <= http_status <= 599):
+        raise ValueError("NAVER_EDITOR_HTTP_STATUS_INVALID")
+    for attempt in range(5):
+        state, sha = store.read()
+        claim = state.get("in_flight")
+        if (not isinstance(claim, dict) or claim.get("id") != source_id
+                or claim.get("run_id") != run_id
+                or claim.get("status") != "REVIEW_REQUIRED"
+                or not state["pending"] or state["pending"][0]["id"] != source_id
+                or str(source_id) in state["published"]
+                or str(source_id) in state["skipped"]):
+            raise RuntimeError("NAVER_EDITOR_PRE_SUBMIT_CLAIM_CHANGED_REVIEW_REQUIRED")
+        row = state["pending"][0]
+        row["last_editor_access_failure"] = {
+            "run_id": run_id, "http_status": http_status,
+            "at": now_utc(), "submit_attempted": False,
+        }
+        state["in_flight"] = None
+        try:
+            store.write(state, sha, "state: defer proven pre-submit editor access failure")
+        except NaverStateConflict:
+            if attempt == 4:
+                raise
+            _after_known_conflict(attempt)
+            continue
+        print("::warning title=Naver editor access deferred::"
+              + "HTTP " + str(http_status) + "; no publish clicked; retained for normal next run")
+        print("NAVER_EDITOR_PRE_SUBMIT_DEFERRED " + json.dumps({
+            "source_id": source_id, "http_status": http_status,
+            "submit_attempted": False,
+        }))
+        return
+    raise RuntimeError("NAVER_EDITOR_PRE_SUBMIT_409_EXHAUSTED")
 
 
 def quarantine_title_failure(store: Store, source_id: int) -> None:
@@ -714,11 +764,14 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     # Any crash or uncertain confirmation leaves the claim locked. Never
     # automatically retry a second click or repeat that source ID.
     from gh_only.naver_blog_deal_publisher import (
-        NaverPreSubmitTitleError, submit_one,
+        NaverPreSubmitTitleError, NaverPreSubmitEditorAccessError, submit_one,
     )
     try:
         url = submit_one(article, os.environ.get("NAVER_BLOG_STORAGE_STATE_JSON", ""),
                          publish=True)
+    except NaverPreSubmitEditorAccessError as exc:
+        checkpoint_pre_submit_editor_access(store, source_id, exc.status)
+        raise NaverPreSubmitEditorDeferred(source_id, exc.status) from exc
     except NaverPreSubmitTitleError as exc:
         # This exception is raised strictly before any Naver publish click.
         # Release only this precise same-run claim; other failures stay
@@ -867,6 +920,12 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
             if status == "SKIPPED_UNVERIFIABLE":
                 continue
             raise RuntimeError("NAVER_PHOTO_PRE_SUBMIT_UNEXPECTED_AUDIT")
+        except NaverPreSubmitEditorDeferred as exc:
+            if exc.source_id != oldest_id:
+                raise RuntimeError("NAVER_PRE_SUBMIT_EDITOR_SOURCE_CHANGED")
+            # Stop this channel's batch without probing the same denied
+            # editor for every queued item. Other channels are independent.
+            break
         except NaverPreSubmitTitleDeferred as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_PRE_SUBMIT_TITLE_SOURCE_CHANGED")

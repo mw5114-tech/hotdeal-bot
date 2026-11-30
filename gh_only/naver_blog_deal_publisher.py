@@ -18,6 +18,36 @@ class NaverPreSubmitTitleError(RuntimeError):
     """Title could not be applied; this path never clicks publish."""
 
 
+class NaverPreSubmitEditorAccessError(RuntimeError):
+    """Editor navigation failed before any editing or publish click."""
+
+    def __init__(self, status=None):
+        self.status = status
+        super().__init__("NAVER_EDITOR_HTTP_DENIED")
+
+
+def open_editor_before_submit(page):
+    """Retry one transient navigation failure; never retry access denials."""
+    from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    for attempt in range(2):
+        try:
+            response = page.goto(BLOG_EDITOR, wait_until="domcontentloaded", timeout=35000)
+            status = response.status if response is not None else None
+        except PlaywrightTimeout:
+            status = None
+        print("NAVER_EDITOR_HTTP_STATUS=" + str(status) + " attempt=" + str(attempt + 1))
+        if status is not None and 200 <= status < 400:
+            page.wait_for_timeout(3300)
+            return
+        # No repeated requests on authentication, permission or rate-limit
+        # responses. Respect the service's refusal and stop this run.
+        transient = status is None or status in (408, 500, 502, 503, 504)
+        if attempt == 0 and transient:
+            page.wait_for_timeout(7000)
+            continue
+        raise NaverPreSubmitEditorAccessError(status)
+
+
 
 def section_empty(frame, name: str) -> bool:
     selector = (".se-section-documentTitle" if name == "title"
@@ -701,10 +731,7 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
                 if add_price_chart_block(article["blocks"]):
                     article["chart_image"] = chart
             page = context.new_page()
-            response = page.goto(BLOG_EDITOR, wait_until="domcontentloaded", timeout=35000)
-            page.wait_for_timeout(3300)
-            if not response or response.status >= 400:
-                raise RuntimeError("NAVER_EDITOR_HTTP_DENIED")
+            open_editor_before_submit(page)
             # Old-draft popups can mount *after* domcontentloaded. Allow the
             # editor to settle, then dismiss only a visibly labelled CANCEL
             # button (never Confirm/restore/delete).

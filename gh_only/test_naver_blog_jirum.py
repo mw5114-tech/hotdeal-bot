@@ -35,7 +35,10 @@ def deal(source_id, *, price=11900, minutes=10, kind="coupang_shortlink"):
     }
 
 
-from gh_only.naver_blog_deal_publisher import NaverPreSubmitTitleError
+from gh_only.naver_blog_deal_publisher import (
+    NaverPreSubmitTitleError, NaverPreSubmitEditorAccessError,
+    open_editor_before_submit,
+)
 
 
 class ConflictStore:
@@ -64,6 +67,82 @@ class ConflictStore:
 
 
 class NaverQueueTests(unittest.TestCase):
+    def test_editor_denial_defers_without_losing_fifo_and_next_run_recovers(self):
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        store = ConflictStore(initial=s, conflicts=0)
+        with (patch.dict(os.environ, {"GITHUB_RUN_ID": "editor-run-1"}),
+              patch("gh_only.naver_blog_jirum.prepare_next",
+                    return_value={"source_id": 95496, "unissued_link": False}),
+              patch("gh_only.naver_blog_deal_publisher.submit_one",
+                    side_effect=NaverPreSubmitEditorAccessError(403)) as submit):
+            self.assertEqual(publish_batch(store), 0)
+            submit.assert_called_once()
+        self.assertIsNone(store.current["in_flight"])
+        self.assertEqual([x["id"] for x in store.current["pending"]], [95496, 95497])
+        self.assertEqual(store.current["pending"][0]["last_editor_access_failure"]["http_status"], 403)
+        self.assertFalse(store.current["pending"][0]["last_editor_access_failure"]["submit_attempted"])
+        self.assertEqual(store.current["skipped"], {})
+        url = "https://blog.naver.com/mw5114/224485999999"
+        with (patch.dict(os.environ, {"GITHUB_RUN_ID": "editor-run-2"}),
+              patch("gh_only.naver_blog_jirum.prepare_next",
+                    return_value={"source_id": 95496, "unissued_link": False}),
+              patch("gh_only.naver_blog_deal_publisher.submit_one", return_value=url) as submit):
+            self.assertEqual(publish_batch(store, max_posts=1), 0)
+            submit.assert_called_once()
+        self.assertEqual(store.current["published"]["95496"]["url"], url)
+        self.assertEqual([x["id"] for x in store.current["pending"]], [95497])
+
+    def test_editor_navigation_only_retries_transient_http(self):
+        from unittest.mock import Mock
+        from playwright.sync_api import TimeoutError as PlaywrightTimeout
+        for status in (401, 403, 429, 404):
+            with self.subTest(status=status):
+                page = Mock()
+                page.goto.return_value.status = status
+                with self.assertRaises(NaverPreSubmitEditorAccessError) as cm:
+                    open_editor_before_submit(page)
+                self.assertEqual(cm.exception.status, status)
+                page.goto.assert_called_once()
+                page.wait_for_timeout.assert_not_called()
+        for first in (Mock(status=503), None, PlaywrightTimeout("navigation")):
+            page = Mock()
+            page.goto.side_effect = [first, Mock(status=200)]
+            open_editor_before_submit(page)
+            self.assertEqual(page.goto.call_count, 2)
+            self.assertEqual([c.args[0] for c in page.wait_for_timeout.call_args_list], [7000, 3300])
+        page = Mock()
+        page.goto.return_value.status = 503
+        with self.assertRaises(NaverPreSubmitEditorAccessError):
+            open_editor_before_submit(page)
+        self.assertEqual(page.goto.call_count, 2)
+
+    def test_editor_access_release_rejects_foreign_claim(self):
+        from gh_only.naver_blog_jirum import checkpoint_pre_submit_editor_access
+        s = state()
+        ingest(s, [deal(95496)])
+        s["in_flight"] = {"id": 95496, "status": "REVIEW_REQUIRED",
+                          "run_id": "foreign", "at": datetime.now(timezone.utc).isoformat()}
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "ours"}):
+            with self.assertRaisesRegex(RuntimeError, "CLAIM_CHANGED"):
+                checkpoint_pre_submit_editor_access(store, 95496, 403)
+        self.assertEqual(store.write_count, 0)
+
+    def test_editor_access_release_rebases_known_conflict(self):
+        from gh_only.naver_blog_jirum import checkpoint_pre_submit_editor_access
+        s = state()
+        ingest(s, [deal(95496)])
+        s["in_flight"] = {"id": 95496, "status": "REVIEW_REQUIRED",
+                          "run_id": "ours", "at": datetime.now(timezone.utc).isoformat()}
+        store = ConflictStore(initial=s, conflicts=1)
+        with (patch.dict(os.environ, {"GITHUB_RUN_ID": "ours"}),
+              patch("gh_only.naver_blog_jirum.time.sleep")):
+            checkpoint_pre_submit_editor_access(store, 95496, 503)
+        self.assertEqual(store.write_count, 2)
+        self.assertIsNone(store.current["in_flight"])
+        self.assertIn("95490", store.current["published"])
+
     def test_pre_submit_title_failure_deferred_then_recovers(self):
         s = state()
         ingest(s, [deal(95496)])
