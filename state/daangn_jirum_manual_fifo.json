@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97709,
-  "pending": [
-    {
-      "id": 97709,
-      "source_post_url": "https://t.me/jirum/97709",
-      "original_purchase_url": "https://link.coupang.com/a/i63Z8kD54u",
-      "source_text": "👍대박 23,680원 (30.0% 할인)\n오휘 데이쉴드 퍼펙트 선크림 블랙 SPF50+ PA++++ 1 + 1, 30ml, 2개\n📌 가격 현황\n- 정상가: 33,840원\n- 할인: 10,160원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i63Z8kD54u\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T22:54:54+00:00",
-      "title": "오휘 데이쉴드 퍼펙트 선크림 블랙 SPF50+ PA++++ 1 + 1, 30ml, 2개",
-      "sale_price_krw": 23680
-    }
-  ],
-  "in_flight": {
-    "id": 97709,
-    "status": "CLAIMED",
-    "run_id": "46531837034",
-    "at": "2026-11-30T22:56:07.140192+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11921,6 +11906,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T21:50:09.097153+00:00",
       "run_id": "46520741134"
+    },
+    "97709": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%9D%80%ED%92%88-%EC%98%A4%ED%9C%98-%EB%8D%B0%EC%9D%B4%EC%89%B4%EB%93%9C-%ED%8D%BC%ED%8E%99%ED%8A%B8-%EC%84%A0%ED%81%AC%EB%A6%BC-%EB%B8%94%EB%9E%99-SPF50-PA-35%ED%95%A0%EC%9D%B8-P5a7OrzP?from=write",
+      "posted_at_utc": "2026-11-30T22:54:54+00:00",
+      "product_id": "8567183985",
+      "item_id": "24816016772",
+      "vendor_item_id": "95155467850",
+      "at": "2026-11-30T22:56:31.536107+00:00",
+      "run_id": "46531837034"
     }
   },
   "skipped_non_coupang": 1387,
