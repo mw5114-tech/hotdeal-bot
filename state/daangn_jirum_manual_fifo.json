@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97627,
-  "pending": [
-    {
-      "id": 97627,
-      "source_post_url": "https://t.me/jirum/97627",
-      "original_purchase_url": "https://link.coupang.com/a/i5M3TcR6DQ",
-      "source_text": "☆특가 17,360원\n올반 미니찰핫도그 (냉동) 8개입*4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5M3TcR6DQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T04:30:15+00:00",
-      "title": "☆특가 17,360원",
-      "sale_price_krw": 17360
-    }
-  ],
-  "in_flight": {
-    "id": 97627,
-    "status": "CLAIMED",
-    "run_id": "46353710657",
-    "at": "2026-11-30T04:31:10.685545+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11501,6 +11486,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T04:10:35.333358+00:00",
       "run_id": "46351457270"
+    },
+    "97627": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%AC%EB%B0%98-%EB%AF%B8%EB%8B%88%EC%B0%B0%ED%95%AB%EB%8F%84%EA%B7%B8-%EB%83%89%EB%8F%99-40g-8%EA%B0%9C%EC%9E%85-4%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dE37bZDA?from=write",
+      "posted_at_utc": "2026-11-30T04:30:15+00:00",
+      "product_id": "2176243689",
+      "item_id": "19233290911",
+      "vendor_item_id": null,
+      "at": "2026-11-30T04:31:30.380617+00:00",
+      "run_id": "46353710657"
     }
   },
   "skipped_non_coupang": 1356,
