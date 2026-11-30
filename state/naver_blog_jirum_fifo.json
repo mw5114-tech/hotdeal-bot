@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97705,
-  "pending": [
-    {
-      "id": 97705,
-      "source_message_id": 97705,
-      "source_post_url": "https://t.me/jirum/97705",
-      "original_purchase_url": "https://link.coupang.com/a/i6QiUPHZZs",
-      "title": "바프 군옥수수맛 아몬드, 40g, 12개",
-      "source_text": "☆특가 10,220원 (23.1% 할인)\n바프 군옥수수맛 아몬드, 40g, 12개\n📌 가격 현황\n- 정상가: 13,290원\n- 할인: 3,070원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6QiUPHZZs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10220,
-      "posted_at_utc": "2026-11-30T19:43:13+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3475,6 +3464,10 @@
     "97690": {
       "url": "https://blog.naver.com/mw5114/224498916109",
       "at": "2026-11-30T14:06:32.126212+00:00"
+    },
+    "97705": {
+      "url": "https://blog.naver.com/mw5114/224499126029",
+      "at": "2026-11-30T19:44:55.239984+00:00"
     }
   },
   "skipped": {
@@ -4159,12 +4152,7 @@
       "at": "2026-11-30T12:26:11.991897+00:00"
     }
   },
-  "in_flight": {
-    "id": 97705,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46498388358",
-    "at": "2026-11-30T19:44:11.128818+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
