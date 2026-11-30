@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97620,
-  "pending": [
-    {
-      "id": 97620,
-      "source_message_id": 97620,
-      "source_post_url": "https://t.me/jirum/97620",
-      "original_purchase_url": "https://link.coupang.com/a/i5D2kqPShM",
-      "title": "☆특가 9,460원",
-      "source_text": "☆특가 9,460원\n락앤락 바로한끼 간편조리 용기 1.5L 네이비\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5D2kqPShM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9460,
-      "posted_at_utc": "2026-11-30T02:23:57+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3303,6 +3292,10 @@
     "97619": {
       "url": "https://blog.naver.com/mw5114/224497988605",
       "at": "2026-11-30T02:29:16.186022+00:00"
+    },
+    "97620": {
+      "url": "https://blog.naver.com/mw5114/224497990117",
+      "at": "2026-11-30T02:30:14.328783+00:00"
     }
   },
   "skipped": {
@@ -3942,12 +3935,7 @@
       "at": "2026-11-30T01:24:42.484380+00:00"
     }
   },
-  "in_flight": {
-    "id": 97620,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46340653726",
-    "at": "2026-11-30T02:29:30.192634+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
