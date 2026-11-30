@@ -3,16 +3,6 @@
   "last_scanned_id": 97682,
   "pending": [
     {
-      "id": 97680,
-      "source_post_url": "https://t.me/jirum/97680",
-      "original_purchase_url": "https://link.coupang.com/a/i6lkqfYPBs",
-      "source_text": "☆특가 8,500원\n삼양프레시 너비아니 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6lkqfYPBs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T12:29:46+00:00",
-      "title": "☆특가 8,500원",
-      "sale_price_krw": 8500,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97681,
       "source_post_url": "https://t.me/jirum/97681",
       "original_purchase_url": "https://link.coupang.com/a/i6lmgwtfZk",
@@ -31,12 +21,7 @@
       "sale_price_krw": 9850
     }
   ],
-  "in_flight": {
-    "id": 97680,
-    "status": "CLAIMED",
-    "run_id": "46419552561",
-    "at": "2026-11-30T12:34:05.310055+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11830,6 +11815,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T12:29:32.960966+00:00",
       "run_id": "46419013552"
+    },
+    "97680": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91%ED%94%84%EB%A0%88%EC%8B%9C-%EB%84%88%EB%B9%84%EC%95%84%EB%8B%88-%EB%83%89%EB%8F%99-1kg-1%EA%B0%9C-A6a7elvj?from=write",
+      "posted_at_utc": "2026-11-30T12:29:46+00:00",
+      "product_id": "195153103",
+      "item_id": "560381113",
+      "vendor_item_id": null,
+      "at": "2026-11-30T12:34:25.469852+00:00",
+      "run_id": "46419552561"
     }
   },
   "skipped_non_coupang": 1369,
