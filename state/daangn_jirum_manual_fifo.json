@@ -1,7 +1,35 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97669,
-  "pending": [],
+  "last_scanned_id": 97677,
+  "pending": [
+    {
+      "id": 97671,
+      "source_post_url": "https://t.me/jirum/97671",
+      "original_purchase_url": "https://link.coupang.com/a/i6fFM5o1ZY",
+      "source_text": "☆특가 1,190원\n삼호어묵 부산어묵 바른사각 240g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6fFM5o1ZY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-11-30T11:10:37+00:00",
+      "title": "☆특가 1,190원",
+      "sale_price_krw": 1190
+    },
+    {
+      "id": 97672,
+      "source_post_url": "https://t.me/jirum/97672",
+      "original_purchase_url": "https://link.coupang.com/a/i6fJaGXEOG",
+      "source_text": "☆특가 8,900원\n동원 딤섬 샤오롱바오 (냉동) 510g x 2봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6fJaGXEOG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-11-30T11:11:23+00:00",
+      "title": "☆특가 8,900원",
+      "sale_price_krw": 8900
+    },
+    {
+      "id": 97674,
+      "source_post_url": "https://t.me/jirum/97674",
+      "original_purchase_url": "https://link.coupang.com/a/i6f11hjUHc",
+      "source_text": "☆특가 7,290원\n비비고 고단백 가자미구이 (냉장) 70g x 2팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6f11hjUHc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-11-30T11:15:38+00:00",
+      "title": "☆특가 7,290원",
+      "sale_price_krw": 7290
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11778,7 +11806,7 @@
       "run_id": "46406516932"
     }
   },
-  "skipped_non_coupang": 1365,
+  "skipped_non_coupang": 1369,
   "skipped_expired": {
     "94789": {
       "status": "POSTED_AT_UNKNOWN",
@@ -13501,6 +13529,13 @@
       "source_title": "☆특가 8,550원",
       "posted_at_utc": "2026-11-29T05:38:34+00:00",
       "at": "2026-11-29T06:47:15.246078+00:00"
+    },
+    "97670": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/97670",
+      "source_title": "☆특가 3,420원",
+      "posted_at_utc": "2026-11-30T11:09:29+00:00",
+      "at": "2026-11-30T12:09:48.301104+00:00"
     }
   },
   "skipped_unverifiable": {
