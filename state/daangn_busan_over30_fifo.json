@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97678,
-  "pending": [
-    {
-      "id": 97678,
-      "source_post_url": "https://t.me/jirum/97678",
-      "original_purchase_url": "https://link.coupang.com/a/i6k0NKY5Iq",
-      "source_text": "👍대박 4,900원 (30.0% 할인)\nFruitMoji 후룻컵 파인애플\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 2,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6k0NKY5Iq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T12:25:20+00:00",
-      "title": "FruitMoji 후룻컵 파인애플",
-      "sale_price_krw": 4900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2682,6 +2672,12 @@
       "display_pct": 45,
       "reference_source": "lowchart_public_history",
       "at": "2026-11-30T11:09:07.847680+00:00"
+    },
+    "97678": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 40,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-11-30T12:26:19.662836+00:00"
     }
   }
 }
