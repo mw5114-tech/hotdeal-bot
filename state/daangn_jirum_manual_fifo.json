@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97668,
-  "pending": [
-    {
-      "id": 97668,
-      "source_post_url": "https://t.me/jirum/97668",
-      "original_purchase_url": "https://link.coupang.com/a/i6fexOUl6y",
-      "source_text": "👍대박 3,900원 (35.0% 할인)\n덴마크 드링킹 요구르트 납작복숭아\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 2,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i6fexOUl6y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T11:04:28+00:00",
-      "title": "덴마크 드링킹 요구르트 납작복숭아",
-      "sale_price_krw": 3900
-    }
-  ],
-  "in_flight": {
-    "id": 97668,
-    "status": "CLAIMED",
-    "run_id": "46406042286",
-    "at": "2026-11-30T11:06:00.201805+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11771,6 +11756,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T10:59:35.903780+00:00",
       "run_id": "46404985898"
+    },
+    "97668": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B4%EB%A7%88%ED%81%AC-%EB%93%9C%EB%A7%81%ED%82%B9-%EC%9A%94%EA%B5%AC%EB%A5%B4%ED%8A%B8-%EB%82%A9%EC%9E%91%EB%B3%B5%EC%88%AD%EC%95%84-275ml-1%EA%B0%9C%EC%9E%85-4%EA%B0%9C-40%ED%95%A0%EC%9D%B8-dzrLMDkd?from=write",
+      "posted_at_utc": "2026-11-30T11:04:28+00:00",
+      "product_id": "6820726903",
+      "item_id": "23820426732",
+      "vendor_item_id": null,
+      "at": "2026-11-30T11:06:20.103486+00:00",
+      "run_id": "46406042286"
     }
   },
   "skipped_non_coupang": 1365,
