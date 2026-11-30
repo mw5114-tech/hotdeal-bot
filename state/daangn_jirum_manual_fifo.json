@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97660,
-  "pending": [
-    {
-      "id": 97660,
-      "source_post_url": "https://t.me/jirum/97660",
-      "original_purchase_url": "https://link.coupang.com/a/i58G1rUBJA",
-      "source_text": "☆특가 8,300원\n자연그램 칼슘파우더 과일채소 세척제 150g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i58G1rUBJA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T09:32:57+00:00",
-      "title": "☆특가 8,300원",
-      "sale_price_krw": 8300
-    }
-  ],
-  "in_flight": {
-    "id": 97660,
-    "status": "CLAIMED",
-    "run_id": "46391683042",
-    "at": "2026-11-30T09:34:13.485101+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -11701,6 +11686,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T09:31:40.871036+00:00",
       "run_id": "46391159664"
+    },
+    "97660": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9E%90%EC%97%B0%EA%B7%B8%EB%9E%A8-%EC%B9%BC%EC%8A%98%ED%8C%8C%EC%9A%B0%EB%8D%94-%EA%B3%BC%EC%9D%BC%EC%B1%84%EC%86%8C-%EC%84%B8%EC%B2%99%EC%A0%9C-150g-1%EA%B0%9C-AO34xEkA?from=write",
+      "posted_at_utc": "2026-11-30T09:32:57+00:00",
+      "product_id": "4386970802",
+      "item_id": "18208180774",
+      "vendor_item_id": null,
+      "at": "2026-11-30T09:34:33.420039+00:00",
+      "run_id": "46391683042"
     }
   },
   "skipped_non_coupang": 1364,
