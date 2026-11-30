@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97609,
-  "pending": [
-    {
-      "id": 97609,
-      "source_post_url": "https://t.me/jirum/97609",
-      "original_purchase_url": "https://link.coupang.com/a/i5x3EGqBNI",
-      "source_text": "☆특가 18,250원 (23.5% 할인)\n피지오겔 콜라겐 에센스 수딩 마스크 팩, 10개입, 2개\n📌 가격 현황\n- 정상가: 23,860원\n- 할인: 5,610원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i5x3EGqBNI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T01:00:17+00:00",
-      "title": "피지오겔 콜라겐 에센스 수딩 마스크 팩, 10개입, 2개",
-      "sale_price_krw": 18250
-    }
-  ],
-  "in_flight": {
-    "id": 97609,
-    "status": "CLAIMED",
-    "run_id": "46332301649",
-    "at": "2026-11-30T01:02:47.176847+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -737,6 +722,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T00:02:24.147365+00:00",
       "run_id": "46326445157"
+    },
+    "97609": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94-%EC%BD%9C%EB%9D%BC%EA%B2%90-%EC%97%90%EC%84%BC%EC%8A%A4-%EC%88%98%EB%94%A9-%EB%A7%88%EC%8A%A4%ED%81%AC-%ED%8C%A9-10%EA%B0%9C%EC%9E%85-3%EA%B0%9C-65%ED%95%A0%EC%9D%B8-dgxannpj?from=write",
+      "posted_at_utc": "2026-11-30T01:00:17+00:00",
+      "product_id": "8844778961",
+      "item_id": "25791127195",
+      "vendor_item_id": "92778871442",
+      "at": "2026-11-30T01:03:06.657543+00:00",
+      "run_id": "46332301649"
     }
   },
   "skipped_non_coupang": 272,
