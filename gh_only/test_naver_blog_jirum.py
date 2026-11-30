@@ -95,26 +95,27 @@ class NaverQueueTests(unittest.TestCase):
 
     def test_editor_navigation_only_retries_transient_http(self):
         from unittest.mock import Mock
-        from playwright.sync_api import TimeoutError as PlaywrightTimeout
+        # Offline test runners intentionally do not install Playwright.
+        # Inject the timeout type while production uses Playwright's type.
         for status in (401, 403, 429, 404):
             with self.subTest(status=status):
                 page = Mock()
                 page.goto.return_value.status = status
                 with self.assertRaises(NaverPreSubmitEditorAccessError) as cm:
-                    open_editor_before_submit(page)
+                    open_editor_before_submit(page, timeout_error=TimeoutError)
                 self.assertEqual(cm.exception.status, status)
                 page.goto.assert_called_once()
                 page.wait_for_timeout.assert_not_called()
-        for first in (Mock(status=503), None, PlaywrightTimeout("navigation")):
+        for first in (Mock(status=503), None, TimeoutError("navigation")):
             page = Mock()
             page.goto.side_effect = [first, Mock(status=200)]
-            open_editor_before_submit(page)
+            open_editor_before_submit(page, timeout_error=TimeoutError)
             self.assertEqual(page.goto.call_count, 2)
             self.assertEqual([c.args[0] for c in page.wait_for_timeout.call_args_list], [7000, 3300])
         page = Mock()
         page.goto.return_value.status = 503
         with self.assertRaises(NaverPreSubmitEditorAccessError):
-            open_editor_before_submit(page)
+            open_editor_before_submit(page, timeout_error=TimeoutError)
         self.assertEqual(page.goto.call_count, 2)
 
     def test_editor_access_release_rejects_foreign_claim(self):

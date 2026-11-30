@@ -26,14 +26,15 @@ class NaverPreSubmitEditorAccessError(RuntimeError):
         super().__init__("NAVER_EDITOR_HTTP_DENIED")
 
 
-def open_editor_before_submit(page):
+def open_editor_before_submit(page, *, timeout_error=None):
     """Retry one transient navigation failure; never retry access denials."""
-    from playwright.sync_api import TimeoutError as PlaywrightTimeout
+    if timeout_error is None:
+        from playwright.sync_api import TimeoutError as timeout_error
     for attempt in range(2):
         try:
             response = page.goto(BLOG_EDITOR, wait_until="domcontentloaded", timeout=35000)
             status = response.status if response is not None else None
-        except PlaywrightTimeout:
+        except timeout_error:
             status = None
         print("NAVER_EDITOR_HTTP_STATUS=" + str(status) + " attempt=" + str(attempt + 1))
         if status is not None and 200 <= status < 400:
