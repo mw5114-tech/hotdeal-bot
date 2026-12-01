@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97786,
-  "pending": [
-    {
-      "id": 97786,
-      "source_post_url": "https://t.me/jirum/97786",
-      "original_purchase_url": "https://link.coupang.com/a/i7TGdny6dU",
-      "source_text": "☆특가 1,275,010원 (13.6% 할인)\n삼성전자 56.9㎡(17.2평) + 18.7㎡(5.7평) AI Q9000 홈멀티형 에어컨 AF60F17D11GRT + 리모컨 세트 방문설치, 일반배관형\n📌 가격 현황\n- 정상가: 1,475,000원\n- 할인: 199,990원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7TGdny6dU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T10:58:04+00:00",
-      "title": "삼성전자 56.9㎡(17.2평) + 18.7㎡(5.7평) AI Q9000 홈멀티형 에어컨 AF60F17D11GRT + 리모컨 세트 방문설치, 일반배관형",
-      "sale_price_krw": 1275010
-    }
-  ],
-  "in_flight": {
-    "id": 97786,
-    "status": "CLAIMED",
-    "run_id": "46631947450",
-    "at": "2026-12-01T10:59:30.729347+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12291,6 +12276,16 @@
       "vendor_item_id": "93159859784",
       "at": "2026-12-01T10:41:59.951515+00:00",
       "run_id": "46629033682"
+    },
+    "97786": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-569172%ED%8F%89-18757%ED%8F%89-AI-15%ED%95%A0%EC%9D%B8-P1XO7mKA?from=write",
+      "posted_at_utc": "2026-12-01T10:58:04+00:00",
+      "product_id": "8678176769",
+      "item_id": "25191726595",
+      "vendor_item_id": "92188460512",
+      "at": "2026-12-01T10:59:49.723039+00:00",
+      "run_id": "46631947450"
     }
   },
   "skipped_non_coupang": 1410,
