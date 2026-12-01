@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97775,
-  "pending": [
-    {
-      "id": 97775,
-      "source_post_url": "https://t.me/jirum/97775",
-      "original_purchase_url": "https://link.coupang.com/a/i7JQ0Lyo8W",
-      "source_text": "☆특가 5,860원\n도드람한돈 1등급 등심 카레용 (냉장) 300g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7JQ0Lyo8W\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T08:40:34+00:00",
-      "title": "☆특가 5,860원",
-      "sale_price_krw": 5860
-    }
-  ],
-  "in_flight": {
-    "id": 97775,
-    "status": "CLAIMED",
-    "run_id": "46609214713",
-    "at": "2026-12-01T08:41:41.256234+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12231,6 +12216,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T08:28:55.265386+00:00",
       "run_id": "46607210294"
+    },
+    "97775": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%84%EB%93%9C%EB%9E%8C%ED%95%9C%EB%8F%88-1%EB%93%B1%EA%B8%89-%EB%93%B1%EC%8B%AC-%EC%B9%B4%EB%A0%88%EC%9A%A9-%EB%83%89%EC%9E%A5-300g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-P1XOlVWA?from=write",
+      "posted_at_utc": "2026-12-01T08:40:34+00:00",
+      "product_id": "162409973",
+      "item_id": "18240908641",
+      "vendor_item_id": null,
+      "at": "2026-12-01T08:42:00.891949+00:00",
+      "run_id": "46609214713"
     }
   },
   "skipped_non_coupang": 1405,
