@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97831,
-  "pending": [
-    {
-      "id": 97831,
-      "source_post_url": "https://t.me/jirum/97831",
-      "original_purchase_url": "https://link.coupang.com/a/i8JmXAoAmG",
-      "source_text": "🔥🔥🔥무지성 5,280원 (47.2% 할인)🔥🔥🔥\n피지오겔 데일리 모이스처 테라피 마일드 립밥, 혼합색상, 4.2g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 4,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8JmXAoAmG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T23:01:23+00:00",
-      "title": "피지오겔 데일리 모이스처 테라피 마일드 립밥, 혼합색상, 4.2g, 1개",
-      "sale_price_krw": 5280
-    }
-  ],
-  "in_flight": {
-    "id": 97831,
-    "status": "CLAIMED",
-    "run_id": "46765854856",
-    "at": "2026-12-01T23:04:59.109909+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -917,6 +902,16 @@
       "vendor_item_id": "91780370481",
       "at": "2026-12-01T22:55:21.327406+00:00",
       "run_id": "46764522040"
+    },
+    "97831": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98-%ED%85%8C%EB%9D%BC%ED%94%BC-%EB%A7%88%EC%9D%BC%EB%93%9C-%EB%A6%BD%EB%B0%A5-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-4-45%ED%95%A0%EC%9D%B8-Pk9Vkp6j?from=write",
+      "posted_at_utc": "2026-12-01T23:01:23+00:00",
+      "product_id": "6784667843",
+      "item_id": "21193402370",
+      "vendor_item_id": null,
+      "at": "2026-12-01T23:05:19.263053+00:00",
+      "run_id": "46765854856"
     }
   },
   "skipped_non_coupang": 346,
