@@ -3,15 +3,6 @@
   "last_scanned_id": 97818,
   "pending": [
     {
-      "id": 97817,
-      "source_post_url": "https://t.me/jirum/97817",
-      "original_purchase_url": "https://link.coupang.com/a/i8ebeR3eYC",
-      "source_text": "☆특가 1,280원\n동원 JUST 노슈가 스위트콘 340g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8ebeR3eYC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T15:44:57+00:00",
-      "title": "☆특가 1,280원",
-      "sale_price_krw": 1280
-    },
-    {
       "id": 97818,
       "source_post_url": "https://t.me/jirum/97818",
       "original_purchase_url": "https://link.coupang.com/a/i8ehzicX2y",
@@ -21,12 +12,7 @@
       "sale_price_krw": 12660
     }
   ],
-  "in_flight": {
-    "id": 97817,
-    "status": "CLAIMED",
-    "run_id": "46683073990",
-    "at": "2026-12-01T15:46:42.665226+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12440,6 +12426,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T15:45:56.130142+00:00",
       "run_id": "46682799394"
+    },
+    "97817": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%99%EC%9B%90-JUST-%EB%85%B8%EC%8A%88%EA%B0%80-%EC%8A%A4%EC%9C%84%ED%8A%B8%EC%BD%98-340g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-daD1bEWP?from=write",
+      "posted_at_utc": "2026-12-01T15:44:57+00:00",
+      "product_id": "8421636941",
+      "item_id": "28297851460",
+      "vendor_item_id": null,
+      "at": "2026-12-01T15:47:02.545518+00:00",
+      "run_id": "46683073990"
     }
   },
   "skipped_non_coupang": 1425,
