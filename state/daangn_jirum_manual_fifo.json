@@ -3,15 +3,6 @@
   "last_scanned_id": 97760,
   "pending": [
     {
-      "id": 97759,
-      "source_post_url": "https://t.me/jirum/97759",
-      "original_purchase_url": "https://link.coupang.com/a/i7wJkYRH6O",
-      "source_text": "☆특가 3,780원\n롯데웰푸드 쌀로별 고소한맛 78g 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7wJkYRH6O\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T05:36:55+00:00",
-      "title": "☆특가 3,780원",
-      "sale_price_krw": 3780
-    },
-    {
       "id": 97760,
       "source_post_url": "https://t.me/jirum/97760",
       "original_purchase_url": "https://link.coupang.com/a/i7wMSq4Dfw",
@@ -21,12 +12,7 @@
       "sale_price_krw": 8850
     }
   ],
-  "in_flight": {
-    "id": 97759,
-    "status": "CLAIMED",
-    "run_id": "46584309994",
-    "at": "2026-12-01T05:38:20.057130+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12120,6 +12106,16 @@
       "vendor_item_id": "90214877023",
       "at": "2026-12-01T04:43:32.023877+00:00",
       "run_id": "46577706046"
+    },
+    "97759": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%8C%80%EB%A1%9C%EB%B3%84-%EA%B3%A0%EC%86%8C%ED%95%9C%EB%A7%9B-78g-4%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PN2rDVJP?from=write",
+      "posted_at_utc": "2026-12-01T05:36:55+00:00",
+      "product_id": "7836611933",
+      "item_id": "28750065964",
+      "vendor_item_id": null,
+      "at": "2026-12-01T05:38:38.996026+00:00",
+      "run_id": "46584309994"
     }
   },
   "skipped_non_coupang": 1404,
