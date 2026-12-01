@@ -3,16 +3,6 @@
   "last_scanned_id": 97752,
   "pending": [
     {
-      "id": 97750,
-      "source_post_url": "https://t.me/jirum/97750",
-      "original_purchase_url": "https://link.coupang.com/a/i7mOSKQ34K",
-      "source_text": "☆특가 14,900원\n광천김 프리미엄 곱창 도시락김 7g 30봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7mOSKQ34K\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T03:18:14+00:00",
-      "title": "☆특가 14,900원",
-      "sale_price_krw": 14900,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97751,
       "source_post_url": "https://t.me/jirum/97751",
       "original_purchase_url": "https://link.coupang.com/a/i7mXvygv80",
@@ -31,12 +21,7 @@
       "sale_price_krw": 13800
     }
   ],
-  "in_flight": {
-    "id": 97750,
-    "status": "CLAIMED",
-    "run_id": "46567838816",
-    "at": "2026-12-01T03:22:25.087996+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12050,6 +12035,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T03:12:28.333907+00:00",
       "run_id": "46566671938"
+    },
+    "97750": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B4%91%EC%B2%9C%EA%B9%80-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EA%B3%B1%EC%B0%BD-%EB%8F%84%EC%8B%9C%EB%9D%BD%EA%B9%80-30%EB%B4%89-210g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-d9ab6DYd?from=write",
+      "posted_at_utc": "2026-12-01T03:18:14+00:00",
+      "product_id": "8403617393",
+      "item_id": "24293002111",
+      "vendor_item_id": null,
+      "at": "2026-12-01T03:22:45.493377+00:00",
+      "run_id": "46567838816"
     }
   },
   "skipped_non_coupang": 1403,
