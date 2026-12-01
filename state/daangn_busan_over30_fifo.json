@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97734,
-  "pending": [
-    {
-      "id": 97734,
-      "source_post_url": "https://t.me/jirum/97734",
-      "original_purchase_url": "https://link.coupang.com/a/i7e5WLFozI",
-      "source_text": "☆특가 26,910원\n아토앤오투 시그니처 주방세제 무향 리필, 480g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7e5WLFozI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T01:30:08+00:00",
-      "title": "☆특가 26,910원",
-      "sale_price_krw": 26910
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2830,6 +2820,12 @@
       "display_pct": 35,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-01T00:47:39.380276+00:00"
+    },
+    "97734": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-01T01:32:24.358284+00:00"
     }
   }
 }
