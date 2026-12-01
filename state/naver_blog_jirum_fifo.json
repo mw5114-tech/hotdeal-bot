@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97760,
-  "pending": [
-    {
-      "id": 97760,
-      "source_message_id": 97760,
-      "source_post_url": "https://t.me/jirum/97760",
-      "original_purchase_url": "https://link.coupang.com/a/i7wMSq4Dfw",
-      "title": "☆특가 8,850원",
-      "source_text": "☆특가 8,850원\n풀무원 자연건면 고추기름 로스팅 짜장면 102.5g 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7wMSq4Dfw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8850,
-      "posted_at_utc": "2026-12-01T05:37:43+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3587,6 +3576,10 @@
     "97759": {
       "url": "https://blog.naver.com/mw5114/224499743640",
       "at": "2026-12-01T05:38:56.084133+00:00"
+    },
+    "97760": {
+      "url": "https://blog.naver.com/mw5114/224499745153",
+      "at": "2026-12-01T05:39:55.698685+00:00"
     }
   },
   "skipped": {
@@ -4312,12 +4305,7 @@
       "at": "2026-12-01T03:22:13.371696+00:00"
     }
   },
-  "in_flight": {
-    "id": 97760,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46584309994",
-    "at": "2026-12-01T05:39:11.359987+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
