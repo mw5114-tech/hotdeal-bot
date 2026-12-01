@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97762,
-  "pending": [
-    {
-      "id": 97762,
-      "source_post_url": "https://t.me/jirum/97762",
-      "original_purchase_url": "https://link.coupang.com/a/i7xivEM5kG",
-      "source_text": "☆특가 9,900원\n오랄비 고탄력 초미세모 그린티 칫솔 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7xivEM5kG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T05:44:51+00:00",
-      "title": "☆특가 9,900원",
-      "sale_price_krw": 9900
-    }
-  ],
-  "in_flight": {
-    "id": 97762,
-    "status": "CLAIMED",
-    "run_id": "46585293184",
-    "at": "2026-12-01T05:46:07.762177+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12141,6 +12126,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T05:42:31.671479+00:00",
       "run_id": "46584797909"
+    },
+    "97762": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9E%84%EB%B9%84-%EA%B3%A0%ED%83%84%EB%A0%A5-%EC%B4%88%EB%AF%B8%EC%84%B8%EB%AA%A8-%EA%B7%B8%EB%A6%B0%ED%8B%B0-%EB%9E%9C%EB%8D%A4%EC%83%89%EC%83%81-6%EA%B0%9C%EC%9E%85-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P5aEn2yP?from=write",
+      "posted_at_utc": "2026-12-01T05:44:51+00:00",
+      "product_id": "9242914",
+      "item_id": "28289169446",
+      "vendor_item_id": null,
+      "at": "2026-12-01T05:46:25.375066+00:00",
+      "run_id": "46585293184"
     }
   },
   "skipped_non_coupang": 1404,
