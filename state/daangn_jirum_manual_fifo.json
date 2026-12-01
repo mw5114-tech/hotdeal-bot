@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97785,
-  "pending": [
-    {
-      "id": 97785,
-      "source_post_url": "https://t.me/jirum/97785",
-      "original_purchase_url": "https://link.coupang.com/a/i7Sqbxudfo",
-      "source_text": "👍대박 20,950원 (39.0% 할인)\n[로켓프레시] 널담 고단백 저당 네모바게트 치즈올리브 (냉동)\n📌 가격 현황\n- 정상가: 34,344원\n- 할인: 13,394원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7Sqbxudfo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T10:40:27+00:00",
-      "title": "[로켓프레시] 널담 고단백 저당 네모바게트 치즈올리브 (냉동)",
-      "sale_price_krw": 20950
-    }
-  ],
-  "in_flight": {
-    "id": 97785,
-    "status": "CLAIMED",
-    "run_id": "46629033682",
-    "at": "2026-12-01T10:41:35.461452+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12281,6 +12266,16 @@
       "vendor_item_id": "95640469640",
       "at": "2026-12-01T10:40:55.424510+00:00",
       "run_id": "46628815344"
+    },
+    "97785": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%90%EB%8B%B4-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EC%A0%80%EB%8B%B9-%EB%84%A4%EB%AA%A8%EB%B0%94%EA%B2%8C%ED%8A%B8-%EC%B9%98%EC%A6%88%EC%98%AC%EB%A6%AC%EB%B8%8C-%EB%83%89%EB%8F%99-90g-2-35%ED%95%A0%EC%9D%B8-P2np71ZP?from=write",
+      "posted_at_utc": "2026-12-01T10:40:27+00:00",
+      "product_id": "8933708356",
+      "item_id": "26180289111",
+      "vendor_item_id": "93159859784",
+      "at": "2026-12-01T10:41:59.951515+00:00",
+      "run_id": "46629033682"
     }
   },
   "skipped_non_coupang": 1410,
