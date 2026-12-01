@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97754,
-  "pending": [
-    {
-      "id": 97754,
-      "source_post_url": "https://t.me/jirum/97754",
-      "original_purchase_url": "https://link.coupang.com/a/i7nnAdjvvU",
-      "source_text": "☆특가 10,840원\n곰곰 매일매일 담백한 베이컨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7nnAdjvvU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T03:26:04+00:00",
-      "title": "☆특가 10,840원",
-      "sale_price_krw": 10840
-    }
-  ],
-  "in_flight": {
-    "id": 97754,
-    "status": "CLAIMED",
-    "run_id": "46568558199",
-    "at": "2026-12-01T03:27:16.718978+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12071,6 +12056,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T03:25:43.892080+00:00",
       "run_id": "46567996250"
+    },
+    "97754": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EB%A7%A4%EC%9D%BC%EB%A7%A4%EC%9D%BC-%EB%8B%B4%EB%B0%B1%ED%95%9C-%EB%B2%A0%EC%9D%B4%EC%BB%A8-1kg-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dGBNE4QP?from=write",
+      "posted_at_utc": "2026-12-01T03:26:04+00:00",
+      "product_id": "7151749944",
+      "item_id": "17981414028",
+      "vendor_item_id": null,
+      "at": "2026-12-01T03:27:34.622747+00:00",
+      "run_id": "46568558199"
     }
   },
   "skipped_non_coupang": 1403,
