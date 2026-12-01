@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97791,
-  "pending": [
-    {
-      "id": 97791,
-      "source_message_id": 97791,
-      "source_post_url": "https://t.me/jirum/97791",
-      "original_purchase_url": "https://link.coupang.com/a/i7V6cUqgOy",
-      "title": "☆특가 7,910원",
-      "source_text": "☆특가 7,910원\n목우촌 두번 튀겨 더욱 바삭한 한입돈까스 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7V6cUqgOy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7910,
-      "posted_at_utc": "2026-12-01T11:31:55+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3675,6 +3664,10 @@
     "97790": {
       "url": "https://blog.naver.com/mw5114/224500221552",
       "at": "2026-12-01T11:41:17.009182+00:00"
+    },
+    "97791": {
+      "url": "https://blog.naver.com/mw5114/224500222663",
+      "at": "2026-12-01T11:42:13.784492+00:00"
     }
   },
   "skipped": {
@@ -4415,12 +4408,7 @@
       "at": "2026-12-01T11:39:33.599014+00:00"
     }
   },
-  "in_flight": {
-    "id": 97791,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46637531792",
-    "at": "2026-12-01T11:41:30.367752+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
