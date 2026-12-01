@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97755,
-  "pending": [
-    {
-      "id": 97755,
-      "source_message_id": 97755,
-      "source_post_url": "https://t.me/jirum/97755",
-      "original_purchase_url": "https://link.coupang.com/a/i7nrPBVORE",
-      "title": "☆특가 26,830원",
-      "source_text": "☆특가 26,830원\n팩당 3천원대🔥 부추나 숙주만 곁들여 구워도 근사한 한 끼 완성\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7nrPBVORE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26830,
-      "posted_at_utc": "2026-12-01T03:27:02+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3571,6 +3560,10 @@
     "97754": {
       "url": "https://blog.naver.com/mw5114/224499563620",
       "at": "2026-12-01T03:27:35.221235+00:00"
+    },
+    "97755": {
+      "url": "https://blog.naver.com/mw5114/224499565079",
+      "at": "2026-12-01T03:28:40.532173+00:00"
     }
   },
   "skipped": {
@@ -4296,12 +4289,7 @@
       "at": "2026-12-01T03:22:13.371696+00:00"
     }
   },
-  "in_flight": {
-    "id": 97755,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46567996250",
-    "at": "2026-12-01T03:27:56.756412+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
