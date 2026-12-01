@@ -3,17 +3,6 @@
   "last_scanned_id": 97750,
   "pending": [
     {
-      "id": 97749,
-      "source_message_id": 97749,
-      "source_post_url": "https://t.me/jirum/97749",
-      "original_purchase_url": "https://link.coupang.com/a/i7mhVSk70S",
-      "title": "☆특가 57,560원",
-      "source_text": "☆특가 57,560원\n역대급 최저가🔥 클래식한 테일러드 카라에 멋스럽게 떨어지는 롱 실루엣\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7mhVSk70S\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 57560,
-      "posted_at_utc": "2026-12-01T03:10:48+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97750,
       "source_message_id": 97750,
       "source_post_url": "https://t.me/jirum/97750",
@@ -4280,6 +4269,11 @@
     "97744": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-01T02:46:05.146138+00:00"
+    },
+    "97749": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-01T03:22:13.371696+00:00"
     }
   },
   "in_flight": null,
