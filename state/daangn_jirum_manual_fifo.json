@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97770,
-  "pending": [
-    {
-      "id": 97770,
-      "source_post_url": "https://t.me/jirum/97770",
-      "original_purchase_url": "https://link.coupang.com/a/i7GiRGU81k",
-      "source_text": "☆특가 27,880원 (29.8% 할인)\n목우촌 주부 9단 살코기햄, 600g, 6개\n📌 가격 현황\n- 정상가: 39,720원\n- 할인: 11,840원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7GiRGU81k\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T07:50:53+00:00",
-      "title": "목우촌 주부 9단 살코기햄, 600g, 6개",
-      "sale_price_krw": 27880
-    }
-  ],
-  "in_flight": {
-    "id": 97770,
-    "status": "CLAIMED",
-    "run_id": "46601878875",
-    "at": "2026-12-01T07:52:19.872586+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12181,6 +12166,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T07:51:54.982220+00:00",
       "run_id": "46601582899"
+    },
+    "97770": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%A9%EC%9A%B0%EC%B4%8C-%EC%A3%BC%EB%B6%80-9%EB%8B%A8-%EC%82%B4%EC%BD%94%EA%B8%B0%ED%96%84-600g-6%EA%B0%9C-30%ED%95%A0%EC%9D%B8-ArnlG7RA?from=write",
+      "posted_at_utc": "2026-12-01T07:50:53+00:00",
+      "product_id": "6372663695",
+      "item_id": "19225492148",
+      "vendor_item_id": "86342138718",
+      "at": "2026-12-01T07:52:39.347078+00:00",
+      "run_id": "46601878875"
     }
   },
   "skipped_non_coupang": 1405,
