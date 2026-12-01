@@ -3,16 +3,6 @@
   "last_scanned_id": 97719,
   "pending": [
     {
-      "id": 97718,
-      "source_post_url": "https://t.me/jirum/97718",
-      "original_purchase_url": "https://link.coupang.com/a/i679vmGYr6",
-      "source_text": "👍대박 7,340원 (39.4% 할인)\n몰티져스 다크 버켓, 465g, 1개\n📌 가격 현황\n- 정상가: 12,110원\n- 할인: 4,770원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i679vmGYr6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-11-30T23:52:59+00:00",
-      "title": "몰티져스 다크 버켓, 465g, 1개",
-      "sale_price_krw": 7340,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97719,
       "source_post_url": "https://t.me/jirum/97719",
       "original_purchase_url": "https://link.coupang.com/a/i7bVJ0pjUq",
@@ -22,12 +12,7 @@
       "sale_price_krw": 6080
     }
   ],
-  "in_flight": {
-    "id": 97718,
-    "status": "CLAIMED",
-    "run_id": "46547918106",
-    "at": "2026-12-01T00:47:11.076381+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -817,6 +802,16 @@
       "vendor_item_id": null,
       "at": "2026-11-30T14:03:32.567119+00:00",
       "run_id": "46434639793"
+    },
+    "97718": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%B0%ED%8B%B0%EC%A0%B8%EC%8A%A4-%EB%8B%A4%ED%81%AC-%EB%B2%84%EC%BC%93-465g-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-AROQJWGP?from=write",
+      "posted_at_utc": "2026-11-30T23:52:59+00:00",
+      "product_id": "6080992569",
+      "item_id": "11272610434",
+      "vendor_item_id": "78549500429",
+      "at": "2026-12-01T00:47:30.474297+00:00",
+      "run_id": "46547918106"
     }
   },
   "skipped_non_coupang": 311,
