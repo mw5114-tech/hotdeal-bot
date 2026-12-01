@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97760,
-  "pending": [
-    {
-      "id": 97760,
-      "source_post_url": "https://t.me/jirum/97760",
-      "original_purchase_url": "https://link.coupang.com/a/i7wMSq4Dfw",
-      "source_text": "☆특가 8,850원\n풀무원 자연건면 고추기름 로스팅 짜장면 102.5g 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7wMSq4Dfw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T05:37:43+00:00",
-      "title": "☆특가 8,850원",
-      "sale_price_krw": 8850
-    }
-  ],
-  "in_flight": {
-    "id": 97760,
-    "status": "CLAIMED",
-    "run_id": "46584309994",
-    "at": "2026-12-01T05:38:50.036987+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12120,6 +12105,16 @@
       "item_id": "28750065964",
       "vendor_item_id": null,
       "at": "2026-12-01T05:38:38.996026+00:00",
+      "run_id": "46584309994"
+    },
+    "97760": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90%EC%9E%90%EC%97%B0%EA%B1%B4%EB%A9%B4-%EA%B3%A0%EC%B6%94%EA%B8%B0%EB%A6%84-%EB%A1%9C%EC%8A%A4%ED%8C%85-%EC%A7%9C%EC%9E%A5%EB%A9%B4-1025g-12%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dZ71nGaj?from=write",
+      "posted_at_utc": "2026-12-01T05:37:43+00:00",
+      "product_id": "8658921599",
+      "item_id": "21487267771",
+      "vendor_item_id": "88541347561",
+      "at": "2026-12-01T05:39:08.084831+00:00",
       "run_id": "46584309994"
     }
   },
