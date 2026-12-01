@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97769,
-  "pending": [
-    {
-      "id": 97769,
-      "source_post_url": "https://t.me/jirum/97769",
-      "original_purchase_url": "https://link.coupang.com/a/i7GadYKvam",
-      "source_text": "☆특가 13,800원\n파워에이드 퍼플스톰, 600ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7GadYKvam\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T07:48:56+00:00",
-      "title": "☆특가 13,800원",
-      "sale_price_krw": 13800
-    }
-  ],
-  "in_flight": {
-    "id": 97769,
-    "status": "CLAIMED",
-    "run_id": "46601582899",
-    "at": "2026-12-01T07:51:34.865756+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12171,6 +12156,16 @@
       "vendor_item_id": "90738631549",
       "at": "2026-12-01T06:34:32.652834+00:00",
       "run_id": "46591398642"
+    },
+    "97769": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%9B%8C%EC%97%90%EC%9D%B4%EB%93%9C-%ED%8D%BC%ED%94%8C%EC%8A%A4%ED%86%B0-600ml-20%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dpYMOykj?from=write",
+      "posted_at_utc": "2026-12-01T07:48:56+00:00",
+      "product_id": "8106313335",
+      "item_id": "19704418892",
+      "vendor_item_id": null,
+      "at": "2026-12-01T07:51:54.982220+00:00",
+      "run_id": "46601582899"
     }
   },
   "skipped_non_coupang": 1405,
