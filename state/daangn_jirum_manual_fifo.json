@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97795,
-  "pending": [
-    {
-      "id": 97795,
-      "source_post_url": "https://t.me/jirum/97795",
-      "original_purchase_url": "https://link.coupang.com/a/i70lMWmHlY",
-      "source_text": "☆특가 6,860원\n포카칩 오리온 황치즈, 60g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i70lMWmHlY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T12:31:25+00:00",
-      "title": "☆특가 6,860원",
-      "sale_price_krw": 6860
-    }
-  ],
-  "in_flight": {
-    "id": 97795,
-    "status": "CLAIMED",
-    "run_id": "46647049858",
-    "at": "2026-12-01T12:32:23.350252+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12371,6 +12356,16 @@
       "vendor_item_id": "3028775911",
       "at": "2026-12-01T12:26:25.367367+00:00",
       "run_id": "46645599210"
+    },
+    "97795": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%99%A9%EC%B9%98%EC%A6%88-60g-4%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dGBNqlQP?from=write",
+      "posted_at_utc": "2026-12-01T12:31:25+00:00",
+      "product_id": "9702148649",
+      "item_id": "29028525567",
+      "vendor_item_id": null,
+      "at": "2026-12-01T12:32:44.253489+00:00",
+      "run_id": "46647049858"
     }
   },
   "skipped_non_coupang": 1410,
