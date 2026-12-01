@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97754,
-  "pending": [
-    {
-      "id": 97754,
-      "source_message_id": 97754,
-      "source_post_url": "https://t.me/jirum/97754",
-      "original_purchase_url": "https://link.coupang.com/a/i7nnAdjvvU",
-      "title": "☆특가 10,840원",
-      "source_text": "☆특가 10,840원\n곰곰 매일매일 담백한 베이컨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7nnAdjvvU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10840,
-      "posted_at_utc": "2026-12-01T03:26:04+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3567,6 +3556,10 @@
     "97753": {
       "url": "https://blog.naver.com/mw5114/224499562008",
       "at": "2026-12-01T03:26:21.619784+00:00"
+    },
+    "97754": {
+      "url": "https://blog.naver.com/mw5114/224499563620",
+      "at": "2026-12-01T03:27:35.221235+00:00"
     }
   },
   "skipped": {
@@ -4292,12 +4285,7 @@
       "at": "2026-12-01T03:22:13.371696+00:00"
     }
   },
-  "in_flight": {
-    "id": 97754,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46567996250",
-    "at": "2026-12-01T03:26:51.225471+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
