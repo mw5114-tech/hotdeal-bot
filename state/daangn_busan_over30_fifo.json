@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97747,
-  "pending": [
-    {
-      "id": 97747,
-      "source_post_url": "https://t.me/jirum/97747",
-      "original_purchase_url": "https://link.coupang.com/a/i7l8GqhWLc",
-      "source_text": "☆특가 4,400원\n[광고] 🥣 켈로그 담백한 현미 푸레이크 550g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7l8GqhWLc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T03:08:43+00:00",
-      "title": "☆특가 4,400원",
-      "sale_price_krw": 4400
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2912,6 +2902,12 @@
       "display_pct": 45,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-01T03:10:22.695019+00:00"
+    },
+    "97747": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-01T03:11:27.149238+00:00"
     }
   }
 }
