@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97774,
-  "pending": [
-    {
-      "id": 97774,
-      "source_post_url": "https://t.me/jirum/97774",
-      "original_purchase_url": "https://link.coupang.com/a/i7IV6zwgsS",
-      "source_text": "☆특가 11,340원\n매일우유 무지방 0%, 200ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7IV6zwgsS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T08:27:43+00:00",
-      "title": "☆특가 11,340원",
-      "sale_price_krw": 11340
-    }
-  ],
-  "in_flight": {
-    "id": 97774,
-    "status": "CLAIMED",
-    "run_id": "46607210294",
-    "at": "2026-12-01T08:28:36.018849+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12221,6 +12206,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T08:24:33.240261+00:00",
       "run_id": "46606545541"
+    },
+    "97774": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%A4%EC%9D%BC%EC%9A%B0%EC%9C%A0-%EB%AC%B4%EC%A7%80%EB%B0%A9-0-200ml-24%EA%B0%9C-35%ED%95%A0%EC%9D%B8-P5aEzkVP?from=write",
+      "posted_at_utc": "2026-12-01T08:27:43+00:00",
+      "product_id": "33414098",
+      "item_id": "856444230",
+      "vendor_item_id": null,
+      "at": "2026-12-01T08:28:55.265386+00:00",
+      "run_id": "46607210294"
     }
   },
   "skipped_non_coupang": 1405,
