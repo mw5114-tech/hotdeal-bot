@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97772,
-  "pending": [
-    {
-      "id": 97772,
-      "source_post_url": "https://t.me/jirum/97772",
-      "original_purchase_url": "https://link.coupang.com/a/i7HD2RLbwG",
-      "source_text": "🔥🔥🔥무지성 1,980원 (48.0% 할인)🔥🔥🔥\n[로켓프레시] 풀무원 한끼 계란 연두부\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 3,808원\n- 할인: 1,828원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7HD2RLbwG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T08:09:39+00:00",
-      "title": "[로켓프레시] 풀무원 한끼 계란 연두부",
-      "sale_price_krw": 1980
-    }
-  ],
-  "in_flight": {
-    "id": 97772,
-    "status": "CLAIMED",
-    "run_id": "46604488522",
-    "at": "2026-12-01T08:10:57.678490+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12201,6 +12186,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T08:08:35.148550+00:00",
       "run_id": "46604147770"
+    },
+    "97772": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%ED%95%9C%EB%81%BC-%EA%B3%84%EB%9E%80-%EC%97%B0%EB%91%90%EB%B6%80-118g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dYLaVJrP?from=write",
+      "posted_at_utc": "2026-12-01T08:09:39+00:00",
+      "product_id": "7471186459",
+      "item_id": "19495332944",
+      "vendor_item_id": "86604915295",
+      "at": "2026-12-01T08:11:17.630139+00:00",
+      "run_id": "46604488522"
     }
   },
   "skipped_non_coupang": 1405,
