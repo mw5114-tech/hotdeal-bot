@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97819,
-  "pending": [
-    {
-      "id": 97819,
-      "source_message_id": 97819,
-      "source_post_url": "https://t.me/jirum/97819",
-      "original_purchase_url": "https://link.coupang.com/a/i8yy7ZfYZ2",
-      "title": "☆특가 9,270원",
-      "source_text": "☆특가 9,270원\n포스트 그래놀라 저당 렌틸오트 220g x 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8yy7ZfYZ2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9270,
-      "posted_at_utc": "2026-12-01T20:30:12+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3723,6 +3712,10 @@
     "97818": {
       "url": "https://blog.naver.com/mw5114/224500505330",
       "at": "2026-12-01T15:48:44.462683+00:00"
+    },
+    "97819": {
+      "url": "https://blog.naver.com/mw5114/224500643415",
+      "at": "2026-12-01T20:32:09.407484+00:00"
     }
   },
   "skipped": {
@@ -4467,12 +4460,7 @@
       "at": "2026-12-01T13:56:50.978156+00:00"
     }
   },
-  "in_flight": {
-    "id": 97819,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46738565515",
-    "at": "2026-12-01T20:31:25.823672+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
