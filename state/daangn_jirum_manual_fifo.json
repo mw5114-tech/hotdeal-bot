@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97819,
-  "pending": [
-    {
-      "id": 97819,
-      "source_post_url": "https://t.me/jirum/97819",
-      "original_purchase_url": "https://link.coupang.com/a/i8yy7ZfYZ2",
-      "source_text": "☆특가 9,270원\n포스트 그래놀라 저당 렌틸오트 220g x 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8yy7ZfYZ2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T20:30:12+00:00",
-      "title": "☆특가 9,270원",
-      "sale_price_krw": 9270
-    }
-  ],
-  "in_flight": {
-    "id": 97819,
-    "status": "CLAIMED",
-    "run_id": "46738565515",
-    "at": "2026-12-01T20:31:30.205044+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12451,6 +12436,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T15:47:27.359602+00:00",
       "run_id": "46683073990"
+    },
+    "97819": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EA%B7%B8%EB%9E%98%EB%86%80%EB%9D%BC-%EC%A0%80%EB%8B%B9-%EB%A0%8C%ED%8B%B8%EC%98%A4%ED%8A%B8-4%EA%B0%9C-220g-35%ED%95%A0%EC%9D%B8-dyJqOG7j?from=write",
+      "posted_at_utc": "2026-12-01T20:30:12+00:00",
+      "product_id": "9496801070",
+      "item_id": "28281798137",
+      "vendor_item_id": null,
+      "at": "2026-12-01T20:31:52.376974+00:00",
+      "run_id": "46738565515"
     }
   },
   "skipped_non_coupang": 1425,
