@@ -3,15 +3,6 @@
   "last_scanned_id": 97747,
   "pending": [
     {
-      "id": 97745,
-      "source_post_url": "https://t.me/jirum/97745",
-      "original_purchase_url": "https://link.coupang.com/a/i7j5DVcL7I",
-      "source_text": "☆특가 6,650원\n하루온 포그미 붙이는핫팩, 50개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7j5DVcL7I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T02:40:02+00:00",
-      "title": "☆특가 6,650원",
-      "sale_price_krw": 6650
-    },
-    {
       "id": 97746,
       "source_post_url": "https://t.me/jirum/97746",
       "original_purchase_url": "https://link.coupang.com/a/i7l41HMiYe",
@@ -30,12 +21,7 @@
       "sale_price_krw": 4400
     }
   ],
-  "in_flight": {
-    "id": 97745,
-    "status": "CLAIMED",
-    "run_id": "46566348011",
-    "at": "2026-12-01T03:09:26.268038+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12009,6 +11995,16 @@
       "vendor_item_id": null,
       "at": "2026-12-01T01:23:05.914002+00:00",
       "run_id": "46552733610"
+    },
+    "97745": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A3%A8%EC%98%A8-%ED%8F%AC%EA%B7%B8%EB%AF%B8-%EB%B6%99%EC%9D%B4%EB%8A%94%ED%95%AB%ED%8C%A9-50%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PMlbKD9A?from=write",
+      "posted_at_utc": "2026-12-01T02:40:02+00:00",
+      "product_id": "9754897026",
+      "item_id": "29207738851",
+      "vendor_item_id": null,
+      "at": "2026-12-01T03:09:43.946865+00:00",
+      "run_id": "46566348011"
     }
   },
   "skipped_non_coupang": 1403,
@@ -14537,11 +14533,5 @@
       "at": "2026-11-04T02:28:56.000860+00:00",
       "replay_reason": "user_requested_sequential_posting_2026-11-04"
     }
-  },
-  "editor_access_block": {
-    "reason": "DAANGN_EDITOR_REDIRECTED_TO_CAFE",
-    "source_id": 97734,
-    "detected_at": "2026-12-01T01:42:02.407637+00:00",
-    "http_status": 200
   }
 }
