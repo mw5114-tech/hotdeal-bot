@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97820,
-  "pending": [
-    {
-      "id": 97820,
-      "source_message_id": 97820,
-      "source_post_url": "https://t.me/jirum/97820",
-      "original_purchase_url": "https://link.coupang.com/a/i8y1kXUWFE",
-      "title": "☆특가 12,320원",
-      "source_text": "☆특가 12,320원\n암바사 by 환타 345ml x 24캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8y1kXUWFE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12320,
-      "posted_at_utc": "2026-12-01T20:36:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3727,6 +3716,10 @@
     "97819": {
       "url": "https://blog.naver.com/mw5114/224500643415",
       "at": "2026-12-01T20:32:09.407484+00:00"
+    },
+    "97820": {
+      "url": "https://blog.naver.com/mw5114/224500646375",
+      "at": "2026-12-01T20:38:47.790695+00:00"
     }
   },
   "skipped": {
@@ -4471,12 +4464,7 @@
       "at": "2026-12-01T13:56:50.978156+00:00"
     }
   },
-  "in_flight": {
-    "id": 97820,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46739800321",
-    "at": "2026-12-01T20:38:03.700253+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
