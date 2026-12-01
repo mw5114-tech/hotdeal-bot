@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97784,
-  "pending": [
-    {
-      "id": 97784,
-      "source_post_url": "https://t.me/jirum/97784",
-      "original_purchase_url": "https://link.coupang.com/a/i7SlyYyHfM",
-      "source_text": "👍대박 799,000원 (33.0% 할인)\nECOVACS 디봇 X11 프로 옴니 직배수 전용 로봇청소기 방문설치\n📌 가격 현황\n- 정상가: 1,192,537원\n- 할인: 393,537원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7SlyYyHfM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T10:39:25+00:00",
-      "title": "ECOVACS 디봇 X11 프로 옴니 직배수 전용 로봇청소기 방문설치",
-      "sale_price_krw": 799000
-    }
-  ],
-  "in_flight": {
-    "id": 97784,
-    "status": "CLAIMED",
-    "run_id": "46628815344",
-    "at": "2026-12-01T10:40:34.612557+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12271,6 +12256,16 @@
       "vendor_item_id": "86342277368",
       "at": "2026-12-01T10:10:47.298681+00:00",
       "run_id": "46623763997"
+    },
+    "97784": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-ECOVACS-%EB%94%94%EB%B4%87-X11-%ED%94%84%EB%A1%9C-%EC%98%B4%EB%8B%88-%EC%A7%81%EB%B0%B0%EC%88%98-%EC%A0%84%EC%9A%A9-%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0-30%ED%95%A0%EC%9D%B8-AeexlgZA?from=write",
+      "posted_at_utc": "2026-12-01T10:39:25+00:00",
+      "product_id": "9612518118",
+      "item_id": "28699396755",
+      "vendor_item_id": "95640469640",
+      "at": "2026-12-01T10:40:55.424510+00:00",
+      "run_id": "46628815344"
     }
   },
   "skipped_non_coupang": 1410,
