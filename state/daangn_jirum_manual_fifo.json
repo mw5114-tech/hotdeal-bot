@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97794,
-  "pending": [
-    {
-      "id": 97794,
-      "source_post_url": "https://t.me/jirum/97794",
-      "original_purchase_url": "https://link.coupang.com/a/i7ZPwh3eDY",
-      "source_text": "☆특가 2,800원\n오뚜기 1/2 하프 케찹 280g x 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7ZPwh3eDY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T12:24:08+00:00",
-      "title": "☆특가 2,800원",
-      "sale_price_krw": 2800
-    }
-  ],
-  "in_flight": {
-    "id": 97794,
-    "status": "CLAIMED",
-    "run_id": "46645599210",
-    "at": "2026-12-01T12:26:05.977364+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12360,6 +12345,16 @@
       "item_id": "18935626471",
       "vendor_item_id": null,
       "at": "2026-12-01T12:26:01.676332+00:00",
+      "run_id": "46645599210"
+    },
+    "97794": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-12-%ED%95%98%ED%94%84-%EC%BC%80%EC%B1%82-280g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PovNywkA?from=write",
+      "posted_at_utc": "2026-12-01T12:24:08+00:00",
+      "product_id": "6820457877",
+      "item_id": "28906821717",
+      "vendor_item_id": "3028775911",
+      "at": "2026-12-01T12:26:25.367367+00:00",
       "run_id": "46645599210"
     }
   },
