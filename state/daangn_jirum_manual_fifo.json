@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97747,
-  "pending": [
-    {
-      "id": 97747,
-      "source_post_url": "https://t.me/jirum/97747",
-      "original_purchase_url": "https://link.coupang.com/a/i7l8GqhWLc",
-      "source_text": "☆특가 4,400원\n[광고] 🥣 켈로그 담백한 현미 푸레이크 550g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i7l8GqhWLc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T03:08:43+00:00",
-      "title": "☆특가 4,400원",
-      "sale_price_krw": 4400
-    }
-  ],
-  "in_flight": {
-    "id": 97747,
-    "status": "CLAIMED",
-    "run_id": "46566348011",
-    "at": "2026-12-01T03:11:23.256989+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12010,6 +11995,16 @@
       "item_id": "26416449101",
       "vendor_item_id": null,
       "at": "2026-12-01T03:10:39.902585+00:00",
+      "run_id": "46566348011"
+    },
+    "97747": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BC%88%EB%A1%9C%EA%B7%B8-%EB%8B%B4%EB%B0%B1%ED%95%9C-%ED%98%84%EB%AF%B8-%ED%91%B8%EB%A0%88%EC%9D%B4%ED%81%AC-%EC%8B%9C%EB%A6%AC%EC%96%BC-550g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A0n5N3Kd?from=write",
+      "posted_at_utc": "2026-12-01T03:08:43+00:00",
+      "product_id": "195639232",
+      "item_id": "562261354",
+      "vendor_item_id": null,
+      "at": "2026-12-01T03:11:41.335291+00:00",
       "run_id": "46566348011"
     }
   },
