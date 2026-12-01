@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97797,
-  "pending": [
-    {
-      "id": 97797,
-      "source_message_id": 97797,
-      "source_post_url": "https://t.me/jirum/97797",
-      "original_purchase_url": "https://link.coupang.com/a/i76n44QnjU",
-      "title": "☆특가 2,990원",
-      "source_text": "☆특가 2,990원\n그릭데이 그릭 요거트 시그니처 딸기, 100g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i76n44QnjU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2990,
-      "posted_at_utc": "2026-12-01T13:55:54+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3695,6 +3684,10 @@
     "97795": {
       "url": "https://blog.naver.com/mw5114/224500287010",
       "at": "2026-12-01T12:33:08.425584+00:00"
+    },
+    "97797": {
+      "url": "https://blog.naver.com/mw5114/224500391674",
+      "at": "2026-12-01T13:57:52.207605+00:00"
     }
   },
   "skipped": {
@@ -4439,12 +4432,7 @@
       "at": "2026-12-01T13:56:50.978156+00:00"
     }
   },
-  "in_flight": {
-    "id": 97797,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46661790778",
-    "at": "2026-12-01T13:57:07.501391+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
