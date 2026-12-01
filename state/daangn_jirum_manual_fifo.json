@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97827,
-  "pending": [
-    {
-      "id": 97827,
-      "source_post_url": "https://t.me/jirum/97827",
-      "original_purchase_url": "https://link.coupang.com/a/i8GIwcTqbk",
-      "source_text": "👍대박 6,390원 (36.0% 할인)\n가그린 제로 구강청결제\n📌 가격 현황\n- 정상가: 9,984원\n- 할인: 3,594원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8GIwcTqbk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-01T22:24:17+00:00",
-      "title": "가그린 제로 구강청결제",
-      "sale_price_krw": 6390
-    }
-  ],
-  "in_flight": {
-    "id": 97827,
-    "status": "CLAIMED",
-    "run_id": "46759455193",
-    "at": "2026-12-01T22:25:28.046726+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12531,6 +12516,16 @@
       "vendor_item_id": "90746148654",
       "at": "2026-12-01T22:23:44.124838+00:00",
       "run_id": "46758927699"
+    },
+    "97827": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%80%EA%B7%B8%EB%A6%B0-%EC%A0%9C%EB%A1%9C-%EA%B5%AC%EA%B0%95%EC%B2%AD%EA%B2%B0%EC%A0%9C-750ml-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PMlbXO6A?from=write",
+      "posted_at_utc": "2026-12-01T22:24:17+00:00",
+      "product_id": "6671243928",
+      "item_id": "17033838429",
+      "vendor_item_id": "3008625794",
+      "at": "2026-12-01T22:25:47.071450+00:00",
+      "run_id": "46759455193"
     }
   },
   "skipped_non_coupang": 1425,
