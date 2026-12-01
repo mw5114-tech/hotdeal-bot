@@ -37,6 +37,55 @@ def target_for_cafe(base_url: str) -> tuple[str, str]:
     return "https://cafe.daangn.com" + prefix + "new", prefix
 
 
+def editor_navigation_reason(status, final_url: str, prefix: str) -> str | None:
+    """Classify navigation without logging redirect query strings or account data."""
+    if status == 401:
+        return "DAANGN_EDITOR_AUTH_REQUIRED"
+    if status == 403:
+        return "DAANGN_EDITOR_ACCESS_DENIED"
+    if status == 429:
+        return "DAANGN_EDITOR_RATE_LIMITED"
+    if status is None or status in (408, 500, 502, 503, 504):
+        return "DAANGN_EDITOR_TEMPORARY_UNAVAILABLE"
+    u = urlsplit(final_url)
+    host = u.hostname or ""
+    if status != 200:
+        return "DAANGN_EDITOR_HTTP_UNEXPECTED"
+    if (u.scheme == "https" and (host == "daangn.com" or host.endswith(".daangn.com"))
+            and any(part.lower() in ("login", "signin", "sign-in") for part in u.path.split("/"))):
+        return "DAANGN_EDITOR_AUTH_REQUIRED"
+    if u.scheme == "https" and host == "cafe.daangn.com":
+        if u.path == prefix + "new":
+            return None
+        if u.path.rstrip("/") == prefix.removesuffix("/posts/"):
+            return "DAANGN_EDITOR_REDIRECTED_TO_CAFE"
+    return "DAANGN_EDITOR_UNEXPECTED_DESTINATION"
+
+
+def open_editor_before_submit(page, target, prefix, result, *, timeout_error):
+    """One retry for transient HTTP/timeout only; never retry a redirect or denial."""
+    for attempt in range(2):
+        try:
+            response = page.goto(target, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(1800)
+            status = response.status if response is not None else None
+        except timeout_error:
+            status = None
+        reason = editor_navigation_reason(status, page.url, prefix)
+        result["http_status"] = status
+        path = urlsplit(page.url).path
+        # Only known public cafe paths are persisted; never log auth URLs.
+        result["page_path"] = path if path in (prefix + "new", prefix.removesuffix("/posts/")) else None
+        result["editor_navigation_attempts"] = attempt + 1
+        result["editor_navigation_reason"] = reason
+        if reason is None:
+            return
+        if reason == "DAANGN_EDITOR_TEMPORARY_UNAVAILABLE" and attempt == 0:
+            page.wait_for_timeout(7000)
+            continue
+        raise RuntimeError(reason)
+
+
 def restored_board_label() -> str:
     """Exact board label observed on user's new cafe in a no-post probe."""
     import os
@@ -190,7 +239,7 @@ def publish_one(article: dict, state_secret: str | None = None,
                 *, dry_run: bool = False) -> dict:
     """Attempt exactly one submission. Caller already persisted claim."""
     import os
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 
     busan = os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true"
     if busan or os.getenv("DAANGN_CAFE_RESTORED") == "true":
@@ -257,14 +306,9 @@ def publish_one(article: dict, state_secret: str | None = None,
                     viewport={"width": 1366, "height": 950},
                 )
                 page = ctx.new_page()
-                resp = page.goto(target, wait_until="domcontentloaded", timeout=30000)
-                page.wait_for_timeout(1800)
-                result["http_status"] = resp.status if resp else None
-                result["page_path"] = urlsplit(page.url).path
-                if (not resp or resp.status != 200
-                    or urlsplit(page.url).hostname != "cafe.daangn.com"
-                    or urlsplit(page.url).path != prefix + "new"):
-                    raise RuntimeError("EXPECTED_EDITOR_NOT_REACHED")
+                open_editor_before_submit(
+                    page, target, prefix, result, timeout_error=PlaywrightTimeout
+                )
                 result["failure_stage"] = "SELECT_BOARD"
                 board = page.locator("select")
                 if board.count() != 1:

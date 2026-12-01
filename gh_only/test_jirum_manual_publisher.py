@@ -13,6 +13,65 @@ from gh_only.jirum_manual_publisher import (
 
 
 class RestoredCafeTests(unittest.TestCase):
+    def test_editor_navigation_classifies_cafe_redirect_without_retry(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import open_editor_before_submit
+        for slug in ("kupang-teuggaye", "f97o44"):
+            prefix = "/" + slug + "/posts/"
+            page = Mock(url="https://cafe.daangn.com/" + slug)
+            page.goto.return_value.status = 200
+            result = {}
+            with self.assertRaisesRegex(RuntimeError, "REDIRECTED_TO_CAFE"):
+                open_editor_before_submit(page, "https://cafe.daangn.com" + prefix + "new",
+                                          prefix, result, timeout_error=TimeoutError)
+            page.goto.assert_called_once()
+            self.assertEqual(result["http_status"], 200)
+            self.assertEqual(result["editor_navigation_attempts"], 1)
+
+    def test_editor_navigation_does_not_retry_auth_denial_or_rate_limit(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import open_editor_before_submit
+        prefix = "/f97o44/posts/"
+        target = "https://cafe.daangn.com" + prefix + "new"
+        for status, reason in ((401, "AUTH_REQUIRED"), (403, "ACCESS_DENIED"),
+                               (429, "RATE_LIMITED"), (404, "HTTP_UNEXPECTED")):
+            page = Mock(url=target)
+            page.goto.return_value.status = status
+            with self.assertRaisesRegex(RuntimeError, reason):
+                open_editor_before_submit(page, target, prefix, {}, timeout_error=TimeoutError)
+            page.goto.assert_called_once()
+
+    def test_editor_navigation_retries_only_one_transient_failure(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import open_editor_before_submit
+        prefix = "/f97o44/posts/"
+        target = "https://cafe.daangn.com" + prefix + "new"
+        for first in (Mock(status=503), TimeoutError("timeout"), None):
+            page = Mock(url=target)
+            page.goto.side_effect = [first, Mock(status=200)]
+            result = {}
+            open_editor_before_submit(page, target, prefix, result, timeout_error=TimeoutError)
+            self.assertEqual(page.goto.call_count, 2)
+            self.assertEqual(result["http_status"], 200)
+            self.assertIsNone(result["editor_navigation_reason"])
+        page = Mock(url=target)
+        page.goto.return_value.status = 503
+        with self.assertRaisesRegex(RuntimeError, "TEMPORARY_UNAVAILABLE"):
+            open_editor_before_submit(page, target, prefix, {}, timeout_error=TimeoutError)
+        self.assertEqual(page.goto.call_count, 2)
+
+    def test_editor_login_redirect_does_not_log_private_path(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import open_editor_before_submit
+        page = Mock(url="https://accounts.daangn.com/login?token=private")
+        page.goto.return_value.status = 200
+        result = {}
+        with self.assertRaisesRegex(RuntimeError, "AUTH_REQUIRED"):
+            open_editor_before_submit(page, "https://cafe.daangn.com/f97o44/posts/new",
+                                      "/f97o44/posts/", result, timeout_error=TimeoutError)
+        self.assertIsNone(result["page_path"])
+        self.assertNotIn("private", str(result))
+
     def test_new_cafe_editor_target(self):
         self.assertEqual(
             target_for_cafe("https://cafe.daangn.com/kupang-teuggaye"),

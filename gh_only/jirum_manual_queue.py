@@ -59,6 +59,18 @@ GITHUB_SAFE_409_ATTEMPTS = 7
 # GitHub's Contents API can briefly return the previous blob immediately
 # after a successful PUT. Poll state only; never resubmit an external post.
 PUBLISHED_CHECKPOINT_VISIBILITY_ATTEMPTS = 12
+# Channel-local backoff, not a workaround for a denied editor.
+EDITOR_ACCESS_COOLDOWN_SECONDS = 15 * 60
+EDITOR_ACCESS_REASONS = frozenset((
+    "DAANGN_EDITOR_AUTH_REQUIRED", "DAANGN_EDITOR_ACCESS_DENIED",
+    "DAANGN_EDITOR_RATE_LIMITED", "DAANGN_EDITOR_TEMPORARY_UNAVAILABLE",
+    "DAANGN_EDITOR_HTTP_UNEXPECTED", "DAANGN_EDITOR_REDIRECTED_TO_CAFE",
+    "DAANGN_EDITOR_UNEXPECTED_DESTINATION",
+))
+EDITOR_SESSION_REASONS = frozenset((
+    "DAANGN_SESSION_EMPTY_OR_TOO_BIG", "DAANGN_SESSION_BAD_JSON",
+    "DAANGN_SESSION_BAD_STRUCTURE", "DAANGN_SESSION_NO_SITE_ENTRIES",
+))
 
 
 
@@ -90,6 +102,43 @@ def _parse_utc(raw) -> datetime | None:
         return val.astimezone(timezone.utc) if val.tzinfo else None
     except ValueError:
         return None
+
+
+def editor_access_failure(outcome: dict) -> str | None:
+    if (outcome.get("status") != "ABORTED_BEFORE_SUBMIT"
+            or outcome.get("submit_attempted") is not False):
+        return None
+    reason = outcome.get("error_reason")
+    stage = outcome.get("failure_stage")
+    if stage == "OPEN_DAANGN_PAGE" and reason in EDITOR_ACCESS_REASONS:
+        return reason
+    if stage == "LOAD_DAANGN_SESSION" and reason in EDITOR_SESSION_REASONS:
+        return reason
+    return None
+
+
+def editor_access_block(state: dict, *, reference: datetime | None = None) -> dict | None:
+    block = state.get("editor_access_block")
+    if not block:
+        return None
+    at = _parse_utc(block.get("detected_at"))
+    if at is None:
+        raise RuntimeError("DAANGN_EDITOR_BLOCK_TIMESTAMP_INVALID")
+    now = reference or datetime.now(timezone.utc)
+    if (now - at).total_seconds() < EDITOR_ACCESS_COOLDOWN_SECONDS:
+        return block
+    return None
+
+
+def editor_access_notice(block: dict, pending: int) -> None:
+    print("::warning title=Daangn editor unavailable::" + block["reason"]
+          + "; check login and writing permission; queued deals retained subject to freshness")
+    print("JIRUM_EDITOR_ACCESS_PAUSED " + json.dumps({
+        "reason": block["reason"], "http_status": block.get("http_status"),
+        "detected_at": block["detected_at"], "pending": pending,
+        "cooldown_seconds": EDITOR_ACCESS_COOLDOWN_SECONDS,
+        "submit_attempted": False,
+    }))
 
 
 def freshness_status(row: dict, *, reference: datetime | None = None) -> str:
@@ -435,6 +484,16 @@ def validate_state(s: dict) -> None:
             or any(k in published or k in skipped_expired or k in skipped_unverifiable
                    for k in busan_skips)):
         raise ValueError("INVALID_BUSAN_DISCOUNT_AUDIT")
+    editor_block = s.get("editor_access_block")
+    if editor_block is not None and (
+        not isinstance(editor_block, dict)
+        or editor_block.get("reason") not in EDITOR_ACCESS_REASONS | EDITOR_SESSION_REASONS
+        or _parse_utc(editor_block.get("detected_at")) is None
+        or type(editor_block.get("source_id")) is not int
+        or (editor_block.get("http_status") is not None and
+            (type(editor_block["http_status"]) is not int or not 100 <= editor_block["http_status"] <= 599))
+    ):
+        raise ValueError("INVALID_EDITOR_ACCESS_BLOCK")
     block = s.get("kakao_auth_block")
     if block is not None and (
         not isinstance(block, dict)
@@ -781,9 +840,12 @@ def scan(store: GithubState, latest_fetch=fetch_public_html,
         print("JIRUM_KAKAO_AUTH_REFRESHED_TRY_AGAIN")
     nxt = new["pending"][0]["id"] if new["pending"] else None
     paused = bool(block and kakao_block_for_current_secret(new) and nxt is not None)
+    editor_block = editor_access_block(new) if nxt is not None else None
+    if editor_block:
+        editor_access_notice(editor_block, len(new["pending"]))
     timestamp_wait = bool(new["pending"] and awaiting_source_timestamp(new["pending"][0]))
     official_ready = True
-    if official_link_mode() and nxt is not None:
+    if official_link_mode() and nxt is not None and not editor_block:
         try:
             official_ready = load_receipt(new["pending"][0]) is not None
         except ValueError as exc:
@@ -791,9 +853,10 @@ def scan(store: GithubState, latest_fetch=fetch_public_html,
             official_ready = False
     result = {
         "status": ("KAKAO_REAUTH_REQUIRED" if paused
+                   else "EDITOR_ACCESS_PAUSED" if editor_block
                    else "WAIT_SOURCE_TIMESTAMP" if timestamp_wait
                    else "READY_ONE" if nxt is not None else "NO_NEW_COUPANG_DEAL"),
-        "has_deal": nxt is not None and not paused and not timestamp_wait and official_ready,
+        "has_deal": nxt is not None and not paused and not editor_block and not timestamp_wait and official_ready,
         "official_link_ready": official_ready if nxt is not None else False,
         "source_id": nxt,
         "pending": len(new["pending"]),
@@ -1301,10 +1364,18 @@ def finish(store: GithubState, source_id: int, run_id: str, outcome: dict) -> No
             "at": now_utc(), "run_id": run_id,
         }
         state["in_flight"] = None
+        state.pop("editor_access_block", None)
     elif outcome.get("status") == "ABORTED_BEFORE_SUBMIT" and outcome.get("submit_attempted") is False:
         # Nothing was submitted; the SAME oldest item may be tried at the
         # next manual click. Do not advance the queue or take the next item.
         state["in_flight"] = None
+        reason = editor_access_failure(outcome)
+        if reason:
+            status = outcome.get("http_status")
+            state["editor_access_block"] = {
+                "reason": reason, "source_id": source_id, "detected_at": now_utc(),
+                "http_status": status if type(status) is int and 100 <= status <= 599 else None,
+            }
     else:
         # A crash between claim, click, and confirmation can be ambiguous.
         # Never re-post automatically; require a human to inspect the cafe.
@@ -1429,6 +1500,10 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                     "count": n_expired, "remaining": len(updated["pending"]),
                 }))
                 state = updated
+        editor_block = editor_access_block(state) if state["pending"] else None
+        if editor_block:
+            editor_access_notice(editor_block, len(state["pending"]))
+            return 0
         if state["pending"] and awaiting_source_timestamp(state["pending"][0]):
             print("JIRUM_FIFO_AWAIT_SOURCE_TIMESTAMP " + json.dumps({
                 "source_id": state["pending"][0]["id"],
@@ -1550,6 +1625,8 @@ def publish_pending(store: GithubState, *, drain: bool = False,
             "error_reason": outcome.get("error_reason"),
             "http_status": outcome.get("http_status"),
             "page_path": outcome.get("page_path"),
+            "editor_navigation_attempts": outcome.get("editor_navigation_attempts"),
+            "editor_navigation_reason": outcome.get("editor_navigation_reason"),
             "editor_checks": outcome.get("editor_checks"),
             "title_checks": outcome.get("title_checks"),
             "submit_checks": outcome.get("submit_checks"),
@@ -1557,6 +1634,11 @@ def publish_pending(store: GithubState, *, drain: bool = False,
         }, ensure_ascii=False))
 
         if outcome.get("status") != "POST_PUBLISHED_AND_FORMAT_VERIFIED":
+            if editor_access_failure(outcome):
+                # Report first failure, then suppress redundant browser work
+                # for this channel only until the normal cooldown expires.
+                print("::warning title=Daangn editor paused for 15 minutes::"
+                      + editor_access_failure(outcome))
             # STOP on first failure. For pre-submit failure the head remains,
             # and for uncertain submissions the queue is review-locked.
             print("JIRUM_FIFO_DRAIN_STOPPED " + json.dumps({

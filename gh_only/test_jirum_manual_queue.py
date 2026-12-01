@@ -680,6 +680,58 @@ class ManualQueueTests(unittest.TestCase):
                             == "PUBLISHED_VERIFIED" for i in submitted))
         self.assertEqual(len(store.writes), 6)  # claim + finish per item
 
+    def test_editor_redirect_pauses_only_channel_and_recovers_fifo_after_cooldown(self):
+        from gh_only.jirum_manual_queue import editor_access_block, EDITOR_ACCESS_COOLDOWN_SECONDS
+        initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        store = FakeStore(initial)
+        fail = {"status": "ABORTED_BEFORE_SUBMIT", "submit_attempted": False,
+                "failure_stage": "OPEN_DAANGN_PAGE",
+                "error_reason": "DAANGN_EDITOR_REDIRECTED_TO_CAFE", "http_status": 200}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "editor-fail",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false",
+                                     "JIRUM_REQUIRE_OFFICIAL_PARTNERS_LINK": "false",
+                                     "DAANGN_BUSAN_CAFE_MODE": "false"}), \
+             patch("gh_only.jirum_manual_queue.build_next",
+                   side_effect=lambda st: {"source_id": st["pending"][0]["id"]}) as build, \
+             patch("gh_only.jirum_manual_publisher.publish_one", return_value=fail) as pub:
+            self.assertEqual(publish_pending(store, drain=True), 2)
+            self.assertEqual(publish_pending(store, drain=True), 0)
+            pub.assert_called_once()
+            build.assert_called_once()
+            with patch("gh_only.jirum_manual_queue.collect_since", return_value=[deal(94746)]):
+                result = scan(store)
+            self.assertEqual(result["status"], "EDITOR_ACCESS_PAUSED")
+            self.assertFalse(result["has_deal"])
+        self.assertIsNone(store.value["in_flight"])
+        self.assertEqual([x["id"] for x in store.value["pending"]], [94744, 94745, 94746])
+        self.assertIsNotNone(editor_access_block(store.value))
+        self.assertIsNone(editor_access_block(baseline()))
+        store.value["editor_access_block"]["detected_at"] = (
+            datetime.now(timezone.utc) - timedelta(seconds=EDITOR_ACCESS_COOLDOWN_SECONDS + 1)
+        ).isoformat()
+        self.assertIsNone(editor_access_block(store.value))
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "editor-recovered",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false",
+                                     "DAANGN_BUSAN_CAFE_MODE": "false"}), \
+             patch("gh_only.jirum_manual_queue.build_next",
+                   return_value={"source_id": 94744}), \
+             patch("gh_only.jirum_manual_publisher.publish_one", return_value={
+                 "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                 "submit_attempted": True, "post_url": "https://cafe.daangn.com/posts/94744"}):
+            self.assertEqual(publish_pending(store), 0)
+        self.assertNotIn("editor_access_block", store.value)
+        self.assertEqual([x["id"] for x in store.value["pending"]], [94745, 94746])
+
+    def test_editor_access_block_never_classifies_uncertain_submit(self):
+        from gh_only.jirum_manual_queue import editor_access_failure
+        outcome = {"status": "ABORTED_BEFORE_SUBMIT", "submit_attempted": True,
+                   "failure_stage": "OPEN_DAANGN_PAGE",
+                   "error_reason": "DAANGN_EDITOR_ACCESS_DENIED"}
+        self.assertIsNone(editor_access_failure(outcome))
+        outcome["submit_attempted"] = False
+        outcome["failure_stage"] = "VERIFY_PUBLISHED_POST"
+        self.assertIsNone(editor_access_failure(outcome))
+
     def test_drain_stops_after_pre_submit_failure_no_infinite_retries(self):
         state, _, _ = ingest(baseline(), [deal(94744), deal(94745), deal(94746)])
         store = FakeStore(state)
