@@ -1,26 +1,26 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 97858,
+  "last_scanned_id": 97861,
   "pending": [
     {
-      "id": 97857,
-      "source_message_id": 97857,
-      "source_post_url": "https://t.me/jirum/97857",
-      "original_purchase_url": "https://link.coupang.com/a/i84mur3Yse",
-      "title": "개빼로 강아지 껌70g, 5개",
-      "source_text": "🔥🔥🔥무지성 5,170원 (60.0% 할인)🔥🔥🔥\n개빼로 강아지 껌70g, 5개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 12,925원\n- 할인: 7,755원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i84mur3Yse\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5170,
-      "posted_at_utc": "2026-12-02T03:55:09+00:00"
+      "id": 97859,
+      "source_message_id": 97859,
+      "source_post_url": "https://t.me/jirum/97859",
+      "original_purchase_url": "https://link.coupang.com/a/i85MakIC1Q",
+      "title": "☆특가 11,990원",
+      "source_text": "☆특가 11,990원\n토레타 제로 이온음료, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i85MakIC1Q\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11990,
+      "posted_at_utc": "2026-12-02T04:14:56+00:00"
     },
     {
-      "id": 97858,
-      "source_message_id": 97858,
-      "source_post_url": "https://t.me/jirum/97858",
-      "original_purchase_url": "https://link.coupang.com/a/i84q3qNhLg",
-      "title": "에이지투웨니스 글로우핏 톤업 선팩트 케이스 + 리필 2p SPF50+ PA++++ 세트",
-      "source_text": "❤️초대박 15,870원 (43.0% 할인)\n에이지투웨니스 글로우핏 톤업 선팩트 케이스 + 리필 2p SPF50+ PA++++ 세트\n📌 가격 현황\n- 정상가: 27,842원\n- 할인: 11,972원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i84q3qNhLg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15870,
-      "posted_at_utc": "2026-12-02T03:56:11+00:00"
+      "id": 97861,
+      "source_message_id": 97861,
+      "source_post_url": "https://t.me/jirum/97861",
+      "original_purchase_url": "https://link.coupang.com/a/i89p48bG8a",
+      "title": "☆특가 16,000원",
+      "source_text": "☆특가 16,000원\n코카콜라 제로 무라벨 370ml x 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i89p48bG8a\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 16000,
+      "posted_at_utc": "2026-12-02T05:05:56+00:00"
     }
   ],
   "published": {
@@ -4612,14 +4612,20 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-01T23:50:43.458714+00:00"
+    },
+    "97857": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "46806176600",
+      "claimed_at": "2026-12-02T03:56:35.076884+00:00",
+      "source_post_url": "https://t.me/jirum/97857",
+      "at": "2026-12-02T05:07:01.498132+00:00"
+    },
+    "97858": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-02T05:07:02.092668+00:00"
     }
   },
-  "in_flight": {
-    "id": 97857,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46806176600",
-    "at": "2026-12-02T03:56:35.076884+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
