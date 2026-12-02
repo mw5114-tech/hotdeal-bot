@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97862,
-  "pending": [
-    {
-      "id": 97862,
-      "source_post_url": "https://t.me/jirum/97862",
-      "original_purchase_url": "https://link.coupang.com/a/i89PYhe1Aq",
-      "source_text": "🔥🔥🔥무지성 5,390원 (45.0% 할인)🔥🔥🔥\n블룸홈 스테인리스 전골냄비\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,800원\n- 할인: 4,410원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i89PYhe1Aq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T05:11:46+00:00",
-      "title": "블룸홈 스테인리스 전골냄비",
-      "sale_price_krw": 5390
-    }
-  ],
-  "in_flight": {
-    "id": 97862,
-    "status": "CLAIMED",
-    "run_id": "46815439574",
-    "at": "2026-12-02T05:13:13.362145+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12811,6 +12796,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T05:07:36.505908+00:00",
       "run_id": "46814692638"
+    },
+    "97862": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B8%94%EB%A3%B8%ED%99%88-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%A0%84%EA%B3%A8%EB%83%84%EB%B9%84-%EC%8B%A4%EB%B2%84-1%EA%B0%9C-24cm-25%ED%95%A0%EC%9D%B8-dlkgDlzP?from=write",
+      "posted_at_utc": "2026-12-02T05:11:46+00:00",
+      "product_id": "9344207242",
+      "item_id": "27714513996",
+      "vendor_item_id": "94676000987",
+      "at": "2026-12-02T05:13:32.362752+00:00",
+      "run_id": "46815439574"
     }
   },
   "skipped_non_coupang": 1430,
