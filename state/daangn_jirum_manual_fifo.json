@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97906,
-  "pending": [
-    {
-      "id": 97906,
-      "source_post_url": "https://t.me/jirum/97906",
-      "original_purchase_url": "https://link.coupang.com/a/i9vdcCDfiK",
-      "source_text": "☆특가 17,730원\n호주산 부채살 스테이크용 (냉장) 600g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9vdcCDfiK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T10:10:53+00:00",
-      "title": "☆특가 17,730원",
-      "sale_price_krw": 17730
-    }
-  ],
-  "in_flight": {
-    "id": 97906,
-    "status": "CLAIMED",
-    "run_id": "46858705775",
-    "at": "2026-12-02T10:12:50.497399+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13060,6 +13045,16 @@
       "item_id": "19839102317",
       "vendor_item_id": null,
       "at": "2026-12-02T10:12:42.044518+00:00",
+      "run_id": "46858705775"
+    },
+    "97906": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%98%B8%EC%A3%BC%EC%82%B0-%EB%B6%80%EC%B1%84%EC%82%B4-%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC%EC%9A%A9-%EB%83%89%EC%9E%A5-600g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-AO3NqoDA?from=write",
+      "posted_at_utc": "2026-12-02T10:10:53+00:00",
+      "product_id": "7538803722",
+      "item_id": "22350737420",
+      "vendor_item_id": "89395861077",
+      "at": "2026-12-02T10:13:09.226981+00:00",
       "run_id": "46858705775"
     }
   },
