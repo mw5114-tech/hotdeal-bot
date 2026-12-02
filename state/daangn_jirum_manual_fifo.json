@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97878,
-  "pending": [
-    {
-      "id": 97878,
-      "source_post_url": "https://t.me/jirum/97878",
-      "original_purchase_url": "https://link.coupang.com/a/i9bLofFsfQ",
-      "source_text": "☆특가 11,390원\n마운트하겐 유기농 디카페인 원두커피 100g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9bLofFsfQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T05:38:44+00:00",
-      "title": "☆특가 11,390원",
-      "sale_price_krw": 11390
-    }
-  ],
-  "in_flight": {
-    "id": 97878,
-    "status": "CLAIMED",
-    "run_id": "46818756620",
-    "at": "2026-12-02T05:40:20.327495+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12851,6 +12836,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T05:32:38.446407+00:00",
       "run_id": "46817781926"
+    },
+    "97878": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9A%B4%ED%8A%B8%ED%95%98%EA%B2%90-%EC%9C%A0%EA%B8%B0%EB%86%8D-%EB%94%94%EC%B9%B4%ED%8E%98%EC%9D%B8-%EC%9B%90%EB%91%90%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4-100g-1%EA%B0%9C%EC%9E%85-25%ED%95%A0%EC%9D%B8-PW7gDBoP?from=write",
+      "posted_at_utc": "2026-12-02T05:38:44+00:00",
+      "product_id": "6638688155",
+      "item_id": "28980139",
+      "vendor_item_id": null,
+      "at": "2026-12-02T05:40:41.263209+00:00",
+      "run_id": "46818756620"
     }
   },
   "skipped_non_coupang": 1442,
