@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97881,
-  "pending": [
-    {
-      "id": 97881,
-      "source_post_url": "https://t.me/jirum/97881",
-      "original_purchase_url": "https://link.coupang.com/a/i9ft4xxu4O",
-      "source_text": "☆특가 7,600원 (24.0% 할인)\n종가 맛있는 별미 보쌈김치, 400g, 1개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 2,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9ft4xxu4O\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T06:30:48+00:00",
-      "title": "종가 맛있는 별미 보쌈김치, 400g, 1개",
-      "sale_price_krw": 7600
-    }
-  ],
-  "in_flight": {
-    "id": 97881,
-    "status": "CLAIMED",
-    "run_id": "46825381622",
-    "at": "2026-12-02T06:33:43.682939+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12880,6 +12865,16 @@
       "item_id": "25851662118",
       "vendor_item_id": null,
       "at": "2026-12-02T06:33:33.784215+00:00",
+      "run_id": "46825381622"
+    },
+    "97881": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A2%85%EA%B0%80-%EB%A7%9B%EC%9E%88%EB%8A%94-%EB%B3%84%EB%AF%B8-%EB%B3%B4%EC%8C%88%EA%B9%80%EC%B9%98-400g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dE3x3EeA?from=write",
+      "posted_at_utc": "2026-12-02T06:30:48+00:00",
+      "product_id": "116656616",
+      "item_id": "349376961",
+      "vendor_item_id": null,
+      "at": "2026-12-02T06:34:02.503741+00:00",
       "run_id": "46825381622"
     }
   },
