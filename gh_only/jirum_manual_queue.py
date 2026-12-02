@@ -1239,6 +1239,8 @@ BUSAN_VERIFIED_PRICE_BASES = frozenset((
 
 
 def busan_discount_eligible(article: dict) -> bool:
+    """Require verified prices and the same nearest-five display used in the title."""
+    from gh_only.default_deal_format import nearest_five_discount
     proof = article.get("busan_price_evidence")
     if not isinstance(proof, dict):
         return False
@@ -1251,7 +1253,9 @@ def busan_discount_eligible(article: dict) -> bool:
         and isinstance(proof.get("reference_source"), str)
         and proof.get("reference_source") in BUSAN_VERIFIED_PRICE_BASES
         and proof.get("similar_only") is not True
-        and (reference - sale) * 100 >= reference * 45
+        # Apply the shared HALF_UP display policy, including 42.5% -> 45%.
+        # Reject inflated or inconsistent display percentages.
+        and nearest_five_discount(sale, reference) == pct
         and isinstance(title, str) and title.endswith(f" [{pct}%할인]")
     )
 
@@ -1321,12 +1325,12 @@ def skip_busan_discount(store, source_id: int, article: dict, *, sleeper=None) -
             or any(key in state.get(bucket, {}) for bucket in
                    ("skipped_expired", "skipped_unverifiable"))):
         raise RuntimeError("BUSAN_DISCOUNT_QUEUE_CHANGED")
-    # Keep old 30% receipts readable; new skips explicitly record the new policy.
+    # Retain historical receipts; current eligibility uses nearest-five display.
     receipt = {"status": "NOT_VERIFIED_AT_LEAST_45", "display_pct": pct,
                "reference_source": basis, "at": now_utc()}
     state["pending"].pop(0)
     state.setdefault("skipped_busan_discount", {})[key] = receipt
-    store.write(state, sha, "state: Busan cafe skip deal not verified at least 45pct [skip ci]")
+    store.write(state, sha, "state: Busan cafe skip deal not verified rounded 45pct [skip ci]")
     print("BUSAN_DISCOUNT_SKIPPED source_id=" + key)
     return await_busan_skip_checkpoint(store, source_id, receipt, sleeper=sleeper)
 

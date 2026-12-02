@@ -323,13 +323,16 @@ class ManualQueueTests(unittest.TestCase):
                 await_busan_skip_checkpoint(store, 94744, receipt, sleeper=lambda _: None)
             self.assertEqual(store.writes, [])
 
-    def test_busan_inclusive_45_percent_requires_actual_discount_at_least_45(self):
+    def test_busan_rounded_45_percent_requires_matching_verified_prices(self):
         from gh_only.jirum_manual_queue import busan_discount_eligible
         for pct, sale, expected in ((30, 7000, False), (40, 6000, False),
-                                    (44, 5600, False), (45, 5501, False),
-                                    (45, 5500, True), (45, 5499, True),
-                                    (46, 5400, True), (95, 500, True),
-                                    (96, 400, False)):
+                                    (40, 5751, False), (45, 5751, False),
+                                    (45, 5750, True), (45, 5600, True),
+                                    (45, 5501, True), (45, 5500, True),
+                                    (45, 5251, True), (45, 5250, False),
+                                    (50, 5250, True), (50, 5600, False),
+                                    (46, 5400, False), (95, 500, True),
+                                    (95, 100, True), (96, 400, False)):
             with self.subTest(pct=pct, sale=sale):
                 article = {"title": f"상품 [{pct}%할인]", "busan_price_evidence": {
                     "display_pct": pct, "sale": sale, "reference": 10000,
@@ -339,15 +342,20 @@ class ManualQueueTests(unittest.TestCase):
             "display_pct": 45, "sale": 5500, "reference": 10000,
             "reference_source": "fallcent_observed_average", "similar_only": True}}
         self.assertFalse(busan_discount_eligible(article))
+        paper = {"title": "크린랩 크린 종이호일 [45%할인]", "busan_price_evidence": {
+            "display_pct": 45, "sale": 4130, "reference": 7447,
+            "reference_source": "lowchart_public_history"}}
+        self.assertTrue(busan_discount_eligible(paper))
+        self.assertFalse(busan_discount_eligible({**paper, "title": "상품 [50%할인]"}))
 
-    def test_busan_exact_45_percent_drains_and_checkpoints_verified_post(self):
+    def test_busan_rounded_45_percent_drains_and_checkpoints_verified_post(self):
         initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
         store = FakeStore(initial)
         def build(st):
             sid = st["pending"][0]["id"]
-            pct = 44 if sid == 94744 else 45
+            pct, sale = (40, 5751) if sid == 94744 else (45, 5750)
             return {"source_id": sid, "title": f"상품 [{pct}%할인]",
-                    "busan_price_evidence": {"display_pct": pct, "sale": 10000 - pct * 100,
+                    "busan_price_evidence": {"display_pct": pct, "sale": sale,
                         "reference": 10000, "reference_source": "lowchart_public_history"}}
         with patch.dict(os.environ, {"GITHUB_RUN_ID": "busan-inclusive-45",
                                      "DAANGN_BUSAN_CAFE_MODE": "true",
@@ -369,8 +377,8 @@ class ManualQueueTests(unittest.TestCase):
     def test_busan_malformed_discount_basis_fails_closed(self):
         from gh_only.jirum_manual_queue import busan_discount_eligible
         self.assertFalse(busan_discount_eligible({
-            "title": "상품 [40%할인]", "busan_price_evidence": {
-                "display_pct": 40, "sale": 6000, "reference": 10000,
+            "title": "상품 [45%할인]", "busan_price_evidence": {
+                "display_pct": 45, "sale": 5500, "reference": 10000,
                 "reference_source": ["lowchart_public_history"]}}))
 
     def test_exact_source_timestamp_recovers_new_untimed_coupang_deal(self):
