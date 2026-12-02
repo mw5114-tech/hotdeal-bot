@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97912,
-  "pending": [
-    {
-      "id": 97912,
-      "source_post_url": "https://t.me/jirum/97912",
-      "original_purchase_url": "https://link.coupang.com/a/i9BgNlr1dQ",
-      "source_text": "👍대박 720,900원 (31.0% 할인)\nDJI ROMO S 로봇청소기\n📌 가격 현황\n- 정상가: 1,044,783원\n- 할인: 323,883원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9BgNlr1dQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T11:35:39+00:00",
-      "title": "DJI ROMO S 로봇청소기",
-      "sale_price_krw": 720900
-    }
-  ],
-  "in_flight": {
-    "id": 97912,
-    "status": "CLAIMED",
-    "run_id": "46872831680",
-    "at": "2026-12-02T11:36:41.636362+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13121,6 +13106,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T11:05:58.552871+00:00",
       "run_id": "46867675018"
+    },
+    "97912": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-DJI-ROMO-S-%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0-CR8F-%ED%99%94%EC%9D%B4%ED%8A%B8-20%ED%95%A0%EC%9D%B8-d9aKbe6d?from=write",
+      "posted_at_utc": "2026-12-02T11:35:39+00:00",
+      "product_id": "9185212433",
+      "item_id": "27093959375",
+      "vendor_item_id": "94062172696",
+      "at": "2026-12-02T11:37:01.401947+00:00",
+      "run_id": "46872831680"
     }
   },
   "skipped_non_coupang": 1448,
