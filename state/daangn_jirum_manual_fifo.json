@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97913,
-  "pending": [
-    {
-      "id": 97913,
-      "source_post_url": "https://t.me/jirum/97913",
-      "original_purchase_url": "https://link.coupang.com/a/i9FCvqjkIe",
-      "source_text": "👍대박 39,900원 (30.0% 할인)\n뽀로로 말하는 마트 계산대놀이\n📌 가격 현황\n- 정상가: 57,000원\n- 할인: 17,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9FCvqjkIe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T12:36:32+00:00",
-      "title": "뽀로로 말하는 마트 계산대놀이",
-      "sale_price_krw": 39900
-    }
-  ],
-  "in_flight": {
-    "id": 97913,
-    "status": "CLAIMED",
-    "run_id": "46882917046",
-    "at": "2026-12-02T12:37:38.954001+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13131,6 +13116,16 @@
       "vendor_item_id": "94062172696",
       "at": "2026-12-02T11:37:01.401947+00:00",
       "run_id": "46872831680"
+    },
+    "97913": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%BD%80%EB%A1%9C%EB%A1%9C-%EB%A7%90%ED%95%98%EB%8A%94-%EB%A7%88%ED%8A%B8-%EA%B3%84%EC%82%B0%EB%8C%80%EB%86%80%EC%9D%B4-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-Pk9rq1Dj?from=write",
+      "posted_at_utc": "2026-12-02T12:36:32+00:00",
+      "product_id": "9496120069",
+      "item_id": "28286502643",
+      "vendor_item_id": null,
+      "at": "2026-12-02T12:37:57.440972+00:00",
+      "run_id": "46882917046"
     }
   },
   "skipped_non_coupang": 1448,
