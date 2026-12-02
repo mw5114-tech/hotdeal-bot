@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97837,
+  "last_scanned_id": 97840,
   "pending": [
     {
       "id": 97837,
@@ -11,6 +11,15 @@
       "title": "비앤씨 뽀로로 미니 철판 화이트 보드",
       "sale_price_krw": 8740,
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 97840,
+      "source_post_url": "https://t.me/jirum/97840",
+      "original_purchase_url": "https://link.coupang.com/a/i8ODofnbZ6",
+      "source_text": "☆특가 41,530원 (16.9% 할인)\n한샘 메쉬형 양날개 플러스 건조대\n📌 가격 현황\n- 정상가: 50,000원\n- 할인: 8,470원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8ODofnbZ6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-02T00:15:04+00:00",
+      "title": "한샘 메쉬형 양날개 플러스 건조대",
+      "sale_price_krw": 41530
     }
   ],
   "in_flight": null,
@@ -925,7 +934,7 @@
       "run_id": "46765854856"
     }
   },
-  "skipped_non_coupang": 346,
+  "skipped_non_coupang": 348,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
