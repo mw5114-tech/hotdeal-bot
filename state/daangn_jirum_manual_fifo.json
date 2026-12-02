@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97899,
-  "pending": [
-    {
-      "id": 97899,
-      "source_post_url": "https://t.me/jirum/97899",
-      "original_purchase_url": "https://link.coupang.com/a/i9tnFypjXw",
-      "source_text": "🔥🔥🔥무지성 2,990원 (58.0% 할인)🔥🔥🔥\n청정원순창 미소된장 가쓰오 앤 다시마 450g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 7,119원\n- 할인: 4,129원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9tnFypjXw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T09:45:16+00:00",
-      "title": "청정원순창 미소된장 가쓰오 앤 다시마 450g, 1개",
-      "sale_price_krw": 2990
-    }
-  ],
-  "in_flight": {
-    "id": 97899,
-    "status": "CLAIMED",
-    "run_id": "46854301582",
-    "at": "2026-12-02T09:46:25.257025+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13041,6 +13026,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T09:06:24.630143+00:00",
       "run_id": "46847287057"
+    },
+    "97899": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%AD%EC%A0%95%EC%9B%90%EC%88%9C%EC%B0%BD-%EB%AF%B8%EC%86%8C%EB%90%9C%EC%9E%A5-%EA%B0%80%EC%93%B0%EC%98%A4-%EC%95%A4-%EB%8B%A4%EC%8B%9C%EB%A7%88-450g-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-jvO5aZ1A?from=write",
+      "posted_at_utc": "2026-12-02T09:45:16+00:00",
+      "product_id": "7536428877",
+      "item_id": "19801023585",
+      "vendor_item_id": "83810378449",
+      "at": "2026-12-02T09:46:45.366355+00:00",
+      "run_id": "46854301582"
     }
   },
   "skipped_non_coupang": 1443,
