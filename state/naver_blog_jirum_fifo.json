@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97877,
-  "pending": [
-    {
-      "id": 97877,
-      "source_message_id": 97877,
-      "source_post_url": "https://t.me/jirum/97877",
-      "original_purchase_url": "https://link.coupang.com/a/i9bdKmC73I",
-      "title": "☆특가 5,590원",
-      "source_text": "☆특가 5,590원\n탐사 샘물, 2L, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9bdKmC73I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5590,
-      "posted_at_utc": "2026-12-02T05:31:08+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -3875,6 +3864,10 @@
     "97876": {
       "url": "https://blog.naver.com/mw5114/224501243149",
       "at": "2026-12-02T05:31:12.776994+00:00"
+    },
+    "97877": {
+      "url": "https://blog.naver.com/mw5114/224501245873",
+      "at": "2026-12-02T05:33:06.137486+00:00"
     }
   },
   "skipped": {
@@ -4635,12 +4628,7 @@
       "at": "2026-12-02T05:07:02.092668+00:00"
     }
   },
-  "in_flight": {
-    "id": 97877,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46817781926",
-    "at": "2026-12-02T05:32:24.112043+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
