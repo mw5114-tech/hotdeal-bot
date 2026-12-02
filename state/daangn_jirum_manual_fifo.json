@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97914,
-  "pending": [
-    {
-      "id": 97914,
-      "source_post_url": "https://t.me/jirum/97914",
-      "original_purchase_url": "https://link.coupang.com/a/i9FObqm3zw",
-      "source_text": "☆특가 10,530원\n사조참치 마일드, 100g, 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9FObqm3zw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T12:39:10+00:00",
-      "title": "☆특가 10,530원",
-      "sale_price_krw": 10530
-    }
-  ],
-  "in_flight": {
-    "id": 97914,
-    "status": "CLAIMED",
-    "run_id": "46883336933",
-    "at": "2026-12-02T12:40:09.782869+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13141,6 +13126,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T12:37:57.440972+00:00",
       "run_id": "46882917046"
+    },
+    "97914": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%A1%B0%EC%B0%B8%EC%B9%98-%EB%A7%88%EC%9D%BC%EB%93%9C-100g-8%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PxqpVxKd?from=write",
+      "posted_at_utc": "2026-12-02T12:39:10+00:00",
+      "product_id": "37909011",
+      "item_id": "24126526818",
+      "vendor_item_id": null,
+      "at": "2026-12-02T12:40:29.612815+00:00",
+      "run_id": "46883336933"
     }
   },
   "skipped_non_coupang": 1448,
