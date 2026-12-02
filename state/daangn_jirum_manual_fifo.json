@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97877,
-  "pending": [
-    {
-      "id": 97877,
-      "source_post_url": "https://t.me/jirum/97877",
-      "original_purchase_url": "https://link.coupang.com/a/i9bdKmC73I",
-      "source_text": "☆특가 5,590원\n탐사 샘물, 2L, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9bdKmC73I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T05:31:08+00:00",
-      "title": "☆특가 5,590원",
-      "sale_price_krw": 5590
-    }
-  ],
-  "in_flight": {
-    "id": 97877,
-    "status": "CLAIMED",
-    "run_id": "46817781926",
-    "at": "2026-12-02T05:32:19.319523+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12841,6 +12826,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T05:30:40.272104+00:00",
       "run_id": "46817525422"
+    },
+    "97877": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%83%90%EC%82%AC-%EC%83%98%EB%AC%BC-2L-12%EA%B0%9C-5%ED%95%A0%EC%9D%B8-PBzKlezP?from=write",
+      "posted_at_utc": "2026-12-02T05:31:08+00:00",
+      "product_id": "7689270513",
+      "item_id": "20877904723",
+      "vendor_item_id": null,
+      "at": "2026-12-02T05:32:38.446407+00:00",
+      "run_id": "46817781926"
     }
   },
   "skipped_non_coupang": 1442,
