@@ -3,15 +3,6 @@
   "last_scanned_id": 97855,
   "pending": [
     {
-      "id": 97854,
-      "source_post_url": "https://t.me/jirum/97854",
-      "original_purchase_url": "https://link.coupang.com/a/i80ET5JeJE",
-      "source_text": "☆특가 12,780원\n스파이더락 스테인리스 수건 거치선반 실버\n📦 특가 바로가기\nhttps://link.coupang.com/a/i80ET5JeJE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T03:03:20+00:00",
-      "title": "☆특가 12,780원",
-      "sale_price_krw": 12780
-    },
-    {
       "id": 97855,
       "source_post_url": "https://t.me/jirum/97855",
       "original_purchase_url": "https://link.coupang.com/a/i80FgLVcT6",
@@ -21,12 +12,7 @@
       "sale_price_krw": 11840
     }
   ],
-  "in_flight": {
-    "id": 97854,
-    "status": "CLAIMED",
-    "run_id": "46799769279",
-    "at": "2026-12-02T03:04:30.767968+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12750,6 +12736,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T03:00:36.481952+00:00",
       "run_id": "46799141602"
+    },
+    "97854": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%9D%BD-%EC%88%98%EA%B1%B4-%EA%B1%B0%EC%B9%98%EC%84%A0%EB%B0%98-%EC%8B%A4%EB%B2%84-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jvO5lB0A?from=write",
+      "posted_at_utc": "2026-12-02T03:03:20+00:00",
+      "product_id": "8597078966",
+      "item_id": "24927723851",
+      "vendor_item_id": null,
+      "at": "2026-12-02T03:04:50.190287+00:00",
+      "run_id": "46799769279"
     }
   },
   "skipped_non_coupang": 1429,
