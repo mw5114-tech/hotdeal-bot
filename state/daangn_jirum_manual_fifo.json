@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97919,
-  "pending": [
-    {
-      "id": 97919,
-      "source_post_url": "https://t.me/jirum/97919",
-      "original_purchase_url": "https://link.coupang.com/a/i9OnotNqbk",
-      "source_text": "☆특가 13,900원\n조지아 오리지널 커피 240ml x 30캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9OnotNqbk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T14:39:04+00:00",
-      "title": "☆특가 13,900원",
-      "sale_price_krw": 13900
-    }
-  ],
-  "in_flight": {
-    "id": 97919,
-    "status": "CLAIMED",
-    "run_id": "46905247840",
-    "at": "2026-12-02T14:40:22.320451+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13191,6 +13176,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T14:38:32.760841+00:00",
       "run_id": "46904704411"
+    },
+    "97919": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A1%B0%EC%A7%80%EC%95%84-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-240ml-30%EA%B0%9C-10%ED%95%A0%EC%9D%B8-AO3Nww5A?from=write",
+      "posted_at_utc": "2026-12-02T14:39:04+00:00",
+      "product_id": "407124",
+      "item_id": "23996364011",
+      "vendor_item_id": null,
+      "at": "2026-12-02T14:40:42.201255+00:00",
+      "run_id": "46905247840"
     }
   },
   "skipped_non_coupang": 1448,
