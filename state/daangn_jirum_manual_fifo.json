@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97861,
-  "pending": [
-    {
-      "id": 97861,
-      "source_post_url": "https://t.me/jirum/97861",
-      "original_purchase_url": "https://link.coupang.com/a/i89p48bG8a",
-      "source_text": "☆특가 16,000원\n코카콜라 제로 무라벨 370ml x 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i89p48bG8a\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T05:05:56+00:00",
-      "title": "☆특가 16,000원",
-      "sale_price_krw": 16000
-    }
-  ],
-  "in_flight": {
-    "id": 97861,
-    "status": "CLAIMED",
-    "run_id": "46814692638",
-    "at": "2026-12-02T05:07:17.113307+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12801,6 +12786,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T04:17:27.558741+00:00",
       "run_id": "46808558104"
+    },
+    "97861": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C-%EB%AC%B4%EB%9D%BC%EB%B2%A8-370ml-24%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P2nKBR3P?from=write",
+      "posted_at_utc": "2026-12-02T05:05:56+00:00",
+      "product_id": "6955197525",
+      "item_id": "17771296119",
+      "vendor_item_id": null,
+      "at": "2026-12-02T05:07:36.505908+00:00",
+      "run_id": "46814692638"
     }
   },
   "skipped_non_coupang": 1430,
