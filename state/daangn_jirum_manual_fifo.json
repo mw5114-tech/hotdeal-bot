@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97888,
-  "pending": [
-    {
-      "id": 97888,
-      "source_post_url": "https://t.me/jirum/97888",
-      "original_purchase_url": "https://link.coupang.com/a/i9lPlMPFy8",
-      "source_text": "☆특가 18,900원\n소바바 소이허니 순살치킨 600g x 2봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9lPlMPFy8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T07:59:34+00:00",
-      "title": "☆특가 18,900원",
-      "sale_price_krw": 18900
-    }
-  ],
-  "in_flight": {
-    "id": 97888,
-    "status": "CLAIMED",
-    "run_id": "46837351042",
-    "at": "2026-12-02T08:01:26.830623+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12940,6 +12925,16 @@
       "item_id": "542019527",
       "vendor_item_id": null,
       "at": "2026-12-02T08:01:22.457734+00:00",
+      "run_id": "46837351042"
+    },
+    "97888": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%86%8C%EB%B0%94%EB%B0%94-%EC%86%8C%EC%9D%B4%ED%97%88%EB%8B%88-%EC%88%9C%EC%82%B4%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-600g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dzrManpd?from=write",
+      "posted_at_utc": "2026-12-02T07:59:34+00:00",
+      "product_id": "8262847619",
+      "item_id": "24381679276",
+      "vendor_item_id": null,
+      "at": "2026-12-02T08:01:46.047422+00:00",
       "run_id": "46837351042"
     }
   },
