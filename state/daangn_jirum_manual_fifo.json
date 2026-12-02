@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97850,
-  "pending": [
-    {
-      "id": 97850,
-      "source_post_url": "https://t.me/jirum/97850",
-      "original_purchase_url": "https://link.coupang.com/a/i8Xu5DqriC",
-      "source_text": "☆특가 6,730원\n곰표 자일리톨 캔디, 35g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8Xu5DqriC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T02:19:08+00:00",
-      "title": "☆특가 6,730원",
-      "sale_price_krw": 6730
-    }
-  ],
-  "in_flight": {
-    "id": 97850,
-    "status": "CLAIMED",
-    "run_id": "46794203737",
-    "at": "2026-12-02T02:20:20.982029+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12701,6 +12686,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T01:37:39.435715+00:00",
       "run_id": "46788612401"
+    },
+    "97850": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%ED%91%9C-%EC%9E%90%EC%9D%BC%EB%A6%AC%ED%86%A8-%EC%BA%94%EB%94%94-35g-3%EA%B0%9C-15%ED%95%A0%EC%9D%B8-daD13r8P?from=write",
+      "posted_at_utc": "2026-12-02T02:19:08+00:00",
+      "product_id": "7276525278",
+      "item_id": "18785744513",
+      "vendor_item_id": null,
+      "at": "2026-12-02T02:20:39.276730+00:00",
+      "run_id": "46794203737"
     }
   },
   "skipped_non_coupang": 1429,
