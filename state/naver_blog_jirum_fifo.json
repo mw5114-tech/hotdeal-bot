@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97931,
-  "pending": [
-    {
-      "id": 97931,
-      "source_message_id": 97931,
-      "source_post_url": "https://t.me/jirum/97931",
-      "original_purchase_url": "https://link.coupang.com/a/i9RcShP7wy",
-      "title": "☆특가 8,980원",
-      "source_text": "☆특가 8,980원\n마이산 맥반석 구운란 30구\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9RcShP7wy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8980,
-      "posted_at_utc": "2026-12-02T15:18:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4015,6 +4004,10 @@
     "97930": {
       "url": "https://blog.naver.com/mw5114/224501945710",
       "at": "2026-12-02T15:20:39.307006+00:00"
+    },
+    "97931": {
+      "url": "https://blog.naver.com/mw5114/224501946640",
+      "at": "2026-12-02T15:21:38.382451+00:00"
     }
   },
   "skipped": {
@@ -4795,12 +4788,7 @@
       "at": "2026-12-02T10:54:23.009855+00:00"
     }
   },
-  "in_flight": {
-    "id": 97931,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46912917553",
-    "at": "2026-12-02T15:20:53.978109+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
