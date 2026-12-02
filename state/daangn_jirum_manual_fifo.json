@@ -3,15 +3,6 @@
   "last_scanned_id": 97891,
   "pending": [
     {
-      "id": 97889,
-      "source_post_url": "https://t.me/jirum/97889",
-      "original_purchase_url": "https://link.coupang.com/a/i9lWDhw3Jl",
-      "source_text": "☆특가 9,900원\n고추장 진미채 250g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9lWDhw3Jl\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T08:01:12+00:00",
-      "title": "☆특가 9,900원",
-      "sale_price_krw": 9900
-    },
-    {
       "id": 97890,
       "source_post_url": "https://t.me/jirum/97890",
       "original_purchase_url": "https://link.coupang.com/a/i9lX4ZDxJJ",
@@ -30,12 +21,7 @@
       "sale_price_krw": 3750
     }
   ],
-  "in_flight": {
-    "id": 97889,
-    "status": "CLAIMED",
-    "run_id": "46837654513",
-    "at": "2026-12-02T08:02:41.155937+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12969,6 +12955,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T08:01:46.047422+00:00",
       "run_id": "46837351042"
+    },
+    "97889": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%A0%EC%B6%94%EC%9E%A5%EC%A7%84%EB%AF%B8%EC%B1%84-250g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dpYwOv0j?from=write",
+      "posted_at_utc": "2026-12-02T08:01:12+00:00",
+      "product_id": "5774110097",
+      "item_id": "9819736738",
+      "vendor_item_id": null,
+      "at": "2026-12-02T08:02:59.347589+00:00",
+      "run_id": "46837654513"
     }
   },
   "skipped_non_coupang": 1443,
