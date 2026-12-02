@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97847,
-  "pending": [],
+  "last_scanned_id": 97850,
+  "pending": [
+    {
+      "id": 97850,
+      "source_post_url": "https://t.me/jirum/97850",
+      "original_purchase_url": "https://link.coupang.com/a/i8Xu5DqriC",
+      "source_text": "☆특가 6,730원\n곰표 자일리톨 캔디, 35g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i8Xu5DqriC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-02T02:19:08+00:00",
+      "title": "☆특가 6,730원",
+      "sale_price_krw": 6730
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -12688,7 +12698,7 @@
       "run_id": "46788612401"
     }
   },
-  "skipped_non_coupang": 1427,
+  "skipped_non_coupang": 1429,
   "skipped_expired": {
     "94789": {
       "status": "POSTED_AT_UNKNOWN",
