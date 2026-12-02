@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97900,
+  "last_scanned_id": 97906,
   "pending": [
     {
       "id": 97900,
@@ -11,6 +11,15 @@
       "title": "☆특가 11,900원",
       "sale_price_krw": 11900,
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 97906,
+      "source_post_url": "https://t.me/jirum/97906",
+      "original_purchase_url": "https://link.coupang.com/a/i9vdcCDfiK",
+      "source_text": "☆특가 17,730원\n호주산 부채살 스테이크용 (냉장) 600g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9vdcCDfiK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-02T10:10:53+00:00",
+      "title": "☆특가 17,730원",
+      "sale_price_krw": 17730
     }
   ],
   "in_flight": null,
@@ -13049,7 +13058,7 @@
       "run_id": "46854301582"
     }
   },
-  "skipped_non_coupang": 1443,
+  "skipped_non_coupang": 1448,
   "skipped_expired": {
     "94789": {
       "status": "POSTED_AT_UNKNOWN",
