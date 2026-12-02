@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97939,
-  "pending": [
-    {
-      "id": 97939,
-      "source_post_url": "https://t.me/jirum/97939",
-      "original_purchase_url": "https://link.coupang.com/a/i9Tzo2yKya",
-      "source_text": "☆특가 1,480원\n풀무원 한끼 계란 연두부 118g x 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9Tzo2yKya\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T15:51:44+00:00",
-      "title": "☆특가 1,480원",
-      "sale_price_krw": 1480
-    }
-  ],
-  "in_flight": {
-    "id": 97939,
-    "status": "CLAIMED",
-    "run_id": "46919654718",
-    "at": "2026-12-02T15:52:37.859640+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13301,6 +13286,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T15:51:59.339061+00:00",
       "run_id": "46919381606"
+    },
+    "97939": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%ED%95%9C%EB%81%BC-%EA%B3%84%EB%9E%80-%EC%97%B0%EB%91%90%EB%B6%80-118g-2%EA%B0%9C-55%ED%95%A0%EC%9D%B8-PN2pL42P?from=write",
+      "posted_at_utc": "2026-12-02T15:51:44+00:00",
+      "product_id": "7471186459",
+      "item_id": "19495332944",
+      "vendor_item_id": null,
+      "at": "2026-12-02T15:52:57.660977+00:00",
+      "run_id": "46919654718"
     }
   },
   "skipped_non_coupang": 1457,
