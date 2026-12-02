@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97856,
-  "pending": [
-    {
-      "id": 97856,
-      "source_post_url": "https://t.me/jirum/97856",
-      "original_purchase_url": "https://link.coupang.com/a/i81SUpqKYK",
-      "source_text": "☆특가 12,860원\n코카콜라 제로제로, 350ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i81SUpqKYK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T03:20:29+00:00",
-      "title": "☆특가 12,860원",
-      "sale_price_krw": 12860
-    }
-  ],
-  "in_flight": {
-    "id": 97856,
-    "status": "CLAIMED",
-    "run_id": "46801903095",
-    "at": "2026-12-02T03:21:56.096288+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12761,6 +12746,16 @@
       "vendor_item_id": null,
       "at": "2026-12-02T03:05:19.388633+00:00",
       "run_id": "46799769279"
+    },
+    "97856": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C-%EC%A0%9C%EB%A1%9C-350ml-24%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dQzEaJQj?from=write",
+      "posted_at_utc": "2026-12-02T03:20:29+00:00",
+      "product_id": "7566747125",
+      "item_id": "24967111280",
+      "vendor_item_id": null,
+      "at": "2026-12-02T03:22:15.468432+00:00",
+      "run_id": "46801903095"
     }
   },
   "skipped_non_coupang": 1429,
