@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97859,
-  "pending": [
-    {
-      "id": 97859,
-      "source_post_url": "https://t.me/jirum/97859",
-      "original_purchase_url": "https://link.coupang.com/a/i85MakIC1Q",
-      "source_text": "☆특가 11,990원\n토레타 제로 이온음료, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/i85MakIC1Q\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T04:14:56+00:00",
-      "title": "☆특가 11,990원",
-      "sale_price_krw": 11990
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3473,6 +3463,12 @@
       "display_pct": 30,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-02T04:16:40.692188+00:00"
+    },
+    "97859": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 35,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-02T04:16:49.459347+00:00"
     }
   }
 }
