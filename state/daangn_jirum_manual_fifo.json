@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97876,
-  "pending": [
-    {
-      "id": 97876,
-      "source_post_url": "https://t.me/jirum/97876",
-      "original_purchase_url": "https://link.coupang.com/a/i9a5RYERYO",
-      "source_text": "☆특가 169,950원 (22.8% 할인)\n엑사이더 큐브바이크2 실내자전거 EB730 화이트\n📌 가격 현황\n- 정상가: 220,000원\n- 할인: 50,050원\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9a5RYERYO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T05:29:21+00:00",
-      "title": "엑사이더 큐브바이크2 실내자전거 EB730 화이트",
-      "sale_price_krw": 169950
-    }
-  ],
-  "in_flight": {
-    "id": 97876,
-    "status": "CLAIMED",
-    "run_id": "46817525422",
-    "at": "2026-12-02T05:30:21.499280+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12831,6 +12816,16 @@
       "vendor_item_id": "3275016284",
       "at": "2026-12-02T05:14:53.445740+00:00",
       "run_id": "46815600667"
+    },
+    "97876": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%91%EC%82%AC%EC%9D%B4%EB%8D%94-%ED%81%90%EB%B8%8C%EB%B0%94%EC%9D%B4%ED%81%AC2-%EC%8B%A4%EB%82%B4%EC%9E%90%EC%A0%84%EA%B1%B0-EB730-%ED%99%94%EC%9D%B4%ED%8A%B8-20%ED%95%A0%EC%9D%B8-dDWZ05yP?from=write",
+      "posted_at_utc": "2026-12-02T05:29:21+00:00",
+      "product_id": "9328677842",
+      "item_id": "27655511224",
+      "vendor_item_id": null,
+      "at": "2026-12-02T05:30:40.272104+00:00",
+      "run_id": "46817525422"
     }
   },
   "skipped_non_coupang": 1442,
