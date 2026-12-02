@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97919,
-  "pending": [
-    {
-      "id": 97919,
-      "source_message_id": 97919,
-      "source_post_url": "https://t.me/jirum/97919",
-      "original_purchase_url": "https://link.coupang.com/a/i9OnotNqbk",
-      "title": "☆특가 13,900원",
-      "source_text": "☆특가 13,900원\n조지아 오리지널 커피 240ml x 30캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9OnotNqbk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13900,
-      "posted_at_utc": "2026-12-02T14:39:04+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4003,6 +3992,10 @@
     "97918": {
       "url": "https://blog.naver.com/mw5114/224501905149",
       "at": "2026-12-02T14:39:36.566685+00:00"
+    },
+    "97919": {
+      "url": "https://blog.naver.com/mw5114/224501906370",
+      "at": "2026-12-02T14:40:47.879380+00:00"
     }
   },
   "skipped": {
@@ -4783,12 +4776,7 @@
       "at": "2026-12-02T10:54:23.009855+00:00"
     }
   },
-  "in_flight": {
-    "id": 97919,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "46904704411",
-    "at": "2026-12-02T14:40:02.865880+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
