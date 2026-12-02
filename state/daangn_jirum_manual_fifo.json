@@ -3,16 +3,6 @@
   "last_scanned_id": 97906,
   "pending": [
     {
-      "id": 97900,
-      "source_post_url": "https://t.me/jirum/97900",
-      "original_purchase_url": "https://link.coupang.com/a/i9tZXp4iRM",
-      "source_text": "☆특가 11,900원\n세모수 낙지젓 400g\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9tZXp4iRM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T09:53:54+00:00",
-      "title": "☆특가 11,900원",
-      "sale_price_krw": 11900,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 97906,
       "source_post_url": "https://t.me/jirum/97906",
       "original_purchase_url": "https://link.coupang.com/a/i9vdcCDfiK",
@@ -22,12 +12,7 @@
       "sale_price_krw": 17730
     }
   ],
-  "in_flight": {
-    "id": 97900,
-    "status": "CLAIMED",
-    "run_id": "46858705775",
-    "at": "2026-12-02T10:12:22.522248+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -13061,6 +13046,16 @@
       "vendor_item_id": "83810378449",
       "at": "2026-12-02T09:46:45.366355+00:00",
       "run_id": "46854301582"
+    },
+    "97900": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%B8%EB%AA%A8%EC%88%98-%EB%82%99%EC%A7%80%EC%A0%93-400g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A3oKJ3OA?from=write",
+      "posted_at_utc": "2026-12-02T09:53:54+00:00",
+      "product_id": "7544165069",
+      "item_id": "19839102317",
+      "vendor_item_id": null,
+      "at": "2026-12-02T10:12:42.044518+00:00",
+      "run_id": "46858705775"
     }
   },
   "skipped_non_coupang": 1448,
