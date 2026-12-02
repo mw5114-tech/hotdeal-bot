@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97891,
-  "pending": [
-    {
-      "id": 97891,
-      "source_post_url": "https://t.me/jirum/97891",
-      "original_purchase_url": "https://link.coupang.com/a/i9lZYaUIma",
-      "source_text": "☆특가 3,750원\nCJ 바삭칩 고소한맛 고단백 쌀과자 45g x 3봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/i9lZYaUIma\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-02T08:01:57+00:00",
-      "title": "☆특가 3,750원",
-      "sale_price_krw": 3750
-    }
-  ],
-  "in_flight": {
-    "id": 97891,
-    "status": "CLAIMED",
-    "run_id": "46837654513",
-    "at": "2026-12-02T08:03:24.651460+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -12970,6 +12955,16 @@
       "item_id": "28337200172",
       "vendor_item_id": null,
       "at": "2026-12-02T08:03:21.189716+00:00",
+      "run_id": "46837654513"
+    },
+    "97891": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-CJ-%EB%B0%94%EC%82%AD%EC%B9%A9-%EA%B3%A0%EC%86%8C%ED%95%9C%EB%A7%9B-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EC%8C%80%EA%B3%BC%EC%9E%90-3%EA%B0%9C-45g-30%ED%95%A0%EC%9D%B8-PBzK0lLP?from=write",
+      "posted_at_utc": "2026-12-02T08:01:57+00:00",
+      "product_id": "8286384515",
+      "item_id": "24304459510",
+      "vendor_item_id": null,
+      "at": "2026-12-02T08:03:42.397729+00:00",
       "run_id": "46837654513"
     }
   },
