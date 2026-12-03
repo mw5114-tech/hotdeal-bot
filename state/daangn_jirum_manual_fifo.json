@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97962,
-  "pending": [
-    {
-      "id": 97962,
-      "source_post_url": "https://t.me/jirum/97962",
-      "original_purchase_url": "https://link.coupang.com/a/jaBS47frhc",
-      "source_text": "☆특가 7,980원\n올곧 바바김밥 참치마요김밥 (냉동), 4개, 240g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaBS47frhc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T02:11:54+00:00",
-      "title": "☆특가 7,980원",
-      "sale_price_krw": 7980
-    }
-  ],
-  "in_flight": {
-    "id": 97962,
-    "status": "CLAIMED",
-    "run_id": "47017816577",
-    "at": "2026-12-03T02:13:39.915935+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2894,6 +2879,16 @@
       "item_id": "15337089292",
       "vendor_item_id": null,
       "at": "2026-12-03T02:13:29.694278+00:00",
+      "run_id": "47017816577"
+    },
+    "97962": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%AC%EA%B3%A7-%EB%B0%94%EB%B0%94%EA%B9%80%EB%B0%A5-%EC%B0%B8%EC%B9%98%EB%A7%88%EC%9A%94%EA%B9%80%EB%B0%A5-%EB%83%89%EB%8F%99-4%EA%B0%9C-240g-45%ED%95%A0%EC%9D%B8-dpYw1QXj?from=write",
+      "posted_at_utc": "2026-12-03T02:11:54+00:00",
+      "product_id": "6661512528",
+      "item_id": "19233774451",
+      "vendor_item_id": null,
+      "at": "2026-12-03T02:13:57.002993+00:00",
       "run_id": "47017816577"
     }
   },
