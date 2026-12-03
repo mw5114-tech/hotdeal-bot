@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98096,
-  "pending": [],
+  "last_scanned_id": 98106,
+  "pending": [
+    {
+      "id": 98106,
+      "source_post_url": "https://t.me/jirum/98106",
+      "original_purchase_url": "https://link.coupang.com/a/jbtv8LZOj6",
+      "source_text": "5,600원 (어미새)\n베리픽스 운동밴드 5종 세트 5,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbtv8LZOj6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T14:43:25+00:00",
+      "title": "베리픽스 운동밴드 5종 세트",
+      "sale_price_krw": 5600,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/v8KcdocEI38GoNSzZIpI8IM3m9rPuKVN3CBM6MDbS6aY92ZxEeuqAiKsjygE6_UQNsmR-O5VrE4tDmtXw5-rGg7U7esV30eu71AiP_nOFi3Qk0bRBHlRsp7yr0EuQ4sNAu9BzTO8wcAgsTRiefAlUH3DxHQRBrxXHvDH0jhOJ8kYTP8U3ija4WK1PRQ-RFxSsWT4MaCdPjEp5RZs9l6ON9hhTQeKYgqvCvi6QLkwcExxUtvtzQ8TigclsBf6kNckLkRIuuI3WsDGCuHv1utIu2sosHzZKNV-YvwPmtA3xPH_LnmwtcuxdoftO4B0QHUtvZV2ClDb2qsfkHzSixXF-A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3452,7 +3464,7 @@
       "run_id": "47111554608"
     }
   },
-  "skipped_non_coupang": 1526,
+  "skipped_non_coupang": 1535,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
