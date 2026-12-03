@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98086,
-  "pending": [
-    {
-      "id": 98086,
-      "source_post_url": "https://t.me/jirum/98086",
-      "original_purchase_url": "https://link.coupang.com/a/jbetAPhoGW",
-      "source_text": "☆특가 8,970원\n켈로그 첵스초코 오곡 시리얼 1.2kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbetAPhoGW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:11:54+00:00",
-      "title": "켈로그 첵스초코 오곡 시리얼 1.2kg",
-      "sale_price_krw": 8970
-    }
-  ],
-  "in_flight": {
-    "id": 98086,
-    "status": "CLAIMED",
-    "run_id": "47093630960",
-    "at": "2026-12-03T11:13:01.987248+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3405,6 +3390,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T11:11:42.340971+00:00",
       "run_id": "47093349878"
+    },
+    "98086": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%B5%EC%8A%A4%EC%B4%88%EC%BD%94-%EC%98%A4%EA%B3%A1%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%8B%9C%EB%A6%AC%EC%96%BC-12kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pxqk4kzd?from=write",
+      "posted_at_utc": "2026-12-03T11:11:54+00:00",
+      "product_id": "6714273287",
+      "item_id": "154877",
+      "vendor_item_id": null,
+      "at": "2026-12-03T11:13:19.976827+00:00",
+      "run_id": "47093630960"
     }
   },
   "skipped_non_coupang": 1522,
