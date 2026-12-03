@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98039,
-  "pending": [
-    {
-      "id": 98039,
-      "source_message_id": 98039,
-      "source_post_url": "https://t.me/jirum/98039",
-      "original_purchase_url": "https://link.coupang.com/a/ja2zN0ACSy",
-      "title": "오리온 도도한나쵸 사워크림 앤 어니언맛, 92g, 12개",
-      "source_text": "10,720원 (아카라이브)\n오리온 도도한나쵸 사워크림 앤 어니언맛, 92g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2zN0ACSy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10720,
-      "posted_at_utc": "2026-12-03T08:26:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4251,6 +4240,10 @@
     "98038": {
       "url": "https://blog.naver.com/mw5114/224502911152",
       "at": "2026-12-03T08:28:18.136766+00:00"
+    },
+    "98039": {
+      "url": "https://blog.naver.com/mw5114/224502912455",
+      "at": "2026-12-03T08:29:16.879598+00:00"
     }
   },
   "skipped": {
@@ -5086,12 +5079,7 @@
       "at": "2026-12-03T08:26:11.010605+00:00"
     }
   },
-  "in_flight": {
-    "id": 98039,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47066455362",
-    "at": "2026-12-03T08:28:33.551020+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
