@@ -244,5 +244,38 @@ class AutomatedDefaultTests(unittest.TestCase):
         self.assertNotIn("% 혜택", out["caption"]["caption"])
 
 
+class NewSourceIdentityTests(unittest.TestCase):
+    def test_two_hops_keep_exact_option(self):
+        from gh_only.default_deal_automation import resolve_identity
+        with patch("gh_only.default_deal_automation.one_hop", side_effect=[
+            {"result": "ADDITIONAL_HOP_NEEDED", "next_url": "https://coupa.ng/abc"},
+            {"result": "DIRECT_PRODUCT_ID_CANDIDATE", "product_id": PID,
+             "item_id": IID, "vendor_item_id": VID},
+        ]) as hop:
+            result = resolve_identity(SOURCE)
+        self.assertEqual(result["status"], "EXACT_ITEM_IDENTIFIED")
+        self.assertEqual(result["item_id"], IID)
+        self.assertEqual(hop.call_count, 2)
+
+    def test_unresolved_and_untrusted_redirect_fail_closed(self):
+        from gh_only.default_deal_automation import resolve_identity
+        with patch("gh_only.default_deal_automation.one_hop", return_value={
+                "result": "DIRECT_PRODUCT_ID_CANDIDATE", "product_id": PID,
+                "item_id": None}):
+            self.assertEqual(resolve_identity(SOURCE)["status"], "EXACT_ITEM_ID_MISSING")
+        with patch("gh_only.default_deal_automation.one_hop", return_value={
+                "result": "ADDITIONAL_HOP_NEEDED", "next_url": "https://evil.example/a/abc"}) as hop:
+            self.assertNotEqual(resolve_identity(SOURCE)["status"], "EXACT_ITEM_IDENTIFIED")
+            self.assertEqual(hop.call_count, 1)
+
+    def test_new_and_legacy_titles_and_prices(self):
+        from gh_only.daangn_draft import normalized_title
+        from gh_only.pipeline import price_info
+        text = "5,860원 (어미새)\n삼양 까르보불닭소스, 2개, 200g 5,860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaS4vZ8Nhc"
+        self.assertEqual(normalized_title(text), "삼양 까르보불닭소스, 2개, 200g")
+        self.assertEqual(price_info(text)["sale_price_krw"], 5860)
+        self.assertEqual(normalized_title("☆특가 11,900원\n상품명"), "상품명")
+
+
 if __name__=="__main__":
     unittest.main()
