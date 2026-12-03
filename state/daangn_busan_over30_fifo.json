@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 97990,
-  "pending": [],
+  "last_scanned_id": 97993,
+  "pending": [
+    {
+      "id": 97992,
+      "source_post_url": "https://t.me/jirum/97992",
+      "original_purchase_url": "https://link.coupang.com/a/jaPzra1zNY",
+      "source_text": "아카라이브 9,480원\n오곡으로 만든 첵스초코 쿠키앤크림 시리얼, 420g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaPzra1zNY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T05:24:45+00:00",
+      "title": "아카라이브 9,480원",
+      "sale_price_krw": 9480,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/iEkJVgYh_IQ90j6yMcB-rxkFzt0gaOZUIIqjmC3ANdXFAnVPmpSLQ5TjqIsJD9jZfucHwApSCnW4x7Q4qSBepzPQ6tPC3l6hie5ewsVQ8FHEaJGU1GtDk2Jsi5EC6wM6ettD_WXldJS783TAyClOV9L3kFNNjdeX3m2mUOJNIAvMFxd9j15PII2Jmb9WNOcijXg8_CLAzQQoK--NbgqMJBgQPt4F82L4IokuhO1SBLuyf8crGWBRzUxb4eK_BHCxXEw-5LaeDjXE3xWPTJxpPJEOl9V9nsJSaL_Frt01KpxrCC5Y3T7DCwpMW4j5pkK5nJb1rI83ZsLUOuMryhghNQ.jpg"
+    },
+    {
+      "id": 97993,
+      "source_post_url": "https://t.me/jirum/97993",
+      "original_purchase_url": "https://link.coupang.com/a/jaPzqiwAPA",
+      "source_text": "아카라이브 15,960원\n데체코 스파게티, 1kg, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaPzqiwAPA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T05:24:49+00:00",
+      "title": "아카라이브 15,960원",
+      "sale_price_krw": 15960,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/aI5jdLFXzTsUimfINLSyNw8GSi3EjAiBjy363FZhEd6E4484PeqPo6fAtKxk54cuWvnn-iJXzrXSsKztjsfId4Z9sUNcRXpK3tU_2EtAQoepeoeDeXwwDCJJTCFQRYU1aG1pkt6sJ2X5V0wqZq0ODRdz-4DWL1Ui3M0BYh0ROIphYdpxXxSWL_-7GhzDltXImlfu9RRuDM5zZOoFxO3__lXMGXd_R5JAnO0N5xNwLXGEwj3VLaEWh0A3jxY0KdbyBk-kxx_JHihsz_kusfADYMxbhyqaBU5kiAPGKSeHr2mLBOJfEth9bJUq1jRFzOJBB3908Zx_3ghmS_nCA-r3MA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1084,7 +1107,7 @@
       "run_id": "47041591335"
     }
   },
-  "skipped_non_coupang": 385,
+  "skipped_non_coupang": 386,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
