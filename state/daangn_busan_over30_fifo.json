@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97994,
-  "pending": [
-    {
-      "id": 97994,
-      "source_post_url": "https://t.me/jirum/97994",
-      "original_purchase_url": "https://link.coupang.com/a/jaPDRLjxQq",
-      "source_text": "아카라이브 8,040원\n웰치스 제로 그레이프맛, 1.5L, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaPDRLjxQq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T05:25:25+00:00",
-      "title": "아카라이브 8,040원",
-      "sale_price_krw": 8040,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/s2u302KWAlstOPWQWOEa2_3ZW3HXwhRgFLx2RW2Vku8JLwUBr8ZCp3vJvw4GIdz7wnVs4iambFqAYhtndNZ0rIM1MFvBT1CEYlgAA6eGZ7Qo28EXdeaz7DV0BOmEkdZe5WtXBpQ7vwXHUOWHZybuJTV7IBWLG0EV7XgFgQeqQsvptD_xSYxxnDB1ZPCGOSyt3lXbRaXIVx2YnaqylQRBBdnUJNVcU3u9vhQMwP7wA03Qu21cQkgCxflOZY8B7oug0pl2mMC5YAgAAVY6ZNngau9Og3sdqrUbBzWASIz26-RCIbHadJ6-8IvgitovG8W_x6hnpN5001un8x4fnFJGfQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4132,6 +4120,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-03T05:25:56.322543+00:00"
+    },
+    "97994": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-03T05:27:17.435884+00:00"
     }
   }
 }
