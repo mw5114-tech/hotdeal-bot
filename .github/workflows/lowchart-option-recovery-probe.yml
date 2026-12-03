@@ -20,42 +20,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python -m unittest -v gh_only.test_lowchart_option_recovery gh_only.test_naver_blog_jirum gh_only.test_jirum_manual_queue gh_only.test_telegram_404_sale_only
       - run: |
-          pip install -q playwright==1.64.1 pillow
+          pip install -q playwright==1.64.1
           python -m playwright install chromium
-      - name: Retry exact Tonkatsu sauce price photo and native chart without publishing
-        env:
-          JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'
-          JIRUM_LOWCHART_CHART_IMAGE_ENABLED: 'true'
+      - name: Check exact hat and soup sources read only
         run: |
           python - <<'PY'
-          import json, tempfile
-          from pathlib import Path
+          import json
+          from gh_only.jirum_manual_queue import fetch_exact_source_post
           from gh_only.default_deal_automation import resolve_identity
+          from gh_only.lowchart_option_recovery import recover_identity
+          from gh_only.daangn_draft import normalized_title
           from gh_only.lowchart_price_reference import fetch_one
-          from gh_only.lowchart_product_photo import lookup_exact_item_photo, download_exact_photo
-          from gh_only.lowchart_chart_capture import capture_chart_image
-          from playwright.sync_api import sync_playwright
-          link = "https://link.coupang.com/a/jaWRlcJEPY"
-          title = "오뚜기 참깨 돈까스 소스, 470g, 3개"
-          identity = resolve_identity(link)
-          print("SOURCE_IDENTITY",json.dumps(identity),flush=True)
-          assert identity.get("product_id") == "7750928700" and identity.get("item_id") == "17905187333"
-          h = fetch_one("7750928700","17905187333",("오뚜기","참깨","470g","3개"),6520)
-          print("PRICE_RESULT",json.dumps(h,ensure_ascii=False),flush=True)
-          photo = lookup_exact_item_photo(identity,title)
-          print("PHOTO_LOOKUP",json.dumps({k:photo.get(k) for k in ("status","og_title","lowchart_title_verified")},ensure_ascii=False),flush=True)
-          with tempfile.TemporaryDirectory() as temp:
-              out = Path(temp)
-              if photo.get("og_image"):
-                  saved = download_exact_photo(photo["og_image"],out,98012)
-                  print("PHOTO_DOWNLOAD",json.dumps({k:saved.get(k) for k in ("status","bytes")}),flush=True)
-              with sync_playwright() as p:
-                  browser=p.chromium.launch(headless=True)
-                  try:
-                      chart=capture_chart_image(browser,identity,out,98012)
-                      print("CHART_RESULT",json.dumps({"saved":bool(chart),"bytes":chart.stat().st_size if chart else 0}),flush=True)
-                  finally:
-                      browser.close()
-          print("NO_EXTERNAL_POST_NO_AFFILIATE_ISSUE")
+          from gh_only.default_deal_automation import get_title_tokens
+          for mid in (98054,98055):
+              row=fetch_exact_source_post(mid)
+              if not row:
+                  print("LIVE_SOURCE_MISSING",mid)
+                  continue
+              link=row["original_purchase_url"]
+              title=normalized_title(row["source_text"]) or row["title"]
+              before=resolve_identity(link)
+              print("LIVE_IDENTITY_BEFORE",mid,json.dumps(before,ensure_ascii=False))
+              after=recover_identity(before,link,title)
+              print("LIVE_IDENTITY_AFTER",mid,json.dumps(after,ensure_ascii=False))
+              if after.get("status")=="EXACT_ITEM_IDENTIFIED":
+                  h=fetch_one(after["product_id"],after["item_id"],get_title_tokens(title),row["sale_price_krw"])
+                  print("LIVE_LOWCHART",mid,json.dumps({k:h.get(k) for k in ("http_status","reason","observed_average_krw","page_title","usable_historical_reference")},ensure_ascii=False))
+          print("NO_EXTERNAL_POST")
           PY

@@ -1566,10 +1566,8 @@ class NewDaangnSourceIdentityTests(unittest.TestCase):
                  "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
                  "post_url": "https://cafe.daangn.com/posts/94745",
                  "submit_attempted": True}) as publish:
-            self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
-            self.assertEqual(store.value["pending"][0]["identity_prepare_failure_count"], 1)
-            publish.assert_not_called()
-            self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+            with patch("gh_only.jirum_manual_queue.time.sleep"):
+                self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
             publish.assert_called_once()
         self.assertEqual(store.value["skipped_unverifiable"]["94744"]["status"],
                          "SOURCE_EXACT_ITEM_UNRESOLVED")

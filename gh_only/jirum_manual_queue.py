@@ -1590,6 +1590,25 @@ def check_run_trigger() -> None:
         raise RuntimeError("NOT_MAIN_FIRST_ATTEMPT_OR_WRONG_EVENT")
 
 
+def await_identity_retry_checkpoint(store, source_id: int, *, sleeper=None) -> dict | None:
+    """Read-only barrier: a failed pre-submit identity attempt is durable."""
+    sleeper = sleeper or time.sleep
+    for attempt in range(6):
+        current, _ = store.read()
+        if (current["in_flight"] is not None or not current["pending"]
+                or current["pending"][0]["id"] != source_id):
+            raise RuntimeError("IDENTITY_RETRY_QUEUE_CHANGED_NO_POST")
+        count = current["pending"][0].get("identity_prepare_failure_count", 0)
+        if count == 1:
+            return current
+        if count != 0:
+            raise RuntimeError("IDENTITY_RETRY_COUNTER_INVALID")
+        if attempt < 5:
+            sleeper(1)
+    print("IDENTITY_RETRY_CHECKPOINT_NOT_VISIBLE_SAFE_STOP")
+    return None
+
+
 def publish_pending(store: GithubState, *, drain: bool = False,
                     clock=None) -> int:
     """Publish FIFO entries sequentially; checkpoint after EVERY verified post.
@@ -1719,7 +1738,19 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                     head["identity_prepare_failure_count"] = 1
                     store.write(latest, sha, "state: defer unresolved Daangn source identity once")
                     print("DAANGN_SOURCE_IDENTITY_DEFERRED source_id=" + str(source_id))
-                    return 0
+                    # Keep strict FIFO order. If newer deals are waiting,
+                    # spend the second bounded pre-submit attempt now.
+                    if not drain or len(latest["pending"]) < 2:
+                        return 0
+                    confirmed = await_identity_retry_checkpoint(store, source_id)
+                    if confirmed is None:
+                        return 0
+                    time.sleep(3)
+                    if clock() - started >= DRAIN_TIME_BUDGET_SECONDS:
+                        return 0
+                    verified_checkpoint_state = confirmed
+                    print("DAANGN_IDENTITY_RETRY_WITH_BACKLOG source_id=" + str(source_id))
+                    continue
                 verified_checkpoint_state = archive_unverifiable(
                     store, source_id, "SOURCE_EXACT_ITEM_UNRESOLVED")
                 image_skip_receipts[source_id] = verified_checkpoint_state["skipped_unverifiable"][str(source_id)]

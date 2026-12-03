@@ -910,7 +910,12 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         "gap_seconds": BATCH_POST_GAP_SECONDS,
         "max_elapsed_seconds": BATCH_MAX_ELAPSED_SECONDS,
     }))
-    for _ in range(max_posts):
+    identity_skips = set()
+    # Allow bounded pre-submit identity retries without consuming the
+    # six-success publication cap. A one-item manual batch is unchanged.
+    for _ in range(max_posts * 2 if max_posts > 1 else 1):
+        if len(published_ids) >= max_posts:
+            break
         elapsed = time.monotonic() - started
         if elapsed > BATCH_MAX_ELAPSED_SECONDS - BATCH_MIN_NEXT_POST_BUDGET_SECONDS:
             print("NAVER_BATCH_TIME_BUDGET_STOP")
@@ -934,6 +939,10 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
             break
         # Never reuse an older cached queue snapshot for the next article.
         # Every previous receipt in this run must still be visible.
+        if any(str(i) not in state["skipped"] or any(p["id"] == i for p in state["pending"])
+               for i in identity_skips):
+            print("NAVER_IDENTITY_SKIP_NOT_VISIBLE_SAFE_STOP")
+            break
         if any(str(i) not in state["published"] for i in published_ids):
             print("NAVER_BATCH_PREVIOUS_CHECKPOINT_NOT_VISIBLE_SAFE_STOP")
             break
@@ -957,8 +966,16 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         except UnresolvedSourceIdentity as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_IDENTITY_SOURCE_CHANGED")
-            if checkpoint_pre_submit_identity_unavailable(store, oldest_id) == "DEFERRED":
-                break
+            status = checkpoint_pre_submit_identity_unavailable(store, oldest_id)
+            if status == "DEFERRED":
+                if max_posts == 1 or len(state["pending"]) < 2:
+                    break
+                if old.await_identity_retry_checkpoint(store, oldest_id) is None:
+                    break
+                time.sleep(3)
+                print("NAVER_IDENTITY_RETRY_WITH_BACKLOG source_id=" + str(oldest_id))
+            else:
+                identity_skips.add(oldest_id)
             continue
         except NaverPreSubmitPhotoUnavailable as exc:
             if exc.source_id != oldest_id:

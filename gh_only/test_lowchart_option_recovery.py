@@ -30,3 +30,22 @@ class RecoveryTests(unittest.TestCase):
     def test_exact_existing_identity_never_searches(self):
         identity={"status":"EXACT_ITEM_IDENTIFIED","product_id":P,"item_id":I}
         self.assertEqual(recover_identity(identity,"link",T,lowchart=lambda *a:self.fail("must not search")),identity)
+
+
+    def test_descriptive_clothing_search_requires_exact_vendor(self):
+        title = "[쿠팡] 귀달이 방한모자 체크 트루퍼햇 남녀공용 (13,900원/무료)"
+        name = "귀달이 방한모자 체크 트루퍼햇 남녀공용"
+        identity = {"status":"EXACT_ITEM_ID_MISSING","product_id":"9812425006","item_id":None,"vendor_item_id":"123456789"}
+        row = {"item_id":"1234567890","vendor_item_id":"123456789","title":name,"method":"PUBLIC_INDEXED_COUPANG_OPTION"}
+        calls = []
+        def search(link, title, pid):
+            calls.append(title)
+            return [], "OK"
+        self.assertEqual(recover_identity(identity,"link",title,lowchart=search,indexed=lambda *a:[row])["item_id"],row["item_id"])
+        self.assertEqual(calls,[name])
+        self.assertEqual(recover_identity(identity,"link",title,lowchart=search,indexed=lambda *a:[{**row,"vendor_item_id":None}]),identity)
+        no_vendor={**identity,"vendor_item_id":None}
+        self.assertEqual(recover_identity(no_vendor,"link",title,lowchart=search,indexed=lambda *a:[row]),no_vendor)
+        self.assertEqual(recover_identity(identity,"link",title,lowchart=search,indexed=lambda *a:[row,{**row,"item_id":"1234567891"}]),identity)
+        self.assertFalse(exact_title(name,name+" 빨강"))
+        self.assertTrue(exact_title("폰타나 수프 180g x 6개","폰타나 수프, 180g, 6개"))

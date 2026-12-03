@@ -20,17 +20,28 @@ VERIFIED_SEEDS = (
 )
 
 
-def title_key(title):
+def clean_query_title(title):
     if not isinstance(title, str):
-        return None
+        return ""
     title = unicodedata.normalize("NFKC", title).casefold()
+    title = re.sub(r"^\s*\[(?:쿠팡|핫딜)\]\s*", "", title)
+    title = re.sub(r"\s*\([^()]*[\d,]+\s*원[^()]*\)\s*$", "", title)
+    title = re.sub(r"(?<=\d[gGlL])\s*[x×]\s*(?=\d+\s*개)", " ", title)
+    return title.strip()
+
+
+def title_key(title):
+    title = clean_query_title(title)
+    if not title:
+        return None
     title = re.sub(r"\s+[-–]\s+[\d,]+\s*원\s+[-–]\s+로우차트.*$", "", title)
     title = re.sub(r"\s+-\s+[^|]*\|\s*쿠팡\s*$", "", title)
     title = re.sub(r"\s+[\d,]+\s*원\s*$", "", title)
     specs = tuple(sorted(re.sub(r"\s+", "", x) for x in SPEC.findall(title)))
     name = re.sub(r"[\W_]+", "", SPEC.sub(" ", title))
-    # Without explicit option information no recovery by name is allowed.
-    return (name, specs) if len(name) >= 3 and specs else None
+    # A descriptive name without a numeric option may be searched, but
+    # acceptance below additionally requires exact vendor evidence.
+    return (name, specs) if len(name) >= (3 if specs else 6) else None
 
 
 def exact_title(a, b):
@@ -139,6 +150,9 @@ def recover_identity(identity, link, title, *, lowchart=lowchart_candidates, ind
             or not ID.fullmatch(identity["product_id"]) or not title_key(title)):
         return identity
     pid, vendor = identity["product_id"], identity.get("vendor_item_id")
+    key = title_key(title)
+    title = clean_query_title(title)
+    descriptive_only = not key[1]
     if vendor is not None and (not isinstance(vendor, str) or not ID.fullmatch(vendor)):
         return identity
     try:
@@ -146,6 +160,8 @@ def recover_identity(identity, link, title, *, lowchart=lowchart_candidates, ind
     except Exception as exc:
         rows, status = [], "LOWCHART_SEARCH_" + type(exc).__name__
     print("OPTION_RECOVERY_SEARCH_STATUS " + status)
+    if descriptive_only and vendor is None:
+        print("OPTION_RECOVERY_DESCRIPTIVE_REQUIRES_VENDOR")
     try:
         rows = list(rows) + indexed(title, pid, vendor)
     except Exception:
@@ -156,7 +172,8 @@ def recover_identity(identity, link, title, *, lowchart=lowchart_candidates, ind
     for row in rows:
         i, v = row.get("item_id"), row.get("vendor_item_id")
         if (not isinstance(i, str) or not ID.fullmatch(i) or not exact_title(title, row.get("title"))
-                or (vendor is not None and vendor != v)):
+                or (vendor is not None and vendor != v)
+                or (descriptive_only and (not vendor or v != vendor))):
             continue
         valid[i] = row
     # Reject contradictory same-name candidates even if a vendor proof exists.
