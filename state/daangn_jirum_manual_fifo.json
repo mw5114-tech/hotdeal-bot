@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97984,
-  "pending": [
-    {
-      "id": 97984,
-      "source_post_url": "https://t.me/jirum/97984",
-      "original_purchase_url": "https://link.coupang.com/a/jaOpoWg7fo",
-      "source_text": "☆특가 6,770원\n곰곰 광천 들기름 도시락김 5g x 20봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaOpoWg7fo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T05:07:07+00:00",
-      "title": "☆특가 6,770원",
-      "sale_price_krw": 6770
-    }
-  ],
-  "in_flight": {
-    "id": 97984,
-    "status": "CLAIMED",
-    "run_id": "47040303273",
-    "at": "2026-12-03T05:08:16.978893+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3055,6 +3040,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T05:01:20.603929+00:00",
       "run_id": "47039310446"
+    },
+    "97984": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EA%B4%91%EC%B2%9C-%EB%93%A4%EA%B8%B0%EB%A6%84-%EB%8F%84%EC%8B%9C%EB%9D%BD%EA%B9%80-5g-20%EA%B0%9C-10%ED%95%A0%EC%9D%B8-AROMkNoP?from=write",
+      "posted_at_utc": "2026-12-03T05:07:07+00:00",
+      "product_id": "7198514245",
+      "item_id": "18190332758",
+      "vendor_item_id": null,
+      "at": "2026-12-03T05:08:36.346743+00:00",
+      "run_id": "47040303273"
     }
   },
   "skipped_non_coupang": 1461,
