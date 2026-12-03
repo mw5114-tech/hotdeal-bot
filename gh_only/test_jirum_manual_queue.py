@@ -1546,5 +1546,37 @@ class ManualQueueTests(unittest.TestCase):
             ingest(baseline(), [deal(i) for i in range(94744, 95046)])
 
 
+
+class NewDaangnSourceIdentityTests(unittest.TestCase):
+    def test_unresolved_source_retries_then_drains_next_item(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        store = FakeStore(initial)
+        def build(current):
+            sid = current["pending"][0]["id"]
+            if sid == 94744:
+                raise UnresolvedSourceIdentity(sid)
+            return {"source_id": sid}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "identity-skip",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false",
+                                     "DAANGN_BUSAN_CAFE_MODE": "false",
+                                     "JIRUM_IMAGE_SOURCE": "lowchart"}), \
+             patch("gh_only.jirum_manual_queue.build_next", side_effect=build), \
+             patch("gh_only.jirum_manual_publisher.publish_one", return_value={
+                 "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                 "post_url": "https://cafe.daangn.com/posts/94745",
+                 "submit_attempted": True}) as publish:
+            self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+            self.assertEqual(store.value["pending"][0]["identity_prepare_failure_count"], 1)
+            publish.assert_not_called()
+            self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+            publish.assert_called_once()
+        self.assertEqual(store.value["skipped_unverifiable"]["94744"]["status"],
+                         "SOURCE_EXACT_ITEM_UNRESOLVED")
+        self.assertIn("94745", store.value["published"])
+        self.assertEqual(store.value["pending"], [])
+        self.assertIsNone(store.value["in_flight"])
+
+
 if __name__ == "__main__":
     unittest.main()
