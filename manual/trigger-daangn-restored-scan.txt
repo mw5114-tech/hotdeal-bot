@@ -1,3 +1,2 @@
-Owner requested FIFO capacity recovery and automatic audit rotation, 2026-12-03.
-Run the existing general Daangn cafe independent scan once after verified compaction.
-Keep all existing freshness, authorization, verification, cooldown and duplicate guards. No historical replay.
+Owner requested fresh FIFO recovery after missing-price guard, 2026-12-03.
+Run the existing channel scan and drain once. Preserve original freshness, discount, product verification, authorization and duplicate safeguards. No historical replay.
