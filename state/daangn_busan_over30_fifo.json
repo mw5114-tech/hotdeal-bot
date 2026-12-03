@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98004,
+  "last_scanned_id": 98007,
   "pending": [
     {
       "id": 98004,
@@ -12,6 +12,17 @@
       "sale_price_krw": 5860,
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/gVjhDV8IehbsIpIbOf8POBCq0tc18vtP4BTrl8AIjPoOthwmRTdrY3CXfcT0GYmALZAhhhYRy03ANqPC7R3Qyea31gFTku5eppOe_3OLVkIjsACnh_Tb9XT-1EKQKTuwhDHflcciKT6_BLVsNhPqOVV_hMYBdyum_1Vl-xQZOIDsrMqmmNyESWbs_1wl0H8ZiJPopKafP7VBJOEBZsQVAxkp1ZsZ8s7qP4gRJzegglORdAHiWOItNkWV76gD94fM46R3aoGvqnX2UdKPzm1Wona607rarwJpm6d5_deN2b4e03X2oqXLhyl2ai1hbo62qASYnwzy_A1usSBt4ozFcg.jpg"
+    },
+    {
+      "id": 98007,
+      "source_post_url": "https://t.me/jirum/98007",
+      "original_purchase_url": "https://link.coupang.com/a/jaUqHl7uea",
+      "source_text": "8,700원 (아카라이브)\n더미식 유니자장면 297g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaUqHl7uea\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T06:32:25+00:00",
+      "title": "8,700원 (아카라이브)",
+      "sale_price_krw": 8700,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/m2FzbMSYZ7c7s5gM7Fw3OWoGmciM7TC0QR8My99c7nGGmCZ1evc1BjJJCr1ghjgivSYhGHsJT3j7B021VuZIAgrROWmHtqjclnKdMGGqginM81QrgoFPkyAOG16xvTvNLIgsGnhTLEs1f7_94tuFT-OWPywlYZ1xB5DEpv_cAAmXsCt1VZWeWGQOoVO9dyildConLeJtI6yWU44lvkzKWvwRMzYtBdbIbG2UCkpsGR_B8cJtgMFmcjeYbO7LXFn-GLD45qOLdeddrwptn9jAgXUJLU-z2qpFCQ9X4inYhtS3MKHrwvGL1kKD9em0KK62g_CRUbqImEYp2-2ejfdyug.jpg"
     }
   ],
   "in_flight": null,
@@ -1096,7 +1107,7 @@
       "run_id": "47041591335"
     }
   },
-  "skipped_non_coupang": 390,
+  "skipped_non_coupang": 392,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
