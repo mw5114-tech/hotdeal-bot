@@ -247,5 +247,15 @@ class FallcentSimilarCurrentTests(unittest.TestCase):
             build_blocks(draft, verified, source)
 
 
+
+class NewFormatFallcentTests(unittest.TestCase):
+    def test_new_price_header_preserves_exact_search_title(self):
+        from gh_only.daangn_draft import normalized_title
+        text = "11,900원 (아카라이브)\n" + TITLE + " 11,900원\n📋 실시간 핫딜"
+        actual = normalized_title(text)
+        self.assertEqual(actual, TITLE)
+        self.assertEqual(valid_search_price(evidence(actual), actual), 17420)
+
+
 if __name__ == "__main__":
     unittest.main()
