@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98038,
-  "pending": [
-    {
-      "id": 98038,
-      "source_post_url": "https://t.me/jirum/98038",
-      "original_purchase_url": "https://link.coupang.com/a/ja2D30XAwS",
-      "source_text": "❤️초대박 5,480원 (41.0% 할인)\n데체코 스파게티니500g, 2개\n📌 가격 현황\n- 정상가: 9,288원\n- 할인: 3,808원\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2D30XAwS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T08:26:20+00:00",
-      "title": "데체코 스파게티니500g, 2개",
-      "sale_price_krw": 5480
-    }
-  ],
-  "in_flight": {
-    "id": 98038,
-    "status": "CLAIMED",
-    "run_id": "47066455362",
-    "at": "2026-12-03T08:27:37.759043+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3224,6 +3209,16 @@
       "item_id": "21474554857",
       "vendor_item_id": null,
       "at": "2026-12-03T08:26:58.269429+00:00",
+      "run_id": "47066455362"
+    },
+    "98038": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EC%B2%B4%EC%BD%94-%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0%EB%8B%88-500g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-P2nw25oP?from=write",
+      "posted_at_utc": "2026-12-03T08:26:20+00:00",
+      "product_id": "20164286",
+      "item_id": "957933899",
+      "vendor_item_id": "85762462794",
+      "at": "2026-12-03T08:27:57.107242+00:00",
       "run_id": "47066455362"
     }
   },
