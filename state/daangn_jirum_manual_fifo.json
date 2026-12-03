@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98087,
-  "pending": [
-    {
-      "id": 98087,
-      "source_post_url": "https://t.me/jirum/98087",
-      "original_purchase_url": "https://link.coupang.com/a/jbevsGssjA",
-      "source_text": "☆특가 12,570원\n곰곰 설향딸기 500g(L)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbevsGssjA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:12:19+00:00",
-      "title": "곰곰 설향딸기 500g(L)",
-      "sale_price_krw": 12570
-    }
-  ],
-  "in_flight": {
-    "id": 98087,
-    "status": "CLAIMED",
-    "run_id": "47093844205",
-    "at": "2026-12-03T11:14:08.300495+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3415,6 +3400,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T11:13:19.976827+00:00",
       "run_id": "47093630960"
+    },
+    "98087": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EC%84%A4%ED%96%A5%EB%94%B8%EA%B8%B0-500gL-1%ED%8C%A9-5%ED%95%A0%EC%9D%B8-dzr54Q7d?from=write",
+      "posted_at_utc": "2026-12-03T11:12:19+00:00",
+      "product_id": "7742219003",
+      "item_id": "20832852579",
+      "vendor_item_id": "87900918531",
+      "at": "2026-12-03T11:14:27.248542+00:00",
+      "run_id": "47093844205"
     }
   },
   "skipped_non_coupang": 1522,
