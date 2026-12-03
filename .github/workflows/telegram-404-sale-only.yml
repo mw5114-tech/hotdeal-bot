@@ -22,6 +22,7 @@ jobs:
       - run: python -m unittest -v gh_only.test_telegram_404_sale_only gh_only.test_default_deal_automation gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_daangn_editor_probe
       - name: Live blackbox draft only; no affiliate API or publication
         env:
+          COUPANG_PARTNER_LPTAG: AF9668915
           JIRUM_IMAGE_SOURCE: lowchart
           JIRUM_LOWCHART_BUNDLE_ENABLED: 'true'
           JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'

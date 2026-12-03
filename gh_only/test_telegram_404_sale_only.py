@@ -9,7 +9,7 @@ from gh_only.test_default_deal_automation import DEAL, IDENTITY
 
 class Telegram404Tests(unittest.TestCase):
     def test_404_sale_only_both_publishers(self):
-        with tempfile.TemporaryDirectory() as d, patch.dict(os.environ, {"JIRUM_IMAGE_SOURCE":"lowchart","JIRUM_LOWCHART_BUNDLE_ENABLED":"false","JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED":"true","COUPANG_PARTNER_SUBID":""}):
+        with tempfile.TemporaryDirectory() as d, patch.dict(os.environ, {"JIRUM_IMAGE_SOURCE":"lowchart","JIRUM_LOWCHART_BUNDLE_ENABLED":"false","JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED":"true","COUPANG_PARTNER_SUBID":"","COUPANG_PARTNER_LPTAG":"AF9668915"}):
             folder=Path(d)
             name=f"jirum_{DEAL['source_message_id']}_telegram_source_photo.jpg"
             (folder/name).write_bytes(b"x"*2000)
