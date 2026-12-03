@@ -3,15 +3,6 @@
   "last_scanned_id": 97965,
   "pending": [
     {
-      "id": 97964,
-      "source_post_url": "https://t.me/jirum/97964",
-      "original_purchase_url": "https://link.coupang.com/a/jaDmbghnfo",
-      "source_text": "☆특가 10,480원\n비비고 찰보리 감자만두 400g x 4봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaDmbghnfo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T02:32:28+00:00",
-      "title": "☆특가 10,480원",
-      "sale_price_krw": 10480
-    },
-    {
       "id": 97965,
       "source_post_url": "https://t.me/jirum/97965",
       "original_purchase_url": "https://link.coupang.com/a/jaDonQOsmq",
@@ -21,12 +12,7 @@
       "sale_price_krw": 15000
     }
   ],
-  "in_flight": {
-    "id": 97964,
-    "status": "CLAIMED",
-    "run_id": "47020626820",
-    "at": "2026-12-03T02:33:40.818391+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2924,6 +2910,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T02:14:57.275552+00:00",
       "run_id": "47018055296"
+    },
+    "97964": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EC%B0%B0%EB%B3%B4%EB%A6%AC-%EA%B0%90%EC%9E%90%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-400g-4%EA%B0%9C%EC%9E%85-40%ED%95%A0%EC%9D%B8-PVprJpaj?from=write",
+      "posted_at_utc": "2026-12-03T02:32:28+00:00",
+      "product_id": "8447910637",
+      "item_id": "11872906017",
+      "vendor_item_id": null,
+      "at": "2026-12-03T02:33:59.231455+00:00",
+      "run_id": "47020626820"
     }
   },
   "skipped_non_coupang": 1458,
