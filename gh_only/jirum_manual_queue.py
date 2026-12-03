@@ -330,6 +330,7 @@ def remember_kakao_login_block(store, source_id: int, reason: str) -> None:
 PERMANENT_LOWCHART_ISSUES = frozenset((
     "LOWCHART_TELEGRAM_TITLE_MISMATCH",
     "LOWCHART_ITEM_IDS_MISSING",
+    "SOURCE_EXACT_ITEM_UNRESOLVED",
     "LOWCHART_PRODUCT_IMAGE_AMBIGUOUS",
     "LOWCHART_PRODUCT_IMAGE_NOT_FOUND",
     "LOWCHART_ITEM_PAGE_NOT_FOUND",
@@ -558,6 +559,7 @@ def validate_state(s: dict) -> None:
                    v.get("status") not in (
                      "LOWCHART_TELEGRAM_TITLE_MISMATCH",
                      "LOWCHART_ITEM_IDS_MISSING",
+                     "SOURCE_EXACT_ITEM_UNRESOLVED",
                      "LOWCHART_PRODUCT_IMAGE_AMBIGUOUS",
                      "LOWCHART_PRODUCT_IMAGE_NOT_FOUND",
                      "LOWCHART_ITEM_PAGE_NOT_FOUND",
@@ -1269,7 +1271,7 @@ def validate_draft(folder: Path, expected_id: int) -> dict:
 
 
 def build_next(s: dict) -> dict:
-    from gh_only.default_deal_automation import enrich_deal
+    from gh_only.default_deal_automation import enrich_deal, UnresolvedSourceIdentity
     validate_state(s)
     if s["in_flight"] is not None or not s["pending"]:
         raise RuntimeError("PENDING_ITEM_NOT_AVAILABLE")
@@ -1294,6 +1296,8 @@ def build_next(s: dict) -> dict:
     }, DRAFT_DIR,
         session_secret=os.getenv("KAKAO_DEV_STORAGE_STATE_JSON", ""),
         owner_tag=os.getenv("COUPANG_PARTNER_LPTAG", ""))
+    if candidate.get("product_identity", {}).get("status") != "EXACT_ITEM_IDENTIFIED":
+        raise UnresolvedSourceIdentity(row["id"])
     if muse_postedit_mode():
         from gh_only.direct_product_links import regular_product_url
         direct = regular_product_url(candidate.get("product_identity", {}))
@@ -1694,6 +1698,30 @@ def publish_pending(store: GithubState, *, drain: bool = False,
         try:
             article = build_next(state)  # Full evidence validation before claim.
         except RuntimeError as exc:
+            from gh_only.default_deal_automation import UnresolvedSourceIdentity
+            if isinstance(exc, UnresolvedSourceIdentity):
+                source_id = state["pending"][0]["id"]
+                if exc.source_id != source_id:
+                    raise RuntimeError("DAANGN_IDENTITY_SOURCE_CHANGED")
+                latest, sha = store.read()
+                if (latest["in_flight"] is not None or not latest["pending"]
+                        or latest["pending"][0]["id"] != source_id):
+                    raise RuntimeError("DAANGN_IDENTITY_QUEUE_CHANGED")
+                head = latest["pending"][0]
+                count = head.get("identity_prepare_failure_count", 0)
+                if type(count) is not int or count not in (0, 1):
+                    raise RuntimeError("DAANGN_IDENTITY_RETRY_COUNTER_INVALID")
+                if count == 0:
+                    head["identity_prepare_failure_count"] = 1
+                    store.write(latest, sha, "state: defer unresolved Daangn source identity once")
+                    print("DAANGN_SOURCE_IDENTITY_DEFERRED source_id=" + str(source_id))
+                    return 0
+                verified_checkpoint_state = archive_unverifiable(
+                    store, source_id, "SOURCE_EXACT_ITEM_UNRESOLVED")
+                image_skip_receipts[source_id] = verified_checkpoint_state["skipped_unverifiable"][str(source_id)]
+                image_skipped += 1
+                print("DAANGN_SOURCE_IDENTITY_SKIPPED source_id=" + str(source_id))
+                continue
             # A login-expired Kakao session cannot supply a verified product
             # image. Publishing must not claim/post anything; checkpoint once,
             # then skip future Playwright work until the Secret changes.
