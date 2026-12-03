@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98084,
-  "pending": [
-    {
-      "id": 98084,
-      "source_post_url": "https://t.me/jirum/98084",
-      "original_purchase_url": "https://link.coupang.com/a/jbejN1hu2K",
-      "source_text": "☆특가 2,780원 (24.9% 할인)\n청정원 하프칼로리 마요네즈, 290g, 1개\n📌 가격 현황\n- 정상가: 3,700원\n- 할인: 920원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbejN1hu2K\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:09:42+00:00",
-      "title": "청정원 하프칼로리 마요네즈, 290g, 1개",
-      "sale_price_krw": 2780
-    }
-  ],
-  "in_flight": {
-    "id": 98084,
-    "status": "CLAIMED",
-    "run_id": "47093349878",
-    "at": "2026-12-03T11:11:25.192977+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3394,6 +3379,16 @@
       "item_id": "27309860122",
       "vendor_item_id": null,
       "at": "2026-12-03T11:11:21.593916+00:00",
+      "run_id": "47093349878"
+    },
+    "98084": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%AD%EC%A0%95%EC%9B%90-%ED%95%98%ED%94%84%EC%B9%BC%EB%A1%9C%EB%A6%AC-%EB%A7%88%EC%9A%94%EB%84%A4%EC%A6%88-1%EA%B0%9C-290g-30%ED%95%A0%EC%9D%B8-PmvJ48ed?from=write",
+      "posted_at_utc": "2026-12-03T11:09:42+00:00",
+      "product_id": "9410417192",
+      "item_id": "27912290637",
+      "vendor_item_id": null,
+      "at": "2026-12-03T11:11:42.340971+00:00",
       "run_id": "47093349878"
     }
   },
