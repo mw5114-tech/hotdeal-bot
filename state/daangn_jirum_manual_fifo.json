@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97986,
-  "pending": [
-    {
-      "id": 97986,
-      "source_post_url": "https://t.me/jirum/97986",
-      "original_purchase_url": "https://link.coupang.com/a/jaOJVIVOdE",
-      "source_text": "☆특가 118,260원\n아이닉 UV살균 자동 습도조절 복합식 가습기 iH12 Pro\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaOJVIVOdE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T05:11:45+00:00",
-      "title": "☆특가 118,260원",
-      "sale_price_krw": 118260
-    }
-  ],
-  "in_flight": {
-    "id": 97986,
-    "status": "CLAIMED",
-    "run_id": "47040831861",
-    "at": "2026-12-03T05:12:59.509482+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3075,6 +3060,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T05:11:15.897758+00:00",
       "run_id": "47040604984"
+    },
+    "97986": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9D%B4%EB%8B%89-UV%EC%82%B4%EA%B7%A0-%EC%9E%90%EB%8F%99-%EC%8A%B5%EB%8F%84%EC%A1%B0%EC%A0%88-%EB%B3%B5%ED%95%A9%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-iH12-Pro-5%ED%95%A0%EC%9D%B8-AO3O8ZOA?from=write",
+      "posted_at_utc": "2026-12-03T05:11:45+00:00",
+      "product_id": "7607577957",
+      "item_id": "24420226390",
+      "vendor_item_id": null,
+      "at": "2026-12-03T05:13:18.650625+00:00",
+      "run_id": "47040831861"
     }
   },
   "skipped_non_coupang": 1461,
