@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97960,
-  "pending": [
-    {
-      "id": 97960,
-      "source_message_id": 97960,
-      "source_post_url": "https://t.me/jirum/97960",
-      "original_purchase_url": "https://link.coupang.com/a/jaxrkcd4cC",
-      "title": "☆특가 23,560원",
-      "source_text": "☆특가 23,560원\n상하목장 유기농 주스 사과블루베리케일, 125ml, 48개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaxrkcd4cC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 23560,
-      "posted_at_utc": "2026-12-03T01:09:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4107,6 +4096,10 @@
     "97956": {
       "url": "https://blog.naver.com/mw5114/224502208144",
       "at": "2026-12-02T23:51:40.687666+00:00"
+    },
+    "97960": {
+      "url": "https://blog.naver.com/mw5114/224502298798",
+      "at": "2026-12-03T01:11:33.256146+00:00"
     }
   },
   "skipped": {
@@ -4910,12 +4903,7 @@
       "at": "2026-12-03T01:10:32.946458+00:00"
     }
   },
-  "in_flight": {
-    "id": 97960,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47009301045",
-    "at": "2026-12-03T01:10:49.522508+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
