@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97985,
-  "pending": [
-    {
-      "id": 97985,
-      "source_post_url": "https://t.me/jirum/97985",
-      "original_purchase_url": "https://link.coupang.com/a/jaOBlTD604",
-      "source_text": "☆특가 6,170원\n메디필 엑스트라 슈퍼9 플러스 2.0 필링 토너 250ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaOBlTD604\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T05:09:49+00:00",
-      "title": "☆특가 6,170원",
-      "sale_price_krw": 6170
-    }
-  ],
-  "in_flight": {
-    "id": 97985,
-    "status": "CLAIMED",
-    "run_id": "47040604984",
-    "at": "2026-12-03T05:10:57.726195+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3065,6 +3050,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T05:08:36.346743+00:00",
       "run_id": "47040303273"
+    },
+    "97985": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%94%EB%94%94%ED%95%84-%EC%97%91%EC%8A%A4%ED%8A%B8%EB%9D%BC-%EC%8A%88%ED%8D%BC-9-%ED%94%8C%EB%9F%AC%EC%8A%A4-20-%ED%95%84%EB%A7%81-%ED%86%A0%EB%84%88-250ml-35%ED%95%A0%EC%9D%B8-dE3e2V8A?from=write",
+      "posted_at_utc": "2026-12-03T05:09:49+00:00",
+      "product_id": "7329515980",
+      "item_id": "18878277552",
+      "vendor_item_id": null,
+      "at": "2026-12-03T05:11:15.897758+00:00",
+      "run_id": "47040604984"
     }
   },
   "skipped_non_coupang": 1461,
