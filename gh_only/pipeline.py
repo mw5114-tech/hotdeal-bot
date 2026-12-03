@@ -204,9 +204,12 @@ def identify_url(raw: str | None) -> dict:
     try:
         u = urlsplit(raw)
         host = (u.hostname or "").lower()
-        if u.scheme != "https" or u.username or u.password:
+        if u.scheme != "https" or u.username or u.password or u.port not in (None, 443) or u.fragment:
             return result
-        if host == "link.coupang.com" and re.fullmatch(r"/a/[A-Za-z0-9]+/?", u.path):
+        if ((host == "link.coupang.com" and re.fullmatch(r"/a/[A-Za-z0-9]+/?", u.path))
+                or (host == "coupa.ng" and re.fullmatch(r"/[A-Za-z0-9_-]+/?", u.path))):
+            if u.query:
+                return result
             result["url_kind"] = "coupang_shortlink"
         elif host in ("www.coupang.com", "coupang.com"):
             found = re.fullmatch(r"/vp/products/(\d+)/?", u.path)
