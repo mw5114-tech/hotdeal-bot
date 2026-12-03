@@ -1,0 +1,54 @@
+name: Tests | Lowchart option search (read only)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lowchart-option-recovery-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install -q playwright==1.64.1
+          python -m playwright install chromium
+      - name: Inspect public search UI without issuing affiliate links
+        run: |
+          python - <<'PY'
+          import json, re
+          from playwright.sync_api import sync_playwright
+          from gh_only.default_deal_automation import resolve_identity
+          link = "https://link.coupang.com/a/jaS4vZ8Nhc"
+          print("SOURCE_IDENTITY", json.dumps(resolve_identity(link)))
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              page = browser.new_page()
+              try:
+                  r = page.goto("https://www.lowchart.com/", wait_until="domcontentloaded", timeout=20000)
+                  print("HOME", r.status, page.title())
+                  print("INPUTS", json.dumps(page.locator("input").evaluate_all("(els) => els.map(e => ({type:e.type,placeholder:e.placeholder,name:e.name,visible:!!e.getClientRects().length,form:e.form?.action}))")[:30], ensure_ascii=False))
+                  print("BUTTONS", json.dumps(page.get_by_role("button").all_text_contents()[:40], ensure_ascii=False))
+                  for query in (link, "삼양 까르보불닭소스, 2개, 200g"):
+                      page.goto("https://www.lowchart.com/", wait_until="domcontentloaded", timeout=20000)
+                      fields = page.locator("input:visible").all()
+                      field = next((f for f in fields if re.search("검색|search|링크|키워드", (f.get_attribute("placeholder") or "")+" "+(f.get_attribute("type") or ""), re.I)), None)
+                      if field is None:
+                          print("SEARCH_FIELD_NOT_FOUND")
+                          break
+                      field.fill(query)
+                      field.press("Enter")
+                      page.wait_for_timeout(5000)
+                      rows = page.locator("a[href]").evaluate_all("(els) => els.map(e => ({href:e.getAttribute('href'),text:e.innerText.slice(0,200)}))")
+                      print("SEARCH", json.dumps({"query":query,"url":page.url,"title":page.title(),"matches":[x for x in rows if '9436907925' in x["href"]][:30],"text":page.locator("body").inner_text()[:800]},ensure_ascii=False))
+              finally:
+                  browser.close()
+          PY
