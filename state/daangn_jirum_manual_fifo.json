@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98026,
-  "pending": [],
+  "last_scanned_id": 98038,
+  "pending": [
+    {
+      "id": 98035,
+      "source_post_url": "https://t.me/jirum/98035",
+      "original_purchase_url": "https://link.coupang.com/a/ja2zafGlQy",
+      "source_text": "☆특가 3,990원\n올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2zafGlQy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T08:25:14+00:00",
+      "title": "올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개",
+      "sale_price_krw": 3990
+    },
+    {
+      "id": 98038,
+      "source_post_url": "https://t.me/jirum/98038",
+      "original_purchase_url": "https://link.coupang.com/a/ja2D30XAwS",
+      "source_text": "❤️초대박 5,480원 (41.0% 할인)\n데체코 스파게티니500g, 2개\n📌 가격 현황\n- 정상가: 9,288원\n- 할인: 3,808원\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2D30XAwS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T08:26:20+00:00",
+      "title": "데체코 스파게티니500g, 2개",
+      "sale_price_krw": 5480
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3202,7 +3221,7 @@
       "run_id": "47056784696"
     }
   },
-  "skipped_non_coupang": 1484,
+  "skipped_non_coupang": 1494,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
