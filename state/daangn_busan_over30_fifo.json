@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98052,
-  "pending": [
-    {
-      "id": 98052,
-      "source_post_url": "https://t.me/jirum/98052",
-      "original_purchase_url": "https://link.coupang.com/a/ja5LYJYj4S",
-      "source_text": "☆특가 7,470원\n오뚜기 라이트앤조이 당을 줄인 논산딸기잼 290g x 3병\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja5LYJYj4S\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T09:10:07+00:00",
-      "title": "오뚜기 라이트앤조이 당을 줄인 논산딸기잼 290g x 3병",
-      "sale_price_krw": 7470
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4264,6 +4254,12 @@
       "display_pct": 5,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-03T09:01:46.029696+00:00"
+    },
+    "98052": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 35,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-03T09:11:37.695273+00:00"
     }
   }
 }
