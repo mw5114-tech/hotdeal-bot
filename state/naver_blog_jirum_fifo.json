@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97985,
-  "pending": [
-    {
-      "id": 97985,
-      "source_message_id": 97985,
-      "source_post_url": "https://t.me/jirum/97985",
-      "original_purchase_url": "https://link.coupang.com/a/jaOBlTD604",
-      "title": "☆특가 6,170원",
-      "source_text": "☆특가 6,170원\n메디필 엑스트라 슈퍼9 플러스 2.0 필링 토너 250ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaOBlTD604\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6170,
-      "posted_at_utc": "2026-12-03T05:09:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4183,6 +4172,10 @@
     "97984": {
       "url": "https://blog.naver.com/mw5114/224502618460",
       "at": "2026-12-03T05:09:00.926706+00:00"
+    },
+    "97985": {
+      "url": "https://blog.naver.com/mw5114/224502622521",
+      "at": "2026-12-03T05:11:38.749798+00:00"
     }
   },
   "skipped": {
@@ -4999,12 +4992,7 @@
       "at": "2026-12-03T05:00:24.476693+00:00"
     }
   },
-  "in_flight": {
-    "id": 97985,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47040604984",
-    "at": "2026-12-03T05:10:54.869130+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
