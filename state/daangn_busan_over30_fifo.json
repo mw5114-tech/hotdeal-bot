@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98012,
+  "last_scanned_id": 98026,
   "pending": [
     {
       "id": 98012,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/HAA6k63h0ZIOD3wRl8CrH5bsdtbebtjxwv6l-luW9YIoZUqY2Hsjp5i8F-ZR4fT6fIP3r6gOVLTnc50nYFdYNqhzMYARdK7X7iPkReT6m5rpmNV0yHhtQZVGCF_vwoM6Ase_ui51GZJCj_KtXs1GKyq1PABWjiyE2RU6BlFh8WKtDtFkZHkeM5QjnqoUF-UlnLJyrgFbI6bVtC9UmIShOlNAlcCADgR6WBTl6nUwDiydAZqYBKiWOSpyC2fIAKQrCWZ6-eMos8dz0H5HvlPjQBZHksSiZdzpmxQrreK_okWEdaugWhNQiySig9CCRvj86IajsCQZwYgvNgQ7QwAhdA.jpg",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98026,
+      "source_post_url": "https://t.me/jirum/98026",
+      "original_purchase_url": "https://link.coupang.com/a/jaXD8ytjOe",
+      "source_text": "94,000원 (뽐뿌)\n[쿠팡]맨인알파 2채널 FHD HD 블랙박스 차량용 스마트폰 연동 (무배/94,000원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaXD8ytjOe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T07:17:31+00:00",
+      "title": "[쿠팡]맨인알파 2채널 FHD HD 블랙박스 차량용 스마트폰 연동 (무배/94,000원)",
+      "sale_price_krw": 94000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ZgltbCO4WcU_Q_8_TMMy1s83vCwIRX6rUTongJtq6VPd2xw-VkKFI3GQW7p1QcXIMIe0mxIXrAuvOvAzCl43jn399KcQ5wYtKZlZ5CXHqGXzeOl7hnTx6q-JaKkPUR5-xZOfxB8LWUVQSUo-1GmWwKzd9XyJ8_kgXr5BG6GHziPNNSmvxIQM44bXAPY5eZocjSVqMzGSz5U24Ho1dSFwUDS4T_AbYoeclw-_vaz-Ksdbdwzcb_fKPXDkYODUKDLlSWvDljbd370BFmFw15OM8VXhJE6YyLJHl98f7razBto-GvR8A7P-SS-CLrFO5Qv5h5YFQZ_rzghhVBYXZ9xCwA.jpg"
     }
   ],
   "in_flight": null,
@@ -1097,7 +1108,7 @@
       "run_id": "47041591335"
     }
   },
-  "skipped_non_coupang": 392,
+  "skipped_non_coupang": 405,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
