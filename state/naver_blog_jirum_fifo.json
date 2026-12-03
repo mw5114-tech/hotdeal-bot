@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97980,
-  "pending": [
-    {
-      "id": 97980,
-      "source_message_id": 97980,
-      "source_post_url": "https://t.me/jirum/97980",
-      "original_purchase_url": "https://link.coupang.com/a/jaL4j7xof6",
-      "title": "아카라이브 5,980원",
-      "source_text": "아카라이브 5,980원\n데체코 리가토니, 500g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaL4j7xof6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5980,
-      "posted_at_utc": "2026-12-03T04:35:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4171,6 +4160,10 @@
     "97978": {
       "url": "https://blog.naver.com/mw5114/224502527945",
       "at": "2026-12-03T04:00:28.909755+00:00"
+    },
+    "97980": {
+      "url": "https://blog.naver.com/mw5114/224502577095",
+      "at": "2026-12-03T04:37:30.916964+00:00"
     }
   },
   "skipped": {
@@ -4983,12 +4976,7 @@
       "at": "2026-12-03T03:59:33.073622+00:00"
     }
   },
-  "in_flight": {
-    "id": 97980,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47036483866",
-    "at": "2026-12-03T04:36:48.075641+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
