@@ -40,5 +40,32 @@ jobs:
           if result.get("status") == "EXACT_ITEM_IDENTIFIED":
               h = fetch_one(result["product_id"],result["item_id"],("움트리","저당","초장","450g","2개"),4600)
               print("LOWCHART_DETAIL",json.dumps({k:h.get(k) for k in ("http_status","reason","observed_average_krw","usable_historical_reference")},ensure_ascii=False))
+          from urllib import request, error
+          from gh_only.shortlink_probe import StopRedirect
+          from gh_only.price_history_probe import HTMLInfo
+          from gh_only.lowchart_option_recovery import exact_title
+          import re
+          pid, vid = "7877294540", "88586600029"
+          opener = request.build_opener(StopRedirect()).open
+          for iid in ("21533350755","22620896416"):
+              url = "https://www.lowchart.com/"+pid+"-"+iid
+              try:
+                  with opener(request.Request(url,headers={"User-Agent":"Mozilla/5.0","Accept":"text/html"}),timeout=15) as r:
+                      raw = r.read(1800000).decode("utf-8","replace")
+                      h = HTMLInfo()
+                      h.feed(raw)
+                      print("LOWCHART_CANDIDATE",json.dumps({"item":iid,"http":r.status,"title":h.title,"title_match":exact_title(title,h.title),"vendor_in_html":vid in raw,"vendor_contexts":[raw[max(0,m.start()-65):m.end()+65] for m in list(re.finditer(vid,raw))[:3]]},ensure_ascii=False))
+              except error.HTTPError as e:
+                  print("LOWCHART_CANDIDATE",iid,e.code)
+          url = "https://www.coupang.com/vp/products/"+pid+"?vendorItemId="+vid
+          try:
+              with opener(request.Request(url,headers={"User-Agent":"Mozilla/5.0","Accept":"text/html"}),timeout=15) as r:
+                  raw = r.read(1800000).decode("utf-8","replace")
+                  h = HTMLInfo()
+                  h.feed(raw)
+                  visible = " ".join(h.text_chunks)
+                  print("COUPANG_VENDOR_PAGE",json.dumps({"http":r.status,"title":h.title,"visible_item":re.findall(r"쿠팡상품번호\s*[:：]?\s*"+pid+r"\s*-\s*(\d+)",visible),"candidate_contexts":[raw[max(0,m.start()-100):m.end()+100] for m in list(re.finditer(vid,raw))[:4]]},ensure_ascii=False))
+          except error.HTTPError as e:
+              print("COUPANG_VENDOR_PAGE_HTTP",e.code)
           print("NO_EXTERNAL_POST_NO_AFFILIATE_ISSUE")
           PY
