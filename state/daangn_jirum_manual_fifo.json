@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98092,
+  "last_scanned_id": 98096,
   "pending": [
     {
       "id": 98092,
@@ -3453,7 +3453,7 @@
       "run_id": "47103593887"
     }
   },
-  "skipped_non_coupang": 1523,
+  "skipped_non_coupang": 1526,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3869,6 +3869,12 @@
       "source_post_url": "https://t.me/jirum/98054",
       "source_title": "[쿠팡] 귀달이 방한모자 체크 트루퍼햇 남녀공용 (13,900원/무료)",
       "at": "2026-12-03T10:03:05.516003+00:00"
+    },
+    "98096": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/98096",
+      "source_title": "약 1.1만원 (어미새)",
+      "at": "2026-12-03T13:02:24.772389+00:00"
     }
   },
   "single_test_repost_20261103": {
