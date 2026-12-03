@@ -4922,7 +4922,12 @@
       "at": "2026-12-03T01:10:32.946458+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 97963,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "47018055296",
+    "at": "2026-12-03T02:14:58.565549+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
