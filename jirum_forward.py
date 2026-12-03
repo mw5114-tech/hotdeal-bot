@@ -109,7 +109,7 @@ def product_title(text):
             continue
         # New source also repeats the sale at the end of the product line.
         line = re.sub(r"\s+[\d,]+\s*원\s*$", "", line).strip()
-        if not line:
+        if not line or re.fullmatch(r"[\W_]*(?:특가|핫딜|가격|판매|할인|최저가)[\W_]*", line):
             continue
         # '👍대박 14,100원 (25% 할인)' is a price label, not the product name.
         if "원" in line and ("할인" in line or "대박" in line or "무지성" in line):
