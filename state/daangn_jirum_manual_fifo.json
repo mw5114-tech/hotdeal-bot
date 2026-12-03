@@ -3,16 +3,6 @@
   "last_scanned_id": 98132,
   "pending": [
     {
-      "id": 98131,
-      "source_post_url": "https://t.me/jirum/98131",
-      "original_purchase_url": "https://link.coupang.com/a/jbUKEOEo1I",
-      "source_text": "☆특가 11,030원 (28.0% 할인)\n새벽경매 봉지 단감, 1.2kg(특대과), 2개\n📌 가격 현황\n- 정상가: 15,320원\n- 할인: 4,290원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbUKEOEo1I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T21:03:29+00:00",
-      "title": "새벽경매 봉지 단감, 1.2kg(특대과), 2개",
-      "sale_price_krw": 11030,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98132,
       "source_post_url": "https://t.me/jirum/98132",
       "original_purchase_url": "https://link.coupang.com/a/jbXau8eirI",
@@ -22,12 +12,7 @@
       "sale_price_krw": 6980
     }
   ],
-  "in_flight": {
-    "id": 98131,
-    "status": "CLAIMED",
-    "run_id": "47208752942",
-    "at": "2026-12-03T21:38:54.575718+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3515,6 +3500,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T15:51:13.513819+00:00",
       "run_id": "47143367741"
+    },
+    "98131": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%88%EB%B2%BD%EA%B2%BD%EB%A7%A4-%EB%B4%89%EC%A7%80-%EB%8B%A8%EA%B0%90-12kg%ED%8A%B9%EB%8C%80%EA%B3%BC-2%EA%B0%9C-40%ED%95%A0%EC%9D%B8-AO3OVpOA?from=write",
+      "posted_at_utc": "2026-12-03T21:03:29+00:00",
+      "product_id": "6101789633",
+      "item_id": "19225548605",
+      "vendor_item_id": "86342193028",
+      "at": "2026-12-03T21:39:12.329533+00:00",
+      "run_id": "47208752942"
     }
   },
   "skipped_non_coupang": 1555,
