@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98107,
+  "last_scanned_id": 98117,
   "pending": [
     {
       "id": 98106,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/v8KcdocEI38GoNSzZIpI8IM3m9rPuKVN3CBM6MDbS6aY92ZxEeuqAiKsjygE6_UQNsmR-O5VrE4tDmtXw5-rGg7U7esV30eu71AiP_nOFi3Qk0bRBHlRsp7yr0EuQ4sNAu9BzTO8wcAgsTRiefAlUH3DxHQRBrxXHvDH0jhOJ8kYTP8U3ija4WK1PRQ-RFxSsWT4MaCdPjEp5RZs9l6ON9hhTQeKYgqvCvi6QLkwcExxUtvtzQ8TigclsBf6kNckLkRIuuI3WsDGCuHv1utIu2sosHzZKNV-YvwPmtA3xPH_LnmwtcuxdoftO4B0QHUtvZV2ClDb2qsfkHzSixXF-A.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 98112,
+      "source_post_url": "https://t.me/jirum/98112",
+      "original_purchase_url": "https://link.coupang.com/a/jbuNRBzN2i",
+      "source_text": "511,920원 (아카라이브)\nwd black sn8100 2tb 로켓직구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbuNRBzN2i\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T15:01:25+00:00",
+      "title": "wd black sn8100 2tb 로켓직구",
+      "sale_price_krw": 511920,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/AffAg_c8KbkvWVFeQf2tFA71fnHUQ8A9jKqp30VRgnN-3c9LygLv_kOvoWQqEs7cm1h1vbnx9a0ngL2YH5amDezh6ibtKk9-NSFWPr3CiBGZgpplVHBS_rJoAtwd_7PSNlzqMq9nt8rHXrr9hcdV235kw2fH_TIYbi15VTJoTbQujIF3_W1U8tw1glahlGfBbdg05TaqNvy7MxtZ-5XbhRtPnIRjwi_78BA2gLrQZDrM4NutMYoWPWd0vGaK96bkQPcT7tMUHeeQ3FZMm3WrYWzaLvNuC9wlsTs6AcUbpV_ZjGOq2ZHu7sSAFdSTzrGtI6sHy9srMyLWx3xju2MlTA.jpg"
     }
   ],
   "in_flight": null,
@@ -3465,7 +3476,7 @@
       "run_id": "47111554608"
     }
   },
-  "skipped_non_coupang": 1536,
+  "skipped_non_coupang": 1545,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
