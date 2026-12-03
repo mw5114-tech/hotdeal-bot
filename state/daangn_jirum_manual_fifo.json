@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98129,
-  "pending": [
-    {
-      "id": 98129,
-      "source_post_url": "https://t.me/jirum/98129",
-      "original_purchase_url": "https://link.coupang.com/a/jbyk1oVNDw",
-      "source_text": "☆특가 18,610원\n네이쳐리빙 마카롱 온오프 필터 샤워기 + 줄꼬임 방지 호스 2m 버터옐로우\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbyk1oVNDw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T15:49:50+00:00",
-      "title": "네이쳐리빙 마카롱 온오프 필터 샤워기 + 줄꼬임 방지 호스 2m 버터옐로우",
-      "sale_price_krw": 18610
-    }
-  ],
-  "in_flight": {
-    "id": 98129,
-    "status": "CLAIMED",
-    "run_id": "47143367741",
-    "at": "2026-12-03T15:50:50.953450+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3495,6 +3480,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T15:25:21.555192+00:00",
       "run_id": "47137943173"
+    },
+    "98129": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%A4%EC%9D%B4%EC%B3%90%EB%A6%AC%EB%B9%99-%EB%A7%88%EC%B9%B4%EB%A1%B1-%EC%98%A8%EC%98%A4%ED%94%84-%ED%95%84%ED%84%B0-%EC%83%A4%EC%9B%8C%EA%B8%B0-%EC%A4%84%EA%BC%AC%EC%9E%84-PVC-%EC%83%A4%EC%9B%8C%EA%B8%B0-25%ED%95%A0%EC%9D%B8-PmvJMn7d?from=write",
+      "posted_at_utc": "2026-12-03T15:49:50+00:00",
+      "product_id": "7912306911",
+      "item_id": "21714832331",
+      "vendor_item_id": null,
+      "at": "2026-12-03T15:51:13.513819+00:00",
+      "run_id": "47143367741"
     }
   },
   "skipped_non_coupang": 1554,
