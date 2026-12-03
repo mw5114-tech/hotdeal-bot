@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98117,
-  "pending": [
-    {
-      "id": 98112,
-      "source_post_url": "https://t.me/jirum/98112",
-      "original_purchase_url": "https://link.coupang.com/a/jbuNRBzN2i",
-      "source_text": "511,920원 (아카라이브)\nwd black sn8100 2tb 로켓직구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbuNRBzN2i\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T15:01:25+00:00",
-      "title": "wd black sn8100 2tb 로켓직구",
-      "sale_price_krw": 511920,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/AffAg_c8KbkvWVFeQf2tFA71fnHUQ8A9jKqp30VRgnN-3c9LygLv_kOvoWQqEs7cm1h1vbnx9a0ngL2YH5amDezh6ibtKk9-NSFWPr3CiBGZgpplVHBS_rJoAtwd_7PSNlzqMq9nt8rHXrr9hcdV235kw2fH_TIYbi15VTJoTbQujIF3_W1U8tw1glahlGfBbdg05TaqNvy7MxtZ-5XbhRtPnIRjwi_78BA2gLrQZDrM4NutMYoWPWd0vGaK96bkQPcT7tMUHeeQ3FZMm3WrYWzaLvNuC9wlsTs6AcUbpV_ZjGOq2ZHu7sSAFdSTzrGtI6sHy9srMyLWx3xju2MlTA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98112,
-    "status": "CLAIMED",
-    "run_id": "47133594178",
-    "at": "2026-12-03T15:02:46.865645+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3467,6 +3450,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T13:03:03.423333+00:00",
       "run_id": "47111554608"
+    },
+    "98112": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-WD-%EB%B8%94%EB%9E%99-SN8100-NVMe-M2-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-SSD-2-5%ED%95%A0%EC%9D%B8-P1XxWyzA?from=write",
+      "posted_at_utc": "2026-12-03T15:01:25+00:00",
+      "product_id": "8846974698",
+      "item_id": "28972468677",
+      "vendor_item_id": null,
+      "at": "2026-12-03T15:03:07.986324+00:00",
+      "run_id": "47133594178"
     }
   },
   "skipped_non_coupang": 1545,
