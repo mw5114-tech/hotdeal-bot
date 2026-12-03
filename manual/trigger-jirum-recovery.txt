@@ -9,3 +9,5 @@ Final post-fix recovery scan: safe source-time expiry handling now enabled.
 2026-12-03 owner-requested backlog recovery: process current fresh FIFO oldest first using patched Coupang extraction. Preserve existing price, exact-option, affiliate, freshness and duplicate guards.
 
 2026-12-03 second independent recovery pass: retry deferred exact-item resolution once, then continue oldest-first under existing queue guards.
+
+2026-12-03 third recovery pass: process deferred source 98008 and remaining fresh FIFO under unchanged validation and discount guards.
