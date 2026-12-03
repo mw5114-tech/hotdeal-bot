@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98136,
-  "pending": [
-    {
-      "id": 98136,
-      "source_message_id": 98136,
-      "source_post_url": "https://t.me/jirum/98136",
-      "original_purchase_url": "https://link.coupang.com/a/jb1wjP5wuO",
-      "title": "토레타 제로 무라벨 이온음료",
-      "source_text": "👍대박 10,460원 (33.0% 할인)\n토레타 제로 무라벨 이온음료\n📌 가격 현황\n- 정상가: 15,612원\n- 할인: 5,152원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb1wjP5wuO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10460,
-      "posted_at_utc": "2026-12-03T22:38:12+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4371,6 +4360,10 @@
     "98135": {
       "url": "https://blog.naver.com/mw5114/224503493718",
       "at": "2026-12-03T22:16:39.039643+00:00"
+    },
+    "98136": {
+      "url": "https://blog.naver.com/mw5114/224503506487",
+      "at": "2026-12-03T22:40:07.151325+00:00"
     }
   },
   "skipped": {
@@ -5220,12 +5213,7 @@
       "at": "2026-12-03T15:02:29.835591+00:00"
     }
   },
-  "in_flight": {
-    "id": 98136,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47219548599",
-    "at": "2026-12-03T22:39:23.733376+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
