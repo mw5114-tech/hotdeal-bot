@@ -1,0 +1,48 @@
+name: Tests | Telegram 404 sale-only fallback
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/telegram-404-sale-only.yml'
+      - 'gh_only/test_telegram_404_sale_only.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v gh_only.test_telegram_404_sale_only gh_only.test_default_deal_automation gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_daangn_editor_probe
+      - name: Live blackbox draft only; no affiliate API or publication
+        env:
+          JIRUM_IMAGE_SOURCE: lowchart
+          JIRUM_LOWCHART_BUNDLE_ENABLED: 'true'
+          JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'
+        run: |
+          python - <<'PY'
+          import tempfile,json
+          from pathlib import Path
+          from gh_only.jirum_manual_queue import fetch_exact_source_post,validate_draft
+          from gh_only.default_deal_automation import enrich_deal
+          row=fetch_exact_source_post(98026)
+          assert row and row["source_message_id"]==98026
+          with tempfile.TemporaryDirectory() as tmp:
+              folder=Path(tmp)
+              draft=enrich_deal(row,folder,owner_tag="AF9668915")
+              print("LIVE_404_DRAFT",json.dumps({k:draft.get(k) for k in ("telegram_404_sale_only","image_http_status","image_source","photo","comparison_price_source")},ensure_ascii=False))
+              if draft.get("telegram_404_sale_only"):
+                  (folder/"drafts.json").write_text(json.dumps({"schema":"github-jirum-default-price-photo-affsdp-draft-v2","drafts":[draft]}))
+                  article=validate_draft(folder,98026)
+                  assert article["chart_identity"] is None
+                  assert "평소 판매가" not in article["body"]
+                  print("LIVE_404_VALIDATED_NO_POST",article["title"])
+              else:
+                  print("LIVE_404_NOT_OBSERVED_OR_PHOTO_NOT_READY")
+          PY

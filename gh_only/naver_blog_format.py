@@ -125,7 +125,7 @@ def build_blocks(draft: dict, verified: dict, source: dict,
         # Old drafts may contain this source; never publish one after owner
         # explicitly restricted comparisons to Lowchart then Fallcent only.
         raise ValueError("NAVER_PRICE_REFERENCE_DISABLED")
-    else:
+    elif draft.get("telegram_404_sale_only") is not True:
         blocks.append(_block(
             "💸 평소 판매가 : 확인되지 않음", label="💸 평소 판매가",
             kind="reference"
@@ -185,6 +185,14 @@ def build_blocks(draft: dict, verified: dict, source: dict,
         blocks.append(_block(
             "※ 자동화 서식 테스트 게시글입니다. 소개된 가격은 현재 판매가가 아닐 수 있습니다.",
             kind="test_notice"
+        ))
+    if draft.get("telegram_404_sale_only") is True:
+        from gh_only.telegram_source_photo import eligible_404_draft
+        if not eligible_404_draft(draft):
+            raise ValueError("NAVER_TELEGRAM_404_DRAFT_INVALID")
+        blocks.append(_block(
+            "※ 사진은 원본 핫딜 게시물 첨부 이미지입니다. 실제 구매 가격과 옵션은 상세페이지에서 확인해 주세요.",
+            kind="image_notice"
         ))
     if draft.get("image_source") in (
         "fallcent_search_representative", "naver_web_first_image", "naver_api_matched_image"

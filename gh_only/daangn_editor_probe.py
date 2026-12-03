@@ -208,6 +208,11 @@ def read_one_draft(folder: Path) -> dict:
         f"[{discount}%할인] " if known_discount else
         "[1% 미만 저렴] " if under_one else "[할인율 확인 중] "
     )
+    from gh_only.telegram_source_photo import eligible_404_draft
+    if row.get("telegram_404_sale_only") is True:
+        if not eligible_404_draft(row):
+            raise ValueError("DRAFT_TELEGRAM_404_INVALID")
+        body_prefix = "[핫딜] "
     if not title_line.startswith(body_prefix):
         raise ValueError("DRAFT_DISCOUNT_PREFIX_MISSING_OR_MISMATCHED")
     title = title_line[len(body_prefix):].strip()
@@ -270,7 +275,9 @@ def read_one_draft(folder: Path) -> dict:
         raise ValueError("DRAFT_LINK_ROW_LAYOUT_INVALID")
     compact_body = before.rstrip("\n") + "\n" + link_line
     # One Enter around the link block, while retaining the wider disclosure gap.
-    if row.get("image_source") == "fallcent_search_representative":
+    if row.get("telegram_404_sale_only") is True:
+        image_notice = "\n※ 사진은 원본 핫딜 게시물 첨부 이미지입니다. 실제 구매 가격과 옵션은 상세페이지에서 확인해 주세요."
+    elif row.get("image_source") == "fallcent_search_representative":
         image_notice = "\n※ 이미지는 폴센트 상품 검색 대표 사진으로, 실제 상품 및 옵션과 다를 수 있습니다."
     elif row.get("image_source") in ("naver_web_first_image", "naver_api_matched_image"):
         image_notice = "\n※ 이미지는 네이버 이미지 검색 대표 사진으로, 실제 상품 및 옵션과 다를 수 있습니다."

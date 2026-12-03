@@ -552,12 +552,28 @@ def enrich_deal(deal: dict, output_dir: Path,
     # Photo order: verified Lowchart original -> verified sibling.
     # Search results are representative images, not exact item/option proof.
     source_photo_verified = False
+    telegram_404_sale_only = bool(
+        using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
+        and og.get("http_status") == 404 and history.get("http_status") == 404
+        and comparison_price is None and photo.get("status") != "IMAGE_SAVED"
+        and type(sale) is int and sale > 0
+    )
     search_result = {"status": "NOT_ATTEMPTED"}
     search_photo_verified = False
     search_title = None
     provider_photo = {}
     photo_attempts = [exact_photo_attempt] if exact_photo_attempt is not None else []
-    if (using_public_lowchart and not bundle_enabled
+    if telegram_404_sale_only:
+        from gh_only.telegram_source_photo import fetch_404_source_photo
+        source_media = fetch_404_source_photo(deal, output_dir)
+        photo_attempts.append({"provider": "telegram_404", "status": source_media.get("status")})
+        if source_media.get("status") == "IMAGE_SAVED":
+            photo = {k: source_media[k] for k in ("status", "saved_name", "bytes", "image_source")}
+            image_source = "telegram_attached_photo"
+            title = source_media["source_title"]
+            source_photo_verified = True
+            print("TELEGRAM_404_SALE_ONLY_READY source_id=" + str(source_id))
+    if (using_public_lowchart and not bundle_enabled and not telegram_404_sale_only
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and photo.get("status") != "IMAGE_SAVED"):
         from gh_only.fallcent_search_photo import fetch_fallcent_product_photo
@@ -635,7 +651,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         "status": "NOT_ATTEMPTED", "observed_current_krw": None,
     }
     similar_query_title = fallback_title or title
-    if (using_public_lowchart and comparison_price is None
+    if (using_public_lowchart and not telegram_404_sale_only and comparison_price is None
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and type(sale) is int and 0 < sale <= 100_000_000
             and os.getenv("JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED") == "true"):
@@ -660,7 +676,7 @@ def enrich_deal(deal: dict, output_dir: Path,
     # If the similar-current listing fails, keep the existing strict
     # exact-item Fallcent evidence path as an additional fallback.
     # A representative photo alone is never historical price proof.
-    if (using_public_lowchart and comparison_price is None
+    if (using_public_lowchart and not telegram_404_sale_only and comparison_price is None
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and type(sale) is int and 0 < sale <= 100_000_000):
         try:
@@ -734,6 +750,9 @@ def enrich_deal(deal: dict, output_dir: Path,
     caption = create_default_preview(
         sale, title, comparison_price, source_id,
         reference_source=comparison_source)
+    if telegram_404_sale_only and source_photo_verified:
+        caption["caption"] = (f"[핫딜] {caption['product_name']}\n\n"
+                              f"🔥 핫딜 특가 : {sale:,}원")
     # Log ONLY public source-price decisions, never link secrets or cookies.
     # An operator can now tell "no price on site" apart from "photo failed"
     # and "exact-item/title verification rejected the price".
@@ -784,7 +803,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         "product_name_source": (
             "lowchart_exact_item_page" if lowchart_title_verified
             else "telegram_product_title" if (
-                representative_naver_api_image or representative_naver_image or representative_fallcent_image)
+                source_photo_verified or representative_naver_api_image or representative_naver_image or representative_fallcent_image)
             else "unverified_fallback"
         ) if using_public_lowchart else "legacy_kakao",
         "search_product_title": search_title,
@@ -803,6 +822,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         "image_http_status": og.get("http_status"),
         "image_error_type": og.get("error_type"),
         "source_photo_verified": source_photo_verified,
+        "telegram_404_sale_only": telegram_404_sale_only and source_photo_verified,
         "image_match_basis": (
             "UNVERIFIED_FALLCENT_SEARCH_RESULT" if representative_fallcent_image
             else "UNVERIFIED_FIRST_NAVER_IMAGE_RESULT" if representative_naver_image
