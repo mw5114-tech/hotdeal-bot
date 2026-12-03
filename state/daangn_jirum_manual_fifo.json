@@ -3,15 +3,6 @@
   "last_scanned_id": 98067,
   "pending": [
     {
-      "id": 98055,
-      "source_post_url": "https://t.me/jirum/98055",
-      "original_purchase_url": "https://link.coupang.com/a/ja51wyWt8S",
-      "source_text": "☆특가 8,940원\n폰타나 그릴드 머쉬룸 크림 수프 180g x 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja51wyWt8S\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T09:13:37+00:00",
-      "title": "폰타나 그릴드 머쉬룸 크림 수프 180g x 6개",
-      "sale_price_krw": 8940
-    },
-    {
       "id": 98067,
       "source_post_url": "https://t.me/jirum/98067",
       "original_purchase_url": "https://link.coupang.com/a/ja9vh9WvRs",
@@ -21,12 +12,7 @@
       "sale_price_krw": 22430
     }
   ],
-  "in_flight": {
-    "id": 98055,
-    "status": "CLAIMED",
-    "run_id": "47082094459",
-    "at": "2026-12-03T10:03:14.606443+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3314,6 +3300,16 @@
       "vendor_item_id": "90175083264",
       "at": "2026-12-03T09:15:09.240574+00:00",
       "run_id": "47074012690"
+    },
+    "98055": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%B0%ED%83%80%EB%82%98-%EA%B7%B8%EB%A6%B4%EB%93%9C-%EB%A8%B8%EC%89%AC%EB%A3%B8-%ED%81%AC%EB%A6%BC-%EC%88%98%ED%94%84-180g-6%EA%B0%9C-10%ED%95%A0%EC%9D%B8-AO3OplbA?from=write",
+      "posted_at_utc": "2026-12-03T09:13:37+00:00",
+      "product_id": "8288839981",
+      "item_id": "25425169609",
+      "vendor_item_id": "92418268306",
+      "at": "2026-12-03T10:03:35.379682+00:00",
+      "run_id": "47082094459"
     }
   },
   "skipped_non_coupang": 1512,
