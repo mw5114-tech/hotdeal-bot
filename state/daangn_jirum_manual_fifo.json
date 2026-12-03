@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98125,
-  "pending": [],
+  "last_scanned_id": 98129,
+  "pending": [
+    {
+      "id": 98129,
+      "source_post_url": "https://t.me/jirum/98129",
+      "original_purchase_url": "https://link.coupang.com/a/jbyk1oVNDw",
+      "source_text": "☆특가 18,610원\n네이쳐리빙 마카롱 온오프 필터 샤워기 + 줄꼬임 방지 호스 2m 버터옐로우\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbyk1oVNDw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T15:49:50+00:00",
+      "title": "네이쳐리빙 마카롱 온오프 필터 샤워기 + 줄꼬임 방지 호스 2m 버터옐로우",
+      "sale_price_krw": 18610
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3482,7 +3492,7 @@
       "run_id": "47137943173"
     }
   },
-  "skipped_non_coupang": 1551,
+  "skipped_non_coupang": 1554,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
