@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97982,
-  "pending": [
-    {
-      "id": 97982,
-      "source_message_id": 97982,
-      "source_post_url": "https://t.me/jirum/97982",
-      "original_purchase_url": "https://link.coupang.com/a/jaNowrwC5I",
-      "title": "☆특가 17,900원",
-      "source_text": "☆특가 17,900원\n스텐 밀폐용기 반찬통 세트 진공 밀폐용기\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaNowrwC5I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17900,
-      "posted_at_utc": "2026-12-03T04:52:56+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4175,6 +4164,10 @@
     "97980": {
       "url": "https://blog.naver.com/mw5114/224502577095",
       "at": "2026-12-03T04:37:30.916964+00:00"
+    },
+    "97982": {
+      "url": "https://blog.naver.com/mw5114/224502598849",
+      "at": "2026-12-03T04:54:36.456183+00:00"
     }
   },
   "skipped": {
@@ -4987,12 +4980,7 @@
       "at": "2026-12-03T03:59:33.073622+00:00"
     }
   },
-  "in_flight": {
-    "id": 97982,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47038529020",
-    "at": "2026-12-03T04:53:52.170680+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
