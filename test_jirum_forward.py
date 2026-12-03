@@ -162,5 +162,27 @@ class RepostTests(unittest.TestCase):
                             sender=lambda _: self.fail("Must not send"))
 
 
+class NewJirumFormatTests(unittest.TestCase):
+    def test_price_header_and_two_links(self):
+        html = """<div data-post="jirum/98003">
+        <div class="tgme_widget_message_text">7,770원 (아카라이브)<br/>
+        포스트 크리치오 쿠키 시리얼, 400g, 2개<br/>
+        📋 실시간 핫딜<br/><a href="https://hotdeal-site.deal1.workers.dev/">실시간 핫딜</a><br/>
+        📦 특가 바로가기<br/><a href="https://link.coupang.com/a/jaS4v3LAK4">구매하기</a><br/>
+        이 포스팅은 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.</div></div>"""
+        row = app.parse_listing(html)[0]
+        self.assertEqual(row["product_url"], "https://link.coupang.com/a/jaS4v3LAK4")
+        self.assertEqual(row["title"], "포스트 크리치오 쿠키 시리얼, 400g, 2개")
+        self.assertEqual(app.product_title("5,860원 (어미새)\n삼양 까르보불닭소스, 2개, 200g 5,860원"),
+                         "삼양 까르보불닭소스, 2개, 200g")
+        self.assertEqual(app.product_title("☆특가 11,900원\n상품명"), "상품명")
+
+    def test_multiple_distinct_coupang_links_are_ambiguous(self):
+        self.assertIsNone(app.choose_product_link("", [
+            ("https://link.coupang.com/a/aaa", "상품1"),
+            ("https://link.coupang.com/a/bbb", "상품2"),
+        ]))
+
+
 if __name__ == "__main__":
     unittest.main()
