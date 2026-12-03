@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98091,
-  "pending": [
-    {
-      "id": 98091,
-      "source_post_url": "https://t.me/jirum/98091",
-      "original_purchase_url": "https://link.coupang.com/a/jbiScpSaBM",
-      "source_text": "☆특가 4,140원\n청정원 잇츠팜 햄통조림 115g x 3캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbiScpSaBM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T12:13:26+00:00",
-      "title": "청정원 잇츠팜 햄통조림 115g x 3캔",
-      "sale_price_krw": 4140
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4374,6 +4364,12 @@
       "display_pct": 20,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-03T12:12:31.530122+00:00"
+    },
+    "98091": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": null,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-03T12:14:56.576744+00:00"
     }
   }
 }
