@@ -3,17 +3,6 @@
   "last_scanned_id": 98010,
   "pending": [
     {
-      "id": 98004,
-      "source_message_id": 98004,
-      "source_post_url": "https://t.me/jirum/98004",
-      "original_purchase_url": "https://link.coupang.com/a/jaS4vZ8Nhc",
-      "title": "5,860원 (어미새)",
-      "source_text": "5,860원 (어미새)\n삼양 까르보불닭소스, 2개, 200g 5,860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaS4vZ8Nhc\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5860,
-      "posted_at_utc": "2026-12-03T06:14:08+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 98007,
       "source_message_id": 98007,
       "source_post_url": "https://t.me/jirum/98007",
@@ -5083,6 +5072,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-03T06:24:53.645994+00:00"
+    },
+    "98004": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-03T06:52:55.561556+00:00"
     }
   },
   "in_flight": null,
