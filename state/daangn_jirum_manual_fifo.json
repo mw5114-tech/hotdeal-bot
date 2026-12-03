@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98125,
-  "pending": [
-    {
-      "id": 98125,
-      "source_post_url": "https://t.me/jirum/98125",
-      "original_purchase_url": "https://link.coupang.com/a/jbwp08NGBU",
-      "source_text": "☆특가 11,600원\n헬로키친 내열유리 눈금 유리병 300ml x 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbwp08NGBU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T15:22:59+00:00",
-      "title": "헬로키친 내열유리 눈금 유리병 300ml x 4개",
-      "sale_price_krw": 11600
-    }
-  ],
-  "in_flight": {
-    "id": 98125,
-    "status": "CLAIMED",
-    "run_id": "47137943173",
-    "at": "2026-12-03T15:25:03.738297+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3484,6 +3469,16 @@
       "item_id": "14221259187",
       "vendor_item_id": null,
       "at": "2026-12-03T15:24:17.435694+00:00",
+      "run_id": "47137943173"
+    },
+    "98125": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%97%AC%EB%A1%9C%ED%82%A4%EC%B9%9C-%EB%82%B4%EC%97%B4%EC%9C%A0%EB%A6%AC-%EB%88%88%EA%B8%88-%EC%9C%A0%EB%A6%AC%EB%B3%91-300ml-4%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dXnrbY9A?from=write",
+      "posted_at_utc": "2026-12-03T15:22:59+00:00",
+      "product_id": "7914534881",
+      "item_id": "21725218846",
+      "vendor_item_id": null,
+      "at": "2026-12-03T15:25:21.555192+00:00",
       "run_id": "47137943173"
     }
   },
