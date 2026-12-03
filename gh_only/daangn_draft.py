@@ -41,7 +41,7 @@ def normalized_title(source_text: str) -> str | None:
         if AMOUNT_RE.match(line):
             continue
         line = re.sub(r"\s+[\d,]+\s*원\s*$", "", line).strip()
-        if AMOUNT_RE.search(line):
+        if AMOUNT_RE.search(line) or re.fullmatch(r"[\W_]*(?:특가|핫딜|가격|판매|할인|최저가)[\W_]*", line):
             continue
         if not any(c.isalnum() for c in line):
             continue
