@@ -44,6 +44,26 @@ def valid_product_url(value):
     return value
 
 
+def coupang_purchase_url(value):
+    """Only actual HTTPS Coupang product or affiliate short URLs."""
+    value = valid_product_url(value)
+    if not value:
+        return None
+    try:
+        p = urlsplit(value)
+        if p.scheme != "https" or p.port not in (None, 443) or p.fragment:
+            return None
+        if p.hostname == "link.coupang.com" and re.fullmatch(r"/a/[A-Za-z0-9]+/?", p.path):
+            return value if not p.query else None
+        if p.hostname == "coupa.ng" and re.fullmatch(r"/[A-Za-z0-9_-]+/?", p.path):
+            return value if not p.query else None
+        if p.hostname in ("www.coupang.com", "coupang.com") and re.fullmatch(r"/vp/products/\d+/?", p.path):
+            return value
+    except ValueError:
+        pass
+    return None
+
+
 def choose_product_link(text, links):
     """Prefer the exact clickable href associated with the post's purchase link."""
     options = []
@@ -53,6 +73,14 @@ def choose_product_link(text, links):
             options.append(safe)
     visible_urls = [valid_product_url(m.group(0).rstrip(").,，。")) for m in URL_PATTERN.finditer(text)]
     visible_urls = [u for u in visible_urls if u]
+    # The new format includes a second real-time deals URL. Prefer the actual
+    # Coupang href, not its wrapped display text, and refuse multiple products.
+    coupang = list(dict.fromkeys(u for u in options if coupang_purchase_url(u)))
+    if not coupang:
+        coupang = list(dict.fromkeys(u for u in visible_urls if coupang_purchase_url(u)))
+    if coupang:
+        return coupang[0] if len(coupang) == 1 else None
+    # Preserve legacy non-Coupang forwarding; publishers filter by URL kind.
     # Source posts put the purchase URL after the '특가 바로가기' marker.
     purchase_section = text.split("특가 바로가기", 1)
     if len(purchase_section) == 2:
@@ -74,6 +102,14 @@ def product_title(text):
         if (line.startswith(("📌", "📦", "- ", "🔥선구매", "이 포스팅은", "✱ 이 포스팅은"))
                 or line.startswith(("http://", "https://"))
                 or line.startswith(("상품링크:", "특가 바로가기"))):
+            continue
+        if re.fullmatch(r"[\d,]+\s*원\s*(?:\([^)]*\))?", line):
+            continue
+        if line.startswith(("📋", "실시간 핫딜")):
+            continue
+        # New source also repeats the sale at the end of the product line.
+        line = re.sub(r"\s+[\d,]+\s*원\s*$", "", line).strip()
+        if not line:
             continue
         # '👍대박 14,100원 (25% 할인)' is a price label, not the product name.
         if "원" in line and ("할인" in line or "대박" in line or "무지성" in line):
