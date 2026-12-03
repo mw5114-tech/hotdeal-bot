@@ -37,28 +37,50 @@ MAX_IMAGE_BYTES = 2_500_000
 
 
 def resolve_identity(link: str) -> dict:
-    """One allowed shortlink redirect; no Coupang product HTML fetch."""
+    """Resolve up to four trusted shortlink hops; never guess an itemId."""
     identity = identify_url(link)
     if identity.get("url_kind") == "coupang_shortlink":
-        try:
-            result = one_hop(link)
-        except Exception as exc:
-            return {"status": "SHORTLINK_ERROR", "error_type": type(exc).__name__}
-        if result.get("result") != "DIRECT_PRODUCT_ID_CANDIDATE":
-            return {"status": result.get("result", "UNRESOLVED")}
-        identity = {
-            "url_kind": "coupang_shortlink",
-            "product_id": result.get("product_id"),
-            "item_id": result.get("item_id"),
-            "vendor_item_id": result.get("vendor_item_id"),
-        }
+        seen = set()
+        current = link
+        for _ in range(4):
+            if current in seen:
+                return {"status": "SHORTLINK_REDIRECT_LOOP"}
+            seen.add(current)
+            try:
+                result = one_hop(current)
+            except Exception as exc:
+                return {"status": "SHORTLINK_ERROR", "error_type": type(exc).__name__}
+            if result.get("result") == "DIRECT_PRODUCT_ID_CANDIDATE":
+                identity = {
+                    "url_kind": "coupang_shortlink",
+                    "product_id": result.get("product_id"),
+                    "item_id": result.get("item_id"),
+                    "vendor_item_id": result.get("vendor_item_id"),
+                }
+                break
+            nxt = result.get("next_url")
+            if (result.get("result") != "ADDITIONAL_HOP_NEEDED"
+                    or not isinstance(nxt, str)
+                    or identify_url(nxt).get("url_kind") != "coupang_shortlink"):
+                return {"status": result.get("result", "UNRESOLVED")}
+            current = nxt
+        else:
+            return {"status": "SHORTLINK_REDIRECT_LIMIT"}
     if identity.get("url_kind") not in ("coupang_shortlink", "coupang_product"):
         return {"status": "NOT_COUPANG_PRODUCT"}
     p, i = identity.get("product_id"), identity.get("item_id")
     if not (isinstance(p, str) and p.isdigit()
             and isinstance(i, str) and i.isdigit()):
-        return {"status": "EXACT_ITEM_ID_MISSING", **identity}
-    return {"status": "EXACT_ITEM_IDENTIFIED", **identity}
+        return {**identity, "status": "EXACT_ITEM_ID_MISSING"}
+    return {**identity, "status": "EXACT_ITEM_IDENTIFIED"}
+
+
+class UnresolvedSourceIdentity(RuntimeError):
+    """A source-specific failure before any affiliate issue or publish claim."""
+    def __init__(self, source_id: int):
+        self.source_id = source_id
+        super().__init__("SOURCE_EXACT_ITEM_UNRESOLVED")
+
 
 
 def get_kakao_og(link: str, secret: str) -> dict:
