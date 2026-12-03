@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 97977,
-  "pending": [],
+  "last_scanned_id": 97979,
+  "pending": [
+    {
+      "id": 97978,
+      "source_message_id": 97978,
+      "source_post_url": "https://t.me/jirum/97978",
+      "original_purchase_url": "https://link.coupang.com/a/jaJqqsJrMa",
+      "title": "루리웹 13,870원",
+      "source_text": "루리웹 13,870원\n[쿠팡] 코카콜라 제로 제로 무라벨, 370ml, 18개 (13,870원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaJqqsJrMa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13870,
+      "posted_at_utc": "2026-12-03T03:58:24+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4962,6 +4973,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-03T02:48:31.619113+00:00"
+    },
+    "97979": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-03T03:59:33.073622+00:00"
     }
   },
   "in_flight": null,
