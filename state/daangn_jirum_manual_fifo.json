@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97966,
-  "pending": [
-    {
-      "id": 97966,
-      "source_post_url": "https://t.me/jirum/97966",
-      "original_purchase_url": "https://link.coupang.com/a/jaDt0DlIMm",
-      "source_text": "☆특가 11,750원\n스팸 25% 라이트 노캡 120g x 5캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaDt0DlIMm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T02:34:14+00:00",
-      "title": "☆특가 11,750원",
-      "sale_price_krw": 11750
-    }
-  ],
-  "in_flight": {
-    "id": 97966,
-    "status": "CLAIMED",
-    "run_id": "47020802807",
-    "at": "2026-12-03T02:35:00.900046+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2935,6 +2920,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T02:34:20.722795+00:00",
       "run_id": "47020626820"
+    },
+    "97966": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%8C%B8-25-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EB%85%B8%EC%BA%A1-120g-5%EA%B0%9C-10%ED%95%A0%EC%9D%B8-PmveEped?from=write",
+      "posted_at_utc": "2026-12-03T02:34:14+00:00",
+      "product_id": "6480542873",
+      "item_id": "20453639351",
+      "vendor_item_id": "91899448561",
+      "at": "2026-12-03T02:35:19.902622+00:00",
+      "run_id": "47020802807"
     }
   },
   "skipped_non_coupang": 1458,
