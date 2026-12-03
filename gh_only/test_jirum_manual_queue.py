@@ -109,6 +109,29 @@ class ManualQueueTests(unittest.TestCase):
                 self.assertEqual(store.value["pending"], [])
                 self.assertIsNone(store.value["in_flight"])
 
+    def test_missing_price_checkpoint_waits_for_stale_reads(self):
+        from gh_only.jirum_manual_queue import archive_unverifiable
+        initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        initial["pending"][0]["sale_price_krw"] = None
+        class LaggingPriceStore(FakeStore):
+            remaining = 0
+            def write(self, state, sha, message):
+                self.old = copy.deepcopy(self.value)
+                super().write(state, sha, message)
+                self.remaining = 2
+            def read(self):
+                if self.remaining:
+                    self.remaining -= 1
+                    return copy.deepcopy(self.old), "sha-test"
+                return super().read()
+        store = LaggingPriceStore(initial)
+        waits = []
+        observed = archive_unverifiable(store, 94744, "PRICE_NOT_FOUND", sleeper=waits.append)
+        self.assertEqual(waits, [1, 1])
+        self.assertEqual(len(store.writes), 1)
+        self.assertEqual(observed["skipped_unverifiable"]["94744"]["status"], "PRICE_NOT_FOUND")
+        self.assertEqual([r["id"] for r in observed["pending"]], [94745])
+
     def test_price_skip_never_removes_valid_price_or_claim(self):
         from gh_only.jirum_manual_queue import archive_unverifiable
         initial, _, _ = ingest(baseline(), [deal(94744)])

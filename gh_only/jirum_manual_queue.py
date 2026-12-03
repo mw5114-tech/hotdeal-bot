@@ -440,7 +440,10 @@ def archive_unverifiable(store, source_id: int, reason: str, *, sleeper=None) ->
         "source_title": row.get("title", "")[:180], "at": now_utc()
     }
     state.setdefault("skipped_unverifiable", {})[key] = receipt
-    store.write(state, sha, "state: archive unverifiable product evidence without posting")
+    message = ("state: archive unverifiable source price without posting"
+               if reason == "PRICE_NOT_FOUND"
+               else "state: archive unverifiable Lowchart photo without posting")
+    store.write(state, sha, message)
     return await_unverifiable_checkpoint(store, source_id, receipt, sleeper=sleeper)
 
 
