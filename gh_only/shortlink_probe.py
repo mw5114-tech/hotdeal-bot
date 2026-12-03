@@ -52,6 +52,7 @@ def one_hop(link: str, opener=None) -> dict:
                 "item_id": None, "vendor_item_id": None, "result": "NON_COUPANG_REDIRECT"}
     result = identify_url(final)
     return {"status": code, "next_host": p.hostname,
+            "next_url": final if result["url_kind"] == "coupang_shortlink" else None,
             "product_id": result["product_id"],
             "item_id": result["item_id"],
             "vendor_item_id": result["vendor_item_id"],
