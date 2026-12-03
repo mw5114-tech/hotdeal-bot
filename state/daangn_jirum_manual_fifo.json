@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98078,
-  "pending": [
-    {
-      "id": 98078,
-      "source_post_url": "https://t.me/jirum/98078",
-      "original_purchase_url": "https://link.coupang.com/a/jbd1vWpxTw",
-      "source_text": "👍대박 6,980원 (37.0% 할인)\n더미식 차돌 육개장350g, 2개\n📌 가격 현황\n- 정상가: 11,079원\n- 할인: 4,099원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbd1vWpxTw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:05:34+00:00",
-      "title": "더미식 차돌 육개장350g, 2개",
-      "sale_price_krw": 6980
-    }
-  ],
-  "in_flight": {
-    "id": 98078,
-    "status": "CLAIMED",
-    "run_id": "47092640595",
-    "at": "2026-12-03T11:06:48.753153+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3365,6 +3350,16 @@
       "vendor_item_id": "90766188361",
       "at": "2026-12-03T10:45:12.319179+00:00",
       "run_id": "47089027986"
+    },
+    "98078": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%AF%B8%EC%8B%9D-%EC%B0%A8%EB%8F%8C-%EC%9C%A1%EA%B0%9C%EC%9E%A5-350g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dYLgzXyP?from=write",
+      "posted_at_utc": "2026-12-03T11:05:34+00:00",
+      "product_id": "7490638140",
+      "item_id": "19667491010",
+      "vendor_item_id": "86773134004",
+      "at": "2026-12-03T11:07:10.293207+00:00",
+      "run_id": "47092640595"
     }
   },
   "skipped_non_coupang": 1518,
