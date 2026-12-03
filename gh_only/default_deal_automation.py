@@ -233,6 +233,10 @@ def enrich_deal(deal: dict, output_dir: Path,
     link = deal.get("original_purchase_url") or ""
     fallback_title = normalized_title(deal.get("source_text") or "") or deal.get("title")
     identity = resolver(link)
+    # Only production resolver: injected/offline resolvers remain network-free.
+    if (resolver is resolve_identity and identity.get("status") == "EXACT_ITEM_ID_MISSING"):
+        from gh_only.lowchart_option_recovery import recover_identity
+        identity = recover_identity(identity, link, fallback_title)
     p, i = identity.get("product_id"), identity.get("item_id")
     # Explicit injectable overrides retain existing read-only regression
     # contracts; production never calls the login-based Kakao debugger.
