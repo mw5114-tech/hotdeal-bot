@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98137,
-  "pending": [
-    {
-      "id": 98137,
-      "source_post_url": "https://t.me/jirum/98137",
-      "original_purchase_url": "https://link.coupang.com/a/jb3fNunVRI",
-      "source_text": "☆특가 7,920원\n크리스마스 풍선세트 파티 장식용품 풍선QIQ-, C세트-전구 포함, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb3fNunVRI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T23:02:28+00:00",
-      "title": "크리스마스 풍선세트 파티 장식용품 풍선QIQ-, C세트-전구 포함, 1개",
-      "sale_price_krw": 7920
-    }
-  ],
-  "in_flight": {
-    "id": 98137,
-    "status": "CLAIMED",
-    "run_id": "47223618250",
-    "at": "2026-12-03T23:03:47.714530+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3545,6 +3530,16 @@
       "vendor_item_id": "90388882638",
       "at": "2026-12-03T22:39:49.247152+00:00",
       "run_id": "47219548599"
+    },
+    "98137": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%92%8D%EC%84%A0%EC%84%B8%ED%8A%B8-%ED%8C%8C%ED%8B%B0-%EC%9E%A5%EC%8B%9D%EC%9A%A9%ED%92%88-%ED%92%8D%EC%84%A0QIQ-1%EA%B0%9C-C%EC%84%B8%ED%8A%B8-10%ED%95%A0%EC%9D%B8-A3o8wBeA?from=write",
+      "posted_at_utc": "2026-12-03T23:02:28+00:00",
+      "product_id": "7695260189",
+      "item_id": "20588605163",
+      "vendor_item_id": null,
+      "at": "2026-12-03T23:04:07.880162+00:00",
+      "run_id": "47223618250"
     }
   },
   "skipped_non_coupang": 1557,
