@@ -957,5 +957,25 @@ class NaverQueueTests(unittest.TestCase):
             validate_state(s)
 
 
+
+class NewNaverSourceIdentityTests(unittest.TestCase):
+    def test_unresolved_source_deferred_then_skipped_without_claim(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch("gh_only.naver_blog_jirum.publish_one",
+                   side_effect=UnresolvedSourceIdentity(95496)), \
+             patch("gh_only.naver_blog_jirum.claim_before_publish") as claim:
+            self.assertEqual(publish_batch(store, max_posts=1), 0)
+            self.assertEqual(store.current["pending"][0]["identity_prepare_failure_count"], 1)
+            self.assertEqual(publish_batch(store, max_posts=1), 0)
+        claim.assert_not_called()
+        self.assertEqual(store.current["skipped"]["95496"]["reason"],
+                         "SOURCE_EXACT_ITEM_UNRESOLVED")
+        self.assertEqual([x["id"] for x in store.current["pending"]], [95497])
+        self.assertIsNone(store.current["in_flight"])
+
+
 if __name__ == "__main__":
     unittest.main()
