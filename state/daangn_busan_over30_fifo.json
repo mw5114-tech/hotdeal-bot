@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98086,
-  "pending": [
-    {
-      "id": 98086,
-      "source_post_url": "https://t.me/jirum/98086",
-      "original_purchase_url": "https://link.coupang.com/a/jbetAPhoGW",
-      "source_text": "☆특가 8,970원\n켈로그 첵스초코 오곡 시리얼 1.2kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbetAPhoGW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:11:54+00:00",
-      "title": "켈로그 첵스초코 오곡 시리얼 1.2kg",
-      "sale_price_krw": 8970
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4346,6 +4336,12 @@
       "display_pct": 30,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-03T11:11:14.062291+00:00"
+    },
+    "98086": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-03T11:12:43.177341+00:00"
     }
   }
 }
