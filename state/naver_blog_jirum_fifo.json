@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97971,
-  "pending": [
-    {
-      "id": 97971,
-      "source_message_id": 97971,
-      "source_post_url": "https://t.me/jirum/97971",
-      "original_purchase_url": "https://link.coupang.com/a/jaDHYKcq6e",
-      "title": "☆특가 9,900원",
-      "source_text": "☆특가 9,900원\n풍요한아침 반숙계란장 400g x 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaDHYKcq6e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-03T02:37:23+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4143,6 +4132,10 @@
     "97970": {
       "url": "https://blog.naver.com/mw5114/224502423999",
       "at": "2026-12-03T02:39:50.250549+00:00"
+    },
+    "97971": {
+      "url": "https://blog.naver.com/mw5114/224502425337",
+      "at": "2026-12-03T02:40:48.006098+00:00"
     }
   },
   "skipped": {
@@ -4946,12 +4939,7 @@
       "at": "2026-12-03T01:10:32.946458+00:00"
     }
   },
-  "in_flight": {
-    "id": 97971,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47020977554",
-    "at": "2026-12-03T02:40:04.789050+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
