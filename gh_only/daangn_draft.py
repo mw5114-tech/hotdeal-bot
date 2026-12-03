@@ -23,7 +23,7 @@ URL_RE = re.compile(r"https?://\S+")
 LEAD_RE = re.compile(r"^[\s🔥❤️✅💥👍📌📦⭐️⭐💰💸🛒•\-\u200b]+")
 AMOUNT_RE = re.compile(r"\d[\d,]*\s*원")
 DISCOUNT_LINE_RE = re.compile(r"^[\s\-•]*할인\s*[:：]")
-SOURCE_MARKERS = ("이 포스팅은", "수수료", "특가 바로가기", "쿠팡 파트너스", "선구매후고민")
+SOURCE_MARKERS = ("이 포스팅은", "수수료", "특가 바로가기", "쿠팡 파트너스", "선구매후고민", "실시간 핫딜")
 
 
 def normalized_title(source_text: str) -> str | None:
@@ -36,6 +36,11 @@ def normalized_title(source_text: str) -> str | None:
             continue
         if any(word in line for word in SOURCE_MARKERS):
             continue
+        # A bare price/source header is not a name; a trailing repeated price
+        # on a product line can be removed without losing the name/quantity.
+        if AMOUNT_RE.match(line):
+            continue
+        line = re.sub(r"\s+[\d,]+\s*원\s*$", "", line).strip()
         if AMOUNT_RE.search(line):
             continue
         if not any(c.isalnum() for c in line):
