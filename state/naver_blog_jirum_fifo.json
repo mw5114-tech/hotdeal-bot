@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97962,
-  "pending": [
-    {
-      "id": 97962,
-      "source_message_id": 97962,
-      "source_post_url": "https://t.me/jirum/97962",
-      "original_purchase_url": "https://link.coupang.com/a/jaBS47frhc",
-      "title": "☆특가 7,980원",
-      "source_text": "☆특가 7,980원\n올곧 바바김밥 참치마요김밥 (냉동), 4개, 240g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaBS47frhc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7980,
-      "posted_at_utc": "2026-12-03T02:11:54+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4115,6 +4104,10 @@
     "97961": {
       "url": "https://blog.naver.com/mw5114/224502386191",
       "at": "2026-12-03T02:13:31.833292+00:00"
+    },
+    "97962": {
+      "url": "https://blog.naver.com/mw5114/224502387683",
+      "at": "2026-12-03T02:14:34.679380+00:00"
     }
   },
   "skipped": {
@@ -4918,12 +4911,7 @@
       "at": "2026-12-03T01:10:32.946458+00:00"
     }
   },
-  "in_flight": {
-    "id": 97962,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47017816577",
-    "at": "2026-12-03T02:13:49.953045+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
