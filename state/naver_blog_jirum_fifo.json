@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 97965,
-  "pending": [
-    {
-      "id": 97965,
-      "source_message_id": 97965,
-      "source_post_url": "https://t.me/jirum/97965",
-      "original_purchase_url": "https://link.coupang.com/a/jaDonQOsmq",
-      "title": "☆특가 15,000원",
-      "source_text": "☆특가 15,000원\n롯데웰푸드 찰떡 일품 팥빙수 240ml x 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaDonQOsmq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15000,
-      "posted_at_utc": "2026-12-03T02:32:58+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4127,6 +4116,10 @@
     "97964": {
       "url": "https://blog.naver.com/mw5114/224502416151",
       "at": "2026-12-03T02:34:24.149432+00:00"
+    },
+    "97965": {
+      "url": "https://blog.naver.com/mw5114/224502417646",
+      "at": "2026-12-03T02:35:25.916356+00:00"
     }
   },
   "skipped": {
@@ -4930,12 +4923,7 @@
       "at": "2026-12-03T01:10:32.946458+00:00"
     }
   },
-  "in_flight": {
-    "id": 97965,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47020626820",
-    "at": "2026-12-03T02:34:40.529823+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
