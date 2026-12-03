@@ -3,15 +3,6 @@
   "last_scanned_id": 98072,
   "pending": [
     {
-      "id": 98071,
-      "source_post_url": "https://t.me/jirum/98071",
-      "original_purchase_url": "https://link.coupang.com/a/jbavvqjEYu",
-      "source_text": "☆특가 13,440원\n순작 아몬드 검은콩 율무차 18g x 60개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbavvqjEYu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T10:16:22+00:00",
-      "title": "순작 아몬드 검은콩 율무차 18g x 60개",
-      "sale_price_krw": 13440
-    },
-    {
       "id": 98072,
       "source_post_url": "https://t.me/jirum/98072",
       "original_purchase_url": "https://link.coupang.com/a/jbayvjaKsK",
@@ -21,12 +12,7 @@
       "sale_price_krw": 5970
     }
   ],
-  "in_flight": {
-    "id": 98071,
-    "status": "CLAIMED",
-    "run_id": "47084538902",
-    "at": "2026-12-03T10:18:29.266076+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3344,6 +3330,16 @@
       "vendor_item_id": "87685809292",
       "at": "2026-12-03T10:13:12.113010+00:00",
       "run_id": "47083688037"
+    },
+    "98071": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%88%9C%EC%9E%91-%EC%95%84%EB%AA%AC%EB%93%9C-%EA%B2%80%EC%9D%80%EC%BD%A9-%EC%9C%A8%EB%AC%B4%EC%B0%A8-18g-60%EA%B0%9C%EC%9E%85-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P5a9xXpP?from=write",
+      "posted_at_utc": "2026-12-03T10:16:22+00:00",
+      "product_id": "8389795088",
+      "item_id": "24778445344",
+      "vendor_item_id": "91871457846",
+      "at": "2026-12-03T10:18:48.717874+00:00",
+      "run_id": "47084538902"
     }
   },
   "skipped_non_coupang": 1514,
