@@ -3,18 +3,6 @@
   "last_scanned_id": 98026,
   "pending": [
     {
-      "id": 98012,
-      "source_post_url": "https://t.me/jirum/98012",
-      "original_purchase_url": "https://link.coupang.com/a/jaWRlcJEPY",
-      "source_text": "6,520원 (아카라이브)\n오뚜기 참깨 돈까스 소스, 470g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaWRlcJEPY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T07:06:26+00:00",
-      "title": "오뚜기 참깨 돈까스 소스, 470g, 3개",
-      "sale_price_krw": 6520,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HAA6k63h0ZIOD3wRl8CrH5bsdtbebtjxwv6l-luW9YIoZUqY2Hsjp5i8F-ZR4fT6fIP3r6gOVLTnc50nYFdYNqhzMYARdK7X7iPkReT6m5rpmNV0yHhtQZVGCF_vwoM6Ase_ui51GZJCj_KtXs1GKyq1PABWjiyE2RU6BlFh8WKtDtFkZHkeM5QjnqoUF-UlnLJyrgFbI6bVtC9UmIShOlNAlcCADgR6WBTl6nUwDiydAZqYBKiWOSpyC2fIAKQrCWZ6-eMos8dz0H5HvlPjQBZHksSiZdzpmxQrreK_okWEdaugWhNQiySig9CCRvj86IajsCQZwYgvNgQ7QwAhdA.jpg",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98026,
       "source_post_url": "https://t.me/jirum/98026",
       "original_purchase_url": "https://link.coupang.com/a/jaXD8ytjOe",
@@ -26,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/ZgltbCO4WcU_Q_8_TMMy1s83vCwIRX6rUTongJtq6VPd2xw-VkKFI3GQW7p1QcXIMIe0mxIXrAuvOvAzCl43jn399KcQ5wYtKZlZ5CXHqGXzeOl7hnTx6q-JaKkPUR5-xZOfxB8LWUVQSUo-1GmWwKzd9XyJ8_kgXr5BG6GHziPNNSmvxIQM44bXAPY5eZocjSVqMzGSz5U24Ho1dSFwUDS4T_AbYoeclw-_vaz-Ksdbdwzcb_fKPXDkYODUKDLlSWvDljbd370BFmFw15OM8VXhJE6YyLJHl98f7razBto-GvR8A7P-SS-CLrFO5Qv5h5YFQZ_rzghhVBYXZ9xCwA.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98012,
-    "status": "CLAIMED",
-    "run_id": "47056784696",
-    "at": "2026-12-03T07:18:22.922379+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3219,6 +3202,16 @@
       "vendor_item_id": "86127362447",
       "at": "2026-12-03T06:57:37.035792+00:00",
       "run_id": "47053659186"
+    },
+    "98012": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%B0%B8%EA%B9%A8-%EB%8F%88%EA%B9%8C%EC%8A%A4-%EC%86%8C%EC%8A%A4-470g-3%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AL1k1Z3P?from=write",
+      "posted_at_utc": "2026-12-03T07:06:26+00:00",
+      "product_id": "7750928700",
+      "item_id": "17905187333",
+      "vendor_item_id": "85067936317",
+      "at": "2026-12-03T07:18:47.477012+00:00",
+      "run_id": "47056784696"
     }
   },
   "skipped_non_coupang": 1484,
