@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98039,
-  "pending": [
-    {
-      "id": 98039,
-      "source_post_url": "https://t.me/jirum/98039",
-      "original_purchase_url": "https://link.coupang.com/a/ja2zN0ACSy",
-      "source_text": "10,720원 (아카라이브)\n오리온 도도한나쵸 사워크림 앤 어니언맛, 92g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2zN0ACSy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T08:26:25+00:00",
-      "title": "오리온 도도한나쵸 사워크림 앤 어니언맛, 92g, 12개",
-      "sale_price_krw": 10720,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HerZm7RvjqsYaHfFks9Uo4CnWkYVieVjNm2M6xCSl0jj4Oz936I76F9sgXki0mXyOjbp9cuEVDeKkXGq-TjGhvuISWccrqRskgBQCbaE35WWGPNa51iN0BWM-l6dW5nbKfqi-VdafPgf8PicStCt2bOmizqxE3CZMh5n-PCKCO8emlnl4QX7AHryLxaHScbq3ghszU3SjTTt5LkxAmMTf2UAGCDMvNc3mj2UwXOdhRR6M-okZdf33OAOP2NWYPxSET6o1Qac_5gdz_mjdNHRPmcaAFsGOAIYCWDkNSXNBMRzZr5_FAxlivOgRCy4z39JGydOt_V4pwrPKIyDysZf9Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98039,
-    "status": "CLAIMED",
-    "run_id": "47066649106",
-    "at": "2026-12-03T08:28:28.843956+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3237,6 +3220,16 @@
       "vendor_item_id": "85762462794",
       "at": "2026-12-03T08:27:57.107242+00:00",
       "run_id": "47066455362"
+    },
+    "98039": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EB%8F%84%EB%8F%84%ED%95%9C%EB%82%98%EC%B5%B8-%EC%82%AC%EC%9B%8C%ED%81%AC%EB%A6%BC-%EC%95%A4-%EC%96%B4%EB%8B%88%EC%96%B8%EB%A7%9B-92g-12%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dJ3mbakj?from=write",
+      "posted_at_utc": "2026-12-03T08:26:25+00:00",
+      "product_id": "6536946952",
+      "item_id": "14755634383",
+      "vendor_item_id": null,
+      "at": "2026-12-03T08:28:47.876201+00:00",
+      "run_id": "47066649106"
     }
   },
   "skipped_non_coupang": 1494,
