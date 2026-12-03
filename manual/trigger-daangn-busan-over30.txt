@@ -2,3 +2,5 @@ Owner requested fresh FIFO recovery after missing-price guard, 2026-12-03.
 Run the existing channel scan and drain once. Preserve original freshness, discount, product verification, authorization and duplicate safeguards. No historical replay.
 
 2026-12-03 owner-requested backlog recovery: process current fresh FIFO oldest first using patched Coupang extraction. Preserve existing price, exact-option, affiliate, freshness and duplicate guards.
+
+2026-12-03 second independent recovery pass: retry deferred exact-item resolution once, then continue oldest-first under existing queue guards.
