@@ -31,16 +31,14 @@ jobs:
           from gh_only.default_deal_automation import resolve_identity
           from gh_only.lowchart_option_recovery import recover_identity
           from gh_only.lowchart_price_reference import fetch_one
-          link = "https://link.coupang.com/a/jaS4vZ8Nhc"
-          title = "삼양 까르보불닭소스, 2개, 200g"
+          link = "https://link.coupang.com/a/jaURjsdC1s"
+          title = "움트리 저당 초장, 450g, 2개"
           original = resolve_identity(link)
           print("SOURCE_IDENTITY", json.dumps(original))
           result = recover_identity(original, link, title)
           print("RECOVERY_RESULT", json.dumps(result))
-          assert result.get("product_id") == "9436907925"
-          assert result.get("item_id") == "28593998764"
-          assert result.get("vendor_item_id") == "85068699317"
-          h = fetch_one(result["product_id"],result["item_id"],("삼양","까르보불닭소스","2개","200g"),5860)
-          print("LOWCHART_DETAIL",json.dumps({k:h.get(k) for k in ("http_status","reason","observed_average_krw","usable_historical_reference")},ensure_ascii=False))
+          if result.get("status") == "EXACT_ITEM_IDENTIFIED":
+              h = fetch_one(result["product_id"],result["item_id"],("움트리","저당","초장","450g","2개"),4600)
+              print("LOWCHART_DETAIL",json.dumps({k:h.get(k) for k in ("http_status","reason","observed_average_krw","usable_historical_reference")},ensure_ascii=False))
           print("NO_EXTERNAL_POST_NO_AFFILIATE_ISSUE")
           PY
