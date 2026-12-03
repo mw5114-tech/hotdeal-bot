@@ -5,3 +5,5 @@ Safety: no stale replay, no double-submit, exact-item verified photos only.
 Second recovery dispatch after direct Daangn path wiring; no stale replay.
 
 Final post-fix recovery scan: safe source-time expiry handling now enabled.
+
+2026-12-03 owner-requested backlog recovery: process current fresh FIFO oldest first using patched Coupang extraction. Preserve existing price, exact-option, affiliate, freshness and duplicate guards.
