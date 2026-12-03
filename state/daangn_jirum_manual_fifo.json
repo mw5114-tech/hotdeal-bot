@@ -3,15 +3,6 @@
   "last_scanned_id": 98001,
   "pending": [
     {
-      "id": 98000,
-      "source_post_url": "https://t.me/jirum/98000",
-      "original_purchase_url": "https://link.coupang.com/a/jaSFrAtEhU",
-      "source_text": "☆특가 4,980원\n오뚜기 라이트 앤 조이 당을줄인 논산딸기쨈, 290g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaSFrAtEhU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T06:06:43+00:00",
-      "title": "☆특가 4,980원",
-      "sale_price_krw": 4980
-    },
-    {
       "id": 98001,
       "source_post_url": "https://t.me/jirum/98001",
       "original_purchase_url": "https://link.coupang.com/a/jaSF3Trugu",
@@ -21,12 +12,7 @@
       "sale_price_krw": 3690
     }
   ],
-  "in_flight": {
-    "id": 98000,
-    "status": "CLAIMED",
-    "run_id": "47047588000",
-    "at": "2026-12-03T06:08:25.929358+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3144,6 +3130,16 @@
       "vendor_item_id": "86829126994",
       "at": "2026-12-03T06:01:57.018816+00:00",
       "run_id": "47046838797"
+    },
+    "98000": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-LIGHT-%EC%95%A4-JOY-%EB%8B%B9%EC%9D%84%EC%A4%84%EC%9D%B8-%EB%85%BC%EC%82%B0%EB%94%B8%EA%B8%B0%EC%A8%88-290g-35%ED%95%A0%EC%9D%B8-PmvJl2Rd?from=write",
+      "posted_at_utc": "2026-12-03T06:06:43+00:00",
+      "product_id": "8636208020",
+      "item_id": "25058382279",
+      "vendor_item_id": null,
+      "at": "2026-12-03T06:08:44.464831+00:00",
+      "run_id": "47047588000"
     }
   },
   "skipped_non_coupang": 1469,
