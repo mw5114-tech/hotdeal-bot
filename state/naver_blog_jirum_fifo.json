@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98001,
-  "pending": [
-    {
-      "id": 98001,
-      "source_message_id": 98001,
-      "source_post_url": "https://t.me/jirum/98001",
-      "original_purchase_url": "https://link.coupang.com/a/jaSF3Trugu",
-      "title": "해태제과 홈런볼 스윗커스타드 4P, 164g",
-      "source_text": "👍대박 3,690원 (32.9% 할인)\n해태제과 홈런볼 스윗커스타드 4P, 164g\n📌 가격 현황\n- 정상가: 5,500원\n- 할인: 1,810원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaSF3Trugu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3690,
-      "posted_at_utc": "2026-12-03T06:06:51+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4215,6 +4204,10 @@
     "98000": {
       "url": "https://blog.naver.com/mw5114/224502708890",
       "at": "2026-12-03T06:09:03.342792+00:00"
+    },
+    "98001": {
+      "url": "https://blog.naver.com/mw5114/224502710647",
+      "at": "2026-12-03T06:10:14.287998+00:00"
     }
   },
   "skipped": {
@@ -5031,12 +5024,7 @@
       "at": "2026-12-03T05:00:24.476693+00:00"
     }
   },
-  "in_flight": {
-    "id": 98001,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47047588000",
-    "at": "2026-12-03T06:09:27.297510+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
