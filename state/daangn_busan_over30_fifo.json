@@ -3,15 +3,6 @@
   "last_scanned_id": 98038,
   "pending": [
     {
-      "id": 98035,
-      "source_post_url": "https://t.me/jirum/98035",
-      "original_purchase_url": "https://link.coupang.com/a/ja2zafGlQy",
-      "source_text": "☆특가 3,990원\n올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ja2zafGlQy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T08:25:14+00:00",
-      "title": "올곧 바바김밥 매콤제육김밥 (냉동), 230g, 2개",
-      "sale_price_krw": 3990
-    },
-    {
       "id": 98038,
       "source_post_url": "https://t.me/jirum/98038",
       "original_purchase_url": "https://link.coupang.com/a/ja2D30XAwS",
@@ -21,12 +12,7 @@
       "sale_price_krw": 5480
     }
   ],
-  "in_flight": {
-    "id": 98035,
-    "status": "CLAIMED",
-    "run_id": "47066455362",
-    "at": "2026-12-03T08:26:42.560816+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1106,6 +1092,16 @@
       "vendor_item_id": "88057924482",
       "at": "2026-12-03T05:19:09.015994+00:00",
       "run_id": "47041591335"
+    },
+    "98035": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%AC%EA%B3%A7-%EB%B0%94%EB%B0%94%EA%B9%80%EB%B0%A5-%EB%A7%A4%EC%BD%A4%EC%A0%9C%EC%9C%A1%EA%B9%80%EB%B0%A5-%EB%83%89%EB%8F%99-230g-2%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dXnrQ27A?from=write",
+      "posted_at_utc": "2026-12-03T08:25:14+00:00",
+      "product_id": "6661512532",
+      "item_id": "21474554857",
+      "vendor_item_id": null,
+      "at": "2026-12-03T08:27:00.310631+00:00",
+      "run_id": "47066455362"
     }
   },
   "skipped_non_coupang": 415,
