@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 97975,
-  "pending": [
-    {
-      "id": 97975,
-      "source_post_url": "https://t.me/jirum/97975",
-      "original_purchase_url": "https://link.coupang.com/a/jaIzhSEfSu",
-      "source_text": "어미새 기타 17,800원\n비비고 썰은배추김치 1.8kg 2개 17,800원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaIzhSEfSu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T03:46:28+00:00",
-      "title": "어미새 기타 17,800원",
-      "sale_price_krw": 17800,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EX46GSrzyRMsySBR2MB8kVcQiKUMWwcWp-J54vJRp_8GDcSOff7n0t1r9X18dBMx4XaHOCUEpYMwJ2UuaHR0hZNgFcqkNWqngE3x9CpYkn1mbY2LyzkPH-QaCCv4O6VAULVdItFNuCuecRuKpHPLym0KLgTZze8tAAMGwyYaWxe5MIPpcPpu01emZZE0r3jVamk77bN05woz9b5uowDg0xtpZUWUByY7YlTlz_mtsYhNdIZ-BHoSKHYGsaJABMRDxYazHCTSGvVl-C8G61Uzn6tQv75ZQUtE-ja0_0GjSiODyuFXrqRdRZnvNkqjPcPRiEBcu47dVWF_sFsD8a5J7Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 97975,
-    "status": "CLAIMED",
-    "run_id": "47030311366",
-    "at": "2026-12-03T03:48:14.196146+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2996,6 +2979,16 @@
       "item_id": "22069539084",
       "vendor_item_id": "89116643648",
       "at": "2026-12-03T03:48:10.506193+00:00",
+      "run_id": "47030311366"
+    },
+    "97975": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EC%8D%B0%EC%9D%80%EB%B0%B0%EC%B6%94%EA%B9%80%EC%B9%98-18kg-2%EA%B0%9C-50%ED%95%A0%EC%9D%B8-daDQ6KaP?from=write",
+      "posted_at_utc": "2026-12-03T03:46:28+00:00",
+      "product_id": "111308315",
+      "item_id": "19224589234",
+      "vendor_item_id": "86341251966",
+      "at": "2026-12-03T03:48:33.105916+00:00",
       "run_id": "47030311366"
     }
   },
