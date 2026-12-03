@@ -409,8 +409,13 @@ def await_unverifiable_checkpoint(store, source_id: int, receipt: dict,
     raise RuntimeError("DAANGN_IMAGE_SKIP_CHECKPOINT_NOT_YET_VISIBLE_NO_POST")
 
 
+def valid_source_sale_price(value) -> bool:
+    """Do not guess a price from approximate or multi-product source text."""
+    return type(value) is int and value > 0
+
+
 def archive_unverifiable(store, source_id: int, reason: str, *, sleeper=None) -> dict:
-    if reason not in PERMANENT_LOWCHART_ISSUES:
+    if reason not in PERMANENT_LOWCHART_ISSUES and reason != "PRICE_NOT_FOUND":
         raise ValueError("NOT_PERMANENT_IMAGE_MISMATCH")
     state, sha = store.read()
     key = str(source_id)
@@ -426,13 +431,16 @@ def archive_unverifiable(store, source_id: int, reason: str, *, sleeper=None) ->
         return state
     if not state["pending"] or state["pending"][0]["id"] != source_id:
         raise RuntimeError("QUEUE_CHANGED_BEFORE_IMAGE_SKIP")
+    if (reason == "PRICE_NOT_FOUND"
+            and valid_source_sale_price(state["pending"][0].get("sale_price_krw"))):
+        raise RuntimeError("SOURCE_PRICE_CHANGED_BEFORE_SKIP")
     row = state["pending"].pop(0)
     receipt = {
         "status": reason, "source_post_url": row["source_post_url"],
         "source_title": row.get("title", "")[:180], "at": now_utc()
     }
     state.setdefault("skipped_unverifiable", {})[key] = receipt
-    store.write(state, sha, "state: archive unverifiable Lowchart photo without posting")
+    store.write(state, sha, "state: archive unverifiable product evidence without posting")
     return await_unverifiable_checkpoint(store, source_id, receipt, sleeper=sleeper)
 
 
@@ -552,6 +560,7 @@ def validate_state(s: dict) -> None:
                      "LOWCHART_ITEM_PAGE_NOT_FOUND",
                      "LOWCHART_TITLE_UNVERIFIED",
                      "PHOTO_EVIDENCE_UNAVAILABLE",
+                     "PRICE_NOT_FOUND",
                      "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY")
                    for k, v in skipped_unverifiable.items())
             or any(str(i) in skipped_unverifiable for i in ids)
@@ -613,6 +622,19 @@ def ingest(s: dict, discovered: list[dict], *,
             skipped += 1
             continue
         if mid in existing or str(mid) in out["published"]:
+            continue
+        if not valid_source_sale_price(d.get("sale_price_krw")):
+            # Same cursor commit as the scan: record the exclusion without
+            # spending any browser, image or affiliate-link work on this item.
+            key = str(mid)
+            if any(key in out.get(bucket, {}) for bucket in
+                   ("skipped_expired", "skipped_unverifiable", "skipped_busan_discount")):
+                raise RuntimeError("SOURCE_PRICE_SKIP_AUDIT_CONFLICT")
+            out.setdefault("skipped_unverifiable", {})[key] = {
+                "status": "PRICE_NOT_FOUND", "source_post_url": d["source_post_url"],
+                "source_title": d.get("title", "")[:180], "at": now_utc(),
+            }
+            print("JIRUM_SOURCE_PRICE_NOT_FOUND_NO_POST source_id=" + key)
             continue
         # Preserve source evidence so the oldest queued item remains usable
         # even after it scrolls off Telegram's latest public page.
@@ -1653,6 +1675,18 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 "reason": "SAFE_RUNTIME_BUDGET_NEXT_SCHEDULE_RESUMES",
             }))
             return 0
+
+        # Backward compatibility: queues persisted before the scan-time
+        # guard may already contain a missing-price item. Verify its durable
+        # skip before touching the next product. Never clear an active claim.
+        head = state["pending"][0]
+        if not valid_source_sale_price(head.get("sale_price_krw")):
+            source_id = head["id"]
+            verified_checkpoint_state = archive_unverifiable(store, source_id, "PRICE_NOT_FOUND")
+            image_skip_receipts[source_id] = verified_checkpoint_state["skipped_unverifiable"][str(source_id)]
+            image_skipped += 1
+            print("JIRUM_SOURCE_PRICE_NOT_FOUND_NO_POST source_id=" + str(source_id))
+            continue
 
         try:
             article = build_next(state)  # Full evidence validation before claim.

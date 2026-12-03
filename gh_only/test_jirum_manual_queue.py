@@ -66,6 +66,63 @@ class FakeStore:
 
 
 class ManualQueueTests(unittest.TestCase):
+    def test_missing_price_scan_excludes_only_invalid_deals_for_both_cafes(self):
+        for busan in ("false", "true"):
+            with self.subTest(busan=busan), patch.dict(os.environ, {"DAANGN_BUSAN_CAFE_MODE": busan}):
+                initial = baseline()
+                rows = [deal(94744, price=None), deal(94745, price=12300),
+                        deal(94746, price=0), deal(94747, price="33000"),
+                        deal(94748, price=True), deal(94749, price=-1)]
+                rows[0]["source_text"] = "어미새 기타 약 3.3만원\n알로 손난로 보조배터리 3.3/산리오 손난로2.3"
+                out, added, ignored = ingest(initial, rows)
+                self.assertEqual((added, ignored), (1, 0))
+                self.assertEqual(out["last_scanned_id"], 94749)
+                self.assertEqual([r["id"] for r in out["pending"]], [94745])
+                self.assertEqual(set(out["skipped_unverifiable"]), {"94744", "94746", "94747", "94748", "94749"})
+                self.assertTrue(all(r["status"] == "PRICE_NOT_FOUND" for r in out["skipped_unverifiable"].values()))
+                self.assertEqual(ingest(out, rows)[0], out)
+                self.assertEqual(initial["pending"], [])
+
+    def test_legacy_missing_price_head_archived_then_next_deal_publishes(self):
+        for busan in ("false", "true"):
+            with self.subTest(busan=busan):
+                initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+                initial["pending"][0]["sale_price_krw"] = None
+                store = FakeStore(initial)
+                article = {"source_id": 94745, "title": "상품 [50%할인]",
+                           "busan_price_evidence": {"display_pct": 50, "sale": 5000,
+                                "reference": 10000, "reference_source": "lowchart_public_history"}}
+                with patch.dict(os.environ, {"GITHUB_RUN_ID": "missing-price",
+                                             "DAANGN_BUSAN_CAFE_MODE": busan,
+                                             "JIRUM_REQUIRE_FRESH_POST": "false"}), \
+                     patch("gh_only.jirum_manual_queue.build_next", return_value=article) as build, \
+                     patch("gh_only.jirum_manual_publisher.publish_one", return_value={
+                         "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                         "post_url": "https://cafe.daangn.com/posts/verified",
+                         "submit_attempted": True}) as publish:
+                    self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+                build.assert_called_once()
+                self.assertEqual(build.call_args.args[0]["pending"][0]["id"], 94745)
+                publish.assert_called_once_with(article)
+                self.assertEqual(store.value["skipped_unverifiable"]["94744"]["status"], "PRICE_NOT_FOUND")
+                self.assertEqual(store.value["published"]["94745"]["status"], "PUBLISHED_VERIFIED")
+                self.assertEqual(store.value["pending"], [])
+                self.assertIsNone(store.value["in_flight"])
+
+    def test_price_skip_never_removes_valid_price_or_claim(self):
+        from gh_only.jirum_manual_queue import archive_unverifiable
+        initial, _, _ = ingest(baseline(), [deal(94744)])
+        store = FakeStore(initial)
+        with self.assertRaisesRegex(RuntimeError, "SOURCE_PRICE_CHANGED_BEFORE_SKIP"):
+            archive_unverifiable(store, 94744, "PRICE_NOT_FOUND")
+        self.assertEqual(store.writes, [])
+        store.value["pending"][0]["sale_price_krw"] = None
+        store.value["in_flight"] = {"id": 94744, "status": "CLAIMED", "run_id": "other"}
+        with self.assertRaisesRegex(RuntimeError, "QUEUE_CHANGED_BEFORE_IMAGE_SKIP"):
+            archive_unverifiable(store, 94744, "PRICE_NOT_FOUND")
+        self.assertEqual(store.writes, [])
+
+
     def test_history_archive_preserves_guards_recent_pending_and_uncertain(self):
         from gh_only.jirum_manual_queue import plan_fifo_archive
         s = baseline()
