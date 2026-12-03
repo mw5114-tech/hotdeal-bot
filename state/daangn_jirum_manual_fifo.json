@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98091,
-  "pending": [
-    {
-      "id": 98091,
-      "source_post_url": "https://t.me/jirum/98091",
-      "original_purchase_url": "https://link.coupang.com/a/jbiScpSaBM",
-      "source_text": "☆특가 4,140원\n청정원 잇츠팜 햄통조림 115g x 3캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbiScpSaBM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T12:13:26+00:00",
-      "title": "청정원 잇츠팜 햄통조림 115g x 3캔",
-      "sale_price_krw": 4140
-    }
-  ],
-  "in_flight": {
-    "id": 98091,
-    "status": "CLAIMED",
-    "run_id": "47103593887",
-    "at": "2026-12-03T12:14:57.802879+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3445,6 +3430,16 @@
       "vendor_item_id": "92581955684",
       "at": "2026-12-03T12:13:20.332787+00:00",
       "run_id": "47103264481"
+    },
+    "98091": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%AD%EC%A0%95%EC%9B%90-%EC%9E%87%EC%B8%A0%ED%8C%9C-%ED%96%84%ED%86%B5%EC%A1%B0%EB%A6%BC-115g-3%EA%B0%9C-jbEQN4Qd?from=write",
+      "posted_at_utc": "2026-12-03T12:13:26+00:00",
+      "product_id": "9285365340",
+      "item_id": "18171729026",
+      "vendor_item_id": null,
+      "at": "2026-12-03T12:15:16.077975+00:00",
+      "run_id": "47103593887"
     }
   },
   "skipped_non_coupang": 1523,
