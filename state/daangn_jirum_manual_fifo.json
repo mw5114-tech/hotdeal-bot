@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98132,
-  "pending": [
-    {
-      "id": 98132,
-      "source_post_url": "https://t.me/jirum/98132",
-      "original_purchase_url": "https://link.coupang.com/a/jbXau8eirI",
-      "source_text": "👍대박 6,980원 (39.0% 할인)\n[로켓프레시] 금미옥 국물떡볶이 (밀떡) (냉동)480g, 2개\n📌 가격 현황\n- 정상가: 11,443원\n- 할인: 4,463원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbXau8eirI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T21:37:18+00:00",
-      "title": "[로켓프레시] 금미옥 국물떡볶이 (밀떡) (냉동)480g, 2개",
-      "sale_price_krw": 6980
-    }
-  ],
-  "in_flight": {
-    "id": 98132,
-    "status": "CLAIMED",
-    "run_id": "47208752942",
-    "at": "2026-12-03T21:39:57.424142+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3514,6 +3499,16 @@
       "item_id": "19225548605",
       "vendor_item_id": "86342193028",
       "at": "2026-12-03T21:39:12.329533+00:00",
+      "run_id": "47208752942"
+    },
+    "98132": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B8%88%EB%AF%B8%EC%98%A5-%EA%B5%AD%EB%AC%BC%EB%96%A1%EB%B3%B6%EC%9D%B4-%EB%B0%80%EB%96%A1-%EB%83%89%EB%8F%99-480g-2%EA%B0%9C-40%ED%95%A0%EC%9D%B8-jKa98OqP?from=write",
+      "posted_at_utc": "2026-12-03T21:37:18+00:00",
+      "product_id": "7686950633",
+      "item_id": "20545656920",
+      "vendor_item_id": "87622087595",
+      "at": "2026-12-03T21:40:14.697896+00:00",
       "run_id": "47208752942"
     }
   },
