@@ -36,6 +36,10 @@ START_AFTER = 94743
 MAX_PAGES = 40
 MAX_PENDING = 300
 MAX_STATE_BYTES = 900_000
+FIFO_ARCHIVE_TRIGGER_BYTES = 500_000
+FIFO_ARCHIVE_KEEP_SOURCE_IDS = 500
+FIFO_ARCHIVE_KEEP_SECONDS = 48 * 60 * 60
+FIFO_ARCHIVE_PINNED_IDS = frozenset((94737, 94738, 94743, 94744, 94986, 94987, 94988, 94989, 94990))
 COUPANG_KINDS = frozenset(("coupang_shortlink", "coupang_product"))
 DRAFT_DIR = Path("jirum-manual-one-draft")
 # Avoid GitHub 15-minute job cancellation during a live post. A subsequent
@@ -139,6 +143,85 @@ def editor_access_notice(block: dict, pending: int) -> None:
         "cooldown_seconds": EDITOR_ACCESS_COOLDOWN_SECONDS,
         "submit_attempted": False,
     }))
+
+
+def fifo_state_bytes(state: dict) -> int:
+    return len((json.dumps(state, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+
+
+def validate_archive_watermark(state: dict) -> None:
+    if "archived_through_id" not in state:
+        return
+    cutoff = state["archived_through_id"]
+    if (type(cutoff) is not int or not 0 <= cutoff <= state["last_scanned_id"]
+            or any(row["id"] <= cutoff for row in state["pending"])):
+        raise ValueError("FIFO_ARCHIVED_WATERMARK_REPLAY_CONFLICT")
+
+
+def plan_fifo_archive(state: dict, *, reference=None, trigger_bytes=FIFO_ARCHIVE_TRIGGER_BYTES):
+    """Pure, lossless selection of old finalized records; never touch live claims.
+
+    The source cursor is never rewound. Keep recent receipts for downstream
+    checks, special historical guards, unknown outcomes and Muse work.
+    """
+    if state["in_flight"] is not None or fifo_state_bytes(state) < trigger_bytes:
+        return state, None
+    now = reference or datetime.now(timezone.utc)
+    cutoff = state["last_scanned_id"] - FIFO_ARCHIVE_KEEP_SOURCE_IDS
+    if state["pending"]:
+        cutoff = min(cutoff, min(row["id"] for row in state["pending"]) - 1)
+    compact = json.loads(json.dumps(state, ensure_ascii=False))
+    moved = {}
+    for bucket in ("published", "skipped", "skipped_expired",
+                   "skipped_unverifiable", "skipped_busan_discount"):
+        for key, receipt in state.get(bucket, {}).items():
+            if not key.isdigit() or int(key) in FIFO_ARCHIVE_PINNED_IDS or int(key) > cutoff:
+                continue
+            at = _parse_utc(receipt.get("at"))
+            if at is None or (now - at).total_seconds() < FIFO_ARCHIVE_KEEP_SECONDS:
+                continue
+            if bucket == "published" and state["schema"] == SCHEMA and receipt.get("status") != "PUBLISHED_VERIFIED":
+                continue
+            if (receipt.get("status") == "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY"
+                    or receipt.get("reason") == "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY"):
+                continue
+            moved.setdefault(bucket, {})[key] = compact[bucket].pop(key)
+    if not moved:
+        return state, None
+    compact["archived_through_id"] = max(
+        state.get("archived_through_id", 0),
+        max(int(key) for bucket in moved.values() for key in bucket),
+    )
+    validate_archive_watermark(compact)
+    return compact, {"schema": "fifo-history-archive-v1", "state_schema": state["schema"],
+                     "records": moved}
+
+
+def compact_fifo_history(store, state: dict, sha: str, *, validator):
+    """Archive first, then CAS the live state, then verify visibility.
+
+    If an archive or state write fails, never continue on an unverified queue.
+    An orphan immutable archive is harmless; no receipt is removed first.
+    """
+    compact, archive = plan_fifo_archive(state)
+    if archive is None:
+        return state, sha
+    validator(compact)
+    store.persist_history_archive(archive)
+    store.write(compact, sha, "state: compact finalized FIFO audit history")
+    for attempt in range(PUBLISHED_CHECKPOINT_VISIBILITY_ATTEMPTS):
+        observed, observed_sha = store.read()
+        if observed == compact:
+            print("FIFO_HISTORY_ARCHIVED " + json.dumps({
+                "before_bytes": fifo_state_bytes(state), "after_bytes": fifo_state_bytes(compact),
+                "records": sum(len(rows) for rows in archive["records"].values()),
+            }))
+            return observed, observed_sha
+        if observed != state:
+            raise RuntimeError("FIFO_ARCHIVE_STATE_CHANGED_NO_PROGRESS")
+        if attempt + 1 < PUBLISHED_CHECKPOINT_VISIBILITY_ATTEMPTS:
+            time.sleep(1)
+    raise RuntimeError("FIFO_ARCHIVE_CHECKPOINT_NOT_VISIBLE_NO_PROGRESS")
 
 
 def freshness_status(row: dict, *, reference: datetime | None = None) -> str:
@@ -428,6 +511,7 @@ def validate_state(s: dict) -> None:
         raise ValueError("INVALID_FIFO_IDS")
     if ids != sorted(set(ids)):
         raise ValueError("UNSORTED_OR_DUPLICATE_FIFO")
+    validate_archive_watermark(s)
     published = s.get("published")
     if not isinstance(published, dict) or any(str(i) in published for i in ids):
         raise ValueError("PUBLISHED_ITEM_STILL_QUEUED")
@@ -636,9 +720,9 @@ class GithubState:
         path = BUSAN_STATE_PATH if busan_cafe_mode() else STATE_PATH
         self.url = f"https://api.github.com/repos/{self.repo}/contents/{path}"
 
-    def api(self, method: str, payload=None):
+    def api(self, method: str, payload=None, *, url=None):
         body = json.dumps(payload).encode("utf-8") if payload is not None else None
-        req = request.Request(self.url, data=body, method=method, headers={
+        req = request.Request(url or self.url, data=body, method=method, headers={
             "Authorization": f"Bearer {self.token}",
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
@@ -658,6 +742,45 @@ class GithubState:
                 if not transient or index + 1 == attempts:
                     raise
                 time.sleep(min(2 ** index, 4))
+
+    def persist_history_archive(self, archive: dict) -> None:
+        # Content-addressed, channel-specific immutable file. No append to an
+        # ever-growing archive and no credentials in the saved payload.
+        raw = (json.dumps(archive, ensure_ascii=False, sort_keys=True,
+                          separators=(",", ":")) + "\n").encode("utf-8")
+        if len(raw) > MAX_STATE_BYTES:
+            raise RuntimeError("FIFO_ARCHIVE_CHUNK_TOO_LARGE")
+        digest = hashlib.sha256(raw).hexdigest()
+        stem = self.url.rsplit("/", 1)[-1].removesuffix(".json")
+        url = f"https://api.github.com/repos/{self.repo}/contents/state/fifo_archive/{stem}/{digest}.json"
+        def verify():
+            try:
+                existing = self.api("GET", url=url)
+            except error.HTTPError as exc:
+                if exc.code == 404:
+                    return False
+                raise
+            content = base64.b64decode(existing.get("content", "").replace("\n", ""))
+            if existing.get("type") != "file" or content != raw:
+                raise RuntimeError("FIFO_ARCHIVE_IMMUTABLE_CONFLICT")
+            return True
+        if verify():
+            return
+        payload = {"message": "state: archive finalized FIFO receipts [skip ci]",
+                   "content": base64.b64encode(raw).decode("ascii"), "branch": "main"}
+        try:
+            self.api("PUT", payload, url=url)
+        except (error.HTTPError, error.URLError, TimeoutError):
+            # A lost response may have committed. Read only; never blind PUT.
+            if verify():
+                return
+            raise
+        for attempt in range(PUBLISHED_CHECKPOINT_VISIBILITY_ATTEMPTS):
+            if verify():
+                return
+            if attempt + 1 < PUBLISHED_CHECKPOINT_VISIBILITY_ATTEMPTS:
+                time.sleep(1)
+        raise RuntimeError("FIFO_ARCHIVE_NOT_CONFIRMED_NO_REMOVAL")
 
     def read(self) -> tuple[dict, str]:
         data = self.api("GET")
@@ -774,6 +897,7 @@ def scan(store: GithubState, latest_fetch=fetch_public_html,
         else:
             print("FIFO_REVIEW_REQUIRED source_id=" + str(s["in_flight"]["id"]))
             return {"status": "REVIEW_REQUIRED", "has_deal": False, "pending": len(s["pending"])}
+    s, sha = compact_fifo_history(store, s, sha, validator=validate_state)
     discovered = collect_since(s["last_scanned_id"], latest_fetch, before_fetch)
     new, added, skipped = ingest(
         s, discovered, first_seen_at_utc=now_utc() if timestamp_fetcher else None

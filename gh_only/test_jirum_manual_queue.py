@@ -66,6 +66,82 @@ class FakeStore:
 
 
 class ManualQueueTests(unittest.TestCase):
+    def test_history_archive_preserves_guards_recent_pending_and_uncertain(self):
+        from gh_only.jirum_manual_queue import plan_fifo_archive
+        s = baseline()
+        s["last_scanned_id"] = 97000
+        old = "2026-01-01T00:00:00+00:00"
+        now = datetime(2026, 2, 1, tzinfo=timezone.utc)
+        s["published"].update({
+            "95000": {"status": "PUBLISHED_VERIFIED", "at": old, "post_url": "https://cafe.daangn.com/old"},
+            "95001": {"status": "PUBLISHED_AWAITING_MUSE", "at": old},
+            "95002": {"status": "PUBLISHED_VERIFIED", "at": now.isoformat()},
+            "96999": {"status": "PUBLISHED_VERIFIED", "at": old},
+        })
+        s["skipped_unverifiable"] = {
+            "95003": {"status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY", "at": old},
+            "95004": {"status": "PHOTO_EVIDENCE_UNAVAILABLE", "at": old},
+        }
+        s["pending"] = [{"id": 96000}]
+        compact, archive = plan_fifo_archive(s, reference=now, trigger_bytes=0)
+        validate_state(compact)
+        self.assertEqual(archive["records"]["published"], {"95000": s["published"]["95000"]})
+        self.assertEqual(archive["records"]["skipped_unverifiable"], {"95004": s["skipped_unverifiable"]["95004"]})
+        self.assertEqual(compact["pending"], s["pending"])
+        self.assertEqual(compact["last_scanned_id"], 97000)
+        self.assertEqual(compact["archived_through_id"], 95004)
+        self.assertIn("95001", compact["published"])
+        self.assertIn("95002", compact["published"])
+        self.assertIn("96999", compact["published"])
+        self.assertIn("95003", compact["skipped_unverifiable"])
+        self.assertIn("95000", s["published"])
+        replay = copy.deepcopy(compact)
+        replay["pending"] = [{"id": 95000}]
+        with self.assertRaisesRegex(ValueError, "ARCHIVED_WATERMARK"):
+            validate_state(replay)
+        s["in_flight"] = {"id": 96000, "status": "CLAIMED"}
+        self.assertIsNone(plan_fifo_archive(s, reference=now, trigger_bytes=0)[1])
+
+    def test_history_archive_write_before_compaction_and_no_delete_on_failure(self):
+        from gh_only.jirum_manual_queue import compact_fifo_history, plan_fifo_archive
+        from unittest.mock import Mock
+        s = baseline()
+        s["last_scanned_id"] = 97000
+        s["published"]["95000"] = {"status": "PUBLISHED_VERIFIED", "at": "2020-01-01T00:00:00+00:00"}
+        compact, archive = plan_fifo_archive(s, trigger_bytes=0)
+        store = FakeStore(s)
+        store.persist_history_archive = Mock(side_effect=RuntimeError("archive failed"))
+        with patch("gh_only.jirum_manual_queue.plan_fifo_archive", return_value=(compact, archive)):
+            with self.assertRaisesRegex(RuntimeError, "archive failed"):
+                compact_fifo_history(store, s, "sha-test", validator=validate_state)
+            self.assertEqual(store.writes, [])
+            self.assertEqual(store.value, s)
+            store.persist_history_archive = Mock()
+            result, _ = compact_fifo_history(store, s, "sha-test", validator=validate_state)
+        self.assertEqual(result, compact)
+        self.assertEqual(len(store.writes), 1)
+        store.persist_history_archive.assert_called_once_with(archive)
+
+    def test_history_archive_api_immutable_confirmed_before_removal(self):
+        from unittest.mock import Mock
+        archive = {"schema": "fifo-history-archive-v1", "records": {"published": {"95000": {"status": "PUBLISHED_VERIFIED"}}}}
+        raw = (json.dumps(archive, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode()
+        missing = error.HTTPError("https://api.github.com/", 404, "missing", {}, None)
+        verified = {"type": "file", "content": base64.b64encode(raw).decode()}
+        with patch.dict(os.environ, {"GITHUB_REPOSITORY": "mw5114-tech/hotdeal-bot", "GH_STATE_TOKEN": "offline"}):
+            store = GithubState()
+        store.api = Mock(side_effect=[missing, {"commit": {"sha": "ok"}}, verified])
+        store.persist_history_archive(archive)
+        self.assertEqual([c.args[0] for c in store.api.call_args_list], ["GET", "PUT", "GET"])
+        self.assertIn("/state/fifo_archive/", store.api.call_args.kwargs["url"])
+        store.api = Mock(return_value=verified)
+        store.persist_history_archive(archive)
+        store.api.assert_called_once()
+        store.api = Mock(return_value={"type": "file", "content": base64.b64encode(b"wrong").decode()})
+        with self.assertRaisesRegex(RuntimeError, "IMMUTABLE_CONFLICT"):
+            store.persist_history_archive(archive)
+        store.api.assert_called_once()
+
     def test_lowchart_mean_must_survive_final_daangn_draft(self):
         caption = {
             "comparison_reference_source": "lowchart_public_history",

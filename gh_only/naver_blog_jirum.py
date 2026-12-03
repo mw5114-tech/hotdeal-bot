@@ -142,6 +142,7 @@ def validate_state(s: dict) -> None:
         type(x) is not int or x > h for x in ids
     ):
         raise ValueError("NAVER_FIFO_BAD_IDS")
+    old.validate_archive_watermark(s)
     done, skipped = s.get("published"), s.get("skipped")
     if not isinstance(done, dict) or not isinstance(skipped, dict):
         raise ValueError("NAVER_FIFO_BAD_AUDIT")
@@ -279,6 +280,16 @@ def scan(store: Store):
                 print("NAVER_PUBLISH_REVIEW_REQUIRED_NO_NEW_POST")
                 return {"ready": False, "review": True}
             print("NAVER_ABANDONED_CLAIM_QUARANTINED_NO_AUTORETRY")
+        # Persist a stale-claim quarantine before any maintenance write; never
+        # compact a speculative state that has not been committed yet.
+        if not archived:
+            try:
+                s, sha = old.compact_fifo_history(store, s, sha, validator=validate_state)
+            except NaverStateConflict:
+                if attempt == 4:
+                    raise
+                _after_known_conflict(attempt)
+                continue
         discovered = old.collect_since(s["last_scanned_id"], fetch_public_html, old.older_html)
         added, expired = ingest(s, discovered)
         if archived or added or expired or discovered:

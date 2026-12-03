@@ -67,6 +67,24 @@ class ConflictStore:
 
 
 class NaverQueueTests(unittest.TestCase):
+    def test_naver_history_archive_keeps_uncertain_and_recent_and_cursor(self):
+        from gh_only.jirum_manual_queue import plan_fifo_archive
+        s = state()
+        s["last_scanned_id"] = 98000
+        old = "2020-01-01T00:00:00+00:00"
+        s["published"] = {"96000": {"url": "https://blog.naver.com/mw5114/1", "at": old},
+                          "97999": {"url": "https://blog.naver.com/mw5114/2", "at": old}}
+        s["skipped"] = {"96001": {"reason": "PRICE_NOT_FOUND", "at": old},
+                        "96002": {"reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY", "at": old}}
+        compact, archive = plan_fifo_archive(s, trigger_bytes=0)
+        validate_state(compact)
+        self.assertEqual(archive["records"]["published"]["96000"], s["published"]["96000"])
+        self.assertEqual(archive["records"]["skipped"]["96001"], s["skipped"]["96001"])
+        self.assertIn("97999", compact["published"])
+        self.assertIn("96002", compact["skipped"])
+        self.assertEqual(compact["last_scanned_id"], 98000)
+        self.assertEqual(ingest(compact, [deal(96000)]), (0, 0))
+
     def test_editor_denial_defers_without_losing_fifo_and_next_run_recovers(self):
         s = state()
         ingest(s, [deal(95496), deal(95497)])
