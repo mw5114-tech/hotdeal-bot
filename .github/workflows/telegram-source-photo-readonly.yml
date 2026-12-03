@@ -1,0 +1,41 @@
+name: Tests | Telegram attached photo (read only)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/telegram-source-photo-readonly.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pillow
+      - name: Download only the public attached photo of source 98026
+        run: |
+          python - <<'PY'
+          import json, tempfile
+          from pathlib import Path
+          from gh_only.jirum_manual_queue import fetch_exact_source_post
+          from gh_only.telegram_source_photo import download_source_photo
+          from urllib.parse import urlsplit
+          row = fetch_exact_source_post(98026) or {}
+          print("SOURCE_MEDIA",json.dumps({"id":row.get("source_message_id"),"title":row.get("title"),"provenance":row.get("image_provenance"),"has_url":bool(row.get("image_url_candidate")),"host":urlsplit(row.get("image_url_candidate") or "").hostname},ensure_ascii=False))
+          if row.get("source_message_id")==98026 and row.get("image_provenance")=="telegram_attached_photo":
+              with tempfile.TemporaryDirectory() as d:
+                  result=download_source_photo(row.get("image_url_candidate"),Path(d),98026)
+                  print("PHOTO_RESULT",json.dumps(result,ensure_ascii=False))
+                  if result.get("status")=="IMAGE_SAVED":
+                      from PIL import Image
+                      with Image.open(Path(d)/result["saved_name"]) as im:
+                          print("PHOTO_DIMENSIONS",im.size)
+          print("NO_EXTERNAL_POST")
+          PY
