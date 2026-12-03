@@ -19,7 +19,7 @@ from urllib import error
 from urllib.parse import parse_qs, urlsplit
 
 from gh_only import jirum_manual_queue as old
-from gh_only.default_deal_automation import enrich_deal
+from gh_only.default_deal_automation import enrich_deal, UnresolvedSourceIdentity
 from gh_only.pipeline import fetch_public_html, enrich_posts
 
 STATE_PATH = "state/naver_blog_jirum_fifo.json"
@@ -463,6 +463,8 @@ def make_article(source: dict, output: Path, *, tag: str,
         raise RuntimeError("SOURCE_EXPIRED_OR_UNTIMED")
     output.mkdir(parents=True, exist_ok=True)
     draft = enrich_deal(source, output, owner_tag=tag)
+    if draft.get("product_identity", {}).get("status") != "EXACT_ITEM_IDENTIFIED":
+        raise UnresolvedSourceIdentity(source["source_message_id"])
     # Validate photo, identity, title, source timestamp, and price before
     # consuming a rate-limited API request. This first draft is NEVER posted.
     def save_draft():
@@ -757,6 +759,41 @@ def checkpoint_pre_submit_photo_unavailable(store: Store, source_id: int) -> str
     raise RuntimeError("NAVER_PRE_SUBMIT_PHOTO_409_EXHAUSTED")
 
 
+def checkpoint_pre_submit_identity_unavailable(store: Store, source_id: int) -> str:
+    """Retry a fresh unresolved option once on another run, never after submit."""
+    for attempt in range(5):
+        state, sha = store.read()
+        key = str(source_id)
+        if (state["in_flight"] is not None or not state["pending"]
+                or state["pending"][0]["id"] != source_id
+                or key in state["published"] or key in state["skipped"]):
+            raise RuntimeError("NAVER_IDENTITY_QUEUE_CHANGED")
+        row = state["pending"][0]
+        count = row.get("identity_prepare_failure_count", 0)
+        if type(count) is not int or count not in (0, 1):
+            raise RuntimeError("NAVER_IDENTITY_RETRY_COUNTER_INVALID")
+        if count == 0:
+            row["identity_prepare_failure_count"] = 1
+            status = "DEFERRED"
+        else:
+            state["pending"].pop(0)
+            state["skipped"][key] = {
+                "reason": "SOURCE_EXACT_ITEM_UNRESOLVED", "attempts": 2,
+                "at": now_utc(),
+            }
+            status = "SKIPPED_UNVERIFIABLE"
+        try:
+            store.write(state, sha, "state: Naver pre-submit identity " + status)
+        except NaverStateConflict:
+            if attempt == 4:
+                raise
+            _after_known_conflict(attempt)
+            continue
+        print("NAVER_SOURCE_IDENTITY_" + status + " source_id=" + key)
+        return status
+    raise RuntimeError("NAVER_IDENTITY_CHECKPOINT_EXHAUSTED")
+
+
 def publish_one(store: Store, *, with_receipt: bool = False):
     """Publish once. Batch callers may request the already checkpointed receipt."""
     try:
@@ -917,6 +954,12 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         # The next GET may still show the old blob for a few seconds.
         try:
             receipt = publish_one(store, with_receipt=True)
+        except UnresolvedSourceIdentity as exc:
+            if exc.source_id != oldest_id:
+                raise RuntimeError("NAVER_IDENTITY_SOURCE_CHANGED")
+            if checkpoint_pre_submit_identity_unavailable(store, oldest_id) == "DEFERRED":
+                break
+            continue
         except NaverPreSubmitPhotoUnavailable as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_PRE_SUBMIT_PHOTO_SOURCE_CHANGED")
