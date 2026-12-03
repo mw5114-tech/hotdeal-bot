@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98136,
-  "pending": [
-    {
-      "id": 98136,
-      "source_post_url": "https://t.me/jirum/98136",
-      "original_purchase_url": "https://link.coupang.com/a/jb1wjP5wuO",
-      "source_text": "👍대박 10,460원 (33.0% 할인)\n토레타 제로 무라벨 이온음료\n📌 가격 현황\n- 정상가: 15,612원\n- 할인: 5,152원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb1wjP5wuO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T22:38:12+00:00",
-      "title": "토레타 제로 무라벨 이온음료",
-      "sale_price_krw": 10460
-    }
-  ],
-  "in_flight": {
-    "id": 98136,
-    "status": "CLAIMED",
-    "run_id": "47219548599",
-    "at": "2026-12-03T22:39:29.370081+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3535,6 +3520,16 @@
       "vendor_item_id": "85188663364",
       "at": "2026-12-03T22:16:18.461433+00:00",
       "run_id": "47215408244"
+    },
+    "98136": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%86%A0%EB%A0%88%ED%83%80-%EC%A0%9C%EB%A1%9C-%EB%AC%B4%EB%9D%BC%EB%B2%A8-%EC%9D%B4%EC%98%A8%EC%9D%8C%EB%A3%8C-340ml-20%EA%B0%9C-30%ED%95%A0%EC%9D%B8-A4nm4a1d?from=write",
+      "posted_at_utc": "2026-12-03T22:38:12+00:00",
+      "product_id": "8174473728",
+      "item_id": "23923189733",
+      "vendor_item_id": "90388882638",
+      "at": "2026-12-03T22:39:49.247152+00:00",
+      "run_id": "47219548599"
     }
   },
   "skipped_non_coupang": 1557,
