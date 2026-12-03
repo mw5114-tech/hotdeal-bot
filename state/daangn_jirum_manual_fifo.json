@@ -3,15 +3,6 @@
   "last_scanned_id": 98084,
   "pending": [
     {
-      "id": 98080,
-      "source_post_url": "https://t.me/jirum/98080",
-      "original_purchase_url": "https://link.coupang.com/a/jbehf741aC",
-      "source_text": "☆특가 29,700원\n서울우유 클릭유 저당밸런스 곡물맛 140ml x 72팩 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbehf741aC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T11:09:07+00:00",
-      "title": "서울우유 클릭유 저당밸런스 곡물맛 140ml x 72팩 선택시",
-      "sale_price_krw": 29700
-    },
-    {
       "id": 98084,
       "source_post_url": "https://t.me/jirum/98084",
       "original_purchase_url": "https://link.coupang.com/a/jbejN1hu2K",
@@ -21,12 +12,7 @@
       "sale_price_krw": 2780
     }
   ],
-  "in_flight": {
-    "id": 98080,
-    "status": "CLAIMED",
-    "run_id": "47093349878",
-    "at": "2026-12-03T11:11:02.457915+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3394,6 +3380,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T11:10:08.577941+00:00",
       "run_id": "47093129314"
+    },
+    "98080": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A6%AD%EC%9C%A0-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-%EC%A0%80%EB%8B%B9%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EA%B3%A1%EB%AC%BC%EB%A7%9B-48%EA%B0%9C-140ml-dYLgzN2P?from=write",
+      "posted_at_utc": "2026-12-03T11:09:07+00:00",
+      "product_id": "9183664112",
+      "item_id": "27309860122",
+      "vendor_item_id": null,
+      "at": "2026-12-03T11:11:21.593916+00:00",
+      "run_id": "47093349878"
     }
   },
   "skipped_non_coupang": 1521,
