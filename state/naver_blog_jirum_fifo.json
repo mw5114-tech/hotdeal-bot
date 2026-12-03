@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98011,
-  "pending": [
-    {
-      "id": 98011,
-      "source_message_id": 98011,
-      "source_post_url": "https://t.me/jirum/98011",
-      "original_purchase_url": "https://link.coupang.com/a/jaV0ajMjXE",
-      "title": "지위피 에어드라이 개 건조사료, 닭, 1kg, 1개",
-      "source_text": "58,150원 (아카라이브)\n지위피 에어드라이 개 건조사료, 닭, 1kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaV0ajMjXE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 58150,
-      "posted_at_utc": "2026-12-03T06:54:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4235,6 +4224,10 @@
     "98010": {
       "url": "https://blog.naver.com/mw5114/224502780699",
       "at": "2026-12-03T06:56:56.382344+00:00"
+    },
+    "98011": {
+      "url": "https://blog.naver.com/mw5114/224502782301",
+      "at": "2026-12-03T06:58:00.301506+00:00"
     }
   },
   "skipped": {
@@ -5066,12 +5059,7 @@
       "at": "2026-12-03T06:54:58.879916+00:00"
     }
   },
-  "in_flight": {
-    "id": 98011,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47053659124",
-    "at": "2026-12-03T06:57:16.693419+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
