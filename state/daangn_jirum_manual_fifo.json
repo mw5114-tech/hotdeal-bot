@@ -3,17 +3,6 @@
   "last_scanned_id": 97975,
   "pending": [
     {
-      "id": 97974,
-      "source_post_url": "https://t.me/jirum/97974",
-      "original_purchase_url": "https://link.coupang.com/a/jaIzhXprSC",
-      "source_text": "루리웹 9,480원\n[쿠팡] 쉐푸드 등심 통 돈까스 300g 2개(9,480원/1.5만이상 무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jaIzhXprSC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-03T03:46:24+00:00",
-      "title": "루리웹 9,480원",
-      "sale_price_krw": 9480,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/MgQNzea5jajcXMN7jQVME9MuFphRdKFjsMIZg3LBOF-AokzGkbq3KCMLL_Sk4M5D3jczZsdCbtiYCicCk6W9Jua6uBqF0Vsp7uBx0VKkV_6PVR1y21ug8Pdax5Qll6MExvv7tgkys-itU08bRmIDjTPUofUCsK87Be_TG-gf2NUnLtpwudvK9SbJOH3nQOHMYA_C6jUnzFrEJViHQnC3SAmtR2qOrkoo2eKK1EY4a_-QrtNABoYOvG0ymOkno2AOaic7DxjklFsHS8kqeFF1oMqEAXI69IxXdgztbjXUPYlIbWbn_zO4RHFeTQ--akr9UVEMy9aXSCN7zzwXMXDpMg.jpg"
-    },
-    {
       "id": 97975,
       "source_post_url": "https://t.me/jirum/97975",
       "original_purchase_url": "https://link.coupang.com/a/jaIzhSEfSu",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/EX46GSrzyRMsySBR2MB8kVcQiKUMWwcWp-J54vJRp_8GDcSOff7n0t1r9X18dBMx4XaHOCUEpYMwJ2UuaHR0hZNgFcqkNWqngE3x9CpYkn1mbY2LyzkPH-QaCCv4O6VAULVdItFNuCuecRuKpHPLym0KLgTZze8tAAMGwyYaWxe5MIPpcPpu01emZZE0r3jVamk77bN05woz9b5uowDg0xtpZUWUByY7YlTlz_mtsYhNdIZ-BHoSKHYGsaJABMRDxYazHCTSGvVl-C8G61Uzn6tQv75ZQUtE-ja0_0GjSiODyuFXrqRdRZnvNkqjPcPRiEBcu47dVWF_sFsD8a5J7Q.jpg"
     }
   ],
-  "in_flight": {
-    "id": 97974,
-    "status": "CLAIMED",
-    "run_id": "47030311366",
-    "at": "2026-12-03T03:47:47.499142+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2998,6 +2982,16 @@
       "vendor_item_id": null,
       "at": "2026-12-03T02:40:35.008555+00:00",
       "run_id": "47021498228"
+    },
+    "97974": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EB%93%B1%EC%8B%AC%ED%86%B5%EB%8F%88%EA%B9%8C%EC%8A%A4-%EB%83%89%EB%8F%99-300g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-AL1k87JP?from=write",
+      "posted_at_utc": "2026-12-03T03:46:24+00:00",
+      "product_id": "6147184542",
+      "item_id": "22069539084",
+      "vendor_item_id": "89116643648",
+      "at": "2026-12-03T03:48:10.506193+00:00",
+      "run_id": "47030311366"
     }
   },
   "skipped_non_coupang": 1460,
