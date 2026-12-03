@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98072,
-  "pending": [
-    {
-      "id": 98072,
-      "source_message_id": 98072,
-      "source_post_url": "https://t.me/jirum/98072",
-      "original_purchase_url": "https://link.coupang.com/a/jbayvjaKsK",
-      "title": "켈로그 프로틴 그래놀라 제로슈거 컵 시리얼 35g x 6개 선택시",
-      "source_text": "☆특가 5,970원\n켈로그 프로틴 그래놀라 제로슈거 컵 시리얼 35g x 6개 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbayvjaKsK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5970,
-      "posted_at_utc": "2026-12-03T10:17:02+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4295,6 +4284,10 @@
     "98071": {
       "url": "https://blog.naver.com/mw5114/224503042869",
       "at": "2026-12-03T10:18:36.538042+00:00"
+    },
+    "98072": {
+      "url": "https://blog.naver.com/mw5114/224503044095",
+      "at": "2026-12-03T10:19:39.505935+00:00"
     }
   },
   "skipped": {
@@ -5135,12 +5128,7 @@
       "at": "2026-12-03T10:03:08.025405+00:00"
     }
   },
-  "in_flight": {
-    "id": 98072,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47084538902",
-    "at": "2026-12-03T10:18:56.093376+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
