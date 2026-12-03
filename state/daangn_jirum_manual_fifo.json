@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98079,
-  "pending": [],
+  "last_scanned_id": 98084,
+  "pending": [
+    {
+      "id": 98080,
+      "source_post_url": "https://t.me/jirum/98080",
+      "original_purchase_url": "https://link.coupang.com/a/jbehf741aC",
+      "source_text": "☆특가 29,700원\n서울우유 클릭유 저당밸런스 곡물맛 140ml x 72팩 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbehf741aC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T11:09:07+00:00",
+      "title": "서울우유 클릭유 저당밸런스 곡물맛 140ml x 72팩 선택시",
+      "sale_price_krw": 29700
+    },
+    {
+      "id": 98084,
+      "source_post_url": "https://t.me/jirum/98084",
+      "original_purchase_url": "https://link.coupang.com/a/jbejN1hu2K",
+      "source_text": "☆특가 2,780원 (24.9% 할인)\n청정원 하프칼로리 마요네즈, 290g, 1개\n📌 가격 현황\n- 정상가: 3,700원\n- 할인: 920원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jbejN1hu2K\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-03T11:09:42+00:00",
+      "title": "청정원 하프칼로리 마요네즈, 290g, 1개",
+      "sale_price_krw": 2780
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3372,7 +3391,7 @@
       "run_id": "47093129314"
     }
   },
-  "skipped_non_coupang": 1518,
+  "skipped_non_coupang": 1521,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
