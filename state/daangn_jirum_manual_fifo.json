@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98335,
-  "pending": [
-    {
-      "id": 98335,
-      "source_post_url": "https://t.me/jirum/98335",
-      "original_purchase_url": "https://link.coupang.com/a/jdasY04p52",
-      "source_text": "☆특가 8,710원\n곰곰 깐메추리알 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdasY04p52\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T15:11:00+00:00",
-      "title": "곰곰 깐메추리알 1kg",
-      "sale_price_krw": 8710
-    }
-  ],
-  "in_flight": {
-    "id": 98335,
-    "status": "CLAIMED",
-    "run_id": "47362048261",
-    "at": "2026-12-04T15:16:52.070006+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4384,6 +4369,16 @@
       "item_id": "20832852579",
       "vendor_item_id": "87900918531",
       "at": "2026-12-04T15:16:07.218245+00:00",
+      "run_id": "47362048261"
+    },
+    "98335": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EA%B9%90%EB%A9%94%EC%B6%94%EB%A6%AC%EC%95%8C-1kg-1%EB%B4%89-10%ED%95%A0%EC%9D%B8-PBzekQVP?from=write",
+      "posted_at_utc": "2026-12-04T15:11:00+00:00",
+      "product_id": "2009541167",
+      "item_id": "3418813536",
+      "vendor_item_id": null,
+      "at": "2026-12-04T15:17:11.244543+00:00",
       "run_id": "47362048261"
     }
   },
