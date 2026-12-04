@@ -3,15 +3,6 @@
   "last_scanned_id": 98265,
   "pending": [
     {
-      "id": 98264,
-      "source_post_url": "https://t.me/jirum/98264",
-      "original_purchase_url": "https://link.coupang.com/a/jcKhYhzSDI",
-      "source_text": "☆특가 17,810원\n본죽 미니 쇠고기 장조림 70g x 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcKhYhzSDI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:04:41+00:00",
-      "title": "본죽 미니 쇠고기 장조림 70g x 10개",
-      "sale_price_krw": 17810
-    },
-    {
       "id": 98265,
       "source_post_url": "https://t.me/jirum/98265",
       "original_purchase_url": "https://link.coupang.com/a/jcKmg7US9k",
@@ -21,12 +12,7 @@
       "sale_price_krw": 6980
     }
   ],
-  "in_flight": {
-    "id": 98264,
-    "status": "CLAIMED",
-    "run_id": "47303315941",
-    "at": "2026-12-04T09:07:45.746951+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4114,6 +4100,16 @@
       "vendor_item_id": "95330650796",
       "at": "2026-12-04T09:06:48.252110+00:00",
       "run_id": "47303113641"
+    },
+    "98264": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B3%B8%EC%A3%BD-%EB%AF%B8%EB%8B%88-%EC%87%A0%EA%B3%A0%EA%B8%B0-%EC%9E%A5%EC%A1%B0%EB%A6%BC-70g-10%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AROna2VP?from=write",
+      "posted_at_utc": "2026-12-04T09:04:41+00:00",
+      "product_id": "8174717748",
+      "item_id": "25699319222",
+      "vendor_item_id": null,
+      "at": "2026-12-04T09:08:05.013856+00:00",
+      "run_id": "47303315941"
     }
   },
   "skipped_non_coupang": 1617,
