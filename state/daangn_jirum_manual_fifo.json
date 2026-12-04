@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98340,
-  "pending": [
-    {
-      "id": 98340,
-      "source_post_url": "https://t.me/jirum/98340",
-      "original_purchase_url": "https://link.coupang.com/a/jda5OKFg3o",
-      "source_text": "☆특가 6,900원\n데오라 부드러운 일회용 페이스타올 70매 x 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jda5OKFg3o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T15:19:46+00:00",
-      "title": "데오라 부드러운 일회용 페이스타올 70매 x 3팩",
-      "sale_price_krw": 6900
-    }
-  ],
-  "in_flight": {
-    "id": 98340,
-    "status": "CLAIMED",
-    "run_id": "47363735951",
-    "at": "2026-12-04T15:21:18.593123+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4415,6 +4400,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T15:19:36.262991+00:00",
       "run_id": "47362416442"
+    },
+    "98340": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EC%98%A4%EB%9D%BC-%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4-%EC%9D%BC%ED%9A%8C%EC%9A%A9-%ED%8E%98%EC%9D%B4%EC%8A%A4%ED%83%80%EC%98%AC-3%EA%B0%9C-70%EB%A7%A4-10%ED%95%A0%EC%9D%B8-AO3M11yA?from=write",
+      "posted_at_utc": "2026-12-04T15:19:46+00:00",
+      "product_id": "9205059742",
+      "item_id": "27183058691",
+      "vendor_item_id": null,
+      "at": "2026-12-04T15:21:38.531517+00:00",
+      "run_id": "47363735951"
     }
   },
   "skipped_non_coupang": 1661,
