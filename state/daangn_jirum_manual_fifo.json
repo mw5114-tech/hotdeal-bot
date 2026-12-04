@@ -3,16 +3,6 @@
   "last_scanned_id": 98335,
   "pending": [
     {
-      "id": 98331,
-      "source_post_url": "https://t.me/jirum/98331",
-      "original_purchase_url": "https://link.coupang.com/a/jdaeAEuHZI",
-      "source_text": "☆특가 4,900원\n농협 포크빌 한돈 뒷다리살 찌개용 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdaeAEuHZI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T15:07:45+00:00",
-      "title": "농협 포크빌 한돈 뒷다리살 찌개용 500g",
-      "sale_price_krw": 4900,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98332,
       "source_post_url": "https://t.me/jirum/98332",
       "original_purchase_url": "https://link.coupang.com/a/jdaf92i3Zk",
@@ -40,12 +30,7 @@
       "sale_price_krw": 8710
     }
   ],
-  "in_flight": {
-    "id": 98331,
-    "status": "CLAIMED",
-    "run_id": "47362048261",
-    "at": "2026-12-04T15:13:22.089341+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4383,6 +4368,16 @@
       "vendor_item_id": "96089910257",
       "at": "2026-12-04T14:07:58.930031+00:00",
       "run_id": "47350554780"
+    },
+    "98331": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%ED%98%91-%ED%8F%AC%ED%81%AC%EB%B9%8C-%ED%95%9C%EB%8F%88-%EB%92%B7%EB%8B%A4%EB%A6%AC%EC%82%B4-%EC%B0%8C%EA%B0%9C%EC%9A%A9-500g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PW741WVP?from=write",
+      "posted_at_utc": "2026-12-04T15:07:45+00:00",
+      "product_id": "4602507887",
+      "item_id": "5679167557",
+      "vendor_item_id": null,
+      "at": "2026-12-04T15:13:41.952772+00:00",
+      "run_id": "47362048261"
     }
   },
   "skipped_non_coupang": 1659,
