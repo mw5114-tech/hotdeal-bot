@@ -3,17 +3,6 @@
   "last_scanned_id": 98166,
   "pending": [
     {
-      "id": 98164,
-      "source_message_id": 98164,
-      "source_post_url": "https://t.me/jirum/98164",
-      "original_purchase_url": "https://link.coupang.com/a/jccfEtY9O8",
-      "title": "백설 돈까스 소스 255g 2개",
-      "source_text": "2,980원 (어미새)\n백설 돈까스 소스 255g 2개 2980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jccfEtY9O8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2980,
-      "posted_at_utc": "2026-12-04T01:09:25+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 98165,
       "source_message_id": 98165,
       "source_post_url": "https://t.me/jirum/98165",
@@ -5329,6 +5318,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-04T01:13:51.043788+00:00"
+    },
+    "98164": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-04T01:34:04.740799+00:00"
     }
   },
   "in_flight": null,
