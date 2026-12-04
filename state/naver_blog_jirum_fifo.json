@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98316,
-  "pending": [
-    {
-      "id": 98316,
-      "source_message_id": 98316,
-      "source_post_url": "https://t.me/jirum/98316",
-      "original_purchase_url": "https://link.coupang.com/a/jc5MgvE28a",
-      "title": "첫맛 가쓰오 육수 진국 1L",
-      "source_text": "4,160원 (아카라이브)\n첫맛 가쓰오 육수 진국 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jc5MgvE28a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4160,
-      "posted_at_utc": "2026-12-04T14:06:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4703,6 +4692,10 @@
     "98311": {
       "url": "https://blog.naver.com/mw5114/224504462416",
       "at": "2026-12-04T12:50:37.622482+00:00"
+    },
+    "98316": {
+      "url": "https://blog.naver.com/mw5114/224504528589",
+      "at": "2026-12-04T14:08:22.635951+00:00"
     }
   },
   "skipped": {
@@ -5602,12 +5595,7 @@
       "at": "2026-12-04T10:05:29.097758+00:00"
     }
   },
-  "in_flight": {
-    "id": 98316,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47350554780",
-    "at": "2026-12-04T14:07:38.794406+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
