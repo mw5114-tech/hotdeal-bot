@@ -3,16 +3,6 @@
   "last_scanned_id": 98366,
   "pending": [
     {
-      "id": 98362,
-      "source_post_url": "https://t.me/jirum/98362",
-      "original_purchase_url": "https://link.coupang.com/a/jdJpsYrWcS",
-      "source_text": "☆특가 55,160원 (15.1% 할인)\n따수미 패브릭 난방텐트 2인용\n📌 가격 현황\n- 정상가: 65,000원\n- 할인: 9,840원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdJpsYrWcS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T23:19:59+00:00",
-      "title": "따수미 패브릭 난방텐트 2인용",
-      "sale_price_krw": 55160,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98366,
       "source_post_url": "https://t.me/jirum/98366",
       "original_purchase_url": "https://link.coupang.com/a/jdLYGjmVTU",
@@ -22,12 +12,7 @@
       "sale_price_krw": 7190
     }
   ],
-  "in_flight": {
-    "id": 98362,
-    "status": "CLAIMED",
-    "run_id": "47450656474",
-    "at": "2026-12-04T23:57:04.416414+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4595,6 +4580,16 @@
       "vendor_item_id": "87479499257",
       "at": "2026-12-04T23:17:20.699938+00:00",
       "run_id": "47445389598"
+    },
+    "98362": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%94%B0%EC%88%98%EB%AF%B8-%ED%8C%A8%EB%B8%8C%EB%A6%AD-%EB%82%9C%EB%B0%A9%ED%85%90%ED%8A%B8-2%EC%9D%B8%EC%9A%A9-10%ED%95%A0%EC%9D%B8-jKa5m0kP?from=write",
+      "posted_at_utc": "2026-12-04T23:19:59+00:00",
+      "product_id": "9027063483",
+      "item_id": "20698860840",
+      "vendor_item_id": null,
+      "at": "2026-12-04T23:57:22.716403+00:00",
+      "run_id": "47450656474"
     }
   },
   "skipped_non_coupang": 1669,
