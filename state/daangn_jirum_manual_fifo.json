@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98291,
-  "pending": [
-    {
-      "id": 98291,
-      "source_post_url": "https://t.me/jirum/98291",
-      "original_purchase_url": "https://link.coupang.com/a/jcTyBQmYlU",
-      "source_text": "38,870원 (어미새)\n더단백 드링크 초코, 250ml, 36개 38,870원 (NH카드)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcTyBQmYlU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T11:15:25+00:00",
-      "title": "더단백 드링크 초코, 250ml, 36개 38,870원 (NH카드)",
-      "sale_price_krw": 38870,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/FIiiIUFWhtayiEjJoKS5CVMII13kWmHJkxoi0GGL7nibawalBgNdp_58gnku61C9N7VApggn0WF4XTWzbMVvm18GZ4LAKr5ZkYB7FoE9KbNE5Nv_nk4WP4HlMK0wGMlmcOyJnq0livnBVpV6ewXpGcXTIXRvBrSnfR1Dl9RItTKNEJ0kLee1wBBunFgCVXMLByW7RNuHfIc-EqTWlyaOeU1GOj70-4JxR8DjpG-PP5iYxEWssZomHy-gVc7ipVJRmvp9PR8eOBw2TWBGNENyxdfdboX5suuakYfPI7Da0_Vxjq00se7Hfj2WtPblFiLO0fNYIEFh-2-kVXil-X3hdQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98291,
-    "status": "CLAIMED",
-    "run_id": "47323699612",
-    "at": "2026-12-04T11:17:39.338769+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4226,6 +4209,16 @@
       "item_id": "28514313168",
       "vendor_item_id": "95462859492",
       "at": "2026-12-04T11:17:07.075278+00:00",
+      "run_id": "47323699612"
+    },
+    "98291": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%8B%A8%EB%B0%B1-%EB%93%9C%EB%A7%81%ED%81%AC-%EC%B4%88%EC%BD%94-250ml-36%EA%B0%9C-5%ED%95%A0%EC%9D%B8-PW74WEqP?from=write",
+      "posted_at_utc": "2026-12-04T11:15:25+00:00",
+      "product_id": "7411095382",
+      "item_id": "19034649299",
+      "vendor_item_id": "88308474470",
+      "at": "2026-12-04T11:17:58.636144+00:00",
       "run_id": "47323699612"
     }
   },
