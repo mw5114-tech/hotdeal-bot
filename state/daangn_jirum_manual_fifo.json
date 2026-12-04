@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98252,
-  "pending": [
-    {
-      "id": 98252,
-      "source_post_url": "https://t.me/jirum/98252",
-      "original_purchase_url": "https://link.coupang.com/a/jcJk3Y7HHw",
-      "source_text": "11,420원 (아카라이브)\n오뚜기 수향미 현미 즉석밥, 210g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJk3Y7HHw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T08:52:29+00:00",
-      "title": "오뚜기 수향미 현미 즉석밥, 210g, 12개",
-      "sale_price_krw": 11420,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/E9MWzQCYDBWLr773q46KZD7GeQAzuCfevs5s1FnkdHqbQYcFqNaSz1Pr3moNpiOUw1DrriiY-4naaDzfaNJ3ROUypUFFfOXiEfftFwsGcN0DFFmXt-PEGbEuv8eGZKmcFJXklTKWYmmlIs-4AdgoSNA4gu4zAGQWX-M9HG8uwnVEZDBHz2MsDZfJGHlddHtqs2P3ohkT_Nk_77sdTUYCjTxhjT93b8SxKpoDSgPcYz5W_jkQn-iE-eY41VLKGrk_XwK9mHoYdz68pMIcgQ9Z3WZ8-cILDqwzxWglnR7ty2LdsCDuSqwPO8eDpK9c3_6x7qL75UAuznd82nEVbeivGA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98252,
-    "status": "CLAIMED",
-    "run_id": "47301483459",
-    "at": "2026-12-04T08:54:55.618804+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4056,6 +4039,16 @@
       "item_id": "25129511891",
       "vendor_item_id": "92128663436",
       "at": "2026-12-04T08:54:17.157494+00:00",
+      "run_id": "47301483459"
+    },
+    "98252": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%88%98%ED%96%A5%EB%AF%B8-%ED%98%84%EB%AF%B8-%EC%A6%89%EC%84%9D%EB%B0%A5-12%EA%B0%9C-210g-25%ED%95%A0%EC%9D%B8-Pmvq6Jod?from=write",
+      "posted_at_utc": "2026-12-04T08:52:29+00:00",
+      "product_id": "8390026400",
+      "item_id": "24251740699",
+      "vendor_item_id": "91334765828",
+      "at": "2026-12-04T08:55:14.720904+00:00",
       "run_id": "47301483459"
     }
   },
