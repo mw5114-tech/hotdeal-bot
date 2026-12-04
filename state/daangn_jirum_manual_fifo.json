@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98216,
+  "last_scanned_id": 98218,
   "pending": [
     {
       "id": 98216,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/NjaMeALj4ZSE-9PIHDZ_nIlf8FwW4pH9mrJ-RayOsEazw659hKYURE_k3VW0Vxf_bm73qJYSxv2OdqZXhLqLeZbP7gYXmahMLKXNs8CF710M1Tyq44O_cP45_n24mZkJkA1BtRLr7KNubjoyi2SQH6RgkJBbuThLN4Ko58i-KsFXdcqDNjHad1Z7K06tGnqNb11sWcOlOdab3-H3lj5gTQu8qKUzSqKHVW90t8wpBmuXaWQFj3tu5Cqcm3HTyNCjH9Gw_7Ks7d9nj0i9Nf-9FJ3LH5xS6ULhKVL1OeCtIYeNa_DO-3Zj7KwmKM5hHEjcwuLcU_gbEkIyDFS1hz4CLA.jpg",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98218,
+      "source_post_url": "https://t.me/jirum/98218",
+      "original_purchase_url": "https://link.coupang.com/a/jcAbWxWNe8",
+      "source_text": "5,480원 (어미새)\n가로팔로 파파델리 파스타, 500g, 2개 5,480원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcAbWxWNe8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T06:44:25+00:00",
+      "title": "가로팔로 파파델리 파스타, 500g, 2개",
+      "sale_price_krw": 5480,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/daWiLlyA9hU3NW24GDUGwzpJrrD30PJkSztSW9ZwrAB1P0J1DRgtDW6NhJIB_nGkJejeRWtiW943cumt3Lga2w-lgLJSYBTgfawsD59Vs6K2Y-mifOoj10DcjAQvUOyRS05AFiAWZHSX4fvYWk7x4ilCoY-IK0PG_UTLBzXLBB6z-cqN-kTieb0ukDn0k-14ck2viLnWLFvrHAwdFQuVSAZCEzh-8ycEJsLXvg2HS_1rLA0ATPH8mEqVBESQoo8OPn0dK83VuRDNOMkx8wErrjiSnLGUQBCbZ1c-k-ZEfxhNXV6uEV59yQDDANdY-ktsM6VOQsVnd7l8JmvFMQSx9g.jpg"
     }
   ],
   "in_flight": null,
@@ -3915,7 +3926,7 @@
       "run_id": "47277528642"
     }
   },
-  "skipped_non_coupang": 1589,
+  "skipped_non_coupang": 1590,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
