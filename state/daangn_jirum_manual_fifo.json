@@ -3,15 +3,6 @@
   "last_scanned_id": 98339,
   "pending": [
     {
-      "id": 98336,
-      "source_post_url": "https://t.me/jirum/98336",
-      "original_purchase_url": "https://link.coupang.com/a/jdaBaxaSPY",
-      "source_text": "☆특가 13,900원\n스타벅스 카페라떼 200ml×10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdaBaxaSPY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T15:12:51+00:00",
-      "title": "스타벅스 카페라떼 200ml×10개",
-      "sale_price_krw": 13900
-    },
-    {
       "id": 98339,
       "source_post_url": "https://t.me/jirum/98339",
       "original_purchase_url": "https://link.coupang.com/a/jdaSixmRjw",
@@ -21,12 +12,7 @@
       "sale_price_krw": 6370
     }
   ],
-  "in_flight": {
-    "id": 98336,
-    "status": "CLAIMED",
-    "run_id": "47362416442",
-    "at": "2026-12-04T15:18:04.658358+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4404,6 +4390,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T15:17:11.244543+00:00",
       "run_id": "47362048261"
+    },
+    "98336": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-%EC%B9%B4%ED%8E%98%EB%9D%BC%EB%96%BC-200ml-10%EA%B0%9C-2%ED%95%A0%EC%9D%B8-PW741aWP?from=write",
+      "posted_at_utc": "2026-12-04T15:12:51+00:00",
+      "product_id": "222491219",
+      "item_id": "27234431492",
+      "vendor_item_id": null,
+      "at": "2026-12-04T15:18:23.506771+00:00",
+      "run_id": "47362416442"
     }
   },
   "skipped_non_coupang": 1661,
