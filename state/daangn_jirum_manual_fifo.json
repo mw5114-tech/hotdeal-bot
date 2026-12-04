@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98202,
-  "pending": [
-    {
-      "id": 98202,
-      "source_post_url": "https://t.me/jirum/98202",
-      "original_purchase_url": "https://link.coupang.com/a/jcowMLICRM",
-      "source_text": "☆특가 2,147,590원 (14.8% 할인)\nMSI 2024 스워드 17 HX 코어i7 인텔 14세대 지포스 RTX 4060, 512GB, WIN11 Home\n📌 가격 현황\n- 정상가: 2,519,660원\n- 할인: 372,070원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcowMLICRM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T04:00:10+00:00",
-      "title": "MSI 2024 스워드 17 HX 코어i7 인텔 14세대 지포스 RTX 4060, 512GB, WIN11 Home",
-      "sale_price_krw": 2147590
-    }
-  ],
-  "in_flight": {
-    "id": 98202,
-    "status": "CLAIMED",
-    "run_id": "47263427396",
-    "at": "2026-12-04T04:03:12.070061+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3865,6 +3850,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T03:37:03.223219+00:00",
       "run_id": "47260417055"
+    },
+    "98202": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-MSI-2024-%EC%8A%A4%EC%9B%8C%EB%93%9C-17-HX-%EC%BD%94%EC%96%B4i7-%EC%9D%B8%ED%85%94-14%EC%84%B8%EB%8C%80-%EC%A7%80%ED%8F%AC%EC%8A%A4-5%ED%95%A0%EC%9D%B8-A3o8mlqA?from=write",
+      "posted_at_utc": "2026-12-04T04:00:10+00:00",
+      "product_id": "8048972021",
+      "item_id": "22892660929",
+      "vendor_item_id": "89925375704",
+      "at": "2026-12-04T04:03:31.022017+00:00",
+      "run_id": "47263427396"
     }
   },
   "skipped_non_coupang": 1585,
