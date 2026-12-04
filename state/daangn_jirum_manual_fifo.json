@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98300,
-  "pending": [
-    {
-      "id": 98300,
-      "source_post_url": "https://t.me/jirum/98300",
-      "original_purchase_url": "https://link.coupang.com/a/jcX2wePRzo",
-      "source_text": "👍대박 7,500원 (36.0% 할인)\n다원 원형 분모자250g, 8개\n📌 가격 현황\n- 정상가: 11,719원\n- 할인: 4,219원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcX2wePRzo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T12:17:06+00:00",
-      "title": "다원 원형 분모자250g, 8개",
-      "sale_price_krw": 7500
-    }
-  ],
-  "in_flight": {
-    "id": 98300,
-    "status": "CLAIMED",
-    "run_id": "47332870265",
-    "at": "2026-12-04T12:19:23.849827+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4314,6 +4299,16 @@
       "item_id": "2132290981",
       "vendor_item_id": null,
       "at": "2026-12-04T12:18:34.041909+00:00",
+      "run_id": "47332870265"
+    },
+    "98300": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A4%EC%9B%90-%EC%9B%90%ED%98%95-%EB%B6%84%EB%AA%A8%EC%9E%90-250g-8%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dDWxelxP?from=write",
+      "posted_at_utc": "2026-12-04T12:17:06+00:00",
+      "product_id": "1998407851",
+      "item_id": "3401262229",
+      "vendor_item_id": "71387888881",
+      "at": "2026-12-04T12:19:41.890961+00:00",
       "run_id": "47332870265"
     }
   },
