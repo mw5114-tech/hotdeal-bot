@@ -3,16 +3,6 @@
   "last_scanned_id": 98360,
   "pending": [
     {
-      "id": 98358,
-      "source_post_url": "https://t.me/jirum/98358",
-      "original_purchase_url": "https://link.coupang.com/a/jdHCpfB696",
-      "source_text": "👍대박 16,620원 (30.8% 할인)\n위칙 멀티 세정 티슈 180매, FREE, 2개\n📌 가격 현황\n- 정상가: 24,000원\n- 할인: 7,380원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdHCpfB696\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T22:54:55+00:00",
-      "title": "위칙 멀티 세정 티슈 180매, FREE, 2개",
-      "sale_price_krw": 16620,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98360,
       "source_post_url": "https://t.me/jirum/98360",
       "original_purchase_url": "https://link.coupang.com/a/jdIoBQKgYS",
@@ -22,12 +12,7 @@
       "sale_price_krw": 14900
     }
   ],
-  "in_flight": {
-    "id": 98358,
-    "status": "CLAIMED",
-    "run_id": "47443970693",
-    "at": "2026-12-04T23:07:01.569568+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4565,6 +4550,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T22:51:24.502522+00:00",
       "run_id": "47441744519"
+    },
+    "98358": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9C%84%EC%B9%99-%EB%A9%80%ED%8B%B0-%EC%84%B8%EC%A0%95-%ED%8B%B0%EC%8A%88-180%EB%A7%A4-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PxqVyJ6d?from=write",
+      "posted_at_utc": "2026-12-04T22:54:55+00:00",
+      "product_id": "9494764170",
+      "item_id": "28281358220",
+      "vendor_item_id": null,
+      "at": "2026-12-04T23:07:20.524589+00:00",
+      "run_id": "47443970693"
     }
   },
   "skipped_non_coupang": 1666,
