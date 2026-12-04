@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98311,
-  "pending": [
-    {
-      "id": 98311,
-      "source_post_url": "https://t.me/jirum/98311",
-      "original_purchase_url": "https://link.coupang.com/a/jcZ8c9rP08",
-      "source_text": "11,750원 (딜바다)\n[쿠팡] 제주 감귤 10kg (11,750원/무료배송)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcZ8c9rP08\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T12:47:24+00:00",
-      "title": "[쿠팡] 제주 감귤 10kg (11,750원/무료배송)",
-      "sale_price_krw": 11750,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ste4SJyq69CzZPzE1LOwo02aHnXUMNGr7PkKA6CqcDttYoU8jpn3CMXzhEpD06xzb-KuAWxoxzhg5UHbYwiR6cj59KhlnDS2mDe2_iz3lo6jM7GpcOujmJmT3ibQnz9U_GlYQ-VWunChWjMP1aJFHYABCSanHXTfiDeQkfKMX330Dgp1J5IxtH--Bc-YnI_TaRHD2K-fvLzZOOu5l900pzYRg03r6Rx0rHFiW5sA5Mk5uikDSvLB_qrF2-qtdUh8PHA6GfB7h9SfpGjbVM5GkM1BmmmDeDeS3hiaVH2BxIUDCDaDZuoOw8WVtjoSmCBJxMgHQLZT0pAwPzSlAAnoBg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98311,
-    "status": "CLAIMED",
-    "run_id": "47337577949",
-    "at": "2026-12-04T12:50:20.949339+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4337,6 +4320,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T12:21:55.629324+00:00",
       "run_id": "47333358589"
+    },
+    "98311": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%EC%A3%BC-%EA%B0%90%EA%B7%A4-10kg-PVpg8p4j?from=write",
+      "posted_at_utc": "2026-12-04T12:47:24+00:00",
+      "product_id": "9786083376",
+      "item_id": "29404892711",
+      "vendor_item_id": null,
+      "at": "2026-12-04T12:50:36.568087+00:00",
+      "run_id": "47337577949"
     }
   },
   "skipped_non_coupang": 1640,
