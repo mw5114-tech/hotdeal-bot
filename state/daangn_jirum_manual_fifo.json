@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98254,
-  "pending": [
-    {
-      "id": 98254,
-      "source_post_url": "https://t.me/jirum/98254",
-      "original_purchase_url": "https://link.coupang.com/a/jcJXtNyOfA",
-      "source_text": "☆특가 3,930원\n교동한과 사색유과 96g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJXtNyOfA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:00:03+00:00",
-      "title": "교동한과 사색유과 96g",
-      "sale_price_krw": 3930
-    }
-  ],
-  "in_flight": {
-    "id": 98254,
-    "status": "CLAIMED",
-    "run_id": "47302500951",
-    "at": "2026-12-04T09:00:54.865266+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4075,6 +4060,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T08:59:53.283125+00:00",
       "run_id": "47302208037"
+    },
+    "98254": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B5%90%EB%8F%99%ED%95%9C%EA%B3%BC-%EC%82%AC%EC%83%89%EC%9C%A0%EA%B3%BC-96g-1%EA%B0%9C-55%ED%95%A0%EC%9D%B8-A6av269j?from=write",
+      "posted_at_utc": "2026-12-04T09:00:03+00:00",
+      "product_id": "9511921904",
+      "item_id": "28345943970",
+      "vendor_item_id": "95298127771",
+      "at": "2026-12-04T09:01:13.765929+00:00",
+      "run_id": "47302500951"
     }
   },
   "skipped_non_coupang": 1610,
