@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98253,
-  "pending": [
-    {
-      "id": 98253,
-      "source_message_id": 98253,
-      "source_post_url": "https://t.me/jirum/98253",
-      "original_purchase_url": "https://link.coupang.com/a/jcJOIjoHiS",
-      "title": "롯데웰푸드 아맛나 통팥 70ml x 8개",
-      "source_text": "☆특가 4,080원\n롯데웰푸드 아맛나 통팥 70ml x 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJOIjoHiS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4080,
-      "posted_at_utc": "2026-12-04T08:58:05+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4591,6 +4580,10 @@
     "98252": {
       "url": "https://blog.naver.com/mw5114/224504245466",
       "at": "2026-12-04T08:55:40.285759+00:00"
+    },
+    "98253": {
+      "url": "https://blog.naver.com/mw5114/224504250886",
+      "at": "2026-12-04T09:00:20.894295+00:00"
     }
   },
   "skipped": {
@@ -5485,12 +5478,7 @@
       "at": "2026-12-04T06:33:03.237809+00:00"
     }
   },
-  "in_flight": {
-    "id": 98253,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47302208037",
-    "at": "2026-12-04T08:59:37.096493+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
