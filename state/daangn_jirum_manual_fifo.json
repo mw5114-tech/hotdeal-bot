@@ -3,16 +3,6 @@
   "last_scanned_id": 98263,
   "pending": [
     {
-      "id": 98255,
-      "source_post_url": "https://t.me/jirum/98255",
-      "original_purchase_url": "https://link.coupang.com/a/jcJ2SEhYqW",
-      "source_text": "☆특가 10,840원\n곰곰 온가족 베이컨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJ2SEhYqW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:01:16+00:00",
-      "title": "곰곰 온가족 베이컨 1kg",
-      "sale_price_krw": 10840,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98260,
       "source_post_url": "https://t.me/jirum/98260",
       "original_purchase_url": "https://link.coupang.com/a/jcJ7MxiH9g",
@@ -24,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/QjKqL4yAp1Gh8GCDOM6fE1hdZ-VX9i_KpMWArIbw88ZWQzdrPLnc-qSHr_XhzL59KAnglVIsFdK_2SBkt8I5RZ3kaG_IpCXrhOzELjv-Z74ZwMZMytyUu1lg23Nra2VklTS8L1xN8Cfts-NyKnogKF3BVPo0bO1wychc7LHj0iL4gFZO37mbFXFnhvqzlzB3-SCrGrGEPr4cpZ99rDWks88O22RdS9kx3zIhkC4Rqn6L6GdUlhVHnK0fOQpwLDliTNhRyC22V6XX5QGtVnF0O_aF4MEtMV-s2szIhihWVkoVNEYrwbkuvqQyH-Z_94QgTFuoG-O4IEhG0g0ZO1lRYA.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98255,
-    "status": "CLAIMED",
-    "run_id": "47303113641",
-    "at": "2026-12-04T09:05:33.168414+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4097,6 +4082,16 @@
       "vendor_item_id": "95298127771",
       "at": "2026-12-04T09:01:13.765929+00:00",
       "run_id": "47302500951"
+    },
+    "98255": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EC%98%A8%EA%B0%80%EC%A1%B1-%EB%B2%A0%EC%9D%B4%EC%BB%A8-%EB%83%89%EB%8F%99-1kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-d9a0Wxnd?from=write",
+      "posted_at_utc": "2026-12-04T09:01:16+00:00",
+      "product_id": "8194712056",
+      "item_id": "23465856236",
+      "vendor_item_id": "90492448499",
+      "at": "2026-12-04T09:05:54.813570+00:00",
+      "run_id": "47303113641"
     }
   },
   "skipped_non_coupang": 1617,
