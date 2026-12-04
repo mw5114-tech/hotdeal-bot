@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98352,
-  "pending": [
-    {
-      "id": 98352,
-      "source_post_url": "https://t.me/jirum/98352",
-      "original_purchase_url": "https://link.coupang.com/a/jdGlKH17oi",
-      "source_text": "☆특가 9,600원 (20.0% 할인)\n갈아만든배, 238ml, 24개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdGlKH17oi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T22:37:10+00:00",
-      "title": "갈아만든배, 238ml, 24개",
-      "sale_price_krw": 9600
-    }
-  ],
-  "in_flight": {
-    "id": 98352,
-    "status": "CLAIMED",
-    "run_id": "47439868703",
-    "at": "2026-12-04T22:39:57.449887+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4494,6 +4479,16 @@
       "item_id": "88401403",
       "vendor_item_id": null,
       "at": "2026-12-04T22:39:24.028574+00:00",
+      "run_id": "47439868703"
+    },
+    "98352": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%88%EC%95%84%EB%A7%8C%EB%93%A0%EB%B0%B0-238ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-P1X0qJ5A?from=write",
+      "posted_at_utc": "2026-12-04T22:37:10+00:00",
+      "product_id": "8205068143",
+      "item_id": "19421765803",
+      "vendor_item_id": null,
+      "at": "2026-12-04T22:40:16.687676+00:00",
       "run_id": "47439868703"
     }
   },
