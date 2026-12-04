@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98236,
+  "last_scanned_id": 98249,
   "pending": [
     {
       "id": 98235,
@@ -20,6 +20,17 @@
       "posted_at_utc": "2026-12-04T08:02:33+00:00",
       "title": "[로켓프레시] 신선설농탕 신선왕만두 고소한맛 (냉동)",
       "sale_price_krw": 6980
+    },
+    {
+      "id": 98248,
+      "source_post_url": "https://t.me/jirum/98248",
+      "original_purchase_url": "https://link.coupang.com/a/jcIyifswqi",
+      "source_text": "1,980원 (아카라이브)\n해찬들 사계절쌈장 300g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcIyifswqi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T08:41:25+00:00",
+      "title": "해찬들 사계절쌈장 300g 2개",
+      "sale_price_krw": 1980,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/VkEgwW54ipVZ08OmudIelyxRrNBRtB4cV4iZE2WgoMV71XdbT0y9esNagCS8V2Lj2Fuf529AqRJ2KKUZhr_d239UsEfohV4LSWCvFTY-WSbPjPev8rfNMViwutEo9pWQsP51XdkGdZfAzQbdl3lSiouw1C4KnyHOkbLP7RSlhK4wHj5kg_TYTzTqcBm39KBRRO5BY_MPjamjruwtubzhCgbFPQWw5DmEuI9RDJJ1yTwnlGthALd0jOABNI6HG_MxwYt2mOfOsMYYcJ8oTZvHcYJQysCdKXge6VNrfKFdsESlo7sSctIfIx4v3n1SziDtWtHNg4dySXcXNR7PN_n__A.jpg"
     }
   ],
   "in_flight": null,
@@ -4032,7 +4043,7 @@
       "run_id": "47289050500"
     }
   },
-  "skipped_non_coupang": 1597,
+  "skipped_non_coupang": 1609,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
