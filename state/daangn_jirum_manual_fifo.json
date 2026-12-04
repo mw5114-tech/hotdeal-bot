@@ -3,16 +3,6 @@
   "last_scanned_id": 98274,
   "pending": [
     {
-      "id": 98271,
-      "source_post_url": "https://t.me/jirum/98271",
-      "original_purchase_url": "https://link.coupang.com/a/jcM5Xe1M8O",
-      "source_text": "☆특가 15,000원\n해슬로 모로코 손질 갈치 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcM5Xe1M8O\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:43:57+00:00",
-      "title": "해슬로 모로코 손질 갈치 1kg",
-      "sale_price_krw": 15000,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98272,
       "source_post_url": "https://t.me/jirum/98272",
       "original_purchase_url": "https://link.coupang.com/a/jcNaV3m4wC",
@@ -40,12 +30,7 @@
       "sale_price_krw": 36890
     }
   ],
-  "in_flight": {
-    "id": 98271,
-    "status": "CLAIMED",
-    "run_id": "47309747828",
-    "at": "2026-12-04T09:47:44.146581+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4163,6 +4148,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T09:43:17.980240+00:00",
       "run_id": "47309024085"
+    },
+    "98271": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%EC%8A%AC%EB%A1%9C-%EB%AA%A8%EB%A1%9C%EC%BD%94-%EC%86%90%EC%A7%88-%EA%B0%88%EC%B9%98-%EB%83%89%EB%8F%99-1%EA%B0%9C-1kg-5%ED%95%A0%EC%9D%B8-dgxqxlxj?from=write",
+      "posted_at_utc": "2026-12-04T09:43:57+00:00",
+      "product_id": "6820450106",
+      "item_id": "16163773837",
+      "vendor_item_id": null,
+      "at": "2026-12-04T09:48:03.915079+00:00",
+      "run_id": "47309747828"
     }
   },
   "skipped_non_coupang": 1621,
