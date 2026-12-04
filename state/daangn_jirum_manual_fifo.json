@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98340,
-  "pending": [],
+  "last_scanned_id": 98344,
+  "pending": [
+    {
+      "id": 98344,
+      "source_post_url": "https://t.me/jirum/98344",
+      "original_purchase_url": "https://link.coupang.com/a/jdeMwctu3w",
+      "source_text": "5,880원 (아카라이브)\n청정원 우리쌀 쇠고기죽, 60g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdeMwctu3w\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T16:12:25+00:00",
+      "title": "청정원 우리쌀 쇠고기죽, 60g, 6개",
+      "sale_price_krw": 5880,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QZB14jl1BIpJYwpOYUWyE8aMXJZIeqRIA383SuSjbwZh9AUW53cCKhYxBuAcpwo1jNOc8_ZgdRfwa6ymdzjnC2Y6O64yada21WytsY2fIhEaFZLolvgVnajvzjtTt5kg0gqOep3Z3inPWof6uR04I6aY4KmcUQ10QCUTm3s36r_N38hRG5r-xWKTondZuM7K4Djx0vuofhLjqlrCsFWTQULhdeBV9f0fb0BgwNcU2Qmn_VeYA9LGx9pBhbQw-q1oOhnkXNBwkRxodKJtr4o46gQPm2hWtYcXVObBUdg8963D15zkUHs69KLceGZHceNcwJtaEo13s0ops4E3xgiITw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4412,7 +4424,7 @@
       "run_id": "47363735951"
     }
   },
-  "skipped_non_coupang": 1661,
+  "skipped_non_coupang": 1664,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
