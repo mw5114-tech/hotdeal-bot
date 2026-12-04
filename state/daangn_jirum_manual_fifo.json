@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98298,
-  "pending": [
-    {
-      "id": 98298,
-      "source_post_url": "https://t.me/jirum/98298",
-      "original_purchase_url": "https://link.coupang.com/a/jcWVdx90vY",
-      "source_text": "☆특가 5,600원\n롯데웰푸드 월드콘 아이스크림 (냉동)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcWVdx90vY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T12:01:28+00:00",
-      "title": "롯데웰푸드 월드콘 아이스크림 (냉동)",
-      "sale_price_krw": 5600
-    }
-  ],
-  "in_flight": {
-    "id": 98298,
-    "status": "CLAIMED",
-    "run_id": "47330561378",
-    "at": "2026-12-04T12:03:17.348675+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4295,6 +4280,16 @@
       "vendor_item_id": "96069505561",
       "at": "2026-12-04T12:02:17.268448+00:00",
       "run_id": "47330249171"
+    },
+    "98298": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%9B%94%EB%93%9C%EC%BD%98-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EB%83%89%EB%8F%99-160ml-5%EA%B0%9C%EC%9E%85-10%ED%95%A0%EC%9D%B8-PN2NO8KP?from=write",
+      "posted_at_utc": "2026-12-04T12:01:28+00:00",
+      "product_id": "1999778317",
+      "item_id": "3403301537",
+      "vendor_item_id": null,
+      "at": "2026-12-04T12:03:38.734025+00:00",
+      "run_id": "47330561378"
     }
   },
   "skipped_non_coupang": 1631,
