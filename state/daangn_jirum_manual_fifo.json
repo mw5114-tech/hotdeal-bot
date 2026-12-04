@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98198,
-  "pending": [
-    {
-      "id": 98198,
-      "source_post_url": "https://t.me/jirum/98198",
-      "original_purchase_url": "https://link.coupang.com/a/jcmJZlhsXc",
-      "source_text": "☆특가 4,440원\n포스트 크리치오 마시멜로 시리얼, 400g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcmJZlhsXc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T03:35:09+00:00",
-      "title": "포스트 크리치오 마시멜로 시리얼, 400g, 1개",
-      "sale_price_krw": 4440
-    }
-  ],
-  "in_flight": {
-    "id": 98198,
-    "status": "CLAIMED",
-    "run_id": "47260417055",
-    "at": "2026-12-04T03:36:45.316250+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3855,6 +3840,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T03:21:24.380207+00:00",
       "run_id": "47258395892"
+    },
+    "98198": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%ED%81%AC%EB%A6%AC%EC%B9%98%EC%98%A4-%EB%A7%88%EC%8B%9C%EB%A9%9C%EB%A1%9C-%EC%8B%9C%EB%A6%AC%EC%96%BC-400g-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-PVpL0EKj?from=write",
+      "posted_at_utc": "2026-12-04T03:35:09+00:00",
+      "product_id": "9750361635",
+      "item_id": "29195433060",
+      "vendor_item_id": null,
+      "at": "2026-12-04T03:37:03.223219+00:00",
+      "run_id": "47260417055"
     }
   },
   "skipped_non_coupang": 1582,
