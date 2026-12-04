@@ -283,6 +283,10 @@ def read_one_draft(folder: Path) -> dict:
         image_notice = "\n※ 이미지는 네이버 이미지 검색 대표 사진으로, 실제 상품 및 옵션과 다를 수 있습니다."
     else:
         image_notice = ""
+    from gh_only.lowchart_sku_cache import observation_notice
+    cache_notice = observation_notice(row)
+    if cache_notice:
+        image_notice += "\n" + cache_notice
     clean_body = compact_body + "\n" + stock_notice + image_notice + "\n\n" + promo + "\n\n\n\n" + DISCLOSURE
     return {
         "title": title,

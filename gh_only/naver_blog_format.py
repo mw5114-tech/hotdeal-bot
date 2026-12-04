@@ -181,6 +181,11 @@ def build_blocks(draft: dict, verified: dict, source: dict,
             f"📊 가격 비교 기준 : {label} · 쿠팡 공식 정가 아님",
             label="📊 가격 비교 기준", kind="source_basis"
         ))
+    from gh_only.lowchart_sku_cache import observation_notice
+    cache_notice = observation_notice(draft)
+    if cache_notice:
+        # Keep source_basis immediately before native chart insertion.
+        blocks.append(_block(cache_notice, kind="cache_observation_notice"))
     if manual_test_replay:
         blocks.append(_block(
             "※ 자동화 서식 테스트 게시글입니다. 소개된 가격은 현재 판매가가 아닐 수 있습니다.",

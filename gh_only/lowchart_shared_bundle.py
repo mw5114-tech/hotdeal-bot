@@ -228,7 +228,8 @@ def _manifest_write(source_id: int, manifest: dict, token: str) -> bool:
 
 
 def _manifest_valid(manifest: dict, source_id: int, pid: str,
-                    iid: str, *, now: datetime | None = None) -> bool:
+                    iid: str, *, now: datetime | None = None,
+                    max_age_seconds: int = MAX_AGE_SECONDS) -> bool:
     if (not isinstance(manifest, dict) or manifest.get("schema") != SCHEMA
             or manifest.get("source_id") != source_id
             or manifest.get("product_id") != pid
@@ -242,7 +243,8 @@ def _manifest_valid(manifest: dict, source_id: int, pid: str,
     if manifest.get("source_url") != build_url(pid, iid):
         return False
     historical = manifest.get("price_record")
-    price = verified_history(historical, source_id, pid, iid, now=now)
+    price = verified_history(historical, source_id, pid, iid, now=now,
+                             max_age_seconds=max_age_seconds)
     if price is None or _canonical_title(price.get("page_title")) != title:
         return False
     photo = manifest.get("photo")
@@ -306,7 +308,12 @@ def publish_bundle(source_id: int, identity: dict,
             "photo": pmeta, "chart": cmeta,
         }
         sender = manifest_writer or _manifest_write
-        return bool(sender(source_id, manifest, token))
+        stored = bool(sender(source_id, manifest, token))
+        if (stored and cmeta is not None and manifest_writer is None
+                and os.getenv("JIRUM_LOWCHART_SKU_CACHE_ENABLED") == "true"):
+            from gh_only.lowchart_sku_cache import index_verified_manifest
+            index_verified_manifest(manifest, token)
+        return stored
     except (OSError, ValueError, TypeError, KeyError,
             error.HTTPError, error.URLError) as exc:
         print("LOWCHART_BUNDLE_STORE_ERROR source_id=" + str(source_id)
@@ -316,7 +323,10 @@ def publish_bundle(source_id: int, identity: dict,
 
 def recover_bundle(source_id: int, identity: dict, folder: Path,
                    *, token: str | None = None, reader=None,
-                   blob_reader=None, sleeper=None, wait: bool = True) -> dict | None:
+                   blob_reader=None, sleeper=None, wait: bool = True,
+                   manifest_source_id: int | None = None,
+                   max_age_seconds: int = MAX_AGE_SECONDS,
+                   require_chart: bool = False) -> dict | None:
     """Consumer: read actual media bytes + exact price and restore local files.
 
     No alias-based photo fallback; bundle must be valid and photo fully
@@ -328,6 +338,8 @@ def recover_bundle(source_id: int, identity: dict, folder: Path,
         return None
     try:
         source = _manifest_path(source_id)
+        origin = source_id if manifest_source_id is None else manifest_source_id
+        _manifest_path(origin)
         pid, iid = identity["product_id"], identity["item_id"]
         build_url(pid, iid)
         if identity.get("status") != "EXACT_ITEM_IDENTIFIED":
@@ -341,8 +353,8 @@ def recover_bundle(source_id: int, identity: dict, folder: Path,
         if delay:
             sleeper(delay)
         try:
-            manifest = fetch(source_id, token)
-            if not _manifest_valid(manifest, source_id, pid, iid):
+            manifest = fetch(origin, token)
+            if not _manifest_valid(manifest, origin, pid, iid, max_age_seconds=max_age_seconds):
                 continue
             raw = get_blob(manifest["photo"], token)
             ext = manifest["photo"]["extension"]
@@ -358,6 +370,8 @@ def recover_bundle(source_id: int, identity: dict, folder: Path,
                 if _inspect_native_png(native) is not None:
                     chart_path = folder / f"jirum_{source_id}_lowchart_chart.png"
                     chart_path.write_bytes(native)
+            if require_chart and chart_path is None:
+                continue
             print("LOWCHART_BUNDLE_RECOVERED " + json.dumps({
                 "source_id": source_id, "product_id": pid,
                 "item_id": iid, "photo_bytes": len(raw),
@@ -369,6 +383,8 @@ def recover_bundle(source_id: int, identity: dict, folder: Path,
                 "photo_path": photo_path,
                 "chart_path": chart_path,
                 "history": dict(manifest["price_record"]["history"]),
+                "observed_at_utc": manifest["price_record"]["observed_at_utc"],
+                "observed_source_id": origin,
             }
         except (error.HTTPError, error.URLError, OSError, TypeError,
                 ValueError, KeyError):

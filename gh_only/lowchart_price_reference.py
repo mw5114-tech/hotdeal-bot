@@ -162,6 +162,11 @@ def parse_reference(html: str, source_url: str, product_id: str, item_id: str,
 def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
                     deal_price: int, opener=None) -> dict:
     url = build_url(product_id, item_id)
+    from gh_only.lowchart_denial_diagnostics import cooldown_remaining, diagnose_denial
+    remaining = cooldown_remaining() if opener is None else 0
+    if remaining:
+        return {"provider":"lowchart","http_status":403,"reason":"HTTP_ERROR",
+                "retry_after_seconds":remaining,"provider_cooldown":True,"usable_historical_reference":False}
     fetch = opener or request.urlopen
     req = request.Request(url, headers={
         "Accept": "text/html",
@@ -173,7 +178,8 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
             host=urlsplit(response.geturl()).hostname
             body=response.read(MAX_BODY + 1)
     except error.HTTPError as exc:
-        return {"provider": "lowchart", "http_status": exc.code,
+        diagnostics = diagnose_denial(exc, "price")
+        return {**diagnostics, "provider": "lowchart", "http_status": exc.code,
                 "reason": "HTTP_ERROR", "usable_historical_reference": False}
     except Exception as exc:
         return {"provider": "lowchart", "reason": "NETWORK_ERROR",
@@ -221,6 +227,9 @@ def fetch_one(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
         result = _fetch_one_once(product_id, item_id, expected_tokens,
                                  deal_price, opener=opener)
         if result.get("http_status") != 403:
+            return result
+        if result.get("retry_after_seconds"):
+            print("LOWCHART_RETRY_AFTER_RESPECTED operation=price")
             return result
         print("LOWCHART_PRICE_HTTP_403 " + json.dumps({
             "product_id": product_id, "item_id": item_id,

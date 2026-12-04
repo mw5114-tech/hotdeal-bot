@@ -252,6 +252,14 @@ def enrich_deal(deal: dict, output_dir: Path,
                    and os.getenv("JIRUM_LOWCHART_CACHE_FIRST_ENABLED") == "true"
                    and type(sale) is int and 0 < sale <= 100_000_000)
 
+    sku_enabled = cache_first and os.getenv("JIRUM_LOWCHART_SKU_CACHE_ENABLED") == "true"
+
+    def read_sku_bundle(after_403=False):
+        if not sku_enabled:
+            return None
+        from gh_only.lowchart_sku_cache import recover_sku_bundle
+        return recover_sku_bundle(source_id, identity, output_dir, after_403=after_403)
+
     def read_ready_bundle():
         if not cache_first:
             return None
@@ -263,7 +271,18 @@ def enrich_deal(deal: dict, output_dir: Path,
             return shared
         return None
 
-    cached = read_ready_bundle()
+    cached = read_ready_bundle() or read_sku_bundle()
+    # Prefer Naver as the initial collector on an explicit joint dispatch;
+    # independent backups retain their normal collection path.
+    if (cached is None and cache_first and sku_enabled
+            and os.getenv("JIRUM_LOWCHART_SIBLING_SOURCE_ID") == str(source_id)):
+        import time
+        for _ in range(5):
+            time.sleep(4)
+            cached = read_ready_bundle() or read_sku_bundle()
+            if cached is not None:
+                print("LOWCHART_SIBLING_INITIAL_WAIT_HIT source_id=" + str(source_id))
+                break
     if using_public_lowchart:
         def og_lookup(_link, _session):
             if cache_first:
@@ -308,7 +327,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         # A sibling may finish during the normal photo request. Read the
         # ready verified bundle once before issuing a separate price request.
         if og.get("http_status") == 403:
-            cached = read_ready_bundle()
+            cached = read_ready_bundle() or read_sku_bundle(after_403=True)
             if cached is not None:
                 og = cached_og(cached)
     lowchart_unlisted = (og.get("http_status") == 200
@@ -367,6 +386,13 @@ def enrich_deal(deal: dict, output_dir: Path,
             elif lowchart_unlisted:
                 history = {"http_status": 200, "reason": "LOWCHART_CONFIRMED_UNLISTED_200",
                            "usable_historical_reference": False}
+            elif (using_public_lowchart and sku_enabled and og.get("http_status") == 403
+                  and (og.get("retry_exhausted") or og.get("retry_after_seconds"))):
+                # Same exact public HTML route was already denied. Keep the
+                # photo retry budget; do not repeat it under another label.
+                history = {"http_status":403,"reason":"HTTP_ERROR",
+                           "usable_historical_reference":False,"same_page_denial_reused":True}
+                print("LOWCHART_DUPLICATE_PRICE_REQUEST_SUPPRESSED source_id=" + str(source_id))
             elif cache_first:
                 history = history_fetch(p, i, get_title_tokens(price_title), sale,
                                         ready=ready_history)
@@ -761,6 +787,8 @@ def enrich_deal(deal: dict, output_dir: Path,
         "product_id": p,
         "item_id": i,
         "lowchart_http": history.get("http_status"),
+        "lowchart_sku_cache_observed_at_utc": history.get("sku_cache_observed_at_utc"),
+        "lowchart_sku_cache_after_403": history.get("sku_cache_after_403",False),
         "lowchart_status": history.get("reason"),
         "lowchart_average_krw": history.get("observed_average_krw"),
         "lowchart_price_verified": history.get("visible_exact_item_prices_verified"),
@@ -860,6 +888,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         "comparison_price_source": (comparison_source if comparison_price is not None else None),
         "observed_low_verified_for_deal": (
             average is not None
+            and not history.get("sku_cache_observed_at_utc")
             and type(history.get("observed_low_krw")) is int
             and type(sale) is int
             and sale <= history["observed_low_krw"]

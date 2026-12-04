@@ -61,7 +61,7 @@ def create_record(source_id: int, history: dict, title: str) -> dict | None:
     """Only after *local* exact-item, visible mean verification."""
     try:
         _path(source_id)
-        if not isinstance(history, dict):
+        if not isinstance(history, dict) or history.get("sku_cache_observed_at_utc"):
             return None
         pid, iid = history.get("product_id"), history.get("item_id")
         if (not isinstance(pid, str) or not isinstance(iid, str)
@@ -85,7 +85,8 @@ def create_record(source_id: int, history: dict, title: str) -> dict | None:
 
 def verified_history(record: dict, source_id: int,
                      product_id: str, item_id: str,
-                     *, now: datetime | None = None) -> dict | None:
+                     *, now: datetime | None = None,
+                     max_age_seconds: int = MAX_AGE_SECONDS) -> dict | None:
     """Validate source+SKU+window+price-order and immutable provenance."""
     if not isinstance(record, dict) or record.get("schema") != SCHEMA:
         return None
@@ -93,7 +94,8 @@ def verified_history(record: dict, source_id: int,
         return None
     at = _time(record.get("observed_at_utc"))
     current = now or datetime.now(timezone.utc)
-    if at is None or not -30 <= (current - at).total_seconds() <= MAX_AGE_SECONDS:
+    if (type(max_age_seconds) is not int or not 0 < max_age_seconds <= 6 * 3600
+            or at is None or not -30 <= (current - at).total_seconds() <= max_age_seconds):
         return None
     h = record.get("history")
     if not isinstance(h, dict) or set(h) != set(VISIBLE_KEYS):

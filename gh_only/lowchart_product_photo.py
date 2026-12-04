@@ -125,6 +125,11 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
         url = build_url(pid, iid)
     except ValueError:
         return {"status": "LOWCHART_ITEM_ID_INVALID", "og_image": None}
+    from gh_only.lowchart_denial_diagnostics import cooldown_remaining, diagnose_denial
+    remaining = cooldown_remaining() if opener is None else 0
+    if remaining:
+        return {"status":"LOWCHART_IMAGE_PAGE_REQUEST_ERROR","http_status":403,
+                "retry_after_seconds":remaining,"provider_cooldown":True,"og_image":None}
     opener = opener or request.build_opener(StopRedirect()).open
     req = request.Request(url, headers={
         "Accept": "text/html", "User-Agent": "Mozilla/5.0 (compatible; HotDealItemPhoto/1.0)",
@@ -138,7 +143,8 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
                 return {"status": "LOWCHART_UNEXPECTED_RESPONSE", "og_image": None}
             content = resp.read(MAX_HTML_BYTES + 1)
     except error.HTTPError as exc:
-        return {"status": ("LOWCHART_ITEM_PAGE_NOT_FOUND" if exc.code in (404, 410)
+        diagnostics = diagnose_denial(exc, "photo")
+        return {**diagnostics, "status": ("LOWCHART_ITEM_PAGE_NOT_FOUND" if exc.code in (404, 410)
                            else "LOWCHART_IMAGE_PAGE_REQUEST_ERROR"),
                 "http_status": exc.code, "error_type": "HTTPError",
                 "og_image": None}
@@ -216,6 +222,9 @@ def lookup_exact_item_photo(identity: dict, telegram_title: str,
         result = _lookup_exact_item_photo_once(
             identity, telegram_title, opener=opener)
         if result.get("http_status") != 403:
+            return result
+        if result.get("retry_after_seconds"):
+            print("LOWCHART_RETRY_AFTER_RESPECTED operation=photo")
             return result
         print("LOWCHART_PHOTO_HTTP_403 " + str({
             "attempt": attempt + 1, "max_attempts": len(delays),
