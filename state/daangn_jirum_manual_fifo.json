@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98227,
-  "pending": [
-    {
-      "id": 98227,
-      "source_post_url": "https://t.me/jirum/98227",
-      "original_purchase_url": "https://link.coupang.com/a/jcCINeFpdI",
-      "source_text": "☆특가 8,290원\n남양유업 초코에몽, 250ml, 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcCINeFpdI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T07:18:47+00:00",
-      "title": "남양유업 초코에몽, 250ml, 8개",
-      "sale_price_krw": 8290
-    }
-  ],
-  "in_flight": {
-    "id": 98227,
-    "status": "CLAIMED",
-    "run_id": "47288230682",
-    "at": "2026-12-04T07:20:23.056737+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3965,6 +3950,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T07:19:06.701245+00:00",
       "run_id": "47288065667"
+    },
+    "98227": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%A8%EC%96%91%EC%9C%A0%EC%97%85-%EC%B4%88%EC%BD%94%EC%97%90%EB%AA%BD-250ml-8%EA%B0%9C-15%ED%95%A0%EC%9D%B8-AL1OZ5mP?from=write",
+      "posted_at_utc": "2026-12-04T07:18:47+00:00",
+      "product_id": "5071482594",
+      "item_id": "6863464742",
+      "vendor_item_id": null,
+      "at": "2026-12-04T07:20:42.011990+00:00",
+      "run_id": "47288230682"
     }
   },
   "skipped_non_coupang": 1595,
