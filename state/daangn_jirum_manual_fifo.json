@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98226,
-  "pending": [
-    {
-      "id": 98226,
-      "source_post_url": "https://t.me/jirum/98226",
-      "original_purchase_url": "https://link.coupang.com/a/jcCFbuALIG",
-      "source_text": "👍대박 16,540원 (33.8% 할인)\n널담 마카롱 감동세트 8종 (냉동)\n📌 가격 현황\n- 정상가: 25,000원\n- 할인: 8,460원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcCFbuALIG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T07:17:58+00:00",
-      "title": "널담 마카롱 감동세트 8종 (냉동)",
-      "sale_price_krw": 16540
-    }
-  ],
-  "in_flight": {
-    "id": 98226,
-    "status": "CLAIMED",
-    "run_id": "47288065667",
-    "at": "2026-12-04T07:18:48.228827+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3954,6 +3939,16 @@
       "item_id": "24764826797",
       "vendor_item_id": "91773090824",
       "at": "2026-12-04T07:18:36.236804+00:00",
+      "run_id": "47288065667"
+    },
+    "98226": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%90%EB%8B%B4-%EB%A7%88%EC%B9%B4%EB%A1%B1-%EA%B0%90%EB%8F%99%EC%84%B8%ED%8A%B8-8%EC%A2%85-%EB%83%89%EB%8F%99-50g-8%EA%B0%9C%EC%9E%85-2%EC%84%B8%ED%8A%B8-25%ED%95%A0%EC%9D%B8-P1X0r7WA?from=write",
+      "posted_at_utc": "2026-12-04T07:17:58+00:00",
+      "product_id": "6630857404",
+      "item_id": "19225554517",
+      "vendor_item_id": null,
+      "at": "2026-12-04T07:19:06.701245+00:00",
       "run_id": "47288065667"
     }
   },
