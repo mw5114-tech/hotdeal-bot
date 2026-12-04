@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98166,
-  "pending": [
-    {
-      "id": 98166,
-      "source_message_id": 98166,
-      "source_post_url": "https://t.me/jirum/98166",
-      "original_purchase_url": "https://link.coupang.com/a/jcdTAZP1dk",
-      "title": "나폴리나 필드 플럼 토마토홀, 400g, 3개",
-      "source_text": "3,420원 (아카라이브)\n나폴리나 필드 플럼 토마토홀, 400g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcdTAZP1dk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3420,
-      "posted_at_utc": "2026-12-04T01:32:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4455,6 +4444,10 @@
     "98165": {
       "url": "https://blog.naver.com/mw5114/224503673280",
       "at": "2026-12-04T01:34:59.645295+00:00"
+    },
+    "98166": {
+      "url": "https://blog.naver.com/mw5114/224503674653",
+      "at": "2026-12-04T01:36:04.403413+00:00"
     }
   },
   "skipped": {
@@ -5319,12 +5312,7 @@
       "at": "2026-12-04T01:34:04.740799+00:00"
     }
   },
-  "in_flight": {
-    "id": 98166,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47244468314",
-    "at": "2026-12-04T01:35:20.323084+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
