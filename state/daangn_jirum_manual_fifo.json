@@ -3,17 +3,6 @@
   "last_scanned_id": 98165,
   "pending": [
     {
-      "id": 98154,
-      "source_post_url": "https://t.me/jirum/98154",
-      "original_purchase_url": "https://link.coupang.com/a/jcbbe40cua",
-      "source_text": "6,620원 (아카라이브)\n크라운산도 딸기, 161g, 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcbbe40cua\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T00:55:25+00:00",
-      "title": "크라운산도 딸기, 161g, 5개",
-      "sale_price_krw": 6620,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iWlg8KPl0d2zk-9R6nPPeHHQ-Mb-ba7zyI_r2aFPt4NcfpYJZYosTMo6xdbew5ztXTGYrpeYsq_fgJRQcY9gVJTiKnZ9mfr29sCAOB6NxxCg8Vq_aCQLRiujXp1bs7fGBUrAEcswTepSIXahcgNHB2SE-fn2-rjjApZtfHc2YPj36CjFaeLzOC2XGb6CWtKCcxx68yahdPWe8gcQae6UrOGyk2pGpuI0yHRVaBDuu_NgHUJ7Z61P5oDmypkftNGKCOBw19AI4J2IodgCjAZQP-3oeZXZbrURg5ccS7DyijpqoIMOInDZF0vYXc9p2lk2biv_1o-bQOjvwJlctbdzvg.jpg"
-    },
-    {
       "id": 98159,
       "source_post_url": "https://t.me/jirum/98159",
       "original_purchase_url": "https://link.coupang.com/a/jcb6NZiWDQ",
@@ -89,12 +78,7 @@
       "sale_price_krw": 12800
     }
   ],
-  "in_flight": {
-    "id": 98154,
-    "status": "CLAIMED",
-    "run_id": "47241019079",
-    "at": "2026-12-04T01:19:13.062625+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3742,6 +3726,16 @@
       "vendor_item_id": "86342206888",
       "at": "2026-12-04T00:56:50.043458+00:00",
       "run_id": "47239297784"
+    },
+    "98154": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4%EC%82%B0%EB%8F%84-%EB%94%B8%EA%B8%B0-161g-5%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Pnn01rpP?from=write",
+      "posted_at_utc": "2026-12-04T00:55:25+00:00",
+      "product_id": "9365274935",
+      "item_id": "28487884606",
+      "vendor_item_id": "92556173586",
+      "at": "2026-12-04T01:19:31.099596+00:00",
+      "run_id": "47241019079"
     }
   },
   "skipped_non_coupang": 1563,
