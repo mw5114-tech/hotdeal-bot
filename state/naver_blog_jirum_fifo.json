@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98346,
-  "pending": [
-    {
-      "id": 98346,
-      "source_message_id": 98346,
-      "source_post_url": "https://t.me/jirum/98346",
-      "original_purchase_url": "https://link.coupang.com/a/jdmBPQnkaa",
-      "title": "삼진어묵 꼬치사각 (냉동), 1.016kg, 3개",
-      "source_text": "☆특가 32,930원 (24.4% 할인)\n삼진어묵 꼬치사각 (냉동), 1.016kg, 3개\n📌 가격 현황\n- 정상가: 43,540원\n- 할인: 10,610원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdmBPQnkaa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 32930,
-      "posted_at_utc": "2026-12-04T18:00:55+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4743,6 +4732,10 @@
     "98345": {
       "url": "https://blog.naver.com/mw5114/224504633888",
       "at": "2026-12-04T16:36:01.301728+00:00"
+    },
+    "98346": {
+      "url": "https://blog.naver.com/mw5114/224504665739",
+      "at": "2026-12-04T18:03:10.014452+00:00"
     }
   },
   "skipped": {
@@ -5642,12 +5635,7 @@
       "at": "2026-12-04T10:05:29.097758+00:00"
     }
   },
-  "in_flight": {
-    "id": 98346,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47393275830",
-    "at": "2026-12-04T18:02:26.642923+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
