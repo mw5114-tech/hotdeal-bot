@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98311,
-  "pending": [],
+  "last_scanned_id": 98316,
+  "pending": [
+    {
+      "id": 98316,
+      "source_post_url": "https://t.me/jirum/98316",
+      "original_purchase_url": "https://link.coupang.com/a/jc5MgvE28a",
+      "source_text": "4,160원 (아카라이브)\n첫맛 가쓰오 육수 진국 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jc5MgvE28a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T14:06:25+00:00",
+      "title": "첫맛 가쓰오 육수 진국 1L",
+      "sale_price_krw": 4160,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/a0Dcpocwhn14Or7tccOGmExPQOlG0cOuhmZSzcIt84SovYS4PFbYUIuQanoob3rzk3ryotZ37Bxcvki279UJKbfvEse3jvyYcjO6dp9f-4ZEx9ZWwj1ZU1uh64OzlUD33fypp7fEOpRPUxliiwUcdCZ7lApA0lyzQADeB_52SHUa7RHR_tnwhTZ5A-UroHxTVFxd2BQ4el79fStedss4jM2KlGznXBTqkg7XmKDwbEV_c8ShD9xkfQNFxW_1rX7kudg2fn3BJ50hYU0GFYfrNd0ghHGcdrLb_csvelOmQB8jQAKnZwRRJ8gFPj_89K_0QQ2I_-52ZeURMq0J7bw-yQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4332,7 +4344,7 @@
       "run_id": "47337577949"
     }
   },
-  "skipped_non_coupang": 1640,
+  "skipped_non_coupang": 1644,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
