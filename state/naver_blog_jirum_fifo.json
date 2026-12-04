@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98190,
-  "pending": [
-    {
-      "id": 98190,
-      "source_message_id": 98190,
-      "source_post_url": "https://t.me/jirum/98190",
-      "original_purchase_url": "https://link.coupang.com/a/jck6BgTeW4",
-      "title": "풀무원 얄피꽉찬 쌀 물만두 1kg x 2봉",
-      "source_text": "☆특가 11,980원\n풀무원 얄피꽉찬 쌀 물만두 1kg x 2봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jck6BgTeW4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11980,
-      "posted_at_utc": "2026-12-04T03:12:16+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4483,6 +4472,10 @@
     "98179": {
       "url": "https://blog.naver.com/mw5114/224503744658",
       "at": "2026-12-04T02:26:39.325042+00:00"
+    },
+    "98190": {
+      "url": "https://blog.naver.com/mw5114/224503807395",
+      "at": "2026-12-04T03:14:31.152342+00:00"
     }
   },
   "skipped": {
@@ -5352,12 +5345,7 @@
       "at": "2026-12-04T03:13:33.547821+00:00"
     }
   },
-  "in_flight": {
-    "id": 98190,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47257500399",
-    "at": "2026-12-04T03:13:47.416623+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
