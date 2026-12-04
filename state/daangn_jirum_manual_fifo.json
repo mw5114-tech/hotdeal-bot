@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98219,
-  "pending": [
-    {
-      "id": 98219,
-      "source_post_url": "https://t.me/jirum/98219",
-      "original_purchase_url": "https://link.coupang.com/a/jcAUdRBaTI",
-      "source_text": "☆특가 9,450원 (21.2% 할인)\n널담 뚱낭시에 8종 세트 (냉동)\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,550원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcAUdRBaTI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T06:53:23+00:00",
-      "title": "널담 뚱낭시에 8종 세트 (냉동)",
-      "sale_price_krw": 9450
-    }
-  ],
-  "in_flight": {
-    "id": 98219,
-    "status": "CLAIMED",
-    "run_id": "47284899831",
-    "at": "2026-12-04T06:54:14.194612+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3935,6 +3920,16 @@
       "vendor_item_id": "85321070631",
       "at": "2026-12-04T06:46:19.576985+00:00",
       "run_id": "47283754636"
+    },
+    "98219": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%90%EB%8B%B4-%EB%9A%B1%EB%82%AD%EC%8B%9C%EC%97%90-8%EC%A2%85-%EC%84%B8%ED%8A%B8-%EB%83%89%EB%8F%99-50g-8%EA%B0%9C%EC%9E%85-1%EC%84%B8%ED%8A%B8-20%ED%95%A0%EC%9D%B8-P5a06oOP?from=write",
+      "posted_at_utc": "2026-12-04T06:53:23+00:00",
+      "product_id": "7291949538",
+      "item_id": "18639770466",
+      "vendor_item_id": null,
+      "at": "2026-12-04T06:54:33.837083+00:00",
+      "run_id": "47284899831"
     }
   },
   "skipped_non_coupang": 1590,
