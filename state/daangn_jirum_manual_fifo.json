@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98146,
-  "pending": [
-    {
-      "id": 98146,
-      "source_post_url": "https://t.me/jirum/98146",
-      "original_purchase_url": "https://link.coupang.com/a/jb8n3kTwzc",
-      "source_text": "👍대박 7,500원 (34.8% 할인)\n팜내츄럴 강아지 발포껌, 사사미크런치S, 280g, 1개\n📌 가격 현황\n- 정상가: 11,500원\n- 할인: 4,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb8n3kTwzc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T00:14:18+00:00",
-      "title": "팜내츄럴 강아지 발포껌, 사사미크런치S, 280g, 1개",
-      "sale_price_krw": 7500
-    }
-  ],
-  "in_flight": {
-    "id": 98146,
-    "status": "CLAIMED",
-    "run_id": "47234684280",
-    "at": "2026-12-04T00:15:50.789743+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3625,6 +3610,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T00:14:21.409570+00:00",
       "run_id": "47234435374"
+    },
+    "98146": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%9C%EB%82%B4%EC%B8%84%EB%9F%B4-%EA%B0%95%EC%95%84%EC%A7%80-%EB%B0%9C%ED%8F%AC%EA%BB%8C-%EC%82%AC%EC%82%AC%EB%AF%B8%ED%81%AC%EB%9F%B0%EC%B9%98S-280g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-PN25eNzP?from=write",
+      "posted_at_utc": "2026-12-04T00:14:18+00:00",
+      "product_id": "8595972770",
+      "item_id": "24824809238",
+      "vendor_item_id": null,
+      "at": "2026-12-04T00:16:11.243810+00:00",
+      "run_id": "47234684280"
     }
   },
   "skipped_non_coupang": 1557,
