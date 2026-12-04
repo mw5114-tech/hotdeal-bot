@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98179,
-  "pending": [
-    {
-      "id": 98179,
-      "source_post_url": "https://t.me/jirum/98179",
-      "original_purchase_url": "https://link.coupang.com/a/jchJayxJEO",
-      "source_text": "🔥🔥🔥무지성 6,980원 (46.3% 할인)🔥🔥🔥\n올반 미니찰핫도그 (냉동)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 6,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jchJayxJEO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T02:25:00+00:00",
-      "title": "올반 미니찰핫도그 (냉동)",
-      "sale_price_krw": 6980
-    }
-  ],
-  "in_flight": {
-    "id": 98179,
-    "status": "CLAIMED",
-    "run_id": "47251454278",
-    "at": "2026-12-04T02:25:57.854484+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3795,6 +3780,16 @@
       "vendor_item_id": "88779853101",
       "at": "2026-12-04T02:19:41.472577+00:00",
       "run_id": "47250600015"
+    },
+    "98179": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%AC%EB%B0%98-%EB%AF%B8%EB%8B%88%EC%B0%B0%ED%95%AB%EB%8F%84%EA%B7%B8-%EB%83%89%EB%8F%99-40g-8%EA%B0%9C%EC%9E%85-2%EA%B0%9C-50%ED%95%A0%EC%9D%B8-A3o8VmeA?from=write",
+      "posted_at_utc": "2026-12-04T02:25:00+00:00",
+      "product_id": "2176243689",
+      "item_id": "19233296725",
+      "vendor_item_id": null,
+      "at": "2026-12-04T02:26:16.283884+00:00",
+      "run_id": "47251454278"
     }
   },
   "skipped_non_coupang": 1570,
