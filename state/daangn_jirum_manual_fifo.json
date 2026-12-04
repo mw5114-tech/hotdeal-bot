@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98256,
+  "last_scanned_id": 98263,
   "pending": [
     {
       "id": 98255,
@@ -11,6 +11,17 @@
       "title": "곰곰 온가족 베이컨 1kg",
       "sale_price_krw": 10840,
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98260,
+      "source_post_url": "https://t.me/jirum/98260",
+      "original_purchase_url": "https://link.coupang.com/a/jcJ7MxiH9g",
+      "source_text": "420,120원 (뽐뿌)\nTCL 4K UHD QD-MiniLED 160Hz FHD 320Hz 듀얼 (420,120원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJ7MxiH9g\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T09:03:26+00:00",
+      "title": "TCL 4K UHD QD-MiniLED 160Hz FHD 320Hz 듀얼 (420,120원/무배)",
+      "sale_price_krw": 420120,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QjKqL4yAp1Gh8GCDOM6fE1hdZ-VX9i_KpMWArIbw88ZWQzdrPLnc-qSHr_XhzL59KAnglVIsFdK_2SBkt8I5RZ3kaG_IpCXrhOzELjv-Z74ZwMZMytyUu1lg23Nra2VklTS8L1xN8Cfts-NyKnogKF3BVPo0bO1wychc7LHj0iL4gFZO37mbFXFnhvqzlzB3-SCrGrGEPr4cpZ99rDWks88O22RdS9kx3zIhkC4Rqn6L6GdUlhVHnK0fOQpwLDliTNhRyC22V6XX5QGtVnF0O_aF4MEtMV-s2szIhihWVkoVNEYrwbkuvqQyH-Z_94QgTFuoG-O4IEhG0g0ZO1lRYA.jpg"
     }
   ],
   "in_flight": null,
@@ -4083,7 +4094,7 @@
       "run_id": "47302500951"
     }
   },
-  "skipped_non_coupang": 1611,
+  "skipped_non_coupang": 1617,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
