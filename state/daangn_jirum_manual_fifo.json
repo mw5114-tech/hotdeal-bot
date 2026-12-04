@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98232,
-  "pending": [
-    {
-      "id": 98232,
-      "source_post_url": "https://t.me/jirum/98232",
-      "original_purchase_url": "https://link.coupang.com/a/jcC7vAj4JU",
-      "source_text": "☆특가 22,850원\n오뚜기 수향미 현미 즉석밥 210g x 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcC7vAj4JU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T07:24:22+00:00",
-      "title": "오뚜기 수향미 현미 즉석밥 210g x 24개",
-      "sale_price_krw": 22850
-    }
-  ],
-  "in_flight": {
-    "id": 98232,
-    "status": "CLAIMED",
-    "run_id": "47289050500",
-    "at": "2026-12-04T07:26:06.778578+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4015,6 +4000,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T07:24:59.937037+00:00",
       "run_id": "47288755693"
+    },
+    "98232": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%88%98%ED%96%A5%EB%AF%B8%EB%B0%A5-210g-24%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dZ7qQzej?from=write",
+      "posted_at_utc": "2026-12-04T07:24:22+00:00",
+      "product_id": "7243430420",
+      "item_id": "18624924069",
+      "vendor_item_id": null,
+      "at": "2026-12-04T07:26:25.743535+00:00",
+      "run_id": "47289050500"
     }
   },
   "skipped_non_coupang": 1595,
