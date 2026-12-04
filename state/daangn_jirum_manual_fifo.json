@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98147,
-  "pending": [
-    {
-      "id": 98147,
-      "source_post_url": "https://t.me/jirum/98147",
-      "original_purchase_url": "https://link.coupang.com/a/jb8z3AQYA8",
-      "source_text": "👍대박 5,960원 (33.0% 할인)\n유동 어부지리 새꼬막 매콤비빔 밀키트, 140g, 2개\n📌 가격 현황\n- 정상가: 8,900원\n- 할인: 2,940원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb8z3AQYA8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T00:17:00+00:00",
-      "title": "유동 어부지리 새꼬막 매콤비빔 밀키트, 140g, 2개",
-      "sale_price_krw": 5960
-    }
-  ],
-  "in_flight": {
-    "id": 98147,
-    "status": "CLAIMED",
-    "run_id": "47234986730",
-    "at": "2026-12-04T00:18:00.455780+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3635,6 +3620,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T00:16:11.243810+00:00",
       "run_id": "47234684280"
+    },
+    "98147": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9C%A0%EB%8F%99-%EC%96%B4%EB%B6%80%EC%A7%80%EB%A6%AC-%EC%83%88%EA%BC%AC%EB%A7%89-%EB%A7%A4%EC%BD%A4%EB%B9%84%EB%B9%94-%EB%B0%80%ED%82%A4%ED%8A%B8-140g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-Pk9QzG4j?from=write",
+      "posted_at_utc": "2026-12-04T00:17:00+00:00",
+      "product_id": "6468832834",
+      "item_id": "24016450961",
+      "vendor_item_id": null,
+      "at": "2026-12-04T00:18:20.840852+00:00",
+      "run_id": "47234986730"
     }
   },
   "skipped_non_coupang": 1557,
