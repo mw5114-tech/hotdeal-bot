@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98218,
-  "pending": [
-    {
-      "id": 98218,
-      "source_post_url": "https://t.me/jirum/98218",
-      "original_purchase_url": "https://link.coupang.com/a/jcAbWxWNe8",
-      "source_text": "5,480원 (어미새)\n가로팔로 파파델리 파스타, 500g, 2개 5,480원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcAbWxWNe8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T06:44:25+00:00",
-      "title": "가로팔로 파파델리 파스타, 500g, 2개",
-      "sale_price_krw": 5480,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/daWiLlyA9hU3NW24GDUGwzpJrrD30PJkSztSW9ZwrAB1P0J1DRgtDW6NhJIB_nGkJejeRWtiW943cumt3Lga2w-lgLJSYBTgfawsD59Vs6K2Y-mifOoj10DcjAQvUOyRS05AFiAWZHSX4fvYWk7x4ilCoY-IK0PG_UTLBzXLBB6z-cqN-kTieb0ukDn0k-14ck2viLnWLFvrHAwdFQuVSAZCEzh-8ycEJsLXvg2HS_1rLA0ATPH8mEqVBESQoo8OPn0dK83VuRDNOMkx8wErrjiSnLGUQBCbZ1c-k-ZEfxhNXV6uEV59yQDDANdY-ktsM6VOQsVnd7l8JmvFMQSx9g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98218,
-    "status": "CLAIMED",
-    "run_id": "47283754636",
-    "at": "2026-12-04T06:46:00.421340+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3926,6 +3909,16 @@
       "item_id": "11872905870",
       "vendor_item_id": "79145976360",
       "at": "2026-12-04T06:45:50.818921+00:00",
+      "run_id": "47283754636"
+    },
+    "98218": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%80%EB%A1%9C%ED%8C%94%EB%A1%9C-%ED%8C%8C%ED%8C%8C%EB%8D%B8%EB%A6%AC-%ED%8C%8C%EC%8A%A4%ED%83%80-500g-2%EA%B0%9C-40%ED%95%A0%EC%9D%B8-Pnnq3D4P?from=write",
+      "posted_at_utc": "2026-12-04T06:44:25+00:00",
+      "product_id": "6299400879",
+      "item_id": "18171728868",
+      "vendor_item_id": "85321070631",
+      "at": "2026-12-04T06:46:19.576985+00:00",
       "run_id": "47283754636"
     }
   },
