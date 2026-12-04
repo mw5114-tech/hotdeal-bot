@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98167,
-  "pending": [
-    {
-      "id": 98167,
-      "source_message_id": 98167,
-      "source_post_url": "https://t.me/jirum/98167",
-      "original_purchase_url": "https://link.coupang.com/a/jce3nI2Mua",
-      "title": "미떼 핫초코 오리지날 10개입*2개",
-      "source_text": "☆특가 7,100원\n미떼 핫초코 오리지날 10개입*2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jce3nI2Mua\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7100,
-      "posted_at_utc": "2026-12-04T01:47:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4459,6 +4448,10 @@
     "98166": {
       "url": "https://blog.naver.com/mw5114/224503674653",
       "at": "2026-12-04T01:36:04.403413+00:00"
+    },
+    "98167": {
+      "url": "https://blog.naver.com/mw5114/224503692050",
+      "at": "2026-12-04T01:49:34.866962+00:00"
     }
   },
   "skipped": {
@@ -5323,12 +5316,7 @@
       "at": "2026-12-04T01:34:04.740799+00:00"
     }
   },
-  "in_flight": {
-    "id": 98167,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47246520405",
-    "at": "2026-12-04T01:48:50.006641+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
