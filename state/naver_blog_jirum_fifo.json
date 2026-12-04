@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98145,
-  "pending": [
-    {
-      "id": 98145,
-      "source_message_id": 98145,
-      "source_post_url": "https://t.me/jirum/98145",
-      "original_purchase_url": "https://link.coupang.com/a/jb8gF2iu5I",
-      "title": "모던하우스 명인이 만든 찹쌀 연근부각, 60g, 1개",
-      "source_text": "👍대박 3,430원 (30.0% 할인)\n모던하우스 명인이 만든 찹쌀 연근부각, 60g, 1개\n📌 가격 현황\n- 정상가: 4,900원\n- 할인: 1,470원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb8gF2iu5I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3430,
-      "posted_at_utc": "2026-12-04T00:12:38+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4407,6 +4396,10 @@
     "98144": {
       "url": "https://blog.naver.com/mw5114/224503579018",
       "at": "2026-12-04T00:13:33.009086+00:00"
+    },
+    "98145": {
+      "url": "https://blog.naver.com/mw5114/224503580180",
+      "at": "2026-12-04T00:14:40.722831+00:00"
     }
   },
   "skipped": {
@@ -5256,12 +5249,7 @@
       "at": "2026-12-03T15:02:29.835591+00:00"
     }
   },
-  "in_flight": {
-    "id": 98145,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47234236617",
-    "at": "2026-12-04T00:13:56.290990+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
