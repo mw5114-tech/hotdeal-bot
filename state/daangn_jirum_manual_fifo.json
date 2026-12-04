@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98195,
-  "pending": [
-    {
-      "id": 98192,
-      "source_post_url": "https://t.me/jirum/98192",
-      "original_purchase_url": "https://link.coupang.com/a/jclklaVxoy",
-      "source_text": "🔥🔥🔥무지성 8,680원 (57.0% 할인)🔥🔥🔥\n더바른 콩가루쑥 인절미 1kg\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 20,190원\n- 할인: 11,510원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jclklaVxoy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T03:15:23+00:00",
-      "title": "더바른 콩가루쑥 인절미 1kg",
-      "sale_price_krw": 8680
-    }
-  ],
-  "in_flight": {
-    "id": 98192,
-    "status": "CLAIMED",
-    "run_id": "47257884896",
-    "at": "2026-12-04T03:16:53.718854+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3825,6 +3810,16 @@
       "vendor_item_id": "87149893771",
       "at": "2026-12-04T03:15:17.597375+00:00",
       "run_id": "47257665297"
+    },
+    "98192": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%B0%94%EB%A5%B8-%EC%BD%A9%EA%B0%80%EB%A3%A8%EC%91%A5-%EC%9D%B8%EC%A0%88%EB%AF%B8-%EB%83%89%EB%8F%99-1kg-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-55%ED%95%A0%EC%9D%B8-jKa9RxqP?from=write",
+      "posted_at_utc": "2026-12-04T03:15:23+00:00",
+      "product_id": "7670461275",
+      "item_id": "20460464926",
+      "vendor_item_id": "87540189620",
+      "at": "2026-12-04T03:17:13.079280+00:00",
+      "run_id": "47257884896"
     }
   },
   "skipped_non_coupang": 1582,
