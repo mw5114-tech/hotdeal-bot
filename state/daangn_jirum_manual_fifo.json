@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98349,
-  "pending": [
-    {
-      "id": 98349,
-      "source_post_url": "https://t.me/jirum/98349",
-      "original_purchase_url": "https://link.coupang.com/a/jdFYwv0Ctg",
-      "source_text": "👍대박 9,970원 (33.5% 할인)\n락앤락 리틀럽 디어 밀폐캡 원형 이유식 용기, 260ml\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 5,030원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdFYwv0Ctg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T22:31:55+00:00",
-      "title": "락앤락 리틀럽 디어 밀폐캡 원형 이유식 용기, 260ml",
-      "sale_price_krw": 9970
-    }
-  ],
-  "in_flight": {
-    "id": 98349,
-    "status": "CLAIMED",
-    "run_id": "47439031328",
-    "at": "2026-12-04T22:32:55.218941+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4465,6 +4450,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T22:30:09.609240+00:00",
       "run_id": "47438572505"
+    },
+    "98349": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BD%EC%95%A4%EB%9D%BD-%EB%A6%AC%ED%8B%80%EB%9F%BD-%EB%94%94%EC%96%B4-%EB%B0%80%ED%8F%90%EC%BA%A1-%EC%9B%90%ED%98%95-%EC%9D%B4%EC%9C%A0%EC%8B%9D-%EC%9A%A9%EA%B8%B0-260ml-%EC%8A%A4-35%ED%95%A0%EC%9D%B8-P5a0qGvP?from=write",
+      "posted_at_utc": "2026-12-04T22:31:55+00:00",
+      "product_id": "8774183673",
+      "item_id": "25523688735",
+      "vendor_item_id": null,
+      "at": "2026-12-04T22:33:14.345938+00:00",
+      "run_id": "47439031328"
     }
   },
   "skipped_non_coupang": 1665,
