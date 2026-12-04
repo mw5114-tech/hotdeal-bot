@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98252,
-  "pending": [
-    {
-      "id": 98252,
-      "source_message_id": 98252,
-      "source_post_url": "https://t.me/jirum/98252",
-      "original_purchase_url": "https://link.coupang.com/a/jcJk3Y7HHw",
-      "title": "오뚜기 수향미 현미 즉석밥, 210g, 12개",
-      "source_text": "11,420원 (아카라이브)\n오뚜기 수향미 현미 즉석밥, 210g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJk3Y7HHw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11420,
-      "posted_at_utc": "2026-12-04T08:52:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4587,6 +4576,10 @@
     "98251": {
       "url": "https://blog.naver.com/mw5114/224504244325",
       "at": "2026-12-04T08:54:41.436453+00:00"
+    },
+    "98252": {
+      "url": "https://blog.naver.com/mw5114/224504245466",
+      "at": "2026-12-04T08:55:40.285759+00:00"
     }
   },
   "skipped": {
@@ -5481,12 +5474,7 @@
       "at": "2026-12-04T06:33:03.237809+00:00"
     }
   },
-  "in_flight": {
-    "id": 98252,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47301483459",
-    "at": "2026-12-04T08:54:57.701430+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
