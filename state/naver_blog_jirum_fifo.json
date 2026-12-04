@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98311,
-  "pending": [
-    {
-      "id": 98311,
-      "source_message_id": 98311,
-      "source_post_url": "https://t.me/jirum/98311",
-      "original_purchase_url": "https://link.coupang.com/a/jcZ8c9rP08",
-      "title": "[쿠팡] 제주 감귤 10kg (11,750원/무료배송)",
-      "source_text": "11,750원 (딜바다)\n[쿠팡] 제주 감귤 10kg (11,750원/무료배송)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcZ8c9rP08\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11750,
-      "posted_at_utc": "2026-12-04T12:47:24+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4699,6 +4688,10 @@
     "98301": {
       "url": "https://blog.naver.com/mw5114/224504438833",
       "at": "2026-12-04T12:22:22.752070+00:00"
+    },
+    "98311": {
+      "url": "https://blog.naver.com/mw5114/224504462416",
+      "at": "2026-12-04T12:50:37.622482+00:00"
     }
   },
   "skipped": {
@@ -5598,12 +5591,7 @@
       "at": "2026-12-04T10:05:29.097758+00:00"
     }
   },
-  "in_flight": {
-    "id": 98311,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47337577949",
-    "at": "2026-12-04T12:50:00.229406+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
