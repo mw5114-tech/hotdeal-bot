@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98301,
-  "pending": [
-    {
-      "id": 98301,
-      "source_message_id": 98301,
-      "source_post_url": "https://t.me/jirum/98301",
-      "original_purchase_url": "https://link.coupang.com/a/jcYgd2KX5o",
-      "title": "정화식품 오징어 튀김, 120g, 1개",
-      "source_text": "☆특가 5,210원\n정화식품 오징어 튀김, 120g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcYgd2KX5o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5210,
-      "posted_at_utc": "2026-12-04T12:20:12+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4695,6 +4684,10 @@
     "98300": {
       "url": "https://blog.naver.com/mw5114/224504436996",
       "at": "2026-12-04T12:20:07.854071+00:00"
+    },
+    "98301": {
+      "url": "https://blog.naver.com/mw5114/224504438833",
+      "at": "2026-12-04T12:22:22.752070+00:00"
     }
   },
   "skipped": {
@@ -5594,12 +5587,7 @@
       "at": "2026-12-04T10:05:29.097758+00:00"
     }
   },
-  "in_flight": {
-    "id": 98301,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47333358589",
-    "at": "2026-12-04T12:21:39.388402+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
