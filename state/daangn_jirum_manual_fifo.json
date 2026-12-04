@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98167,
-  "pending": [
-    {
-      "id": 98167,
-      "source_post_url": "https://t.me/jirum/98167",
-      "original_purchase_url": "https://link.coupang.com/a/jce3nI2Mua",
-      "source_text": "☆특가 7,100원\n미떼 핫초코 오리지날 10개입*2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jce3nI2Mua\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T01:47:35+00:00",
-      "title": "미떼 핫초코 오리지날 10개입*2개",
-      "sale_price_krw": 7100
-    }
-  ],
-  "in_flight": {
-    "id": 98167,
-    "status": "CLAIMED",
-    "run_id": "47246520405",
-    "at": "2026-12-04T01:48:50.502398+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3745,6 +3730,16 @@
       "vendor_item_id": "95797181651",
       "at": "2026-12-04T01:35:39.945920+00:00",
       "run_id": "47244468314"
+    },
+    "98167": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%96%BC-%ED%95%AB%EC%B4%88%EC%BD%94-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%82%A0-30g-10%EA%B0%9C%EC%9E%85-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AeeoZ3LA?from=write",
+      "posted_at_utc": "2026-12-04T01:47:35+00:00",
+      "product_id": "7092292932",
+      "item_id": "18171520045",
+      "vendor_item_id": null,
+      "at": "2026-12-04T01:49:08.646609+00:00",
+      "run_id": "47246520405"
     }
   },
   "skipped_non_coupang": 1563,
