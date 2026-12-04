@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98144,
-  "pending": [
-    {
-      "id": 98144,
-      "source_post_url": "https://t.me/jirum/98144",
-      "original_purchase_url": "https://link.coupang.com/a/jb8aMSJkTk",
-      "source_text": "☆특가 12,900원 (19.4% 할인)\n피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품\n📌 가격 현황\n- 정상가: 16,000원\n- 할인: 3,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jb8aMSJkTk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T00:11:18+00:00",
-      "title": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품",
-      "sale_price_krw": 12900
-    }
-  ],
-  "in_flight": {
-    "id": 98144,
-    "status": "CLAIMED",
-    "run_id": "47234236617",
-    "at": "2026-12-04T00:12:51.689960+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3605,6 +3590,16 @@
       "vendor_item_id": "81524801757",
       "at": "2026-12-04T00:07:04.416519+00:00",
       "run_id": "47233030240"
+    },
+    "98144": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A7%80-%EB%AA%A8%EB%9D%BD%EC%85%80%EB%9D%BC-%EC%8B%A4%EB%82%B4%EA%B1%B4%EC%A1%B0-%EB%83%84%EC%83%88%EC%A0%9C%EA%B1%B0-%EC%84%B8%ED%83%81%EC%84%B8%EC%A0%9C-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%A8%B8%EC%8A%A4%ED%81%AC%ED%96%A5-%EB%B3%B8%ED%92%88-20%ED%95%A0%EC%9D%B8-A4nmk7yd?from=write",
+      "posted_at_utc": "2026-12-04T00:11:18+00:00",
+      "product_id": "9219436965",
+      "item_id": "27242368652",
+      "vendor_item_id": null,
+      "at": "2026-12-04T00:13:10.395373+00:00",
+      "run_id": "47234236617"
     }
   },
   "skipped_non_coupang": 1557,
