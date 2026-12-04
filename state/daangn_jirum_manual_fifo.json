@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98278,
-  "pending": [
-    {
-      "id": 98278,
-      "source_post_url": "https://t.me/jirum/98278",
-      "original_purchase_url": "https://link.coupang.com/a/jcNNlJEAwK",
-      "source_text": "☆특가 10,430원 (24.7% 할인)\n풀무원 아임 리얼 스트로베리, 700ml, 2개\n📌 가격 현황\n- 정상가: 13,860원\n- 할인: 3,430원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcNNlJEAwK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:53:45+00:00",
-      "title": "풀무원 아임 리얼 스트로베리, 700ml, 2개",
-      "sale_price_krw": 10430
-    }
-  ],
-  "in_flight": {
-    "id": 98278,
-    "status": "CLAIMED",
-    "run_id": "47310900009",
-    "at": "2026-12-04T09:56:13.831672+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4184,6 +4169,16 @@
       "item_id": "5797807689",
       "vendor_item_id": null,
       "at": "2026-12-04T09:55:39.256572+00:00",
+      "run_id": "47310900009"
+    },
+    "98278": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%95%84%EC%9E%84-%EB%A6%AC%EC%96%BC-%EC%8A%A4%ED%8A%B8%EB%A1%9C%EB%B2%A0%EB%A6%AC-700ml-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PmvqvRod?from=write",
+      "posted_at_utc": "2026-12-04T09:53:45+00:00",
+      "product_id": "116684807",
+      "item_id": "19233091451",
+      "vendor_item_id": "86349561849",
+      "at": "2026-12-04T09:56:32.284127+00:00",
       "run_id": "47310900009"
     }
   },
