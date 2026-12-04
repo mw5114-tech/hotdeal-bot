@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98191,
-  "pending": [
-    {
-      "id": 98191,
-      "source_post_url": "https://t.me/jirum/98191",
-      "original_purchase_url": "https://link.coupang.com/a/jclbng6IGi",
-      "source_text": "☆특가 11,980원\n더미식 육즙고기군만두 320g x 4팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jclbng6IGi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T03:13:21+00:00",
-      "title": "더미식 육즙고기군만두 320g x 4팩",
-      "sale_price_krw": 11980
-    }
-  ],
-  "in_flight": {
-    "id": 98191,
-    "status": "CLAIMED",
-    "run_id": "47257665297",
-    "at": "2026-12-04T03:14:57.741683+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3815,6 +3800,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T03:14:04.781529+00:00",
       "run_id": "47257500399"
+    },
+    "98191": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%AF%B8%EC%8B%9D-%EC%9C%A1%EC%A6%99%EA%B3%A0%EA%B8%B0%EA%B5%B0%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-320g-4%ED%8C%A9-25%ED%95%A0%EC%9D%B8-A3o8kK8A?from=write",
+      "posted_at_utc": "2026-12-04T03:13:21+00:00",
+      "product_id": "7572915903",
+      "item_id": "20053732428",
+      "vendor_item_id": "87149893771",
+      "at": "2026-12-04T03:15:17.597375+00:00",
+      "run_id": "47257665297"
     }
   },
   "skipped_non_coupang": 1579,
