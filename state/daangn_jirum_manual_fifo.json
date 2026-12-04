@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98270,
-  "pending": [
-    {
-      "id": 98270,
-      "source_post_url": "https://t.me/jirum/98270",
-      "original_purchase_url": "https://link.coupang.com/a/jcMWYYFx0K",
-      "source_text": "☆특가 11,300원\n순창문옥례식품 우리콩 한식 진간장 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcMWYYFx0K\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:41:55+00:00",
-      "title": "순창문옥례식품 우리콩 한식 진간장 1L",
-      "sale_price_krw": 11300
-    }
-  ],
-  "in_flight": {
-    "id": 98270,
-    "status": "CLAIMED",
-    "run_id": "47309024085",
-    "at": "2026-12-04T09:42:58.677207+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4125,6 +4110,16 @@
       "vendor_item_id": "86127822494",
       "at": "2026-12-04T09:08:35.704575+00:00",
       "run_id": "47303315941"
+    },
+    "98270": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%88%9C%EC%B0%BD%EB%AC%B8%EC%98%A5%EB%A1%80%EC%8B%9D%ED%92%88-%EC%9A%B0%EB%A6%AC%EC%BD%A9-%ED%95%9C%EC%8B%9D-%EC%A7%84%EA%B0%84%EC%9E%A5-1L-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-d7a0a8qA?from=write",
+      "posted_at_utc": "2026-12-04T09:41:55+00:00",
+      "product_id": "8017515779",
+      "item_id": "22394004259",
+      "vendor_item_id": null,
+      "at": "2026-12-04T09:43:17.980240+00:00",
+      "run_id": "47309024085"
     }
   },
   "skipped_non_coupang": 1621,
