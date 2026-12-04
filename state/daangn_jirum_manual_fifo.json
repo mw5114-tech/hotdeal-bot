@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98357,
-  "pending": [
-    {
-      "id": 98357,
-      "source_post_url": "https://t.me/jirum/98357",
-      "original_purchase_url": "https://link.coupang.com/a/jdHfruZVim",
-      "source_text": "☆특가 9,860원 (10.4% 할인)\n육개장 사발면 86g, 12개\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 1,140원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdHfruZVim\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T22:49:44+00:00",
-      "title": "육개장 사발면 86g, 12개",
-      "sale_price_krw": 9860
-    }
-  ],
-  "in_flight": {
-    "id": 98357,
-    "status": "CLAIMED",
-    "run_id": "47441744519",
-    "at": "2026-12-04T22:51:04.427162+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4545,6 +4530,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T22:50:10.967632+00:00",
       "run_id": "47441556020"
+    },
+    "98357": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9C%A1%EA%B0%9C%EC%9E%A5-%EC%82%AC%EB%B0%9C%EB%A9%B4-86g-12%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PMlp8k2A?from=write",
+      "posted_at_utc": "2026-12-04T22:49:44+00:00",
+      "product_id": "196473",
+      "item_id": "18336203256",
+      "vendor_item_id": null,
+      "at": "2026-12-04T22:51:24.502522+00:00",
+      "run_id": "47441744519"
     }
   },
   "skipped_non_coupang": 1665,
