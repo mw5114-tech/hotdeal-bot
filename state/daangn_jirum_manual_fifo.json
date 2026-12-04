@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98274,
-  "pending": [
-    {
-      "id": 98274,
-      "source_post_url": "https://t.me/jirum/98274",
-      "original_purchase_url": "https://link.coupang.com/a/jcNfHzknGS",
-      "source_text": "☆특가 36,890원\n미국산 초이스 부채살 스테이크 (냉장) 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcNfHzknGS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T09:46:09+00:00",
-      "title": "미국산 초이스 부채살 스테이크 (냉장) 1kg",
-      "sale_price_krw": 36890
-    }
-  ],
-  "in_flight": {
-    "id": 98274,
-    "status": "CLAIMED",
-    "run_id": "47309747828",
-    "at": "2026-12-04T09:49:39.106478+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4164,6 +4149,16 @@
       "item_id": "15528171220",
       "vendor_item_id": null,
       "at": "2026-12-04T09:49:05.496268+00:00",
+      "run_id": "47309747828"
+    },
+    "98274": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EA%B5%AD%EC%82%B0-%EC%B4%88%EC%9D%B4%EC%8A%A4-%EB%B6%80%EC%B1%84%EC%82%B4-%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC-%EB%83%89%EC%9E%A5-1kg-1%EA%B0%9C-1%ED%95%A0%EC%9D%B8-Pmvqvyld?from=write",
+      "posted_at_utc": "2026-12-04T09:46:09+00:00",
+      "product_id": "7216851625",
+      "item_id": "18278217109",
+      "vendor_item_id": null,
+      "at": "2026-12-04T09:49:57.775695+00:00",
       "run_id": "47309747828"
     }
   },
