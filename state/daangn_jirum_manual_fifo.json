@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98249,
-  "pending": [],
+  "last_scanned_id": 98252,
+  "pending": [
+    {
+      "id": 98251,
+      "source_post_url": "https://t.me/jirum/98251",
+      "original_purchase_url": "https://link.coupang.com/a/jcJk35g2g0",
+      "source_text": "14,510원 (아카라이브)\n틈새라면 스프 100개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJk35g2g0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T08:52:24+00:00",
+      "title": "틈새라면 스프 100개",
+      "sale_price_krw": 14510,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/KtgDkpK_WZVtXmb0FrmlucKEY1l8QipKFmm8LPOrsktHFDFouGUnW3ZbRUvMgJQMlb3izmZ9eLVXQpVsSSC0GZ3kMt-k-SC2IiFVNNLRgVKiSPiykgLOnl0Sxq0IIRNeTTSzqeZAVAtEL3mkn03Dc_d2Q3j5zf6KrkAlCwE5I7nqJze-BJkiWnd6GYgY0fWPqn-O1DHDft9fNeViuiaxk11nIkExY7n1VcK10DWqrTHP344OqCWNbs5XCULq-q5qznpGQOOvfDKUOSOOm18gXABoK529NDKFHfY-XNyyS2aZg0xvZNchPUsHvT_yK8RAM6zJHzSyQSdRxaFPorB-Vg.jpg"
+    },
+    {
+      "id": 98252,
+      "source_post_url": "https://t.me/jirum/98252",
+      "original_purchase_url": "https://link.coupang.com/a/jcJk3Y7HHw",
+      "source_text": "11,420원 (아카라이브)\n오뚜기 수향미 현미 즉석밥, 210g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcJk3Y7HHw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T08:52:29+00:00",
+      "title": "오뚜기 수향미 현미 즉석밥, 210g, 12개",
+      "sale_price_krw": 11420,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/E9MWzQCYDBWLr773q46KZD7GeQAzuCfevs5s1FnkdHqbQYcFqNaSz1Pr3moNpiOUw1DrriiY-4naaDzfaNJ3ROUypUFFfOXiEfftFwsGcN0DFFmXt-PEGbEuv8eGZKmcFJXklTKWYmmlIs-4AdgoSNA4gu4zAGQWX-M9HG8uwnVEZDBHz2MsDZfJGHlddHtqs2P3ohkT_Nk_77sdTUYCjTxhjT93b8SxKpoDSgPcYz5W_jkQn-iE-eY41VLKGrk_XwK9mHoYdz68pMIcgQ9Z3WZ8-cILDqwzxWglnR7ty2LdsCDuSqwPO8eDpK9c3_6x7qL75UAuznd82nEVbeivGA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4032,7 +4055,7 @@
       "run_id": "47299811546"
     }
   },
-  "skipped_non_coupang": 1609,
+  "skipped_non_coupang": 1610,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
