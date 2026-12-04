@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98219,
-  "pending": [
-    {
-      "id": 98219,
-      "source_message_id": 98219,
-      "source_post_url": "https://t.me/jirum/98219",
-      "original_purchase_url": "https://link.coupang.com/a/jcAUdRBaTI",
-      "title": "널담 뚱낭시에 8종 세트 (냉동)",
-      "source_text": "☆특가 9,450원 (21.2% 할인)\n널담 뚱낭시에 8종 세트 (냉동)\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,550원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcAUdRBaTI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9450,
-      "posted_at_utc": "2026-12-04T06:53:23+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4535,6 +4524,10 @@
     "98218": {
       "url": "https://blog.naver.com/mw5114/224504077886",
       "at": "2026-12-04T06:47:11.645875+00:00"
+    },
+    "98219": {
+      "url": "https://blog.naver.com/mw5114/224504088681",
+      "at": "2026-12-04T06:54:56.519545+00:00"
     }
   },
   "skipped": {
@@ -5429,12 +5422,7 @@
       "at": "2026-12-04T06:33:03.237809+00:00"
     }
   },
-  "in_flight": {
-    "id": 98219,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47284899831",
-    "at": "2026-12-04T06:54:11.586558+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
