@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98339,
-  "pending": [
-    {
-      "id": 98339,
-      "source_post_url": "https://t.me/jirum/98339",
-      "original_purchase_url": "https://link.coupang.com/a/jdaSixmRjw",
-      "source_text": "☆특가 6,370원\n메디필 멜라논 엑스 크림 30ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdaSixmRjw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T15:16:43+00:00",
-      "title": "메디필 멜라논 엑스 크림 30ml",
-      "sale_price_krw": 6370
-    }
-  ],
-  "in_flight": {
-    "id": 98339,
-    "status": "CLAIMED",
-    "run_id": "47362416442",
-    "at": "2026-12-04T15:19:17.234271+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4404,6 +4389,16 @@
       "item_id": "27234431492",
       "vendor_item_id": null,
       "at": "2026-12-04T15:18:23.506771+00:00",
+      "run_id": "47362416442"
+    },
+    "98339": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%94%EB%94%94%ED%95%84-%EB%A9%9C%EB%9D%BC%EB%85%BC-%EC%97%91%EC%8A%A4-%ED%81%AC%EB%A6%BC-30ml-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dzrOGvld?from=write",
+      "posted_at_utc": "2026-12-04T15:16:43+00:00",
+      "product_id": "7694655931",
+      "item_id": "20585501560",
+      "vendor_item_id": null,
+      "at": "2026-12-04T15:19:36.262991+00:00",
       "run_id": "47362416442"
     }
   },
