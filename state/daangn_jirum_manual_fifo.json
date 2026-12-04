@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98366,
-  "pending": [
-    {
-      "id": 98366,
-      "source_post_url": "https://t.me/jirum/98366",
-      "original_purchase_url": "https://link.coupang.com/a/jdLYGjmVTU",
-      "source_text": "☆특가 7,190원\n온종일화롯불 화롯불 포켓형 핫팩 100g, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdLYGjmVTU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T23:55:55+00:00",
-      "title": "온종일화롯불 화롯불 포켓형 핫팩 100g, 30개",
-      "sale_price_krw": 7190
-    }
-  ],
-  "in_flight": {
-    "id": 98366,
-    "status": "CLAIMED",
-    "run_id": "47450656474",
-    "at": "2026-12-04T23:58:06.328450+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4594,6 +4579,16 @@
       "item_id": "20698860840",
       "vendor_item_id": null,
       "at": "2026-12-04T23:57:22.716403+00:00",
+      "run_id": "47450656474"
+    },
+    "98366": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A8%EC%A2%85%EC%9D%BC%ED%99%94%EB%A1%AF%EB%B6%88-%ED%99%94%EB%A1%AF%EB%B6%88-%ED%8F%AC%EC%BC%93%ED%98%95-%ED%95%AB%ED%8C%A9-100g-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-d9a0Dyod?from=write",
+      "posted_at_utc": "2026-12-04T23:55:55+00:00",
+      "product_id": "9716531366",
+      "item_id": "29079972012",
+      "vendor_item_id": null,
+      "at": "2026-12-04T23:58:24.680292+00:00",
       "run_id": "47450656474"
     }
   },
