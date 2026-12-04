@@ -3,18 +3,6 @@
   "last_scanned_id": 98345,
   "pending": [
     {
-      "id": 98344,
-      "source_post_url": "https://t.me/jirum/98344",
-      "original_purchase_url": "https://link.coupang.com/a/jdeMwctu3w",
-      "source_text": "5,880원 (아카라이브)\n청정원 우리쌀 쇠고기죽, 60g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdeMwctu3w\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T16:12:25+00:00",
-      "title": "청정원 우리쌀 쇠고기죽, 60g, 6개",
-      "sale_price_krw": 5880,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/QZB14jl1BIpJYwpOYUWyE8aMXJZIeqRIA383SuSjbwZh9AUW53cCKhYxBuAcpwo1jNOc8_ZgdRfwa6ymdzjnC2Y6O64yada21WytsY2fIhEaFZLolvgVnajvzjtTt5kg0gqOep3Z3inPWof6uR04I6aY4KmcUQ10QCUTm3s36r_N38hRG5r-xWKTondZuM7K4Djx0vuofhLjqlrCsFWTQULhdeBV9f0fb0BgwNcU2Qmn_VeYA9LGx9pBhbQw-q1oOhnkXNBwkRxodKJtr4o46gQPm2hWtYcXVObBUdg8963D15zkUHs69KLceGZHceNcwJtaEo13s0ops4E3xgiITw.jpg",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98345,
       "source_post_url": "https://t.me/jirum/98345",
       "original_purchase_url": "https://link.coupang.com/a/jdghx8YPEi",
@@ -26,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/ILkGRL3--wJH3WLINUkSujhFZDzUli0s-yyb8RFzHvbhMtmr0rT96XQfLNUph1EcHjrjXXySjaFqLYWr9WBw5Eu1dhMukfrGcqsQ0oFoic1FAgDfzGJZ7fTEj0Qvc09u6V-CMnetovWShjxQ1SneMLURXEEGXTaaSrsDFwghTSk_yLKJ2KuDNHYmCCLz6FeLu571zs14K-ER02V_QL663u49KJcUiVLilJFrl28QXvc5aMVw9SfZfRlKBldPHHZLgKv1aM2AR44XRyj-aPL3slKnYrYBWesfEPqZI-P4_WWTWKouXjQBlYsCBmogCDiBJ1d-3rXu049mBdfpd5qoJQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98344,
-    "status": "CLAIMED",
-    "run_id": "47377347402",
-    "at": "2026-12-04T16:34:18.318179+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4439,6 +4422,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T15:21:38.531517+00:00",
       "run_id": "47363735951"
+    },
+    "98344": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%AD%EC%A0%95%EC%9B%90-%EC%9A%B0%EB%A6%AC%EC%8C%80-%EC%87%A0%EA%B3%A0%EA%B8%B0%EC%A3%BD-60g-6%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A3o0Kb8A?from=write",
+      "posted_at_utc": "2026-12-04T16:12:25+00:00",
+      "product_id": "7398548151",
+      "item_id": "19144393106",
+      "vendor_item_id": "85321064831",
+      "at": "2026-12-04T16:34:37.672814+00:00",
+      "run_id": "47377347402"
     }
   },
   "skipped_non_coupang": 1664,
