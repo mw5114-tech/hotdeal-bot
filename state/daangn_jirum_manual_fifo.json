@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98166,
-  "pending": [
-    {
-      "id": 98166,
-      "source_post_url": "https://t.me/jirum/98166",
-      "original_purchase_url": "https://link.coupang.com/a/jcdTAZP1dk",
-      "source_text": "3,420원 (아카라이브)\n나폴리나 필드 플럼 토마토홀, 400g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcdTAZP1dk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T01:32:25+00:00",
-      "title": "나폴리나 필드 플럼 토마토홀, 400g, 3개",
-      "sale_price_krw": 3420,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/m040mldIO22_HTNtwXO5XXRYLb2U_jdx1cUYTDKfLCf_8C-HG-r9MvnSrq7q1xWiqy6ZRiZMrT-vteX55IlbU8gL6teqDkaN84FL7iOiBYnPCUFYCCai_XLwePPZK-EyRUP9BjWMa0elI8voFppF60VsGkXlhv9_8qxsabmUTYO-1M8in-EZ2WyqO69dWFV2GlOYNNeSe5FMBeN--5BihH1vbVIClO5twDpOXRnMrQha6v7MoTteVnOYwcXPSvNR3SZcKHEePAIU6lTnrErwJM3Go9Q_JsvAvOi5XR3BQPUqWjuVtLMYH3I0v0l2GQweuKl1qVZ4XUO12VttqWlZlg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98166,
-    "status": "CLAIMED",
-    "run_id": "47244468314",
-    "at": "2026-12-04T01:35:21.842083+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3736,6 +3719,16 @@
       "item_id": "27714088784",
       "vendor_item_id": "94675592710",
       "at": "2026-12-04T01:34:34.481781+00:00",
+      "run_id": "47244468314"
+    },
+    "98166": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%98%ED%8F%B4%EB%A6%AC%EB%82%98-%ED%95%84%EB%93%9C-%ED%94%8C%EB%9F%BC-%ED%86%A0%EB%A7%88%ED%86%A0%ED%99%80-3%EA%B0%9C-400g-40%ED%95%A0%EC%9D%B8-PovQpzYA?from=write",
+      "posted_at_utc": "2026-12-04T01:32:25+00:00",
+      "product_id": "9651209918",
+      "item_id": "28863699598",
+      "vendor_item_id": "95797181651",
+      "at": "2026-12-04T01:35:39.945920+00:00",
       "run_id": "47244468314"
     }
   },
