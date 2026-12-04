@@ -3,15 +3,6 @@
   "last_scanned_id": 98230,
   "pending": [
     {
-      "id": 98229,
-      "source_post_url": "https://t.me/jirum/98229",
-      "original_purchase_url": "https://link.coupang.com/a/jcCSPBa3cy",
-      "source_text": "☆특가 7,400원\n이롬 과채습관 그린, 190ml, 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcCSPBa3cy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T07:21:03+00:00",
-      "title": "이롬 과채습관 그린, 190ml, 16개",
-      "sale_price_krw": 7400
-    },
-    {
       "id": 98230,
       "source_post_url": "https://t.me/jirum/98230",
       "original_purchase_url": "https://link.coupang.com/a/jcCVy47HmS",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9600
     }
   ],
-  "in_flight": {
-    "id": 98229,
-    "status": "CLAIMED",
-    "run_id": "47288582604",
-    "at": "2026-12-04T07:22:52.134821+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3994,6 +3980,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T07:21:52.285731+00:00",
       "run_id": "47288405599"
+    },
+    "98229": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%A1%AC-%EA%B3%BC%EC%B1%84%EC%8A%B5%EA%B4%80-%EA%B7%B8%EB%A6%B0-190ml-16%EA%B0%9C-30%ED%95%A0%EC%9D%B8-jbEqzRDd?from=write",
+      "posted_at_utc": "2026-12-04T07:21:03+00:00",
+      "product_id": "7613109190",
+      "item_id": "16189982061",
+      "vendor_item_id": null,
+      "at": "2026-12-04T07:23:11.182390+00:00",
+      "run_id": "47288582604"
     }
   },
   "skipped_non_coupang": 1595,
