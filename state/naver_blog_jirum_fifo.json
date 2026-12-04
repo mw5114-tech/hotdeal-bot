@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98191,
-  "pending": [
-    {
-      "id": 98191,
-      "source_message_id": 98191,
-      "source_post_url": "https://t.me/jirum/98191",
-      "original_purchase_url": "https://link.coupang.com/a/jclbng6IGi",
-      "title": "더미식 육즙고기군만두 320g x 4팩",
-      "source_text": "☆특가 11,980원\n더미식 육즙고기군만두 320g x 4팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jclbng6IGi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11980,
-      "posted_at_utc": "2026-12-04T03:13:21+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4487,6 +4476,10 @@
     "98190": {
       "url": "https://blog.naver.com/mw5114/224503807395",
       "at": "2026-12-04T03:14:31.152342+00:00"
+    },
+    "98191": {
+      "url": "https://blog.naver.com/mw5114/224503808775",
+      "at": "2026-12-04T03:15:37.775889+00:00"
     }
   },
   "skipped": {
@@ -5356,12 +5349,7 @@
       "at": "2026-12-04T03:13:33.547821+00:00"
     }
   },
-  "in_flight": {
-    "id": 98191,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47257500399",
-    "at": "2026-12-04T03:14:54.787732+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
