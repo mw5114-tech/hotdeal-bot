@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98301,
-  "pending": [
-    {
-      "id": 98301,
-      "source_post_url": "https://t.me/jirum/98301",
-      "original_purchase_url": "https://link.coupang.com/a/jcYgd2KX5o",
-      "source_text": "☆특가 5,210원\n정화식품 오징어 튀김, 120g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcYgd2KX5o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T12:20:12+00:00",
-      "title": "정화식품 오징어 튀김, 120g, 1개",
-      "sale_price_krw": 5210
-    }
-  ],
-  "in_flight": {
-    "id": 98301,
-    "status": "CLAIMED",
-    "run_id": "47333358589",
-    "at": "2026-12-04T12:21:36.976775+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4325,6 +4310,16 @@
       "vendor_item_id": "71387888881",
       "at": "2026-12-04T12:19:41.890961+00:00",
       "run_id": "47332870265"
+    },
+    "98301": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%95%ED%99%94%EC%8B%9D%ED%92%88-%EC%98%A4%EC%A7%95%EC%96%B4-%ED%8A%80%EA%B9%80-120g-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-ArnxB9eA?from=write",
+      "posted_at_utc": "2026-12-04T12:20:12+00:00",
+      "product_id": "8692629747",
+      "item_id": "25238163166",
+      "vendor_item_id": null,
+      "at": "2026-12-04T12:21:55.629324+00:00",
+      "run_id": "47333358589"
     }
   },
   "skipped_non_coupang": 1631,
