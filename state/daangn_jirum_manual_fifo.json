@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98295,
-  "pending": [
-    {
-      "id": 98295,
-      "source_post_url": "https://t.me/jirum/98295",
-      "original_purchase_url": "https://link.coupang.com/a/jcWsPsODMy",
-      "source_text": "👍대박 5,600원 (30.0% 할인)\n삼진어묵 깐깐한 떡말이 3개입, 156g\n📌 가격 현황\n- 정상가: 8,000원\n- 할인: 2,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jcWsPsODMy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-04T11:55:04+00:00",
-      "title": "삼진어묵 깐깐한 떡말이 3개입, 156g",
-      "sale_price_krw": 5600
-    }
-  ],
-  "in_flight": {
-    "id": 98295,
-    "status": "CLAIMED",
-    "run_id": "47329533104",
-    "at": "2026-12-04T11:56:46.481475+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4264,6 +4249,16 @@
       "item_id": "2249729278",
       "vendor_item_id": null,
       "at": "2026-12-04T11:56:14.247799+00:00",
+      "run_id": "47329533104"
+    },
+    "98295": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%A7%84%EC%96%B4%EB%AC%B5-%EA%B9%90%EA%B9%90%ED%95%9C-%EB%96%A1%EB%A7%90%EC%9D%B4-3%EA%B0%9C%EC%9E%85-156g-2%EB%B4%89-30%ED%95%A0%EC%9D%B8-Pmvqkw7d?from=write",
+      "posted_at_utc": "2026-12-04T11:55:04+00:00",
+      "product_id": "6639060111",
+      "item_id": "15168718711",
+      "vendor_item_id": null,
+      "at": "2026-12-04T11:57:04.230773+00:00",
       "run_id": "47329533104"
     }
   },
