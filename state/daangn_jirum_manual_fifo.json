@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98173,
-  "pending": [],
+  "last_scanned_id": 98177,
+  "pending": [
+    {
+      "id": 98177,
+      "source_post_url": "https://t.me/jirum/98177",
+      "original_purchase_url": "https://link.coupang.com/a/jchbodeSrI",
+      "source_text": "8,900원 (뽐뿌)\n차오차이 130 직화 간짜장, 180g, 6개 (8,900원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jchbodeSrI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-04T02:18:29+00:00",
+      "title": "차오차이 130 직화 간짜장, 180g, 6개 (8,900원/무배)",
+      "sale_price_krw": 8900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/uhE5ZmW7KczrcrMmr-Nco5TzXyQlU-e7cTCkHckIi5yimMyvdOTr755_nbYAg2KlNvxgN-JSU7itJJEdQTcm6I6sCNF9LCYQZ7b0T1RBOgbC8FlrrsrXKVJzLZQvFLSrGDMaJy7yn32Ut9mLiCZbkzNXPbtA570EkdoLrRPbuI2H3TliKtIwTldQRWt3oyxQbgTOu20vfGKOLo6Y09bcns8fqDb0cI7nzjmYFUBsbxA8yrTreUMYDV_7vz2XzEkkZIjfHfOn4IluXLrQKNG5U--tw9LOtAHXB-W-B3rx-AMqVTCG7_2T4P0iKMFQUfsZquHhMiBnHXrKoZf8WROiTA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3772,7 +3784,7 @@
       "run_id": "47249557878"
     }
   },
-  "skipped_non_coupang": 1566,
+  "skipped_non_coupang": 1569,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
