@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98480,
-  "pending": [],
+  "last_scanned_id": 98484,
+  "pending": [
+    {
+      "id": 98483,
+      "source_post_url": "https://t.me/jirum/98483",
+      "original_purchase_url": "https://link.coupang.com/a/jetWTfhTY4",
+      "source_text": "☆특가 14,900원\nTHE 푸짐한 탕선생 알탕 720g (3~4인분)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jetWTfhTY4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T10:11:14+00:00",
+      "title": "THE 푸짐한 탕선생 알탕 720g (3~4인분)",
+      "sale_price_krw": 14900
+    },
+    {
+      "id": 98484,
+      "source_post_url": "https://t.me/jirum/98484",
+      "original_purchase_url": "https://link.coupang.com/a/jetYo2yv9g",
+      "source_text": "☆특가 14,500원\n비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jetYo2yv9g\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T10:11:35+00:00",
+      "title": "비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)",
+      "sale_price_krw": 14500
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4982,7 +5001,7 @@
       "run_id": "47506200397"
     }
   },
-  "skipped_non_coupang": 1735,
+  "skipped_non_coupang": 1737,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
