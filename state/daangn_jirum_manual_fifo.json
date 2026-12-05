@@ -3,16 +3,6 @@
   "last_scanned_id": 98373,
   "pending": [
     {
-      "id": 98368,
-      "source_post_url": "https://t.me/jirum/98368",
-      "original_purchase_url": "https://link.coupang.com/a/jdM7t7Rfno",
-      "source_text": "☆특가 6,780원\n늘푸른 무인쇄 종이컵 500ml, 100개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdM7t7Rfno\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T00:11:54+00:00",
-      "title": "늘푸른 무인쇄 종이컵 500ml, 100개입",
-      "sale_price_krw": 6780,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98370,
       "source_post_url": "https://t.me/jirum/98370",
       "original_purchase_url": "https://link.coupang.com/a/jdNEFHV4sm",
@@ -57,12 +47,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/APRjSo9zpkBdmsURehO86qRKZdnDl2hxWGufYEhBm9JtsfxeS-mR5W4DcbJ9CR62Q0izjoWJ4x4O-nAh8nQ8roN0raAZ7xjR-n2wqcW_OKIkdMBXjBtnj2VH8xfgHnC4a-GuBMGtV4BOs2XH8zWK1Z-t4jWU4Acbhsv7ZU4xNmRgDeC_iw-1FumWPLUm3_R34CkRZZmLeH_8QFJfAir06Ev8v2Nbpj2uil4pr3eiH8nNqNq4akRJSpmVnUisReWmuAg_QOUZlf5wmlAEClWSv1zIvVYix-mbCdhKlIuu65ljm2sZz4XCQuDiy_wONkn4Idaj9td5am8R4UD_Li1Myw.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98368,
-    "status": "CLAIMED",
-    "run_id": "47453681118",
-    "at": "2026-12-05T00:21:43.013281+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4660,6 +4645,16 @@
       "vendor_item_id": "90406944616",
       "at": "2026-12-05T00:11:28.597602+00:00",
       "run_id": "47452430410"
+    },
+    "98368": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8A%98%ED%91%B8%EB%A5%B8-%EB%AC%B4%EC%9D%B8%EC%87%84-%EC%A2%85%EC%9D%B4%EC%BB%B5-500ml-100%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-jbEqG8ad?from=write",
+      "posted_at_utc": "2026-12-05T00:11:54+00:00",
+      "product_id": "8031996530",
+      "item_id": "22461179335",
+      "vendor_item_id": null,
+      "at": "2026-12-05T00:22:00.563001+00:00",
+      "run_id": "47453681118"
     }
   },
   "skipped_non_coupang": 1670,
