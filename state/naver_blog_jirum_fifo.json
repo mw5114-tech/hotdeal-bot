@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98500,
-  "pending": [
-    {
-      "id": 98500,
-      "source_message_id": 98500,
-      "source_post_url": "https://t.me/jirum/98500",
-      "original_purchase_url": "https://link.coupang.com/a/jez98VcrkW",
-      "title": "프링글스 오리지날, 110g, 6개",
-      "source_text": "☆특가 8,920원\n프링글스 오리지날, 110g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jez98VcrkW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8920,
-      "posted_at_utc": "2026-12-05T11:38:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5011,6 +5000,10 @@
     "98499": {
       "url": "https://blog.naver.com/mw5114/224505374651",
       "at": "2026-12-05T11:38:56.364751+00:00"
+    },
+    "98500": {
+      "url": "https://blog.naver.com/mw5114/224505375701",
+      "at": "2026-12-05T11:40:11.132698+00:00"
     }
   },
   "skipped": {
@@ -5951,12 +5944,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98500,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47515508293",
-    "at": "2026-12-05T11:39:28.638656+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
