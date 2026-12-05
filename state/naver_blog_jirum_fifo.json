@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98510,
-  "pending": [
-    {
-      "id": 98509,
-      "source_message_id": 98509,
-      "source_post_url": "https://t.me/jirum/98509",
-      "original_purchase_url": "https://link.coupang.com/a/jeCEPjsFzw",
-      "title": "아동용 마이멜로디 비스킷 방한샌들",
-      "source_text": "🔥🔥🔥무지성 7,430원 (72.5% 할인)🔥🔥🔥\n아동용 마이멜로디 비스킷 방한샌들\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 27,000원\n- 할인: 19,570원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeCEPjsFzw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7430,
-      "posted_at_utc": "2026-12-05T12:13:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5027,6 +5016,10 @@
     "98508": {
       "url": "https://blog.naver.com/mw5114/224505403488",
       "at": "2026-12-05T12:14:51.794283+00:00"
+    },
+    "98509": {
+      "url": "https://blog.naver.com/mw5114/224505405493",
+      "at": "2026-12-05T12:17:17.653711+00:00"
     }
   },
   "skipped": {
@@ -5967,12 +5960,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98509,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47518508070",
-    "at": "2026-12-05T12:16:33.810915+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
