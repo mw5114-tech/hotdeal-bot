@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98377,
-  "pending": [
-    {
-      "id": 98377,
-      "source_message_id": 98377,
-      "source_post_url": "https://t.me/jirum/98377",
-      "original_purchase_url": "https://link.coupang.com/a/jdN9GvQn6a",
-      "title": "[쿠팡] 티즐 제로 자몽블랙티, 500ml, 20개",
-      "source_text": "12,620원 (FM코리아)\n[쿠팡] 티즐 제로 자몽블랙티, 500ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdN9GvQn6a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12620,
-      "posted_at_utc": "2026-12-05T00:27:32+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4835,6 +4824,10 @@
     "98376": {
       "url": "https://blog.naver.com/mw5114/224504812736",
       "at": "2026-12-05T00:31:27.946423+00:00"
+    },
+    "98377": {
+      "url": "https://blog.naver.com/mw5114/224504813500",
+      "at": "2026-12-05T00:32:34.262858+00:00"
     }
   },
   "skipped": {
@@ -5739,12 +5732,7 @@
       "at": "2026-12-05T00:24:59.961356+00:00"
     }
   },
-  "in_flight": {
-    "id": 98377,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47454544180",
-    "at": "2026-12-05T00:31:50.760830+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
