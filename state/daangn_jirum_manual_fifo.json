@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98444,
-  "pending": [],
+  "last_scanned_id": 98452,
+  "pending": [
+    {
+      "id": 98451,
+      "source_post_url": "https://t.me/jirum/98451",
+      "original_purchase_url": "https://link.coupang.com/a/jedLud3jzw",
+      "source_text": "☆특가 12,830원\n코멧 슬라이딩 리빙박스 대형 화이트 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jedLud3jzw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T06:24:46+00:00",
+      "title": "코멧 슬라이딩 리빙박스 대형 화이트 4개",
+      "sale_price_krw": 12830
+    },
+    {
+      "id": 98452,
+      "source_post_url": "https://t.me/jirum/98452",
+      "original_purchase_url": "https://link.coupang.com/a/jedMQDtcmy",
+      "source_text": "☆특가 8,900원\n푸드랩플러스 제로슈가 소불고기 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jedMQDtcmy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T06:25:04+00:00",
+      "title": "푸드랩플러스 제로슈가 소불고기 500g",
+      "sale_price_krw": 8900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4892,7 +4911,7 @@
       "run_id": "47487556123"
     }
   },
-  "skipped_non_coupang": 1708,
+  "skipped_non_coupang": 1714,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
