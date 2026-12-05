@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98463,
-  "pending": [
-    {
-      "id": 98463,
-      "source_post_url": "https://t.me/jirum/98463",
-      "original_purchase_url": "https://link.coupang.com/a/jekTO53b9E",
-      "source_text": "☆특가 18,660원\n다우니 위드 레노아 향기부스터 화이트티향 리필 760g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jekTO53b9E\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T08:04:36+00:00",
-      "title": "다우니 위드 레노아 향기부스터 화이트티향 리필 760g",
-      "sale_price_krw": 18660
-    }
-  ],
-  "in_flight": {
-    "id": 98463,
-    "status": "CLAIMED",
-    "run_id": "47497316808",
-    "at": "2026-12-05T08:06:29.293380+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4965,6 +4950,16 @@
       "vendor_item_id": "84233906267",
       "at": "2026-12-05T08:03:32.813194+00:00",
       "run_id": "47496874492"
+    },
+    "98463": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A4%EC%9A%B0%EB%8B%88-%EC%9C%84%EB%93%9C-%EB%A0%88%EB%85%B8%EC%95%84-%ED%96%A5%EA%B8%B0%EB%B6%80%EC%8A%A4%ED%84%B0-%ED%99%94%EC%9D%B4%ED%8A%B8%ED%8B%B0%ED%96%A5-%EB%A6%AC%ED%95%84-760g-1-20%ED%95%A0%EC%9D%B8-jKaxbKGP?from=write",
+      "posted_at_utc": "2026-12-05T08:04:36+00:00",
+      "product_id": "9621240704",
+      "item_id": "28730759647",
+      "vendor_item_id": null,
+      "at": "2026-12-05T08:06:47.377971+00:00",
+      "run_id": "47497316808"
     }
   },
   "skipped_non_coupang": 1720,
