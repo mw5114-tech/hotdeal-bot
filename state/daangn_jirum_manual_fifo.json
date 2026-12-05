@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98429,
-  "pending": [
-    {
-      "id": 98429,
-      "source_post_url": "https://t.me/jirum/98429",
-      "original_purchase_url": "https://link.coupang.com/a/jd36XmkPHo",
-      "source_text": "☆특가 16,560원\n마니커에프앤지 단백한끼 닭가슴살바 숯불갈비맛 80g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd36XmkPHo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T04:09:40+00:00",
-      "title": "마니커에프앤지 단백한끼 닭가슴살바 숯불갈비맛 80g 20개",
-      "sale_price_krw": 16560
-    }
-  ],
-  "in_flight": {
-    "id": 98429,
-    "status": "CLAIMED",
-    "run_id": "47477241653",
-    "at": "2026-12-05T04:14:36.958316+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4825,6 +4810,16 @@
       "vendor_item_id": "70887318328",
       "at": "2026-12-05T04:03:42.131966+00:00",
       "run_id": "47476401483"
+    },
+    "98429": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%EB%8B%A8%EB%B0%B1%ED%95%9C%EB%81%BC-%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%EB%B0%94-%EC%88%AF%EB%B6%88%EA%B0%88%EB%B9%84%EB%A7%9B-%EB%83%89%EB%8F%99-80g-25%ED%95%A0%EC%9D%B8-jbEqy9Qd?from=write",
+      "posted_at_utc": "2026-12-05T04:09:40+00:00",
+      "product_id": "8957245124",
+      "item_id": "26247537638",
+      "vendor_item_id": null,
+      "at": "2026-12-05T04:14:57.500918+00:00",
+      "run_id": "47477241653"
     }
   },
   "skipped_non_coupang": 1700,
