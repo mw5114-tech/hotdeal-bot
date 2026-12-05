@@ -3,16 +3,6 @@
   "last_scanned_id": 98444,
   "pending": [
     {
-      "id": 98442,
-      "source_post_url": "https://t.me/jirum/98442",
-      "original_purchase_url": "https://link.coupang.com/a/jd8FvRWlwW",
-      "source_text": "☆특가 5,390원\n롯데웰푸드 에이비씨 초콜릿 72g×3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd8FvRWlwW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T05:13:27+00:00",
-      "title": "롯데웰푸드 에이비씨 초콜릿 72g×3개",
-      "sale_price_krw": 5390,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98444,
       "source_post_url": "https://t.me/jirum/98444",
       "original_purchase_url": "https://link.coupang.com/a/jecI3tvhdc",
@@ -22,12 +12,7 @@
       "sale_price_krw": 9760
     }
   ],
-  "in_flight": {
-    "id": 98442,
-    "status": "CLAIMED",
-    "run_id": "47487556123",
-    "at": "2026-12-05T06:11:13.607216+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4895,6 +4880,16 @@
       "vendor_item_id": "93159860752",
       "at": "2026-12-05T05:12:53.253401+00:00",
       "run_id": "47482336100"
+    },
+    "98442": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%97%90%EC%9D%B4%EB%B9%84%EC%94%A8-%EC%B4%88%EC%BD%9C%EB%A6%BF-72g-3%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PmvqgoXd?from=write",
+      "posted_at_utc": "2026-12-05T05:13:27+00:00",
+      "product_id": "26459835",
+      "item_id": "23091090007",
+      "vendor_item_id": null,
+      "at": "2026-12-05T06:11:32.524326+00:00",
+      "run_id": "47487556123"
     }
   },
   "skipped_non_coupang": 1708,
