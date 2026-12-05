@@ -175,7 +175,15 @@ def capture_chart_image(browser, identity: dict | None, folder: Path,
             device_scale_factor=1,
         )
         page = ctx.new_page()
-        response = page.goto(url, wait_until="domcontentloaded", timeout=19000)
+        from gh_only.lowchart_denial_diagnostics import begin_request, record_response
+        observation = begin_request("chart_page", *keys)
+        try:
+            response = page.goto(url, wait_until="domcontentloaded", timeout=19000)
+        except Exception as exc:
+            record_response(observation, None, error_type=type(exc).__name__)
+            raise
+        record_response(observation, getattr(response, "status", None),
+                        getattr(response, "headers", None))
         if response is None or response.status != 200 or page.url != url:
             print("LOWCHART_NATIVE_CHART_SKIPPED_UNEXPECTED_PAGE")
             return None
@@ -199,7 +207,14 @@ def capture_chart_image(browser, identity: dict | None, folder: Path,
             return None
         # Public image linked on the exact-item product page only, not the
         # recommendation grid, another option or an unrelated search result.
-        result = ctx.request.get(native_url, timeout=18000, max_redirects=0)
+        observation = begin_request("chart_png", *keys)
+        try:
+            result = ctx.request.get(native_url, timeout=18000, max_redirects=0)
+        except Exception as exc:
+            record_response(observation, None, error_type=type(exc).__name__)
+            raise
+        record_response(observation, getattr(result, "status", None),
+                        getattr(result, "headers", None))
         if (result.status != 200 or result.url != native_url or
                 not result.headers.get("content-type", "").lower().startswith("image/png")):
             print("LOWCHART_NATIVE_CHART_SKIPPED_SOURCE_INVALID")

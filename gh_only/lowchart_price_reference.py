@@ -162,7 +162,8 @@ def parse_reference(html: str, source_url: str, product_id: str, item_id: str,
 def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
                     deal_price: int, opener=None) -> dict:
     url = build_url(product_id, item_id)
-    from gh_only.lowchart_denial_diagnostics import cooldown_remaining, diagnose_denial
+    from gh_only.lowchart_denial_diagnostics import (cooldown_remaining, diagnose_denial,
+        begin_request, record_response)
     remaining = cooldown_remaining() if opener is None else 0
     if remaining:
         return {"provider":"lowchart","http_status":403,"reason":"HTTP_ERROR",
@@ -172,16 +173,22 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
         "Accept": "text/html",
         "User-Agent": "GitHubHotdealHistoryOneShotDiagnostic/1.0",
     })
+    observation = begin_request("price", product_id, item_id)
+    response_seen = False
     try:
         with fetch(req, timeout=20) as response:
             status=response.status
+            record_response(observation, status, getattr(response, "headers", None))
+            response_seen = True
             host=urlsplit(response.geturl()).hostname
             body=response.read(MAX_BODY + 1)
     except error.HTTPError as exc:
-        diagnostics = diagnose_denial(exc, "price")
+        diagnostics = diagnose_denial(exc, "price", None if response_seen else observation)
         return {**diagnostics, "provider": "lowchart", "http_status": exc.code,
                 "reason": "HTTP_ERROR", "usable_historical_reference": False}
     except Exception as exc:
+        if not response_seen:
+            record_response(observation, None, error_type=type(exc).__name__)
         return {"provider": "lowchart", "reason": "NETWORK_ERROR",
                 "error_type": type(exc).__name__, "usable_historical_reference": False}
     if status != 200 or host not in ("lowchart.com", "www.lowchart.com") or len(body)>MAX_BODY:

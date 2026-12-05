@@ -125,7 +125,8 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
         url = build_url(pid, iid)
     except ValueError:
         return {"status": "LOWCHART_ITEM_ID_INVALID", "og_image": None}
-    from gh_only.lowchart_denial_diagnostics import cooldown_remaining, diagnose_denial
+    from gh_only.lowchart_denial_diagnostics import (cooldown_remaining, diagnose_denial,
+        begin_request, record_response)
     remaining = cooldown_remaining() if opener is None else 0
     if remaining:
         return {"status":"LOWCHART_IMAGE_PAGE_REQUEST_ERROR","http_status":403,
@@ -134,8 +135,12 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
     req = request.Request(url, headers={
         "Accept": "text/html", "User-Agent": "Mozilla/5.0 (compatible; HotDealItemPhoto/1.0)",
     })
+    observation = begin_request("photo", pid, iid)
+    response_seen = False
     try:
         with opener(req, timeout=22) as resp:
+            record_response(observation, resp.status, getattr(resp, "headers", None))
+            response_seen = True
             landed = urlsplit(resp.geturl())
             if (resp.status != 200 or resp.geturl() != url
                 or landed.scheme != "https"
@@ -143,12 +148,14 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
                 return {"status": "LOWCHART_UNEXPECTED_RESPONSE", "og_image": None}
             content = resp.read(MAX_HTML_BYTES + 1)
     except error.HTTPError as exc:
-        diagnostics = diagnose_denial(exc, "photo")
+        diagnostics = diagnose_denial(exc, "photo", None if response_seen else observation)
         return {**diagnostics, "status": ("LOWCHART_ITEM_PAGE_NOT_FOUND" if exc.code in (404, 410)
                            else "LOWCHART_IMAGE_PAGE_REQUEST_ERROR"),
                 "http_status": exc.code, "error_type": "HTTPError",
                 "og_image": None}
     except Exception as exc:
+        if not response_seen:
+            record_response(observation, None, error_type=type(exc).__name__)
         return {"status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR",
                 "error_type": type(exc).__name__, "og_image": None}
     if len(content) > MAX_HTML_BYTES:
