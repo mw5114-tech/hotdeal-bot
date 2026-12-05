@@ -3,15 +3,6 @@
   "last_scanned_id": 98484,
   "pending": [
     {
-      "id": 98483,
-      "source_post_url": "https://t.me/jirum/98483",
-      "original_purchase_url": "https://link.coupang.com/a/jetWTfhTY4",
-      "source_text": "☆특가 14,900원\nTHE 푸짐한 탕선생 알탕 720g (3~4인분)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jetWTfhTY4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T10:11:14+00:00",
-      "title": "THE 푸짐한 탕선생 알탕 720g (3~4인분)",
-      "sale_price_krw": 14900
-    },
-    {
       "id": 98484,
       "source_post_url": "https://t.me/jirum/98484",
       "original_purchase_url": "https://link.coupang.com/a/jetYo2yv9g",
@@ -21,12 +12,7 @@
       "sale_price_krw": 14500
     }
   ],
-  "in_flight": {
-    "id": 98483,
-    "status": "CLAIMED",
-    "run_id": "47508098350",
-    "at": "2026-12-05T10:12:27.584815+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5004,6 +4990,16 @@
       "vendor_item_id": null,
       "at": "2026-12-05T09:50:38.048435+00:00",
       "run_id": "47506200397"
+    },
+    "98483": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-THE-%ED%91%B8%EC%A7%90%ED%95%9C-%ED%83%95%EC%84%A0%EC%83%9D-%EC%95%8C%ED%83%95-34%EC%9D%B8%EB%B6%84-%EB%83%89%EB%8F%99-720g-1-20%ED%95%A0%EC%9D%B8-daDymZnP?from=write",
+      "posted_at_utc": "2026-12-05T10:11:14+00:00",
+      "product_id": "6773329425",
+      "item_id": "15909573567",
+      "vendor_item_id": null,
+      "at": "2026-12-05T10:12:47.847560+00:00",
+      "run_id": "47508098350"
     }
   },
   "skipped_non_coupang": 1737,
