@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98392,
-  "pending": [
-    {
-      "id": 98392,
-      "source_post_url": "https://t.me/jirum/98392",
-      "original_purchase_url": "https://link.coupang.com/a/jdTuM77yPA",
-      "source_text": "❤️초대박 9,960원 (41.4% 할인)\nThe미식 한우사골곰탕, 500g, 4개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 7,040원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdTuM77yPA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T01:41:07+00:00",
-      "title": "The미식 한우사골곰탕, 500g, 4개",
-      "sale_price_krw": 9960
-    }
-  ],
-  "in_flight": {
-    "id": 98392,
-    "status": "CLAIMED",
-    "run_id": "47462971103",
-    "at": "2026-12-05T01:43:43.166586+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4745,6 +4730,16 @@
       "vendor_item_id": "84426213719",
       "at": "2026-12-05T01:02:30.255689+00:00",
       "run_id": "47458135228"
+    },
+    "98392": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-The%EB%AF%B8%EC%8B%9D-%ED%95%9C%EC%9A%B0%EC%82%AC%EA%B3%A8%EA%B3%B0%ED%83%95-500g-4%EA%B0%9C-daDq9v7P?from=write",
+      "posted_at_utc": "2026-12-05T01:41:07+00:00",
+      "product_id": "7429399659",
+      "item_id": "19026478954",
+      "vendor_item_id": null,
+      "at": "2026-12-05T01:43:58.863971+00:00",
+      "run_id": "47462971103"
     }
   },
   "skipped_non_coupang": 1674,
