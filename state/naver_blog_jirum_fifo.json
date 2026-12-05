@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98564,
-  "pending": [
-    {
-      "id": 98564,
-      "source_message_id": 98564,
-      "source_post_url": "https://t.me/jirum/98564",
-      "original_purchase_url": "https://link.coupang.com/a/jfpmHfhMPc",
-      "title": "바릴라 엔젤헤어 파스타면",
-      "source_text": "🔥🔥🔥무지성 4,480원 (45.0% 할인)🔥🔥🔥\n바릴라 엔젤헤어 파스타면\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,145원\n- 할인: 3,665원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfpmHfhMPc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4480,
-      "posted_at_utc": "2026-12-05T23:34:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5099,6 +5088,10 @@
     "98563": {
       "url": "https://blog.naver.com/mw5114/224505727772",
       "at": "2026-12-05T23:29:57.480632+00:00"
+    },
+    "98564": {
+      "url": "https://blog.naver.com/mw5114/224505731328",
+      "at": "2026-12-05T23:36:58.231443+00:00"
     }
   },
   "skipped": {
@@ -6039,12 +6032,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98564,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47583270205",
-    "at": "2026-12-05T23:36:15.377140+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
