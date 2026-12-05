@@ -3,16 +3,6 @@
   "last_scanned_id": 98461,
   "pending": [
     {
-      "id": 98456,
-      "source_post_url": "https://t.me/jirum/98456",
-      "original_purchase_url": "https://link.coupang.com/a/jeie0WLTmm",
-      "source_text": "☆특가 10,580원\n킷캣 오리지널 초코바 378g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeie0WLTmm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T07:27:24+00:00",
-      "title": "킷캣 오리지널 초코바 378g",
-      "sale_price_krw": 10580,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98457,
       "source_post_url": "https://t.me/jirum/98457",
       "original_purchase_url": "https://link.coupang.com/a/jeiicGCNNs",
@@ -31,12 +21,7 @@
       "sale_price_krw": 2940
     }
   ],
-  "in_flight": {
-    "id": 98456,
-    "status": "CLAIMED",
-    "run_id": "47496874492",
-    "at": "2026-12-05T08:01:05.050395+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4954,6 +4939,16 @@
       "vendor_item_id": "85321989659",
       "at": "2026-12-05T06:29:35.638663+00:00",
       "run_id": "47489098738"
+    },
+    "98456": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-KitKat-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%B4%88%EC%BD%94%EB%B0%94-378g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dZ7qV09j?from=write",
+      "posted_at_utc": "2026-12-05T07:27:24+00:00",
+      "product_id": "6961804617",
+      "item_id": "25515984772",
+      "vendor_item_id": null,
+      "at": "2026-12-05T08:01:23.557248+00:00",
+      "run_id": "47496874492"
     }
   },
   "skipped_non_coupang": 1719,
