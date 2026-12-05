@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98429,
-  "pending": [
-    {
-      "id": 98429,
-      "source_message_id": 98429,
-      "source_post_url": "https://t.me/jirum/98429",
-      "original_purchase_url": "https://link.coupang.com/a/jd36XmkPHo",
-      "title": "마니커에프앤지 단백한끼 닭가슴살바 숯불갈비맛 80g 20개",
-      "source_text": "☆특가 16,560원\n마니커에프앤지 단백한끼 닭가슴살바 숯불갈비맛 80g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd36XmkPHo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16560,
-      "posted_at_utc": "2026-12-05T04:09:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4903,6 +4892,10 @@
     "98427": {
       "url": "https://blog.naver.com/mw5114/224504988725",
       "at": "2026-12-05T04:04:43.921550+00:00"
+    },
+    "98429": {
+      "url": "https://blog.naver.com/mw5114/224505000678",
+      "at": "2026-12-05T04:18:08.962286+00:00"
     }
   },
   "skipped": {
@@ -5838,12 +5831,7 @@
       "at": "2026-12-05T04:17:19.544626+00:00"
     }
   },
-  "in_flight": {
-    "id": 98429,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47477241653",
-    "at": "2026-12-05T04:17:23.956382+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
