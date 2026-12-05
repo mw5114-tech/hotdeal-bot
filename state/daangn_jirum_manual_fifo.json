@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98394,
-  "pending": [
-    {
-      "id": 98394,
-      "source_post_url": "https://t.me/jirum/98394",
-      "original_purchase_url": "https://link.coupang.com/a/jdU3oZunIa",
-      "source_text": "☆특가 12,570원 (29.0% 할인)\n[로켓프레시] 미미네 어묵많이 국물떡볶이 (밀떡) (냉동)570g, 4봉\n📌 가격 현황\n- 정상가: 17,704원\n- 할인: 5,134원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdU3oZunIa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T02:02:56+00:00",
-      "title": "[로켓프레시] 미미네 어묵많이 국물떡볶이 (밀떡) (냉동)570g, 4봉",
-      "sale_price_krw": 12570
-    }
-  ],
-  "in_flight": {
-    "id": 98394,
-    "status": "CLAIMED",
-    "run_id": "47465208409",
-    "at": "2026-12-05T02:03:58.589795+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4755,6 +4740,16 @@
       "vendor_item_id": null,
       "at": "2026-12-05T01:43:58.863971+00:00",
       "run_id": "47462971103"
+    },
+    "98394": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%AF%B8%EB%84%A4-%EC%96%B4%EB%AC%B5%EB%A7%8E%EC%9D%B4-%EA%B5%AD%EB%AC%BC%EB%96%A1%EB%B3%B6%EC%9D%B4-%EB%B0%80%EB%96%A1-%EB%83%89%EB%8F%99-570g-4%EB%B4%89-30%ED%95%A0%EC%9D%B8-jvO9VqnA?from=write",
+      "posted_at_utc": "2026-12-05T02:02:56+00:00",
+      "product_id": "5643831266",
+      "item_id": "19225409032",
+      "vendor_item_id": "86342057766",
+      "at": "2026-12-05T02:04:19.633295+00:00",
+      "run_id": "47465208409"
     }
   },
   "skipped_non_coupang": 1674,
