@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98391,
-  "pending": [
-    {
-      "id": 98391,
-      "source_post_url": "https://t.me/jirum/98391",
-      "original_purchase_url": "https://link.coupang.com/a/jdQmBi77lI",
-      "source_text": "🔥🔥🔥무지성 5,370원 (45.0% 할인)🔥🔥🔥\n딜라잇가든 망고 (냉동) 1kg\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,764원\n- 할인: 4,394원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdQmBi77lI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T00:57:18+00:00",
-      "title": "딜라잇가든 망고 (냉동) 1kg",
-      "sale_price_krw": 5370
-    }
-  ],
-  "in_flight": {
-    "id": 98391,
-    "status": "CLAIMED",
-    "run_id": "47458135228",
-    "at": "2026-12-05T01:02:12.022843+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4734,6 +4719,16 @@
       "item_id": "95623",
       "vendor_item_id": "3000043959",
       "at": "2026-12-05T01:01:36.728267+00:00",
+      "run_id": "47458135228"
+    },
+    "98391": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%94%9C%EB%9D%BC%EC%9E%87%EA%B0%80%EB%93%A0-%EB%A7%9D%EA%B3%A0-%EB%83%89%EB%8F%99-1kg-1%EB%B4%89-40%ED%95%A0%EC%9D%B8-daDq4bnP?from=write",
+      "posted_at_utc": "2026-12-05T00:57:18+00:00",
+      "product_id": "7510678857",
+      "item_id": "19678902049",
+      "vendor_item_id": "84426213719",
+      "at": "2026-12-05T01:02:30.255689+00:00",
       "run_id": "47458135228"
     }
   },
