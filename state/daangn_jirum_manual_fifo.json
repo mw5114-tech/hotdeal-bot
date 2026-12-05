@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98545,
-  "pending": [
-    {
-      "id": 98540,
-      "source_post_url": "https://t.me/jirum/98540",
-      "original_purchase_url": "https://link.coupang.com/a/jePmqYVUaG",
-      "source_text": "☆특가 34,770원\n썬터치 다이캐스팅 팔각 강염버너 4구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jePmqYVUaG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T15:10:52+00:00",
-      "title": "썬터치 다이캐스팅 팔각 강염버너 4구",
-      "sale_price_krw": 34770
-    }
-  ],
-  "in_flight": {
-    "id": 98540,
-    "status": "CLAIMED",
-    "run_id": "47539777760",
-    "at": "2026-12-05T16:05:22.740642+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5224,6 +5209,16 @@
       "item_id": "26630814180",
       "vendor_item_id": null,
       "at": "2026-12-05T16:04:51.120394+00:00",
+      "run_id": "47539777760"
+    },
+    "98540": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8D%AC%ED%84%B0%EC%B9%98-%EB%8B%A4%EC%9D%B4%EC%BA%90%EC%8A%A4%ED%8C%85-%ED%8C%94%EA%B0%81-%EA%B0%95%EC%97%BC%EB%B2%84%EB%84%88-%EB%8B%A4%ED%81%AC%EA%B7%B8%EB%A0%88%EC%9D%B4-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dlkyBrzP?from=write",
+      "posted_at_utc": "2026-12-05T15:10:52+00:00",
+      "product_id": "8403272764",
+      "item_id": "24291695131",
+      "vendor_item_id": "91307875144",
+      "at": "2026-12-05T16:05:41.421362+00:00",
       "run_id": "47539777760"
     }
   },
