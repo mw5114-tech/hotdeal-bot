@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98441,
-  "pending": [
-    {
-      "id": 98441,
-      "source_message_id": 98441,
-      "source_post_url": "https://t.me/jirum/98441",
-      "original_purchase_url": "https://link.coupang.com/a/jd8gfozQAu",
-      "title": "아워홈 온더고 가츠동 냉동 330g×4개",
-      "source_text": "☆특가 18,860원\n아워홈 온더고 가츠동 냉동 330g×4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd8gfozQAu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18860,
-      "posted_at_utc": "2026-12-05T05:07:45+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4923,6 +4912,10 @@
     "98440": {
       "url": "https://blog.naver.com/mw5114/224505047177",
       "at": "2026-12-05T05:12:18.676650+00:00"
+    },
+    "98441": {
+      "url": "https://blog.naver.com/mw5114/224505047981",
+      "at": "2026-12-05T05:13:14.976067+00:00"
     }
   },
   "skipped": {
@@ -5858,12 +5851,7 @@
       "at": "2026-12-05T04:17:19.544626+00:00"
     }
   },
-  "in_flight": {
-    "id": 98441,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47482110751",
-    "at": "2026-12-05T05:12:32.150380+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
