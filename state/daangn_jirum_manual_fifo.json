@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98518,
-  "pending": [
-    {
-      "id": 98518,
-      "source_post_url": "https://t.me/jirum/98518",
-      "original_purchase_url": "https://link.coupang.com/a/jeEG8hHvB6",
-      "source_text": "☆특가 7,990원\n바르다김선생 소불고기 주먹밥 5인분 (냉동), 500g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeEG8hHvB6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T12:41:37+00:00",
-      "title": "바르다김선생 소불고기 주먹밥 5인분 (냉동), 500g, 2개",
-      "sale_price_krw": 7990
-    }
-  ],
-  "in_flight": {
-    "id": 98518,
-    "status": "CLAIMED",
-    "run_id": "47521053124",
-    "at": "2026-12-05T12:43:56.343061+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5165,6 +5150,16 @@
       "vendor_item_id": "79678793184",
       "at": "2026-12-05T12:43:21.604944+00:00",
       "run_id": "47520929970"
+    },
+    "98518": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EB%A5%B4%EB%8B%A4%EA%B9%80%EC%84%A0%EC%83%9D-%EC%86%8C%EB%B6%88%EA%B3%A0%EA%B8%B0-%EC%A3%BC%EB%A8%B9%EB%B0%A5-5%EC%9D%B8%EB%B6%84-%EB%83%89%EB%8F%99-500g-2%EA%B0%9C-40%ED%95%A0%EC%9D%B8-PW7EX3VP?from=write",
+      "posted_at_utc": "2026-12-05T12:41:37+00:00",
+      "product_id": "7193965966",
+      "item_id": "19272211647",
+      "vendor_item_id": null,
+      "at": "2026-12-05T12:44:14.686269+00:00",
+      "run_id": "47521053124"
     }
   },
   "skipped_non_coupang": 1754,
