@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98494,
-  "pending": [],
+  "last_scanned_id": 98497,
+  "pending": [
+    {
+      "id": 98497,
+      "source_post_url": "https://t.me/jirum/98497",
+      "original_purchase_url": "https://link.coupang.com/a/jeyw4Oin6a",
+      "source_text": "5,360원 (아카라이브)\n웰치스 포도 1.5L 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeyw4Oin6a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T11:16:25+00:00",
+      "title": "웰치스 포도 1.5L 4개",
+      "sale_price_krw": 5360,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ioI4DhmB3vDTMZhwQ9r7Hp4QUHMZ1oyTMfpmmWdj_Txync3dDfoAK8TZUs_7Nj2cQe5rpqSPKSTL_AYGY5e90I_Opuxv22Yx2hdFDssknbAqMHKoVHgGCz7I25TRqDVF1Rf5GHr-0rYxE38Vqdtx9aNg0IKKiYGnA9stY_tCpt8r4XwVcIPQR9xQ10GrOxoZ_yVY4FmtYcxCEEW4EgZ27MmgYoWtt7soOCnnHIJhC3veVHt9N61Eom9mIi8T3TWsPYevkV7Nh15J_I_mRJEZUTx7fRBF9xxYditk9K8uDcWGYo_yKZt1wIB0Cf8hBhlFCUmnB2i9hVt_NHl3W80P_w.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5072,7 +5084,7 @@
       "run_id": "47511667042"
     }
   },
-  "skipped_non_coupang": 1740,
+  "skipped_non_coupang": 1742,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
