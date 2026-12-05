@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98441,
-  "pending": [
-    {
-      "id": 98441,
-      "source_post_url": "https://t.me/jirum/98441",
-      "original_purchase_url": "https://link.coupang.com/a/jd8gfozQAu",
-      "source_text": "☆특가 18,860원\n아워홈 온더고 가츠동 냉동 330g×4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd8gfozQAu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T05:07:45+00:00",
-      "title": "아워홈 온더고 가츠동 냉동 330g×4개",
-      "sale_price_krw": 18860
-    }
-  ],
-  "in_flight": {
-    "id": 98441,
-    "status": "CLAIMED",
-    "run_id": "47482336100",
-    "at": "2026-12-05T05:12:32.278272+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4874,6 +4859,16 @@
       "item_id": "24278386103",
       "vendor_item_id": "91294772370",
       "at": "2026-12-05T05:11:56.107202+00:00",
+      "run_id": "47482336100"
+    },
+    "98441": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9B%8C%ED%99%88-%EC%98%A8%EB%8D%94%EA%B3%A0-%EA%B0%80%EC%B8%A0%EB%8F%99-%EB%83%89%EB%8F%99-330g-4%EA%B0%9C-20%ED%95%A0%EC%9D%B8-AO3MBayA?from=write",
+      "posted_at_utc": "2026-12-05T05:07:45+00:00",
+      "product_id": "8936672497",
+      "item_id": "26180289796",
+      "vendor_item_id": "93159860752",
+      "at": "2026-12-05T05:12:53.253401+00:00",
       "run_id": "47482336100"
     }
   },
