@@ -3,16 +3,6 @@
   "last_scanned_id": 98558,
   "pending": [
     {
-      "id": 98557,
-      "source_post_url": "https://t.me/jirum/98557",
-      "original_purchase_url": "https://link.coupang.com/a/jfltSpxBcG",
-      "source_text": "☆특가 9,360원 (22.0% 할인)\n세타필 모이스춰라이징 로션, 591ml, 1개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,640원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfltSpxBcG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T22:40:21+00:00",
-      "title": "세타필 모이스춰라이징 로션, 591ml, 1개",
-      "sale_price_krw": 9360,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98558,
       "source_post_url": "https://t.me/jirum/98558",
       "original_purchase_url": "https://link.coupang.com/a/jflCyDu9wi",
@@ -22,12 +12,7 @@
       "sale_price_krw": 8200
     }
   ],
-  "in_flight": {
-    "id": 98557,
-    "status": "CLAIMED",
-    "run_id": "47578418191",
-    "at": "2026-12-05T22:44:25.934002+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5255,6 +5240,16 @@
       "vendor_item_id": "96151816490",
       "at": "2026-12-05T19:42:46.732213+00:00",
       "run_id": "47561082746"
+    },
+    "98557": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%B8%ED%83%80%ED%95%84-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0%EB%9D%BC%EC%9D%B4%EC%A7%95-%EB%A1%9C%EC%85%98-591ml-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A3oaOnqA?from=write",
+      "posted_at_utc": "2026-12-05T22:40:21+00:00",
+      "product_id": "7164345502",
+      "item_id": "17686805619",
+      "vendor_item_id": null,
+      "at": "2026-12-05T22:44:47.780544+00:00",
+      "run_id": "47578418191"
     }
   },
   "skipped_non_coupang": 1784,
