@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98367,
-  "pending": [
-    {
-      "id": 98367,
-      "source_post_url": "https://t.me/jirum/98367",
-      "original_purchase_url": "https://link.coupang.com/a/jdMRShWSeO",
-      "source_text": "13,670원 (뽐뿌)\n파워에이드 제로 무라벨, 355ml, 20개(13,670원/와우무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdMRShWSeO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T00:09:25+00:00",
-      "title": "파워에이드 제로 무라벨, 355ml, 20개(13,670원/와우무배)",
-      "sale_price_krw": 13670,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ndQx5OebfRfHNrHxKgYWE2vSxAoDi-gkVAij-SKSO2uOejT1FHCtEr3qGH1dKvptgO0fi8DyusNX16SAr3dpV7bhV-ZOQRqRwm0dd7Tl7TD-g09zeA_4XmtZCqO5XvV_E9MvhV3qxxYc7uCndCUH1CqTnIQzZO0BqeRA9PmnyRUGqdtXSBTaF_q6nsDySeSZZfyRyc7RvZPFs02DW-R4FDZUoD7MtZJY636i7RMFA-yVxXsb89iK23pc-_DF4aeCOZaf7msVoyWiKDK-M9yX2MoorJ1zUTF787KXoSqCNT43p06IZ5e7PPLuFGqhyfoalOYDGg_nuBMO4UepAO1kqA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98367,
-    "status": "CLAIMED",
-    "run_id": "47452430410",
-    "at": "2026-12-05T00:11:10.469715+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4607,6 +4590,16 @@
       "vendor_item_id": null,
       "at": "2026-12-04T23:58:24.680292+00:00",
       "run_id": "47450656474"
+    },
+    "98367": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%9B%8C%EC%97%90%EC%9D%B4%EB%93%9C-%EC%A0%9C%EB%A1%9C-%EB%AC%B4%EB%9D%BC%EB%B2%A8-355ml-20%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PmvqMgod?from=write",
+      "posted_at_utc": "2026-12-05T00:09:25+00:00",
+      "product_id": "8267592363",
+      "item_id": "23376841324",
+      "vendor_item_id": "90406944616",
+      "at": "2026-12-05T00:11:28.597602+00:00",
+      "run_id": "47452430410"
     }
   },
   "skipped_non_coupang": 1669,
