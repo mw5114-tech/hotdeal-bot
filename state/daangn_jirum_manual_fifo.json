@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98380,
-  "pending": [],
+  "last_scanned_id": 98383,
+  "pending": [
+    {
+      "id": 98383,
+      "source_post_url": "https://t.me/jirum/98383",
+      "original_purchase_url": "https://link.coupang.com/a/jdO0Q4QqlM",
+      "source_text": "17,980원 (아카라이브)\n햇반 현미밥, 210g, 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdO0Q4QqlM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T00:39:25+00:00",
+      "title": "햇반 현미밥, 210g, 16개",
+      "sale_price_krw": 17980,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/mqWC-PF82ZQ7aPlY9liai-v9JpwS_bEs14u7tkF3ab5TIa_TDKarcLDbQiom3oJ6WXvzUKayum91y7rpaQBDV3HDPmALR8nhPeTw2za7NvPEUKGJcIFWmKsQV0WnHY3B7D0HQvzkKws9ZfJ_NVqJV6FSX64ake6I-_LAPxDjINZYmxPFmv3ru8_ZKkmmvTygpkw3AKPIps2a2Ta1EIWiWpyT8QCl6MhXqqUniGkLrV-_VxCm8pmp_xHkGdyaYVUc6jpWq0b4FG1lg8sgqa-hRSsGjbU_c0ecjhqHdolt1jwOsZngKykRODbPJn4VwV5divN1lTzUoX9j_ySI468ODg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4682,7 +4694,7 @@
       "run_id": "47454859921"
     }
   },
-  "skipped_non_coupang": 1671,
+  "skipped_non_coupang": 1673,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
