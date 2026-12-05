@@ -3,17 +3,6 @@
   "last_scanned_id": 98373,
   "pending": [
     {
-      "id": 98372,
-      "source_message_id": 98372,
-      "source_post_url": "https://t.me/jirum/98372",
-      "original_purchase_url": "https://link.coupang.com/a/jdNEFqiXQW",
-      "title": "크라운 츄러스 86g 10개",
-      "source_text": "8,910원 (아카라이브)\n크라운 츄러스 86g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdNEFqiXQW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8910,
-      "posted_at_utc": "2026-12-05T00:20:33+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 98373,
       "source_message_id": 98373,
       "source_post_url": "https://t.me/jirum/98373",
@@ -5731,6 +5720,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-04T10:05:29.097758+00:00"
+    },
+    "98372": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-05T00:24:59.961356+00:00"
     }
   },
   "in_flight": null,
