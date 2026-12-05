@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98490,
-  "pending": [],
+  "last_scanned_id": 98494,
+  "pending": [
+    {
+      "id": 98494,
+      "source_post_url": "https://t.me/jirum/98494",
+      "original_purchase_url": "https://link.coupang.com/a/jewVepm7UG",
+      "source_text": "☆특가 15,900원\n비비고 백김치, 900g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jewVepm7UG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T10:52:51+00:00",
+      "title": "비비고 백김치, 900g, 2개",
+      "sale_price_krw": 15900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5062,7 +5072,7 @@
       "run_id": "47509897734"
     }
   },
-  "skipped_non_coupang": 1737,
+  "skipped_non_coupang": 1740,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
