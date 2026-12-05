@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98488,
-  "pending": [
-    {
-      "id": 98488,
-      "source_post_url": "https://t.me/jirum/98488",
-      "original_purchase_url": "https://link.coupang.com/a/jeuv7va0Hc",
-      "source_text": "☆특가 13,390원\n곰곰 크림치즈 프레즐 100g 8개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeuv7va0Hc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T10:19:11+00:00",
-      "title": "곰곰 크림치즈 프레즐 100g 8개입",
-      "sale_price_krw": 13390
-    }
-  ],
-  "in_flight": {
-    "id": 98488,
-    "status": "CLAIMED",
-    "run_id": "47508786453",
-    "at": "2026-12-05T10:20:14.052799+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5045,6 +5030,16 @@
       "vendor_item_id": "3081976219",
       "at": "2026-12-05T10:18:23.639854+00:00",
       "run_id": "47508439449"
+    },
+    "98488": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%ED%81%AC%EB%A6%BC%EC%B9%98%EC%A6%88-%ED%94%84%EB%A0%88%EC%A6%90-100g-8%EA%B0%9C%EC%9E%85-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-dgxopO8j?from=write",
+      "posted_at_utc": "2026-12-05T10:19:11+00:00",
+      "product_id": "4745025147",
+      "item_id": "6033511820",
+      "vendor_item_id": null,
+      "at": "2026-12-05T10:20:32.267663+00:00",
+      "run_id": "47508786453"
     }
   },
   "skipped_non_coupang": 1737,
