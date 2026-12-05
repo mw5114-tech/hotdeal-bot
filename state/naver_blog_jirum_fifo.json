@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98558,
-  "pending": [
-    {
-      "id": 98558,
-      "source_message_id": 98558,
-      "source_post_url": "https://t.me/jirum/98558",
-      "original_purchase_url": "https://link.coupang.com/a/jflCyDu9wi",
-      "title": "아토팜 페이스크림, 50ml, 1개",
-      "source_text": "☆특가 8,200원 (25.5% 할인)\n아토팜 페이스크림, 50ml, 1개\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 2,800원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jflCyDu9wi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8200,
-      "posted_at_utc": "2026-12-05T22:42:18+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5079,6 +5068,10 @@
     "98557": {
       "url": "https://blog.naver.com/mw5114/224505707733",
       "at": "2026-12-05T22:45:08.359101+00:00"
+    },
+    "98558": {
+      "url": "https://blog.naver.com/mw5114/224505708124",
+      "at": "2026-12-05T22:46:09.100372+00:00"
     }
   },
   "skipped": {
@@ -6019,12 +6012,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98558,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47578236592",
-    "at": "2026-12-05T22:45:26.167640+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
