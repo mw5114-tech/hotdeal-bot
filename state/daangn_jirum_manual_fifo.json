@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98505,
-  "pending": [
-    {
-      "id": 98505,
-      "source_post_url": "https://t.me/jirum/98505",
-      "original_purchase_url": "https://link.coupang.com/a/jeBRrY4NXg",
-      "source_text": "☆특가 3,990원\n풀무원 얼큰 순두부찌개 키트 600g (2인분)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeBRrY4NXg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T12:01:58+00:00",
-      "title": "풀무원 얼큰 순두부찌개 키트 600g (2인분)",
-      "sale_price_krw": 3990
-    }
-  ],
-  "in_flight": {
-    "id": 98505,
-    "status": "CLAIMED",
-    "run_id": "47517539489",
-    "at": "2026-12-05T12:03:37.746393+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5115,6 +5100,16 @@
       "vendor_item_id": null,
       "at": "2026-12-05T11:39:47.000450+00:00",
       "run_id": "47515508293"
+    },
+    "98505": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%96%BC%ED%81%B0-%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C-%ED%82%B7-2%EC%9D%B8%EB%B6%84-1%EA%B0%9C-600g-5%ED%95%A0%EC%9D%B8-dZ7L7kaj?from=write",
+      "posted_at_utc": "2026-12-05T12:01:58+00:00",
+      "product_id": "6532199671",
+      "item_id": "14512578731",
+      "vendor_item_id": "81755486631",
+      "at": "2026-12-05T12:03:55.636208+00:00",
+      "run_id": "47517539489"
     }
   },
   "skipped_non_coupang": 1747,
