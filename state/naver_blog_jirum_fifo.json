@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98498,
-  "pending": [
-    {
-      "id": 98497,
-      "source_message_id": 98497,
-      "source_post_url": "https://t.me/jirum/98497",
-      "original_purchase_url": "https://link.coupang.com/a/jeyw4Oin6a",
-      "title": "웰치스 포도 1.5L 4개",
-      "source_text": "5,360원 (아카라이브)\n웰치스 포도 1.5L 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeyw4Oin6a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5360,
-      "posted_at_utc": "2026-12-05T11:16:25+00:00",
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5004,6 +4992,10 @@
     "98494": {
       "url": "https://blog.naver.com/mw5114/224505338622",
       "at": "2026-12-05T10:54:48.107093+00:00"
+    },
+    "98497": {
+      "url": "https://blog.naver.com/mw5114/224505373645",
+      "at": "2026-12-05T11:37:47.691209+00:00"
     }
   },
   "skipped": {
@@ -5944,12 +5936,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98497,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47515347532",
-    "at": "2026-12-05T11:37:04.494336+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
