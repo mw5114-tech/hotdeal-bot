@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98499,
-  "pending": [
-    {
-      "id": 98499,
-      "source_post_url": "https://t.me/jirum/98499",
-      "original_purchase_url": "https://link.coupang.com/a/jez0eHvKLs",
-      "source_text": "👍대박 6,380원 (36.2% 할인)\n미떼 제로 슈거, 170g, 10개입, 2개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,620원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jez0eHvKLs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T11:35:57+00:00",
-      "title": "미떼 제로 슈거, 170g, 10개입, 2개",
-      "sale_price_krw": 6380
-    }
-  ],
-  "in_flight": {
-    "id": 98499,
-    "status": "CLAIMED",
-    "run_id": "47515347532",
-    "at": "2026-12-05T11:38:10.772133+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5094,6 +5079,16 @@
       "item_id": "18505893422",
       "vendor_item_id": "85068262659",
       "at": "2026-12-05T11:37:40.923285+00:00",
+      "run_id": "47515347532"
+    },
+    "98499": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%96%BC-%EC%A0%9C%EB%A1%9C-%EC%8A%88%EA%B1%B0-170g-2%EA%B0%9C-10%EA%B0%9C%EC%9E%85-15%ED%95%A0%EC%9D%B8-jvOyx1XA?from=write",
+      "posted_at_utc": "2026-12-05T11:35:57+00:00",
+      "product_id": "9783090840",
+      "item_id": "29304170546",
+      "vendor_item_id": null,
+      "at": "2026-12-05T11:38:29.602592+00:00",
       "run_id": "47515347532"
     }
   },
