@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98412,
-  "pending": [
-    {
-      "id": 98412,
-      "source_post_url": "https://t.me/jirum/98412",
-      "original_purchase_url": "https://link.coupang.com/a/jdYrfO4JPM",
-      "source_text": "☆특가 22,080원 (24.6% 할인)\n산리오 마이멜로디 마이코코 복숭아맛, 340ml, 24개\n📌 가격 현황\n- 정상가: 29,280원\n- 할인: 7,200원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdYrfO4JPM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T02:50:18+00:00",
-      "title": "산리오 마이멜로디 마이코코 복숭아맛, 340ml, 24개",
-      "sale_price_krw": 22080
-    }
-  ],
-  "in_flight": {
-    "id": 98412,
-    "status": "CLAIMED",
-    "run_id": "47469965902",
-    "at": "2026-12-05T02:52:53.943430+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4784,6 +4769,16 @@
       "item_id": "17302730487",
       "vendor_item_id": "84473612706",
       "at": "2026-12-05T02:52:18.853939+00:00",
+      "run_id": "47469965902"
+    },
+    "98412": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%B0%EB%A6%AC%EC%98%A4-%EB%A7%88%EC%9D%B4%EB%A9%9C%EB%A1%9C%EB%94%94-%EB%A7%88%EC%9D%B4%EC%BD%94%EC%BD%94-%EB%B3%B5%EC%88%AD%EC%95%84%EB%A7%9B-24%EA%B0%9C-340ml-25%ED%95%A0%EC%9D%B8-A3o07n8A?from=write",
+      "posted_at_utc": "2026-12-05T02:50:18+00:00",
+      "product_id": "7450422301",
+      "item_id": "23289242386",
+      "vendor_item_id": "86775928717",
+      "at": "2026-12-05T02:53:13.277358+00:00",
       "run_id": "47469965902"
     }
   },
