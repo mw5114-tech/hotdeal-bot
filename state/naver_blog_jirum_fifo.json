@@ -3,17 +3,6 @@
   "last_scanned_id": 98411,
   "pending": [
     {
-      "id": 98410,
-      "source_message_id": 98410,
-      "source_post_url": "https://t.me/jirum/98410",
-      "original_purchase_url": "https://link.coupang.com/a/jdXYO6i78S",
-      "title": "레몬트리 국내제조 E0 LPM 우드 접이식 타원형 1200 테이블",
-      "source_text": "☆특가 44,590원 (15.9% 할인)\n레몬트리 국내제조 E0 LPM 우드 접이식 타원형 1200 테이블\n📌 가격 현황\n- 정상가: 53,000원\n- 할인: 8,410원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdXYO6i78S\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 44590,
-      "posted_at_utc": "2026-12-05T02:43:53+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98411,
       "source_message_id": 98411,
       "source_post_url": "https://t.me/jirum/98411",
@@ -5817,6 +5806,11 @@
     "98386": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-05T01:41:43.760947+00:00"
+    },
+    "98410": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-05T02:52:09.462916+00:00"
     }
   },
   "in_flight": null,
