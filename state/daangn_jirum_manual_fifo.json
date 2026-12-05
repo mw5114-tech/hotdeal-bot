@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98439,
-  "pending": [
-    {
-      "id": 98439,
-      "source_post_url": "https://t.me/jirum/98439",
-      "original_purchase_url": "https://link.coupang.com/a/jd78nfUu5I",
-      "source_text": "☆특가 22,100원\n더미식 갈비교자 냉동 350g×10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd78nfUu5I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T05:05:58+00:00",
-      "title": "더미식 갈비교자 냉동 350g×10개",
-      "sale_price_krw": 22100
-    }
-  ],
-  "in_flight": {
-    "id": 98439,
-    "status": "CLAIMED",
-    "run_id": "47482110751",
-    "at": "2026-12-05T05:07:52.737624+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4854,6 +4839,16 @@
       "item_id": "24917985300",
       "vendor_item_id": null,
       "at": "2026-12-05T05:07:19.866811+00:00",
+      "run_id": "47482110751"
+    },
+    "98439": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%AF%B8%EC%8B%9D-%EA%B0%88%EB%B9%84%EA%B5%90%EC%9E%90-%EB%83%89%EB%8F%99-350g-10%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dJ3VR17j?from=write",
+      "posted_at_utc": "2026-12-05T05:05:58+00:00",
+      "product_id": "8283886773",
+      "item_id": "23992680362",
+      "vendor_item_id": null,
+      "at": "2026-12-05T05:08:11.979161+00:00",
       "run_id": "47482110751"
     }
   },
