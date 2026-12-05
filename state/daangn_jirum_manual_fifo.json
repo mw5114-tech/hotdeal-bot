@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98484,
-  "pending": [
-    {
-      "id": 98484,
-      "source_post_url": "https://t.me/jirum/98484",
-      "original_purchase_url": "https://link.coupang.com/a/jetYo2yv9g",
-      "source_text": "☆특가 14,500원\n비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jetYo2yv9g\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T10:11:35+00:00",
-      "title": "비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)",
-      "sale_price_krw": 14500
-    }
-  ],
-  "in_flight": {
-    "id": 98484,
-    "status": "CLAIMED",
-    "run_id": "47508098350",
-    "at": "2026-12-05T10:12:58.225425+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5004,6 +4989,16 @@
       "item_id": "15909573567",
       "vendor_item_id": null,
       "at": "2026-12-05T10:12:47.847560+00:00",
+      "run_id": "47508098350"
+    },
+    "98484": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EC%88%98%EC%82%B0-%EC%82%B4%EC%95%84%EC%9E%88%EC%9D%84%EB%95%8C-%EC%96%BC%EB%A6%B0-%EC%8B%A0%EC%84%A0%ED%95%9C-%EB%82%99%EC%A7%80-%EB%83%89%EB%8F%99-1%EA%B0%9C-850g-5%ED%95%A0%EC%9D%B8-AL1w2n0P?from=write",
+      "posted_at_utc": "2026-12-05T10:11:35+00:00",
+      "product_id": "6597488586",
+      "item_id": "14912331992",
+      "vendor_item_id": null,
+      "at": "2026-12-05T10:13:18.225782+00:00",
       "run_id": "47508098350"
     }
   },
