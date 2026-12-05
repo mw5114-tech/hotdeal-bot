@@ -3,15 +3,6 @@
   "last_scanned_id": 98537,
   "pending": [
     {
-      "id": 98536,
-      "source_post_url": "https://t.me/jirum/98536",
-      "original_purchase_url": "https://link.coupang.com/a/jeON77HRbo",
-      "source_text": "☆특가 7,950원\n한울 왕애밥상 매운 실비김치 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeON77HRbo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T15:03:08+00:00",
-      "title": "한울 왕애밥상 매운 실비김치 1kg",
-      "sale_price_krw": 7950
-    },
-    {
       "id": 98537,
       "source_post_url": "https://t.me/jirum/98537",
       "original_purchase_url": "https://link.coupang.com/a/jeOQld08wm",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9320
     }
   ],
-  "in_flight": {
-    "id": 98536,
-    "status": "CLAIMED",
-    "run_id": "47533998779",
-    "at": "2026-12-05T15:04:12.799849+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5194,6 +5180,16 @@
       "vendor_item_id": "85192151623",
       "at": "2026-12-05T13:27:28.661775+00:00",
       "run_id": "47525005276"
+    },
+    "98536": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%9C%EC%9A%B8-%EC%99%95%EC%95%A0%EB%B0%A5%EC%83%81-%EB%A7%A4%EC%9A%B4-%EC%8B%A4%EB%B9%84%EA%B9%80%EC%B9%98-1kg-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-A4nqZ65d?from=write",
+      "posted_at_utc": "2026-12-05T15:03:08+00:00",
+      "product_id": "8705827737",
+      "item_id": "25282339129",
+      "vendor_item_id": null,
+      "at": "2026-12-05T15:04:32.143237+00:00",
+      "run_id": "47533998779"
     }
   },
   "skipped_non_coupang": 1770,
