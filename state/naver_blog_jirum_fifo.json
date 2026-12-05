@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98439,
-  "pending": [
-    {
-      "id": 98439,
-      "source_message_id": 98439,
-      "source_post_url": "https://t.me/jirum/98439",
-      "original_purchase_url": "https://link.coupang.com/a/jd78nfUu5I",
-      "title": "더미식 갈비교자 냉동 350g×10개",
-      "source_text": "☆특가 22,100원\n더미식 갈비교자 냉동 350g×10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jd78nfUu5I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22100,
-      "posted_at_utc": "2026-12-05T05:05:58+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4915,6 +4904,10 @@
     "98437": {
       "url": "https://blog.naver.com/mw5114/224505043332",
       "at": "2026-12-05T05:07:47.364478+00:00"
+    },
+    "98439": {
+      "url": "https://blog.naver.com/mw5114/224505044107",
+      "at": "2026-12-05T05:08:43.222315+00:00"
     }
   },
   "skipped": {
@@ -5850,12 +5843,7 @@
       "at": "2026-12-05T04:17:19.544626+00:00"
     }
   },
-  "in_flight": {
-    "id": 98439,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47482110751",
-    "at": "2026-12-05T05:08:00.897597+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
