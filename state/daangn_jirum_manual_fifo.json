@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98545,
-  "pending": [],
+  "last_scanned_id": 98550,
+  "pending": [
+    {
+      "id": 98550,
+      "source_post_url": "https://t.me/jirum/98550",
+      "original_purchase_url": "https://link.coupang.com/a/jeVoSBSAtU",
+      "source_text": "2,589,000원 (아카라이브)\nHP 오멘 16인치 게이밍노트북(255H, 32GB, 1TB, 5070)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeVoSBSAtU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-05T16:36:25+00:00",
+      "title": "HP 오멘 16인치 게이밍노트북(255H, 32GB, 1TB, 5070)",
+      "sale_price_krw": 2589000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/FlNtRZAFchgeYn1qvwSKyM3i0oD29kS-zELYR2VtPR912xth-38uUajB_pJE1u-fT4q4T3zSz56tejXf9a1INtP8bGK-GaKiskw0eVhQOzO50J6Mt47uaKu8-vu4qZz9VotIy1NjoBYddSY11-WjjBpASXs4lQkntzlgGSrx5UOkm8FeUxGG9HeafoiLmJ9xaOcrIlYTj7T-jY5GeYLf5PdTUo7OY03T0x6iMxlhxCoBv8gUR5iMe2tjgpoS6JkGXvkovx2fvPQS6Ibr9g4UuD5BJM6DvUqUwsZRBEtV_Rmxxr9P2ZjCtAwpXOL6oBWaFqNtZ0rTQQ5uV_NLIA9dxQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5222,7 +5234,7 @@
       "run_id": "47539777760"
     }
   },
-  "skipped_non_coupang": 1775,
+  "skipped_non_coupang": 1779,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
