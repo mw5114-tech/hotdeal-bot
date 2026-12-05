@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98484,
-  "pending": [
-    {
-      "id": 98484,
-      "source_message_id": 98484,
-      "source_post_url": "https://t.me/jirum/98484",
-      "original_purchase_url": "https://link.coupang.com/a/jetYo2yv9g",
-      "title": "비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)",
-      "source_text": "☆특가 14,500원\n비비수산 살아있을 때 얼린 신선한 낙지 850g(6미)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jetYo2yv9g\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14500,
-      "posted_at_utc": "2026-12-05T10:11:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4971,6 +4960,10 @@
     "98483": {
       "url": "https://blog.naver.com/mw5114/224505306700",
       "at": "2026-12-05T10:13:11.963447+00:00"
+    },
+    "98484": {
+      "url": "https://blog.naver.com/mw5114/224505307483",
+      "at": "2026-12-05T10:14:09.776823+00:00"
     }
   },
   "skipped": {
@@ -5911,12 +5904,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98484,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47508098350",
-    "at": "2026-12-05T10:13:26.289184+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
