@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98494,
-  "pending": [
-    {
-      "id": 98494,
-      "source_message_id": 98494,
-      "source_post_url": "https://t.me/jirum/98494",
-      "original_purchase_url": "https://link.coupang.com/a/jewVepm7UG",
-      "title": "비비고 백김치, 900g, 2개",
-      "source_text": "☆특가 15,900원\n비비고 백김치, 900g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jewVepm7UG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15900,
-      "posted_at_utc": "2026-12-05T10:52:51+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4999,6 +4988,10 @@
     "98490": {
       "url": "https://blog.naver.com/mw5114/224505322982",
       "at": "2026-12-05T10:34:06.398145+00:00"
+    },
+    "98494": {
+      "url": "https://blog.naver.com/mw5114/224505338622",
+      "at": "2026-12-05T10:54:48.107093+00:00"
     }
   },
   "skipped": {
@@ -5939,12 +5932,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98494,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47511667042",
-    "at": "2026-12-05T10:54:04.549676+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
