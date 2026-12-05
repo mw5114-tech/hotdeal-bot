@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98467,
-  "pending": [
-    {
-      "id": 98467,
-      "source_post_url": "https://t.me/jirum/98467",
-      "original_purchase_url": "https://link.coupang.com/a/jel59sORUW",
-      "source_text": "13,680원 (뽐뿌)\n평창수 무라벨 생수, 2L, 24개 (13,680원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jel59sORUW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T08:22:25+00:00",
-      "title": "평창수 무라벨 생수, 2L, 24개 (13,680원/무배)",
-      "sale_price_krw": 13680,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/G4Cv_pfsR_fsUYFVFcWpOLzswjkIof-Foz_wMn3tEwoDZ_L1Ec5fGML3PL1b2DnjwKVXs3uX9P2_2SNO-J84zWXsZAs1y_GAoC9x1pGjM1HevjRbUQmZhX8OGsHyP1Vilq-ZJU3bvP3HQU6NnSnWszxi_y67b_KIXqKYSgUk_wvfmv8T-rCVlalCVPQn7Gem4K7bO6Q2QzWben9R99v6KwDjOr2Vw6kZZXjOQcHe7nDy-1fgYD1QSjgPC0HiFkMvLT-Zdd2ACugnOdLZeHF2akD3K37vI1rCrUEQDnoKmNB4hPa_yzCsWyxcycSUj1YpuC0aRecsN--ZAGEkkzBF3g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98467,
-    "status": "CLAIMED",
-    "run_id": "47498798763",
-    "at": "2026-12-05T08:23:45.272033+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4977,6 +4960,16 @@
       "vendor_item_id": null,
       "at": "2026-12-05T08:06:47.377971+00:00",
       "run_id": "47497316808"
+    },
+    "98467": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%89%EC%B0%BD%EC%88%98-%EB%AC%B4%EB%9D%BC%EB%B2%A8-%EC%83%9D%EC%88%98-2L-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-daDy6eWP?from=write",
+      "posted_at_utc": "2026-12-05T08:22:25+00:00",
+      "product_id": "8157269016",
+      "item_id": "7505540773",
+      "vendor_item_id": "86495568265",
+      "at": "2026-12-05T08:24:06.065194+00:00",
+      "run_id": "47498798763"
     }
   },
   "skipped_non_coupang": 1723,
