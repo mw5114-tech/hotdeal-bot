@@ -1,28 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98391,
+  "last_scanned_id": 98392,
   "pending": [
-    {
-      "id": 98385,
-      "source_message_id": 98385,
-      "source_post_url": "https://t.me/jirum/98385",
-      "original_purchase_url": "https://link.coupang.com/a/jdO5eZWnIG",
-      "title": "롯데웰푸드 칸쵸 초코, 54g, 10개",
-      "source_text": "7,760원 (아카라이브)\n롯데웰푸드 칸쵸 초코, 54g, 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdO5eZWnIG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7760,
-      "posted_at_utc": "2026-12-05T00:40:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 98386,
-      "source_message_id": 98386,
-      "source_post_url": "https://t.me/jirum/98386",
-      "original_purchase_url": "https://link.coupang.com/a/jdO5eV2VIi",
-      "title": "클룹 애사비소다 오리지널, 500ml, 24개",
-      "source_text": "21,000원 (아카라이브)\n클룹 애사비소다 오리지널, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdO5eV2VIi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21000,
-      "posted_at_utc": "2026-12-05T00:40:29+00:00"
-    },
     {
       "id": 98387,
       "source_message_id": 98387,
@@ -62,6 +41,16 @@
       "source_text": "🔥🔥🔥무지성 5,370원 (45.0% 할인)🔥🔥🔥\n딜라잇가든 망고 (냉동) 1kg\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,764원\n- 할인: 4,394원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdQmBi77lI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 5370,
       "posted_at_utc": "2026-12-05T00:57:18+00:00"
+    },
+    {
+      "id": 98392,
+      "source_message_id": 98392,
+      "source_post_url": "https://t.me/jirum/98392",
+      "original_purchase_url": "https://link.coupang.com/a/jdTuM77yPA",
+      "title": "The미식 한우사골곰탕, 500g, 4개",
+      "source_text": "❤️초대박 9,960원 (41.4% 할인)\nThe미식 한우사골곰탕, 500g, 4개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 7,040원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdTuM77yPA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9960,
+      "posted_at_utc": "2026-12-05T01:41:07+00:00"
     }
   ],
   "published": {
@@ -5814,14 +5803,20 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-05T00:56:51.563269+00:00"
+    },
+    "98385": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "47458135228",
+      "claimed_at": "2026-12-05T01:02:43.775033+00:00",
+      "source_post_url": "https://t.me/jirum/98385",
+      "at": "2026-12-05T01:41:42.851688+00:00"
+    },
+    "98386": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-05T01:41:43.760947+00:00"
     }
   },
-  "in_flight": {
-    "id": 98385,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47458135228",
-    "at": "2026-12-05T01:02:43.775033+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
