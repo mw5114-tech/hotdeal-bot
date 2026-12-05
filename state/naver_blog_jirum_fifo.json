@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98452,
-  "pending": [
-    {
-      "id": 98452,
-      "source_message_id": 98452,
-      "source_post_url": "https://t.me/jirum/98452",
-      "original_purchase_url": "https://link.coupang.com/a/jedMQDtcmy",
-      "title": "푸드랩플러스 제로슈가 소불고기 500g",
-      "source_text": "☆특가 8,900원\n푸드랩플러스 제로슈가 소불고기 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jedMQDtcmy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-05T06:25:04+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -4939,6 +4928,10 @@
     "98451": {
       "url": "https://blog.naver.com/mw5114/224505114767",
       "at": "2026-12-05T06:26:37.588883+00:00"
+    },
+    "98452": {
+      "url": "https://blog.naver.com/mw5114/224505115791",
+      "at": "2026-12-05T06:27:45.248894+00:00"
     }
   },
   "skipped": {
@@ -5874,12 +5867,7 @@
       "at": "2026-12-05T04:17:19.544626+00:00"
     }
   },
-  "in_flight": {
-    "id": 98452,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47488847235",
-    "at": "2026-12-05T06:27:00.842031+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
