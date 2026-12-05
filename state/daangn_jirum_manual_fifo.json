@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98558,
-  "pending": [
-    {
-      "id": 98558,
-      "source_post_url": "https://t.me/jirum/98558",
-      "original_purchase_url": "https://link.coupang.com/a/jflCyDu9wi",
-      "source_text": "☆특가 8,200원 (25.5% 할인)\n아토팜 페이스크림, 50ml, 1개\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 2,800원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jflCyDu9wi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T22:42:18+00:00",
-      "title": "아토팜 페이스크림, 50ml, 1개",
-      "sale_price_krw": 8200
-    }
-  ],
-  "in_flight": {
-    "id": 98558,
-    "status": "CLAIMED",
-    "run_id": "47578418191",
-    "at": "2026-12-05T22:45:22.802645+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5254,6 +5239,16 @@
       "item_id": "17686805619",
       "vendor_item_id": null,
       "at": "2026-12-05T22:44:47.780544+00:00",
+      "run_id": "47578418191"
+    },
+    "98558": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%ED%86%A0%ED%8C%9C-%ED%8E%98%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-50ml-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PVpMoKOj?from=write",
+      "posted_at_utc": "2026-12-05T22:42:18+00:00",
+      "product_id": "6889907560",
+      "item_id": "16538208691",
+      "vendor_item_id": null,
+      "at": "2026-12-05T22:45:43.122087+00:00",
       "run_id": "47578418191"
     }
   },
