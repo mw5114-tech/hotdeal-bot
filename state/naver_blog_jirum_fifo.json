@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98512,
-  "pending": [
-    {
-      "id": 98512,
-      "source_message_id": 98512,
-      "source_post_url": "https://t.me/jirum/98512",
-      "original_purchase_url": "https://link.coupang.com/a/jeDDNuETaC",
-      "title": "도브 센스티브 스킨 바디워시 1kg + 릴랙싱 시어버터 바디워시 1kg 세트",
-      "source_text": "☆특가 9,900원\n도브 센스티브 스킨 바디워시 1kg + 릴랙싱 시어버터 바디워시 1kg 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeDDNuETaC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-05T12:26:52+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5031,6 +5020,10 @@
     "98509": {
       "url": "https://blog.naver.com/mw5114/224505405493",
       "at": "2026-12-05T12:17:17.653711+00:00"
+    },
+    "98512": {
+      "url": "https://blog.naver.com/mw5114/224505416426",
+      "at": "2026-12-05T12:30:15.769749+00:00"
     }
   },
   "skipped": {
@@ -5971,12 +5964,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98512,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47519759313",
-    "at": "2026-12-05T12:29:27.107161+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
