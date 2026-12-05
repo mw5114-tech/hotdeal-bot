@@ -3,16 +3,6 @@
   "last_scanned_id": 98412,
   "pending": [
     {
-      "id": 98411,
-      "source_post_url": "https://t.me/jirum/98411",
-      "original_purchase_url": "https://link.coupang.com/a/jdX7D7TaDs",
-      "source_text": "❤️초대박 7,770원 (43.0% 할인)\n[로켓프레시] 풀무원 제대로 채운 김치왕만두 (냉동) 1.4kg\n📌 가격 현황\n- 정상가: 13,632원\n- 할인: 5,862원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jdX7D7TaDs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T02:45:52+00:00",
-      "title": "[로켓프레시] 풀무원 제대로 채운 김치왕만두 (냉동) 1.4kg",
-      "sale_price_krw": 7770,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98412,
       "source_post_url": "https://t.me/jirum/98412",
       "original_purchase_url": "https://link.coupang.com/a/jdYrfO4JPM",
@@ -22,12 +12,7 @@
       "sale_price_krw": 22080
     }
   ],
-  "in_flight": {
-    "id": 98411,
-    "status": "CLAIMED",
-    "run_id": "47469965902",
-    "at": "2026-12-05T02:51:58.941932+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4785,6 +4770,16 @@
       "vendor_item_id": "70101358154",
       "at": "2026-12-05T02:05:28.793567+00:00",
       "run_id": "47465341875"
+    },
+    "98411": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%B1%84%EC%9A%B4-%EA%B9%80%EC%B9%98%EC%99%95%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-1%EA%B0%9C-14kg-40%ED%95%A0%EC%9D%B8-PN2Nv1JP?from=write",
+      "posted_at_utc": "2026-12-05T02:45:52+00:00",
+      "product_id": "7022727598",
+      "item_id": "17302730487",
+      "vendor_item_id": "84473612706",
+      "at": "2026-12-05T02:52:18.853939+00:00",
+      "run_id": "47469965902"
     }
   },
   "skipped_non_coupang": 1688,
