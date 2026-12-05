@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98507,
-  "pending": [
-    {
-      "id": 98507,
-      "source_post_url": "https://t.me/jirum/98507",
-      "original_purchase_url": "https://link.coupang.com/a/jeBYdrU5OS",
-      "source_text": "☆특가 14,230원\n요즘 플레인 그릭요거트 100g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeBYdrU5OS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-05T12:03:29+00:00",
-      "title": "요즘 플레인 그릭요거트 100g 6개",
-      "sale_price_krw": 14230
-    }
-  ],
-  "in_flight": {
-    "id": 98507,
-    "status": "CLAIMED",
-    "run_id": "47517653397",
-    "at": "2026-12-05T12:04:35.741863+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5125,6 +5110,16 @@
       "vendor_item_id": "81755486631",
       "at": "2026-12-05T12:03:55.636208+00:00",
       "run_id": "47517539489"
+    },
+    "98507": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9A%94%EC%A6%98-%ED%94%8C%EB%A0%88%EC%9D%B8-%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8-100g-6%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dGBqB12P?from=write",
+      "posted_at_utc": "2026-12-05T12:03:29+00:00",
+      "product_id": "331527359",
+      "item_id": "19225635823",
+      "vendor_item_id": null,
+      "at": "2026-12-05T12:04:55.366661+00:00",
+      "run_id": "47517653397"
     }
   },
   "skipped_non_coupang": 1748,
