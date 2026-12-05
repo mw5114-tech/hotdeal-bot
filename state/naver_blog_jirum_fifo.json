@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98522,
-  "pending": [
-    {
-      "id": 98522,
-      "source_message_id": 98522,
-      "source_post_url": "https://t.me/jirum/98522",
-      "original_purchase_url": "https://link.coupang.com/a/jeHKBtSvxQ",
-      "title": "디벨라 홀 토마토 통조림, 400g, 6개",
-      "source_text": "8,480원 (아카라이브)\n디벨라 홀 토마토 통조림, 400g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jeHKBtSvxQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8480,
-      "posted_at_utc": "2026-12-05T13:25:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5043,6 +5032,10 @@
     "98518": {
       "url": "https://blog.naver.com/mw5114/224505427879",
       "at": "2026-12-05T12:43:23.699325+00:00"
+    },
+    "98522": {
+      "url": "https://blog.naver.com/mw5114/224505466840",
+      "at": "2026-12-05T13:27:55.666626+00:00"
     }
   },
   "skipped": {
@@ -5983,12 +5976,7 @@
       "at": "2026-12-05T10:12:10.057414+00:00"
     }
   },
-  "in_flight": {
-    "id": 98522,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47525005276",
-    "at": "2026-12-05T13:27:13.103304+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
