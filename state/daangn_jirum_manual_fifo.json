@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98599,
-  "pending": [
-    {
-      "id": 98599,
-      "source_post_url": "https://t.me/jirum/98599",
-      "original_purchase_url": "https://link.coupang.com/a/jfyV3P5ar6",
-      "source_text": "☆특가 9,990원 (23.2% 할인)\n마이비데 키즈 화장실용 물티슈 캡형, 40매, 9개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 3,010원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfyV3P5ar6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T01:48:37+00:00",
-      "title": "마이비데 키즈 화장실용 물티슈 캡형, 40매, 9개",
-      "sale_price_krw": 9990
-    }
-  ],
-  "in_flight": {
-    "id": 98599,
-    "status": "CLAIMED",
-    "run_id": "47595048961",
-    "at": "2026-12-06T01:50:18.788780+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5435,6 +5420,16 @@
       "vendor_item_id": "93128275583",
       "at": "2026-12-06T01:33:39.822678+00:00",
       "run_id": "47593271077"
+    },
+    "98599": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9D%B4%EB%B9%84%EB%8D%B0-%ED%82%A4%EC%A6%88-%ED%99%94%EC%9E%A5%EC%8B%A4%EC%9A%A9-%EB%AC%BC%ED%8B%B0%EC%8A%88-%EC%BA%A1%ED%98%95-40%EB%A7%A4-9%EA%B0%9C-30%ED%95%A0%EC%9D%B8-d9aqqD9d?from=write",
+      "posted_at_utc": "2026-12-06T01:48:37+00:00",
+      "product_id": "8502358197",
+      "item_id": "3469643955",
+      "vendor_item_id": null,
+      "at": "2026-12-06T01:50:36.936061+00:00",
+      "run_id": "47595048961"
     }
   },
   "skipped_non_coupang": 1802,
