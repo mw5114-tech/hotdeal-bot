@@ -1,17 +1,16 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98634,
+  "last_scanned_id": 98636,
   "pending": [
     {
-      "id": 98634,
-      "source_message_id": 98634,
-      "source_post_url": "https://t.me/jirum/98634",
-      "original_purchase_url": "https://link.coupang.com/a/jfLJ40tiPk",
-      "title": "더미식 비빔면16개",
-      "source_text": "👍대박 8,760원 (38.0% 할인)\n더미식 비빔면16개\n📌 가격 현황\n- 정상가: 14,129원\n- 할인: 5,369원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfLJ40tiPk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8760,
-      "posted_at_utc": "2026-12-06T04:47:50+00:00",
-      "photo_prepare_failure_count": 1
+      "id": 98636,
+      "source_message_id": 98636,
+      "source_post_url": "https://t.me/jirum/98636",
+      "original_purchase_url": "https://link.coupang.com/a/jfP7pQydhc",
+      "title": "풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개",
+      "source_text": "❤️초대박 7,770원 (40.2% 할인)\n풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 5,230원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfP7pQydhc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7770,
+      "posted_at_utc": "2026-12-06T05:49:05+00:00"
     }
   ],
   "published": {
@@ -6184,6 +6183,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-06T04:48:45.885565+00:00"
+    },
+    "98634": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-06T05:49:42.931435+00:00"
     }
   },
   "in_flight": null,
