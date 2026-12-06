@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98670,
-  "pending": [
-    {
-      "id": 98670,
-      "source_post_url": "https://t.me/jirum/98670",
-      "original_purchase_url": "https://link.coupang.com/a/jf3ppgRCzA",
-      "source_text": "🔥🔥🔥무지성 47,420원 (49.0% 할인)🔥🔥🔥\n이고진 코어 마운틴 클라이머 320P\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 92,980원\n- 할인: 45,560원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jf3ppgRCzA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T08:55:03+00:00",
-      "title": "이고진 코어 마운틴 클라이머 320P",
-      "sale_price_krw": 47420
-    }
-  ],
-  "in_flight": {
-    "id": 98670,
-    "status": "CLAIMED",
-    "run_id": "47630405151",
-    "at": "2026-12-06T08:56:23.856186+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1137,6 +1122,17 @@
       "vendor_item_id": "92581955684",
       "at": "2026-12-03T12:13:23.696713+00:00",
       "run_id": "47103264481"
+    },
+    "98670": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EA%B3%A0%EC%A7%84-%EC%BD%94%EC%96%B4-%EB%A7%88%EC%9A%B4%ED%8B%B4-%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%A8%B8-320P-%ED%99%94%EC%9D%B4%ED%8A%B8-%EA%B7%B8%EB%A0%88%EC%9D%B4-50%ED%95%A0%EC%9D%B8-P5aq80XP?from=write",
+      "posted_at_utc": "2026-12-06T08:55:03+00:00",
+      "product_id": "9210614607",
+      "item_id": "27208022678",
+      "vendor_item_id": "94175327631",
+      "at": "2026-12-06T08:56:43.566814+00:00",
+      "run_id": "47630405151",
+      "members_only_verified_before_submit": true
     }
   },
   "skipped_non_coupang": 762,
