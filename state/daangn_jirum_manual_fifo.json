@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98570,
-  "pending": [],
+  "last_scanned_id": 98572,
+  "pending": [
+    {
+      "id": 98572,
+      "source_post_url": "https://t.me/jirum/98572",
+      "original_purchase_url": "https://link.coupang.com/a/jftKjRZ9s4",
+      "source_text": "☆특가 15,400원 (9.4% 할인)\n칠성사이다 제로, 355ml, 24개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 1,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jftKjRZ9s4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-06T00:36:00+00:00",
+      "title": "칠성사이다 제로, 355ml, 24개",
+      "sale_price_krw": 15400
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5342,7 +5352,7 @@
       "run_id": "47588036571"
     }
   },
-  "skipped_non_coupang": 1787,
+  "skipped_non_coupang": 1788,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
