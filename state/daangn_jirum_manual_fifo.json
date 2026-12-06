@@ -1,20 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98747,
-  "pending": [
-    {
-      "id": 98744,
-      "source_post_url": "https://t.me/jirum/98744",
-      "original_purchase_url": "https://link.coupang.com/a/jgwek7v8bk",
-      "source_text": "20,900원 (딜바다)\n[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgwek7v8bk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T15:39:24+00:00",
-      "title": "[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)",
-      "sale_price_krw": 20900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/eAxIxY5fVmFegvLQXus7r15E_2FSEFESCnAyNXEq-Y_AY98SW4eeyuIKksHZsNheLoMHODo09vkHcc_QLbQBP8vPU8_vl9zQxCqO-oISsDSh7PrtxfayuDXYQMeEkbJ1-RprNpU1pY1imaORkwLZVM6nmJa9dHinp-tdUETxR9oq3wlvhaRumF8WuR0BN3Z0hCmtKVLhmw6mXnUj6qeRVQ4YHgnfTVebpntIexmdbVXVkS-MgKTA-fOJ1pUeNHbziVNAfpx7FojYKmwF7gyly-PIwo8BpDR5jEtB9BkDagzSV25_6TREVMj_YLdpDHjqFe4qS2inbqK9CvtAtB79bA.jpg",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "last_scanned_id": 98753,
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5905,7 +5892,7 @@
       "run_id": "47671459457"
     }
   },
-  "skipped_non_coupang": 1892,
+  "skipped_non_coupang": 1898,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -6165,6 +6152,13 @@
       "source_title": "청정원 불고기 비엔나 소시지, 110g, 4개",
       "posted_at_utc": "2026-12-06T12:44:17+00:00",
       "at": "2026-12-06T15:10:10.623250+00:00"
+    },
+    "98744": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/98744",
+      "source_title": "[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)",
+      "posted_at_utc": "2026-12-06T15:39:24+00:00",
+      "at": "2026-12-06T17:27:52.379063+00:00"
     }
   },
   "skipped_unverifiable": {
