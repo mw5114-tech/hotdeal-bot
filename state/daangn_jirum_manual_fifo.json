@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98630,
-  "pending": [
-    {
-      "id": 98630,
-      "source_post_url": "https://t.me/jirum/98630",
-      "original_purchase_url": "https://link.coupang.com/a/jfI2GVi81k",
-      "source_text": "☆특가 8,000원\n페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfI2GVi81k\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T04:10:04+00:00",
-      "title": "페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매",
-      "sale_price_krw": 8000
-    }
-  ],
-  "in_flight": {
-    "id": 98630,
-    "status": "CLAIMED",
-    "run_id": "47606908330",
-    "at": "2026-12-06T04:11:19.682318+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5525,6 +5510,16 @@
       "vendor_item_id": "88834490022",
       "at": "2026-12-06T03:49:55.388260+00:00",
       "run_id": "47605076913"
+    },
+    "98630": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%98%EC%96%B4%EB%A6%AC%ED%85%8C%EC%9D%B4%EB%B8%94-%EA%B5%AD%EB%82%B4%EC%83%9D%EC%82%B0-%EB%BD%91%EC%95%84-%EC%93%B0%EB%8A%94-%EC%9A%94%EC%A0%95-%EB%B9%84%EB%8B%90%EB%B4%89%ED%88%AC-60L-20-25%ED%95%A0%EC%9D%B8-P1Xqk9zA?from=write",
+      "posted_at_utc": "2026-12-06T04:10:04+00:00",
+      "product_id": "7814425302",
+      "item_id": "21205980893",
+      "vendor_item_id": null,
+      "at": "2026-12-06T04:11:41.370697+00:00",
+      "run_id": "47606908330"
     }
   },
   "skipped_non_coupang": 1820,
