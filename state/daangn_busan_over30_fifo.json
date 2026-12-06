@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98782,
-  "pending": [
-    {
-      "id": 98782,
-      "source_post_url": "https://t.me/jirum/98782",
-      "original_purchase_url": "https://link.coupang.com/a/jg4yCxHNca",
-      "source_text": "☆특가 8,270원\n풀무원 식감 혁신 본격 쌀떡볶이 마포식 꾸덕양념 2인분, 420g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg4yCxHNca\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:38:44+00:00",
-      "title": "풀무원 식감 혁신 본격 쌀떡볶이 마포식 꾸덕양념 2인분, 420g, 4개",
-      "sale_price_krw": 8270
-    }
-  ],
-  "in_flight": {
-    "id": 98782,
-    "status": "CLAIMED",
-    "run_id": "47717495436",
-    "at": "2026-12-06T23:40:09.316860+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1202,6 +1187,17 @@
       "vendor_item_id": "86287205149",
       "at": "2026-12-06T23:39:22.547418+00:00",
       "run_id": "47717345823",
+      "members_only_verified_before_submit": true
+    },
+    "98782": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%8B%9D%EA%B0%90-%ED%98%81%EC%8B%A0-%EB%B3%B8%EA%B2%A9-%EC%8C%80%EB%96%A1%EB%B3%B6%EC%9D%B4-%EB%A7%88%ED%8F%AC%EC%8B%9D-%EA%BE%B8%EB%8D%95%EC%96%91%EB%85%90-2%EC%9D%B8%EB%B6%84-42-50%ED%95%A0%EC%9D%B8-ARORQweP?from=write",
+      "posted_at_utc": "2026-12-06T23:38:44+00:00",
+      "product_id": "9724861591",
+      "item_id": "29047604576",
+      "vendor_item_id": null,
+      "at": "2026-12-06T23:40:28.460544+00:00",
+      "run_id": "47717495436",
       "members_only_verified_before_submit": true
     }
   },
