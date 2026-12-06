@@ -479,10 +479,13 @@ class ManualQueueTests(unittest.TestCase):
                 await_busan_skip_checkpoint(store, 94744, receipt, sleeper=lambda _: None)
             self.assertEqual(store.writes, [])
 
-    def test_busan_rounded_45_percent_requires_matching_verified_prices(self):
+    def test_busan_rounded_30_percent_requires_matching_verified_prices(self):
         from gh_only.jirum_manual_queue import busan_discount_eligible
-        for pct, sale, expected in ((30, 7000, False), (40, 6000, False),
-                                    (40, 5751, False), (45, 5751, False),
+        for pct, sale, expected in ((25, 7251, False), (30, 7251, False),
+                                    (30, 7250, True), (30, 7000, True),
+                                    (30, 6751, True), (30, 6750, False),
+                                    (35, 6750, True), (35, 6500, True),
+                                    (40, 6000, True), (40, 5751, True), (45, 5751, False),
                                     (45, 5750, True), (45, 5600, True),
                                     (45, 5501, True), (45, 5500, True),
                                     (45, 5251, True), (45, 5250, False),
@@ -504,31 +507,43 @@ class ManualQueueTests(unittest.TestCase):
         self.assertTrue(busan_discount_eligible(paper))
         self.assertFalse(busan_discount_eligible({**paper, "title": "상품 [50%할인]"}))
 
-    def test_busan_rounded_45_percent_drains_and_checkpoints_verified_post(self):
+    def test_busan_rounded_30_percent_drains_and_checkpoints_verified_post(self):
         initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
         store = FakeStore(initial)
         def build(st):
             sid = st["pending"][0]["id"]
-            pct, sale = (40, 5751) if sid == 94744 else (45, 5750)
+            pct, sale = (25, 7251) if sid == 94744 else (30, 7250)
             return {"source_id": sid, "title": f"상품 [{pct}%할인]",
                     "busan_price_evidence": {"display_pct": pct, "sale": sale,
                         "reference": 10000, "reference_source": "lowchart_public_history"}}
-        with patch.dict(os.environ, {"GITHUB_RUN_ID": "busan-inclusive-45",
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "busan-inclusive-30",
                                      "DAANGN_BUSAN_CAFE_MODE": "true",
                                      "JIRUM_REQUIRE_FRESH_POST": "false"}), \
              patch("gh_only.jirum_manual_queue.build_next", side_effect=build), \
              patch("gh_only.jirum_manual_publisher.publish_one", return_value={
                  "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
-                 "post_url": "https://cafe.daangn.com/f97o44/posts/verified45",
+                 "post_url": "https://cafe.daangn.com/f97o44/posts/verified30",
                  "submit_attempted": True}) as publish:
             self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
         self.assertEqual(publish.call_count, 1)
         self.assertEqual(publish.call_args.args[0]["source_id"], 94745)
         self.assertEqual(store.value["skipped_busan_discount"]["94744"]["status"],
-                         "NOT_VERIFIED_AT_LEAST_45")
+                         "NOT_VERIFIED_AT_LEAST_30")
         self.assertEqual(store.value["published"]["94745"]["status"], "PUBLISHED_VERIFIED")
         self.assertEqual(store.value["pending"], [])
         self.assertIsNone(store.value["in_flight"])
+
+    def test_busan_historical_45_skip_receipts_still_validate(self):
+        from gh_only.jirum_manual_queue import validate_state
+        state, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        state["pending"] = []
+        state["skipped_busan_discount"] = {
+            "94744": {"status": "NOT_VERIFIED_AT_LEAST_45", "display_pct": 35,
+                      "reference_source": "lowchart_public_history", "at": "time"},
+            "94745": {"status": "NOT_VERIFIED_AT_LEAST_30", "display_pct": 25,
+                      "reference_source": "lowchart_public_history", "at": "time"},
+        }
+        validate_state(state)
 
     def test_busan_malformed_discount_basis_fails_closed(self):
         from gh_only.jirum_manual_queue import busan_discount_eligible

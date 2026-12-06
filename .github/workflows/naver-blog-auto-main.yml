@@ -67,7 +67,7 @@ jobs:
       smoke_test: ${{ inputs.smoke_test }}
     secrets: inherit
 
-  # Busan has its own FIFO, 45% gate and mandatory members-only editor guard.
+  # Busan has its own FIFO, 30% gate and mandatory members-only editor guard.
   daangn-busan-over30:
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push'
     uses: ./.github/workflows/daangn-cafe-busan-over30.yml

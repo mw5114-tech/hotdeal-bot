@@ -127,14 +127,17 @@ jobs:
               return {"title": f"상품 [{pct}%할인]", "busan_price_evidence": {
                   "display_pct": pct, "sale": sale, "reference": 10000,
                   "reference_source": basis, "similar_only": False}}
-          assert not busan_discount_eligible(deal(35, 6500))
+          assert busan_discount_eligible(deal(35, 6500))
           assert busan_discount_eligible(deal(45, 5500))
           assert busan_discount_eligible(deal(50, 5000))
-          assert not busan_discount_eligible(deal(30, 7000))
+          assert busan_discount_eligible(deal(30, 7000))
+          assert busan_discount_eligible(deal(30, 7250))
+          assert not busan_discount_eligible(deal(30, 7251))
+          assert not busan_discount_eligible(deal(25, 7251))
           assert busan_discount_eligible(deal(45, 5501))
           assert busan_discount_eligible(deal(45, 5750))
           assert not busan_discount_eligible(deal(45, 5751))
-          assert not busan_discount_eligible(deal(40, 5751))
+          assert busan_discount_eligible(deal(40, 5751))
           assert busan_discount_eligible(deal(50, 5250))
           assert not busan_discount_eligible(deal(50, 5600))
           assert not busan_discount_eligible(deal(50, 5000, "fallcent_similar_search_current"))
