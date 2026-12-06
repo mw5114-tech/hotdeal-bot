@@ -3,16 +3,6 @@
   "last_scanned_id": 98616,
   "pending": [
     {
-      "id": 98610,
-      "source_post_url": "https://t.me/jirum/98610",
-      "original_purchase_url": "https://link.coupang.com/a/jfBTAbOFQi",
-      "source_text": "☆특가 7,350원\n바세린 보습 시트 마스크팩 10매\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfBTAbOFQi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T02:30:03+00:00",
-      "title": "바세린 보습 시트 마스크팩 10매",
-      "sale_price_krw": 7350,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98613,
       "source_post_url": "https://t.me/jirum/98613",
       "original_purchase_url": "https://link.coupang.com/a/jfBZQGbuOi",
@@ -40,12 +30,7 @@
       "sale_price_krw": 15290
     }
   ],
-  "in_flight": {
-    "id": 98610,
-    "status": "CLAIMED",
-    "run_id": "47599863550",
-    "at": "2026-12-06T02:46:06.240575+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5493,6 +5478,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T02:03:43.877958+00:00",
       "run_id": "47596140767"
+    },
+    "98610": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EC%84%B8%EB%A6%B0-%EB%B3%B4%EC%8A%B5-%EC%8B%9C%ED%8A%B8-%EB%A7%88%EC%8A%A4%ED%81%AC-1%EA%B0%9C%EC%9E%85-10%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dYLnrO2P?from=write",
+      "posted_at_utc": "2026-12-06T02:30:03+00:00",
+      "product_id": "1176905430",
+      "item_id": "2155911419",
+      "vendor_item_id": null,
+      "at": "2026-12-06T02:46:25.611505+00:00",
+      "run_id": "47599863550"
     }
   },
   "skipped_non_coupang": 1811,
