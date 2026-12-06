@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98705,
-  "pending": [
-    {
-      "id": 98705,
-      "source_post_url": "https://t.me/jirum/98705",
-      "original_purchase_url": "https://link.coupang.com/a/jggWg2Lxe0",
-      "source_text": "9,470원 (뽐뿌)\n이클립스 페퍼민트향 캔디, 34g, 8개(9,470원/와우무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jggWg2Lxe0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T12:05:25+00:00",
-      "title": "이클립스 페퍼민트향 캔디, 34g, 8개(9,470원/와우무배)",
-      "sale_price_krw": 9470,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EzOSLw3qpJx_V6hRfuh5swN744TRoqekXcs2owQt7tgjO6QTwlbOG-zIzsQ9qZbZqnV43MacUi5Fwvrc476xfpfyOiJRH2PGLViuCeIwFtpxjxg6Kht1c_5xaUd-EbS0uhEkAAWCNWDHByg1dxeulxhaPEnd6wWAaU77jHtAIWtAn9trScu98MBpRrkA1No6sILb8vXh-0xLNPfGAGKeHtmnhmV5znd-NbJaJuRda-gRkWdqPxW2t-ayctRTD9BKNGNOslHaUl1B-NOKX251yPBSIY4kxkJpjrMizCbXBrmbO34l7y500PIjhmEASRzjoHfJRGtn_mbku08-zihXrA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98705,
-    "status": "CLAIMED",
-    "run_id": "47647333885",
-    "at": "2026-12-06T12:06:20.596978+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5807,6 +5790,16 @@
       "vendor_item_id": "91309169618",
       "at": "2026-12-06T12:01:27.733296+00:00",
       "run_id": "47646747643"
+    },
+    "98705": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4-%ED%8E%98%ED%8D%BC%EB%AF%BC%ED%8A%B8%ED%96%A5-%EC%BA%94%EB%94%94-34g-8%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PN2BKvEP?from=write",
+      "posted_at_utc": "2026-12-06T12:05:25+00:00",
+      "product_id": "133033251",
+      "item_id": "13434193989",
+      "vendor_item_id": "3951576075",
+      "at": "2026-12-06T12:06:39.897073+00:00",
+      "run_id": "47647333885"
     }
   },
   "skipped_non_coupang": 1862,
