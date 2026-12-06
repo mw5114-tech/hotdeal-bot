@@ -3,29 +3,6 @@
   "last_scanned_id": 98766,
   "pending": [
     {
-      "id": 98765,
-      "source_message_id": 98765,
-      "source_post_url": "https://t.me/jirum/98765",
-      "original_purchase_url": "https://link.coupang.com/a/jgZ1Xnfm8a",
-      "title": "[쿠팡와우] 아카페라 심플리 아메리카노 무라벨 400ml 20개",
-      "source_text": "20,330원 (FM코리아)\n[쿠팡와우] 아카페라 심플리 아메리카노 무라벨 400ml 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZ1Xnfm8a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 20330,
-      "posted_at_utc": "2026-12-06T22:36:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796597173,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1881067803",
-          "item_id": "20842554724",
-          "vendor_item_id": "71183937349"
-        },
-        "run_id": "47711075228"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98766,
       "source_message_id": 98766,
       "source_post_url": "https://t.me/jirum/98766",
@@ -5398,6 +5375,10 @@
     "98764": {
       "url": "https://blog.naver.com/mw5114/224506735049",
       "at": "2026-12-06T22:47:41.314851+00:00"
+    },
+    "98765": {
+      "url": "https://blog.naver.com/mw5114/224506735625",
+      "at": "2026-12-06T22:48:41.444793+00:00"
     }
   },
   "skipped": {
@@ -6418,12 +6399,7 @@
       "at": "2026-12-06T17:29:03.988221+00:00"
     }
   },
-  "in_flight": {
-    "id": 98765,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47711885180",
-    "at": "2026-12-06T22:47:58.013239+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
