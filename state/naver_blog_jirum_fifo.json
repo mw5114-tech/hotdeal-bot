@@ -3,16 +3,6 @@
   "last_scanned_id": 98765,
   "pending": [
     {
-      "id": 98764,
-      "source_message_id": 98764,
-      "source_post_url": "https://t.me/jirum/98764",
-      "original_purchase_url": "https://link.coupang.com/a/jgZ1XrnbWu",
-      "title": "[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개",
-      "source_text": "6,960원 (FM코리아)\n[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZ1XrnbWu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6960,
-      "posted_at_utc": "2026-12-06T22:36:25+00:00"
-    },
-    {
       "id": 98765,
       "source_message_id": 98765,
       "source_post_url": "https://t.me/jirum/98765",
@@ -6450,6 +6440,29 @@
           "product_id": "5923568212",
           "item_id": "10506559578",
           "vendor_item_id": "95637273944"
+        },
+        "run_id": "47711075228"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98764,
+      "source_message_id": 98764,
+      "source_post_url": "https://t.me/jirum/98764",
+      "original_purchase_url": "https://link.coupang.com/a/jgZ1XrnbWu",
+      "title": "[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개",
+      "source_text": "6,960원 (FM코리아)\n[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZ1XrnbWu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6960,
+      "posted_at_utc": "2026-12-06T22:36:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796597112,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "2004307146",
+          "item_id": "19224578659",
+          "vendor_item_id": "86341241671"
         },
         "run_id": "47711075228"
       },
