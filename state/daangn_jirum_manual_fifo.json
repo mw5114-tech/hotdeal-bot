@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98581,
-  "pending": [],
+  "last_scanned_id": 98592,
+  "pending": [
+    {
+      "id": 98592,
+      "source_post_url": "https://t.me/jirum/98592",
+      "original_purchase_url": "https://link.coupang.com/a/jfxg6RTmhw",
+      "source_text": "11,990원 (아카라이브)\n스프라이트 제로 사이다, 250ml, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfxg6RTmhw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-06T01:26:25+00:00",
+      "title": "스프라이트 제로 사이다, 250ml, 30개",
+      "sale_price_krw": 11990,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Y0NkLB_zsAsh2N1PXNTyP48hNIpmuri98WjxfVX2MexhSh6G_taJK1st51zGmNPch5eAInhPSWad2i9BWWWGpGU-X0NNZiavrJ0evqxpVzKXsfkwLgYdyjJQdfb0T510sragOPekcyQq9hymMjVyvypQEbDGF_78ERoN3e6d_7Q2AHbonzRHxlAIQ_g50CeBqOJf5mywiSBqy3MCRbw4z0beKn9TMnNoVua3KMxp6eh3VaAXW8SsYOMjiK02u0-JnqjEtQZV40CriZ0_vaimoCrO4VKtOJrpUe-hWWRMsm2NDN64UmZxbSIOTVEaSXMQ8ptjefA4heCjGU_Rylbnyg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5392,7 +5404,7 @@
       "run_id": "47591707524"
     }
   },
-  "skipped_non_coupang": 1790,
+  "skipped_non_coupang": 1800,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
