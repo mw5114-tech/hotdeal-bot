@@ -6,3 +6,5 @@ Run the existing channel scan and drain once. Preserve original freshness, disco
 2026-12-03 second independent recovery pass: retry deferred exact-item resolution once, then continue oldest-first under existing queue guards.
 
 2026-12-03 third recovery pass: process deferred source 98008 and remaining fresh FIFO under unchanged validation and discount guards.
+
+2026-12-06 owner-requested resume: fresh verified rounded 45%+ deals only; require member-only editor selection before every submission. Do not replay expired deals.
