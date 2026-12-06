@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98700,
-  "pending": [
-    {
-      "id": 98700,
-      "source_post_url": "https://t.me/jirum/98700",
-      "original_purchase_url": "https://link.coupang.com/a/jgeWbIXij6",
-      "source_text": "9,990원 (어미새)\n[쿠팡] 크리넥스 마이비데 키즈 40매 9팩 9,990원 무료배송\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgeWbIXij6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T11:37:24+00:00",
-      "title": "[쿠팡] 크리넥스 마이비데 키즈 40매 9팩 9,990원 무료배송",
-      "sale_price_krw": 9990,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/i7ydVvkU0JJ743Fez4P-sWJMImh5APtwhJtMYrtf7Txxzob_KF40C2YoYowx8yoqVDnfHbFEdrY9ZFr1SOx3p_4eSEK7hlQJ-qJ37I955aCs19KD53Gdt3AZE-b4XG5oGs5jblF0u6DvNhzg6TaF3mZMB2JG5ROyNFd3IGmCSZ6t9wIOK62LJ0MWMt2mKY2yteFZ3h_SWViFnQV5RTibXHZmo0_OLzyHhpFVIbsc8FxLa3JgHJV-UR3WMYlsPYqUCYHDs5WrvDuUzYk0rFfRQ9pg9Tw7ZKGTiyOAZqaNZqej8YSbLarY42YXIvMRVGc5nix9X6novLer9FP9iv6ayg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98700,
-    "status": "CLAIMED",
-    "run_id": "47644831004",
-    "at": "2026-12-06T11:39:20.164851+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5787,6 +5770,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T11:31:46.040196+00:00",
       "run_id": "47644200894"
+    },
+    "98700": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9D%B4%EB%B9%84%EB%8D%B0-%ED%82%A4%EC%A6%88-%ED%99%94%EC%9E%A5%EC%8B%A4%EC%9A%A9-%EB%AC%BC%ED%8B%B0%EC%8A%88-%EC%BA%A1%ED%98%95-40%EB%A7%A4-9%EA%B0%9C-30%ED%95%A0%EC%9D%B8-ARORkMwP?from=write",
+      "posted_at_utc": "2026-12-06T11:37:24+00:00",
+      "product_id": "8502358197",
+      "item_id": "3469643955",
+      "vendor_item_id": "82511800403",
+      "at": "2026-12-06T11:39:41.643575+00:00",
+      "run_id": "47644831004"
     }
   },
   "skipped_non_coupang": 1859,
