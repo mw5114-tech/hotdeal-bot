@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98707,
-  "pending": [
-    {
-      "id": 98707,
-      "source_message_id": 98707,
-      "source_post_url": "https://t.me/jirum/98707",
-      "original_purchase_url": "https://link.coupang.com/a/jghmPy0Ins",
-      "title": "농심 사리면 110g 40개",
-      "source_text": "10,400원 (어미새)\n농심 사리면 110g 40개 10,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jghmPy0Ins\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10400,
-      "posted_at_utc": "2026-12-06T12:11:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5303,6 +5292,10 @@
     "98705": {
       "url": "https://blog.naver.com/mw5114/224506384837",
       "at": "2026-12-06T12:07:02.013664+00:00"
+    },
+    "98707": {
+      "url": "https://blog.naver.com/mw5114/224506391202",
+      "at": "2026-12-06T12:13:24.801918+00:00"
     }
   },
   "skipped": {
@@ -6310,12 +6303,7 @@
       "at": "2026-12-06T08:31:57.200963+00:00"
     }
   },
-  "in_flight": {
-    "id": 98707,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47647890057",
-    "at": "2026-12-06T12:12:41.167061+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
