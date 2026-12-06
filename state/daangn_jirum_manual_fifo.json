@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98631,
+  "last_scanned_id": 98633,
   "pending": [
     {
       "id": 98631,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/hkKpJHI0B8XZWJcan9x34MFLUVg2BY5rkiQkG77ebNrVxFyy85tsbJHNRvJk9Wyv7kdj0LnUHIWrd5ar4NHb5mV0VJ_7ZdiuNI8sicZZ3Rby8eoldUx0T9XBQzn8on_MRaMskTBrR7IobAFXn6FzzxT8z4d0B46QpKCPe5URR4w8IGS-kxGovwTYlm_TQbk_E71rBvW3Cwftj7t0-veJE3tKpMBT2IvyRTWT5CZ9a14DPuHdRLlKhitX-V-_dKNmDrvXLctYuFc2eMK6C1mDEeUa1W9BWwOUnPaQBaRBm0LGoOxCYfCkLggw9KYKecixRWwJ0ih3PO_d2KmEMES2Ug.jpg",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98633,
+      "source_post_url": "https://t.me/jirum/98633",
+      "original_purchase_url": "https://link.coupang.com/a/jfKhts1cDA",
+      "source_text": "6,900원 (뽐뿌)\n[쿠팡]모노픽 겨울 방한 목토시 프리미엄 넥워머 1+1 (6,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfKhts1cDA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-06T04:28:25+00:00",
+      "title": "[쿠팡]모노픽 겨울 방한 목토시 프리미엄 넥워머 1+1 (6,900원/무료)",
+      "sale_price_krw": 6900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Nqe3MQKm_36JCGIxiiXdO8NMKqtMgZZoO-Dtu9KRjWPEMcXWCilLZaOSpXmQKxXyYHMZbfFkRRUZ68p7E7Z4BUxVFp2zbd3BpgrPCfhgcPp_hx2Azwx5KO9bPoqzvQKAOf72WyNHDPVV3D_k5RE__7ibr0h_aZCASKFix5jjm3TznVco6RHIhohADZR2LzUS2gI33eX4JARaThwV2VTBroOKBaShW-6OfxxIZKJua052fisqW8cdzBkr2fgxL-PINsWPlUwnYlHfWzIq-k3vI8_SuFOmqIgBazTGAE2n073hUDBYYXWWhNXxy7apgl18kVnVY4UvQLZUg18E8SQjcg.jpg"
     }
   ],
   "in_flight": null,
@@ -5535,7 +5546,7 @@
       "run_id": "47606908330"
     }
   },
-  "skipped_non_coupang": 1820,
+  "skipped_non_coupang": 1821,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
