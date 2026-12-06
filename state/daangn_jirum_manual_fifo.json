@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98642,
-  "pending": [
-    {
-      "id": 98642,
-      "source_post_url": "https://t.me/jirum/98642",
-      "original_purchase_url": "https://link.coupang.com/a/jfTl926TeK",
-      "source_text": "9,970원 (어미새)\n(쿠팡) 마루코메 장국 48개 9,970원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfTl926TeK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T06:35:24+00:00",
-      "title": "(쿠팡) 마루코메 장국 48개",
-      "sale_price_krw": 9970,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/oCebfr397OpXdBhj8jFik_lmlReiw97M5tPFlv9gSMg5no9kY5mqgm9G_HxFqwFcJXfdJKQRDbtOVDlw5bzxgJYUMJ2qD2siI7FCY77dVhwlzic6VPDEF9JKW9r89sDxEQfwr_RKZi5lm7Y6Aw6XAaySASvYBEpvVOeM17Kk7Bpoa-yIn01K3VQ_6RKQ_WcSLtDTVjUnDcffgQIbZgesf15V6kuo4tlTwtwMQ7gZSCnhMIgpsOPv4noWrB9_GJqax64M0Vh1wq9NHN0Lxg0_bn_kGjXrDekbwjUrhfpdgIAbrg8JcaNXYOrb34zMDzRAK3AMeeVN1tuuy4ZFM-fEhA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98642,
-    "status": "CLAIMED",
-    "run_id": "47618698019",
-    "at": "2026-12-06T06:38:50.852811+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5576,6 +5559,16 @@
       "item_id": "4073246087",
       "vendor_item_id": null,
       "at": "2026-12-06T06:37:01.360529+00:00",
+      "run_id": "47618698019"
+    },
+    "98642": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BF%A0%ED%8C%A1-%EB%A7%88%EB%A3%A8%EC%BD%94%EB%A9%94-%EC%9E%A5%EA%B5%AD-48%EA%B0%9C-Pnny1znP?from=write",
+      "posted_at_utc": "2026-12-06T06:35:24+00:00",
+      "product_id": "8677035262",
+      "item_id": "26148263181",
+      "vendor_item_id": "93128275583",
+      "at": "2026-12-06T06:39:06.936614+00:00",
       "run_id": "47618698019"
     }
   },
