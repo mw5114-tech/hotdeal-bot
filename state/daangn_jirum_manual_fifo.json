@@ -3,16 +3,6 @@
   "last_scanned_id": 98627,
   "pending": [
     {
-      "id": 98626,
-      "source_post_url": "https://t.me/jirum/98626",
-      "original_purchase_url": "https://link.coupang.com/a/jfGbUSnYjY",
-      "source_text": "☆특가 7,680원\n신선 대란 1,560g 30구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfGbUSnYjY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T03:30:09+00:00",
-      "title": "신선 대란 1,560g 30구",
-      "sale_price_krw": 7680,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98627,
       "source_post_url": "https://t.me/jirum/98627",
       "original_purchase_url": "https://link.coupang.com/a/jfHsgF4QTc",
@@ -22,12 +12,7 @@
       "sale_price_krw": 9850
     }
   ],
-  "in_flight": {
-    "id": 98626,
-    "status": "CLAIMED",
-    "run_id": "47605076913",
-    "at": "2026-12-06T03:48:42.088148+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5515,6 +5500,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T02:47:49.182658+00:00",
       "run_id": "47599863550"
+    },
+    "98626": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8B%A0%EC%84%A0-%EB%8C%80%EB%9E%80-1560g-30%EA%B5%AC-1%EA%B0%9C-2%ED%95%A0%EC%9D%B8-Aqqy2loA?from=write",
+      "posted_at_utc": "2026-12-06T03:30:09+00:00",
+      "product_id": "9532199546",
+      "item_id": "28427484617",
+      "vendor_item_id": "91812656584",
+      "at": "2026-12-06T03:49:03.546730+00:00",
+      "run_id": "47605076913"
     }
   },
   "skipped_non_coupang": 1818,
