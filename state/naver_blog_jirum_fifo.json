@@ -3,16 +3,6 @@
   "last_scanned_id": 98788,
   "pending": [
     {
-      "id": 98785,
-      "source_message_id": 98785,
-      "source_post_url": "https://t.me/jirum/98785",
-      "original_purchase_url": "https://link.coupang.com/a/jg4w6v5AKy",
-      "title": "[쿠팡 해외직구] 카시오 웨이브셉터 솔라 남자시계",
-      "source_text": "88,360원 (FM코리아)\n[쿠팡 해외직구] 카시오 웨이브셉터 솔라 남자시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg4w6v5AKy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 88360,
-      "posted_at_utc": "2026-12-06T23:39:34+00:00"
-    },
-    {
       "id": 98786,
       "source_message_id": 98786,
       "source_post_url": "https://t.me/jirum/98786",
@@ -6528,5 +6518,29 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 98785,
+      "source_message_id": 98785,
+      "source_post_url": "https://t.me/jirum/98785",
+      "original_purchase_url": "https://link.coupang.com/a/jg4w6v5AKy",
+      "title": "[쿠팡 해외직구] 카시오 웨이브셉터 솔라 남자시계",
+      "source_text": "88,360원 (FM코리아)\n[쿠팡 해외직구] 카시오 웨이브셉터 솔라 남자시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg4w6v5AKy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 88360,
+      "posted_at_utc": "2026-12-06T23:39:34+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796601309,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8156868759",
+          "item_id": "23240396420",
+          "vendor_item_id": "90272828566"
+        },
+        "run_id": "47718435006"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
