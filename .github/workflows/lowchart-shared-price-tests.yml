@@ -9,6 +9,8 @@ on:
       - gh_only/lowchart_shared_bundle.py
       - gh_only/lowchart_sku_cache.py
       - gh_only/lowchart_denial_diagnostics.py
+      - gh_only/lowchart_deferred.py
+      - gh_only/test_lowchart_deferred.py
       - gh_only/test_lowchart_http_observations.py
       - gh_only/lowchart_chart_capture.py
       - gh_only/test_lowchart_sku_cache.py
@@ -43,4 +45,4 @@ jobs:
           python -m compileall -q gh_only/lowchart_shared_reference.py gh_only/lowchart_product_photo.py gh_only/default_deal_automation.py gh_only/test_lowchart_shared_reference.py
       - name: Regress exact-item prices, photo reuse, and both publishing queues (offline)
         run: |
-          python -m unittest -v gh_only.test_lowchart_http_observations gh_only.test_lowchart_chart_capture gh_only.test_lowchart_sku_cache gh_only.test_lowchart_shared_bundle gh_only.test_lowchart_shared_reference gh_only.test_lowchart_retry_cache gh_only.test_lowchart_price_reference gh_only.test_lowchart_product_photo gh_only.test_default_deal_automation gh_only.test_fallcent_high_reference gh_only.test_naver_blog_jirum gh_only.test_jirum_manual_queue gh_only.test_daangn_editor_probe
+          python -m unittest -v gh_only.test_lowchart_deferred gh_only.test_lowchart_http_observations gh_only.test_lowchart_chart_capture gh_only.test_lowchart_sku_cache gh_only.test_lowchart_shared_bundle gh_only.test_lowchart_shared_reference gh_only.test_lowchart_retry_cache gh_only.test_lowchart_price_reference gh_only.test_lowchart_product_photo gh_only.test_default_deal_automation gh_only.test_fallcent_high_reference gh_only.test_naver_blog_jirum gh_only.test_jirum_manual_queue gh_only.test_daangn_editor_probe

@@ -208,7 +208,7 @@ def fetch_one(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
     for a particular runner, so do not spin, change IP, or bypass access
     restrictions. The second channel may independently read 200 and share.
     """
-    delays = ((0, 3, 7, 14)
+    delays = ((0, 7, 14, 21)
               if os.getenv("JIRUM_LOWCHART_403_RETRY_ENABLED") == "true"
               else (0,))
     sleeper = sleeper or time.sleep

@@ -203,7 +203,7 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
 def lookup_exact_item_photo(identity: dict, telegram_title: str,
                             opener=None, *, sleeper=None, ready=None) -> dict:
     """Only retry a public exact-item 403, bounded by four total attempts."""
-    delays = ((0, 3, 7, 14)
+    delays = ((0, 7, 14, 21)
               if os.getenv("JIRUM_LOWCHART_403_RETRY_ENABLED") == "true"
               else (0,))
     sleeper = sleeper or time.sleep

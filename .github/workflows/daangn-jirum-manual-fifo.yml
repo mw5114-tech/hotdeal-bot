@@ -19,6 +19,7 @@ on:
 # The called Naver workflow needs repository contents:write for its OWN state.
 permissions:
   contents: write
+  actions: write
 
 jobs:
   forward-to-naver-main:

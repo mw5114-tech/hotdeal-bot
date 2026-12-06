@@ -4,6 +4,10 @@ on:
   # Oracle's event bridge is the primary trigger.
   workflow_dispatch:
     inputs:
+      retry_wakeup:
+        required: false
+        default: false
+        type: boolean
       source_post_id:
         description: 'Oracle Telegram event post ID (optional)'
         required: false
@@ -30,6 +34,10 @@ on:
   # Its compatibility entrypoint calls this one with the SAME safety flags.
   workflow_call:
     inputs:
+      retry_wakeup:
+        required: false
+        default: false
+        type: boolean
       source_post_id:
         required: false
         type: string
@@ -41,6 +49,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   smoke-dispatch-only:
@@ -60,7 +69,7 @@ jobs:
   # the Naver scan itself was green. This prevents duplicate scans and
   # isolates the two backup schedules.
   daangn-cafe-independent:
-    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push'
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push' && inputs.retry_wakeup != true
     uses: ./.github/workflows/daangn-cafe-restored.yml
     with:
       source_post_id: ${{ inputs.source_post_id }}
@@ -69,7 +78,7 @@ jobs:
 
   # Busan has its own FIFO, 30% gate and mandatory members-only editor guard.
   daangn-busan-over30:
-    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push'
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push' && inputs.retry_wakeup != true
     uses: ./.github/workflows/daangn-cafe-busan-over30.yml
     with:
       source_post_id: ${{ inputs.source_post_id }}
@@ -87,6 +96,8 @@ jobs:
     concurrency:
       group: naver-blog-jirum-state-and-publisher
       cancel-in-progress: false
+    outputs:
+      lowchart_retry_due: ${{ steps.lowchart_wakeup.outputs.due }}
     env:
       GH_STATE_TOKEN: ${{ github.token }}
       NAVER_BLOG_STORAGE_STATE_JSON: ${{ secrets.NAVER_BLOG_STORAGE_STATE_JSON }}
@@ -114,9 +125,10 @@ jobs:
       # Public Fallcent NAME search when exact Lowchart price is unavailable.
       # Similar SKU price is labelled reference only, never a discount basis.
       JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED: 'true'
-      # Retry exact Lowchart 403 only (4 attempts, 3/7/14s backoff).
+      # Retry exact Lowchart 403 only (4 attempts, 7/14/21s backoff).
       # A verified success is separately shared through the cache branch.
       JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'
+      JIRUM_LOWCHART_DEFERRED_ENABLED: 'true'
       # Share verified Lowchart title, photo bytes and original native
       # chart PNG between independent channel jobs. Disable unrelated
       # search-first image fallbacks; never trade identity for volume.
@@ -187,3 +199,31 @@ jobs:
           path: naver-blog-one-draft/
           retention-days: 1
           if-no-files-found: ignore
+      - name: Export only newly parked retry deadlines
+        id: lowchart_wakeup
+        if: always() && !cancelled()
+        run: python -m gh_only.lowchart_deferred naver
+
+  lowchart-retry-timer:
+    needs: naver-blog-fifo
+    if: always() && !cancelled() && needs.naver-blog-fifo.outputs.lowchart_retry_due != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    permissions:
+      actions: write
+      contents: read
+    # NO concurrency group: sleeping never holds the channel's publishing lock.
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RETRY_DUE: ${{ needs.naver-blog-fifo.outputs.lowchart_retry_due }}
+    steps:
+      - name: Wait outside publishing lock, then wake normal serialized worker
+        shell: bash
+        run: |
+          set -euo pipefail
+          for due in $RETRY_DUE; do
+            [[ "$due" =~ ^[0-9]{10}$ ]] || exit 2
+            now=$(date +%s)
+            if (( due > now )); then sleep "$((due-now))"; fi
+            gh workflow run naver-blog-auto-main.yml --repo "$GITHUB_REPOSITORY" --ref main -f retry_wakeup=true
+          done

@@ -32,6 +32,7 @@ on:
       - 'manual/trigger-jirum-recovery.txt'
 permissions:
   contents: write
+  actions: write
 jobs:
   smoke:
     if: github.ref == 'refs/heads/main' && inputs.smoke_test == true
@@ -50,6 +51,8 @@ jobs:
     concurrency:
       group: daangn-restored-fifo
       cancel-in-progress: false
+    outputs:
+      lowchart_retry_due: ${{ steps.lowchart_wakeup.outputs.due }}
     env:
       GH_STATE_TOKEN: ${{ github.token }}
       DAANGN_CAFE_RESTORED: 'true'
@@ -74,9 +77,10 @@ jobs:
       # Public Fallcent NAME search when exact Lowchart price is unavailable.
       # Similar SKU price is labelled reference only, never a discount basis.
       JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED: 'true'
-      # Retry exact Lowchart 403 only (4 attempts, 3/7/14s backoff).
+      # Retry exact Lowchart 403 only (4 attempts, 7/14/21s backoff).
       # A verified success is separately shared through the cache branch.
       JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'
+      JIRUM_LOWCHART_DEFERRED_ENABLED: 'true'
       # First transient 403 stays queued until one later run / shared bundle.
       # Wrong-item and unverified photos remain blocked.
       DAANGN_LOWCHART_TRANSIENT_RETRY_ONCE: 'true'
@@ -164,3 +168,31 @@ jobs:
           path: jirum-manual-one-draft/
           retention-days: 1
           if-no-files-found: ignore
+      - name: Export only newly parked retry deadlines
+        id: lowchart_wakeup
+        if: always() && !cancelled()
+        run: python -m gh_only.lowchart_deferred cafe
+
+  lowchart-retry-timer:
+    needs: daangn-independent
+    if: always() && !cancelled() && needs.daangn-independent.outputs.lowchart_retry_due != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    permissions:
+      actions: write
+      contents: read
+    # NO concurrency group: sleeping never holds the channel's publishing lock.
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RETRY_DUE: ${{ needs.daangn-independent.outputs.lowchart_retry_due }}
+    steps:
+      - name: Wait outside publishing lock, then wake normal serialized worker
+        shell: bash
+        run: |
+          set -euo pipefail
+          for due in $RETRY_DUE; do
+            [[ "$due" =~ ^[0-9]{10}$ ]] || exit 2
+            now=$(date +%s)
+            if (( due > now )); then sleep "$((due-now))"; fi
+            gh workflow run daangn-cafe-restored.yml --repo "$GITHUB_REPOSITORY" --ref main
+          done

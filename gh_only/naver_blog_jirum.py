@@ -19,6 +19,7 @@ from urllib import error
 from urllib.parse import parse_qs, urlsplit
 
 from gh_only import jirum_manual_queue as old
+from gh_only import lowchart_deferred as retry_queue
 from gh_only.default_deal_automation import enrich_deal, UnresolvedSourceIdentity
 from gh_only.pipeline import fetch_public_html, enrich_posts
 
@@ -143,6 +144,7 @@ def validate_state(s: dict) -> None:
     ):
         raise ValueError("NAVER_FIFO_BAD_IDS")
     old.validate_archive_watermark(s)
+    retry_queue.validate(s)
     done, skipped = s.get("published"), s.get("skipped")
     if not isinstance(done, dict) or not isinstance(skipped, dict):
         raise ValueError("NAVER_FIFO_BAD_AUDIT")
@@ -292,7 +294,10 @@ def scan(store: Store):
                 continue
         discovered = old.collect_since(s["last_scanned_id"], fetch_public_html, old.older_html)
         added, expired = ingest(s, discovered)
-        if archived or added or expired or discovered:
+        promoted = retry_queue.promote(s, fresh=source_fresh,
+            expire_row=lambda state, row: state["skipped"].__setitem__(str(row["id"]), {"reason": "STALE_OR_UNKNOWN_TIMESTAMP", "at": now_utc()}),
+            max_pending=MAX_PENDING) if retry_queue.enabled() else False
+        if archived or added or expired or discovered or promoted:
             try:
                 store.write(s, sha, "state: Naver scan, quarantine stale claim and expire old deals")
             except NaverStateConflict:
@@ -527,6 +532,9 @@ def prepare_next(store: Store):
     tag = os.environ.get("COUPANG_PARTNER_LPTAG", "")
     if not tag:
         raise RuntimeError("NAVER_OWNER_TAG_MISSING")
+    if retry_queue.enabled() and source.get(retry_queue.MARK, {}).get("phase") == "retry":
+        s = retry_queue.reserve_retry(store, s)
+        source = s["pending"][0]
     # Isolate every item's draft and image in a multi-post run.
     return make_article(source, DRAFT_DIR / str(source["id"]), tag=tag)
 
@@ -911,6 +919,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         "max_elapsed_seconds": BATCH_MAX_ELAPSED_SECONDS,
     }))
     identity_skips = set()
+    parked_ids = set()
     # Allow bounded pre-submit identity retries without consuming the
     # six-success publication cap. A one-item manual batch is unchanged.
     for _ in range(max_posts * 2 if max_posts > 1 else 1):
@@ -953,6 +962,9 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
             print("NAVER_BATCH_TIME_BUDGET_STOP")
             break
         oldest_id = state["pending"][0]["id"]
+        if oldest_id in parked_ids:
+            print("NAVER_DEFERRED_STALE_READ_SAFE_STOP")
+            break
         print("NAVER_BATCH_NEXT " + json.dumps({
             "source_id": oldest_id,
             "completed_in_run": len(published_ids),
@@ -963,6 +975,12 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         # The next GET may still show the old blob for a few seconds.
         try:
             receipt = publish_one(store, with_receipt=True)
+        except retry_queue.DeferredLowchart as exc:
+            if exc.source_id != oldest_id:
+                raise RuntimeError("NAVER_DEFERRED_SOURCE_CHANGED")
+            retry_queue.park_head(store, exc)
+            parked_ids.add(oldest_id)
+            continue
         except UnresolvedSourceIdentity as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_IDENTITY_SOURCE_CHANGED")

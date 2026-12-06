@@ -232,7 +232,10 @@ def enrich_deal(deal: dict, output_dir: Path,
     sale = deal.get("sale_price_krw")
     link = deal.get("original_purchase_url") or ""
     fallback_title = normalized_title(deal.get("source_text") or "") or deal.get("title")
-    identity = resolver(link)
+    from gh_only.lowchart_deferred import DeferredLowchart, enabled as deferred_enabled, exact_identity
+    retry_marker = deal.get("lowchart_retry") if deferred_enabled() else None
+    cache_only = bool(retry_marker and retry_marker["phase"] == "cache")
+    identity = exact_identity(retry_marker["identity"]) if retry_marker else resolver(link)
     # Only production resolver: injected/offline resolvers remain network-free.
     if (resolver is resolve_identity and identity.get("status") == "EXACT_ITEM_ID_MISSING"):
         from gh_only.lowchart_option_recovery import recover_identity
@@ -264,14 +267,16 @@ def enrich_deal(deal: dict, output_dir: Path,
         if not cache_first:
             return None
         from gh_only.lowchart_shared_bundle import recover_bundle
-        shared = recover_bundle(source_id, identity, output_dir, wait=False)
+        shared = recover_bundle(source_id, identity, output_dir, wait=False, **({"require_chart": True} if cache_only else {}))
         if (shared is not None
                 and validated_history(shared["history"], p, i, shared["title"]) is not None):
             print("LOWCHART_CACHE_FIRST_HIT source_id=" + str(source_id))
             return shared
         return None
 
-    cached = read_ready_bundle() or read_sku_bundle()
+    cached = read_ready_bundle() or read_sku_bundle(after_403=cache_only)
+    if cache_only and (cached is None or cached.get("chart_path") is None):
+        raise DeferredLowchart(source_id, identity)
     # Prefer Naver as the initial collector on an explicit joint dispatch;
     # independent backups retain their normal collection path.
     if (cached is None and cache_first and sku_enabled
@@ -330,6 +335,11 @@ def enrich_deal(deal: dict, output_dir: Path,
             cached = read_ready_bundle() or read_sku_bundle(after_403=True)
             if cached is not None:
                 og = cached_og(cached)
+    if (deferred_enabled() and using_public_lowchart and cached is None
+            and og.get("http_status") == 403
+            and identity.get("status") == "EXACT_ITEM_IDENTIFIED"):
+        # Do not repeat the denied identical page as a separate price request.
+        raise DeferredLowchart(source_id, identity, og.get("retry_after_seconds"))
     lowchart_unlisted = (og.get("http_status") == 200
                          and og.get("status") == "LOWCHART_CONFIRMED_UNLISTED_200")
     og_title = og.get("og_title") if isinstance(og.get("og_title"), str) else None

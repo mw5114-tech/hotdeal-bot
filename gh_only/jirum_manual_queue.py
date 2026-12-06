@@ -23,6 +23,8 @@ from gh_only.pipeline import enrich_posts, fetch_public_html, read_public_telegr
 from gh_only.daangn_editor_probe import read_one_draft
 from gh_only.official_link_receipts import load_receipt
 
+from gh_only import lowchart_deferred as retry_queue
+
 STATE_PATH = "state/daangn_jirum_manual_fifo.json"
 BUSAN_STATE_PATH = "state/daangn_busan_over30_fifo.json"
 
@@ -154,7 +156,7 @@ def validate_archive_watermark(state: dict) -> None:
         return
     cutoff = state["archived_through_id"]
     if (type(cutoff) is not int or not 0 <= cutoff <= state["last_scanned_id"]
-            or any(row["id"] <= cutoff for row in state["pending"])):
+            or any(row["id"] <= cutoff for row in state["pending"] + state.get(retry_queue.KEY, []))):
         raise ValueError("FIFO_ARCHIVED_WATERMARK_REPLAY_CONFLICT")
 
 
@@ -168,8 +170,9 @@ def plan_fifo_archive(state: dict, *, reference=None, trigger_bytes=FIFO_ARCHIVE
         return state, None
     now = reference or datetime.now(timezone.utc)
     cutoff = state["last_scanned_id"] - FIFO_ARCHIVE_KEEP_SOURCE_IDS
-    if state["pending"]:
-        cutoff = min(cutoff, min(row["id"] for row in state["pending"]) - 1)
+    live_rows = state["pending"] + state.get(retry_queue.KEY, [])
+    if live_rows:
+        cutoff = min(cutoff, min(row["id"] for row in live_rows) - 1)
     compact = json.loads(json.dumps(state, ensure_ascii=False))
     moved = {}
     for bucket in ("published", "skipped", "skipped_expired",
@@ -525,6 +528,7 @@ def validate_state(s: dict) -> None:
     if ids != sorted(set(ids)):
         raise ValueError("UNSORTED_OR_DUPLICATE_FIFO")
     validate_archive_watermark(s)
+    retry_queue.validate(s)
     published = s.get("published")
     if not isinstance(published, dict) or any(str(i) in published for i in ids):
         raise ValueError("PUBLISHED_ITEM_STILL_QUEUED")
@@ -974,6 +978,15 @@ def scan(store: GithubState, latest_fetch=fetch_public_html,
                 except Exception as exc:
                     print("JIRUM_SOURCE_TIMESTAMP_PROBE_UNAVAILABLE " + type(exc).__name__)
         new, expired = expire_pending(new)
+    if retry_queue.enabled():
+        def expire_deferred(state, row):
+            state.setdefault("skipped_expired", {})[str(row["id"])] = {
+                "status": freshness_status(row), "source_post_url": row["source_post_url"],
+                "source_title": row.get("title", "")[:180],
+                "posted_at_utc": row.get("posted_at_utc"), "at": now_utc(),
+            }
+        retry_queue.promote(new, fresh=lambda row: freshness_status(row) == "FRESH",
+            expire_row=expire_deferred, max_pending=MAX_PENDING)
     if new != s:
         store.write(new, sha, "state: checkpoint new Jirum messages, freshness and FIFO")
     block = new.get("kakao_auth_block")
@@ -1297,6 +1310,7 @@ def build_next(s: dict) -> dict:
         "sale_price_krw": row["sale_price_krw"],
         "image_provenance": row.get("image_provenance"),
         "image_url_candidate": row.get("image_url_candidate"),
+        **({retry_queue.MARK: row[retry_queue.MARK]} if retry_queue.MARK in row else {}),
     }, DRAFT_DIR,
         session_secret=os.getenv("KAKAO_DEV_STORAGE_STATE_JSON", ""),
         owner_tag=os.getenv("COUPANG_PARTNER_LPTAG", ""))
@@ -1630,6 +1644,7 @@ def publish_pending(store: GithubState, *, drain: bool = False,
     image_skip_receipts = {}
     skip_receipts = {}
     published_receipts = {}
+    parked_ids = set()
     while True:
         if verified_checkpoint_state is not None:
             # Use the confirmed snapshot once; do not rebuild a skipped deal
@@ -1712,6 +1727,9 @@ def publish_pending(store: GithubState, *, drain: bool = False,
         # guard may already contain a missing-price item. Verify its durable
         # skip before touching the next product. Never clear an active claim.
         head = state["pending"][0]
+        if head["id"] in parked_ids:
+            print("DAANGN_DEFERRED_STALE_READ_SAFE_STOP")
+            return 0
         if not valid_source_sale_price(head.get("sale_price_krw")):
             source_id = head["id"]
             verified_checkpoint_state = archive_unverifiable(store, source_id, "PRICE_NOT_FOUND")
@@ -1721,7 +1739,17 @@ def publish_pending(store: GithubState, *, drain: bool = False,
             continue
 
         try:
+            if retry_queue.enabled() and head.get(retry_queue.MARK, {}).get("phase") == "retry":
+                state = retry_queue.reserve_retry(store, state)
             article = build_next(state)  # Full evidence validation before claim.
+        except retry_queue.DeferredLowchart as exc:
+            if exc.source_id != head["id"]:
+                raise RuntimeError("DAANGN_DEFERRED_SOURCE_CHANGED")
+            verified_checkpoint_state = retry_queue.park_head(store, exc)
+            parked_ids.add(exc.source_id)
+            if not drain:
+                return 0
+            continue
         except RuntimeError as exc:
             from gh_only.default_deal_automation import UnresolvedSourceIdentity
             if isinstance(exc, UnresolvedSourceIdentity):

@@ -33,7 +33,7 @@ class LowchartRetryAndCacheTests(unittest.TestCase):
                           sleeper=waits.append)
         self.assertEqual(o["observed_average_krw"], 15460)
         self.assertEqual(len(requests), 3)
-        self.assertEqual(waits, [3, 7])
+        self.assertEqual(waits, [7, 14])
 
     def test_price_persistent_403_stops_with_bounded_audit(self):
         waits = []
@@ -43,7 +43,7 @@ class LowchartRetryAndCacheTests(unittest.TestCase):
             o = fetch_one(NEW_PID, NEW_IID, (), 11350,
                           sleeper=waits.append)
         self.assertEqual(once.call_count, 4)
-        self.assertEqual(waits, [3, 7, 14])
+        self.assertEqual(waits, [7, 14, 21])
         self.assertTrue(o["retry_exhausted"])
         self.assertEqual(o["http_403_attempts"], 4)
 
@@ -60,7 +60,7 @@ class LowchartRetryAndCacheTests(unittest.TestCase):
             o = lookup_exact_item_photo(identity, NEW_NAME,
                                         sleeper=delays.append)
         self.assertEqual(once.call_count, 2)
-        self.assertEqual(delays, [3])
+        self.assertEqual(delays, [7])
         self.assertEqual(o["_verified_public_item_html"], good["_verified_public_item_html"])
 
     def test_photo_no_retry_on_other_status_or_on_disabled_policy(self):
