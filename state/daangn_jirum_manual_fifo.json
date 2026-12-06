@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98707,
-  "pending": [
-    {
-      "id": 98707,
-      "source_post_url": "https://t.me/jirum/98707",
-      "original_purchase_url": "https://link.coupang.com/a/jghmPy0Ins",
-      "source_text": "10,400원 (어미새)\n농심 사리면 110g 40개 10,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jghmPy0Ins\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T12:11:25+00:00",
-      "title": "농심 사리면 110g 40개",
-      "sale_price_krw": 10400,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/rkjbNsGoq3ww2M2zkMn5dftjtDO09fF5BXqXiILzP5afpav-SvlYLDDRhEr5p5e5jxq1r99SMQVcaW4nPCibPk0lX9xPl5qg_pNATWw6cc61vcO0fob78SspFmwmO3CLsX6k8Yt8m0LoCy5M3V6Ysr0Ou1Fkd0pkm869sEGlP3MtDH9-W4lfQ3IYmrFfJMpcO58OXXT_Am3fpjFVZJ8KrMSOmfO2ONsEk-R4aRjfvlqjCyUYaeSBwQSWRyWwrctde_FwcFKW4GkBtk2tr9ybNIsuxaq19oUVZRLZnf3Bj-uYzZnff5LpjzIocmKAjyc-R0KOk5U9yPX7Ipkitgpr7g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98707,
-    "status": "CLAIMED",
-    "run_id": "47647890057",
-    "at": "2026-12-06T12:12:43.132444+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5817,6 +5800,16 @@
       "vendor_item_id": "3951576075",
       "at": "2026-12-06T12:06:39.897073+00:00",
       "run_id": "47647333885"
+    },
+    "98707": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EB%A9%B4-110g-40%EA%B0%9C-2%ED%95%A0%EC%9D%B8-j8axogQA?from=write",
+      "posted_at_utc": "2026-12-06T12:11:25+00:00",
+      "product_id": "4706643916",
+      "item_id": "43450639",
+      "vendor_item_id": "3067952713",
+      "at": "2026-12-06T12:13:01.173555+00:00",
+      "run_id": "47647890057"
     }
   },
   "skipped_non_coupang": 1863,
