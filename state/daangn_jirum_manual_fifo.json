@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98754,
-  "pending": [
-    {
-      "id": 98754,
-      "source_post_url": "https://t.me/jirum/98754",
-      "original_purchase_url": "https://link.coupang.com/a/jgEN2HU2kC",
-      "source_text": "4,590원 (아카라이브)\n닥터유 다이제 오리지널, 351g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgEN2HU2kC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T17:39:25+00:00",
-      "title": "닥터유 다이제 오리지널, 351g, 2개",
-      "sale_price_krw": 4590,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qLADJvhTgIFrDgqv4eRyazyes0km5jNVSDLQz0GCmYWIDOj99R0WAjhC1On0u3UmMrGm7vb_7GjNe-U5T82XLHbTqm6SwyALBvgzz9jFSFQ5XetWaJJS-eEg8d-eAS39cVgznR0NoOkiW8jhVHQo_48q0hpR71ROuND4IzevNRgPqT9aFVmtN4LqLcJyNfKSMDDe1Ip1DjxaZRaGynxI1IR9IC97JlgVKCEagWMU3LVMgPyfqP_rFs2TpN6Yk8GMVVBwtVSVPNdATZfS0lg8WeJJEoB8dMYc9F8PAca1OoNkfE6z02R76cpcdN10lG_Mp4Alp3eADsSFCzHM0PZxhA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98754,
-    "status": "CLAIMED",
-    "run_id": "47680470122",
-    "at": "2026-12-06T17:41:02.414651+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5907,6 +5890,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T16:12:50.547750+00:00",
       "run_id": "47671459457"
+    },
+    "98754": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A5%ED%84%B0%EC%9C%A0-%EB%8B%A4%EC%9D%B4%EC%A0%9C-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-351g-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9RWNqj?from=write",
+      "posted_at_utc": "2026-12-06T17:39:25+00:00",
+      "product_id": "24081123",
+      "item_id": "3790537802",
+      "vendor_item_id": "85129877300",
+      "at": "2026-12-06T17:41:23.371962+00:00",
+      "run_id": "47680470122"
     }
   },
   "skipped_non_coupang": 1898,
