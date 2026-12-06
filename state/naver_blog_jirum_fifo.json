@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98765,
-  "pending": [],
+  "pending": [
+    {
+      "id": 98763,
+      "source_message_id": 98763,
+      "source_post_url": "https://t.me/jirum/98763",
+      "original_purchase_url": "https://link.coupang.com/a/jgZXCGMmxU",
+      "title": "[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계",
+      "source_text": "68,370원 (FM코리아)\n[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZXCGMmxU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 68370,
+      "posted_at_utc": "2026-12-06T22:35:32+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796597047,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "5923568212",
+          "item_id": "10506559578",
+          "vendor_item_id": "95637273944"
+        },
+        "run_id": "47711075228"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6411,29 +6435,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 98763,
-      "source_message_id": 98763,
-      "source_post_url": "https://t.me/jirum/98763",
-      "original_purchase_url": "https://link.coupang.com/a/jgZXCGMmxU",
-      "title": "[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계",
-      "source_text": "68,370원 (FM코리아)\n[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZXCGMmxU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 68370,
-      "posted_at_utc": "2026-12-06T22:35:32+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796597047,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5923568212",
-          "item_id": "10506559578",
-          "vendor_item_id": "95637273944"
-        },
-        "run_id": "47711075228"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 98764,
       "source_message_id": 98764,
