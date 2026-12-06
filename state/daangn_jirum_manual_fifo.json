@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98579,
-  "pending": [
-    {
-      "id": 98579,
-      "source_post_url": "https://t.me/jirum/98579",
-      "original_purchase_url": "https://link.coupang.com/a/jfvlxBqPSK",
-      "source_text": "11,050원 (뽐뿌)\n새우깡, 400g, 3개(11,050원/와우무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfvlxBqPSK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T00:59:25+00:00",
-      "title": "새우깡, 400g, 3개(11,050원/와우무배)",
-      "sale_price_krw": 11050,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/FIsTl9aqKlYckl3JF4QvtHihCEhOhC8KOwg4fX_ZttjhcvZleRon7e7LxjxH4GSu-JxrGEmErtuJfgysBVRKhZ98Oo7dMXpHvGMbnKUaLgrOcEmFlkdSDiBXDzCr_TmSyecRYMw8IPS7d_JmmM7Z6pEO-bv1KJQiJ0WitBKT9FRh0D55QFcOXvRL6MJcLZWwrSOoatwtxoFhkxTSqR3uAwWmFjzcKorpp9GwUAwq41d6uJ20yzY0K5pF45Ne6C-0j4BXu_Akl_zNCuZyu6B7nXXt40z-TYUNZyVsvpLoWw6tEGFVhehMd0NNdcx36aDvFPHruLMqdmUQKB86Y6NQdQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98579,
-    "status": "CLAIMED",
-    "run_id": "47590556757",
-    "at": "2026-12-06T01:03:59.127962+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5386,6 +5369,16 @@
       "item_id": "19002895617",
       "vendor_item_id": "86127822336",
       "at": "2026-12-06T01:03:45.009646+00:00",
+      "run_id": "47590556757"
+    },
+    "98579": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%88%EC%9A%B0%EA%B9%A1-400g-3%EA%B0%9C-20%ED%95%A0%EC%9D%B8-P5aq95XP?from=write",
+      "posted_at_utc": "2026-12-06T00:59:25+00:00",
+      "product_id": "94817",
+      "item_id": "4028984",
+      "vendor_item_id": "84993763431",
+      "at": "2026-12-06T01:04:19.341566+00:00",
       "run_id": "47590556757"
     }
   },
