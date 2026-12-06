@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98731,
-  "pending": [
-    {
-      "id": 98731,
-      "source_post_url": "https://t.me/jirum/98731",
-      "original_purchase_url": "https://link.coupang.com/a/jgt8KbvnfU",
-      "source_text": "☆특가 20,720원\n필라델피아 치즈케익 플레인 (냉동) 794g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgt8KbvnfU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T15:09:07+00:00",
-      "title": "필라델피아 치즈케익 플레인 (냉동) 794g",
-      "sale_price_krw": 20720
-    }
-  ],
-  "in_flight": {
-    "id": 98731,
-    "status": "CLAIMED",
-    "run_id": "47665208424",
-    "at": "2026-12-06T15:10:50.835424+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5845,6 +5830,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T12:34:53.458741+00:00",
       "run_id": "47649836291"
+    },
+    "98731": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84-%EC%B9%98%EC%A6%88%EC%BC%80%EC%9D%B5-%ED%94%8C%EB%A0%88%EC%9D%B8-%EB%83%89%EB%8F%99-794g-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-Pnn7bpDP?from=write",
+      "posted_at_utc": "2026-12-06T15:09:07+00:00",
+      "product_id": "50777145",
+      "item_id": "380699947",
+      "vendor_item_id": null,
+      "at": "2026-12-06T15:11:09.029787+00:00",
+      "run_id": "47665208424"
     }
   },
   "skipped_non_coupang": 1882,
