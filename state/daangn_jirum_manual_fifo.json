@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98692,
-  "pending": [
-    {
-      "id": 98692,
-      "source_post_url": "https://t.me/jirum/98692",
-      "original_purchase_url": "https://link.coupang.com/a/jgbNwnJMjc",
-      "source_text": "☆특가 8,760원\n삼립 추억의 옛날 꿀호떡 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgbNwnJMjc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T10:52:27+00:00",
-      "title": "삼립 추억의 옛날 꿀호떡 1.12kg",
-      "sale_price_krw": 8760
-    }
-  ],
-  "in_flight": {
-    "id": 98692,
-    "status": "CLAIMED",
-    "run_id": "47640788022",
-    "at": "2026-12-06T10:54:29.805241+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5754,6 +5739,16 @@
       "item_id": "2750656737",
       "vendor_item_id": null,
       "at": "2026-12-06T10:53:56.689732+00:00",
+      "run_id": "47640788022"
+    },
+    "98692": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-%EC%B6%94%EC%96%B5%EC%9D%98-%EC%98%9B%EB%82%A0-%EA%BF%80%ED%98%B8%EB%96%A1-112kg-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-P1XW5KwA?from=write",
+      "posted_at_utc": "2026-12-06T10:52:27+00:00",
+      "product_id": "192137590",
+      "item_id": "549656348",
+      "vendor_item_id": null,
+      "at": "2026-12-06T10:54:48.840883+00:00",
       "run_id": "47640788022"
     }
   },
