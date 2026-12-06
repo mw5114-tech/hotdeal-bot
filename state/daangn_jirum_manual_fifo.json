@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98765,
-  "pending": [
-    {
-      "id": 98763,
-      "source_post_url": "https://t.me/jirum/98763",
-      "original_purchase_url": "https://link.coupang.com/a/jgZXCGMmxU",
-      "source_text": "68,370원 (FM코리아)\n[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZXCGMmxU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T22:35:32+00:00",
-      "title": "[쿠팡 해외직구] 시티즌 레그노 KM1-211-71 청판 남자시계",
-      "sale_price_krw": 68370,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/JIja_9D1EGE_4AVSrkE6Aw0SbQvwX3pxrHxSEHWUKXSoaghI3_h77X29LEHQQb6GOLUqPyJycwHiY0LZZV1mDnABxthC1dyvcpds2_wwHiCqrxsAFruVKytolAueBtxste1CNJELa2QrZFnsYbNbpSdoNc-Iy3RmRJvgvucOwpswkb7b1f8R-OW6MrYUAjjzeMgvJdCWAM9pO5bX2c_8yd_xyNAWvD_OPjyoUXrUILrz7Y4K4i5Gds1TIiWQd0-s0Re3vzmJnE9XK9bocpY2foajVa7VOS7tlq0d7vYB26CXHkyIcuKrrebFqtO4cCwvtEtbB_XW7BZVw28M0l1rtA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796596999,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5923568212",
-          "item_id": "10506559578",
-          "vendor_item_id": "95637273944"
-        },
-        "run_id": "47711075228"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98763,
-    "status": "CLAIMED",
-    "run_id": "47711812149",
-    "at": "2026-12-06T22:45:10.411228+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5990,6 +5960,16 @@
       "vendor_item_id": "3004845287",
       "at": "2026-12-06T22:37:06.636737+00:00",
       "run_id": "47711075228"
+    },
+    "98763": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BF%A0%ED%8C%A1-%ED%95%B4%EC%99%B8%EC%A7%81%EA%B5%AC-%EC%8B%9C%ED%8B%B0%EC%A6%8C-%EB%A0%88%EA%B7%B8%EB%85%B8-KM1-211-71-%EC%B2%AD%ED%8C%90-%EB%82%A8%EC%9E%90%EC%8B%9C%EA%B3%84-dJ3gWlWj?from=write",
+      "posted_at_utc": "2026-12-06T22:35:32+00:00",
+      "product_id": "5923568212",
+      "item_id": "10506559578",
+      "vendor_item_id": "95637273944",
+      "at": "2026-12-06T22:45:26.574972+00:00",
+      "run_id": "47711812149"
     }
   },
   "skipped_non_coupang": 1900,
