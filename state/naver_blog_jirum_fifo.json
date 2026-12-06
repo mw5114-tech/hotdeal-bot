@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98747,
-  "pending": [
-    {
-      "id": 98744,
-      "source_message_id": 98744,
-      "source_post_url": "https://t.me/jirum/98744",
-      "original_purchase_url": "https://link.coupang.com/a/jgwek7v8bk",
-      "title": "[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)",
-      "source_text": "20,900원 (딜바다)\n[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgwek7v8bk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 20900,
-      "posted_at_utc": "2026-12-06T15:39:24+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "last_scanned_id": 98753,
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6354,6 +6342,10 @@
     "98713": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-06T15:10:00.684690+00:00"
+    },
+    "98744": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-06T17:29:03.988221+00:00"
     }
   },
   "in_flight": null,
