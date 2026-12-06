@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98646,
-  "pending": [
-    {
-      "id": 98646,
-      "source_message_id": 98646,
-      "source_post_url": "https://t.me/jirum/98646",
-      "original_purchase_url": "https://link.coupang.com/a/jfUIjCCj0e",
-      "title": "HP 하이퍼엑스 오멘 24인치 fhd 240hz 게이밍 모니터",
-      "source_text": "141,940원 (아카라이브)\nHP 하이퍼엑스 오멘 24인치 fhd 240hz 게이밍 모니터\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfUIjCCj0e\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 141940,
-      "posted_at_utc": "2026-12-06T06:54:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5211,6 +5200,10 @@
     "98644": {
       "url": "https://blog.naver.com/mw5114/224506103892",
       "at": "2026-12-06T06:59:53.636252+00:00"
+    },
+    "98646": {
+      "url": "https://blog.naver.com/mw5114/224506104800",
+      "at": "2026-12-06T07:00:53.530453+00:00"
     }
   },
   "skipped": {
@@ -6214,12 +6207,7 @@
       "at": "2026-12-06T06:59:04.880006+00:00"
     }
   },
-  "in_flight": {
-    "id": 98646,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47620251267",
-    "at": "2026-12-06T07:00:07.460435+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
