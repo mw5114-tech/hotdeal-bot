@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98766,
-  "pending": [
-    {
-      "id": 98766,
-      "source_post_url": "https://t.me/jirum/98766",
-      "original_purchase_url": "https://link.coupang.com/a/jg0JbGRSmG",
-      "source_text": "☆특가 5,950원\n물하나 지리산 eco 생수 무라벨, 500ml, 40개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg0JbGRSmG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T22:45:09+00:00",
-      "title": "물하나 지리산 eco 생수 무라벨, 500ml, 40개",
-      "sale_price_krw": 5950
-    }
-  ],
-  "in_flight": {
-    "id": 98766,
-    "status": "CLAIMED",
-    "run_id": "47711945127",
-    "at": "2026-12-06T22:46:38.214778+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5994,6 +5979,16 @@
       "item_id": "19224578659",
       "vendor_item_id": "86341241671",
       "at": "2026-12-06T22:46:23.094251+00:00",
+      "run_id": "47711945127"
+    },
+    "98766": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AC%BC%ED%95%98%EB%82%98-%EC%A7%80%EB%A6%AC%EC%82%B0-eco-%EC%83%9D%EC%88%98-%EB%AC%B4%EB%9D%BC%EB%B2%A8-500ml-40%EA%B0%9C-25%ED%95%A0%EC%9D%B8-ARORBM3P?from=write",
+      "posted_at_utc": "2026-12-06T22:45:09+00:00",
+      "product_id": "8401729000",
+      "item_id": "19343174676",
+      "vendor_item_id": null,
+      "at": "2026-12-06T22:46:58.377179+00:00",
       "run_id": "47711945127"
     }
   },
