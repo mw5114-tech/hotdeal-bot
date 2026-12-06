@@ -3,17 +3,6 @@
   "last_scanned_id": 98790,
   "pending": [
     {
-      "id": 98789,
-      "source_post_url": "https://t.me/jirum/98789",
-      "original_purchase_url": "https://link.coupang.com/a/jg5fml3xoi",
-      "source_text": "12,710원 (아카라이브)\n환타 제로 오렌지 탄산음료, 190ml, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg5fml3xoi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:49:25+00:00",
-      "title": "환타 제로 오렌지 탄산음료, 190ml, 30개",
-      "sale_price_krw": 12710,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TFc64o9qlBPIx_OoDbahix-Xvnj2XsncIJItf8FAvx69S9QcC7b4JA7LKV8PnkKM3Z7jgZeLZ3dAVLVx8YJSnK2LXPHrigwqMryBKmAX4G3Uni5iSyvR6YHK7kFMmWyc2Ygbqmlt4LKjiKdIqJQLRehyJHvjkiU1pxun1uZpFKkRIw8kDJNcJM-zXB6jAXUuFEBXp3DOWYfA63fMqCHG8eyTfJnPzPxBjHCP7UNu6dQWOHbwVNOgfJaKHY_xiAvkLYvppBQMG-GHxWD-O3PAKT4_EtGMVYdNUfGX_Kgu1aMtmnWFUYs7rjmL8K97tML1c796WbxnGW2Wjb0P5TOP6A.jpg"
-    },
-    {
       "id": 98790,
       "source_post_url": "https://t.me/jirum/98790",
       "original_purchase_url": "https://link.coupang.com/a/jg5fmjB3zE",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/iLN5UJ7vVphO6_BtQ0-j1wZ8jiJMQfy3lybmMPpSV-jYqYXWKhnDaWlMsEQ2c5kpwmTICwWz_B3XEcrogU4PJ3udzq5y5BRUnp7vWm_Y25-dD7wb3UjLKtd0-ev-C9RBwNtq4ZibkcVRAoBIbTePVBM2F4nMtsJh1oahJc_HMRFEEo79ZdAIkyViW98igvXwH1VM9kTZnPvw1MdgIt4Vat5-oSdv12Slz7Tae9gNb-C1MpTPBMfqVlB5H1vFFrbKuEUs_qfiK-DrBSy17g42Oqqgpmep8Jt4voZmTi_cAiBDnXLO2omlrUgozffRQMUqICMDozOiGjtLHC41MvFknQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98789,
-    "status": "CLAIMED",
-    "run_id": "47718561113",
-    "at": "2026-12-06T23:51:02.323914+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6208,6 +6192,16 @@
       "vendor_item_id": "3112209329",
       "at": "2026-12-06T23:50:37.897208+00:00",
       "run_id": "47718435006"
+    },
+    "98789": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%EC%A0%9C%EB%A1%9C-%EC%98%A4%EB%A0%8C%EC%A7%80-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-190ml-30%EA%B0%9C-15%ED%95%A0%EC%9D%B8-daDR1lnP?from=write",
+      "posted_at_utc": "2026-12-06T23:49:25+00:00",
+      "product_id": "7854756118",
+      "item_id": "29278178499",
+      "vendor_item_id": "96194926038",
+      "at": "2026-12-06T23:51:21.694002+00:00",
+      "run_id": "47718561113"
     }
   },
   "skipped_non_coupang": 1903,
