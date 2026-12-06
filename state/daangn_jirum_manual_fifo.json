@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98770,
-  "pending": [
-    {
-      "id": 98770,
-      "source_post_url": "https://t.me/jirum/98770",
-      "original_purchase_url": "https://link.coupang.com/a/jg2V0s2wyO",
-      "source_text": "☆특가 6,550원\n프로즌 원팩 마라탕 보통맛 (냉동), 450g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg2V0s2wyO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:16:01+00:00",
-      "title": "프로즌 원팩 마라탕 보통맛 (냉동), 450g, 1개",
-      "sale_price_krw": 6550
-    }
-  ],
-  "in_flight": {
-    "id": 98770,
-    "status": "CLAIMED",
-    "run_id": "47715249460",
-    "at": "2026-12-06T23:17:27.168590+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6025,6 +6010,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T23:01:35.298991+00:00",
       "run_id": "47713445081"
+    },
+    "98770": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%84%EB%A1%9C%EC%A6%8C-%EC%9B%90%ED%8C%A9-%EB%A7%88%EB%9D%BC%ED%83%95-%EB%B3%B4%ED%86%B5%EB%A7%9B-%EB%83%89%EB%8F%99-450g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Arn736eA?from=write",
+      "posted_at_utc": "2026-12-06T23:16:01+00:00",
+      "product_id": "7449465160",
+      "item_id": "19390320838",
+      "vendor_item_id": null,
+      "at": "2026-12-06T23:17:47.323348+00:00",
+      "run_id": "47715249460"
     }
   },
   "skipped_non_coupang": 1902,
