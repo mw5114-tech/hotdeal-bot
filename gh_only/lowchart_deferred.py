@@ -93,8 +93,9 @@ def promote(state, *, fresh, expire_row, max_pending, now=None, probe=None):
                 ready = probe(row)
             except (OSError, ValueError, RuntimeError):
                 ready = False
-            if ready:
+            if ready and marker["phase"] != "cache":
                 row[MARK]["phase"] = "cache"
+                changed = True
         if ready and len(state["pending"]) < max_pending:
             state["pending"].append(row)
             changed = True

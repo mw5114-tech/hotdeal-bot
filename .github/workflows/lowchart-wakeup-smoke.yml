@@ -1,0 +1,25 @@
+name: Tests | Independent Lowchart wakeup dispatch (no publish)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lowchart-wakeup-smoke.yml'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Test token dispatch and reusable workflow permissions with NO POST
+        run: |
+          set -euo pipefail
+          gh workflow run naver-blog-auto-main.yml --repo "$GITHUB_REPOSITORY" --ref main -f smoke_test=true -f retry_wakeup=true
+          gh workflow run daangn-cafe-restored.yml --repo "$GITHUB_REPOSITORY" --ref main -f smoke_test=true
+          gh workflow run daangn-cafe-busan-over30.yml --repo "$GITHUB_REPOSITORY" --ref main -f smoke_test=true
+          gh workflow run daangn-jirum-manual-fifo.yml --repo "$GITHUB_REPOSITORY" --ref main -f smoke_test=true
+          echo LOWCHART_WAKEUP_DISPATCH_NO_POST_ACCEPTED

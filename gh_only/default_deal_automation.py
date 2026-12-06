@@ -274,7 +274,7 @@ def enrich_deal(deal: dict, output_dir: Path,
             return shared
         return None
 
-    cached = read_ready_bundle() or read_sku_bundle(after_403=cache_only)
+    cached = read_ready_bundle() or read_sku_bundle(after_403=bool(retry_marker))
     if cache_only and (cached is None or cached.get("chart_path") is None):
         raise DeferredLowchart(source_id, identity)
     # Prefer Naver as the initial collector on an explicit joint dispatch;
