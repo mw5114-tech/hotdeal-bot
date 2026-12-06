@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98592,
-  "pending": [],
+  "last_scanned_id": 98595,
+  "pending": [
+    {
+      "id": 98593,
+      "source_message_id": 98593,
+      "source_post_url": "https://t.me/jirum/98593",
+      "original_purchase_url": "https://link.coupang.com/a/jfxlviTizA",
+      "title": "미국직구 치토스 플레이밍 핫 크런치, 56g, 3개",
+      "source_text": "9,080원 (아카라이브)\n미국직구 치토스 플레이밍 핫 크런치, 56g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfxlviTizA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9080,
+      "posted_at_utc": "2026-12-06T01:27:25+00:00"
+    },
+    {
+      "id": 98594,
+      "source_message_id": 98594,
+      "source_post_url": "https://t.me/jirum/98594",
+      "original_purchase_url": "https://link.coupang.com/a/jfxlvaM5Wm",
+      "title": "마루코메 요리정의 맛 모듬 파 + 두부 + 미역 + 유부 24개입, 2개",
+      "source_text": "9,970원 (아카라이브)\n마루코메 요리정의 맛 모듬 파 + 두부 + 미역 + 유부 24개입, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfxlvaM5Wm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9970,
+      "posted_at_utc": "2026-12-06T01:27:29+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6086,6 +6107,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-06T01:30:42.534874+00:00"
+    },
+    "98595": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-06T01:32:39.892939+00:00"
     }
   },
   "in_flight": null,
