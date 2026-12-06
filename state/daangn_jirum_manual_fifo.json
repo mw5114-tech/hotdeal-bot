@@ -3,16 +3,6 @@
   "last_scanned_id": 98642,
   "pending": [
     {
-      "id": 98640,
-      "source_post_url": "https://t.me/jirum/98640",
-      "original_purchase_url": "https://link.coupang.com/a/jfRYrq9Kge",
-      "source_text": "☆특가 9,990원\n곰곰 한돈 간장 양념 불고기 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfRYrq9Kge\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T06:15:02+00:00",
-      "title": "곰곰 한돈 간장 양념 불고기 1kg",
-      "sale_price_krw": 9990,
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98642,
       "source_post_url": "https://t.me/jirum/98642",
       "original_purchase_url": "https://link.coupang.com/a/jfTl926TeK",
@@ -24,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/oCebfr397OpXdBhj8jFik_lmlReiw97M5tPFlv9gSMg5no9kY5mqgm9G_HxFqwFcJXfdJKQRDbtOVDlw5bzxgJYUMJ2qD2siI7FCY77dVhwlzic6VPDEF9JKW9r89sDxEQfwr_RKZi5lm7Y6Aw6XAaySASvYBEpvVOeM17Kk7Bpoa-yIn01K3VQ_6RKQ_WcSLtDTVjUnDcffgQIbZgesf15V6kuo4tlTwtwMQ7gZSCnhMIgpsOPv4noWrB9_GJqax64M0Vh1wq9NHN0Lxg0_bn_kGjXrDekbwjUrhfpdgIAbrg8JcaNXYOrb34zMDzRAK3AMeeVN1tuuy4ZFM-fEhA.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98640,
-    "status": "CLAIMED",
-    "run_id": "47618698019",
-    "at": "2026-12-06T06:36:39.225310+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5577,6 +5562,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T06:14:30.136749+00:00",
       "run_id": "47616854008"
+    },
+    "98640": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%ED%95%9C%EB%8F%88-%EA%B0%84%EC%9E%A5-%EC%96%91%EB%85%90-%EB%B6%88%EA%B3%A0%EA%B8%B0-1kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Arn0z98A?from=write",
+      "posted_at_utc": "2026-12-06T06:15:02+00:00",
+      "product_id": "2348843569",
+      "item_id": "4073246087",
+      "vendor_item_id": null,
+      "at": "2026-12-06T06:37:01.360529+00:00",
+      "run_id": "47618698019"
     }
   },
   "skipped_non_coupang": 1824,
