@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98630,
-  "pending": [
-    {
-      "id": 98630,
-      "source_message_id": 98630,
-      "source_post_url": "https://t.me/jirum/98630",
-      "original_purchase_url": "https://link.coupang.com/a/jfI2GVi81k",
-      "title": "페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매",
-      "source_text": "☆특가 8,000원\n페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfI2GVi81k\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8000,
-      "posted_at_utc": "2026-12-06T04:10:04+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5187,6 +5176,10 @@
     "98627": {
       "url": "https://blog.naver.com/mw5114/224505933723",
       "at": "2026-12-06T03:50:21.839271+00:00"
+    },
+    "98630": {
+      "url": "https://blog.naver.com/mw5114/224505953408",
+      "at": "2026-12-06T04:12:04.447543+00:00"
     }
   },
   "skipped": {
@@ -6171,12 +6164,7 @@
       "at": "2026-12-06T03:35:02.049023+00:00"
     }
   },
-  "in_flight": {
-    "id": 98630,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47606908330",
-    "at": "2026-12-06T04:11:19.604060+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
