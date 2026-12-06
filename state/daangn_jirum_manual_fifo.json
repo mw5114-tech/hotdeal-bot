@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98636,
-  "pending": [
-    {
-      "id": 98636,
-      "source_post_url": "https://t.me/jirum/98636",
-      "original_purchase_url": "https://link.coupang.com/a/jfP7pQydhc",
-      "source_text": "❤️초대박 7,770원 (40.2% 할인)\n풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 5,230원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfP7pQydhc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T05:49:05+00:00",
-      "title": "풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 1개",
-      "sale_price_krw": 7770
-    }
-  ],
-  "in_flight": {
-    "id": 98636,
-    "status": "CLAIMED",
-    "run_id": "47614908128",
-    "at": "2026-12-06T05:50:08.087761+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5535,6 +5520,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T04:11:41.370697+00:00",
       "run_id": "47606908330"
+    },
+    "98636": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%B1%84%EC%9A%B4-%EA%B9%80%EC%B9%98%EC%99%95%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-1%EA%B0%9C-14kg-35%ED%95%A0%EC%9D%B8-dDWq6QOP?from=write",
+      "posted_at_utc": "2026-12-06T05:49:05+00:00",
+      "product_id": "7022727598",
+      "item_id": "17302730487",
+      "vendor_item_id": null,
+      "at": "2026-12-06T05:50:26.281511+00:00",
+      "run_id": "47614908128"
     }
   },
   "skipped_non_coupang": 1822,
