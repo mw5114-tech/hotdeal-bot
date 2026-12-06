@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98581,
-  "pending": [
-    {
-      "id": 98581,
-      "source_post_url": "https://t.me/jirum/98581",
-      "original_purchase_url": "https://link.coupang.com/a/jfwcjdL4xM",
-      "source_text": "👍대박 8,540원 (33.4% 할인)\n귤림원 GAP 인증 당도선별 감귤, 1.5kg(로얄과), 1개\n📌 가격 현황\n- 정상가: 12,830원\n- 할인: 4,290원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfwcjdL4xM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T01:10:19+00:00",
-      "title": "귤림원 GAP 인증 당도선별 감귤, 1.5kg(로얄과), 1개",
-      "sale_price_krw": 8540
-    }
-  ],
-  "in_flight": {
-    "id": 98581,
-    "status": "CLAIMED",
-    "run_id": "47591707524",
-    "at": "2026-12-06T01:13:06.479595+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5395,6 +5380,16 @@
       "vendor_item_id": "84993763431",
       "at": "2026-12-06T01:04:19.341566+00:00",
       "run_id": "47590556757"
+    },
+    "98581": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B7%A4%EB%A6%BC%EC%9B%90-GAP-%EC%9D%B8%EC%A6%9D-%EB%8B%B9%EB%8F%84%EC%84%A0%EB%B3%84-%EA%B0%90%EA%B7%A4-15kg%EB%A1%9C%EC%96%84%EA%B3%BC-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-P5aq0lrP?from=write",
+      "posted_at_utc": "2026-12-06T01:10:19+00:00",
+      "product_id": "332472732",
+      "item_id": "2679054428",
+      "vendor_item_id": "70669570880",
+      "at": "2026-12-06T01:13:26.590615+00:00",
+      "run_id": "47591707524"
     }
   },
   "skipped_non_coupang": 1790,
