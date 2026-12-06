@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98758,
-  "pending": [
-    {
-      "id": 98758,
-      "source_post_url": "https://t.me/jirum/98758",
-      "original_purchase_url": "https://link.coupang.com/a/jgXJFNSx2G",
-      "source_text": "☆특가 5,300원 (24.3% 할인)\n서울우유 1급A우유, 2.3L, 1개\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 1,700원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgXJFNSx2G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T22:03:16+00:00",
-      "title": "서울우유 1급A우유, 2.3L, 1개",
-      "sale_price_krw": 5300
-    }
-  ],
-  "in_flight": {
-    "id": 98758,
-    "status": "CLAIMED",
-    "run_id": "47707730477",
-    "at": "2026-12-06T22:04:22.246962+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5925,6 +5910,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T21:55:08.007400+00:00",
       "run_id": "47706705424"
+    },
+    "98758": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-1%EA%B8%89A%EC%9A%B0%EC%9C%A0-23L-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pk9RvW3j?from=write",
+      "posted_at_utc": "2026-12-06T22:03:16+00:00",
+      "product_id": "130180913",
+      "item_id": "383114455",
+      "vendor_item_id": null,
+      "at": "2026-12-06T22:04:40.950871+00:00",
+      "run_id": "47707730477"
     }
   },
   "skipped_non_coupang": 1900,
