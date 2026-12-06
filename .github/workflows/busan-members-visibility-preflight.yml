@@ -1,0 +1,55 @@
+name: Tests | Busan member visibility live editor (no submit)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/busan-members-visibility-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      DAANGN_CAFE_STORAGE_STATE_JSON: ${{ secrets.DAANGN_CAFE_STORAGE_STATE_JSON }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: headless-shell-linux-x64-playwright-1.64.1-v1
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1
+          python -m playwright install --only-shell chromium
+      - name: Inspect only visibility controls, never submit or fill a post
+        run: |
+          python - <<'PY'
+          import json, os
+          from playwright.sync_api import sync_playwright
+          from gh_only.daangn_editor_probe import parse_daangn_storage_state
+          state=parse_daangn_storage_state(os.environ["DAANGN_CAFE_STORAGE_STATE_JSON"])
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              try:
+                  ctx=browser.new_context(storage_state=state,locale="ko-KR")
+                  page=ctx.new_page()
+                  response=page.goto("https://cafe.daangn.com/f97o44/posts/new",wait_until="domcontentloaded",timeout=30000)
+                  page.wait_for_timeout(2500)
+                  assert response.status==200 and page.url.startswith("https://cafe.daangn.com/f97o44/posts/new")
+                  print("VISIBILITY_CONTROLS "+json.dumps(page.evaluate("""() => {
+                    const matches = x => /누구나|회원만|카페 회원|공개 범위|공개 설정|전체 공개|멤버만|멤버 공개/.test(x || '');
+                    return [...document.querySelectorAll('button,select,option,input,label,[role=radio],[role=combobox],[role=option],span,p,div')].filter(e => {
+                      const t=(e.innerText||'').trim();
+                      return (t.length<=45 && matches(t) && (e.children.length===0 || ['BUTTON','SELECT','LABEL','OPTION'].includes(e.tagName))) || (e.tagName==='INPUT' && ['radio','checkbox'].includes(e.type));
+                    }).slice(0,35).map(e=>({tag:e.tagName, text:(e.innerText||'').trim().slice(0,45), role:e.getAttribute('role'), type:e.getAttribute('type'), checked:e.checked??null, aria:e.getAttribute('aria-checked'), selected:e.getAttribute('aria-selected'), value:e.getAttribute('value'), parent:e.parentElement?.tagName, parentRole:e.parentElement?.getAttribute('role'), parentText:(e.parentElement?.innerText||'').trim().slice(0,100), outer:e.outerHTML.slice(0,350)}));
+                  }"""),ensure_ascii=False))
+                  print("BUSAN_VISIBILITY_INSPECTED_NO_SUBMIT")
+              finally:
+                  browser.close()
+          PY
