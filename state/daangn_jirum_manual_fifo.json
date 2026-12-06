@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98772,
-  "pending": [
-    {
-      "id": 98772,
-      "source_post_url": "https://t.me/jirum/98772",
-      "original_purchase_url": "https://link.coupang.com/a/jg3aIFhNVk",
-      "source_text": "🔥🔥🔥무지성 4,030원 (49.6% 할인)🔥🔥🔥\n오리온 고소미, 216g, 2개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,000원\n- 할인: 3,970원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg3aIFhNVk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:19:21+00:00",
-      "title": "오리온 고소미, 216g, 2개",
-      "sale_price_krw": 4030
-    }
-  ],
-  "in_flight": {
-    "id": 98772,
-    "status": "CLAIMED",
-    "run_id": "47715552429",
-    "at": "2026-12-06T23:20:31.094521+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6045,6 +6030,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T23:19:17.753577+00:00",
       "run_id": "47715382081"
+    },
+    "98772": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EA%B3%A0%EC%86%8C%EB%AF%B8-216g-2%EA%B0%9C-jbERayad?from=write",
+      "posted_at_utc": "2026-12-06T23:19:21+00:00",
+      "product_id": "314854999",
+      "item_id": "26190394712",
+      "vendor_item_id": null,
+      "at": "2026-12-06T23:20:50.774801+00:00",
+      "run_id": "47715552429"
     }
   },
   "skipped_non_coupang": 1902,
