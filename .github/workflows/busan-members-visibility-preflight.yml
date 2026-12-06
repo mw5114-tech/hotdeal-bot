@@ -33,6 +33,7 @@ jobs:
           import json, os
           from playwright.sync_api import sync_playwright
           from gh_only.daangn_editor_probe import parse_daangn_storage_state
+          from gh_only.jirum_manual_publisher import select_busan_members_only, verify_busan_members_only
           state=parse_daangn_storage_state(os.environ["DAANGN_CAFE_STORAGE_STATE_JSON"])
           with sync_playwright() as p:
               browser=p.chromium.launch(headless=True)
@@ -42,13 +43,13 @@ jobs:
                   response=page.goto("https://cafe.daangn.com/f97o44/posts/new",wait_until="domcontentloaded",timeout=30000)
                   page.wait_for_timeout(2500)
                   assert response.status==200 and page.url.startswith("https://cafe.daangn.com/f97o44/posts/new")
-                  print("VISIBILITY_CONTROLS "+json.dumps(page.evaluate("""() => {
-                    const matches = x => /누구나|회원만|카페 회원|공개 범위|공개 설정|전체 공개|멤버만|멤버 공개/.test(x || '');
-                    return [...document.querySelectorAll('button,select,option,input,label,[role=radio],[role=combobox],[role=option],span,p,div')].filter(e => {
-                      const t=(e.innerText||'').trim();
-                      return (t.length<=45 && matches(t) && (e.children.length===0 || ['BUTTON','SELECT','LABEL','OPTION'].includes(e.tagName))) || (e.tagName==='INPUT' && ['radio','checkbox'].includes(e.type));
-                    }).slice(0,35).map(e=>({tag:e.tagName, text:(e.innerText||'').trim().slice(0,45), role:e.getAttribute('role'), type:e.getAttribute('type'), checked:e.checked??null, aria:e.getAttribute('aria-checked'), selected:e.getAttribute('aria-selected'), value:e.getAttribute('value'), parent:e.parentElement?.tagName, parentRole:e.parentElement?.getAttribute('role'), parentText:(e.parentElement?.innerText||'').trim().slice(0,100), outer:e.outerHTML.slice(0,350)}));
-                  }"""),ensure_ascii=False))
+                  board=page.locator("select")
+                  assert board.count()==1
+                  board.select_option(label="🔥 오늘의 핫딜")
+                  assert select_busan_members_only(page)
+                  page.wait_for_timeout(800)
+                  assert verify_busan_members_only(page)
+                  print("BUSAN_REAL_EDITOR_MEMBERS_ONLY_VERIFIED_NO_SUBMIT")
                   print("BUSAN_VISIBILITY_INSPECTED_NO_SUBMIT")
               finally:
                   browser.close()

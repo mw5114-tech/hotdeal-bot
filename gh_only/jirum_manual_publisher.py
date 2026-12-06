@@ -121,6 +121,35 @@ def restored_live_gate() -> bool:
     return general
 
 
+def _busan_visibility_controls(page):
+    # Actual authenticated editor inspected 2026-12-06: two native radios
+    # named visibility, each nested in a label with exact Korean text.
+    radios = page.locator('input[type="radio"][name="visibility"]')
+    member = page.locator("label").filter(has_text=re.compile(r"^\\s*멤버 공개\\s*$"))
+    public = page.locator("label").filter(has_text=re.compile(r"^\\s*누구나\\s*$"))
+    if radios.count() != 2 or member.count() != 1 or public.count() != 1:
+        raise RuntimeError("BUSAN_VISIBILITY_CONTROLS_NOT_VERIFIED")
+    selector = 'input[type="radio"][name="visibility"]'
+    m, p = member.locator(selector), public.locator(selector)
+    if m.count() != 1 or p.count() != 1 or not member.is_visible() or not public.is_visible():
+        raise RuntimeError("BUSAN_VISIBILITY_CONTROLS_NOT_VERIFIED")
+    return member, m, p
+
+
+def verify_busan_members_only(page):
+    _, member, public = _busan_visibility_controls(page)
+    if not member.is_checked() or public.is_checked():
+        raise RuntimeError("BUSAN_MEMBER_VISIBILITY_NOT_SELECTED_NO_SUBMIT")
+    return True
+
+
+def select_busan_members_only(page):
+    label, member, _ = _busan_visibility_controls(page)
+    if not member.is_checked():
+        label.click(timeout=5000)
+    return verify_busan_members_only(page)
+
+
 def deal_expired_before_submit(article: dict, reference=None) -> bool:
     """Keep 60-minute gate except explicitly user-replayed 94986-94990."""
     from datetime import datetime, timezone
@@ -316,6 +345,9 @@ def publish_one(article: dict, state_secret: str | None = None,
                 board.select_option(label=board_label)
                 if board.locator("option:checked").inner_text().strip() != board_label:
                     raise RuntimeError("WRONG_BOARD")
+                if busan:
+                    result["failure_stage"] = "SELECT_BUSAN_MEMBER_VISIBILITY"
+                    result["busan_members_only_selected"] = select_busan_members_only(page)
                 result["failure_stage"] = "FIND_EDITOR"
                 editor = page.locator("div.ProseMirror[contenteditable=true]")
                 if editor.count() != 1:
@@ -569,6 +601,10 @@ def publish_one(article: dict, state_secret: str | None = None,
                 # uploaded. Do not submit such a post, even if already claimed.
                 if deal_expired_before_submit(article) and not dry_run:
                     raise RuntimeError("DEAL_EXPIRED_BEFORE_SUBMIT")
+                if busan:
+                    result["failure_stage"] = "VERIFY_BUSAN_MEMBER_VISIBILITY_BEFORE_SUBMIT"
+                    result["busan_members_only_verified_before_submit"] = verify_busan_members_only(page)
+                    print("BUSAN_MEMBER_VISIBILITY_VERIFIED_BEFORE_SUBMIT")
                 if dry_run:
                     result["status"] = "EDITOR_DRY_RUN_VERIFIED_NO_SUBMIT"
                     result["failure_stage"] = "NO_SUBMIT_TEST_COMPLETE"

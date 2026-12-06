@@ -1524,6 +1524,8 @@ def finish(store: GithubState, source_id: int, run_id: str, outcome: dict) -> No
             "vendor_item_id": outcome.get("vendor_item_id"),
             "at": now_utc(), "run_id": run_id,
         }
+        if busan_cafe_mode():
+            state["published"][str(source_id)]["members_only_verified_before_submit"] = outcome.get("busan_members_only_verified_before_submit") is True
         state["in_flight"] = None
         state.pop("editor_access_block", None)
     elif outcome.get("status") == "ABORTED_BEFORE_SUBMIT" and outcome.get("submit_attempted") is False:
@@ -1859,6 +1861,8 @@ def publish_pending(store: GithubState, *, drain: bool = False,
             "title_checks": outcome.get("title_checks"),
             "submit_checks": outcome.get("submit_checks"),
             "photo_upload_completed": outcome.get("photo_upload_completed"),
+            "busan_members_only_selected": outcome.get("busan_members_only_selected"),
+            "busan_members_only_verified_before_submit": outcome.get("busan_members_only_verified_before_submit"),
         }, ensure_ascii=False))
 
         if outcome.get("status") != "POST_PUBLISHED_AND_FORMAT_VERIFIED":

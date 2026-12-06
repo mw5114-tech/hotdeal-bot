@@ -1,4 +1,4 @@
-name: Tests | Busan publishing paused, other channels unchanged
+name: Tests | Busan 45% members-only routing and editor guards
 on:
   push:
     branches: [main]
@@ -7,6 +7,8 @@ on:
       - '.github/workflows/naver-blog-auto-main.yml'
       - '.github/workflows/daangn-cafe-restored.yml'
       - '.github/workflows/busan-pause-guard-tests.yml'
+      - 'gh_only/jirum_manual_publisher.py'
+      - 'gh_only/test_busan_member_visibility.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,24 +20,27 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Verify exact workflow routing and no-op Busan entrypoint
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v gh_only.test_busan_member_visibility gh_only.test_jirum_manual_publisher
+      - name: Verify routing and guard before submit
         run: |
           python - <<'PY'
           from pathlib import Path
-          w = Path(".github/workflows")
-          busan = (w/"daangn-cafe-busan-over30.yml").read_text()
-          naver = (w/"naver-blog-auto-main.yml").read_text()
-          cafe = (w/"daangn-cafe-restored.yml").read_text()
-          assert "BUSAN_PUBLISH_PAUSED_NO_SCAN_NO_POST" in busan
-          assert "  workflow_call:" in busan and "  workflow_dispatch:" in busan
-          for forbidden in ("  schedule:", "  push:", "secrets.", "contents: write", "python -m", "actions/checkout", "DAANGN_CAFE_PUBLISH_ENABLED", "DAANGN_CAFE_TARGET_URL"):
-              assert forbidden not in busan, forbidden
-          assert "uses: ./.github/workflows/daangn-cafe-busan-over30.yml" not in naver
+          w=Path(".github/workflows")
+          busan=(w/"daangn-cafe-busan-over30.yml").read_text()
+          naver=(w/"naver-blog-auto-main.yml").read_text()
+          cafe=(w/"daangn-cafe-restored.yml").read_text()
+          for marker in ("https://cafe.daangn.com/f97o44", "DAANGN_BUSAN_CAFE_MODE: 'true'", "DAANGN_CAFE_PUBLISH_ENABLED: 'true'", "DAANGN_PUBLISH_PAUSED: 'false'", "JIRUM_REQUIRE_FRESH_POST: 'true'", "group: daangn-busan-over30-fifo", "cron: '4,19,34,49 * * * *'"):
+              assert marker in busan, marker
+          assert "uses: ./.github/workflows/daangn-cafe-busan-over30.yml" in naver
           assert "uses: ./.github/workflows/daangn-cafe-restored.yml" in naver
           assert "NAVER_BLOG_PUBLISH_ENABLED: 'true'" in naver
-          assert "DAANGN_PUBLISH_PAUSED: 'false'" in cafe
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in cafe
+          assert "DAANGN_BUSAN_CAFE_MODE:" not in cafe
           assert "https://cafe.daangn.com/kupang-teuggaye" in cafe
-          assert "  schedule:" in naver and "  schedule:" in cafe
-          print("BUSAN_DISABLED_CAFE1_NAVER_ENABLED_NO_EXTERNAL_POST")
+          pub=Path("gh_only/jirum_manual_publisher.py").read_text()
+          assert pub.index('result["busan_members_only_verified_before_submit"] = verify_busan_members_only(page)') < pub.index('submit.click(timeout=10000)')
+          print("BUSAN_45_MEMBERS_ONLY_ROUTING_OK")
           PY

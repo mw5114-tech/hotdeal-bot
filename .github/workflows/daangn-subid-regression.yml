@@ -108,15 +108,15 @@ jobs:
           assert 'SECONDARY_STATE_PATH' not in queue_code
           assert "state/daangn_jirum_manual_fifo.json" in queue_code
           busan = (workflow_dir / 'daangn-cafe-busan-over30.yml').read_text()
-          # Owner suspended Busan. Preserve offline threshold/queue tests,
-          # but require the live workflow to be a read-only no-op.
-          assert 'daangn-busan-over30:' not in main
-          assert 'uses: ./.github/workflows/daangn-cafe-busan-over30.yml' not in main
-          assert 'BUSAN_PUBLISH_PAUSED_NO_SCAN_NO_POST' in busan
-          assert 'contents: read' in busan
-          assert 'schedule:' not in busan and 'push:' not in busan
-          assert 'secrets.' not in busan and 'contents: write' not in busan
-          assert 'python -m' not in busan
+          # Owner resumed Busan with mandatory members-only visibility.
+          assert 'daangn-busan-over30:' in main
+          assert 'uses: ./.github/workflows/daangn-cafe-busan-over30.yml' in main
+          assert "DAANGN_BUSAN_CAFE_MODE: 'true'" in busan
+          assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in busan
+          assert 'https://cafe.daangn.com/f97o44' in busan
+          assert "cron: '4,19,34,49 * * * *'" in busan
+          assert 'python -m gh_only.jirum_manual_queue drain' in busan
+          assert 'verify_busan_members_only(page)' in publisher_code
           assert 'DAANGN_BUSAN_CAFE_MODE:' not in restored
           assert 'group: daangn-restored-fifo' in restored
           from gh_only.jirum_manual_queue import busan_discount_eligible, GithubState

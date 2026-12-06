@@ -67,7 +67,15 @@ jobs:
       smoke_test: ${{ inputs.smoke_test }}
     secrets: inherit
 
-  # Busan publishing suspended at owner request; only general cafe and Naver remain.
+  # Busan has its own FIFO, 45% gate and mandatory members-only editor guard.
+  daangn-busan-over30:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name != 'schedule' && github.event_name != 'push'
+    uses: ./.github/workflows/daangn-cafe-busan-over30.yml
+    with:
+      source_post_id: ${{ inputs.source_post_id }}
+      smoke_test: ${{ inputs.smoke_test }}
+    secrets: inherit
+
   naver-blog-fifo:
     # Independent Naver-only FIFO, with its own job-level serialization.
     # No Daangn scan, state, browser, or publish job runs before this.
