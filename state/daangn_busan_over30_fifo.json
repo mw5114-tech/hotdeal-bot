@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98781,
-  "pending": [
-    {
-      "id": 98779,
-      "source_post_url": "https://t.me/jirum/98779",
-      "original_purchase_url": "https://link.coupang.com/a/jg3ZwcYIj6",
-      "source_text": "🔥🔥🔥무지성 8,650원 (51.0% 할인)🔥🔥🔥\nAHC 바이탈 골든 콜라겐 크림\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 17,653원\n- 할인: 9,003원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg3ZwcYIj6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:30:49+00:00",
-      "title": "AHC 바이탈 골든 콜라겐 크림",
-      "sale_price_krw": 8650,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796600262,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6145211823",
-          "item_id": "24407222058",
-          "vendor_item_id": "86287205149"
-        },
-        "run_id": "47716615969"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98779,
-    "status": "CLAIMED",
-    "run_id": "47717345823",
-    "at": "2026-12-06T23:39:00.512737+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1204,6 +1176,17 @@
       "vendor_item_id": "95537391187",
       "at": "2026-12-06T23:36:06.440949+00:00",
       "run_id": "47717018196",
+      "members_only_verified_before_submit": true
+    },
+    "98779": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-AHC-%EB%B0%94%EC%9D%B4%ED%83%88-%EA%B3%A8%EB%93%A0-%EC%BD%9C%EB%9D%BC%EA%B2%90-%ED%81%AC%EB%A6%BC-50g-2%EA%B0%9C-50%ED%95%A0%EC%9D%B8-A3ovGRyA?from=write",
+      "posted_at_utc": "2026-12-06T23:30:49+00:00",
+      "product_id": "6145211823",
+      "item_id": "24407222058",
+      "vendor_item_id": "86287205149",
+      "at": "2026-12-06T23:39:22.547418+00:00",
+      "run_id": "47717345823",
       "members_only_verified_before_submit": true
     }
   },
