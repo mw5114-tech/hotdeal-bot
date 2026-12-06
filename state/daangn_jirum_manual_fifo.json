@@ -3,30 +3,6 @@
   "last_scanned_id": 98766,
   "pending": [
     {
-      "id": 98764,
-      "source_post_url": "https://t.me/jirum/98764",
-      "original_purchase_url": "https://link.coupang.com/a/jgZ1XrnbWu",
-      "source_text": "6,960원 (FM코리아)\n[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgZ1XrnbWu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T22:36:25+00:00",
-      "title": "[쿠팡] 롯데웰푸드 구구 크러스터 아이스크림 (냉동), 2개",
-      "sale_price_krw": 6960,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/F-vtGvJuKfjf8QquiAVktMoZza5EOpWLYrQK_OaOeZy75K2GX8ZHFqr4xf41zmnYQBaC_EqW2aKsH_KnRP5RBfhs7f14MPQ1vRXavrK_0389V1FTU69ZSkY7CVIwcgJemePrdg2OLX6oY2xVVFpkHJWz4wvZw6ITzB0rMhyN-kc-C-4mZl-ALP7hfyU1awWU8qNREe1U-sPgK9oaKPM9sAG7KRxpFePmhcvKsadjzd-JDILaCxsbw6x84IYObOVfVmf8ZchG4Uf1gc5KC86CBu6cJyxEMOA3LqVhAoDQzZHmc2krq8RAvXzET8PdCFBm2v23TrMs9wHeLFTkSet34g.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796597083,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "2004307146",
-          "item_id": "19224578659",
-          "vendor_item_id": "86341241671"
-        },
-        "run_id": "47711209284"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98766,
       "source_post_url": "https://t.me/jirum/98766",
       "original_purchase_url": "https://link.coupang.com/a/jg0JbGRSmG",
@@ -36,12 +12,7 @@
       "sale_price_krw": 5950
     }
   ],
-  "in_flight": {
-    "id": 98764,
-    "status": "CLAIMED",
-    "run_id": "47711945127",
-    "at": "2026-12-06T22:46:02.602108+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6009,6 +5980,16 @@
       "vendor_item_id": "95637273944",
       "at": "2026-12-06T22:45:26.574972+00:00",
       "run_id": "47711812149"
+    },
+    "98764": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EA%B5%AC%EA%B5%AC-%ED%81%AC%EB%9F%AC%EC%8A%A4%ED%84%B0-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EB%83%89%EB%8F%99-660ml-1-25%ED%95%A0%EC%9D%B8-dyJDENej?from=write",
+      "posted_at_utc": "2026-12-06T22:36:25+00:00",
+      "product_id": "2004307146",
+      "item_id": "19224578659",
+      "vendor_item_id": "86341241671",
+      "at": "2026-12-06T22:46:23.094251+00:00",
+      "run_id": "47711945127"
     }
   },
   "skipped_non_coupang": 1900,
