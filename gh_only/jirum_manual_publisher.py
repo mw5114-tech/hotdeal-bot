@@ -125,8 +125,8 @@ def _busan_visibility_controls(page):
     # Actual authenticated editor inspected 2026-12-06: two native radios
     # named visibility, each nested in a label with exact Korean text.
     radios = page.locator('input[type="radio"][name="visibility"]')
-    member = page.locator("label").filter(has_text=re.compile(r"^\\s*멤버 공개\\s*$"))
-    public = page.locator("label").filter(has_text=re.compile(r"^\\s*누구나\\s*$"))
+    member = page.locator("label").filter(has_text=re.compile(r"^\s*멤버 공개\s*$"))
+    public = page.locator("label").filter(has_text=re.compile(r"^\s*누구나\s*$"))
     if radios.count() != 2 or member.count() != 1 or public.count() != 1:
         raise RuntimeError("BUSAN_VISIBILITY_CONTROLS_NOT_VERIFIED")
     selector = 'input[type="radio"][name="visibility"]'

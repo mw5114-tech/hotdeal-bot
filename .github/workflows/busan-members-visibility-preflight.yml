@@ -27,7 +27,7 @@ jobs:
       - run: |
           python -m pip install --disable-pip-version-check --quiet playwright==1.64.1
           python -m playwright install --only-shell chromium
-      - name: Inspect only visibility controls, never submit or fill a post
+      - name: Verify real member radio selection after board change (no submit)
         run: |
           python - <<'PY'
           import json, os
