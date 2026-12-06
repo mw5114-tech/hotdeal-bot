@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98627,
-  "pending": [],
+  "last_scanned_id": 98630,
+  "pending": [
+    {
+      "id": 98630,
+      "source_post_url": "https://t.me/jirum/98630",
+      "original_purchase_url": "https://link.coupang.com/a/jfI2GVi81k",
+      "source_text": "☆특가 8,000원\n페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매\n📦 특가 바로가기\nhttps://link.coupang.com/a/jfI2GVi81k\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-06T04:10:04+00:00",
+      "title": "페어리테이블 국내생산 뽑아 쓰는 요정 비닐봉투 60L 200매",
+      "sale_price_krw": 8000
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5512,7 +5522,7 @@
       "run_id": "47605076913"
     }
   },
-  "skipped_non_coupang": 1818,
+  "skipped_non_coupang": 1820,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
