@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98684,
-  "pending": [
-    {
-      "id": 98684,
-      "source_post_url": "https://t.me/jirum/98684",
-      "original_purchase_url": "https://link.coupang.com/a/jf90sYGWyq",
-      "source_text": "3,880원 (아카라이브)\n오뚜기 돈까스 소스 470g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jf90sYGWyq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T10:28:25+00:00",
-      "title": "오뚜기 돈까스 소스 470g 2개",
-      "sale_price_krw": 3880,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qFX3-HBZij95QPrumqdXj_BKD7DXBAMN6KBT-PkUAiySPlmxyPHO0b5PSFygIc7hzJaQPbcb8ekX6zlSKBWhO30TBO5vaZ1IBVl7vkMgQwPm9nVm3b6gncABybSGLTnarxr8yHWWFoXXgIP2R1JE619Aai5eYsd-rqmkia5OHEf3_NcLRIH6lde20_c861q6pqe_PdX5EI2FpqRoTQK2VvHi1GWWsnG-D-IJAgtwmBg_yA1zHJyV8rgKuUm4eKchK36Sst2mGghfStj5jgjmGYl2JJXj9nHfhYWG8XM0ILxS7LXt5H4EMFICq1tyN-lVpQsuMs8Q8JUhTfXU9jv0uA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98684,
-    "status": "CLAIMED",
-    "run_id": "47638649376",
-    "at": "2026-12-06T10:29:20.038271+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5717,6 +5700,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T10:28:03.182003+00:00",
       "run_id": "47638483507"
+    },
+    "98684": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EB%8F%88%EA%B9%8C%EC%8A%A4-%EC%86%8C%EC%8A%A4-470g-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dDWE97xP?from=write",
+      "posted_at_utc": "2026-12-06T10:28:25+00:00",
+      "product_id": "7684628211",
+      "item_id": "20455915422",
+      "vendor_item_id": "85072689158",
+      "at": "2026-12-06T10:29:37.674286+00:00",
+      "run_id": "47638649376"
     }
   },
   "skipped_non_coupang": 1850,
