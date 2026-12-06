@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98780,
-  "pending": [
-    {
-      "id": 98780,
-      "source_message_id": 98780,
-      "source_post_url": "https://t.me/jirum/98780",
-      "original_purchase_url": "https://link.coupang.com/a/jg36h4JHmm",
-      "title": "[로켓프레시] 마니커에프앤지 성너머집 삼계탕",
-      "source_text": "🔥🔥🔥무지성 6,890원 (50.0% 할인)🔥🔥🔥\n[로켓프레시] 마니커에프앤지 성너머집 삼계탕\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 13,780원\n- 할인: 6,890원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg36h4JHmm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6890,
-      "posted_at_utc": "2026-12-06T23:32:20+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6492,6 +6481,29 @@
           "product_id": "6145211823",
           "item_id": "24407222058",
           "vendor_item_id": "86287205149"
+        },
+        "run_id": "47716753762"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98780,
+      "source_message_id": 98780,
+      "source_post_url": "https://t.me/jirum/98780",
+      "original_purchase_url": "https://link.coupang.com/a/jg36h4JHmm",
+      "title": "[로켓프레시] 마니커에프앤지 성너머집 삼계탕",
+      "source_text": "🔥🔥🔥무지성 6,890원 (50.0% 할인)🔥🔥🔥\n[로켓프레시] 마니커에프앤지 성너머집 삼계탕\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 13,780원\n- 할인: 6,890원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg36h4JHmm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6890,
+      "posted_at_utc": "2026-12-06T23:32:20+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796600364,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "237362027",
+          "item_id": "22276829164",
+          "vendor_item_id": "89322459824"
         },
         "run_id": "47716753762"
       },
