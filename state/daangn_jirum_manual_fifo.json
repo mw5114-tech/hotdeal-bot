@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98760,
-  "pending": [
-    {
-      "id": 98760,
-      "source_post_url": "https://t.me/jirum/98760",
-      "original_purchase_url": "https://link.coupang.com/a/jgYOCY4j5U",
-      "source_text": "6,790원 (아카라이브)\n부르본 랑그레이스 초콜릿크림 맛 11개입, 100g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jgYOCY4j5U\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T22:19:25+00:00",
-      "title": "부르본 랑그레이스 초콜릿크림 맛 11개입, 100g, 3개",
-      "sale_price_krw": 6790,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ndVzk84emTxV2VNR_1T6shQL32hKUzo4df7HltbIRmhyicZ61n9s2bx3tlLWURPGXcLfQnB5kZxADuXpyHl7ckxIq5eoZfo3LEa7HoZRXehRWtPvhi_TMzPerTVvzMSHyizG9qF09_8-E-FWGB14hsEu-7f2X22UiSBcceNkldFDZIaxIYYWQbHV3PjiHzHentePFp5BqZNeH3VVbQtA8IeUKkgZuaOGKsFcXzE4oAgK6ILhWRjG8U3ByDKUvT_RD4WVgjsvemIHzNjD2xW5BAfRPKCv5wGDHGrfigqKEoaD_aI6VJ9-Aq-eB87pdu6SMSeXxj3wbi2iN5xg16UNKw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98760,
-    "status": "CLAIMED",
-    "run_id": "47709420392",
-    "at": "2026-12-06T22:22:01.503482+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5947,6 +5930,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T22:06:25.482108+00:00",
       "run_id": "47707876056"
+    },
+    "98760": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%80%EB%A5%B4%EB%B3%B8-%EB%9E%91%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%B4%88%EC%BD%9C%EB%A6%BF%ED%81%AC%EB%A6%BC-%EB%A7%9B-11%EA%B0%9C%EC%9E%85-100g-3%EA%B0%9C-Pwnq43wA?from=write",
+      "posted_at_utc": "2026-12-06T22:19:25+00:00",
+      "product_id": "8628836843",
+      "item_id": "25382393437",
+      "vendor_item_id": "92376375219",
+      "at": "2026-12-06T22:22:17.938232+00:00",
+      "run_id": "47709420392"
     }
   },
   "skipped_non_coupang": 1900,
