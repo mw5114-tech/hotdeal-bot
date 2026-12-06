@@ -3,28 +3,6 @@
   "last_scanned_id": 98786,
   "pending": [
     {
-      "id": 98780,
-      "source_post_url": "https://t.me/jirum/98780",
-      "original_purchase_url": "https://link.coupang.com/a/jg36h4JHmm",
-      "source_text": "🔥🔥🔥무지성 6,890원 (50.0% 할인)🔥🔥🔥\n[로켓프레시] 마니커에프앤지 성너머집 삼계탕\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 13,780원\n- 할인: 6,890원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg36h4JHmm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:32:20+00:00",
-      "title": "[로켓프레시] 마니커에프앤지 성너머집 삼계탕",
-      "sale_price_krw": 6890,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796600393,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "237362027",
-          "item_id": "22276829164",
-          "vendor_item_id": "89322459824"
-        },
-        "run_id": "47716889251"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98783,
       "source_post_url": "https://t.me/jirum/98783",
       "original_purchase_url": "https://link.coupang.com/a/jg4w6A8UUK",
@@ -69,12 +47,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/GwQ6d1ziDcZDvijh82pl6uXA-B64tZxSCEXypD80vg-5RN89evnRPYO58vYC3SIbWjx93sQX1rUfalx_wtfXvr-s76QuWAqv8Ahh5UCJKgMXcDk6Enxn29iNP4phTkTQmUGJALZvHjRO757fHdN4iuX1VFb4X-NBKD6JmB5Fn1IexUwQmVWAw_bsY0kn7CtS1Vrm36-vPQp8EiYcmegf3i3rrHI4CmKAy1-C-hp_fz4rhSJ8bBntHlXMAFL58Ga19GQKF4stfRQ5aYpV9qWMS3Y0N1NngHSmeAyNx2vNisjXjaQi2WDzW1MtdUadxLtMPU7f4w_mzR2JuRzh_OxnbQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98780,
-    "status": "CLAIMED",
-    "run_id": "47717624322",
-    "at": "2026-12-06T23:41:06.421146+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6182,6 +6155,16 @@
       "vendor_item_id": null,
       "at": "2026-12-06T23:40:34.009828+00:00",
       "run_id": "47717495436"
+    },
+    "98780": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%EC%84%B1%EB%84%88%EB%A8%B8%EC%A7%91-%EC%82%BC%EA%B3%84%ED%83%95-800g-1%EA%B0%9C-55%ED%95%A0%EC%9D%B8-Pk9Rxz4j?from=write",
+      "posted_at_utc": "2026-12-06T23:32:20+00:00",
+      "product_id": "237362027",
+      "item_id": "22276829164",
+      "vendor_item_id": "89322459824",
+      "at": "2026-12-06T23:41:26.361425+00:00",
+      "run_id": "47717624322"
     }
   },
   "skipped_non_coupang": 1903,
