@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98880,
+  "last_scanned_id": 98885,
   "pending": [
-    {
-      "id": 98878,
-      "source_message_id": 98878,
-      "source_post_url": "https://t.me/jirum/98878",
-      "original_purchase_url": "https://link.coupang.com/a/jhQnwldi44",
-      "title": "풀무원 제대로 채운 김치왕만두 (냉동)",
-      "source_text": "❤️초대박 7,770원 (40.2% 할인)\n풀무원 제대로 채운 김치왕만두 (냉동)\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 5,230원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhQnwldi44\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7770,
-      "posted_at_utc": "2026-12-07T10:47:55+00:00"
-    },
     {
       "id": 98879,
       "source_message_id": 98879,
@@ -31,6 +21,46 @@
       "source_text": "☆특가 8,900원\n솔리몬 스퀴즈드 레몬즙 1L 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhQphizXBA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 8900,
       "posted_at_utc": "2026-12-07T10:48:19+00:00"
+    },
+    {
+      "id": 98881,
+      "source_message_id": 98881,
+      "source_post_url": "https://t.me/jirum/98881",
+      "original_purchase_url": "https://link.coupang.com/a/jhQDAXNbzw",
+      "title": "오리온 참붕어빵 우유슈크림맛 8p, 232g, 2개",
+      "source_text": "☆특가 6,480원 (23.8% 할인)\n오리온 참붕어빵 우유슈크림맛 8p, 232g, 2개\n📌 가격 현황\n- 정상가: 8,500원\n- 할인: 2,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhQDAXNbzw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6480,
+      "posted_at_utc": "2026-12-07T10:51:33+00:00"
+    },
+    {
+      "id": 98882,
+      "source_message_id": 98882,
+      "source_post_url": "https://t.me/jirum/98882",
+      "original_purchase_url": "https://link.coupang.com/a/jhRwoEMLAW",
+      "title": "맛있는우유GT 슈퍼제로 락토프리 무지방 식이섬유 우유 180ml 24개",
+      "source_text": "☆특가 13,900원\n맛있는우유GT 슈퍼제로 락토프리 무지방 식이섬유 우유 180ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhRwoEMLAW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13900,
+      "posted_at_utc": "2026-12-07T11:03:55+00:00"
+    },
+    {
+      "id": 98883,
+      "source_message_id": 98883,
+      "source_post_url": "https://t.me/jirum/98883",
+      "original_purchase_url": "https://link.coupang.com/a/jhSpgMlQY1",
+      "title": "데체코 바질 페스토",
+      "source_text": "👍대박 3,210원 (36.0% 할인)\n데체코 바질 페스토\n📌 가격 현황\n- 정상가: 5,016원\n- 할인: 1,806원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhSpgMlQY1\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3210,
+      "posted_at_utc": "2026-12-07T11:16:18+00:00"
+    },
+    {
+      "id": 98885,
+      "source_message_id": 98885,
+      "source_post_url": "https://t.me/jirum/98885",
+      "original_purchase_url": "https://link.coupang.com/a/jhTqxd1scu",
+      "title": "클룹 제로소다 레몬, 500ml, 30개",
+      "source_text": "☆특가 18,120원\n클룹 제로소다 레몬, 500ml, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhTqxd1scu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 18120,
+      "posted_at_utc": "2026-12-07T11:30:35+00:00"
     }
   ],
   "published": {
@@ -6779,14 +6809,16 @@
     "98868": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-07T10:21:57.398867+00:00"
+    },
+    "98878": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "47803876002",
+      "claimed_at": "2026-12-07T10:49:30.200501+00:00",
+      "source_post_url": "https://t.me/jirum/98878",
+      "at": "2026-12-07T11:31:09.145457+00:00"
     }
   },
-  "in_flight": {
-    "id": 98878,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47803876002",
-    "at": "2026-12-07T10:49:30.200501+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
