@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98883,
-  "pending": [
-    {
-      "id": 98883,
-      "source_post_url": "https://t.me/jirum/98883",
-      "original_purchase_url": "https://link.coupang.com/a/jhSpgMlQY1",
-      "source_text": "👍대박 3,210원 (36.0% 할인)\n데체코 바질 페스토\n📌 가격 현황\n- 정상가: 5,016원\n- 할인: 1,806원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhSpgMlQY1\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T11:16:18+00:00",
-      "title": "데체코 바질 페스토",
-      "sale_price_krw": 3210
-    }
-  ],
-  "in_flight": {
-    "id": 98883,
-    "status": "CLAIMED",
-    "run_id": "47808522337",
-    "at": "2026-12-07T11:17:54.204232+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6895,6 +6880,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T11:05:27.152234+00:00",
       "run_id": "47806372381"
+    },
+    "98883": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EC%B2%B4%EC%BD%94-%EB%B0%94%EC%A7%88-%ED%8E%98%EC%8A%A4%ED%86%A0-190g-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-daDZMlnP?from=write",
+      "posted_at_utc": "2026-12-07T11:16:18+00:00",
+      "product_id": "6514482233",
+      "item_id": "14403900695",
+      "vendor_item_id": "3029180181",
+      "at": "2026-12-07T11:18:14.092242+00:00",
+      "run_id": "47808522337"
     }
   },
   "skipped_non_coupang": 1922,
