@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98865,
-  "pending": [
-    {
-      "id": 98865,
-      "source_post_url": "https://t.me/jirum/98865",
-      "original_purchase_url": "https://link.coupang.com/a/jhFYq0YKWG",
-      "source_text": "☆특가 10,180원\n설성목장 한우 고기곰탕 (냉동), 500g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhFYq0YKWG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T08:22:20+00:00",
-      "title": "설성목장 한우 고기곰탕 (냉동), 500g, 2개",
-      "sale_price_krw": 10180
-    }
-  ],
-  "in_flight": {
-    "id": 98865,
-    "status": "CLAIMED",
-    "run_id": "47779818387",
-    "at": "2026-12-07T08:23:27.626618+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6735,6 +6720,16 @@
       "vendor_item_id": "84321857805",
       "at": "2026-12-07T07:53:04.560104+00:00",
       "run_id": "47775330250"
+    },
+    "98865": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%A4%EC%84%B1%EB%AA%A9%EC%9E%A5-%ED%95%9C%EC%9A%B0-%EA%B3%A0%EA%B8%B0%EA%B3%B0%ED%83%95-%EB%83%89%EB%8F%99-500g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dyJDY10j?from=write",
+      "posted_at_utc": "2026-12-07T08:22:20+00:00",
+      "product_id": "1713046023",
+      "item_id": "19233286993",
+      "vendor_item_id": null,
+      "at": "2026-12-07T08:23:46.899171+00:00",
+      "run_id": "47779818387"
     }
   },
   "skipped_non_coupang": 1921,
