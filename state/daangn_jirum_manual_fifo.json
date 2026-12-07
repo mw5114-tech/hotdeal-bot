@@ -3,15 +3,6 @@
   "last_scanned_id": 98849,
   "pending": [
     {
-      "id": 98848,
-      "source_post_url": "https://t.me/jirum/98848",
-      "original_purchase_url": "https://link.coupang.com/a/jhAkTgGQeG",
-      "source_text": "☆특가 5,880원\n하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhAkTgGQeG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T07:03:26+00:00",
-      "title": "하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g",
-      "sale_price_krw": 5880
-    },
-    {
       "id": 98849,
       "source_post_url": "https://t.me/jirum/98849",
       "original_purchase_url": "https://link.coupang.com/a/jhAmzzZxOC",
@@ -21,12 +12,7 @@
       "sale_price_krw": 5700
     }
   ],
-  "in_flight": {
-    "id": 98848,
-    "status": "CLAIMED",
-    "run_id": "47768804246",
-    "at": "2026-12-07T07:05:15.723351+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6694,6 +6680,16 @@
       "vendor_item_id": "85321265530",
       "at": "2026-12-07T06:46:27.236861+00:00",
       "run_id": "47766259984"
+    },
+    "98848": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EB%8F%99%EB%AC%BC%EB%B3%B5%EC%A7%80-%EC%9D%B8%EC%A6%9D-IFF-%ED%95%9C%EC%9E%85%EC%8F%99-%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4-%EC%B2%AD%EC%96%91%EA%B3%A0%EC%B6%94-%EB%83%89%EB%8F%99-25%ED%95%A0%EC%9D%B8-Pxq70lXd?from=write",
+      "posted_at_utc": "2026-12-07T07:03:26+00:00",
+      "product_id": "7439462869",
+      "item_id": "19342087803",
+      "vendor_item_id": null,
+      "at": "2026-12-07T07:05:34.400504+00:00",
+      "run_id": "47768804246"
     }
   },
   "skipped_non_coupang": 1909,
