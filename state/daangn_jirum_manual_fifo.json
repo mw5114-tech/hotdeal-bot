@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98890,
-  "pending": [
-    {
-      "id": 98890,
-      "source_post_url": "https://t.me/jirum/98890",
-      "original_purchase_url": "https://link.coupang.com/a/jhXLB8zjZQ",
-      "source_text": "☆특가 4,250원 (29.2% 할인)\n오리온 다이제 씬 비스켓 카라멜슈가맛 9p, 252g, 2개\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,750원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhXLB8zjZQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T12:31:19+00:00",
-      "title": "오리온 다이제 씬 비스켓 카라멜슈가맛 9p, 252g, 2개",
-      "sale_price_krw": 4250
-    }
-  ],
-  "in_flight": {
-    "id": 98890,
-    "status": "CLAIMED",
-    "run_id": "47821002019",
-    "at": "2026-12-07T12:32:37.866949+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6945,6 +6930,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T12:18:48.636761+00:00",
       "run_id": "47818568357"
+    },
+    "98890": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EB%8B%A4%EC%9D%B4%EC%A0%9C-%EC%94%AC-%EB%B9%84%EC%8A%A4%EC%BC%93-%EC%B9%B4%EB%9D%BC%EB%A9%9C%EC%8A%88%EA%B0%80%EB%A7%9B-9p-2%EA%B0%9C-252g-25%ED%95%A0%EC%9D%B8-dZ7g7gej?from=write",
+      "posted_at_utc": "2026-12-07T12:31:19+00:00",
+      "product_id": "9310456327",
+      "item_id": "28858908588",
+      "vendor_item_id": null,
+      "at": "2026-12-07T12:32:56.847517+00:00",
+      "run_id": "47821002019"
     }
   },
   "skipped_non_coupang": 1923,
