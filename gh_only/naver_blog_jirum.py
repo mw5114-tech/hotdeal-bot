@@ -36,7 +36,7 @@ STALE_PUBLISH_CLAIM_SECONDS = 30 * 60
 MAX_BATCH_POSTS = 6
 BATCH_POST_GAP_SECONDS = 10
 BATCH_MAX_ELAPSED_SECONDS = 10 * 60
-BATCH_MIN_NEXT_POST_BUDGET_SECONDS = 120
+BATCH_MIN_NEXT_POST_BUDGET_SECONDS = 180
 # GitHub Contents GET may briefly lag a successful PUT on the branch.
 # A confirmed POST receipt is never an instruction to publish again.
 BATCH_COMMIT_VISIBILITY_READS = 12
@@ -596,6 +596,50 @@ def checkpoint_published(store: Store, source_id: int, url: str) -> None:
     raise RuntimeError("NAVER_PUBLISHED_RECEIPT_409_EXHAUSTED")
 
 
+class NaverUncertainPostQuarantined(RuntimeError):
+    """A possibly published source was durably isolated; never submit again."""
+
+    def __init__(self, source_id: int):
+        self.source_id = source_id
+        super().__init__("NAVER_UNCERTAIN_POST_QUARANTINED_NO_RETRY")
+
+
+def checkpoint_uncertain_publication(store: Store, source_id: int) -> None:
+    """Archive only this run's exact claimed head, never an unclaimed source."""
+    for attempt in range(5):
+        state, sha = store.read()
+        claim = state.get("in_flight")
+        run_id = os.environ.get("GITHUB_RUN_ID", "unknown")
+        if (not isinstance(claim, dict)
+                or claim.get("id") != source_id
+                or claim.get("run_id") != run_id
+                or claim.get("status") != "REVIEW_REQUIRED"
+                or not state["pending"]
+                or state["pending"][0]["id"] != source_id
+                or str(source_id) in state["published"]
+                or str(source_id) in state["skipped"]):
+            raise RuntimeError("NAVER_UNCERTAIN_CLAIM_CHANGED_MANUAL_REVIEW")
+        source = state["pending"].pop(0)
+        state["skipped"][str(source_id)] = {
+            "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+            "claimed_run_id": run_id, "claimed_at": claim.get("at"),
+            "source_post_url": source.get("source_post_url"),
+            "at": now_utc(),
+        }
+        state["in_flight"] = None
+        try:
+            store.write(state, sha, "state: quarantine unconfirmed Naver submission")
+        except NaverStateConflict:
+            if attempt == 4:
+                raise
+            _after_known_conflict(attempt)
+            continue
+        print("::warning::NAVER_UNCERTAIN_POST_QUARANTINED_NO_RETRY source_id="
+              + str(source_id))
+        return
+    raise RuntimeError("NAVER_UNCERTAIN_CHECKPOINT_EXHAUSTED")
+
+
 class NaverPreSubmitTitleDeferred(RuntimeError):
     """A proven pre-click editor title failure was durably deferred or skipped."""
 
@@ -822,9 +866,13 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     from gh_only.naver_blog_deal_publisher import (
         NaverPreSubmitTitleError, NaverPreSubmitEditorAccessError, submit_one,
     )
+    from naver_blog_one_shot import NaverPublicationUncertain
     try:
         url = submit_one(article, os.environ.get("NAVER_BLOG_STORAGE_STATE_JSON", ""),
                          publish=True)
+    except NaverPublicationUncertain as exc:
+        checkpoint_uncertain_publication(store, source_id)
+        raise NaverUncertainPostQuarantined(source_id) from exc
     except NaverPreSubmitEditorAccessError as exc:
         checkpoint_pre_submit_editor_access(store, source_id, exc.status)
         raise NaverPreSubmitEditorDeferred(source_id, exc.status) from exc
@@ -906,12 +954,13 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
     """Publish the oldest fresh Telegram deals sequentially and with a hard cap.
 
     Reuse the existing claim/submit/receipt/checkpoint path for each item.
-    Never retry a possibly submitted source; any error aborts the whole batch.
+    Never retry a possibly submitted source; only a durable quarantine permits continuation.
     """
     if type(max_posts) is not int or not 1 <= max_posts <= MAX_BATCH_POSTS:
         raise ValueError("NAVER_BATCH_LIMIT_INVALID")
     started = time.monotonic()
     published_ids = []
+    uncertain_ids = set()
     rescanned = False
     print("NAVER_BATCH_BEGIN " + json.dumps({
         "max_posts": max_posts,
@@ -923,7 +972,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
     # Allow bounded pre-submit identity retries without consuming the
     # six-success publication cap. A one-item manual batch is unchanged.
     for _ in range(max_posts * 2 if max_posts > 1 else 1):
-        if len(published_ids) >= max_posts:
+        if len(published_ids) + len(uncertain_ids) >= max_posts:
             break
         elapsed = time.monotonic() - started
         if elapsed > BATCH_MAX_ELAPSED_SECONDS - BATCH_MIN_NEXT_POST_BUDGET_SECONDS:
@@ -949,14 +998,14 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         # Never reuse an older cached queue snapshot for the next article.
         # Every previous receipt in this run must still be visible.
         if any(str(i) not in state["skipped"] or any(p["id"] == i for p in state["pending"])
-               for i in identity_skips):
+               for i in identity_skips | uncertain_ids):
             print("NAVER_IDENTITY_SKIP_NOT_VISIBLE_SAFE_STOP")
             break
         if any(str(i) not in state["published"] for i in published_ids):
             print("NAVER_BATCH_PREVIOUS_CHECKPOINT_NOT_VISIBLE_SAFE_STOP")
             break
-        if published_ids:
-            # Keep the original anti-burst interval only between actual posts.
+        if published_ids or uncertain_ids:
+            # Preserve the anti-burst interval even after a possibly successful post.
             time.sleep(BATCH_POST_GAP_SECONDS)
         if time.monotonic() - started > BATCH_MAX_ELAPSED_SECONDS - BATCH_MIN_NEXT_POST_BUDGET_SECONDS:
             print("NAVER_BATCH_TIME_BUDGET_STOP")
@@ -975,6 +1024,25 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         # The next GET may still show the old blob for a few seconds.
         try:
             receipt = publish_one(store, with_receipt=True)
+        except NaverUncertainPostQuarantined as exc:
+            if exc.source_id != oldest_id:
+                raise RuntimeError("NAVER_UNCERTAIN_SOURCE_CHANGED")
+            uncertain_ids.add(oldest_id)
+            # A stale GET must never allow replay of the quarantined source.
+            visible = False
+            for _read in range(BATCH_COMMIT_VISIBILITY_READS):
+                observed, _ = store.read()
+                audit = observed["skipped"].get(str(oldest_id), {})
+                if (audit.get("reason") == "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY"
+                        and observed["in_flight"] is None
+                        and not any(p["id"] == oldest_id for p in observed["pending"])):
+                    visible = True
+                    break
+                time.sleep(BATCH_COMMIT_VISIBILITY_SLEEP_SECONDS)
+            if not visible:
+                print("NAVER_UNCERTAIN_CHECKPOINT_NOT_VISIBLE_SAFE_STOP")
+                break
+            continue
         except retry_queue.DeferredLowchart as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_DEFERRED_SOURCE_CHANGED")
@@ -1063,6 +1131,8 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
     print("NAVER_BATCH_COMPLETE " + json.dumps({
         "published_count": len(published_ids),
         "source_ids": published_ids,
+        "uncertain_count": len(uncertain_ids),
+        "uncertain_source_ids": sorted(uncertain_ids),
         "pending_remaining": len(latest["pending"]),
     }))
     return 0

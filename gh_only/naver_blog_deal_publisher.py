@@ -793,7 +793,10 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
             if not publish:
                 print("NAVER_IMAGE_AND_TEXT_DRAFT_OK_NO_PUBLISH")
                 return None
-            number = publish_exactly_one(frame, page)
+            number = publish_exactly_one(
+                frame, page, expected_title=article["title"],
+                expected_link=article["link"],
+            )
             result = f"https://blog.naver.com/mw5114/{number}"
             print("NAVER_ONE_POST_URL=" + result)
             return result

@@ -109,6 +109,16 @@ class OneShotTests(unittest.TestCase):
                          "224472999999")
         self.assertGreater(ctx.clock, 2.5)
 
+    def test_receipt_waits_beyond_old_15_seconds(self):
+        ctx = FakeContext()
+        def redirect(page):
+            if page.context.clock >= 20:
+                page.url = "https://blog.naver.com/mw5114/224472999999"
+        page = FakePage(ctx, "https://blog.naver.com/PostWriteForm.naver",
+                        on_wait=redirect)
+        self.assertEqual(poll_receipt(page, timeout_ms=60000), "224472999999")
+        self.assertGreater(ctx.clock, 15)
+
     def test_receipt_from_new_popup_tab(self):
         ctx = FakeContext()
         def spawn(page):

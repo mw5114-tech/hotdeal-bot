@@ -11,6 +11,11 @@ import os
 import re
 from time import monotonic, sleep
 from urllib.parse import parse_qs, urlsplit
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+from html.parser import HTMLParser
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone
 
 BLOG_ID = "mw5114"
 TEST_TITLE = "[자동화 테스트] 네이버 블로그 글쓰기 연결 확인"
@@ -175,19 +180,105 @@ def _post_receipts_in_open_pages(page) -> set[str]:
     return receipts
 
 
-def wait_for_publication_receipt(page, *, timeout_ms: int = 15000,
-                                 interval_ms: int = 300) -> str:
+class NaverPublicationUncertain(RuntimeError):
+    """Final confirmation was clicked, but no unique post was verified."""
+
+
+def _public_receipt_get(url: str) -> bytes:
+    # Public, read-only requests: never send the authenticated editor session.
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0",
+                                    "Cache-Control": "no-cache"})
+    with urlopen(request, timeout=5) as response:
+        if response.status != 200:
+            raise RuntimeError("NAVER_PUBLIC_RECEIPT_HTTP_ERROR")
+        data = response.read(2_000_001)
+    if len(data) > 2_000_000:
+        raise RuntimeError("NAVER_PUBLIC_RECEIPT_TOO_LARGE")
+    return data
+
+
+def _recent_public_posts():
+    """Return a bounded snapshot of our own public RSS post IDs and metadata."""
+    root = ElementTree.fromstring(_public_receipt_get(
+        f"https://rss.blog.naver.com/{BLOG_ID}.xml"))
+    channel = root.find("channel")
+    if channel is None or not channel.findall("item"):
+        raise ValueError("NAVER_RECEIPT_FEED_EMPTY")
+    posts = {}
+    for item in channel.findall("item")[:40]:
+        number = publication_log_number((item.findtext("link") or "").strip())
+        if number:
+            posts[number] = (item.findtext("title") or "",
+                             item.findtext("pubDate") or "")
+    if not posts:
+        raise ValueError("NAVER_RECEIPT_FEED_NO_OWN_POSTS")
+    return posts
+
+
+class _ReceiptLinkParser(HTMLParser):
+    def __init__(self, expected_link):
+        super().__init__(convert_charrefs=True)
+        self.expected_link = expected_link
+        self.matched = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a" and any(key == "href" and val == self.expected_link
+                              for key, val in attrs):
+            self.matched = True
+
+    def handle_data(self, data):
+        if data.strip() == self.expected_link:
+            self.matched = True
+
+
+def _recover_public_receipt(baseline, expected_title, expected_link, started):
+    """Require a new, recent, unique exact title AND exact affiliate link."""
+    if baseline is None or not expected_title or not expected_link:
+        return None
+    try:
+        candidates = []
+        for number, (title, date) in _recent_public_posts().items():
+            if number in baseline or title != expected_title:
+                continue
+            try:
+                published = parsedate_to_datetime(date)
+                if published.tzinfo is None:
+                    continue
+                age = (published - started).total_seconds()
+                if not -120 <= age <= 300:
+                    continue
+            except (TypeError, ValueError, OverflowError):
+                continue
+            candidates.append(number)
+        if len(candidates) != 1:
+            return None
+        number = candidates[0]
+        parser = _ReceiptLinkParser(expected_link)
+        parser.feed(_public_receipt_get(
+            f"https://m.blog.naver.com/{BLOG_ID}/{number}").decode("utf-8"))
+        if parser.matched:
+            print("NAVER_PUBLISH_RECEIPT_CONFIRMED_PUBLIC_LIST")
+            return number
+    except Exception:
+        # Public read failures are not evidence of either success or failure.
+        print("NAVER_PUBLIC_RECEIPT_LOOKUP_UNAVAILABLE")
+    return None
+
+
+def wait_for_publication_receipt(page, *, timeout_ms: int = 60000,
+                                 interval_ms: int = 300,
+                                 previous_numbers=(), fallback=None) -> str:
     """Wait for a verified own-blog URL without clicking publish again.
 
     A fixed 2.5-second snapshot falsely marked delayed redirects as failures.
     The browser may navigate its current tab, iframe, or a newly opened tab.
     Treat zero or multiple distinct post IDs as uncertain, never auto-retry.
     """
-    if not 100 <= timeout_ms <= 30000 or not 50 <= interval_ms <= 1000:
+    if not 100 <= timeout_ms <= 60000 or not 50 <= interval_ms <= 1000:
         raise ValueError("NAVER_RECEIPT_WAIT_BOUNDS_INVALID")
     deadline = monotonic() + timeout_ms / 1000
     while True:
-        numbers = _post_receipts_in_open_pages(page)
+        numbers = _post_receipts_in_open_pages(page) - set(previous_numbers)
         if len(numbers) == 1:
             print("NAVER_PUBLISH_RECEIPT_CONFIRMED")
             return next(iter(numbers))
@@ -206,11 +297,15 @@ def wait_for_publication_receipt(page, *, timeout_ms: int = 15000,
         except Exception:
             # Closed editor tab? Keep inspecting other tabs until deadline.
             sleep(pause_ms / 1000)
+    if fallback is not None:
+        recovered = fallback()
+        if recovered and re.fullmatch(r"\d{8,18}", recovered):
+            return recovered
     print("NAVER_PUBLISH_RECEIPT_UNCONFIRMED_NO_RETRY")
-    raise RuntimeError("SUBMISSION_UNCERTAIN_DO_NOT_RETRY")
+    raise NaverPublicationUncertain("SUBMISSION_UNCERTAIN_DO_NOT_RETRY")
 
 
-def publish_exactly_one(frame, page):
+def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None):
     """Allow only two deliberate '발행' clicks, then verify an actual post URL."""
     buttons = frame.get_by_role("button", name="발행", exact=True)
     if buttons.count() != 1 or not buttons.first.is_visible():
@@ -246,13 +341,26 @@ def publish_exactly_one(frame, page):
             except Exception:
                 print(f"PUBLISH_MODAL_BTN_{i}=UNAVAILABLE")
         raise RuntimeError("PUBLISH_CONFIRMATION_AMBIGUOUS")
+    previous_numbers = _post_receipts_in_open_pages(page)
+    baseline = None
+    if expected_title and expected_link:
+        try:
+            baseline = _recent_public_posts()
+            previous_numbers.update(baseline)
+        except Exception:
+            print("NAVER_PUBLIC_RECEIPT_BASELINE_UNAVAILABLE")
+    started = datetime.now(timezone.utc)
     confirm_candidates[0].click(timeout=7000)
 
     # The final publish click is NEVER repeated. Wait for a verified URL from
     # the existing tab, its iframe, or a new tab; otherwise preserve the FIFO
     # REVIEW_REQUIRED claim for manual reconciliation instead of reposting.
     print("NAVER_PUBLISH_CONFIRM_CLICKED_AWAITING_RECEIPT")
-    return wait_for_publication_receipt(page)
+    return wait_for_publication_receipt(
+        page, previous_numbers=previous_numbers,
+        fallback=lambda: _recover_public_receipt(
+            baseline, expected_title, expected_link, started),
+    )
 
 
 def run(phase: str) -> int:

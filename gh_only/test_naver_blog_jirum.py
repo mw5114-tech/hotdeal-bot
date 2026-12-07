@@ -627,6 +627,58 @@ class NaverQueueTests(unittest.TestCase):
         self.assertEqual([r["id"] for r in store.current["pending"]],
                          [95496, 95497])
 
+    def test_typed_uncertain_submit_quarantines_and_continues_without_replay(self):
+        from naver_blog_one_shot import NaverPublicationUncertain
+        from gh_only.naver_blog_jirum import (
+            NaverUncertainPostQuarantined, checkpoint_uncertain_publication,
+        )
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        store = ConflictStore(initial=s, conflicts=0)
+        order = []
+        def publish(current, *, with_receipt=False):
+            row, _ = current.read()
+            mid = row["pending"][0]["id"]
+            order.append(mid)
+            claim_before_publish(current, mid)
+            if mid == 95496:
+                checkpoint_uncertain_publication(current, mid)
+                raise NaverUncertainPostQuarantined(mid)
+            url = "https://blog.naver.com/mw5114/224472999999"
+            checkpoint_published(current, mid, url)
+            return {"source_id": mid, "url": url}
+        with patch("gh_only.naver_blog_jirum.publish_one", side_effect=publish), patch(
+                "gh_only.naver_blog_jirum.time.sleep"):
+            self.assertEqual(publish_batch(store), 0)
+        self.assertEqual(order, [95496, 95497])
+        self.assertIsNone(store.current["in_flight"])
+        self.assertEqual(store.current["pending"], [])
+        self.assertIn("95497", store.current["published"])
+        self.assertEqual(store.current["skipped"]["95496"]["reason"],
+                         "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY")
+        self.assertEqual(ingest(store.current, [deal(95496)]), (0, 0))
+
+    def test_public_receipt_requires_new_exact_title_and_link(self):
+        from naver_blog_one_shot import _recover_public_receipt
+        now = datetime.now(timezone.utc)
+        from email.utils import format_datetime
+        date = format_datetime(now)
+        number = "224472999999"
+        link = "https://link.coupang.com/a/example"
+        cases = [
+            ({}, {number: ("title", date)}, f'<a href="{link}">item</a>', number),
+            ({number: ("title", date)}, {number: ("title", date)}, f'<a href="{link}">item</a>', None),
+            ({}, {number: ("wrong", date)}, f'<a href="{link}">item</a>', None),
+            ({}, {number: ("title", date)}, '<a href="https://link.coupang.com/a/wrong">item</a>', None),
+            ({}, {number: ("title", date), "224472999998": ("title", date)}, f'<a href="{link}">item</a>', None),
+            (None, {number: ("title", date)}, f'<a href="{link}">item</a>', None),
+        ]
+        for baseline, posts, html, expected in cases:
+            with self.subTest(expected=expected, posts=posts), patch(
+                    "naver_blog_one_shot._recent_public_posts", return_value=posts), patch(
+                    "naver_blog_one_shot._public_receipt_get", return_value=html.encode()):
+                self.assertEqual(_recover_public_receipt(baseline, "title", link, now), expected)
+
     def test_batch_does_not_publish_with_uncertain_claim(self):
         s = state()
         ingest(s, [deal(95496)])
