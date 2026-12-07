@@ -3,16 +3,6 @@
   "last_scanned_id": 98894,
   "pending": [
     {
-      "id": 98887,
-      "source_message_id": 98887,
-      "source_post_url": "https://t.me/jirum/98887",
-      "original_purchase_url": "https://link.coupang.com/a/jhWDAHJwSi",
-      "title": "상하목장 유기농 첫치즈 1단계 170g 10매입",
-      "source_text": "☆특가 4,480원\n상하목장 유기농 첫치즈 1단계 170g 10매입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhWDAHJwSi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4480,
-      "posted_at_utc": "2026-12-07T12:15:31+00:00"
-    },
-    {
       "id": 98888,
       "source_message_id": 98888,
       "source_post_url": "https://t.me/jirum/98888",
@@ -6909,5 +6899,28 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 98887,
+      "source_message_id": 98887,
+      "source_post_url": "https://t.me/jirum/98887",
+      "original_purchase_url": "https://link.coupang.com/a/jhWDAHJwSi",
+      "title": "상하목장 유기농 첫치즈 1단계 170g 10매입",
+      "source_text": "☆특가 4,480원\n상하목장 유기농 첫치즈 1단계 170g 10매입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhWDAHJwSi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4480,
+      "posted_at_utc": "2026-12-07T12:15:31+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796649237,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8700984426",
+          "item_id": "25266766715"
+        },
+        "run_id": "47827147775"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
