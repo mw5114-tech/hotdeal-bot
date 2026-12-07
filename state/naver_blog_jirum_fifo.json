@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98814,
-  "pending": [
-    {
-      "id": 98814,
-      "source_message_id": 98814,
-      "source_post_url": "https://t.me/jirum/98814",
-      "original_purchase_url": "https://link.coupang.com/a/jhhDDsKnFQ",
-      "title": "불가리스 락토프리 그릭요거트 설탕무첨가 150g 4개",
-      "source_text": "☆특가 3,910원\n불가리스 락토프리 그릭요거트 설탕무첨가 150g 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhhDDsKnFQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3910,
-      "posted_at_utc": "2026-12-07T02:41:47+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5527,6 +5516,10 @@
     "98813": {
       "url": "https://blog.naver.com/mw5114/224506998274",
       "at": "2026-12-07T02:44:52.857986+00:00"
+    },
+    "98814": {
+      "url": "https://blog.naver.com/mw5114/224506999575",
+      "at": "2026-12-07T02:45:50.971191+00:00"
     }
   },
   "skipped": {
@@ -6561,12 +6554,7 @@
       "at": "2026-12-07T02:41:11.478724+00:00"
     }
   },
-  "in_flight": {
-    "id": 98814,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47737240680",
-    "at": "2026-12-07T02:45:06.565680+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
