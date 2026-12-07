@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98846,
-  "pending": [
-    {
-      "id": 98846,
-      "source_post_url": "https://t.me/jirum/98846",
-      "original_purchase_url": "https://link.coupang.com/a/jhyOoxYHMO",
-      "source_text": "☆특가 2,970원\n오리온 촉촉한 초코칩 320g 16개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhyOoxYHMO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T06:42:06+00:00",
-      "title": "오리온 촉촉한 초코칩 320g 16개입",
-      "sale_price_krw": 2970
-    }
-  ],
-  "in_flight": {
-    "id": 98846,
-    "status": "CLAIMED",
-    "run_id": "47765967471",
-    "at": "2026-12-07T06:44:16.613804+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6665,6 +6650,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T05:16:31.380043+00:00",
       "run_id": "47754968436"
+    },
+    "98846": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B4%89%EC%B4%89%ED%95%9C%EC%B4%88%EC%BD%94%EC%B9%A9-320g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PMl63kGA?from=write",
+      "posted_at_utc": "2026-12-07T06:42:06+00:00",
+      "product_id": "133770082",
+      "item_id": "18168900514",
+      "vendor_item_id": null,
+      "at": "2026-12-07T06:44:40.782922+00:00",
+      "run_id": "47765967471"
     }
   },
   "skipped_non_coupang": 1909,
