@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98919,
-  "pending": [
-    {
-      "id": 98919,
-      "source_message_id": 98919,
-      "source_post_url": "https://t.me/jirum/98919",
-      "original_purchase_url": "https://link.coupang.com/a/jh9L2hxWgu",
-      "title": "프레샤인 사과 1kg (소과 6입 이내)",
-      "source_text": "☆특가 3,980원\n프레샤인 사과 1kg (소과 6입 이내)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh9L2hxWgu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3980,
-      "posted_at_utc": "2026-12-07T15:19:20+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5739,6 +5728,10 @@
     "98918": {
       "url": "https://blog.naver.com/mw5114/224507905587",
       "at": "2026-12-07T15:20:54.193759+00:00"
+    },
+    "98919": {
+      "url": "https://blog.naver.com/mw5114/224507906713",
+      "at": "2026-12-07T15:22:16.396949+00:00"
     }
   },
   "skipped": {
@@ -6896,12 +6889,7 @@
       "at": "2026-12-07T15:04:37.421197+00:00"
     }
   },
-  "in_flight": {
-    "id": 98919,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47852651219",
-    "at": "2026-12-07T15:21:29.420311+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
