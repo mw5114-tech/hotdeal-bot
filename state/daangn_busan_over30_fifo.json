@@ -3,15 +3,6 @@
   "last_scanned_id": 98832,
   "pending": [
     {
-      "id": 98831,
-      "source_post_url": "https://t.me/jirum/98831",
-      "original_purchase_url": "https://link.coupang.com/a/jho1338WfA",
-      "source_text": "☆특가 4,830원\n롯데 드림카카오 72% 초콜릿 86g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jho1338WfA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:25:15+00:00",
-      "title": "롯데 드림카카오 72% 초콜릿 86g 2개",
-      "sale_price_krw": 4830
-    },
-    {
       "id": 98832,
       "source_post_url": "https://t.me/jirum/98832",
       "original_purchase_url": "https://link.coupang.com/a/jho3NZURps",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7970
     }
   ],
-  "in_flight": {
-    "id": 98831,
-    "status": "CLAIMED",
-    "run_id": "47749228386",
-    "at": "2026-12-07T04:26:53.152357+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1365,6 +1351,17 @@
       "vendor_item_id": null,
       "at": "2026-12-07T04:25:58.832874+00:00",
       "run_id": "47748930122",
+      "members_only_verified_before_submit": true
+    },
+    "98831": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EB%93%9C%EB%A6%BC%EC%B9%B4%EC%B9%B4%EC%98%A4-72-%EC%B4%88%EC%BD%9C%EB%A6%BF-86g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dpY7K55j?from=write",
+      "posted_at_utc": "2026-12-07T04:25:15+00:00",
+      "product_id": "5157432742",
+      "item_id": "16415575527",
+      "vendor_item_id": "85167114300",
+      "at": "2026-12-07T04:27:11.653869+00:00",
+      "run_id": "47749228386",
       "members_only_verified_before_submit": true
     }
   },
