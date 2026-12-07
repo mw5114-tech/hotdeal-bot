@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98812,
-  "pending": [
-    {
-      "id": 98812,
-      "source_post_url": "https://t.me/jirum/98812",
-      "original_purchase_url": "https://link.coupang.com/a/jhhzJGDIPs",
-      "source_text": "☆특가 7,430원\n곰곰 대패 우삼겹 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhhzJGDIPs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T02:40:54+00:00",
-      "title": "곰곰 대패 우삼겹 500g",
-      "sale_price_krw": 7430
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6712,6 +6702,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-07T02:42:10.406915+00:00"
+    },
+    "98812": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-07T02:42:25.923189+00:00"
     }
   },
   "lowchart_deferred": []
