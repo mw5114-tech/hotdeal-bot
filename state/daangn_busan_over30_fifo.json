@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98802,
-  "pending": [
-    {
-      "id": 98802,
-      "source_post_url": "https://t.me/jirum/98802",
-      "original_purchase_url": "https://link.coupang.com/a/jg9jGDDQxE",
-      "source_text": "👍대박 7,960원 (31.4% 할인)\n풀무원 가락 유부우동 2인분, 425.2g, 2개\n📌 가격 현황\n- 정상가: 11,600원\n- 할인: 3,640원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg9jGDDQxE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T00:45:20+00:00",
-      "title": "풀무원 가락 유부우동 2인분, 425.2g, 2개",
-      "sale_price_krw": 7960
-    }
-  ],
-  "in_flight": {
-    "id": 98802,
-    "status": "CLAIMED",
-    "run_id": "47724571174",
-    "at": "2026-12-07T00:46:31.177751+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1235,6 +1220,17 @@
       "vendor_item_id": "3000235955",
       "at": "2026-12-07T00:18:38.569281+00:00",
       "run_id": "47721400909",
+      "members_only_verified_before_submit": true
+    },
+    "98802": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EA%B0%80%EB%9D%BD-%EC%9C%A0%EB%B6%80%EC%9A%B0%EB%8F%99-2%EC%9D%B8%EB%B6%84-4252g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-A4nymWkd?from=write",
+      "posted_at_utc": "2026-12-07T00:45:20+00:00",
+      "product_id": "6762965882",
+      "item_id": "19233778452",
+      "vendor_item_id": "86350234199",
+      "at": "2026-12-07T00:46:50.318431+00:00",
+      "run_id": "47724571174",
       "members_only_verified_before_submit": true
     }
   },
