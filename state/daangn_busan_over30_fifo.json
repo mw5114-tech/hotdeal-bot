@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98876,
-  "pending": [
-    {
-      "id": 98876,
-      "source_post_url": "https://t.me/jirum/98876",
-      "original_purchase_url": "https://link.coupang.com/a/jhLbNq7Sfs",
-      "source_text": "👍대박 8,460원 (35.0% 할인)\n프링글스 오리지날53g, 12개\n📌 가격 현황\n- 정상가: 13,015원\n- 할인: 4,555원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhLbNq7Sfs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T09:35:19+00:00",
-      "title": "프링글스 오리지날53g, 12개",
-      "sale_price_krw": 8460
-    }
-  ],
-  "in_flight": {
-    "id": 98876,
-    "status": "CLAIMED",
-    "run_id": "47799371280",
-    "at": "2026-12-07T10:23:42.734179+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1487,6 +1472,17 @@
       "item_id": "24885727259",
       "vendor_item_id": null,
       "at": "2026-12-07T10:22:40.381002+00:00",
+      "run_id": "47799371280",
+      "members_only_verified_before_submit": true
+    },
+    "98876": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%84%EB%A7%81%EA%B8%80%EC%8A%A4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%82%A0-53g-12%EA%B0%9C-30%ED%95%A0%EC%9D%B8-d7aDbQqA?from=write",
+      "posted_at_utc": "2026-12-07T09:35:19+00:00",
+      "product_id": "6810393879",
+      "item_id": "18595395283",
+      "vendor_item_id": "85731554952",
+      "at": "2026-12-07T10:24:03.667136+00:00",
       "run_id": "47799371280",
       "members_only_verified_before_submit": true
     }
