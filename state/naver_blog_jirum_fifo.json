@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98839,
-  "pending": [
-    {
-      "id": 98839,
-      "source_message_id": 98839,
-      "source_post_url": "https://t.me/jirum/98839",
-      "original_purchase_url": "https://link.coupang.com/a/jhrM6Suylw",
-      "title": "곰곰 깐 메추리알 270g",
-      "source_text": "☆특가 2,630원\n곰곰 깐 메추리알 270g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhrM6Suylw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2630,
-      "posted_at_utc": "2026-12-07T05:03:51+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5623,6 +5612,10 @@
     "98838": {
       "url": "https://blog.naver.com/mw5114/224507172923",
       "at": "2026-12-07T05:02:08.162257+00:00"
+    },
+    "98839": {
+      "url": "https://blog.naver.com/mw5114/224507178372",
+      "at": "2026-12-07T05:05:57.350130+00:00"
     }
   },
   "skipped": {
@@ -6661,12 +6654,7 @@
       "at": "2026-12-07T02:56:37.999178+00:00"
     }
   },
-  "in_flight": {
-    "id": 98839,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47753634899",
-    "at": "2026-12-07T05:05:13.942953+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
