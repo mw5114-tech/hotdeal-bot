@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98828,
-  "pending": [
-    {
-      "id": 98828,
-      "source_post_url": "https://t.me/jirum/98828",
-      "original_purchase_url": "https://link.coupang.com/a/jhoKqEnB2i",
-      "source_text": "☆특가 3,130원\n팔도 바지락 짬뽕 120g 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhoKqEnB2i\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:21:16+00:00",
-      "title": "팔도 바지락 짬뽕 120g 4개",
-      "sale_price_krw": 3130
-    }
-  ],
-  "in_flight": {
-    "id": 98828,
-    "status": "CLAIMED",
-    "run_id": "47748780559",
-    "at": "2026-12-07T04:23:55.186328+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6495,6 +6480,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T04:20:40.259030+00:00",
       "run_id": "47748470977"
+    },
+    "98828": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%94%EB%8F%84-%EB%B0%94%EC%A7%80%EB%9D%BD-%EC%A7%AC%EB%BD%95-120g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PMl6v3OA?from=write",
+      "posted_at_utc": "2026-12-07T04:21:16+00:00",
+      "product_id": "9778472837",
+      "item_id": "29273764331",
+      "vendor_item_id": null,
+      "at": "2026-12-07T04:24:19.029578+00:00",
+      "run_id": "47748780559"
     }
   },
   "skipped_non_coupang": 1908,
