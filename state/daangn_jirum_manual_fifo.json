@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98904,
-  "pending": [
-    {
-      "id": 98904,
-      "source_post_url": "https://t.me/jirum/98904",
-      "original_purchase_url": "https://link.coupang.com/a/jh4ZGiw7A4",
-      "source_text": "☆특가 7,230원\n비비고 고단백 가자미구이 (냉장) 70g x 2팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh4ZGiw7A4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T14:12:27+00:00",
-      "title": "비비고 고단백 가자미구이 (냉장) 70g x 2팩",
-      "sale_price_krw": 7230
-    }
-  ],
-  "in_flight": {
-    "id": 98904,
-    "status": "CLAIMED",
-    "run_id": "47839222007",
-    "at": "2026-12-07T14:13:56.556670+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7065,6 +7050,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T14:11:42.100252+00:00",
       "run_id": "47838661521"
+    },
+    "98904": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4-%EB%83%89%EC%9E%A5-70g-2%ED%8C%A9-10%ED%95%A0%EC%9D%B8-dGBZ06RP?from=write",
+      "posted_at_utc": "2026-12-07T14:12:27+00:00",
+      "product_id": "1624321436",
+      "item_id": "23927027978",
+      "vendor_item_id": "90949200317",
+      "at": "2026-12-07T14:14:14.846967+00:00",
+      "run_id": "47839222007"
     }
   },
   "skipped_non_coupang": 1923,
