@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98905,
-  "pending": [
-    {
-      "id": 98905,
-      "source_post_url": "https://t.me/jirum/98905",
-      "original_purchase_url": "https://link.coupang.com/a/jh5i3qiYKG",
-      "source_text": "☆특가 2,620원\n오리온 썬 오리지널 스낵, 80g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh5i3qiYKG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T14:16:49+00:00",
-      "title": "오리온 썬 오리지널 스낵, 80g, 3개",
-      "sale_price_krw": 2620
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7881,6 +7871,27 @@
           "item_id": "25649124573"
         },
         "run_id": "47838093196"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98905,
+      "source_post_url": "https://t.me/jirum/98905",
+      "original_purchase_url": "https://link.coupang.com/a/jh5i3qiYKG",
+      "source_text": "☆특가 2,620원\n오리온 썬 오리지널 스낵, 80g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh5i3qiYKG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T14:16:49+00:00",
+      "title": "오리온 썬 오리지널 스낵, 80g, 3개",
+      "sale_price_krw": 2620,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796653465,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "191600841",
+          "item_id": "16350886373"
+        },
+        "run_id": "47840069861"
       },
       "photo_prepare_failure_count": 1
     }
