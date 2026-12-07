@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98852,
-  "pending": [
-    {
-      "id": 98852,
-      "source_post_url": "https://t.me/jirum/98852",
-      "original_purchase_url": "https://link.coupang.com/a/jhDKgZXc8i",
-      "source_text": "🔥🔥🔥무지성 14,410원 (45.0% 할인)🔥🔥🔥\n클룹 제로소다 포도500ml, 24개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 26,200원\n- 할인: 11,790원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhDKgZXc8i\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T07:51:09+00:00",
-      "title": "클룹 제로소다 포도500ml, 24개",
-      "sale_price_krw": 14410
-    }
-  ],
-  "in_flight": {
-    "id": 98852,
-    "status": "CLAIMED",
-    "run_id": "47775330250",
-    "at": "2026-12-07T07:52:45.735988+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6725,6 +6710,16 @@
       "vendor_item_id": "88374851614",
       "at": "2026-12-07T07:34:53.423154+00:00",
       "run_id": "47772840847"
+    },
+    "98852": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A3%B9-%EC%A0%9C%EB%A1%9C%EC%86%8C%EB%8B%A4-%ED%8F%AC%EB%8F%84-500ml-24%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dYLRxzgP?from=write",
+      "posted_at_utc": "2026-12-07T07:51:09+00:00",
+      "product_id": "7821543966",
+      "item_id": "21246320841",
+      "vendor_item_id": "84321857805",
+      "at": "2026-12-07T07:53:04.560104+00:00",
+      "run_id": "47775330250"
     }
   },
   "skipped_non_coupang": 1909,
