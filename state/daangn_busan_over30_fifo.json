@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98886,
-  "pending": [
-    {
-      "id": 98886,
-      "source_post_url": "https://t.me/jirum/98886",
-      "original_purchase_url": "https://link.coupang.com/a/jhVgxdUEto",
-      "source_text": "☆특가 10,400원\n가야 G워터 생수 무라벨, 2L, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhVgxdUEto\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T11:56:19+00:00",
-      "title": "가야 G워터 생수 무라벨, 2L, 24개",
-      "sale_price_krw": 10400
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7191,6 +7181,12 @@
       "display_pct": 10,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-07T11:05:07.964060+00:00"
+    },
+    "98886": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 5,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-07T11:57:56.319952+00:00"
     }
   },
   "lowchart_deferred": []
