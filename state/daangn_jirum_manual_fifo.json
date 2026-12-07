@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98917,
-  "pending": [
-    {
-      "id": 98917,
-      "source_post_url": "https://t.me/jirum/98917",
-      "original_purchase_url": "https://link.coupang.com/a/jh8EGgk9oy",
-      "source_text": "☆특가 5,620원\n엘반 폰단테 밀크향 토피 150g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh8EGgk9oy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T15:03:41+00:00",
-      "title": "엘반 폰단테 밀크향 토피 150g 2개",
-      "sale_price_krw": 5620,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796656272,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7193516330",
-          "item_id": "17929737721"
-        },
-        "run_id": "47849504594"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98917,
-    "status": "CLAIMED",
-    "run_id": "47850932634",
-    "at": "2026-12-07T15:11:45.955093+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7107,6 +7080,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T14:25:26.480620+00:00",
       "run_id": "47841509069"
+    },
+    "98917": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%98%EB%B0%98-%ED%8F%B0%EB%8B%A8%ED%85%8C-%EB%B0%80%ED%81%AC%ED%96%A5-%ED%86%A0%ED%94%BC-150g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PMlkNVGA?from=write",
+      "posted_at_utc": "2026-12-07T15:03:41+00:00",
+      "product_id": "7193516330",
+      "item_id": "17929737721",
+      "vendor_item_id": null,
+      "at": "2026-12-07T15:12:06.139607+00:00",
+      "run_id": "47850932634"
     }
   },
   "skipped_non_coupang": 1933,
