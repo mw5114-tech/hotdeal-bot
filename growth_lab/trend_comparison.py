@@ -273,6 +273,11 @@ def tracked_link(p: dict) -> str:
 
 
 def run(*, now: datetime | None = None, preview=False, requested_topic: str | None = None) -> int:
+    from gh_only import naver_daily_quota as quota
+    if (not preview and os.getenv("TREND_COMPARISON_PUBLISH_ENABLED", "false").lower() == "true"
+            and not quota.can_publish()):
+        print("TREND_COMPARISON_NAVER_DAILY_QUOTA_PAUSED")
+        return 0
     now = now or now_utc()
     today = now.astimezone(KST).date().isoformat()
     state, sha = load(PATH, schema=SCHEMA)
@@ -341,6 +346,9 @@ def run(*, now: datetime | None = None, preview=False, requested_topic: str | No
         pictured = a if photo["label"] == "A" else b
         article["paragraphs"].insert(2, "상품 사진: " + pictured["name"] + " (" + source_label + ")")
         # Claim before touching Naver: an ambiguous result cannot be re-posted.
+        if not quota.can_publish():
+            print("TREND_COMPARISON_NAVER_DAILY_QUOTA_PAUSED")
+            return 0
         claims[key] = {"at": now_utc().isoformat(), "product_ids": article["product_ids"],
                        "status": "MANUAL_REVIEW_ON_UNCERTAIN_RESULT"}
         save(PATH, state, sha, schema=SCHEMA)

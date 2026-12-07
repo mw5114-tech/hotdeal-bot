@@ -399,7 +399,7 @@ def checkpoint(state: dict, pid: str, url: str, now: datetime, *, grade="A") -> 
 def run(*, preview=False, now=None) -> int:
     """Drain new Goldbox SKUs; A if history proves >=15%, otherwise B.
 
-    No per-KST-day post quota. Each job attempts at most one confirmed post,
+    A shared KST-day quota covers all Naver writers. Each job attempts at most one confirmed post,
     with a durable 15-minute gap since any confirmed or uncertain submit.
     Subsequent 15-minute scheduled jobs resume the daily queue.
     Unknown outcomes remain permanently claimed until manual verification.
@@ -417,6 +417,9 @@ def run(*, preview=False, now=None) -> int:
     if not os.getenv("COUPANG_PARTNERS_ACCESS_KEY") or not os.getenv("COUPANG_PARTNERS_SECRET_KEY"):
         return safe_stop("COUPANG_PARTNERS_API_KEYS_NOT_CONFIGURED")
 
+    from gh_only import naver_daily_quota as quota
+    if not preview and not quota.can_publish():
+        return safe_stop("NAVER_DAILY_QUOTA_PAUSED")
     now = now or utc_now()
     # Owner's V2 switch: only objectively verified real price drops publish.
     # Goldbox is still collected as a discovery source, but its unverified
@@ -573,6 +576,8 @@ def run(*, preview=False, now=None) -> int:
             keys = sorted(stored_audits, key=lambda key: stored_audits[key].get("checked_at", ""),
                           reverse=True)[:300]
             latest["comparison_audit"] = {key: stored_audits[key] for key in keys}
+        if not quota.can_publish():
+            return safe_stop("NAVER_DAILY_QUOTA_PAUSED")
         claim(latest, pid, candidate, utc_now(), grade=grade)
         save_state(latest, sha)  # durable claim before editor interaction
 

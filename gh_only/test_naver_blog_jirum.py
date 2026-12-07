@@ -979,6 +979,9 @@ class NaverQueueTests(unittest.TestCase):
                 "gh_only.naver_blog_jirum.old.collect_since") as collect, patch(
                 "gh_only.naver_blog_jirum.publish_one") as publish:
             self.assertTrue(scan(store)["quota"])
+            with patch("gh_only.naver_blog_jirum.time.sleep") as wait:
+                self.assertTrue(scan_with_source_wait(store, 95497)["quota"])
+                wait.assert_not_called()
             self.assertEqual(publish_batch(store), 0)
             collect.assert_not_called()
             publish.assert_not_called()

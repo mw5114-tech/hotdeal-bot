@@ -373,8 +373,8 @@ def scan_with_source_wait(store: Store, expected_source_id: int = 0, *,
         result = scanner(store)
         # Never delay an already-ready oldest deal for a newer Oracle event.
         # The live batch rescans once after draining the known backlog.
-        if (not expected_source_id or result.get("review") or result.get("ready")
-                or result.get("last_scanned_id", 0) >= expected_source_id):
+        if (not expected_source_id or result.get("review") or result.get("quota")
+                or result.get("ready") or result.get("last_scanned_id", 0) >= expected_source_id):
             return result
         if attempt < 3:
             print("NAVER_WAIT_PUBLIC_SOURCE " + json.dumps({

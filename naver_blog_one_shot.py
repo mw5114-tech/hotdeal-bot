@@ -344,7 +344,8 @@ def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None)
     if buttons.count() != 1 or not buttons.first.is_visible():
         raise RuntimeError("PUBLISH_BUTTON_NOT_UNIQUE")
     from gh_only import naver_daily_quota as quota
-    quota.reserve()
+    if not quota.can_publish():
+        raise quota.NaverDailyQuotaReached()
     buttons.first.click(timeout=7000)
     page.wait_for_timeout(1300)
     popup_buttons = frame.get_by_role("button", name="발행", exact=True)
@@ -399,6 +400,8 @@ def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None)
                     responses.append(int(response.status))
         except Exception:
             pass
+    # Reserve immediately before final confirmation, including across KST midnight.
+    quota.reserve()
     page.on("response", observe)
     try:
         try:

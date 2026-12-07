@@ -104,6 +104,10 @@ def run_one(*, now: datetime | None = None) -> int:
     from gh_only.coupang_partners_api import create_product_deeplink, CoupangPartnersError
     from gh_only.naver_blog_deal_publisher import submit_one
 
+    from gh_only import naver_daily_quota as quota
+    if not quota.can_publish():
+        print("GROWTH_V2_NAVER_DAILY_QUOTA_PAUSED")
+        return 0
     now = now or utc_now()
     state, _ = load_state()
     if cooldown_remaining_seconds(state, now):
@@ -152,6 +156,9 @@ def run_one(*, now: datetime | None = None) -> int:
                        and x["observed_at"] == event["observed_at"]
                        for x in candidates(checked_at, latest))):
         print("GROWTH_V2_STATE_CHANGED_SAFE_STOP posts=0")
+        return 0
+    if not quota.can_publish():
+        print("GROWTH_V2_NAVER_DAILY_QUOTA_PAUSED")
         return 0
     claims = latest.setdefault("api_publish_claims", {})
     claims[pid] = {"grade":"A",
