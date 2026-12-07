@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98842,
-  "pending": [
-    {
-      "id": 98842,
-      "source_post_url": "https://t.me/jirum/98842",
-      "original_purchase_url": "https://link.coupang.com/a/jhssMO28sK",
-      "source_text": "☆특가 6,950원\n가농 매일 만나는 무항생제 금계란 XL 특란 30구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhssMO28sK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T05:13:16+00:00",
-      "title": "가농 매일 만나는 무항생제 금계란 XL 특란 30구",
-      "sale_price_krw": 6950
-    }
-  ],
-  "in_flight": {
-    "id": 98842,
-    "status": "CLAIMED",
-    "run_id": "47754714146",
-    "at": "2026-12-07T05:14:40.322817+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1389,6 +1374,17 @@
       "vendor_item_id": null,
       "at": "2026-12-07T05:01:44.691040+00:00",
       "run_id": "47753124288",
+      "members_only_verified_before_submit": true
+    },
+    "98842": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%80%EB%86%8D-%EB%A7%A4%EC%9D%BC-%EB%A7%8C%EB%82%98%EB%8A%94-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EA%B8%88%EA%B3%84%EB%9E%80-XL%ED%8A%B9%EB%9E%80-30%EA%B5%AC-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-A4ny6Kyd?from=write",
+      "posted_at_utc": "2026-12-07T05:13:16+00:00",
+      "product_id": "6642831930",
+      "item_id": "15192850043",
+      "vendor_item_id": null,
+      "at": "2026-12-07T05:14:59.921245+00:00",
+      "run_id": "47754714146",
       "members_only_verified_before_submit": true
     }
   },
