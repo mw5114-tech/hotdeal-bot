@@ -3,15 +3,6 @@
   "last_scanned_id": 98812,
   "pending": [
     {
-      "id": 98811,
-      "source_post_url": "https://t.me/jirum/98811",
-      "original_purchase_url": "https://link.coupang.com/a/jhhxQc4AMe",
-      "source_text": "☆특가 8,890원\n돌돌말이 대패삼겹살 바로구이 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhhxQc4AMe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T02:40:29+00:00",
-      "title": "돌돌말이 대패삼겹살 바로구이 1kg",
-      "sale_price_krw": 8890
-    },
-    {
       "id": 98812,
       "source_post_url": "https://t.me/jirum/98812",
       "original_purchase_url": "https://link.coupang.com/a/jhhzJGDIPs",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7430
     }
   ],
-  "in_flight": {
-    "id": 98811,
-    "status": "CLAIMED",
-    "run_id": "47737240680",
-    "at": "2026-12-07T02:42:09.472307+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6354,6 +6340,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T02:25:10.968669+00:00",
       "run_id": "47735099786"
+    },
+    "98811": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%8C%EB%8F%8C%EB%A7%90%EC%9D%B4-%EB%8C%80%ED%8C%A8%EC%82%BC%EA%B2%B9%EC%82%B4-%EB%B0%94%EB%A1%9C%EA%B5%AC%EC%9D%B4-%EB%83%89%EB%8F%99-1%EA%B0%9C-1kg-25%ED%95%A0%EC%9D%B8-A4nyR0kd?from=write",
+      "posted_at_utc": "2026-12-07T02:40:29+00:00",
+      "product_id": "8424867137",
+      "item_id": "24372873945",
+      "vendor_item_id": null,
+      "at": "2026-12-07T02:42:27.387674+00:00",
+      "run_id": "47737240680"
     }
   },
   "skipped_non_coupang": 1907,
