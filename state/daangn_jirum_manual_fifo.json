@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98887,
-  "pending": [
-    {
-      "id": 98887,
-      "source_post_url": "https://t.me/jirum/98887",
-      "original_purchase_url": "https://link.coupang.com/a/jhWDAHJwSi",
-      "source_text": "☆특가 4,480원\n상하목장 유기농 첫치즈 1단계 170g 10매입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhWDAHJwSi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T12:15:31+00:00",
-      "title": "상하목장 유기농 첫치즈 1단계 170g 10매입",
-      "sale_price_krw": 4480
-    }
-  ],
-  "in_flight": {
-    "id": 98887,
-    "status": "CLAIMED",
-    "run_id": "47818280642",
-    "at": "2026-12-07T12:16:53.146811+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6925,6 +6910,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T11:58:18.397402+00:00",
       "run_id": "47815095969"
+    },
+    "98887": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B4%EB%A7%88%ED%81%AC-%EC%9C%A0%EA%B8%B0%EA%B0%80%EA%B3%B5%EC%8B%9D%ED%92%88-%EC%9D%B8%EC%A6%9D-%EC%A7%9C%EC%A7%80%EC%95%8A%EC%9D%80-%EC%95%84%EA%B8%B0%EC%B9%98%EC%A6%88-1-17g-10%EA%B0%9C-1%ED%95%A0%EC%9D%B8-dyJ1mvKj?from=write",
+      "posted_at_utc": "2026-12-07T12:15:31+00:00",
+      "product_id": "8700984426",
+      "item_id": "25266766715",
+      "vendor_item_id": null,
+      "at": "2026-12-07T12:17:13.180518+00:00",
+      "run_id": "47818280642"
     }
   },
   "skipped_non_coupang": 1923,
