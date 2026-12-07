@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98826,
-  "pending": [
-    {
-      "id": 98826,
-      "source_post_url": "https://t.me/jirum/98826",
-      "original_purchase_url": "https://link.coupang.com/a/jhoACqUYBE",
-      "source_text": "☆특가 22,560원\n나폴레옹베이커리 구로칸토슈니탱 416g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhoACqUYBE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:19:03+00:00",
-      "title": "나폴레옹베이커리 구로칸토슈니탱 416g",
-      "sale_price_krw": 22560
-    }
-  ],
-  "in_flight": {
-    "id": 98826,
-    "status": "CLAIMED",
-    "run_id": "47748470977",
-    "at": "2026-12-07T04:20:20.133497+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6485,6 +6470,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T04:19:31.343690+00:00",
       "run_id": "47748314346"
+    },
+    "98826": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%98%ED%8F%B4%EB%A0%88%EC%98%B9%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC-%EA%B5%AC%EB%A1%9C%EC%B9%B8%ED%86%A0%EC%8A%88%EB%8B%88%ED%83%B1-%EB%83%89%EB%8F%99-416g-1%EA%B0%9C%EC%9E%85-15%ED%95%A0%EC%9D%B8-jKaovvkP?from=write",
+      "posted_at_utc": "2026-12-07T04:19:03+00:00",
+      "product_id": "7204855328",
+      "item_id": "18219173951",
+      "vendor_item_id": null,
+      "at": "2026-12-07T04:20:40.259030+00:00",
+      "run_id": "47748470977"
     }
   },
   "skipped_non_coupang": 1908,
