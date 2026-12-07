@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98923,
-  "pending": [
-    {
-      "id": 98923,
-      "source_post_url": "https://t.me/jirum/98923",
-      "original_purchase_url": "https://link.coupang.com/a/jiEYKUDZQq",
-      "source_text": "🔥🔥🔥무지성 12,800원 (71.0% 할인)🔥🔥🔥\nAHC 마스터즈 아쿠아 리치 선크림 SPF50+ PA++++\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 44,138원\n- 할인: 31,338원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiEYKUDZQq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T22:36:01+00:00",
-      "title": "AHC 마스터즈 아쿠아 리치 선크림 SPF50+ PA++++",
-      "sale_price_krw": 12800
-    }
-  ],
-  "in_flight": {
-    "id": 98923,
-    "status": "CLAIMED",
-    "run_id": "47935856131",
-    "at": "2026-12-07T22:36:57.520865+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7155,6 +7140,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T15:29:48.018951+00:00",
       "run_id": "47854515071"
+    },
+    "98923": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-AHC-%EB%A7%88%EC%8A%A4%ED%84%B0%EC%A6%88-%EC%95%84%EC%BF%A0%EC%95%84-%EB%A6%AC%EC%B9%98-%EC%84%A0%ED%81%AC%EB%A6%BC-SPF50-PA-30ml-2-dJ38an7j?from=write",
+      "posted_at_utc": "2026-12-07T22:36:01+00:00",
+      "product_id": "7232503577",
+      "item_id": "18355800324",
+      "vendor_item_id": "85499654739",
+      "at": "2026-12-07T22:37:20.548981+00:00",
+      "run_id": "47935856131"
     }
   },
   "skipped_non_coupang": 1933,
