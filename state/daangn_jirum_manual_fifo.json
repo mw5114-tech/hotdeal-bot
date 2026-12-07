@@ -3,27 +3,6 @@
   "last_scanned_id": 98834,
   "pending": [
     {
-      "id": 98827,
-      "source_post_url": "https://t.me/jirum/98827",
-      "original_purchase_url": "https://link.coupang.com/a/jhoEcL02ns",
-      "source_text": "☆특가 4,880원\n마이노멀 저당 저칼로리 알룰로스 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhoEcL02ns\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:19:52+00:00",
-      "title": "마이노멀 저당 저칼로리 알룰로스 500g",
-      "sale_price_krw": 4880,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796617647,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9246341637",
-          "item_id": "27948466734"
-        },
-        "run_id": "47748630538"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98833,
       "source_post_url": "https://t.me/jirum/98833",
       "original_purchase_url": "https://link.coupang.com/a/jho6x1DL3s",
@@ -42,12 +21,7 @@
       "sale_price_krw": 6980
     }
   ],
-  "in_flight": {
-    "id": 98827,
-    "status": "CLAIMED",
-    "run_id": "47749405146",
-    "at": "2026-12-07T04:28:23.238777+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6575,6 +6549,16 @@
       "vendor_item_id": "74684496570",
       "at": "2026-12-07T04:27:43.304021+00:00",
       "run_id": "47749228386"
+    },
+    "98827": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9D%B4%EB%85%B8%EB%A9%80-%EC%A0%80%EB%8B%B9-%EC%A0%80%EC%B9%BC%EB%A1%9C%EB%A6%AC-%EC%95%8C%EB%A3%B0%EB%A1%9C%EC%8A%A4-500g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-PBzN4YqP?from=write",
+      "posted_at_utc": "2026-12-07T04:19:52+00:00",
+      "product_id": "9246341637",
+      "item_id": "27948466734",
+      "vendor_item_id": null,
+      "at": "2026-12-07T04:28:42.740880+00:00",
+      "run_id": "47749405146"
     }
   },
   "skipped_non_coupang": 1908,
