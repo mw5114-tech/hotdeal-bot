@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98810,
-  "pending": [
-    {
-      "id": 98810,
-      "source_post_url": "https://t.me/jirum/98810",
-      "original_purchase_url": "https://link.coupang.com/a/jhgb2oV7Qb",
-      "source_text": "☆특가 3,180원\n요플레 라이트 딸기, 80g, 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhgb2oV7Qb\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T02:21:34+00:00",
-      "title": "요플레 라이트 딸기, 80g, 8개",
-      "sale_price_krw": 3180
-    }
-  ],
-  "in_flight": {
-    "id": 98810,
-    "status": "CLAIMED",
-    "run_id": "47735099786",
-    "at": "2026-12-07T02:24:50.031628+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6334,6 +6319,16 @@
       "item_id": "848368188",
       "vendor_item_id": "85616734427",
       "at": "2026-12-07T02:24:26.445027+00:00",
+      "run_id": "47735099786"
+    },
+    "98810": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9A%94%ED%94%8C%EB%A0%88-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EB%94%B8%EA%B8%B0-80g-8%EA%B0%9C-40%ED%95%A0%EC%9D%B8-PovDGgGA?from=write",
+      "posted_at_utc": "2026-12-07T02:21:34+00:00",
+      "product_id": "5227685730",
+      "item_id": "28321729207",
+      "vendor_item_id": null,
+      "at": "2026-12-07T02:25:10.968669+00:00",
       "run_id": "47735099786"
     }
   },
