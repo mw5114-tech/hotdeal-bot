@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98805,
-  "pending": [
-    {
-      "id": 98805,
-      "source_post_url": "https://t.me/jirum/98805",
-      "original_purchase_url": "https://link.coupang.com/a/jhcZOl1Mo8",
-      "source_text": "👍대박 17,610원 (33.0% 할인)\n풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개\n📌 가격 현황\n- 정상가: 26,284원\n- 할인: 8,674원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhcZOl1Mo8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T01:36:49+00:00",
-      "title": "풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개",
-      "sale_price_krw": 17610
-    }
-  ],
-  "in_flight": {
-    "id": 98805,
-    "status": "CLAIMED",
-    "run_id": "47730265293",
-    "at": "2026-12-07T01:38:41.343772+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1246,6 +1231,17 @@
       "vendor_item_id": "86350234199",
       "at": "2026-12-07T00:46:50.318431+00:00",
       "run_id": "47724571174",
+      "members_only_verified_before_submit": true
+    },
+    "98805": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%96%84%ED%94%BC%EA%BD%89%EC%B0%AC-%EC%8C%80-%EB%AC%BC%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-1kg-5%EA%B0%9C-55%ED%95%A0%EC%9D%B8-Arn775QA?from=write",
+      "posted_at_utc": "2026-12-07T01:36:49+00:00",
+      "product_id": "1392584665",
+      "item_id": "19225067780",
+      "vendor_item_id": "86341723544",
+      "at": "2026-12-07T01:39:03.135071+00:00",
+      "run_id": "47730265293",
       "members_only_verified_before_submit": true
     }
   },
