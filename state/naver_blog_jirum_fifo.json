@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98918,
-  "pending": [
-    {
-      "id": 98918,
-      "source_message_id": 98918,
-      "source_post_url": "https://t.me/jirum/98918",
-      "original_purchase_url": "https://link.coupang.com/a/jh9KZLc19g",
-      "title": "스팸 25% 라이트 노캡 120g x 5캔",
-      "source_text": "☆특가 11,750원\n스팸 25% 라이트 노캡 120g x 5캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh9KZLc19g\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11750,
-      "posted_at_utc": "2026-12-07T15:19:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5735,6 +5724,10 @@
     "98917": {
       "url": "https://blog.naver.com/mw5114/224507896537",
       "at": "2026-12-07T15:10:24.188894+00:00"
+    },
+    "98918": {
+      "url": "https://blog.naver.com/mw5114/224507905587",
+      "at": "2026-12-07T15:20:54.193759+00:00"
     }
   },
   "skipped": {
@@ -6892,12 +6885,7 @@
       "at": "2026-12-07T15:04:37.421197+00:00"
     }
   },
-  "in_flight": {
-    "id": 98918,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47852651219",
-    "at": "2026-12-07T15:20:06.971280+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
