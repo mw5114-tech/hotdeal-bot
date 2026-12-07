@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98901,
-  "pending": [
-    {
-      "id": 98901,
-      "source_post_url": "https://t.me/jirum/98901",
-      "original_purchase_url": "https://link.coupang.com/a/jh3XjlK2Lc",
-      "source_text": "☆특가 4,880원 (18.7% 할인)\n폰타나 카르니아 베이컨 앤 머쉬룸 크림 파스타 소스\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,120원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh3XjlK2Lc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:57:55+00:00",
-      "title": "폰타나 카르니아 베이컨 앤 머쉬룸 크림 파스타 소스",
-      "sale_price_krw": 4880
-    }
-  ],
-  "in_flight": {
-    "id": 98901,
-    "status": "CLAIMED",
-    "run_id": "47836529850",
-    "at": "2026-12-07T13:59:55.515894+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7035,6 +7020,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T13:53:38.277172+00:00",
       "run_id": "47835383887"
+    },
+    "98901": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%B0%ED%83%80%EB%82%98-%EC%B9%B4%EB%A5%B4%EB%8B%88%EC%95%84-%EB%B2%A0%EC%9D%B4%EC%BB%A8-%EC%95%A4-%EB%A8%B8%EC%89%AC%EB%A3%B8-%ED%81%AC%EB%A6%BC-%ED%8C%8C%EC%8A%A4%ED%83%80-%EC%86%8C%EC%8A%A4-430g-25%ED%95%A0%EC%9D%B8-dDWDJWpP?from=write",
+      "posted_at_utc": "2026-12-07T13:57:55+00:00",
+      "product_id": "7235511528",
+      "item_id": "16249804316",
+      "vendor_item_id": null,
+      "at": "2026-12-07T14:00:14.244492+00:00",
+      "run_id": "47836529850"
     }
   },
   "skipped_non_coupang": 1923,
