@@ -76,12 +76,14 @@ def naver_title(title: str) -> str:
     return shortened
 
 
-def archive_stale_claim(state: dict, *, reference: datetime | None = None) -> bool:
+def archive_stale_claim(state: dict, *, reference: datetime | None = None,
+                        writer_finished: bool | None = None) -> bool:
     """Quarantine a dead writer without replaying a potentially posted deal.
 
     A workflow may have clicked publish before its result was lost. A claim
-    older than 30 minutes is no longer backed by a running 15-minute job.
-    Put it in skipped rather than retrying or locking all future posts.
+    can be isolated immediately when GitHub confirms its writer ended.
+    Retain the old 30-minute fallback only when status cannot be obtained.
+    A known active writer must never be displaced.
     """
     claim = state.get("in_flight")
     if claim is None:
@@ -90,7 +92,10 @@ def archive_stale_claim(state: dict, *, reference: datetime | None = None) -> bo
     claimed_at = old._parse_utc(claim.get("at"))
     if claimed_at is None:
         raise RuntimeError("NAVER_CLAIM_TIMESTAMP_MISSING_MANUAL_REVIEW")
-    if (reference - claimed_at).total_seconds() < STALE_PUBLISH_CLAIM_SECONDS:
+    if writer_finished is False:
+        return False
+    if (writer_finished is None
+            and (reference - claimed_at).total_seconds() < STALE_PUBLISH_CLAIM_SECONDS):
         return False
     if (not state.get("pending")
             or state["pending"][0].get("id") != claim.get("id")):
@@ -269,6 +274,37 @@ def _after_known_conflict(attempt: int) -> None:
     time.sleep(min(0.35 * (attempt + 1), 1.5))
 
 
+def claim_writer_finished(store: Store, claim: dict) -> bool | None:
+    """Read GitHub run/job state; never infer completion from an error."""
+    run_id = str(claim.get("run_id") or "")
+    if not re.fullmatch(r"[0-9]{1,20}", run_id):
+        return None
+    if run_id == os.getenv("GITHUB_RUN_ID"):
+        return False
+    repo = getattr(store, "repo", None)
+    if repo != "mw5114-tech/hotdeal-bot":
+        return None
+    url = f"https://api.github.com/repos/{repo}/actions/runs/{run_id}"
+    try:
+        run = store.api("GET", url=url)
+        if str(run.get("id")) != run_id:
+            return None
+        if run.get("status") == "completed":
+            return True
+        # A Lowchart wakeup timer can keep the parent run alive after the
+        # serialized Naver publisher has already stopped.
+        jobs = store.api("GET", url=url + "/jobs?per_page=100")
+        writers = [j for j in jobs.get("jobs", [])
+                   if j.get("name") == "naver-blog-fifo"
+                   or str(j.get("name", "")).endswith(" / naver-blog-fifo")]
+        if len(writers) == 1 and writers[0].get("status") == "completed":
+            return True
+        return False
+    except Exception:
+        print("NAVER_CLAIM_WRITER_STATUS_UNAVAILABLE")
+        return None
+
+
 def scan(store: Store):
     # A Daangn scan or unrelated GitHub state update can advance the branch
     # while Naver is saving its *different* state file. Read and recompute
@@ -277,11 +313,13 @@ def scan(store: Store):
         s, sha = store.read()
         archived = False
         if s["in_flight"] is not None:
-            archived = archive_stale_claim(s)
+            finished = claim_writer_finished(store, s["in_flight"])
+            archived = archive_stale_claim(s, writer_finished=finished)
             if not archived:
                 print("NAVER_PUBLISH_REVIEW_REQUIRED_NO_NEW_POST")
                 return {"ready": False, "review": True}
-            print("NAVER_ABANDONED_CLAIM_QUARANTINED_NO_AUTORETRY")
+            print("NAVER_ABANDONED_CLAIM_QUARANTINED_NO_AUTORETRY"
+                  + (" writer_finished=true" if finished is True else " age_fallback=true"))
         # Persist a stale-claim quarantine before any maintenance write; never
         # compact a speculative state that has not been committed yet.
         if not archived:

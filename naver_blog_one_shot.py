@@ -305,6 +305,35 @@ def wait_for_publication_receipt(page, *, timeout_ms: int = 60000,
     raise NaverPublicationUncertain("SUBMISSION_UNCERTAIN_DO_NOT_RETRY")
 
 
+def _publish_diagnostics(page, responses):
+    """Only safe status/flags; never expose session, raw HTML or post content."""
+    flags = set()
+    try:
+        for tab in page.context.pages:
+            if tab.is_closed():
+                continue
+            for frame in tab.frames:
+                for selector in (".se-popup:visible", "[role=alert]:visible",
+                                 "[role=alertdialog]:visible"):
+                    loc = frame.locator(selector)
+                    for i in range(min(loc.count(), 4)):
+                        value = loc.nth(i).inner_text(timeout=500)
+                        for label, words in {
+                            "AUTH": ("로그인", "인증"),
+                            "RESTRICTION": ("제한", "보호조치", "비정상", "자동입력", "캡차"),
+                            "PUBLISH_ERROR": ("발행 실패", "발행할 수 없", "오류", "다시 시도"),
+                            "TEMPORARY": ("일시적", "잠시 후"),
+                        }.items():
+                            if any(word in value for word in words):
+                                flags.add(label)
+    except Exception:
+        flags.add("DOM_UNAVAILABLE")
+    print("NAVER_PUBLISH_DIAGNOSTIC " + json.dumps({
+        "post_response_statuses": responses[-12:],
+        "visible_alert_categories": sorted(flags),
+    }))
+
+
 def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None):
     """Allow only two deliberate '발행' clicks, then verify an actual post URL."""
     buttons = frame.get_by_role("button", name="발행", exact=True)
@@ -350,17 +379,39 @@ def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None)
         except Exception:
             print("NAVER_PUBLIC_RECEIPT_BASELINE_UNAVAILABLE")
     started = datetime.now(timezone.utc)
-    confirm_candidates[0].click(timeout=7000)
-
-    # The final publish click is NEVER repeated. Wait for a verified URL from
-    # the existing tab, its iframe, or a new tab; otherwise preserve the FIFO
-    # REVIEW_REQUIRED claim for manual reconciliation instead of reposting.
-    print("NAVER_PUBLISH_CONFIRM_CLICKED_AWAITING_RECEIPT")
-    return wait_for_publication_receipt(
-        page, previous_numbers=previous_numbers,
-        fallback=lambda: _recover_public_receipt(
-            baseline, expected_title, expected_link, started),
-    )
+    responses = []
+    def observe(response):
+        try:
+            url = urlsplit(response.url)
+            if (url.hostname in ("blog.naver.com", "m.blog.naver.com")
+                    and response.request.method == "POST"
+                    and re.search(r"post|publish|write|save", url.path, re.I)):
+                if len(responses) < 20:
+                    responses.append(int(response.status))
+        except Exception:
+            pass
+    page.on("response", observe)
+    try:
+        try:
+            confirm_candidates[0].click(timeout=7000)
+        except Exception as exc:
+            # A timeout can occur AFTER the click reached the browser.
+            # Verify the outcome, never click a second time.
+            print("NAVER_FINAL_CLICK_OUTCOME_UNCERTAIN")
+        print("NAVER_PUBLISH_CONFIRM_CLICKED_AWAITING_RECEIPT")
+        return wait_for_publication_receipt(
+            page, previous_numbers=previous_numbers,
+            fallback=lambda: _recover_public_receipt(
+                baseline, expected_title, expected_link, started),
+        )
+    except NaverPublicationUncertain:
+        _publish_diagnostics(page, responses)
+        raise
+    finally:
+        try:
+            page.remove_listener("response", observe)
+        except Exception:
+            pass
 
 
 def run(phase: str) -> int:

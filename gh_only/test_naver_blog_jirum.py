@@ -894,6 +894,54 @@ class NaverQueueTests(unittest.TestCase):
         self.assertFalse(archive_stale_claim(s))
         self.assertEqual(s["pending"][0]["id"], 95496)
 
+    def test_completed_writer_quarantines_recent_claim_without_replay(self):
+        from gh_only.naver_blog_jirum import claim_writer_finished
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        s["in_flight"] = {"id": 95496, "status": "REVIEW_REQUIRED",
+                          "run_id": "999", "at": datetime.now(timezone.utc).isoformat()}
+        store = ConflictStore(initial=s, conflicts=0)
+        store.repo = "mw5114-tech/hotdeal-bot"
+        with patch.object(store, "api", create=True,
+                          return_value={"id": 999, "status": "completed"}), patch(
+                "gh_only.naver_blog_jirum.old.collect_since", return_value=[]):
+            self.assertTrue(claim_writer_finished(store, s["in_flight"]))
+            result = scan(store)
+        self.assertTrue(result["ready"])
+        self.assertIsNone(store.current["in_flight"])
+        self.assertEqual([r["id"] for r in store.current["pending"]], [95497])
+        self.assertEqual(store.current["skipped"]["95496"]["reason"],
+                         "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY")
+        self.assertEqual(ingest(store.current, [deal(95496)]), (0, 0))
+
+    def test_active_writer_never_quarantines_even_when_old(self):
+        from gh_only.naver_blog_jirum import claim_writer_finished
+        s = state()
+        ingest(s, [deal(95496)])
+        s["in_flight"] = {"id": 95496, "status": "REVIEW_REQUIRED",
+                          "run_id": "999", "at": (datetime.now(timezone.utc)
+                                                  - timedelta(minutes=40)).isoformat()}
+        store = ConflictStore(initial=s, conflicts=0)
+        store.repo = "mw5114-tech/hotdeal-bot"
+        with patch.object(store, "api", create=True, side_effect=[
+                {"id": 999, "status": "in_progress"},
+                {"jobs": [{"name": "forward-to-naver-main / naver-blog-fifo",
+                           "status": "in_progress"}]}]):
+            self.assertFalse(claim_writer_finished(store, s["in_flight"]))
+        self.assertFalse(archive_stale_claim(s, writer_finished=False))
+        self.assertEqual(s["pending"][0]["id"], 95496)
+
+    def test_finished_naver_job_unlocks_while_parent_timer_active(self):
+        from gh_only.naver_blog_jirum import claim_writer_finished
+        store = ConflictStore()
+        store.repo = "mw5114-tech/hotdeal-bot"
+        with patch.object(store, "api", create=True, side_effect=[
+                {"id": 999, "status": "in_progress"},
+                {"jobs": [{"name": "forward-to-naver-main / naver-blog-fifo",
+                           "status": "completed"},
+                          {"name": "lowchart-retry-timer", "status": "in_progress"}]}]):
+            self.assertTrue(claim_writer_finished(store, {"run_id": "999"}))
+
     def test_new_fresh_deal_enqueued_once(self):
         s = state()
         n, expired = ingest(s, [deal(95497), deal(95496)])

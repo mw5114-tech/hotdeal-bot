@@ -30,6 +30,7 @@ on:
     branches: [main]
     paths:
       - 'manual/trigger-jirum-recovery.txt'
+      - 'manual/trigger-naver-only-recovery.txt'
   # The old Oracle deployment may still dispatch to the legacy filename.
   # Its compatibility entrypoint calls this one with the SAME safety flags.
   workflow_call:
@@ -93,6 +94,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      actions: read
     concurrency:
       group: naver-blog-jirum-state-and-publisher
       cancel-in-progress: false
