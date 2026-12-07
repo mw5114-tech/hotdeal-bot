@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98882,
-  "pending": [
-    {
-      "id": 98882,
-      "source_post_url": "https://t.me/jirum/98882",
-      "original_purchase_url": "https://link.coupang.com/a/jhRwoEMLAW",
-      "source_text": "☆특가 13,900원\n맛있는우유GT 슈퍼제로 락토프리 무지방 식이섬유 우유 180ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhRwoEMLAW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T11:03:55+00:00",
-      "title": "맛있는우유GT 슈퍼제로 락토프리 무지방 식이섬유 우유 180ml 24개",
-      "sale_price_krw": 13900
-    }
-  ],
-  "in_flight": {
-    "id": 98882,
-    "status": "CLAIMED",
-    "run_id": "47806372381",
-    "at": "2026-12-07T11:05:07.221198+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6885,6 +6870,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T10:59:35.620861+00:00",
       "run_id": "47805445153"
+    },
+    "98882": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%9B%EC%9E%88%EB%8A%94%EC%9A%B0%EC%9C%A0GT-%EC%8A%88%ED%8D%BC%EC%A0%9C%EB%A1%9C-%EB%9D%BD%ED%86%A0%ED%94%84%EB%A6%AC-%EB%AC%B4%EC%A7%80%EB%B0%A9-%EC%8B%9D%EC%9D%B4%EC%84%AC%EC%9C%A0-%EC%9A%B0%EC%9C%A0-24%EA%B0%9C-10%ED%95%A0%EC%9D%B8-PVpn4YMj?from=write",
+      "posted_at_utc": "2026-12-07T11:03:55+00:00",
+      "product_id": "9792606577",
+      "item_id": "29319775650",
+      "vendor_item_id": null,
+      "at": "2026-12-07T11:05:27.152234+00:00",
+      "run_id": "47806372381"
     }
   },
   "skipped_non_coupang": 1922,
