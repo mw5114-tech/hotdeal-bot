@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98934,
-  "pending": [
-    {
-      "id": 98934,
-      "source_post_url": "https://t.me/jirum/98934",
-      "original_purchase_url": "https://link.coupang.com/a/jiGzOspVMO",
-      "source_text": "☆특가 15,260원 (10.2% 할인)\n동물 오케스트라의 모차르트 사운드북: 우리 아기 오감발달\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 1,740원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiGzOspVMO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T22:58:22+00:00",
-      "title": "동물 오케스트라의 모차르트 사운드북: 우리 아기 오감발달",
-      "sale_price_krw": 15260
-    }
-  ],
-  "in_flight": {
-    "id": 98934,
-    "status": "CLAIMED",
-    "run_id": "47939746337",
-    "at": "2026-12-07T22:59:58.802943+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7235,6 +7220,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T22:59:04.067425+00:00",
       "run_id": "47939489057"
+    },
+    "98934": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%99%EB%AC%BC-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%98-%EB%AA%A8%EC%B0%A8%EB%A5%B4%ED%8A%B8-%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B6%81-%EC%9A%B0%EB%A6%AC-%EC%95%84%EA%B8%B0-%EC%98%A4%EA%B0%90%EB%B0%9C%EB%8B%AC-%ED%98%BC-10%ED%95%A0%EC%9D%B8-PmvM8MXd?from=write",
+      "posted_at_utc": "2026-12-07T22:58:22+00:00",
+      "product_id": "6361858918",
+      "item_id": "13433884321",
+      "vendor_item_id": null,
+      "at": "2026-12-07T23:00:20.602000+00:00",
+      "run_id": "47939746337"
     }
   },
   "skipped_non_coupang": 1936,
