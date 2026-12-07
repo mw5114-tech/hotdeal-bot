@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98893,
+  "last_scanned_id": 98894,
   "pending": [
-    {
-      "id": 98886,
-      "source_message_id": 98886,
-      "source_post_url": "https://t.me/jirum/98886",
-      "original_purchase_url": "https://link.coupang.com/a/jhVgxdUEto",
-      "title": "가야 G워터 생수 무라벨, 2L, 24개",
-      "source_text": "☆특가 10,400원\n가야 G워터 생수 무라벨, 2L, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhVgxdUEto\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10400,
-      "posted_at_utc": "2026-12-07T11:56:19+00:00"
-    },
     {
       "id": 98887,
       "source_message_id": 98887,
@@ -81,6 +71,16 @@
       "source_text": "☆특가 8,000원\n해태아이스 호두마루 (냉동), 660ml, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhZeZC8FJk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 8000,
       "posted_at_utc": "2026-12-07T12:51:56+00:00"
+    },
+    {
+      "id": 98894,
+      "source_message_id": 98894,
+      "source_post_url": "https://t.me/jirum/98894",
+      "original_purchase_url": "https://link.coupang.com/a/jhZQWoBUYK",
+      "title": "해태제과 맛동산, 38g, 20개",
+      "source_text": "☆특가 7,970원\n해태제과 맛동산, 38g, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhZQWoBUYK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7970,
+      "posted_at_utc": "2026-12-07T13:00:30+00:00"
     }
   ],
   "published": {
@@ -6866,14 +6866,16 @@
       "claimed_at": "2026-12-07T12:16:33.310981+00:00",
       "source_post_url": "https://t.me/jirum/98885",
       "at": "2026-12-07T12:52:58.517891+00:00"
+    },
+    "98886": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "47824606817",
+      "claimed_at": "2026-12-07T12:53:16.679033+00:00",
+      "source_post_url": "https://t.me/jirum/98886",
+      "at": "2026-12-07T13:07:51.153487+00:00"
     }
   },
-  "in_flight": {
-    "id": 98886,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47824606817",
-    "at": "2026-12-07T12:53:16.679033+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
