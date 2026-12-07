@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98883,
-  "pending": [],
+  "last_scanned_id": 98885,
+  "pending": [
+    {
+      "id": 98885,
+      "source_post_url": "https://t.me/jirum/98885",
+      "original_purchase_url": "https://link.coupang.com/a/jhTqxd1scu",
+      "source_text": "☆특가 18,120원\n클룹 제로소다 레몬, 500ml, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhTqxd1scu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T11:30:35+00:00",
+      "title": "클룹 제로소다 레몬, 500ml, 30개",
+      "sale_price_krw": 18120
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6892,7 +6902,7 @@
       "run_id": "47808522337"
     }
   },
-  "skipped_non_coupang": 1922,
+  "skipped_non_coupang": 1923,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
