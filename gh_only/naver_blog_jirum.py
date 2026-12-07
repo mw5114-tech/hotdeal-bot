@@ -306,6 +306,10 @@ def claim_writer_finished(store: Store, claim: dict) -> bool | None:
 
 
 def scan(store: Store):
+    from gh_only import naver_daily_quota as quota
+    if not quota.can_publish():
+        print("NAVER_DAILY_QUOTA_PAUSED_NO_NEW_POST")
+        return {"ready": False, "quota": True}
     # A Daangn scan or unrelated GitHub state update can advance the branch
     # while Naver is saving its *different* state file. Read and recompute
     # against the latest SHA after a verified 409; never blindly repeat a PUT.
@@ -678,6 +682,28 @@ def checkpoint_uncertain_publication(store: Store, source_id: int) -> None:
     raise RuntimeError("NAVER_UNCERTAIN_CHECKPOINT_EXHAUSTED")
 
 
+def release_quota_claim(store: Store, source_id: int):
+    """A quota refusal before final confirmation cannot have submitted a post."""
+    for attempt in range(5):
+        state, sha = store.read()
+        claim = state.get("in_flight")
+        if (not isinstance(claim, dict) or claim.get("id") != source_id
+                or claim.get("run_id") != os.environ.get("GITHUB_RUN_ID", "unknown")
+                or claim.get("status") != "REVIEW_REQUIRED"
+                or not state["pending"] or state["pending"][0]["id"] != source_id
+                or str(source_id) in state["published"] or str(source_id) in state["skipped"]):
+            raise RuntimeError("NAVER_QUOTA_CLAIM_CHANGED")
+        state["in_flight"] = None
+        try:
+            store.write(state, sha, "state: Naver quota pause before final click")
+            return
+        except NaverStateConflict:
+            if attempt == 4:
+                raise
+            _after_known_conflict(attempt)
+    raise RuntimeError("NAVER_QUOTA_CLAIM_RELEASE_FAILED")
+
+
 class NaverPreSubmitTitleDeferred(RuntimeError):
     """A proven pre-click editor title failure was durably deferred or skipped."""
 
@@ -886,6 +912,9 @@ def checkpoint_pre_submit_identity_unavailable(store: Store, source_id: int) -> 
 
 def publish_one(store: Store, *, with_receipt: bool = False):
     """Publish once. Batch callers may request the already checkpointed receipt."""
+    from gh_only import naver_daily_quota as quota
+    if not quota.can_publish():
+        raise quota.NaverDailyQuotaReached()
     try:
         article = prepare_next(store)
     except NaverPreSubmitPhotoUnavailable:
@@ -908,6 +937,12 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     try:
         url = submit_one(article, os.environ.get("NAVER_BLOG_STORAGE_STATE_JSON", ""),
                          publish=True)
+    except quota.NaverDailyQuotaReached as exc:
+        if exc.attempted:
+            checkpoint_uncertain_publication(store, source_id)
+        else:
+            release_quota_claim(store, source_id)
+        raise
     except NaverPublicationUncertain as exc:
         checkpoint_uncertain_publication(store, source_id)
         raise NaverUncertainPostQuarantined(source_id) from exc
@@ -996,6 +1031,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
     """
     if type(max_posts) is not int or not 1 <= max_posts <= MAX_BATCH_POSTS:
         raise ValueError("NAVER_BATCH_LIMIT_INVALID")
+    from gh_only import naver_daily_quota as quota
     started = time.monotonic()
     published_ids = []
     uncertain_ids = set()
@@ -1016,6 +1052,9 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         if elapsed > BATCH_MAX_ELAPSED_SECONDS - BATCH_MIN_NEXT_POST_BUDGET_SECONDS:
             print("NAVER_BATCH_TIME_BUDGET_STOP")
             break
+        if not quota.can_publish():
+            print("NAVER_DAILY_QUOTA_BATCH_STOP")
+            break
         expire_unclaimed_before_next(store)
         state, _ = store.read()
         if state["in_flight"] is not None:
@@ -1025,7 +1064,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
             # another runner. This is bounded to one scan per live batch.
             rescanned = True
             result = rescan(store)
-            if result.get("review"):
+            if result.get("review") or result.get("quota"):
                 break
             expire_unclaimed_before_next(store)
             state, _ = store.read()
@@ -1062,6 +1101,9 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         # The next GET may still show the old blob for a few seconds.
         try:
             receipt = publish_one(store, with_receipt=True)
+        except quota.NaverDailyQuotaReached:
+            print("NAVER_DAILY_QUOTA_BATCH_STOP")
+            break
         except NaverUncertainPostQuarantined as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_UNCERTAIN_SOURCE_CHANGED")
@@ -1231,7 +1273,12 @@ def main():
     if args.action == "batch":
         expected = int(os.getenv("JIRUM_EXPECTED_SOURCE_ID") or "0")
         return publish_batch(store, rescan=lambda current: scan_with_source_wait(current, expected))
-    return publish_one(store)
+    from gh_only import naver_daily_quota as quota
+    try:
+        return publish_one(store)
+    except quota.NaverDailyQuotaReached:
+        print("NAVER_DAILY_QUOTA_PAUSED_NO_NEW_POST")
+        return 0
 
 
 if __name__ == "__main__":

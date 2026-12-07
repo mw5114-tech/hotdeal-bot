@@ -942,6 +942,59 @@ class NaverQueueTests(unittest.TestCase):
                           {"name": "lowchart-retry-timer", "status": "in_progress"}]}]):
             self.assertTrue(claim_writer_finished(store, {"run_id": "999"}))
 
+    def test_daily_quota_kst_midnight_and_ceiling(self):
+        from gh_only.naver_daily_quota import kst_day, allowed, normalized, daily_limit_message
+        before = datetime(2026, 12, 7, 14, 59, 59, tzinfo=timezone.utc)
+        after = before + timedelta(seconds=1)
+        row = {"schema": 1, "day": "2026-12-07", "used": 100, "blocked": False}
+        self.assertEqual(kst_day(before), "2026-12-07")
+        self.assertFalse(allowed(row, kst_day(before)))
+        self.assertEqual(kst_day(after), "2026-12-08")
+        self.assertTrue(allowed(row, kst_day(after)))
+        self.assertEqual(normalized(row, kst_day(after))["used"], 0)
+        row["blocked"] = True
+        row["used"] = 3
+        self.assertFalse(allowed(row, kst_day(before)))
+        self.assertTrue(daily_limit_message("일 발행 가능 개수를 초과하였습니다."))
+        self.assertFalse(daily_limit_message("일시적 발행 오류"))
+
+    def test_daily_quota_reserve_100th_then_stop(self):
+        from gh_only import naver_daily_quota as q
+        row = {"schema": 1, "day": "2026-12-07", "used": 99, "blocked": False}
+        with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}), patch.object(
+                q, "kst_day", return_value="2026-12-07"), patch.object(
+                q, "_read", side_effect=lambda: (dict(row), "sha")), patch.object(
+                q, "_write", side_effect=lambda data, sha: row.update(data)) as write:
+            q.reserve()
+            self.assertEqual(row["used"], 100)
+            with self.assertRaises(q.NaverDailyQuotaReached):
+                q.reserve()
+            self.assertEqual(write.call_count, 1)
+
+    def test_daily_quota_stops_scan_and_batch_before_preparation(self):
+        s = state()
+        ingest(s, [deal(95496)])
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch("gh_only.naver_daily_quota.can_publish", return_value=False), patch(
+                "gh_only.naver_blog_jirum.old.collect_since") as collect, patch(
+                "gh_only.naver_blog_jirum.publish_one") as publish:
+            self.assertTrue(scan(store)["quota"])
+            self.assertEqual(publish_batch(store), 0)
+            collect.assert_not_called()
+            publish.assert_not_called()
+        self.assertEqual(store.current["pending"][0]["id"], 95496)
+
+    def test_daily_quota_releases_only_own_presubmit_claim(self):
+        from gh_only.naver_blog_jirum import release_quota_claim
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "quota-run"}):
+            claim_before_publish(store, 95496)
+            release_quota_claim(store, 95496)
+        self.assertIsNone(store.current["in_flight"])
+        self.assertEqual([p["id"] for p in store.current["pending"]], [95496, 95497])
+
     def test_new_fresh_deal_enqueued_once(self):
         s = state()
         n, expired = ingest(s, [deal(95497), deal(95496)])

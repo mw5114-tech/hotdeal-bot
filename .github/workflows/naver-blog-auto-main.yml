@@ -23,6 +23,8 @@ on:
   # minutes lower GitHub schedule contention; stale deals still fail closed.
   schedule:
     - cron: '7,22,37,52 * * * *'
+    # First eligible scan at Korean midnight; the quota ledger is date-based.
+    - cron: '0 15 * * *'
   # A safe manual rescue marker triggers this Naver workflow and, via
   # Daangn's own push path, the independent Daangn workflow as well.
   # No generic code push can publish; only this exact trigger file.

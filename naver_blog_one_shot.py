@@ -306,6 +306,7 @@ def wait_for_publication_receipt(page, *, timeout_ms: int = 60000,
 
 
 def _publish_diagnostics(page, responses):
+    from gh_only.naver_daily_quota import daily_limit_message
     """Only safe status/flags; never expose session, raw HTML or post content."""
     flags = set()
     try:
@@ -318,6 +319,8 @@ def _publish_diagnostics(page, responses):
                     loc = frame.locator(selector)
                     for i in range(min(loc.count(), 4)):
                         value = loc.nth(i).inner_text(timeout=500)
+                        if daily_limit_message(value):
+                            flags.add("DAILY_QUOTA")
                         for label, words in {
                             "AUTH": ("로그인", "인증"),
                             "RESTRICTION": ("제한", "보호조치", "비정상", "자동입력", "캡차"),
@@ -332,6 +335,7 @@ def _publish_diagnostics(page, responses):
         "post_response_statuses": responses[-12:],
         "visible_alert_categories": sorted(flags),
     }))
+    return flags
 
 
 def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None):
@@ -339,12 +343,17 @@ def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None)
     buttons = frame.get_by_role("button", name="발행", exact=True)
     if buttons.count() != 1 or not buttons.first.is_visible():
         raise RuntimeError("PUBLISH_BUTTON_NOT_UNIQUE")
+    from gh_only import naver_daily_quota as quota
+    quota.reserve()
     buttons.first.click(timeout=7000)
     page.wait_for_timeout(1300)
     popup_buttons = frame.get_by_role("button", name="발행", exact=True)
     shown = [popup_buttons.nth(i) for i in range(min(popup_buttons.count(), 8))
              if popup_buttons.nth(i).is_visible()]
     if len(shown) < 2:
+        if "DAILY_QUOTA" in _publish_diagnostics(page, []):
+            quota.block_today()
+            raise quota.NaverDailyQuotaReached(attempted=False)
         raise RuntimeError("PUBLISH_CONFIRMATION_NOT_VERIFIED")
     # Prefer explicit publish dialog buttons; never guess when ambiguous.
     # SmartEditor has both a top "publish_btn__..." toolbar button and
@@ -405,7 +414,10 @@ def publish_exactly_one(frame, page, *, expected_title=None, expected_link=None)
                 baseline, expected_title, expected_link, started),
         )
     except NaverPublicationUncertain:
-        _publish_diagnostics(page, responses)
+        flags = _publish_diagnostics(page, responses)
+        if "DAILY_QUOTA" in flags:
+            quota.block_today()
+            raise quota.NaverDailyQuotaReached(attempted=True)
         raise
     finally:
         try:
