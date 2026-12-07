@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98847,
-  "pending": [
-    {
-      "id": 98847,
-      "source_message_id": 98847,
-      "source_post_url": "https://t.me/jirum/98847",
-      "original_purchase_url": "https://link.coupang.com/a/jhyZq1bZaS",
-      "title": "롯데웰푸드 크런키 초콜릿",
-      "source_text": "👍대박 4,830원 (31.0% 할인)\n롯데웰푸드 크런키 초콜릿\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 2,170원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhyZq1bZaS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4830,
-      "posted_at_utc": "2026-12-07T06:44:36+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5647,6 +5636,10 @@
     "98846": {
       "url": "https://blog.naver.com/mw5114/224507317003",
       "at": "2026-12-07T06:44:59.192196+00:00"
+    },
+    "98847": {
+      "url": "https://blog.naver.com/mw5114/224507319729",
+      "at": "2026-12-07T06:46:53.015670+00:00"
     }
   },
   "skipped": {
@@ -6689,12 +6682,7 @@
       "at": "2026-12-07T06:43:12.585556+00:00"
     }
   },
-  "in_flight": {
-    "id": 98847,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47766259984",
-    "at": "2026-12-07T06:46:09.681317+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
