@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98902,
-  "pending": [],
+  "pending": [
+    {
+      "id": 98902,
+      "source_post_url": "https://t.me/jirum/98902",
+      "original_purchase_url": "https://link.coupang.com/a/jh33tMa2h2",
+      "source_text": "☆특가 7,150원\n모두제이 초코킥 15g 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh33tMa2h2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T13:59:19+00:00",
+      "title": "모두제이 초코킥 15g 30개",
+      "sale_price_krw": 7150,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796652433,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8774356123",
+          "item_id": "25649124573"
+        },
+        "run_id": "47836768448"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7832,27 +7854,5 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": [
-    {
-      "id": 98902,
-      "source_post_url": "https://t.me/jirum/98902",
-      "original_purchase_url": "https://link.coupang.com/a/jh33tMa2h2",
-      "source_text": "☆특가 7,150원\n모두제이 초코킥 15g 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh33tMa2h2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:59:19+00:00",
-      "title": "모두제이 초코킥 15g 30개",
-      "sale_price_krw": 7150,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796652433,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8774356123",
-          "item_id": "25649124573"
-        },
-        "run_id": "47836768448"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
