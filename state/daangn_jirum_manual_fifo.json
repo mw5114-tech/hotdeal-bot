@@ -3,15 +3,6 @@
   "last_scanned_id": 98824,
   "pending": [
     {
-      "id": 98823,
-      "source_post_url": "https://t.me/jirum/98823",
-      "original_purchase_url": "https://link.coupang.com/a/jhon6xdhkI",
-      "source_text": "☆특가 8,680원\n곰곰 달달 꿀호떡 70g 10개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhon6xdhkI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:16:14+00:00",
-      "title": "곰곰 달달 꿀호떡 70g 10개입",
-      "sale_price_krw": 8680
-    },
-    {
       "id": 98824,
       "source_post_url": "https://t.me/jirum/98824",
       "original_purchase_url": "https://link.coupang.com/a/jhoqsi7N92",
@@ -21,12 +12,7 @@
       "sale_price_krw": 2810
     }
   ],
-  "in_flight": {
-    "id": 98823,
-    "status": "CLAIMED",
-    "run_id": "47748153016",
-    "at": "2026-12-07T04:17:35.919128+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6464,6 +6450,16 @@
       "vendor_item_id": "91979207101",
       "at": "2026-12-07T03:47:51.963953+00:00",
       "run_id": "47744364446"
+    },
+    "98823": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EB%8B%AC%EB%8B%AC-%EA%BF%80%ED%98%B8%EB%96%A1-70g-10%EA%B0%9C%EC%9E%85-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P1XWYn1A?from=write",
+      "posted_at_utc": "2026-12-07T04:16:14+00:00",
+      "product_id": "6281480996",
+      "item_id": "12901049196",
+      "vendor_item_id": null,
+      "at": "2026-12-07T04:17:55.542340+00:00",
+      "run_id": "47748153016"
     }
   },
   "skipped_non_coupang": 1908,
