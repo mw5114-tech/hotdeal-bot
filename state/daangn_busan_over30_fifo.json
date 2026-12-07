@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98906,
-  "pending": [],
+  "last_scanned_id": 98917,
+  "pending": [
+    {
+      "id": 98917,
+      "source_post_url": "https://t.me/jirum/98917",
+      "original_purchase_url": "https://link.coupang.com/a/jh8EGgk9oy",
+      "source_text": "☆특가 5,620원\n엘반 폰단테 밀크향 토피 150g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh8EGgk9oy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T15:03:41+00:00",
+      "title": "엘반 폰단테 밀크향 토피 150g 2개",
+      "sale_price_krw": 5620
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1608,7 +1618,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 844,
+  "skipped_non_coupang": 854,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3513,6 +3523,13 @@
       "source_title": "요플레 바이오플레 사과 130ml 8개입 16개",
       "posted_at_utc": "2026-12-07T12:22:54+00:00",
       "at": "2026-12-07T13:33:12.844034+00:00"
+    },
+    "98902": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/98902",
+      "source_title": "모두제이 초코킥 15g 30개",
+      "posted_at_utc": "2026-12-07T13:59:19+00:00",
+      "at": "2026-12-07T15:04:48.581400+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7329,27 +7346,5 @@
       "at": "2026-12-07T14:25:05.964304+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 98902,
-      "source_post_url": "https://t.me/jirum/98902",
-      "original_purchase_url": "https://link.coupang.com/a/jh33tMa2h2",
-      "source_text": "☆특가 7,150원\n모두제이 초코킥 15g 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh33tMa2h2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:59:19+00:00",
-      "title": "모두제이 초코킥 15g 30개",
-      "sale_price_krw": 7150,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796652812,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8774356123",
-          "item_id": "25649124573"
-        },
-        "run_id": "47838085664"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
