@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98806,
-  "pending": [],
+  "pending": [
+    {
+      "id": 98805,
+      "source_message_id": 98805,
+      "source_post_url": "https://t.me/jirum/98805",
+      "original_purchase_url": "https://link.coupang.com/a/jhcZOl1Mo8",
+      "title": "풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개",
+      "source_text": "👍대박 17,610원 (33.0% 할인)\n풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개\n📌 가격 현황\n- 정상가: 26,284원\n- 할인: 8,674원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhcZOl1Mo8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 17610,
+      "posted_at_utc": "2026-12-07T01:36:49+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796607790,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "1392584665",
+          "item_id": "19225067780",
+          "vendor_item_id": "86341723544"
+        },
+        "run_id": "47730049311"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6553,29 +6577,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 98805,
-      "source_message_id": 98805,
-      "source_post_url": "https://t.me/jirum/98805",
-      "original_purchase_url": "https://link.coupang.com/a/jhcZOl1Mo8",
-      "title": "풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개",
-      "source_text": "👍대박 17,610원 (33.0% 할인)\n풀무원 얄피꽉찬 쌀 물만두 (냉동)1kg, 5개\n📌 가격 현황\n- 정상가: 26,284원\n- 할인: 8,674원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhcZOl1Mo8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17610,
-      "posted_at_utc": "2026-12-07T01:36:49+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796607790,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1392584665",
-          "item_id": "19225067780",
-          "vendor_item_id": "86341723544"
-        },
-        "run_id": "47730049311"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 98804,
       "source_message_id": 98804,
