@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98840,
-  "pending": [
-    {
-      "id": 98840,
-      "source_post_url": "https://t.me/jirum/98840",
-      "original_purchase_url": "https://link.coupang.com/a/jhr0f2etBk",
-      "source_text": "☆특가 3,670원\n해태 오예스 쿠키앤크림 360g 12개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhr0f2etBk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T05:06:50+00:00",
-      "title": "해태 오예스 쿠키앤크림 360g 12개입",
-      "sale_price_krw": 3670
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6924,6 +6914,12 @@
       "display_pct": 20,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-07T05:05:17.965720+00:00"
+    },
+    "98840": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-07T05:08:19.130159+00:00"
     }
   },
   "lowchart_deferred": []
