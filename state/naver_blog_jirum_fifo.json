@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98938,
-  "pending": [
-    {
-      "id": 98938,
-      "source_message_id": 98938,
-      "source_post_url": "https://t.me/jirum/98938",
-      "original_purchase_url": "https://link.coupang.com/a/jiHVWEl4MK",
-      "title": "유치원에서 꼭 필요한 영어 낱말 사운드북",
-      "source_text": "👍대박 9,000원 (35.7% 할인)\n유치원에서 꼭 필요한 영어 낱말 사운드북\n📌 가격 현황\n- 정상가: 14,000원\n- 할인: 5,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiHVWEl4MK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9000,
-      "posted_at_utc": "2026-12-07T23:17:21+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6958,14 +6947,16 @@
     "98893": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-07T15:04:37.421197+00:00"
+    },
+    "98938": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "47942979288",
+      "claimed_at": "2026-12-07T23:18:36.383771+00:00",
+      "source_post_url": "https://t.me/jirum/98938",
+      "at": "2026-12-07T23:24:53.852912+00:00"
     }
   },
-  "in_flight": {
-    "id": 98938,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47942979288",
-    "at": "2026-12-07T23:18:36.383771+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
