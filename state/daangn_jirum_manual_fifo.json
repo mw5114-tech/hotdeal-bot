@@ -3,15 +3,6 @@
   "last_scanned_id": 98893,
   "pending": [
     {
-      "id": 98892,
-      "source_post_url": "https://t.me/jirum/98892",
-      "original_purchase_url": "https://link.coupang.com/a/jhZeKGml2G",
-      "source_text": "☆특가 8,000원\n해태아이스 체리마루 (냉동), 660ml, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhZeKGml2G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T12:51:53+00:00",
-      "title": "해태아이스 체리마루 (냉동), 660ml, 2개",
-      "sale_price_krw": 8000
-    },
-    {
       "id": 98893,
       "source_post_url": "https://t.me/jirum/98893",
       "original_purchase_url": "https://link.coupang.com/a/jhZeZC8FJk",
@@ -21,12 +12,7 @@
       "sale_price_krw": 8000
     }
   ],
-  "in_flight": {
-    "id": 98892,
-    "status": "CLAIMED",
-    "run_id": "47824606817",
-    "at": "2026-12-07T12:53:19.706004+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6974,6 +6960,16 @@
       "vendor_item_id": "83032644640",
       "at": "2026-12-07T12:36:11.649269+00:00",
       "run_id": "47821565530"
+    },
+    "98892": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%83%9C%EC%95%84%EC%9D%B4%EC%8A%A4-%EC%B2%B4%EB%A6%AC%EB%A7%88%EB%A3%A8-%EB%83%89%EB%8F%99-660ml-1%EA%B0%9C%EC%9E%85-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PBzDWrqP?from=write",
+      "posted_at_utc": "2026-12-07T12:51:53+00:00",
+      "product_id": "6473009182",
+      "item_id": "19272498456",
+      "vendor_item_id": null,
+      "at": "2026-12-07T12:53:38.016538+00:00",
+      "run_id": "47824606817"
     }
   },
   "skipped_non_coupang": 1923,
