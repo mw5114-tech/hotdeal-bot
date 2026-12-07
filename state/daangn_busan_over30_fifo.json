@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98885,
-  "pending": [
-    {
-      "id": 98885,
-      "source_post_url": "https://t.me/jirum/98885",
-      "original_purchase_url": "https://link.coupang.com/a/jhTqxd1scu",
-      "source_text": "☆특가 18,120원\n클룹 제로소다 레몬, 500ml, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhTqxd1scu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T11:30:35+00:00",
-      "title": "클룹 제로소다 레몬, 500ml, 30개",
-      "sale_price_krw": 18120
-    }
-  ],
-  "in_flight": {
-    "id": 98885,
-    "status": "CLAIMED",
-    "run_id": "47810865903",
-    "at": "2026-12-07T11:31:50.424262+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1554,6 +1539,17 @@
       "vendor_item_id": "3029180181",
       "at": "2026-12-07T11:18:11.845666+00:00",
       "run_id": "47808522337",
+      "members_only_verified_before_submit": true
+    },
+    "98885": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A3%B9-%EC%A0%9C%EB%A1%9C%EC%86%8C%EB%8B%A4-%EB%A0%88%EB%AA%AC-500ml-30%EA%B0%9C-45%ED%95%A0%EC%9D%B8-AO35aoBA?from=write",
+      "posted_at_utc": "2026-12-07T11:30:35+00:00",
+      "product_id": "7839385318",
+      "item_id": "25935748020",
+      "vendor_item_id": "92919100561",
+      "at": "2026-12-07T11:32:09.188557+00:00",
+      "run_id": "47810865903",
       "members_only_verified_before_submit": true
     }
   },
