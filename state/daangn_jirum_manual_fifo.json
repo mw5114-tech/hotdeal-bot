@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98898,
-  "pending": [
-    {
-      "id": 98896,
-      "source_post_url": "https://t.me/jirum/98896",
-      "original_purchase_url": "https://link.coupang.com/a/jh21Xqi82C",
-      "source_text": "👍대박 2,700원 (32.5% 할인)\n꼬깔콘 고소한맛, 235g, 1개\n📌 가격 현황\n- 정상가: 4,000원\n- 할인: 1,300원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh21Xqi82C\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:44:58+00:00",
-      "title": "꼬깔콘 고소한맛, 235g, 1개",
-      "sale_price_krw": 2700,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796651563,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6945500918",
-          "item_id": "19079418526"
-        },
-        "run_id": "47834141052"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98896,
-    "status": "CLAIMED",
-    "run_id": "47835383887",
-    "at": "2026-12-07T13:53:15.429054+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7037,6 +7010,16 @@
       "vendor_item_id": "96120911505",
       "at": "2026-12-07T13:49:46.226576+00:00",
       "run_id": "47834384272"
+    },
+    "98896": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%BC%AC%EA%B9%94%EC%BD%98-%EA%B3%A0%EC%86%8C%ED%95%9C%EB%A7%9B-235g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-PovlM3YA?from=write",
+      "posted_at_utc": "2026-12-07T13:44:58+00:00",
+      "product_id": "6945500918",
+      "item_id": "19079418526",
+      "vendor_item_id": null,
+      "at": "2026-12-07T13:53:38.277172+00:00",
+      "run_id": "47835383887"
     }
   },
   "skipped_non_coupang": 1923,
