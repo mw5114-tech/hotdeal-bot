@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98796,
-  "pending": [
-    {
-      "id": 98796,
-      "source_post_url": "https://t.me/jirum/98796",
-      "original_purchase_url": "https://link.coupang.com/a/jg7jvHTUoC",
-      "source_text": "☆특가 2,760원 (25.0% 할인)\n오뚜기 진라면 순한맛 120g5개\n📌 가격 현황\n- 정상가: 3,680원\n- 할인: 920원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg7jvHTUoC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T00:17:18+00:00",
-      "title": "오뚜기 진라면 순한맛 120g5개",
-      "sale_price_krw": 2760
-    }
-  ],
-  "in_flight": {
-    "id": 98796,
-    "status": "CLAIMED",
-    "run_id": "47721400909",
-    "at": "2026-12-07T00:18:24.843783+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6264,6 +6249,16 @@
       "item_id": "1053055",
       "vendor_item_id": null,
       "at": "2026-12-07T00:18:20.188220+00:00",
+      "run_id": "47721400909"
+    },
+    "98796": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%A7%84%EB%9D%BC%EB%A9%B4-%EC%88%9C%ED%95%9C%EB%A7%9B-120g-5%EA%B0%9C-30%ED%95%A0%EC%9D%B8-AeeRMqeA?from=write",
+      "posted_at_utc": "2026-12-07T00:17:18+00:00",
+      "product_id": "5587102353",
+      "item_id": "18843258628",
+      "vendor_item_id": "3000235955",
+      "at": "2026-12-07T00:18:44.288824+00:00",
       "run_id": "47721400909"
     }
   },
