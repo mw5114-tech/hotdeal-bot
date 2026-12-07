@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98902,
-  "pending": [
-    {
-      "id": 98900,
-      "source_post_url": "https://t.me/jirum/98900",
-      "original_purchase_url": "https://link.coupang.com/a/jh3RLVJifY",
-      "source_text": "☆특가 4,020원\n롯데 가나 마일드 초콜릿 175g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh3RLVJifY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:56:40+00:00",
-      "title": "롯데 가나 마일드 초콜릿 175g",
-      "sale_price_krw": 4020,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796652230,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "30859751",
-          "item_id": "3738611847",
-          "vendor_item_id": "4782070537"
-        },
-        "run_id": "47836189301"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98900,
-    "status": "CLAIMED",
-    "run_id": "47837451174",
-    "at": "2026-12-07T14:04:20.743686+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1622,6 +1594,17 @@
       "vendor_item_id": null,
       "at": "2026-12-07T13:53:35.648974+00:00",
       "run_id": "47835369504",
+      "members_only_verified_before_submit": true
+    },
+    "98900": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%80%EB%82%98-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%B4%88%EC%BD%9C%EB%A6%BF-175g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-PwnoX4JA?from=write",
+      "posted_at_utc": "2026-12-07T13:56:40+00:00",
+      "product_id": "30859751",
+      "item_id": "3738611847",
+      "vendor_item_id": "4782070537",
+      "at": "2026-12-07T14:04:42.899780+00:00",
+      "run_id": "47837451174",
       "members_only_verified_before_submit": true
     }
   },
