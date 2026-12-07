@@ -3,15 +3,6 @@
   "last_scanned_id": 98876,
   "pending": [
     {
-      "id": 98874,
-      "source_post_url": "https://t.me/jirum/98874",
-      "original_purchase_url": "https://link.coupang.com/a/jhKvWYBAqW",
-      "source_text": "☆특가 7,860원\n베베프레시 다짐 새우살 120g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhKvWYBAqW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T09:25:52+00:00",
-      "title": "베베프레시 다짐 새우살 120g",
-      "sale_price_krw": 7860
-    },
-    {
       "id": 98875,
       "source_post_url": "https://t.me/jirum/98875",
       "original_purchase_url": "https://link.coupang.com/a/jhK1NpNY2m",
@@ -30,12 +21,7 @@
       "sale_price_krw": 8460
     }
   ],
-  "in_flight": {
-    "id": 98874,
-    "status": "CLAIMED",
-    "run_id": "47799371280",
-    "at": "2026-12-07T10:22:16.324430+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6823,6 +6809,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T09:23:08.646372+00:00",
       "run_id": "47789187113"
+    },
+    "98874": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B2%A0%EB%B2%A0%ED%94%84%EB%A0%88%EC%8B%9C-%EB%8B%A4%EC%A7%90-%EC%83%88%EC%9A%B0%EC%82%B4-%EB%83%89%EB%8F%99-1%EA%B0%9C-120g-35%ED%95%A0%EC%9D%B8-dyJ1aX3j?from=write",
+      "posted_at_utc": "2026-12-07T09:25:52+00:00",
+      "product_id": "8584511804",
+      "item_id": "24885727259",
+      "vendor_item_id": null,
+      "at": "2026-12-07T10:22:35.962566+00:00",
+      "run_id": "47799371280"
     }
   },
   "skipped_non_coupang": 1922,
