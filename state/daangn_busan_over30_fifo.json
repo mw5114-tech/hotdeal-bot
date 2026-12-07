@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98794,
-  "pending": [
-    {
-      "id": 98794,
-      "source_post_url": "https://t.me/jirum/98794",
-      "original_purchase_url": "https://link.coupang.com/a/jg517cwavA",
-      "source_text": "6,030원 (어미새)\n완전두유 검은콩 고칼슘 190ml 20개 6,030원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg517cwavA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T00:00:25+00:00",
-      "title": "완전두유 검은콩 고칼슘 190ml 20개",
-      "sale_price_krw": 6030,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ozw98c8R3IFI-DxzUi_PvGtvwf_NZBalX5g3105klzF5sNvCeRwZlLpkfNRORIEDWvHIII09GL12krd2KWtARBTk6MK4--7D0rqxNbHS5v4Z99mrUUjnymyEBQ8SgcN0u3hCpKnv0xcaz9_clnBbzdB6tB3IupHrPELYUGwZGd8FJb9Xlfir3i3p1TwVXX7pkFfAiuih0IjSfa_SyrIDra1TjT1wboyQBZZjDR-p923IIoqC2CjXQMMsIfqarVfL2Gxe69edG57l6qdf6uY5Q4yj1yLJpfDjXtiNE61A9-VWKNeoea7KDi6CYIlyyUcMB6qba82qkZ9lBxYhGhwAlg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6604,6 +6592,12 @@
       "display_pct": null,
       "reference_source": null,
       "at": "2026-12-07T00:01:58.272390+00:00"
+    },
+    "98794": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-07T00:02:22.501335+00:00"
     }
   },
   "lowchart_deferred": []
