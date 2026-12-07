@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98880,
-  "pending": [
-    {
-      "id": 98880,
-      "source_post_url": "https://t.me/jirum/98880",
-      "original_purchase_url": "https://link.coupang.com/a/jhQphizXBA",
-      "source_text": "☆특가 8,900원\n솔리몬 스퀴즈드 레몬즙 1L 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhQphizXBA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T10:48:19+00:00",
-      "title": "솔리몬 스퀴즈드 레몬즙 1L 2개",
-      "sale_price_krw": 8900
-    }
-  ],
-  "in_flight": {
-    "id": 98880,
-    "status": "CLAIMED",
-    "run_id": "47803876002",
-    "at": "2026-12-07T10:51:05.446559+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1531,6 +1516,17 @@
       "item_id": "19292423636",
       "vendor_item_id": null,
       "at": "2026-12-07T10:50:29.697336+00:00",
+      "run_id": "47803876002",
+      "members_only_verified_before_submit": true
+    },
+    "98880": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%86%94%EB%A6%AC%EB%AA%AC-%EC%8A%A4%ED%80%B4%EC%A6%88%EB%93%9C-%EB%A0%88%EB%AA%AC%EC%A6%99-1L-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-P5aDW6zP?from=write",
+      "posted_at_utc": "2026-12-07T10:48:19+00:00",
+      "product_id": "7473901049",
+      "item_id": "19711992",
+      "vendor_item_id": null,
+      "at": "2026-12-07T10:51:24.731043+00:00",
       "run_id": "47803876002",
       "members_only_verified_before_submit": true
     }
