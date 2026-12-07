@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98903,
-  "pending": [
-    {
-      "id": 98903,
-      "source_post_url": "https://t.me/jirum/98903",
-      "original_purchase_url": "https://link.coupang.com/a/jh4NTRe37Q",
-      "source_text": "☆특가 3,840원\n해태 홈런볼 스윗커스타드 164g 4봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh4NTRe37Q\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T14:09:47+00:00",
-      "title": "해태 홈런볼 스윗커스타드 164g 4봉",
-      "sale_price_krw": 3840
-    }
-  ],
-  "in_flight": {
-    "id": 98903,
-    "status": "CLAIMED",
-    "run_id": "47838661521",
-    "at": "2026-12-07T14:11:21.961547+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7055,6 +7040,16 @@
       "vendor_item_id": "4782070537",
       "at": "2026-12-07T14:04:40.210184+00:00",
       "run_id": "47837439344"
+    },
+    "98903": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC-%ED%99%88%EB%9F%B0%EB%B3%BC-%EC%8A%A4%EC%9C%97%EC%BB%A4%EC%8A%A4%ED%83%80%EB%93%9C-4P-164g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9pmG3j?from=write",
+      "posted_at_utc": "2026-12-07T14:09:47+00:00",
+      "product_id": "9524864869",
+      "item_id": "28397895484",
+      "vendor_item_id": null,
+      "at": "2026-12-07T14:11:42.100252+00:00",
+      "run_id": "47838661521"
     }
   },
   "skipped_non_coupang": 1923,
