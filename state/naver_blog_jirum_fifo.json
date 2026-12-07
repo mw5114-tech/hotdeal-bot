@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98848,
-  "pending": [
-    {
-      "id": 98848,
-      "source_message_id": 98848,
-      "source_post_url": "https://t.me/jirum/98848",
-      "original_purchase_url": "https://link.coupang.com/a/jhAkTgGQeG",
-      "title": "하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g",
-      "source_text": "☆특가 5,880원\n하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhAkTgGQeG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5880,
-      "posted_at_utc": "2026-12-07T07:03:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6727,5 +6716,28 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 98848,
+      "source_message_id": 98848,
+      "source_post_url": "https://t.me/jirum/98848",
+      "original_purchase_url": "https://link.coupang.com/a/jhAkTgGQeG",
+      "title": "하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g",
+      "source_text": "☆특가 5,880원\n하림 동물복지 인증 IFF 한입쏙 닭가슴살 청양고추 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhAkTgGQeG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5880,
+      "posted_at_utc": "2026-12-07T07:03:26+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796627408,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7439462869",
+          "item_id": "19342087803"
+        },
+        "run_id": "47768804246"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
