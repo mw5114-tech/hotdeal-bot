@@ -3,15 +3,6 @@
   "last_scanned_id": 98898,
   "pending": [
     {
-      "id": 98897,
-      "source_post_url": "https://t.me/jirum/98897",
-      "original_purchase_url": "https://link.coupang.com/a/jh26VO6jVQ",
-      "source_text": "☆특가 5,550원 (17.2% 할인)\n해태제과 에이스 과자, 364g, 2개\n📌 가격 현황\n- 정상가: 6,700원\n- 할인: 1,150원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh26VO6jVQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T13:46:06+00:00",
-      "title": "해태제과 에이스 과자, 364g, 2개",
-      "sale_price_krw": 5550
-    },
-    {
       "id": 98898,
       "source_post_url": "https://t.me/jirum/98898",
       "original_purchase_url": "https://link.coupang.com/a/jh3cRnjI28",
@@ -21,12 +12,7 @@
       "sale_price_krw": 4480
     }
   ],
-  "in_flight": {
-    "id": 98897,
-    "status": "CLAIMED",
-    "run_id": "47834384272",
-    "at": "2026-12-07T13:48:46.864066+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7014,6 +7000,16 @@
       "vendor_item_id": "86340473371",
       "at": "2026-12-07T13:34:13.100968+00:00",
       "run_id": "47831760208"
+    },
+    "98897": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC-%EC%97%90%EC%9D%B4%EC%8A%A4-%EA%B3%BC%EC%9E%90-364g-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dzrD8p2d?from=write",
+      "posted_at_utc": "2026-12-07T13:46:06+00:00",
+      "product_id": "9344091449",
+      "item_id": "25322843153",
+      "vendor_item_id": null,
+      "at": "2026-12-07T13:49:11.325640+00:00",
+      "run_id": "47834384272"
     }
   },
   "skipped_non_coupang": 1923,
