@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98837,
-  "pending": [
-    {
-      "id": 98837,
-      "source_post_url": "https://t.me/jirum/98837",
-      "original_purchase_url": "https://link.coupang.com/a/jhrnHqpalU",
-      "source_text": "☆특가 5,930원\n롯데 의성마늘햄 440g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhrnHqpalU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T04:58:07+00:00",
-      "title": "롯데 의성마늘햄 440g",
-      "sale_price_krw": 5930
-    }
-  ],
-  "in_flight": {
-    "id": 98837,
-    "status": "CLAIMED",
-    "run_id": "47752981544",
-    "at": "2026-12-07T05:00:23.474640+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6595,6 +6580,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T04:59:04.992152+00:00",
       "run_id": "47752846447"
+    },
+    "98837": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0-%EC%9D%98%EC%84%B1%EB%A7%88%EB%8A%98%ED%96%84-440g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pwnq3L2A?from=write",
+      "posted_at_utc": "2026-12-07T04:58:07+00:00",
+      "product_id": "162130444",
+      "item_id": "465735760",
+      "vendor_item_id": "4160418786",
+      "at": "2026-12-07T05:00:47.070672+00:00",
+      "run_id": "47752981544"
     }
   },
   "skipped_non_coupang": 1908,
