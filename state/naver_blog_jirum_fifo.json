@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 98873,
-  "pending": [],
+  "last_scanned_id": 98876,
+  "pending": [
+    {
+      "id": 98874,
+      "source_message_id": 98874,
+      "source_post_url": "https://t.me/jirum/98874",
+      "original_purchase_url": "https://link.coupang.com/a/jhKvWYBAqW",
+      "title": "베베프레시 다짐 새우살 120g",
+      "source_text": "☆특가 7,860원\n베베프레시 다짐 새우살 120g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhKvWYBAqW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7860,
+      "posted_at_utc": "2026-12-07T09:25:52+00:00"
+    },
+    {
+      "id": 98875,
+      "source_message_id": 98875,
+      "source_post_url": "https://t.me/jirum/98875",
+      "original_purchase_url": "https://link.coupang.com/a/jhK1NpNY2m",
+      "title": "해태 오예스 오리지널 540g (16+2개입)",
+      "source_text": "☆특가 5,500원\n해태 오예스 오리지널 540g (16+2개입)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhK1NpNY2m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5500,
+      "posted_at_utc": "2026-12-07T09:33:03+00:00"
+    },
+    {
+      "id": 98876,
+      "source_message_id": 98876,
+      "source_post_url": "https://t.me/jirum/98876",
+      "original_purchase_url": "https://link.coupang.com/a/jhLbNq7Sfs",
+      "title": "프링글스 오리지날53g, 12개",
+      "source_text": "👍대박 8,460원 (35.0% 할인)\n프링글스 오리지날53g, 12개\n📌 가격 현황\n- 정상가: 13,015원\n- 할인: 4,555원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhLbNq7Sfs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8460,
+      "posted_at_utc": "2026-12-07T09:35:19+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6728,6 +6759,10 @@
     "98844": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-07T06:43:12.585556+00:00"
+    },
+    "98868": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-07T10:21:57.398867+00:00"
     }
   },
   "in_flight": null,
@@ -6764,28 +6799,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 98868,
-      "source_message_id": 98868,
-      "source_post_url": "https://t.me/jirum/98868",
-      "original_purchase_url": "https://link.coupang.com/a/jhHW3OQBxY",
-      "title": "호주산 블랙앵거스 윗등심 구이용 (냉장) 400g",
-      "source_text": "☆특가 14,301원\n호주산 블랙앵거스 윗등심 구이용 (냉장) 400g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhHW3OQBxY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14301,
-      "posted_at_utc": "2026-12-07T08:50:00+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796634199,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1160664032",
-          "item_id": "2137250773"
-        },
-        "run_id": "47785096483"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
