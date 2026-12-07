@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98821,
-  "pending": [],
+  "last_scanned_id": 98824,
+  "pending": [
+    {
+      "id": 98823,
+      "source_post_url": "https://t.me/jirum/98823",
+      "original_purchase_url": "https://link.coupang.com/a/jhon6xdhkI",
+      "source_text": "☆특가 8,680원\n곰곰 달달 꿀호떡 70g 10개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhon6xdhkI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T04:16:14+00:00",
+      "title": "곰곰 달달 꿀호떡 70g 10개입",
+      "sale_price_krw": 8680
+    },
+    {
+      "id": 98824,
+      "source_post_url": "https://t.me/jirum/98824",
+      "original_purchase_url": "https://link.coupang.com/a/jhoqsi7N92",
+      "source_text": "☆특가 2,810원\n롯데 카스타드 오리지널 230g 10개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhoqsi7N92\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T04:16:46+00:00",
+      "title": "롯데 카스타드 오리지널 230g 10개입",
+      "sale_price_krw": 2810
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6442,7 +6461,7 @@
       "run_id": "47744364446"
     }
   },
-  "skipped_non_coupang": 1907,
+  "skipped_non_coupang": 1908,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
