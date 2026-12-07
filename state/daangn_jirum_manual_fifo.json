@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98871,
-  "pending": [
-    {
-      "id": 98871,
-      "source_post_url": "https://t.me/jirum/98871",
-      "original_purchase_url": "https://link.coupang.com/a/jhH89CS8Ci",
-      "source_text": "☆특가 3,920원\n자연퐁 스팀워시 4X 주방세제 레몬향 리필형, 1L, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhH89CS8Ci\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T08:52:44+00:00",
-      "title": "자연퐁 스팀워시 4X 주방세제 레몬향 리필형, 1L, 1개",
-      "sale_price_krw": 3920,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796634016,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6490648727",
-          "item_id": "23624126801"
-        },
-        "run_id": "47784599366"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98871,
-    "status": "CLAIMED",
-    "run_id": "47785607885",
-    "at": "2026-12-07T09:00:56.106345+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6787,6 +6760,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T08:59:27.050143+00:00",
       "run_id": "47785295611"
+    },
+    "98871": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9E%90%EC%97%B0%ED%90%81-%EC%8A%A4%ED%8C%80%EC%9B%8C%EC%8B%9C-4X-%EC%A3%BC%EB%B0%A9%EC%84%B8%EC%A0%9C-%EB%A0%88%EB%AA%AC%ED%96%A5-%EB%A6%AC%ED%95%84%ED%98%95-1L-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dDWEk3KP?from=write",
+      "posted_at_utc": "2026-12-07T08:52:44+00:00",
+      "product_id": "6490648727",
+      "item_id": "23624126801",
+      "vendor_item_id": null,
+      "at": "2026-12-07T09:01:17.543291+00:00",
+      "run_id": "47785607885"
     }
   },
   "skipped_non_coupang": 1922,
