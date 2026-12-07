@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98939,
-  "pending": [],
+  "last_scanned_id": 98940,
+  "pending": [
+    {
+      "id": 98939,
+      "source_post_url": "https://t.me/jirum/98939",
+      "original_purchase_url": "https://link.coupang.com/a/jiIpatNaQC",
+      "source_text": "☆특가 9,980원 (16.8% 할인)\n초록매실 스파클링 제로, 350ml, 20개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiIpatNaQC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T23:23:57+00:00",
+      "title": "초록매실 스파클링 제로, 350ml, 20개",
+      "sale_price_krw": 9980,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796686306,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8308921966",
+          "item_id": "23973981652"
+        },
+        "run_id": "47944080777"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1696,7 +1718,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 857,
+  "skipped_non_coupang": 858,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7490,27 +7512,5 @@
       "at": "2026-12-07T23:14:47.065185+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 98939,
-      "source_post_url": "https://t.me/jirum/98939",
-      "original_purchase_url": "https://link.coupang.com/a/jiIpatNaQC",
-      "source_text": "☆특가 9,980원 (16.8% 할인)\n초록매실 스파클링 제로, 350ml, 20개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiIpatNaQC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T23:23:57+00:00",
-      "title": "초록매실 스파클링 제로, 350ml, 20개",
-      "sale_price_krw": 9980,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796686306,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8308921966",
-          "item_id": "23973981652"
-        },
-        "run_id": "47944080777"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
