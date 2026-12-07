@@ -3,29 +3,6 @@
   "last_scanned_id": 98820,
   "pending": [
     {
-      "id": 98817,
-      "source_message_id": 98817,
-      "source_post_url": "https://t.me/jirum/98817",
-      "original_purchase_url": "https://link.coupang.com/a/jhhYs4SLRI",
-      "title": "곰곰 설향딸기 500g(L)",
-      "source_text": "☆특가 11,100원\n곰곰 설향딸기 500g(L)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhhYs4SLRI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11100,
-      "posted_at_utc": "2026-12-07T02:46:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796612057,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7742219003",
-          "item_id": "20832852579",
-          "vendor_item_id": "87900918531"
-        },
-        "run_id": "47737524717"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98820,
       "source_message_id": 98820,
       "source_post_url": "https://t.me/jirum/98820",
@@ -5570,6 +5547,10 @@
     "98819": {
       "url": "https://blog.naver.com/mw5114/224507013737",
       "at": "2026-12-07T02:56:35.395377+00:00"
+    },
+    "98817": {
+      "url": "https://blog.naver.com/mw5114/224507015093",
+      "at": "2026-12-07T02:57:37.102346+00:00"
     }
   },
   "skipped": {
@@ -6608,12 +6589,7 @@
       "at": "2026-12-07T02:56:37.999178+00:00"
     }
   },
-  "in_flight": {
-    "id": 98817,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47738591237",
-    "at": "2026-12-07T02:56:53.690571+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
