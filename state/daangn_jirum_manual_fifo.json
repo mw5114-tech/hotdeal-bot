@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98871,
-  "pending": [
-    {
-      "id": 98869,
-      "source_post_url": "https://t.me/jirum/98869",
-      "original_purchase_url": "https://link.coupang.com/a/jhHYUs5yPA",
-      "source_text": "☆특가 3,320원\n롯데 몽쉘 생크림 케이크 카카오 408g 12개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhHYUs5yPA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T08:50:25+00:00",
-      "title": "롯데 몽쉘 생크림 케이크 카카오 408g 12개입",
-      "sale_price_krw": 3320,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796633896,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8290454136",
-          "item_id": "19933239221"
-        },
-        "run_id": "47784140238"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98869,
-    "status": "CLAIMED",
-    "run_id": "47785295611",
-    "at": "2026-12-07T08:59:04.373495+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6777,6 +6750,16 @@
       "vendor_item_id": "96071137932",
       "at": "2026-12-07T08:43:36.001784+00:00",
       "run_id": "47782887613"
+    },
+    "98869": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%BD%EC%89%98-%EC%83%9D%ED%81%AC%EB%A6%BC-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B9%B4%EC%B9%B4%EC%98%A4-408g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-Pnn7mL9P?from=write",
+      "posted_at_utc": "2026-12-07T08:50:25+00:00",
+      "product_id": "8290454136",
+      "item_id": "19933239221",
+      "vendor_item_id": null,
+      "at": "2026-12-07T08:59:27.050143+00:00",
+      "run_id": "47785295611"
     }
   },
   "skipped_non_coupang": 1922,
