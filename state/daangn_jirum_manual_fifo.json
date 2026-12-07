@@ -3,15 +3,6 @@
   "last_scanned_id": 98810,
   "pending": [
     {
-      "id": 98808,
-      "source_post_url": "https://t.me/jirum/98808",
-      "original_purchase_url": "https://link.coupang.com/a/jhgbi7pN1x",
-      "source_text": "☆특가 17,690원\n소르미 구워먹는 치즈 200g × 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhgbi7pN1x\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T02:21:24+00:00",
-      "title": "소르미 구워먹는 치즈 200g × 3팩",
-      "sale_price_krw": 17690
-    },
-    {
       "id": 98809,
       "source_post_url": "https://t.me/jirum/98809",
       "original_purchase_url": "https://link.coupang.com/a/jhgbGUjxSK",
@@ -30,12 +21,7 @@
       "sale_price_krw": 3180
     }
   ],
-  "in_flight": {
-    "id": 98808,
-    "status": "CLAIMED",
-    "run_id": "47735099786",
-    "at": "2026-12-07T02:23:44.819242+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6333,6 +6319,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T01:43:48.259128+00:00",
       "run_id": "47730744957"
+    },
+    "98808": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%86%8C%EB%A5%B4%EB%AF%B8-%EA%B5%AC%EC%9B%8C%EB%A8%B9%EB%8A%94-%EC%B9%98%EC%A6%88-200g-x-3%ED%8C%A9-%EC%B4%9D-60%EA%B0%9C%EC%9E%85-%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%AA%A8%EC%A7%9C%EB%A0%90%EB%9D%BC-%EC%B9%98%EC%A6%88-A4nyrr5d?from=write",
+      "posted_at_utc": "2026-12-07T02:21:24+00:00",
+      "product_id": "8006385703",
+      "item_id": "22317552934",
+      "vendor_item_id": null,
+      "at": "2026-12-07T02:24:02.586293+00:00",
+      "run_id": "47735099786"
     }
   },
   "skipped_non_coupang": 1907,
