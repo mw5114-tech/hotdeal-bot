@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98801,
+  "last_scanned_id": 98802,
   "pending": [
     {
       "id": 98800,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/TRpx9d60aTQeHAvGejRaQD5z-5KrrgN2B3x8ydTnSnHRt2w_uPC1iuzV47dOMXOl-Fcsbo3pLN29KAdPHtOWoOITVt5ZJGHAKxtPDhiTc14Yp2Bpwwah9Pi3INhAPS7cXbNriFHnxKfnNjX_NIbtWRnpyoODI1_D_m2wsGfAasn62tbz9eovC7OnradZ1DbIHNt4K-vcZsytwcD3ldUS7tA-yZjQ6KsHuS4MK-ZcEYcq1RRNm__Jf8rRSp4ipYkLvEjXWGpeYjPBRuZdAbXHLPWC9eXLWYBb8gvnWZmM7xWACNFinBr6Wyj2IVoD-n_70tZ6lR0prOf434okhI-Cdw.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 98802,
+      "source_post_url": "https://t.me/jirum/98802",
+      "original_purchase_url": "https://link.coupang.com/a/jg9jGDDQxE",
+      "source_text": "👍대박 7,960원 (31.4% 할인)\n풀무원 가락 유부우동 2인분, 425.2g, 2개\n📌 가격 현황\n- 정상가: 11,600원\n- 할인: 3,640원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg9jGDDQxE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T00:45:20+00:00",
+      "title": "풀무원 가락 유부우동 2인분, 425.2g, 2개",
+      "sale_price_krw": 7960
     }
   ],
   "in_flight": null,
@@ -6542,6 +6551,13 @@
       "source_title": "[쿠팡] 파파레서피 블레미쉬 효소 파우더 클렌저 (20,900원/무료)",
       "posted_at_utc": "2026-12-06T15:39:24+00:00",
       "at": "2026-12-06T17:27:52.379063+00:00"
+    },
+    "98779": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/98779",
+      "source_title": "AHC 바이탈 골든 콜라겐 크림",
+      "posted_at_utc": "2026-12-06T23:30:49+00:00",
+      "at": "2026-12-07T00:46:06.157122+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7014,28 +7030,5 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": [
-    {
-      "id": 98779,
-      "source_post_url": "https://t.me/jirum/98779",
-      "original_purchase_url": "https://link.coupang.com/a/jg3ZwcYIj6",
-      "source_text": "🔥🔥🔥무지성 8,650원 (51.0% 할인)🔥🔥🔥\nAHC 바이탈 골든 콜라겐 크림\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 17,653원\n- 할인: 9,003원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jg3ZwcYIj6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-06T23:30:49+00:00",
-      "title": "AHC 바이탈 골든 콜라겐 크림",
-      "sale_price_krw": 8650,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796600630,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6145211823",
-          "item_id": "24407222058",
-          "vendor_item_id": "86287205149"
-        },
-        "run_id": "47717331286"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
