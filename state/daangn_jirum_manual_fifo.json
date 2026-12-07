@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98924,
-  "pending": [
-    {
-      "id": 98924,
-      "source_post_url": "https://t.me/jirum/98924",
-      "original_purchase_url": "https://link.coupang.com/a/jiE3v6WYLc",
-      "source_text": "🔥🔥🔥무지성 1,960원 (52.0% 할인)🔥🔥🔥\n부르본 페투치니 젤리 포도50g, 2개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 4,083원\n- 할인: 2,123원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiE3v6WYLc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T22:37:05+00:00",
-      "title": "부르본 페투치니 젤리 포도50g, 2개",
-      "sale_price_krw": 1960
-    }
-  ],
-  "in_flight": {
-    "id": 98924,
-    "status": "CLAIMED",
-    "run_id": "47936132917",
-    "at": "2026-12-07T22:38:23.438751+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7165,6 +7150,16 @@
       "vendor_item_id": "85499654739",
       "at": "2026-12-07T22:37:20.548981+00:00",
       "run_id": "47935856131"
+    },
+    "98924": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%80%EB%A5%B4%EB%B3%B8-%ED%8E%98%ED%88%AC%EC%B9%98%EB%8B%88-%EC%A0%A4%EB%A6%AC-%ED%8F%AC%EB%8F%84-2%EA%B0%9C-50g-35%ED%95%A0%EC%9D%B8-daDZp7aP?from=write",
+      "posted_at_utc": "2026-12-07T22:37:05+00:00",
+      "product_id": "7115702178",
+      "item_id": "26148527546",
+      "vendor_item_id": "93128535261",
+      "at": "2026-12-07T22:38:43.017235+00:00",
+      "run_id": "47936132917"
     }
   },
   "skipped_non_coupang": 1933,
