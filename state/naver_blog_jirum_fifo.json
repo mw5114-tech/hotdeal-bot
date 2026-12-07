@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98846,
-  "pending": [
-    {
-      "id": 98846,
-      "source_message_id": 98846,
-      "source_post_url": "https://t.me/jirum/98846",
-      "original_purchase_url": "https://link.coupang.com/a/jhyOoxYHMO",
-      "title": "오리온 촉촉한 초코칩 320g 16개입",
-      "source_text": "☆특가 2,970원\n오리온 촉촉한 초코칩 320g 16개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jhyOoxYHMO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2970,
-      "posted_at_utc": "2026-12-07T06:42:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5643,6 +5632,10 @@
     "98843": {
       "url": "https://blog.naver.com/mw5114/224507193941",
       "at": "2026-12-07T05:16:41.058934+00:00"
+    },
+    "98846": {
+      "url": "https://blog.naver.com/mw5114/224507317003",
+      "at": "2026-12-07T06:44:59.192196+00:00"
     }
   },
   "skipped": {
@@ -6685,12 +6678,7 @@
       "at": "2026-12-07T06:43:12.585556+00:00"
     }
   },
-  "in_flight": {
-    "id": 98846,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47765967471",
-    "at": "2026-12-07T06:44:16.442753+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
