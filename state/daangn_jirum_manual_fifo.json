@@ -3,15 +3,6 @@
   "last_scanned_id": 98921,
   "pending": [
     {
-      "id": 98920,
-      "source_post_url": "https://t.me/jirum/98920",
-      "original_purchase_url": "https://link.coupang.com/a/jh9VXObcZg",
-      "source_text": "☆특가 3,990원\n켈로그 아몬드 푸레이크 시리얼 600g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh9VXObcZg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T15:21:35+00:00",
-      "title": "켈로그 아몬드 푸레이크 시리얼 600g",
-      "sale_price_krw": 3990
-    },
-    {
       "id": 98921,
       "source_post_url": "https://t.me/jirum/98921",
       "original_purchase_url": "https://link.coupang.com/a/jh9YhjX6d2",
@@ -21,12 +12,7 @@
       "sale_price_krw": 8410
     }
   ],
-  "in_flight": {
-    "id": 98920,
-    "status": "CLAIMED",
-    "run_id": "47853189650",
-    "at": "2026-12-07T15:23:00.269114+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7134,6 +7120,16 @@
       "vendor_item_id": null,
       "at": "2026-12-07T15:21:50.235805+00:00",
       "run_id": "47852926734"
+    },
+    "98920": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BC%88%EB%A1%9C%EA%B7%B8-%EC%95%84%EB%AA%AC%EB%93%9C-%ED%91%B8%EB%A0%88%EC%9D%B4%ED%81%AC-%EC%8B%9C%EB%A6%AC%EC%96%BC-600g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-AeemW6ZA?from=write",
+      "posted_at_utc": "2026-12-07T15:21:35+00:00",
+      "product_id": "9673144907",
+      "item_id": "376402536",
+      "vendor_item_id": null,
+      "at": "2026-12-07T15:23:24.519842+00:00",
+      "run_id": "47853189650"
     }
   },
   "skipped_non_coupang": 1933,
