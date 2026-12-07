@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98917,
-  "pending": [
-    {
-      "id": 98917,
-      "source_post_url": "https://t.me/jirum/98917",
-      "original_purchase_url": "https://link.coupang.com/a/jh8EGgk9oy",
-      "source_text": "☆특가 5,620원\n엘반 폰단테 밀크향 토피 150g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh8EGgk9oy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-07T15:03:41+00:00",
-      "title": "엘반 폰단테 밀크향 토피 150g 2개",
-      "sale_price_krw": 5620
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7889,5 +7879,27 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 98917,
+      "source_post_url": "https://t.me/jirum/98917",
+      "original_purchase_url": "https://link.coupang.com/a/jh8EGgk9oy",
+      "source_text": "☆특가 5,620원\n엘반 폰단테 밀크향 토피 150g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jh8EGgk9oy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-07T15:03:41+00:00",
+      "title": "엘반 폰단테 밀크향 토피 150g 2개",
+      "sale_price_krw": 5620,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796656272,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7193516330",
+          "item_id": "17929737721"
+        },
+        "run_id": "47849504594"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
