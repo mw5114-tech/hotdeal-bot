@@ -7159,6 +7159,10 @@
     "99020": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-08T05:06:15.971853+00:00"
+    },
+    "99031": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-08T05:38:49.639326+00:00"
     }
   },
   "in_flight": null,
@@ -7195,28 +7199,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99031,
-      "source_message_id": 99031,
-      "source_post_url": "https://t.me/jirum/99031",
-      "original_purchase_url": "https://link.coupang.com/a/ji4PF5iV8m",
-      "title": "푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지",
-      "source_text": "☆특가 13,600원\n푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji4PF5iV8m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13600,
-      "posted_at_utc": "2026-12-08T04:37:48+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796705507,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9066255851",
-          "item_id": "26623797581"
-        },
-        "run_id": "47988977817"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
