@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99095,
-  "pending": [],
+  "last_scanned_id": 99096,
+  "pending": [
+    {
+      "id": 99096,
+      "source_post_url": "https://t.me/jirum/99096",
+      "original_purchase_url": "https://link.coupang.com/a/jjmzUzwGT6",
+      "source_text": "☆특가 19,800원\n한울 촉촉 고구마 스틱 20g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjmzUzwGT6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T08:46:07+00:00",
+      "title": "한울 촉촉 고구마 스틱 20g 20개",
+      "sale_price_krw": 19800
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3842,6 +3852,13 @@
       "source_title": "[쿠팡] 수제 두부과자 80g 10팩 (9890원/무배배송)",
       "posted_at_utc": "2026-12-08T02:06:28+00:00",
       "at": "2026-12-08T03:22:51.642183+00:00"
+    },
+    "99082": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99082",
+      "source_title": "TR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트",
+      "posted_at_utc": "2026-12-08T07:44:13+00:00",
+      "at": "2026-12-08T08:46:57.215131+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7970,27 +7987,5 @@
       "at": "2026-12-08T07:57:31.910154+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99082,
-      "source_post_url": "https://t.me/jirum/99082",
-      "original_purchase_url": "https://link.coupang.com/a/jjh9CZ6aMS",
-      "source_text": "☆특가 3,900원\nTR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjh9CZ6aMS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T07:44:13+00:00",
-      "title": "TR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트",
-      "sale_price_krw": 3900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796716682,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8059528187",
-          "item_id": "22634950836"
-        },
-        "run_id": "48014276271"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
