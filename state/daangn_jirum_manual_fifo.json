@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99076,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99071,
+      "source_post_url": "https://t.me/jirum/99071",
+      "original_purchase_url": "https://link.coupang.com/a/jjgX4vmig8",
+      "source_text": "🔥🔥🔥무지성 13,180원 (45.0% 할인)🔥🔥🔥\n굿데이 강아지 건강한 육포300g, 2개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 23,964원\n- 할인: 10,784원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjgX4vmig8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T07:27:37+00:00",
+      "title": "굿데이 강아지 건강한 육포300g, 2개",
+      "sale_price_krw": 13180,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796715293,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9456946735",
+          "item_id": "2750787717",
+          "vendor_item_id": "70740727617"
+        },
+        "run_id": "48010886284"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8640,28 +8663,5 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": [
-    {
-      "id": 99071,
-      "source_post_url": "https://t.me/jirum/99071",
-      "original_purchase_url": "https://link.coupang.com/a/jjgX4vmig8",
-      "source_text": "🔥🔥🔥무지성 13,180원 (45.0% 할인)🔥🔥🔥\n굿데이 강아지 건강한 육포300g, 2개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 23,964원\n- 할인: 10,784원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjgX4vmig8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T07:27:37+00:00",
-      "title": "굿데이 강아지 건강한 육포300g, 2개",
-      "sale_price_krw": 13180,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796715293,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9456946735",
-          "item_id": "2750787717",
-          "vendor_item_id": "70740727617"
-        },
-        "run_id": "48010886284"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
