@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98950,
-  "pending": [
-    {
-      "id": 98950,
-      "source_message_id": 98950,
-      "source_post_url": "https://t.me/jirum/98950",
-      "original_purchase_url": "https://link.coupang.com/a/jiPQntTKz6",
-      "title": "뉴랩 뉴커터랩, 20cm x 100m, 100m, 2개",
-      "source_text": "☆특가 9,100원 (25.2% 할인)\n뉴랩 뉴커터랩, 20cm x 100m, 100m, 2개\n📌 가격 현황\n- 정상가: 12,160원\n- 할인: 3,060원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiPQntTKz6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9100,
-      "posted_at_utc": "2026-12-08T01:08:03+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5831,6 +5820,10 @@
     "98949": {
       "url": "https://blog.naver.com/mw5114/224508190751",
       "at": "2026-12-08T00:50:28.300698+00:00"
+    },
+    "98950": {
+      "url": "https://blog.naver.com/mw5114/224508216212",
+      "at": "2026-12-08T01:10:49.333333+00:00"
     }
   },
   "skipped": {
@@ -6995,12 +6988,7 @@
       "at": "2026-12-07T23:24:53.852912+00:00"
     }
   },
-  "in_flight": {
-    "id": 98950,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47960066065",
-    "at": "2026-12-08T01:10:03.133235+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
