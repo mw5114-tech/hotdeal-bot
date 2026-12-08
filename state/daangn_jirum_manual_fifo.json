@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99102,
-  "pending": [
-    {
-      "id": 99101,
-      "source_post_url": "https://t.me/jirum/99101",
-      "original_purchase_url": "https://link.coupang.com/a/jjojoZFRRY",
-      "source_text": "3,800원 (뽐뿌)\n[쿠팡]앞머리 볼륨 스타일링 올인원 5P+헤어롤3종+뿌리집게 (3,800원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjojoZFRRY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T09:11:24+00:00",
-      "title": "[쿠팡]앞머리 볼륨 스타일링 올인원 5P+헤어롤3종+뿌리집게 (3,800원/무배)",
-      "sale_price_krw": 3800,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Id8b8GGgEIxJvD-tJZUIMoAgLcLP9KNCuxNw8Pgg8YTWT2ZwByCv_jJGbbDTzMicHaeM6hE7UUDw2SsRplQncLCMC9gciU4fWmrxmA0a7aI42dVWPt8wSE0YT4fiEqnw9TD600InGMQh0OimCPyw1C_7qk_oGKfPteObEw18R_3DiVsHFmX5HaHK7XY8PLvYhfDQPQrNDAJQp7PspL2BN-16D50qCC-Mh66OqXuWTVGs65t0Ir3hZCaMSuP6h0Je4UOE_o3uT0LRezlbg4olrFrLMFl362ydKpxMjf9HIrUD8sZPqes1XWKM8fqiUkohENJBwv4vBJh_YhU7rKvWKA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99101,
-    "status": "CLAIMED",
-    "run_id": "48026972376",
-    "at": "2026-12-08T09:13:01.297102+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7877,6 +7860,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T08:54:19.183912+00:00",
       "run_id": "48023888247"
+    },
+    "99101": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BC%EC%97%90%EB%88%84%EC%95%84-%EC%95%9E%EB%A8%B8%EB%A6%AC-%EB%B3%BC%EB%A5%A8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%84%B8%ED%8A%B8-5p-%EC%97%B4%EC%A0%84%EB%8F%84-%ED%97%A4%EC%96%B4%EB%A1%A4-15%ED%95%A0%EC%9D%B8-PBzDg8zP?from=write",
+      "posted_at_utc": "2026-12-08T09:11:24+00:00",
+      "product_id": "9790728473",
+      "item_id": "29313157915",
+      "vendor_item_id": "96228262851",
+      "at": "2026-12-08T09:13:26.423376+00:00",
+      "run_id": "48026972376"
     }
   },
   "skipped_non_coupang": 2032,
