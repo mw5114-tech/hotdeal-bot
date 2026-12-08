@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99179,
-  "pending": [
-    {
-      "id": 99176,
-      "source_post_url": "https://t.me/jirum/99176",
-      "original_purchase_url": "https://link.coupang.com/a/jjNKYjRFHo",
-      "source_text": "☆특가 9,450원\n꼬리치는강아지 오리말이 우유스틱껌 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNKYjRFHo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:06:27+00:00",
-      "title": "꼬리치는강아지 오리말이 우유스틱껌 1kg",
-      "sale_price_krw": 9450,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796742868,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9720181460",
-          "item_id": "29088374026"
-        },
-        "run_id": "48089565839"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99176,
-    "status": "CLAIMED",
-    "run_id": "48091097208",
-    "at": "2026-12-08T15:15:19.436792+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2597,6 +2570,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T15:14:44.739149+00:00",
       "run_id": "48090863902"
+    },
+    "99176": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%BC%AC%EB%A6%AC%EC%B9%98%EB%8A%94%EA%B0%95%EC%95%84%EC%A7%80-%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%9C%A1%ED%8F%AC-%EA%B0%84%EC%8B%9D-1kg-1%EA%B0%9C-%EC%98%A4%EB%A6%AC%EB%A7%90%EC%9D%B4-%EC%9A%B0-20%ED%95%A0%EC%9D%B8-PmvGDRod?from=write",
+      "posted_at_utc": "2026-12-08T15:06:27+00:00",
+      "product_id": "9720181460",
+      "item_id": "29088374026",
+      "vendor_item_id": null,
+      "at": "2026-12-08T15:15:40.141435+00:00",
+      "run_id": "48091097208"
     }
   },
   "skipped_non_coupang": 2079,
