@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99027,
-  "pending": [
-    {
-      "id": 99027,
-      "source_message_id": 99027,
-      "source_post_url": "https://t.me/jirum/99027",
-      "original_purchase_url": "https://link.coupang.com/a/ji2HlPTspo",
-      "title": "미국산 초이스 척아이롤 구이용 (냉장) 1kg",
-      "source_text": "☆특가 29,790원\n미국산 초이스 척아이롤 구이용 (냉장) 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji2HlPTspo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 29790,
-      "posted_at_utc": "2026-12-08T04:07:56+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5947,6 +5936,10 @@
     "99026": {
       "url": "https://blog.naver.com/mw5114/224508454940",
       "at": "2026-12-08T04:09:55.995764+00:00"
+    },
+    "99027": {
+      "url": "https://blog.naver.com/mw5114/224508456180",
+      "at": "2026-12-08T04:10:58.013464+00:00"
     }
   },
   "skipped": {
@@ -7132,12 +7125,7 @@
       "at": "2026-12-08T03:44:45.481170+00:00"
     }
   },
-  "in_flight": {
-    "id": 99027,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47984151388",
-    "at": "2026-12-08T04:10:11.821271+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
