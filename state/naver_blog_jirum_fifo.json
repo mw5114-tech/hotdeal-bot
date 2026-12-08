@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99003,
-  "pending": [
-    {
-      "id": 99002,
-      "source_message_id": 99002,
-      "source_post_url": "https://t.me/jirum/99002",
-      "original_purchase_url": "https://link.coupang.com/a/jiVWu9tWmG",
-      "title": "[쿠팡] 기꼬만 혼쯔유 3개",
-      "source_text": "8,910원 (어미새)\n[쿠팡] 기꼬만 혼쯔유 3개 8,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiVWu9tWmG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8910,
-      "posted_at_utc": "2026-12-08T02:36:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5899,6 +5888,10 @@
     "99000": {
       "url": "https://blog.naver.com/mw5114/224508340879",
       "at": "2026-12-08T02:38:27.086487+00:00"
+    },
+    "99002": {
+      "url": "https://blog.naver.com/mw5114/224508343332",
+      "at": "2026-12-08T02:40:21.392035+00:00"
     }
   },
   "skipped": {
@@ -7080,12 +7073,7 @@
       "at": "2026-12-08T02:38:31.074498+00:00"
     }
   },
-  "in_flight": {
-    "id": 99002,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47972147622",
-    "at": "2026-12-08T02:39:33.132384+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
