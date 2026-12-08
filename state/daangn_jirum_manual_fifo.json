@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99216,
-  "pending": [
-    {
-      "id": 99216,
-      "source_post_url": "https://t.me/jirum/99216",
-      "original_purchase_url": "https://link.coupang.com/a/jkjVOBkhvU",
-      "source_text": "☆특가 6,420원\n페리오 컬러밤 초극세모 칫솔, 12개입, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkjVOBkhvU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T22:36:42+00:00",
-      "title": "페리오 컬러밤 초극세모 칫솔, 12개입, 1개",
-      "sale_price_krw": 6420
-    }
-  ],
-  "in_flight": {
-    "id": 99216,
-    "status": "CLAIMED",
-    "run_id": "48178320264",
-    "at": "2026-12-08T22:37:50.280325+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2675,6 +2660,16 @@
       "vendor_item_id": "85192467061",
       "at": "2026-12-08T22:33:12.881366+00:00",
       "run_id": "48177420816"
+    },
+    "99216": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%98%EB%A6%AC%EC%98%A4-%EC%BB%AC%EB%9F%AC%EB%B0%A4-%EC%B4%88%EA%B7%B9%EC%84%B8%EB%AA%A8-%EC%B9%AB%EC%86%94-12%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-A3obJOOA?from=write",
+      "posted_at_utc": "2026-12-08T22:36:42+00:00",
+      "product_id": "7460637571",
+      "item_id": "19445244750",
+      "vendor_item_id": null,
+      "at": "2026-12-08T22:38:09.992578+00:00",
+      "run_id": "48178320264"
     }
   },
   "skipped_non_coupang": 2107,
