@@ -3,15 +3,6 @@
   "last_scanned_id": 99027,
   "pending": [
     {
-      "id": 99026,
-      "source_post_url": "https://t.me/jirum/99026",
-      "original_purchase_url": "https://link.coupang.com/a/ji2ELBTJfw",
-      "source_text": "☆특가 9,900원\n웅진 하늘보리 1L×12병\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji2ELBTJfw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T04:07:21+00:00",
-      "title": "웅진 하늘보리 1L×12병",
-      "sale_price_krw": 9900
-    },
-    {
       "id": 99027,
       "source_post_url": "https://t.me/jirum/99027",
       "original_purchase_url": "https://link.coupang.com/a/ji2HlPTspo",
@@ -21,12 +12,7 @@
       "sale_price_krw": 29790
     }
   ],
-  "in_flight": {
-    "id": 99026,
-    "status": "CLAIMED",
-    "run_id": "47984151388",
-    "at": "2026-12-08T04:08:47.366557+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7644,6 +7630,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T04:07:17.435440+00:00",
       "run_id": "47983791520"
+    },
+    "99026": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%8A%98%EB%B3%B4%EB%A6%AC-1L-12%EA%B0%9C-25%ED%95%A0%EC%9D%B8-j8aD13LA?from=write",
+      "posted_at_utc": "2026-12-08T04:07:21+00:00",
+      "product_id": "7224339339",
+      "item_id": "128319056",
+      "vendor_item_id": null,
+      "at": "2026-12-08T04:09:06.491889+00:00",
+      "run_id": "47984151388"
     }
   },
   "skipped_non_coupang": 1982,
