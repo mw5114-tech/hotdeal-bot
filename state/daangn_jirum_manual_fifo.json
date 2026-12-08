@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99188,
-  "pending": [],
+  "last_scanned_id": 99198,
+  "pending": [
+    {
+      "id": 99198,
+      "source_post_url": "https://t.me/jirum/99198",
+      "original_purchase_url": "https://link.coupang.com/a/jjTPkwxGIC",
+      "source_text": "4,980원 (어미새)\n예약구매) 오뚜기 스낵면 누룽지 125g 4개 4,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjTPkwxGIC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T16:32:25+00:00",
+      "title": "예약구매) 오뚜기 스낵면 누룽지 125g 4개",
+      "sale_price_krw": 4980,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/qizMyetCg5darwLyvxLD-X7YZ4ZducOE-OCu3nhD9lCq8b3GZWXsSCUzkyZqldGuy4eRitQumtWpuDa0NOe_mbjTcQR8Wi5QcxplrYm6L3HNT3zosvvt4lBV8AmNUFzis2jXSFL1ciEEPKGN-UHnigl4g7RKy8PtQjgBEJOtNZ3TGMlX9XkTCxGowTaBrrAJGC3J3TYs2JriCZUQ9GW3JtUEqbTPcJxdU5i2oC4T48qPkzCGy23GyBOl8qlTHudP66Vb_zdqDzaKb0XsgiIZSLu3kMVS22bSvNTtLvotXa5V5rwUgGEIvJbhrsi6XSwp9xBrURLW84nTtPeeUPWX6A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2602,7 +2614,7 @@
       "run_id": "48095969954"
     }
   },
-  "skipped_non_coupang": 2087,
+  "skipped_non_coupang": 2096,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
