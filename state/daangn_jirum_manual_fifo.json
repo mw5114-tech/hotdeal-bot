@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99044,
-  "pending": [
-    {
-      "id": 99042,
-      "source_post_url": "https://t.me/jirum/99042",
-      "original_purchase_url": "https://link.coupang.com/a/ji7XIOXjZk",
-      "source_text": "☆특가 6,410원\n크라운 버터와플 316g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji7XIOXjZk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T05:21:36+00:00",
-      "title": "크라운 버터와플 316g 2개",
-      "sale_price_krw": 6410,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796707778,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7842747331",
-          "item_id": "22179142462",
-          "vendor_item_id": "3010629823"
-        },
-        "run_id": "47993657170"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99042,
-    "status": "CLAIMED",
-    "run_id": "47994676645",
-    "at": "2026-12-08T05:30:09.509159+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7728,6 +7700,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T05:29:24.656585+00:00",
       "run_id": "47994529518"
+    },
+    "99042": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4-%EB%B2%84%ED%84%B0%EC%99%80%ED%94%8C-316g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-P5aDVnvP?from=write",
+      "posted_at_utc": "2026-12-08T05:21:36+00:00",
+      "product_id": "7842747331",
+      "item_id": "22179142462",
+      "vendor_item_id": "3010629823",
+      "at": "2026-12-08T05:30:31.171950+00:00",
+      "run_id": "47994676645"
     }
   },
   "skipped_non_coupang": 1991,
