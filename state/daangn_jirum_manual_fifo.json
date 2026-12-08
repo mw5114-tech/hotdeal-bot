@@ -1,31 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99063,
-  "pending": [
-    {
-      "id": 99063,
-      "source_post_url": "https://t.me/jirum/99063",
-      "original_purchase_url": "https://link.coupang.com/a/jjci3WzTie",
-      "source_text": "10,600원 (개드립)\n[쿠팡] 당일수확 제주 콜라비 5kg 1박스 10,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjci3WzTie\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T06:23:24+00:00",
-      "title": "[쿠팡] 당일수확 제주 콜라비 5kg 1박스",
-      "sale_price_krw": 10600,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RKr4hjqBPi8zNAy7nSSUgVVFOfBg-JcbzMqjGn4zbRgHRKNDCWeuAHadPkR-Jc8tQtE0V5SY2rRqKTk2S9lsq4BtgS0M-KIigBgVMR3MHg_PwEN9Q3q4G0YFVO6KFAQAlxtAHLfBu-HDK0aCjCeudBcIViUQiVmyP0EWGtznCAEGICqdSJtE3ImJTywPoiQ9iHf3vE3cIy_ApzZhUSPTfOLDezfTjQAUTm6fBk11sWssMKN06VSBbHd3ngj1ljFuaGDASjp6aVT4asiVbpaSjb7h_lN3alLCrPqc-nZWIuaAGuAwl3gKyUJJH27QTw5EycqC2hkjuynKMu7rD6_BFw.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796711448,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9835945055",
-          "item_id": "29462177672"
-        },
-        "run_id": "48001925736"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8627,5 +8603,29 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99063,
+      "source_post_url": "https://t.me/jirum/99063",
+      "original_purchase_url": "https://link.coupang.com/a/jjci3WzTie",
+      "source_text": "10,600원 (개드립)\n[쿠팡] 당일수확 제주 콜라비 5kg 1박스 10,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjci3WzTie\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T06:23:24+00:00",
+      "title": "[쿠팡] 당일수확 제주 콜라비 5kg 1박스",
+      "sale_price_krw": 10600,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/RKr4hjqBPi8zNAy7nSSUgVVFOfBg-JcbzMqjGn4zbRgHRKNDCWeuAHadPkR-Jc8tQtE0V5SY2rRqKTk2S9lsq4BtgS0M-KIigBgVMR3MHg_PwEN9Q3q4G0YFVO6KFAQAlxtAHLfBu-HDK0aCjCeudBcIViUQiVmyP0EWGtznCAEGICqdSJtE3ImJTywPoiQ9iHf3vE3cIy_ApzZhUSPTfOLDezfTjQAUTm6fBk11sWssMKN06VSBbHd3ngj1ljFuaGDASjp6aVT4asiVbpaSjb7h_lN3alLCrPqc-nZWIuaAGuAwl3gKyUJJH27QTw5EycqC2hkjuynKMu7rD6_BFw.jpg",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796711824,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9835945055",
+          "item_id": "29462177672"
+        },
+        "run_id": "48002847084"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
