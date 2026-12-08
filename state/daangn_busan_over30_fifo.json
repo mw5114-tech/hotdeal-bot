@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99023,
-  "pending": [
-    {
-      "id": 99023,
-      "source_post_url": "https://t.me/jirum/99023",
-      "original_purchase_url": "https://link.coupang.com/a/ji2l0Vbjps",
-      "source_text": "☆특가 9,360원\n마이노멀 밀가루 없는 제로칩 솔티 55g 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji2l0Vbjps\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T04:03:07+00:00",
-      "title": "마이노멀 밀가루 없는 제로칩 솔티 55g 5개",
-      "sale_price_krw": 9360
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7783,6 +7773,12 @@
       "display_pct": 10,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-08T03:59:57.016276+00:00"
+    },
+    "99023": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-08T04:04:41.920548+00:00"
     }
   },
   "lowchart_deferred": []
