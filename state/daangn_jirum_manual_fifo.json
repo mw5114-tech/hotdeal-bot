@@ -3,15 +3,6 @@
   "last_scanned_id": 99210,
   "pending": [
     {
-      "id": 99209,
-      "source_post_url": "https://t.me/jirum/99209",
-      "original_purchase_url": "https://link.coupang.com/a/jjW44TeMKa",
-      "source_text": "☆특가 8,680원\n아우라 초고농축 섬유유연제 홀리데이판타지 리필 1.7L 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjW44TeMKa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T17:16:56+00:00",
-      "title": "아우라 초고농축 섬유유연제 홀리데이판타지 리필 1.7L 2개",
-      "sale_price_krw": 8680
-    },
-    {
       "id": 99210,
       "source_post_url": "https://t.me/jirum/99210",
       "original_purchase_url": "https://link.coupang.com/a/jjW8smvlG8",
@@ -21,12 +12,7 @@
       "sale_price_krw": 10700
     }
   ],
-  "in_flight": {
-    "id": 99209,
-    "status": "CLAIMED",
-    "run_id": "48116598647",
-    "at": "2026-12-08T17:18:54.837682+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2654,6 +2640,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T17:17:01.604429+00:00",
       "run_id": "48116205308"
+    },
+    "99209": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9A%B0%EB%9D%BC-%EC%B4%88%EA%B3%A0%EB%86%8D%EC%B6%95-%EC%84%AC%EC%9C%A0%EC%9C%A0%EC%97%B0%EC%A0%9C-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4%ED%8C%90%ED%83%80%EC%A7%80-%EB%A6%AC%ED%95%84-17L-2-20%ED%95%A0%EC%9D%B8-Pxq9W7od?from=write",
+      "posted_at_utc": "2026-12-08T17:16:56+00:00",
+      "product_id": "196383388",
+      "item_id": "565653604",
+      "vendor_item_id": null,
+      "at": "2026-12-08T17:19:14.166617+00:00",
+      "run_id": "48116598647"
     }
   },
   "skipped_non_coupang": 2103,
