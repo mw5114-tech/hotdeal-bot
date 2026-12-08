@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98979,
-  "pending": [
-    {
-      "id": 98979,
-      "source_message_id": 98979,
-      "source_post_url": "https://t.me/jirum/98979",
-      "original_purchase_url": "https://link.coupang.com/a/jiTAeNlPGe",
-      "title": "[쿠팡와우] 첵스초코 시리얼, 1.2kg, 1개 (8,580원/무료)",
-      "source_text": "8,580원 (루리웹)\n[쿠팡와우] 첵스초코 시리얼, 1.2kg, 1개 (8,580원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTAeNlPGe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8580,
-      "posted_at_utc": "2026-12-08T02:04:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5855,6 +5844,10 @@
     "98955": {
       "url": "https://blog.naver.com/mw5114/224508244380",
       "at": "2026-12-08T01:31:28.973856+00:00"
+    },
+    "98979": {
+      "url": "https://blog.naver.com/mw5114/224508297662",
+      "at": "2026-12-08T02:07:54.737339+00:00"
     }
   },
   "skipped": {
@@ -7023,12 +7016,7 @@
       "at": "2026-12-08T02:03:18.499409+00:00"
     }
   },
-  "in_flight": {
-    "id": 98979,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47967622350",
-    "at": "2026-12-08T02:07:05.426254+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
