@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99005,
-  "pending": [
-    {
-      "id": 99005,
-      "source_message_id": 99005,
-      "source_post_url": "https://t.me/jirum/99005",
-      "original_purchase_url": "https://link.coupang.com/a/jiWFNnWVPM",
-      "title": "야바 그래놀라 바이트 코코넛바나나, 125g, 1개",
-      "source_text": "☆특가 2,140원\n야바 그래놀라 바이트 코코넛바나나, 125g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiWFNnWVPM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2140,
-      "posted_at_utc": "2026-12-08T02:43:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7118,5 +7107,28 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99005,
+      "source_message_id": 99005,
+      "source_post_url": "https://t.me/jirum/99005",
+      "original_purchase_url": "https://link.coupang.com/a/jiWFNnWVPM",
+      "title": "야바 그래놀라 바이트 코코넛바나나, 125g, 1개",
+      "source_text": "☆특가 2,140원\n야바 그래놀라 바이트 코코넛바나나, 125g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiWFNnWVPM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2140,
+      "posted_at_utc": "2026-12-08T02:43:37+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796698246,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8529584072",
+          "item_id": "24695269654"
+        },
+        "run_id": "47973207147"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
