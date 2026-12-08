@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99123,
-  "pending": [],
+  "last_scanned_id": 99125,
+  "pending": [
+    {
+      "id": 99125,
+      "source_post_url": "https://t.me/jirum/99125",
+      "original_purchase_url": "https://link.coupang.com/a/jjvygw7Bbo",
+      "source_text": "☆특가 10,900원\n필립스 에센셜케어 헤어 드라이기 1200W\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjvygw7Bbo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T10:51:42+00:00",
+      "title": "필립스 에센셜케어 헤어 드라이기 1200W",
+      "sale_price_krw": 10900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7922,7 +7932,7 @@
       "run_id": "48043178392"
     }
   },
-  "skipped_non_coupang": 2046,
+  "skipped_non_coupang": 2047,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
