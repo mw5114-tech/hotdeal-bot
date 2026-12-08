@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99179,
-  "pending": [
-    {
-      "id": 99179,
-      "source_post_url": "https://t.me/jirum/99179",
-      "original_purchase_url": "https://link.coupang.com/a/jjN8XNVGLY",
-      "source_text": "☆특가 13,820원\n농심 누룽지팝 142g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjN8XNVGLY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:11:52+00:00",
-      "title": "농심 누룽지팝 142g 6개",
-      "sale_price_krw": 13820
-    }
-  ],
-  "in_flight": {
-    "id": 99179,
-    "status": "CLAIMED",
-    "run_id": "48090863902",
-    "at": "2026-12-08T15:14:25.440363+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2574,6 +2559,16 @@
       "item_id": "19643291517",
       "vendor_item_id": null,
       "at": "2026-12-08T15:14:16.887829+00:00",
+      "run_id": "48090863902"
+    },
+    "99179": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%EC%8B%AC-%EB%88%84%EB%A3%BD%EC%A7%80%ED%8C%9D-142g-6%EA%B0%9C-5%ED%95%A0%EC%9D%B8-jKalZvLP?from=write",
+      "posted_at_utc": "2026-12-08T15:11:52+00:00",
+      "product_id": "8730212699",
+      "item_id": "25408610752",
+      "vendor_item_id": null,
+      "at": "2026-12-08T15:14:44.739149+00:00",
       "run_id": "48090863902"
     }
   },
