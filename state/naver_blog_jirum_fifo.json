@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99031,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99031,
+      "source_message_id": 99031,
+      "source_post_url": "https://t.me/jirum/99031",
+      "original_purchase_url": "https://link.coupang.com/a/ji4PF5iV8m",
+      "title": "푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지",
+      "source_text": "☆특가 13,600원\n푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji4PF5iV8m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13600,
+      "posted_at_utc": "2026-12-08T04:37:48+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796705123,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9066255851",
+          "item_id": "26623797581"
+        },
+        "run_id": "47988175898"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7183,28 +7206,6 @@
           "item_id": "29557205561"
         },
         "run_id": "47983585665"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99031,
-      "source_message_id": 99031,
-      "source_post_url": "https://t.me/jirum/99031",
-      "original_purchase_url": "https://link.coupang.com/a/ji4PF5iV8m",
-      "title": "푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지",
-      "source_text": "☆특가 13,600원\n푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji4PF5iV8m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13600,
-      "posted_at_utc": "2026-12-08T04:37:48+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796705123,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9066255851",
-          "item_id": "26623797581"
-        },
-        "run_id": "47988175898"
       },
       "photo_prepare_failure_count": 1
     }
