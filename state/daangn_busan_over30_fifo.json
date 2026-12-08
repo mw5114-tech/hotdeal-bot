@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99153,
+  "last_scanned_id": 99155,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -2004,7 +2004,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 982,
+  "skipped_non_coupang": 984,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3937,6 +3937,13 @@
       "source_title": "TR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트",
       "posted_at_utc": "2026-12-08T07:44:13+00:00",
       "at": "2026-12-08T08:46:57.215131+00:00"
+    },
+    "99140": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99140",
+      "source_title": "롯데웰푸드 크런키볼 76g 6개",
+      "posted_at_utc": "2026-12-08T12:17:04+00:00",
+      "at": "2026-12-08T13:42:32.386221+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8167,28 +8174,5 @@
       "at": "2026-12-08T12:56:43.549081+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99140,
-      "source_post_url": "https://t.me/jirum/99140",
-      "original_purchase_url": "https://link.coupang.com/a/jjBEwjgW8y",
-      "source_text": "☆특가 9,020원\n롯데웰푸드 크런키볼 76g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBEwjgW8y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T12:17:04+00:00",
-      "title": "롯데웰푸드 크런키볼 76g 6개",
-      "sale_price_krw": 9020,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796733077,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287385251",
-          "item_id": "20390290289",
-          "vendor_item_id": "3071855062"
-        },
-        "run_id": "48059387218"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
