@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99000,
-  "pending": [],
+  "last_scanned_id": 99003,
+  "pending": [
+    {
+      "id": 99002,
+      "source_post_url": "https://t.me/jirum/99002",
+      "original_purchase_url": "https://link.coupang.com/a/jiVWu9tWmG",
+      "source_text": "8,910원 (어미새)\n[쿠팡] 기꼬만 혼쯔유 3개 8,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiVWu9tWmG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T02:36:30+00:00",
+      "title": "[쿠팡] 기꼬만 혼쯔유 3개",
+      "sale_price_krw": 8910,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/UAoo9UhuTsngnOVEyxonjMMaf9s6BDesfNOUy-mNJ8Eauhm1ReiXu7YUW-of4W1gO1mBZBDKBZpkbMlqL3dkIJhNzTQcMVlAJS527JAByLvady0xnlQStXfvIu0n3juC4ywzjTzUtELftVaCRpb9hg497TdUF6oB-53RyxDwc5-nV8_eDmsIV2hMG6Bxwi_Vrj5mqtPgGf7e64FWHuGNiq2LzcO4CRoTX59Yny0jfZGw1J4k0YKLxI8qJCnNU-kEKVTxAl78yz6qQqAt9_AXDBkwO6ZRb8JCOqHxXHbYddqGvmQ7BN4wcpeWRVU2XV-tUL3y7w4KSGOhFpDQ_HEARQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1751,7 +1763,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 892,
+  "skipped_non_coupang": 893,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4055,6 +4067,12 @@
       "source_post_url": "https://t.me/jirum/98986",
       "source_title": "[쿠팡] 이염방지 세탁시트 250매+후크",
       "at": "2026-12-08T02:09:53.802031+00:00"
+    },
+    "99001": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99001",
+      "source_title": "(어미새)",
+      "at": "2026-12-08T02:37:36.383250+00:00"
     }
   },
   "skipped_busan_discount": {
