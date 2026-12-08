@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98951,
-  "pending": [
-    {
-      "id": 98951,
-      "source_post_url": "https://t.me/jirum/98951",
-      "original_purchase_url": "https://link.coupang.com/a/jiQe7F8fjo",
-      "source_text": "☆특가 8,960원 (25.3% 할인)\n면사랑 해물짬뽕 1인분 (냉동), 363g, 3개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,040원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiQe7F8fjo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T01:13:38+00:00",
-      "title": "면사랑 해물짬뽕 1인분 (냉동), 363g, 3개",
-      "sale_price_krw": 8960
-    }
-  ],
-  "in_flight": {
-    "id": 98951,
-    "status": "CLAIMED",
-    "run_id": "47960806084",
-    "at": "2026-12-08T01:14:36.992011+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7365,6 +7350,16 @@
       "vendor_item_id": "86951343509",
       "at": "2026-12-08T01:10:20.047105+00:00",
       "run_id": "47960066065"
+    },
+    "98951": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%B4%EC%82%AC%EB%9E%91-%ED%95%B4%EB%AC%BC%EC%A7%AC%EB%BD%95-1%EC%9D%B8%EB%B6%84-%EB%83%89%EB%8F%99-363g-3%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A4nDqEgd?from=write",
+      "posted_at_utc": "2026-12-08T01:13:38+00:00",
+      "product_id": "7811866085",
+      "item_id": "24400081167",
+      "vendor_item_id": null,
+      "at": "2026-12-08T01:14:56.139526+00:00",
+      "run_id": "47960806084"
     }
   },
   "skipped_non_coupang": 1939,
