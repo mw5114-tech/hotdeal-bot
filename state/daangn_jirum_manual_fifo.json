@@ -3,15 +3,6 @@
   "last_scanned_id": 99025,
   "pending": [
     {
-      "id": 99024,
-      "source_post_url": "https://t.me/jirum/99024",
-      "original_purchase_url": "https://link.coupang.com/a/ji2s5NANj2",
-      "source_text": "☆특가 8,160원\n오즈랜드 초코와플 21.4g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji2s5NANj2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T04:04:43+00:00",
-      "title": "오즈랜드 초코와플 21.4g 20개",
-      "sale_price_krw": 8160
-    },
-    {
       "id": 99025,
       "source_post_url": "https://t.me/jirum/99025",
       "original_purchase_url": "https://link.coupang.com/a/ji2urWd0wu",
@@ -21,12 +12,7 @@
       "sale_price_krw": 8510
     }
   ],
-  "in_flight": {
-    "id": 99024,
-    "status": "CLAIMED",
-    "run_id": "47983791520",
-    "at": "2026-12-08T04:06:22.783908+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7624,6 +7610,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T04:05:04.413743+00:00",
       "run_id": "47983620966"
+    },
+    "99024": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EC%A6%88%EB%9E%9C%EB%93%9C-%EC%B4%88%EC%BD%94%EC%99%80%ED%94%8C-214g-20%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PmvMbl3d?from=write",
+      "posted_at_utc": "2026-12-08T04:04:43+00:00",
+      "product_id": "183525093",
+      "item_id": "27896951660",
+      "vendor_item_id": null,
+      "at": "2026-12-08T04:06:41.096910+00:00",
+      "run_id": "47983791520"
     }
   },
   "skipped_non_coupang": 1982,
