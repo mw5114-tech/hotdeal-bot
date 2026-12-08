@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99061,
-  "pending": [
-    {
-      "id": 99060,
-      "source_post_url": "https://t.me/jirum/99060",
-      "original_purchase_url": "https://link.coupang.com/a/jjbeAEzaFM",
-      "source_text": "9,800원 (뽐뿌)\n[쿠팡]제주감귤 로얄과5kg(9,800원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjbeAEzaFM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T06:08:25+00:00",
-      "title": "[쿠팡]제주감귤 로얄과5kg(9,800원/무료)",
-      "sale_price_krw": 9800,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DSMk-RzjD2MAR0v01eJCL97GyyblvGP1YUf2lz7QwEHdDRpgdpTZCPqsx7c7I4uAmmWS_oIwigOShI0rZVN32OD7uyFzJJKj08vGGG7hqCXKe6XtS71-pBoGxMYZgMmkeDI1iaeRfu_OY5AMiY84Fcvzx4jzjlFpT5gIw0Xvq4o1f-4l6wNVqb_sxfkARQt2OCN-tV28Bq38PIMSSIAgHqpWIecC5Npsj2SvEVul_hsNECb15hx88S61nwCHAk21gnB97ebgEpypKlQMozCljbY6wJzSDADR7kcEzrEM11ooC-Uiht-bEhi0zcF0BDN4XgvJ5BwJ22lln3eDlGVjtQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796710548,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9854948334",
-          "item_id": "29517500163",
-          "vendor_item_id": "96424369043"
-        },
-        "run_id": "47999844731"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7924,6 +7899,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-08T05:58:04.562778+00:00"
+    },
+    "99060": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": null,
+      "reference_source": null,
+      "at": "2026-12-08T06:17:44.190902+00:00"
     }
   },
   "lowchart_deferred": []
