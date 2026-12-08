@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99104,
-  "pending": [
-    {
-      "id": 99104,
-      "source_post_url": "https://t.me/jirum/99104",
-      "original_purchase_url": "https://link.coupang.com/a/jjoshU8bZc",
-      "source_text": "7,280원 (아카라이브)\n누들핏 김치사발면맛 37.5g, 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjoshU8bZc\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T09:13:29+00:00",
-      "title": "누들핏 김치사발면맛 37.5g, 8개",
-      "sale_price_krw": 7280,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/u_VxYN0WYvDlzMiL7trqGYl_MgF_Y0xr6RNsRQ9l18f5vMgydlgMJmlDfUG0OdNrkW-Pg47dOF7e8kP2qnfr08BnN5xbhyguJyHrjuKW9pHss2wb-v9fguJU7hpwgAg8dlViwzz0o6DyJg1tEXvvKC0ubBbeH4bBN9ZfkEAVbPNpq0TpKtEHCuAysn-UCbBcu8fISCWWFseG9UKhd0fOIX-QCMAOpXT7pv7fgXwELFGszIZsGB7lpvmRQRrLQ2ORYFMJxLvHNBQpV4CSRI6jnp4J3bmFhWccp4weu6OiSdbPyyPJun4kgdaOwSPgx8-ay9Di7JJhQ2WzBW_v58exBQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99104,
-    "status": "CLAIMED",
-    "run_id": "48027310407",
-    "at": "2026-12-08T09:15:33.144859+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7896,6 +7879,16 @@
       "item_id": "29296939446",
       "vendor_item_id": "96212782209",
       "at": "2026-12-08T09:15:01.061963+00:00",
+      "run_id": "48027310407"
+    },
+    "99104": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%88%84%EB%93%A4%ED%95%8F-%EA%B9%80%EC%B9%98%EC%82%AC%EB%B0%9C%EB%A9%B4%EB%A7%9B-375g-8%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PovlBVVA?from=write",
+      "posted_at_utc": "2026-12-08T09:13:29+00:00",
+      "product_id": "7963684750",
+      "item_id": "22071076213",
+      "vendor_item_id": "89118160931",
+      "at": "2026-12-08T09:15:51.860761+00:00",
       "run_id": "48027310407"
     }
   },
