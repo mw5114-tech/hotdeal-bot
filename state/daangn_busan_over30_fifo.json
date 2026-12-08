@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99054,
-  "pending": [
-    {
-      "id": 99053,
-      "source_post_url": "https://t.me/jirum/99053",
-      "original_purchase_url": "https://link.coupang.com/a/jjaQFSjEAK",
-      "source_text": "🔥🔥🔥무지성 4,420원 (49.0% 할인)🔥🔥🔥\n명진 크린 니트릴장갑 100개입\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,667원\n- 할인: 4,247원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjaQFSjEAK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T06:01:59+00:00",
-      "title": "명진 크린 니트릴장갑 100개입",
-      "sale_price_krw": 4420
-    }
-  ],
-  "in_flight": {
-    "id": 99053,
-    "status": "CLAIMED",
-    "run_id": "47998937695",
-    "at": "2026-12-08T06:03:03.075046+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1884,6 +1869,17 @@
       "vendor_item_id": null,
       "at": "2026-12-08T05:20:00.259951+00:00",
       "run_id": "47993314130",
+      "members_only_verified_before_submit": true
+    },
+    "99053": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%85%EC%A7%84-%ED%81%AC%EB%A6%B0-%EB%8B%88%ED%8A%B8%EB%A6%B4%EC%9E%A5%EA%B0%91-100%EA%B0%9C%EC%9E%85-%EB%B8%94%EB%9E%99-%EC%A4%91M-1%EA%B0%9C-55%ED%95%A0%EC%9D%B8-dZ7gXvwj?from=write",
+      "posted_at_utc": "2026-12-08T06:01:59+00:00",
+      "product_id": "8761107187",
+      "item_id": "27578195177",
+      "vendor_item_id": "92467790812",
+      "at": "2026-12-08T06:03:20.970851+00:00",
+      "run_id": "47998937695",
       "members_only_verified_before_submit": true
     }
   },
