@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99162,
-  "pending": [
-    {
-      "id": 99162,
-      "source_post_url": "https://t.me/jirum/99162",
-      "original_purchase_url": "https://link.coupang.com/a/jjLBK3Ce8y",
-      "source_text": "11,950원 (아카라이브)\n허쉬 초코아몬드 찰떡 파이, 88g, 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjLBK3Ce8y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T14:37:30+00:00",
-      "title": "허쉬 초코아몬드 찰떡 파이, 88g, 10개",
-      "sale_price_krw": 11950,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/JQUUU45up1R3eAU_yJL_oxFra9KBpZeMhtdyXSuYi1s0ivITrpyPp8edQwlLMzGwFHICSiHZybCb73PDjlSrs07XY98cofNi56xIcXL-WPTRt44xUBGCvp9tRxIkbVegEsmIDhfgrrCwQ9YBtcyMqP3gdqFtkhkc2mOlEpCMqJjvmk_OAbSFTscM5dQZCgobmtDH-cnMo68g7-HjIr4PajIGu7T0TpCE_J66oj_wsO_5jFrsZOFBmAVHEVdsLsXgjI641c_I1JLFaRaFjxk72RobgYAGijX6SoUWi3TMbxxvPzSa_1LJoWvmDQACdcofswDNgNwaplispX_pjLWFpw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8206,6 +8194,29 @@
           "product_id": "6136644207",
           "item_id": "27677699655",
           "vendor_item_id": "94639753738"
+        },
+        "run_id": "48083700125"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99162,
+      "source_post_url": "https://t.me/jirum/99162",
+      "original_purchase_url": "https://link.coupang.com/a/jjLBK3Ce8y",
+      "source_text": "11,950원 (아카라이브)\n허쉬 초코아몬드 찰떡 파이, 88g, 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjLBK3Ce8y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T14:37:30+00:00",
+      "title": "허쉬 초코아몬드 찰떡 파이, 88g, 10개",
+      "sale_price_krw": 11950,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/JQUUU45up1R3eAU_yJL_oxFra9KBpZeMhtdyXSuYi1s0ivITrpyPp8edQwlLMzGwFHICSiHZybCb73PDjlSrs07XY98cofNi56xIcXL-WPTRt44xUBGCvp9tRxIkbVegEsmIDhfgrrCwQ9YBtcyMqP3gdqFtkhkc2mOlEpCMqJjvmk_OAbSFTscM5dQZCgobmtDH-cnMo68g7-HjIr4PajIGu7T0TpCE_J66oj_wsO_5jFrsZOFBmAVHEVdsLsXgjI641c_I1JLFaRaFjxk72RobgYAGijX6SoUWi3TMbxxvPzSa_1LJoWvmDQACdcofswDNgNwaplispX_pjLWFpw.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796741121,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7519669094",
+          "item_id": "29306555353"
         },
         "run_id": "48083700125"
       },
