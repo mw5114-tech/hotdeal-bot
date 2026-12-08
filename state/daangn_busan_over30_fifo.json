@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99044,
-  "pending": [],
+  "last_scanned_id": 99047,
+  "pending": [
+    {
+      "id": 99047,
+      "source_post_url": "https://t.me/jirum/99047",
+      "original_purchase_url": "https://link.coupang.com/a/ji8WOwS1e0",
+      "source_text": "4,000원 (아카라이브)\n엄마의선택 베이킹소다 2kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji8WOwS1e0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T05:36:25+00:00",
+      "title": "엄마의선택 베이킹소다 2kg",
+      "sale_price_krw": 4000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/G9ojGlMXojzXQojrU14VqQustcpkleK2lPmMxK3JOv8cx5SGh44NqVN1S-Qlc7YIw1QCPYxGNTJunboPnlRl0yq2KwYpG2q_DlNlFNHs42tngmfRrXm91KN6v_BzBxI8KEU5-ygx7fzKT8eChR1zuil0xqUerIkEOyApNwebUozxoW0tZOzFiEJCLiX0xoVZ23o1OjYMdFHnqJCAUAJecn1drFcVQ44FKT0EXaqfw8smYnMAk1nDMSRD0BT5MUpSQ_xoUzRCe0f8oyMPpO752jPl_KPdwdsxIvEU8JTFrjAt81d-8Zuu1Tjz_NXGl9XyYbS9_AqHbOO-qilvXqb3Ig.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1872,7 +1884,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 912,
+  "skipped_non_coupang": 914,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
