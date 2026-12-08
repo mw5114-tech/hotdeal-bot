@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 98991,
-  "pending": [],
+  "last_scanned_id": 99000,
+  "pending": [
+    {
+      "id": 98998,
+      "source_post_url": "https://t.me/jirum/98998",
+      "original_purchase_url": "https://link.coupang.com/a/jiV0RwseTA",
+      "source_text": "5,290원 (뽐뿌)\n해태제과 구운감자, 135g, 2개 (5,290원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiV0RwseTA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T02:35:24+00:00",
+      "title": "해태제과 구운감자, 135g, 2개 (5,290원/무배)",
+      "sale_price_krw": 5290,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/c_FkTt__pps62qglop58VUXU_fqGETFNkuka4SbH7gESQMdxxZIEqUtdKHyNGqsVg2cAIpZA_CFAPHVn_SShNkPy2VLnqKO9tvpbp_FzNpVExfXPCMB-iaBzc_cpYDdddjPefG8IDvYjK-dWxXca3KTBqd_0XP4W-BL1fJGO72NYvdiuLTVl6RZDbBXblZn2tNZlWrofcZKIeWWL0eAA71NmIExbF8rUEPeyAKHhujh_WhMPUcLHtlrTUAib7cvVGgVrHZCHJM1Q3Sk_yFCV0gyCI3yX8RddO6vAmbeFUKtnu9tr2rZkAj_UWQE_jrB-l6khsGQD7CAGXOo1GAuerQ.jpg"
+    },
+    {
+      "id": 99000,
+      "source_post_url": "https://t.me/jirum/99000",
+      "original_purchase_url": "https://link.coupang.com/a/jiVWvjsNZQ",
+      "source_text": "22,130원 (개드립)\n[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 22,130원 (무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiVWvjsNZQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T02:35:32+00:00",
+      "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 22,130원 (무료)",
+      "sale_price_krw": 22130,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/X6Czz5SqVq_XRFUGAZrfLsFfDXNFX4KYS9H24OT-d7Gy4ha7wr_8zM_EW-ImTmWYqM5gNLO9sMVfQrWzBN68aHqY3g5rloCTu5pgMSrMqZHNF8wuR76I6irsETXB1ZJhgcb4JtmjYf3ECf3Ga3UCV1ClOAB2FYDvb24mPHw3_yIBk6a4DihKtXgs978hDJ171B128Csz5YHe7O6Wt8iTHxbGYtbEhO-fumO5gy8pUYth9twnh_txaVGug1hupUtk-p1JjAlO1BJaQ80DgA6wQi_WTg2qxHsne3_TwwLT57DVvFiAIgSzphXnE7Hx22E7d3GLLYK2IMjYu5QRDHtn-w.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7492,7 +7515,7 @@
       "run_id": "47968879579"
     }
   },
-  "skipped_non_coupang": 1964,
+  "skipped_non_coupang": 1971,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
