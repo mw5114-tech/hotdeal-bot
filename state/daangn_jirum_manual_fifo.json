@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99132,
-  "pending": [
-    {
-      "id": 99132,
-      "source_post_url": "https://t.me/jirum/99132",
-      "original_purchase_url": "https://link.coupang.com/a/jjzFRk1oCO",
-      "source_text": "4,410원 (아카라이브)\n허쉬 초콜릿 칩 감귤 모찌 쿠키 10p, 200g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjzFRk1oCO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T11:50:25+00:00",
-      "title": "허쉬 초콜릿 칩 감귤 모찌 쿠키 10p, 200g, 1개",
-      "sale_price_krw": 4410,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LVCaSq_5mjHtP05JZdpQKrsf8Ojr12unjsu5NkYwtd_USfP2HtbGAxzb7g5auuxSv6pxj1bljdMmj7r2aP5jzK4V5_vdy_DseKK81ElTIGKy_NYnUwFRQSyoZgn0YdfowdKyqzeJYlzIdhygZUBLE7BVzOZkx-_jz8KcM-pv4U2e62j1VPNOrz5ZNOuMl1H6mmTZQ-2sfPPan8RZGU-KMIYbQT6wynAFBpAliw1Qd_6u1zedbvoilwM_VHdDqJK1bEMS2rCk29fqkwBF82PXJBUUYITv3ADPwuD5JuLjjqkJtBZOndxawt17kjXMky8vSou1tyBzzh9AcAf-NUwuRQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99132,
-    "status": "CLAIMED",
-    "run_id": "48053748203",
-    "at": "2026-12-08T11:53:30.152227+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7947,6 +7930,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T10:59:49.219756+00:00",
       "run_id": "48045167928"
+    },
+    "99132": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%97%88%EC%89%AC-%EC%B4%88%EC%BD%9C%EB%A6%BF-%EC%B9%A9-%EA%B0%90%EA%B7%A4-%EB%AA%A8%EC%B0%8C-%EC%BF%A0%ED%82%A4-10p-200g-1%EA%B0%9C-PnnJxBVP?from=write",
+      "posted_at_utc": "2026-12-08T11:50:25+00:00",
+      "product_id": "8289308513",
+      "item_id": "25424962619",
+      "vendor_item_id": "92418067143",
+      "at": "2026-12-08T11:53:47.424086+00:00",
+      "run_id": "48053748203"
     }
   },
   "skipped_non_coupang": 2050,
