@@ -3,30 +3,6 @@
   "last_scanned_id": 98991,
   "pending": [
     {
-      "id": 98971,
-      "source_post_url": "https://t.me/jirum/98971",
-      "original_purchase_url": "https://link.coupang.com/a/jiTEF6yptQ",
-      "source_text": "8,900원 (뽐뿌)\n농협인증 고당도 제주 콜라비 1박스 5kg (8,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTEF6yptQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:02:24+00:00",
-      "title": "농협인증 고당도 제주 콜라비 1박스 5kg (8,900원/무료)",
-      "sale_price_krw": 8900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/E3iuX-GnlHCsnW1kT_eDIoFSp5NX3US9VF8wyW1dA41yMkGxBTxzoZWXpgZJesb80sAQXhJckRQ3cHCLUlTNziwHpjBI7HZwpd1gNGHMe2S_NR9w4SY3Z1xPGPkeROICESKKlxLs-GE3q6_GSAzW6_4O8AC7YmdrFh440kiNNHwmeIPRD-5fyPSG-4kMZeRE30I4DJ-M5vsEZUxOpdVvG_amN4et3ye3g0DU6W9TS7GFeE-1DmSQbvnHvQOf4kGt4U7_eZHn4ZiVKI9sbC0e0jwBpkmom1LcL8dHOKMqVBbYWUloczJjahFG0HrpfEKR-yw3b_imi1yybfqtl8n9iQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796695765,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9861715013",
-          "item_id": "29536334210",
-          "vendor_item_id": "96442515164"
-        },
-        "run_id": "47967622350"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 98984,
       "source_post_url": "https://t.me/jirum/98984",
       "original_purchase_url": "https://link.coupang.com/a/jiTvPJeHCe",
@@ -82,12 +58,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/ABHvEUFV3i7YE154nSgklak8y0dJM7r3bwB4kl0PBqPfyrPeqib9Lkcjmodl7A35p-tnX6vWmoxpVWDKsGdku3q2Co-s-zzXCmfxC0UP9knogNV9UIhZxoou4OJGcWWY4ga4dayOym5CIU_wIfXPXx_0TkhR3XMfAIm-8G61hm66MtrRkWEIKO195NlBi-Rzj3V0NNatRV9VSYExhqL3G2l0nHhoimoUlovaLD2h35y4VxeOu3BkATwAXM6fyjTIZ6LxHZ8epnWLYUvvCZDHn8XGLq0TGDzBJDWrDMyKNVcZSfmUJTeJuFcUtVTWU5m9fu6FsE4rttcnGct3ynzgbw.jpg"
     }
   ],
-  "in_flight": {
-    "id": 98971,
-    "status": "CLAIMED",
-    "run_id": "47968452712",
-    "at": "2026-12-08T02:11:11.952517+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7515,6 +7486,16 @@
       "vendor_item_id": "91840073282",
       "at": "2026-12-08T02:09:12.186925+00:00",
       "run_id": "47967910116"
+    },
+    "98971": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%ED%98%91%EC%9D%B8%EC%A6%9D-%EA%B3%A0%EB%8B%B9%EB%8F%84-%EC%A0%9C%EC%A3%BC-%EC%BD%9C%EB%9D%BC%EB%B9%84-1%EB%B0%95%EC%8A%A4-5kg-PwnoopmA?from=write",
+      "posted_at_utc": "2026-12-08T02:02:24+00:00",
+      "product_id": "9861715013",
+      "item_id": "29536334210",
+      "vendor_item_id": "96442515164",
+      "at": "2026-12-08T02:11:28.639836+00:00",
+      "run_id": "47968452712"
     }
   },
   "skipped_non_coupang": 1964,
