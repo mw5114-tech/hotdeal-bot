@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99038,
-  "pending": [
-    {
-      "id": 99038,
-      "source_post_url": "https://t.me/jirum/99038",
-      "original_purchase_url": "https://link.coupang.com/a/ji7JoVwird",
-      "source_text": "☆특가 9,700원\n세타필 데일리 페이셜 클렌저 473ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji7JoVwird\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T05:18:22+00:00",
-      "title": "세타필 데일리 페이셜 클렌저 473ml",
-      "sale_price_krw": 9700
-    }
-  ],
-  "in_flight": {
-    "id": 99038,
-    "status": "CLAIMED",
-    "run_id": "47993314130",
-    "at": "2026-12-08T05:19:42.759252+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1873,6 +1858,17 @@
       "vendor_item_id": "95535644833",
       "at": "2026-12-08T05:06:57.660236+00:00",
       "run_id": "47991593657",
+      "members_only_verified_before_submit": true
+    },
+    "99038": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%B8%ED%83%80%ED%95%84-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%8E%98%EC%9D%B4%EC%85%9C-%ED%81%B4%EB%A0%8C%EC%A0%80-1%EA%B0%9C-473ml-35%ED%95%A0%EC%9D%B8-PnnEK1DP?from=write",
+      "posted_at_utc": "2026-12-08T05:18:22+00:00",
+      "product_id": "9624518016",
+      "item_id": "28742216037",
+      "vendor_item_id": null,
+      "at": "2026-12-08T05:20:00.259951+00:00",
+      "run_id": "47993314130",
       "members_only_verified_before_submit": true
     }
   },
