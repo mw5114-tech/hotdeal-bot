@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99060,
-  "pending": [
-    {
-      "id": 99060,
-      "source_message_id": 99060,
-      "source_post_url": "https://t.me/jirum/99060",
-      "original_purchase_url": "https://link.coupang.com/a/jjbeAEzaFM",
-      "title": "[쿠팡]제주감귤 로얄과5kg(9,800원/무료)",
-      "source_text": "9,800원 (뽐뿌)\n[쿠팡]제주감귤 로얄과5kg(9,800원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjbeAEzaFM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9800,
-      "posted_at_utc": "2026-12-08T06:08:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7218,5 +7207,29 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99060,
+      "source_message_id": 99060,
+      "source_post_url": "https://t.me/jirum/99060",
+      "original_purchase_url": "https://link.coupang.com/a/jjbeAEzaFM",
+      "title": "[쿠팡]제주감귤 로얄과5kg(9,800원/무료)",
+      "source_text": "9,800원 (뽐뿌)\n[쿠팡]제주감귤 로얄과5kg(9,800원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjbeAEzaFM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9800,
+      "posted_at_utc": "2026-12-08T06:08:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796710523,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9854948334",
+          "item_id": "29517500163",
+          "vendor_item_id": "96424369043"
+        },
+        "run_id": "47999844731"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
