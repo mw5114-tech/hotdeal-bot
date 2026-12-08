@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99062,
-  "pending": [
-    {
-      "id": 99062,
-      "source_post_url": "https://t.me/jirum/99062",
-      "original_purchase_url": "https://link.coupang.com/a/jjccJm2xEZ",
-      "source_text": "☆특가 10,960원\n크라운 쿠크다스 초코케이크 121g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjccJm2xEZ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T06:20:57+00:00",
-      "title": "크라운 쿠크다스 초코케이크 121g 6개",
-      "sale_price_krw": 10960
-    }
-  ],
-  "in_flight": {
-    "id": 99062,
-    "status": "CLAIMED",
-    "run_id": "48001566082",
-    "at": "2026-12-08T06:22:11.230201+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7765,6 +7750,16 @@
       "vendor_item_id": "96424369043",
       "at": "2026-12-08T06:11:34.924150+00:00",
       "run_id": "47999844731"
+    },
+    "99062": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BF%A0%ED%81%AC%EB%8B%A4%EC%8A%A4-%EC%B4%88%EC%BD%94%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%A4%91-121g-6%EA%B0%9C-25%ED%95%A0%EC%9D%B8-daDZe3aP?from=write",
+      "posted_at_utc": "2026-12-08T06:20:57+00:00",
+      "product_id": "9678344877",
+      "item_id": "29028879481",
+      "vendor_item_id": "95956399195",
+      "at": "2026-12-08T06:22:30.873277+00:00",
+      "run_id": "48001566082"
     }
   },
   "skipped_non_coupang": 2004,
