@@ -3,17 +3,6 @@
   "last_scanned_id": 99022,
   "pending": [
     {
-      "id": 99021,
-      "source_post_url": "https://t.me/jirum/99021",
-      "original_purchase_url": "https://link.coupang.com/a/ji1NMG3ajk",
-      "source_text": "4,730원 (아카라이브)\n야바 그래놀라 바이트 초콜릿 바닐라, 125g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji1NMG3ajk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T03:56:25+00:00",
-      "title": "야바 그래놀라 바이트 초콜릿 바닐라, 125g, 2개",
-      "sale_price_krw": 4730,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/CfmR9w1k3IFlWGdlEeXzUethy2O89cG0OSbNNpRgwsGn9eedP1SwAp-mctPL5i616HVeXmJmq4B4gnISguIhDh9MA-wVko4FlK022epuJaOsgKnWdErYRJN0856bCZgYRBknKUhbwNsLOoQMzNFftvPYZnChz22tVRjAWjPaz-fII3QlT6gkzaeCRpje6f4iLQK7u354XSTHyo7KQUumxsnNuhxIBaM_6ANGmzMmp-Gc4KlY9W-FfR_b2ME4Sl2Tn8jw-MrlhhfNWrkW-Ll9YX7ykFsSvcgneC5BAmawgpebGfdvh0YUIWDDIdGfrN9jmH9QL3B0ryAjv_rfZA-mQg.jpg"
-    },
-    {
       "id": 99022,
       "source_post_url": "https://t.me/jirum/99022",
       "original_purchase_url": "https://link.coupang.com/a/ji1NMDQbim",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/apNf-Bi_LBuh7FMiqyJQ28GhZ8w3eqq59ZDCdWAW9lj7kteUArUdsNxTux3YC-UJbAsnrMbhAIciCBxiGgo7xWv-j0wCU5Vg6zrjKVUQ14sP9aLLsHS34X7T9mqVtEsNonq-KpEryzKkol-zgXrzcyDr-TBkkTXSE-bs4IMSwLAdog6tD0-Z5OySbWbTfvxU9OC8cqWeZWECKeu7owruhCLcbEHwKSKob1DkMW7lf5pqthXmOmlTqMlIgBR7wq_n_mG7PCK4ZFzBFc5iACqvA33vRI-pZo4Co56xVGPwIhYLKsa-ZGlSIm88bX0-bclVx5RSUOIAcEzmkaCpP590xw.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99021,
-    "status": "CLAIMED",
-    "run_id": "47982763942",
-    "at": "2026-12-08T03:59:05.890716+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7598,6 +7582,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T03:57:04.502578+00:00",
       "run_id": "47982608418"
+    },
+    "99021": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%BC%EB%B0%94-%EA%B7%B8%EB%9E%98%EB%86%80%EB%9D%BC-%EB%B0%94%EC%9D%B4%ED%8A%B8-%EC%B4%88%EC%BD%9C%EB%A6%BF-%EB%B0%94%EB%8B%90%EB%9D%BC-125g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dDWDYMzP?from=write",
+      "posted_at_utc": "2026-12-08T03:56:25+00:00",
+      "product_id": "8529594482",
+      "item_id": "24698707770",
+      "vendor_item_id": "91708380203",
+      "at": "2026-12-08T03:59:25.209776+00:00",
+      "run_id": "47982763942"
     }
   },
   "skipped_non_coupang": 1982,
