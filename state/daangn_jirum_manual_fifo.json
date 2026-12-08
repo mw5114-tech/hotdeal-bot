@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99064,
-  "pending": [
-    {
-      "id": 99064,
-      "source_post_url": "https://t.me/jirum/99064",
-      "original_purchase_url": "https://link.coupang.com/a/jjcSwybi2u",
-      "source_text": "14,410원 (어미새)\n쿠팡 클룹 제로소다 레몬 포도 복숭아 48캔 14,410\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjcSwybi2u\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T06:31:25+00:00",
-      "title": "쿠팡 클룹 제로소다 레몬 포도 복숭아 48캔 14,410",
-      "sale_price_krw": 14410,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/VJOOMrhntEuM3_un6jFg4dFO1at6K1rFVoAv6mLlnivxW118EWRH7e20SoKmgmm9LXuQUpaSKtdnOtfc4jrJdO2Np9MdMxmgXn4OY-ltlH1nt61PJh_uzPxbvvD8CaP3XM5II87ks5EziIcu0D5GxtbWGMVgEHKHrJk6lEbz_n4N3WtN7fgJMpJ7MJ9ZOtY7yvE-F1C3gYG3CA3N3EdNsat5sSOTKdq4gHp9oSbAYcudZgHWzrqB9h4U_fN9ONoapNSVfo_X2teWFbFuxmwdWSrcca5Tx6mwq7XQzEgHabyz30OjUIKtXDpFsdnhd2mtbyHm0fVfqXGxXck4mQal-Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99064,
-    "status": "CLAIMED",
-    "run_id": "48003021264",
-    "at": "2026-12-08T06:32:45.729443+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7777,6 +7760,16 @@
       "vendor_item_id": "95956399195",
       "at": "2026-12-08T06:22:30.873277+00:00",
       "run_id": "48001566082"
+    },
+    "99064": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A3%B9-%EC%A0%9C%EB%A1%9C%EC%86%8C%EB%8B%A4-%EB%B3%B5%EC%88%AD%EC%95%84-250ml-48%EA%B0%9C-55%ED%95%A0%EC%9D%B8-P2naeMnP?from=write",
+      "posted_at_utc": "2026-12-08T06:31:25+00:00",
+      "product_id": "7821548653",
+      "item_id": "24621897727",
+      "vendor_item_id": "91633005097",
+      "at": "2026-12-08T06:33:04.141709+00:00",
+      "run_id": "48003021264"
     }
   },
   "skipped_non_coupang": 2004,
