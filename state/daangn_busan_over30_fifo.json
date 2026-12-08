@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99031,
-  "pending": [],
+  "last_scanned_id": 99037,
+  "pending": [
+    {
+      "id": 99037,
+      "source_post_url": "https://t.me/jirum/99037",
+      "original_purchase_url": "https://link.coupang.com/a/ji6JsvdMWq",
+      "source_text": "2,840원 (아카라이브)\n팔도 아리 모던누들 후추라볶이 140g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji6JsvdMWq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T05:05:25+00:00",
+      "title": "팔도 아리 모던누들 후추라볶이 140g, 4개",
+      "sale_price_krw": 2840,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YVBKocDg8mh_F3AQ8U1e-Pt_GGezieBbNY26KA3wxG0k7U4S--jv1xSS1TzzGmM8jfnFoYq7FOv9YVy86kbICsSPFVMqAdJKd3pksdBIZn9G-RAOdIpglHn5kLdwJLpg5BY1WrnKdv1LoeGGv79XxU95iCE1UJkVU8JgvogqTwDTCIGjkx9aViDWybGZIVfVglrhUKDPXSiAi85RIje10G8q4vbPI_UrBndm3fAPCCpL5bngo8W_B1hWe0BWhp6VSksuvnmxjlBXv3d4dPr5DuQKWsiQEfGPYtHAxsaIPNQk3_-6jpL7zhRx-ylgAR1MuPfmBARiou4geYXSL9hnAw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1850,7 +1862,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 905,
+  "skipped_non_coupang": 910,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
