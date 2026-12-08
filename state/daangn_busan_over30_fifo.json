@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99095,
-  "pending": [
-    {
-      "id": 99095,
-      "source_post_url": "https://t.me/jirum/99095",
-      "original_purchase_url": "https://link.coupang.com/a/jjlZq8moP6",
-      "source_text": "🔥🔥🔥무지성 6,690원 (52.0% 할인)🔥🔥🔥\n[로켓프레시] 설성목장 한우 불고기 부리또 (냉동) 3개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 13,938원\n- 할인: 7,248원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjlZq8moP6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T08:37:53+00:00",
-      "title": "[로켓프레시] 설성목장 한우 불고기 부리또 (냉동) 3개",
-      "sale_price_krw": 6690
-    }
-  ],
-  "in_flight": {
-    "id": 99095,
-    "status": "CLAIMED",
-    "run_id": "48021620258",
-    "at": "2026-12-08T08:39:41.486492+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1917,6 +1902,17 @@
       "vendor_item_id": "70740727617",
       "at": "2026-12-08T07:35:50.435762+00:00",
       "run_id": "48011843306",
+      "members_only_verified_before_submit": true
+    },
+    "99095": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%A4%EC%84%B1%EB%AA%A9%EC%9E%A5-%ED%95%9C%EC%9A%B0-%EB%B6%88%EA%B3%A0%EA%B8%B0-%EB%B6%80%EB%A6%AC%EB%98%90-%EB%83%89%EB%8F%99-125g-1%EA%B0%9C%EC%9E%85-3-45%ED%95%A0%EC%9D%B8-Povl77XA?from=write",
+      "posted_at_utc": "2026-12-08T08:37:53+00:00",
+      "product_id": "7308326814",
+      "item_id": "18717393435",
+      "vendor_item_id": "85850345194",
+      "at": "2026-12-08T08:40:00.517995+00:00",
+      "run_id": "48021620258",
       "members_only_verified_before_submit": true
     }
   },
