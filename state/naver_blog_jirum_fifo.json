@@ -7080,7 +7080,12 @@
       "at": "2026-12-08T02:38:31.074498+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 99002,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "47972147622",
+    "at": "2026-12-08T02:39:33.132384+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
