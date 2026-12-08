@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99044,
-  "pending": [
-    {
-      "id": 99042,
-      "source_message_id": 99042,
-      "source_post_url": "https://t.me/jirum/99042",
-      "original_purchase_url": "https://link.coupang.com/a/ji7XIOXjZk",
-      "title": "크라운 버터와플 316g 2개",
-      "source_text": "☆특가 6,410원\n크라운 버터와플 316g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji7XIOXjZk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6410,
-      "posted_at_utc": "2026-12-08T05:21:36+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796707737,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7842747331",
-          "item_id": "22179142462",
-          "vendor_item_id": "3010629823"
-        },
-        "run_id": "47993486138"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5988,6 +5964,10 @@
     "99040": {
       "url": "https://blog.naver.com/mw5114/224508558376",
       "at": "2026-12-08T05:29:26.735391+00:00"
+    },
+    "99042": {
+      "url": "https://blog.naver.com/mw5114/224508560291",
+      "at": "2026-12-08T05:30:49.859033+00:00"
     }
   },
   "skipped": {
@@ -7177,12 +7157,7 @@
       "at": "2026-12-08T05:06:15.971853+00:00"
     }
   },
-  "in_flight": {
-    "id": 99042,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47994476693",
-    "at": "2026-12-08T05:30:03.625945+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
