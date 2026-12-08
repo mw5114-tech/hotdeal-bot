@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99013,
-  "pending": [],
+  "last_scanned_id": 99017,
+  "pending": [
+    {
+      "id": 99017,
+      "source_post_url": "https://t.me/jirum/99017",
+      "original_purchase_url": "https://link.coupang.com/a/ji0NM6hkI0",
+      "source_text": "14,410원 (어미새)\n클룹 제로소다 포도 250ml 48개 14,410원\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji0NM6hkI0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T03:42:25+00:00",
+      "title": "클룹 제로소다 포도 250ml 48개",
+      "sale_price_krw": 14410,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/HnG_lfE14ZaLu1x1LUqdIMicMdY6ioch4NafoxU1zkL9WGX3wdCwqcRrzeKoy2FH2uBEt4cadvedcYueiYZvNfGGBM0VPnJvG2YjHYTgi1v_Q0xVilYVZMDpw9fOOCf283d9HzMNX4FNzo0xKo18ny3bM3ZXpj_skozoAQHtHGyK6LuFVSsn-MLpF8tqJbiNJQMlXEckQaXdthsgN33OZUH5TelAzZn_5sE9nASaK3I8DOlGQeeYqTh-9A9BOq61tLTA2gFKmIf9mJ1L5uRzz2njKcfAoXih6HZpdg6Msi813ZTrdS9dV6SGdFXyJ6AxDJ0qfLbQhBDJ1AWGIzJcLA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1784,7 +1796,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 899,
+  "skipped_non_coupang": 902,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
