@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99025,
-  "pending": [
-    {
-      "id": 99025,
-      "source_message_id": 99025,
-      "source_post_url": "https://t.me/jirum/99025",
-      "original_purchase_url": "https://link.coupang.com/a/ji2urWd0wu",
-      "title": "바다원 칼맞은 오징어 150g",
-      "source_text": "☆특가 8,510원\n바다원 칼맞은 오징어 150g\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji2urWd0wu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8510,
-      "posted_at_utc": "2026-12-08T04:05:01+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5939,6 +5928,10 @@
     "99024": {
       "url": "https://blog.naver.com/mw5114/224508451904",
       "at": "2026-12-08T04:07:25.084669+00:00"
+    },
+    "99025": {
+      "url": "https://blog.naver.com/mw5114/224508453103",
+      "at": "2026-12-08T04:08:25.679031+00:00"
     }
   },
   "skipped": {
@@ -7124,12 +7117,7 @@
       "at": "2026-12-08T03:44:45.481170+00:00"
     }
   },
-  "in_flight": {
-    "id": 99025,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47983585665",
-    "at": "2026-12-08T04:07:40.148251+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
