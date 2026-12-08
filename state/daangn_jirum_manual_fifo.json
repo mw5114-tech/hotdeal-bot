@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98973,
-  "pending": [
-    {
-      "id": 98972,
-      "source_post_url": "https://t.me/jirum/98972",
-      "original_purchase_url": "https://link.coupang.com/a/jiTEEWV57k",
-      "source_text": "8,910원 (뽐뿌)\n기꼬만 진한 다시 혼쯔유, 3개, 500ml(8,910원/와우무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTEEWV57k\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:02:29+00:00",
-      "title": "기꼬만 진한 다시 혼쯔유, 3개, 500ml(8,910원/와우무배)",
-      "sale_price_krw": 8910,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Tyqo0k1983rJj2L0SewjJVQaxE4QvSgTVXo5lVEUpYC3GkiMKqeFBj5tFxfQORq-20l_bRCzTf-DdKqHyPtbNU74haBv8PidYNSyoJ5xMdQgELew7Oq0aYAWnrrmtZY4_ecjKeuILDYY8VVjjtUbmezCWQi0-jre68PMkS8NZSRe8Z_tkwy-bIUtWKTl5rwpFxUp6Ef7wpiblEbpx5FfV7Qe-oECizazEJ47tB2o6WXQh24oZqo6RbPNyKE1kBeHVpbhV_MKegPohO3qJLWEy9Wfe2MAuoV3JP0MIhc56qyiI6Jb7NTdQILzQRDguOkcFTkiA2xjENgx1wWIxMjYJg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98972,
-    "status": "CLAIMED",
-    "run_id": "47967622350",
-    "at": "2026-12-08T02:05:25.127743+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7417,6 +7400,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T01:31:02.869191+00:00",
       "run_id": "47963065847"
+    },
+    "98972": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B8%B0%EA%BC%AC%EB%A7%8C-%EC%A7%84%ED%95%9C-%EB%8B%A4%EC%8B%9C-%ED%98%BC%EC%AF%94%EC%9C%A0-3%EA%B0%9C-500ml-25%ED%95%A0%EC%9D%B8-PW7LRv4P?from=write",
+      "posted_at_utc": "2026-12-08T02:02:29+00:00",
+      "product_id": "9016490184",
+      "item_id": "23546592253",
+      "vendor_item_id": "93409692331",
+      "at": "2026-12-08T02:05:43.431478+00:00",
+      "run_id": "47967622350"
     }
   },
   "skipped_non_coupang": 1955,
