@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99064,
-  "pending": [
-    {
-      "id": 99064,
-      "source_message_id": 99064,
-      "source_post_url": "https://t.me/jirum/99064",
-      "original_purchase_url": "https://link.coupang.com/a/jjcSwybi2u",
-      "title": "쿠팡 클룹 제로소다 레몬 포도 복숭아 48캔 14,410",
-      "source_text": "14,410원 (어미새)\n쿠팡 클룹 제로소다 레몬 포도 복숭아 48캔 14,410\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjcSwybi2u\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14410,
-      "posted_at_utc": "2026-12-08T06:31:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6003,6 +5992,10 @@
     "99063": {
       "url": "https://blog.naver.com/mw5114/224508636784",
       "at": "2026-12-08T06:26:34.743253+00:00"
+    },
+    "99064": {
+      "url": "https://blog.naver.com/mw5114/224508646046",
+      "at": "2026-12-08T06:33:29.652938+00:00"
     }
   },
   "skipped": {
@@ -7196,12 +7189,7 @@
       "at": "2026-12-08T05:38:49.639326+00:00"
     }
   },
-  "in_flight": {
-    "id": 99064,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48003021264",
-    "at": "2026-12-08T06:32:43.252061+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
