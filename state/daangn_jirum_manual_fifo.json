@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99162,
-  "pending": [],
+  "last_scanned_id": 99174,
+  "pending": [
+    {
+      "id": 99174,
+      "source_post_url": "https://t.me/jirum/99174",
+      "original_purchase_url": "https://link.coupang.com/a/jjNCzUJL64",
+      "source_text": "☆특가 6,460원\n곰곰 묵은지 900g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNCzUJL64\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T15:04:33+00:00",
+      "title": "곰곰 묵은지 900g",
+      "sale_price_krw": 6460
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2532,7 +2542,7 @@
       "run_id": "48065800043"
     }
   },
-  "skipped_non_coupang": 2068,
+  "skipped_non_coupang": 2079,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
