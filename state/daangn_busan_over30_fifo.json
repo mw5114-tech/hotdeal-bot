@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99208,
-  "pending": [
-    {
-      "id": 99208,
-      "source_post_url": "https://t.me/jirum/99208",
-      "original_purchase_url": "https://link.coupang.com/a/jjWWqB8TE4",
-      "source_text": "☆특가 8,280원\n휩퓸 딥워터 클렌징폼\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjWWqB8TE4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T17:14:59+00:00",
-      "title": "휩퓸 딥워터 클렌징폼",
-      "sale_price_krw": 8280
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8269,6 +8259,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-08T17:14:01.590777+00:00"
+    },
+    "99208": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-08T17:16:42.568285+00:00"
     }
   },
   "lowchart_deferred": []
