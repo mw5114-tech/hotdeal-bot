@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99153,
-  "pending": [
-    {
-      "id": 99153,
-      "source_post_url": "https://t.me/jirum/99153",
-      "original_purchase_url": "https://link.coupang.com/a/jjEKplg04a",
-      "source_text": "14,910원 (뽐뿌)\n클룹 제로소다 레몬, 250ml, 48개 (14,910원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjEKplg04a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T13:01:25+00:00",
-      "title": "클룹 제로소다 레몬, 250ml, 48개 (14,910원/무배)",
-      "sale_price_krw": 14910,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/J4ZMBBfICzzlTRmP6W2h352KPJC6UZGJ2kyYG23Fh7lH3fc4rCmu0rt9xDmSvNU5Ph3jjUVJSn_uIQus7S0CxDcdPIOK_AvpXTSNTwKpClSU-W6Q4ISC_dTx4Cvyo9Aj_v4YM56tOs3tY1gQxtMIdUxxYY_QuMXEziqsDrTjj687F-nCeyZY_cj8C80h2308cX7fa3ozfto-TjLUPoERtLzJP678003XOBnviUPnGWVm2twTGzH8KcORZTO6ptPBxSnXpKpMW0GDRezJx70P3e55foGe7E_fiQglbWQbsdbUbHs9p2Ka1JEIlmptaq-ujv7oo7a0MTC6UyAIev3acQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99153,
-    "status": "CLAIMED",
-    "run_id": "48065800043",
-    "at": "2026-12-08T13:03:08.974245+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2007,6 +1990,17 @@
       "vendor_item_id": "91416907895",
       "at": "2026-12-08T12:56:10.576819+00:00",
       "run_id": "48064594747",
+      "members_only_verified_before_submit": true
+    },
+    "99153": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A3%B9-%EC%A0%9C%EB%A1%9C%EC%86%8C%EB%8B%A4-%EB%A0%88%EB%AA%AC-250ml-48%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dgxGW2wj?from=write",
+      "posted_at_utc": "2026-12-08T13:01:25+00:00",
+      "product_id": "7839385318",
+      "item_id": "24621897655",
+      "vendor_item_id": "91633005057",
+      "at": "2026-12-08T13:03:30.360753+00:00",
+      "run_id": "48065800043",
       "members_only_verified_before_submit": true
     }
   },
