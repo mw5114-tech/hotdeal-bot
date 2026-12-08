@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98982,
-  "pending": [
-    {
-      "id": 98980,
-      "source_post_url": "https://t.me/jirum/98980",
-      "original_purchase_url": "https://link.coupang.com/a/jiTAeGo9Tw",
-      "source_text": "18,960원 (아카라이브)\n초록매실 제로, 1.5L, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTAeGo9Tw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:05:24+00:00",
-      "title": "초록매실 제로, 1.5L, 12개",
-      "sale_price_krw": 18960,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HSEwhtkugPlWSsVYuiGQhvDgSaf8k2SaszwENDMCvx_a4CxsLwMaMPjrQuelUv_SjxLeOqRzKFdbWnbzF-Tdz1Ar1Ay2plIair3p8GdomI-LeUSEVfcLvByIbyM7uuLEywYYkbHTTjTNcK0WJdD1qgxNcDlC7-nQu5WRDb5Rq-RXkwidj39HYVB80bKBfDFJZ_NzIuzduBc4sbCn0zaJL7esdek4a576MaWV6Rw5n_JG_hCA4tSt6ZNJrtkT9qoEXlQXNyp9NGhIo7XRsR_wcZ5aAsvA5NfRbvqx7OnTUituu6JlgOSjJPdCoXbrLtobCJKrkYHpxrqjv9zoIoMOVA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98980,
-    "status": "CLAIMED",
-    "run_id": "47967910116",
-    "at": "2026-12-08T02:08:49.247017+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7436,6 +7419,16 @@
       "item_id": "154877",
       "vendor_item_id": "3000091965",
       "at": "2026-12-08T02:08:43.819258+00:00",
+      "run_id": "47967910116"
+    },
+    "98980": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B4%88%EB%A1%9D%EB%A7%A4%EC%8B%A4-%EC%A0%9C%EB%A1%9C-15L-12%EA%B0%9C-20%ED%95%A0%EC%9D%B8-j8aDDgJA?from=write",
+      "posted_at_utc": "2026-12-08T02:05:24+00:00",
+      "product_id": "7912884761",
+      "item_id": "24832821026",
+      "vendor_item_id": "91840073282",
+      "at": "2026-12-08T02:09:12.186925+00:00",
       "run_id": "47967910116"
     }
   },
