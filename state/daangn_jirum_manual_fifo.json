@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99210,
-  "pending": [],
+  "last_scanned_id": 99215,
+  "pending": [
+    {
+      "id": 99215,
+      "source_post_url": "https://t.me/jirum/99215",
+      "original_purchase_url": "https://link.coupang.com/a/jkjz2uhhym",
+      "source_text": "☆특가 8,470원 (27.0% 할인)\n케라시스 두피 클리닉 단백질 샴푸 2개\n📌 가격 현황\n- 정상가: 11,603원\n- 할인: 3,133원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkjz2uhhym\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T22:31:47+00:00",
+      "title": "케라시스 두피 클리닉 단백질 샴푸 2개",
+      "sale_price_krw": 8470
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2652,7 +2662,7 @@
       "run_id": "48116598647"
     }
   },
-  "skipped_non_coupang": 2103,
+  "skipped_non_coupang": 2107,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2751,6 +2761,13 @@
       "source_title": "허쉬 초코아몬드 찰떡 파이, 88g, 10개",
       "posted_at_utc": "2026-12-08T14:37:30+00:00",
       "at": "2026-12-08T15:38:23.193132+00:00"
+    },
+    "99198": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99198",
+      "source_title": "예약구매) 오뚜기 스낵면 누룽지 125g 4개",
+      "posted_at_utc": "2026-12-08T16:32:25+00:00",
+      "at": "2026-12-08T22:32:24.941727+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2929,30 +2946,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99198,
-      "source_post_url": "https://t.me/jirum/99198",
-      "original_purchase_url": "https://link.coupang.com/a/jjTPkwxGIC",
-      "source_text": "4,980원 (어미새)\n예약구매) 오뚜기 스낵면 누룽지 125g 4개 4,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjTPkwxGIC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T16:32:25+00:00",
-      "title": "예약구매) 오뚜기 스낵면 누룽지 125g 4개",
-      "sale_price_krw": 4980,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qizMyetCg5darwLyvxLD-X7YZ4ZducOE-OCu3nhD9lCq8b3GZWXsSCUzkyZqldGuy4eRitQumtWpuDa0NOe_mbjTcQR8Wi5QcxplrYm6L3HNT3zosvvt4lBV8AmNUFzis2jXSFL1ciEEPKGN-UHnigl4g7RKy8PtQjgBEJOtNZ3TGMlX9XkTCxGowTaBrrAJGC3J3TYs2JriCZUQ9GW3JtUEqbTPcJxdU5i2oC4T48qPkzCGy23GyBOl8qlTHudP66Vb_zdqDzaKb0XsgiIZSLu3kMVS22bSvNTtLvotXa5V5rwUgGEIvJbhrsi6XSwp9xBrURLW84nTtPeeUPWX6A.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796748366,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9858997799",
-          "item_id": "29528673329",
-          "vendor_item_id": "96435101671"
-        },
-        "run_id": "48108702257"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
