@@ -3,27 +3,6 @@
   "last_scanned_id": 99179,
   "pending": [
     {
-      "id": 99175,
-      "source_post_url": "https://t.me/jirum/99175",
-      "original_purchase_url": "https://link.coupang.com/a/jjNIWdINnE",
-      "source_text": "☆특가 7,010원\n파워오투 오렌지레몬 500ml 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNIWdINnE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:05:59+00:00",
-      "title": "파워오투 오렌지레몬 500ml 6개",
-      "sale_price_krw": 7010,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796742797,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8144847783",
-          "item_id": "19643291517"
-        },
-        "run_id": "48089565839"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99179,
       "source_post_url": "https://t.me/jirum/99179",
       "original_purchase_url": "https://link.coupang.com/a/jjN8XNVGLY",
@@ -33,12 +12,7 @@
       "sale_price_krw": 13820
     }
   ],
-  "in_flight": {
-    "id": 99175,
-    "status": "CLAIMED",
-    "run_id": "48090863902",
-    "at": "2026-12-08T15:13:57.200312+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2586,6 +2560,16 @@
       "vendor_item_id": "93178493533",
       "at": "2026-12-08T15:13:17.553895+00:00",
       "run_id": "48090551703"
+    },
+    "99175": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%9B%8C%EC%98%A4%ED%88%AC-%EC%98%A4%EB%A0%8C%EC%A7%80%EB%A0%88%EB%AA%AC-500ml-6%EA%B0%9C-10%ED%95%A0%EC%9D%B8-PnnJbepP?from=write",
+      "posted_at_utc": "2026-12-08T15:05:59+00:00",
+      "product_id": "8144847783",
+      "item_id": "19643291517",
+      "vendor_item_id": null,
+      "at": "2026-12-08T15:14:16.887829+00:00",
+      "run_id": "48090863902"
     }
   },
   "skipped_non_coupang": 2079,
