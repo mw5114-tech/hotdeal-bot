@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99206,
-  "pending": [
-    {
-      "id": 99206,
-      "source_post_url": "https://t.me/jirum/99206",
-      "original_purchase_url": "https://link.coupang.com/a/jjWBqmDSc8",
-      "source_text": "🔥🔥🔥무지성 16,230원 (45.9% 할인)🔥🔥🔥\n더미식 육즙새우교자 315g 8개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 30,000원\n- 할인: 13,770원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjWBqmDSc8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T17:10:14+00:00",
-      "title": "더미식 육즙새우교자 315g 8개",
-      "sale_price_krw": 16230
-    }
-  ],
-  "in_flight": {
-    "id": 99206,
-    "status": "CLAIMED",
-    "run_id": "48115171815",
-    "at": "2026-12-08T17:11:43.729769+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2615,6 +2600,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T15:39:20.970622+00:00",
       "run_id": "48095969954"
+    },
+    "99206": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%AF%B8%EC%8B%9D-%EC%9C%A1%EC%A6%99%EC%83%88%EC%9A%B0%EA%B5%90%EC%9E%90-%EB%83%89%EB%8F%99-315g-8%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dpY0Eezj?from=write",
+      "posted_at_utc": "2026-12-08T17:10:14+00:00",
+      "product_id": "7592628289",
+      "item_id": "25565864196",
+      "vendor_item_id": null,
+      "at": "2026-12-08T17:12:02.555397+00:00",
+      "run_id": "48115171815"
     }
   },
   "skipped_non_coupang": 2103,
