@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99120,
+  "last_scanned_id": 99122,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -7912,7 +7912,7 @@
       "run_id": "48041827971"
     }
   },
-  "skipped_non_coupang": 2045,
+  "skipped_non_coupang": 2046,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8702,6 +8702,12 @@
       "source_post_url": "https://t.me/jirum/99110",
       "source_title": "베지밀 비 달콤한 두유 190ml 16개",
       "at": "2026-12-08T09:51:41.439716+00:00"
+    },
+    "99122": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99122",
+      "source_title": "(어미새)",
+      "at": "2026-12-08T10:44:25.376531+00:00"
     }
   },
   "single_test_repost_20261103": {
