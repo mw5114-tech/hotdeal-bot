@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99047,
+  "last_scanned_id": 99051,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -7722,7 +7722,7 @@
       "run_id": "47995675962"
     }
   },
-  "skipped_non_coupang": 1993,
+  "skipped_non_coupang": 1997,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8024,6 +8024,13 @@
       "source_title": "닛신 북쪽의 돈베이 튀김 우동",
       "posted_at_utc": "2026-12-08T00:39:37+00:00",
       "at": "2026-12-08T02:03:18.743623+00:00"
+    },
+    "99031": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99031",
+      "source_title": "푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지",
+      "posted_at_utc": "2026-12-08T04:37:48+00:00",
+      "at": "2026-12-08T05:57:17.870262+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8556,27 +8563,5 @@
     }
   },
   "archived_through_id": 97448,
-  "lowchart_deferred": [
-    {
-      "id": 99031,
-      "source_post_url": "https://t.me/jirum/99031",
-      "original_purchase_url": "https://link.coupang.com/a/ji4PF5iV8m",
-      "source_text": "☆특가 13,600원\n푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji4PF5iV8m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T04:37:48+00:00",
-      "title": "푸마바디웨어 남성용 홈웨어 조거핏 츄리닝 바지",
-      "sale_price_krw": 13600,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796705526,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9066255851",
-          "item_id": "26623797581"
-        },
-        "run_id": "47989013643"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
