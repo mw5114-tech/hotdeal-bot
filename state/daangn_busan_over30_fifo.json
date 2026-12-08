@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99017,
-  "pending": [
-    {
-      "id": 99017,
-      "source_post_url": "https://t.me/jirum/99017",
-      "original_purchase_url": "https://link.coupang.com/a/ji0NM6hkI0",
-      "source_text": "14,410원 (어미새)\n클룹 제로소다 포도 250ml 48개 14,410원\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji0NM6hkI0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T03:42:25+00:00",
-      "title": "클룹 제로소다 포도 250ml 48개",
-      "sale_price_krw": 14410,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HnG_lfE14ZaLu1x1LUqdIMicMdY6ioch4NafoxU1zkL9WGX3wdCwqcRrzeKoy2FH2uBEt4cadvedcYueiYZvNfGGBM0VPnJvG2YjHYTgi1v_Q0xVilYVZMDpw9fOOCf283d9HzMNX4FNzo0xKo18ny3bM3ZXpj_skozoAQHtHGyK6LuFVSsn-MLpF8tqJbiNJQMlXEckQaXdthsgN33OZUH5TelAzZn_5sE9nASaK3I8DOlGQeeYqTh-9A9BOq61tLTA2gFKmIf9mJ1L5uRzz2njKcfAoXih6HZpdg6Msi813ZTrdS9dV6SGdFXyJ6AxDJ0qfLbQhBDJ1AWGIzJcLA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99017,
-    "status": "CLAIMED",
-    "run_id": "47980985361",
-    "at": "2026-12-08T03:44:00.332096+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1798,6 +1781,17 @@
       "vendor_item_id": "91559455346",
       "at": "2026-12-08T03:23:41.467236+00:00",
       "run_id": "47978321214",
+      "members_only_verified_before_submit": true
+    },
+    "99017": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%B4%EB%A3%B9-%EC%A0%9C%EB%A1%9C%EC%86%8C%EB%8B%A4-%ED%8F%AC%EB%8F%84-250ml-48%EA%B0%9C-50%ED%95%A0%EC%9D%B8-Aeem2vzA?from=write",
+      "posted_at_utc": "2026-12-08T03:42:25+00:00",
+      "product_id": "7821543966",
+      "item_id": "29024164389",
+      "vendor_item_id": "91633005120",
+      "at": "2026-12-08T03:44:19.499951+00:00",
+      "run_id": "47980985361",
       "members_only_verified_before_submit": true
     }
   },
