@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99006,
-  "pending": [
-    {
-      "id": 99006,
-      "source_post_url": "https://t.me/jirum/99006",
-      "original_purchase_url": "https://link.coupang.com/a/jiWJdT7PXM",
-      "source_text": "7,020원 (어미새)\n후루트링 시리얼, 1.2kg, 1개 7,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiWJdT7PXM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:45:24+00:00",
-      "title": "후루트링 시리얼, 1.2kg, 1개",
-      "sale_price_krw": 7020,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iVEMEQ9G9vAi1BZis5Pca9mt6EnEkA34GyQrDOJV6WHV_zepz3leS2l3CfYclpiuyIX7pHl6aQB2YiOCS0H-pf3N-EdJeklyw2s2KAj2Kzt1iV6-6IbNlKpJKtiVjJpe_C2tMgLWwBLfR3QQYDrX8e_gslV_cozo4V4JTvdR0R58m4622U_JFcHxQnLP0kWjq8x25IcctInEOC40htX7D_sLMSqNubJxFRYVaXhewORQDCZErxBBUV5OT_WIs-FE4poK5Ud0D3fWUPMgLtTSH_uOfCm2Bhq_UFFM7bHmv7LWly8PcXZQtHTjYxgpRrhYAxjl-MWLtTxr3KA-4OygSQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99006,
-    "status": "CLAIMED",
-    "run_id": "47973476106",
-    "at": "2026-12-08T02:47:15.875882+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1765,6 +1748,17 @@
       "vendor_item_id": null,
       "at": "2026-12-08T01:31:01.752574+00:00",
       "run_id": "47963065847",
+      "members_only_verified_before_submit": true
+    },
+    "99006": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%9B%84%EB%A3%A8%ED%8A%B8%EB%A7%81-%EC%8B%9C%EB%A6%AC%EC%96%BC-12kg-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-j8aD68LA?from=write",
+      "posted_at_utc": "2026-12-08T02:45:24+00:00",
+      "product_id": "7975402228",
+      "item_id": "29035885727",
+      "vendor_item_id": "3034534217",
+      "at": "2026-12-08T02:47:34.657155+00:00",
+      "run_id": "47973476106",
       "members_only_verified_before_submit": true
     }
   },
