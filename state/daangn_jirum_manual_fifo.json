@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99125,
-  "pending": [],
+  "last_scanned_id": 99130,
+  "pending": [
+    {
+      "id": 99129,
+      "source_post_url": "https://t.me/jirum/99129",
+      "original_purchase_url": "https://link.coupang.com/a/jjxFOdkQvI",
+      "source_text": "7,570원 (아카라이브)\n캘로그 팝타르트 프로스트 스트로베리 384g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjxFOdkQvI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T11:22:25+00:00",
+      "title": "캘로그 팝타르트 프로스트 스트로베리 384g, 1개",
+      "sale_price_krw": 7570,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/SaLps90Ow_7Itrz1FNRZru-KBBXAmiXk_rMZsdhkraQH4jN_cZ7GiNcy8i7gCx4AMw_yBnTP62uQlB2FhXPgEgCFF6dhDTdT1aa3uwkqdMrXHFfXRMM1-29A1o_R-xJ8WJfD8uEsIFwjO3CBRqwnDi2ddVZ7vWhWJNE5zOG3iYSkMX4bYZOXTlXzWDZeVOJncAZRMTtGU6Y7C4BA31XSQo6ng-7a20HE8eySTl7eO5ljzSMoBcJ2fZYlYSu5EynDRDc2gPcrg8N0l13hsGNSG3KSBrTKKlfB6n0Js4mtkdu49-Ql2fPpvWK16bqyXxfVtvH2cpMtq-k1nzSXDyan6Q.jpg"
+    },
+    {
+      "id": 99130,
+      "source_post_url": "https://t.me/jirum/99130",
+      "original_purchase_url": "https://link.coupang.com/a/jjxFOa4UKq",
+      "source_text": "9,500원 (아카라이브)\n초고당도 15brix 제주 감귤, 1박스, 5kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjxFOa4UKq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T11:22:29+00:00",
+      "title": "초고당도 15brix 제주 감귤, 1박스, 5kg",
+      "sale_price_krw": 9500
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7932,7 +7953,7 @@
       "run_id": "48045167928"
     }
   },
-  "skipped_non_coupang": 2047,
+  "skipped_non_coupang": 2050,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
