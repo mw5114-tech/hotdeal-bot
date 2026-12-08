@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99082,
-  "pending": [
-    {
-      "id": 99082,
-      "source_post_url": "https://t.me/jirum/99082",
-      "original_purchase_url": "https://link.coupang.com/a/jjh9CZ6aMS",
-      "source_text": "☆특가 3,900원\nTR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjh9CZ6aMS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T07:44:13+00:00",
-      "title": "TR테디베어 키즈 논슬립 미니 베어 스니커즈 5족 세트",
-      "sale_price_krw": 3900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796716292,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8059528187",
-          "item_id": "22634950836"
-        },
-        "run_id": "48013299424"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99082,
-    "status": "CLAIMED",
-    "run_id": "48014271220",
-    "at": "2026-12-08T07:53:35.936902+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7827,6 +7800,16 @@
       "vendor_item_id": "70740727617",
       "at": "2026-12-08T07:35:54.463988+00:00",
       "run_id": "48011865026"
+    },
+    "99082": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-TR%ED%85%8C%EB%94%94%EB%B2%A0%EC%96%B4-%ED%82%A4%EC%A6%88-%EB%85%BC%EC%8A%AC%EB%A6%BD-%EB%AF%B8%EB%8B%88-%EB%B2%A0%EC%96%B4-%EC%8A%A4%EB%8B%88%EC%BB%A4%EC%A6%88-5%EC%A1%B1-%EC%84%B8%ED%8A%B8-AeemVrNA?from=write",
+      "posted_at_utc": "2026-12-08T07:44:13+00:00",
+      "product_id": "8059528187",
+      "item_id": "22634950836",
+      "vendor_item_id": null,
+      "at": "2026-12-08T07:53:52.627192+00:00",
+      "run_id": "48014271220"
     }
   },
   "skipped_non_coupang": 2018,
