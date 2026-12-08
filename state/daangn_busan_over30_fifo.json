@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98988,
-  "pending": [
-    {
-      "id": 98988,
-      "source_post_url": "https://t.me/jirum/98988",
-      "original_purchase_url": "https://link.coupang.com/a/jiTmZ3ebgy",
-      "source_text": "9,530원 (FM코리아)\n[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTmZ3ebgy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:07:33+00:00",
-      "title": "[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-      "sale_price_krw": 9530,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/o8CNwY09LHus2KIFnCatWMyfq90866DZwVxDk-GALEFULZ58HodWPR2Is5MCEJFiCE-Zob46XdzYCW_dQ9zKOtK_VnljLtUjPUaR_0-nNKpczw3bJMCIGsg1TRomX7MAqJE2cD3eTi-oC9l6dH6ruaESGIiUwCS_9HtS2vNOHoX_JVvZuvqMTYBXT42RhqtYYcizEgkrAAoIULdadZrYUwvuwXBk27NWgoWJK4kEAsqqeH3X251sQDt8K9P12-roVSBFDUmUWvxfC_p4fRNyPeH6O7-X0hPb_fPisqOT_Gj3eBBVvV7vITx1_SrADBmDEA170MXYKxTRDDFSoXabwA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7714,6 +7702,30 @@
           "url_kind": "coupang_shortlink",
           "product_id": "9245987907",
           "item_id": "3091525781"
+        },
+        "run_id": "47968267703"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 98988,
+      "source_post_url": "https://t.me/jirum/98988",
+      "original_purchase_url": "https://link.coupang.com/a/jiTmZ3ebgy",
+      "source_text": "9,530원 (FM코리아)\n[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTmZ3ebgy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T02:07:33+00:00",
+      "title": "[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
+      "sale_price_krw": 9530,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/o8CNwY09LHus2KIFnCatWMyfq90866DZwVxDk-GALEFULZ58HodWPR2Is5MCEJFiCE-Zob46XdzYCW_dQ9zKOtK_VnljLtUjPUaR_0-nNKpczw3bJMCIGsg1TRomX7MAqJE2cD3eTi-oC9l6dH6ruaESGIiUwCS_9HtS2vNOHoX_JVvZuvqMTYBXT42RhqtYYcizEgkrAAoIULdadZrYUwvuwXBk27NWgoWJK4kEAsqqeH3X251sQDt8K9P12-roVSBFDUmUWvxfC_p4fRNyPeH6O7-X0hPb_fPisqOT_Gj3eBBVvV7vITx1_SrADBmDEA170MXYKxTRDDFSoXabwA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796696214,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "26459835",
+          "item_id": "19443334862",
+          "vendor_item_id": "86554306558"
         },
         "run_id": "47968267703"
       },
