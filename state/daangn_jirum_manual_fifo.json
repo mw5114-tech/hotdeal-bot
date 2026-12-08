@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99142,
-  "pending": [
-    {
-      "id": 99142,
-      "source_post_url": "https://t.me/jirum/99142",
-      "original_purchase_url": "https://link.coupang.com/a/jjBTc3pWSG",
-      "source_text": "130,630원 (아카라이브)\n레고 원피스(드라마) 75639 고잉메리호\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBTc3pWSG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T12:21:30+00:00",
-      "title": "레고 원피스(드라마) 75639 고잉메리호",
-      "sale_price_krw": 130630,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TKP0R-4ucpJnUsRGvfGwj76TvaHq9JV0uHix6ADWVpNoPr0dk-0UupguP2hB1YG4j1WntbujfJPa6uS13SHoAmnv_ts-a7E8IyqIVysdkXNqGtLjHRfqCXNeQFeX90yMRsVrG9pZVqx4FTCLm8Wo6Wb6SbpXtbyzZKFhroVhzKeEVx9hrJPREfdRVR0uPKJOXxdL_yAcngObBl7WVrnDhHxDuZCSRNzlMg3Zx15UaZVoSzRYrHyb0KeYIljObyBefKLUqyNYO9C_vpgoIGvYq6vOJ-Mc_7-6LR95zkhD5UHU_RFjFPVvK20QqWvt5UWUnMxIN5KuMNC_NfHUKpFbUw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8878,6 +8866,29 @@
           "vendor_item_id": "3071855062"
         },
         "run_id": "48058218754"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99142,
+      "source_post_url": "https://t.me/jirum/99142",
+      "original_purchase_url": "https://link.coupang.com/a/jjBTc3pWSG",
+      "source_text": "130,630원 (아카라이브)\n레고 원피스(드라마) 75639 고잉메리호\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBTc3pWSG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T12:21:30+00:00",
+      "title": "레고 원피스(드라마) 75639 고잉메리호",
+      "sale_price_krw": 130630,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/TKP0R-4ucpJnUsRGvfGwj76TvaHq9JV0uHix6ADWVpNoPr0dk-0UupguP2hB1YG4j1WntbujfJPa6uS13SHoAmnv_ts-a7E8IyqIVysdkXNqGtLjHRfqCXNeQFeX90yMRsVrG9pZVqx4FTCLm8Wo6Wb6SbpXtbyzZKFhroVhzKeEVx9hrJPREfdRVR0uPKJOXxdL_yAcngObBl7WVrnDhHxDuZCSRNzlMg3Zx15UaZVoSzRYrHyb0KeYIljObyBefKLUqyNYO9C_vpgoIGvYq6vOJ-Mc_7-6LR95zkhD5UHU_RFjFPVvK20QqWvt5UWUnMxIN5KuMNC_NfHUKpFbUw.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796732940,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8898728502",
+          "item_id": "25983239714"
+        },
+        "run_id": "48058923078"
       },
       "photo_prepare_failure_count": 1
     }
