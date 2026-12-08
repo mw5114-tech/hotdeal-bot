@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99188,
-  "pending": [
-    {
-      "id": 99188,
-      "source_message_id": 99188,
-      "source_post_url": "https://t.me/jirum/99188",
-      "original_purchase_url": "https://link.coupang.com/a/jjPXNJGbh6",
-      "title": "곰곰 온가족 베이컨 1kg",
-      "source_text": "☆특가 9,660원\n곰곰 온가족 베이컨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjPXNJGbh6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9660,
-      "posted_at_utc": "2026-12-08T15:37:20+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6139,6 +6128,10 @@
     "99179": {
       "url": "https://blog.naver.com/mw5114/224509223962",
       "at": "2026-12-08T15:15:00.567664+00:00"
+    },
+    "99188": {
+      "url": "https://blog.naver.com/mw5114/224509242292",
+      "at": "2026-12-08T15:39:53.592196+00:00"
     }
   },
   "skipped": {
@@ -7364,12 +7357,7 @@
       "at": "2026-12-08T15:05:13.224674+00:00"
     }
   },
-  "in_flight": {
-    "id": 99188,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48095969954",
-    "at": "2026-12-08T15:39:07.110428+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
