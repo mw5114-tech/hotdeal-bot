@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98952,
-  "pending": [
-    {
-      "id": 98952,
-      "source_post_url": "https://t.me/jirum/98952",
-      "original_purchase_url": "https://link.coupang.com/a/jiQm4okOWW",
-      "source_text": "👍대박 5,950원 (33.9% 할인)\n락앤락 야채 슬라이서, M, 그레이\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 3,050원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiQm4okOWW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T01:15:26+00:00",
-      "title": "락앤락 야채 슬라이서, M, 그레이",
-      "sale_price_krw": 5950
-    }
-  ],
-  "in_flight": {
-    "id": 98952,
-    "status": "CLAIMED",
-    "run_id": "47961097743",
-    "at": "2026-12-08T01:17:02.629304+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7375,6 +7360,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T01:14:56.139526+00:00",
       "run_id": "47960806084"
+    },
+    "98952": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BD%EC%95%A4%EB%9D%BD-%EC%95%BC%EC%B1%84-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%84%9C-%EA%B7%B8%EB%A0%88%EC%9D%B4-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dYLrn0mP?from=write",
+      "posted_at_utc": "2026-12-08T01:15:26+00:00",
+      "product_id": "1740931491",
+      "item_id": "296170325",
+      "vendor_item_id": null,
+      "at": "2026-12-08T01:17:24.491425+00:00",
+      "run_id": "47961097743"
     }
   },
   "skipped_non_coupang": 1939,
