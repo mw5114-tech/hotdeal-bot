@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99000,
-  "pending": [
-    {
-      "id": 99000,
-      "source_post_url": "https://t.me/jirum/99000",
-      "original_purchase_url": "https://link.coupang.com/a/jiVWvjsNZQ",
-      "source_text": "22,130원 (개드립)\n[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 22,130원 (무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiVWvjsNZQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:35:32+00:00",
-      "title": "[쿠팡] 얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개 22,130원 (무료)",
-      "sale_price_krw": 22130,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/X6Czz5SqVq_XRFUGAZrfLsFfDXNFX4KYS9H24OT-d7Gy4ha7wr_8zM_EW-ImTmWYqM5gNLO9sMVfQrWzBN68aHqY3g5rloCTu5pgMSrMqZHNF8wuR76I6irsETXB1ZJhgcb4JtmjYf3ECf3Ga3UCV1ClOAB2FYDvb24mPHw3_yIBk6a4DihKtXgs978hDJ171B128Csz5YHe7O6Wt8iTHxbGYtbEhO-fumO5gy8pUYth9twnh_txaVGug1hupUtk-p1JjAlO1BJaQ80DgA6wQi_WTg2qxHsne3_TwwLT57DVvFiAIgSzphXnE7Hx22E7d3GLLYK2IMjYu5QRDHtn-w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99000,
-    "status": "CLAIMED",
-    "run_id": "47972147622",
-    "at": "2026-12-08T02:37:11.679062+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7516,6 +7499,16 @@
       "item_id": "21475056889",
       "vendor_item_id": "93014483619",
       "at": "2026-12-08T02:36:58.692013+00:00",
+      "run_id": "47972147622"
+    },
+    "99000": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%96%BC%EB%9D%BC%EC%9D%B4%EB%B8%8C-%EC%9B%90%EC%8A%A4%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%8F%AC-%EB%A7%A8-%EB%A9%80%ED%8B%B0%EB%B9%84%ED%83%80%EB%AF%BC-80%EC%A0%95-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A3oDDnqA?from=write",
+      "posted_at_utc": "2026-12-08T02:35:32+00:00",
+      "product_id": "9405085004",
+      "item_id": "27136780037",
+      "vendor_item_id": "81352051865",
+      "at": "2026-12-08T02:37:30.833126+00:00",
       "run_id": "47972147622"
     }
   },
