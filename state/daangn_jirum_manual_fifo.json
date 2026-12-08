@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99207,
-  "pending": [
-    {
-      "id": 99207,
-      "source_post_url": "https://t.me/jirum/99207",
-      "original_purchase_url": "https://link.coupang.com/a/jjWMvLgQnY",
-      "source_text": "☆특가 1,790,000원\n바디프랜드 팔콘i 안마의자 + 러그 세트 방문설치\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjWMvLgQnY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T17:12:44+00:00",
-      "title": "바디프랜드 팔콘i 안마의자 + 러그 세트 방문설치",
-      "sale_price_krw": 1790000
-    }
-  ],
-  "in_flight": {
-    "id": 99207,
-    "status": "CLAIMED",
-    "run_id": "48115583925",
-    "at": "2026-12-08T17:14:03.262400+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2625,6 +2610,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T17:12:02.555397+00:00",
       "run_id": "48115171815"
+    },
+    "99207": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EB%94%94%ED%94%84%EB%9E%9C%EB%93%9C-%ED%8C%94%EC%BD%98i-%EC%95%88%EB%A7%88%EC%9D%98%EC%9E%90-%EB%9F%AC%EA%B7%B8-%EC%84%B8%ED%8A%B8-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-BFK-6-15%ED%95%A0%EC%9D%B8-dyJkWQ3j?from=write",
+      "posted_at_utc": "2026-12-08T17:12:44+00:00",
+      "product_id": "8605190748",
+      "item_id": "24954511809",
+      "vendor_item_id": null,
+      "at": "2026-12-08T17:14:24.943063+00:00",
+      "run_id": "48115583925"
     }
   },
   "skipped_non_coupang": 2103,
