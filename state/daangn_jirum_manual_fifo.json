@@ -1,37 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99145,
-  "pending": [
-    {
-      "id": 99142,
-      "source_post_url": "https://t.me/jirum/99142",
-      "original_purchase_url": "https://link.coupang.com/a/jjBTc3pWSG",
-      "source_text": "130,630원 (아카라이브)\n레고 원피스(드라마) 75639 고잉메리호\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBTc3pWSG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T12:21:30+00:00",
-      "title": "레고 원피스(드라마) 75639 고잉메리호",
-      "sale_price_krw": 130630,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TKP0R-4ucpJnUsRGvfGwj76TvaHq9JV0uHix6ADWVpNoPr0dk-0UupguP2hB1YG4j1WntbujfJPa6uS13SHoAmnv_ts-a7E8IyqIVysdkXNqGtLjHRfqCXNeQFeX90yMRsVrG9pZVqx4FTCLm8Wo6Wb6SbpXtbyzZKFhroVhzKeEVx9hrJPREfdRVR0uPKJOXxdL_yAcngObBl7WVrnDhHxDuZCSRNzlMg3Zx15UaZVoSzRYrHyb0KeYIljObyBefKLUqyNYO9C_vpgoIGvYq6vOJ-Mc_7-6LR95zkhD5UHU_RFjFPVvK20QqWvt5UWUnMxIN5KuMNC_NfHUKpFbUw.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796732940,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8898728502",
-          "item_id": "25983239714"
-        },
-        "run_id": "48058923078"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99142,
-    "status": "CLAIMED",
-    "run_id": "48060079205",
-    "at": "2026-12-08T12:29:30.770499+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2499,6 +2470,16 @@
       "vendor_item_id": "88361803101",
       "at": "2026-12-08T11:59:06.183297+00:00",
       "run_id": "48054870226"
+    },
+    "99142": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A0%88%EA%B3%A0-%EC%9B%90%ED%94%BC%EC%8A%A4-75639-%EA%B3%A0%EC%9E%89-%EB%A9%94%EB%A6%AC%ED%98%B8-%ED%95%B4%EC%A0%81%EC%84%A0-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-1%ED%95%A0%EC%9D%B8-AqqG10MA?from=write",
+      "posted_at_utc": "2026-12-08T12:21:30+00:00",
+      "product_id": "8898728502",
+      "item_id": "25983239714",
+      "vendor_item_id": null,
+      "at": "2026-12-08T12:29:50.876951+00:00",
+      "run_id": "48060079205"
     }
   },
   "skipped_non_coupang": 2058,
