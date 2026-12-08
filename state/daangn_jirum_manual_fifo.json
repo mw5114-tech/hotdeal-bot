@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99030,
-  "pending": [
-    {
-      "id": 99028,
-      "source_post_url": "https://t.me/jirum/99028",
-      "original_purchase_url": "https://link.coupang.com/a/ji3LY17eqy",
-      "source_text": "☆특가 16,150원 (29.4% 할인)\n미국산 프라임 등심 스테이크 (냉장), 500g, 1개\n📌 가격 현황\n- 정상가: 22,860원\n- 할인: 6,710원\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji3LY17eqy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T04:22:58+00:00",
-      "title": "미국산 프라임 등심 스테이크 (냉장), 500g, 1개",
-      "sale_price_krw": 16150,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796704237,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "222509741",
-          "item_id": "697604827",
-          "vendor_item_id": "4781784498"
-        },
-        "run_id": "47986245494"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99028,
-    "status": "CLAIMED",
-    "run_id": "47987109164",
-    "at": "2026-12-08T04:31:00.602148+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7668,6 +7640,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T04:09:42.737919+00:00",
       "run_id": "47984151388"
+    },
+    "99028": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EA%B5%AD%EC%82%B0-%ED%94%84%EB%9D%BC%EC%9E%84-%EB%93%B1%EC%8B%AC-%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC-%EB%83%89%EC%9E%A5-500g-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-PnnEexDP?from=write",
+      "posted_at_utc": "2026-12-08T04:22:58+00:00",
+      "product_id": "222509741",
+      "item_id": "697604827",
+      "vendor_item_id": "4781784498",
+      "at": "2026-12-08T04:31:20.595755+00:00",
+      "run_id": "47987109164"
     }
   },
   "skipped_non_coupang": 1984,
