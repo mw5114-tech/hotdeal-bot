@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99224,
-  "pending": [
-    {
-      "id": 99224,
-      "source_post_url": "https://t.me/jirum/99224",
-      "original_purchase_url": "https://link.coupang.com/a/jknFkKfa9I",
-      "source_text": "🔥🔥🔥무지성 27,810원 (46.9% 할인)🔥🔥🔥\n라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 2개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 52,400원\n- 할인: 24,590원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jknFkKfa9I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T23:28:57+00:00",
-      "title": "라이프익스텐션 마쿠가드 오쿨러 서포트 아스타잔틴 소프트젤, 60정, 2개",
-      "sale_price_krw": 27810,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796772993,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6223058",
-          "item_id": "20149093697",
-          "vendor_item_id": "74784146014"
-        },
-        "run_id": "48187209255"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99224,
-    "status": "CLAIMED",
-    "run_id": "48188325470",
-    "at": "2026-12-08T23:37:08.268814+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2738,6 +2710,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T23:15:33.356290+00:00",
       "run_id": "48184748769"
+    },
+    "99224": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BC%EC%9D%B4%ED%94%84%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98-%EB%A7%88%EC%BF%A0%EA%B0%80%EB%93%9C-%EC%98%A4%EC%BF%A8%EB%9F%AC-%EC%84%9C%ED%8F%AC%ED%8A%B8-%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4-%EC%86%8C%ED%94%84%ED%8A%B8%EC%A0%A4-6-50%ED%95%A0%EC%9D%B8-j8a6lrQA?from=write",
+      "posted_at_utc": "2026-12-08T23:28:57+00:00",
+      "product_id": "6223058",
+      "item_id": "20149093697",
+      "vendor_item_id": "74784146014",
+      "at": "2026-12-08T23:37:28.428402+00:00",
+      "run_id": "48188325470"
     }
   },
   "skipped_non_coupang": 2110,
