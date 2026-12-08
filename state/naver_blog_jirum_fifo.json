@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 98988,
-  "pending": [
-    {
-      "id": 98988,
-      "source_message_id": 98988,
-      "source_post_url": "https://t.me/jirum/98988",
-      "original_purchase_url": "https://link.coupang.com/a/jiTmZ3ebgy",
-      "title": "[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개",
-      "source_text": "9,530원 (FM코리아)\n[쿠팡] 롯데웰푸드 에이비씨 초콜릿, 72g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTmZ3ebgy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9530,
-      "posted_at_utc": "2026-12-08T02:07:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5871,6 +5860,10 @@
     "98987": {
       "url": "https://blog.naver.com/mw5114/224508306439",
       "at": "2026-12-08T02:13:52.515208+00:00"
+    },
+    "98988": {
+      "url": "https://blog.naver.com/mw5114/224508308234",
+      "at": "2026-12-08T02:15:04.338598+00:00"
     }
   },
   "skipped": {
@@ -7048,12 +7041,7 @@
       "at": "2026-12-08T02:12:39.417382+00:00"
     }
   },
-  "in_flight": {
-    "id": 98988,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47968267703",
-    "at": "2026-12-08T02:14:18.107828+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
