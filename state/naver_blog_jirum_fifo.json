@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99147,
-  "pending": [
-    {
-      "id": 99147,
-      "source_message_id": 99147,
-      "source_post_url": "https://t.me/jirum/99147",
-      "original_purchase_url": "https://link.coupang.com/a/jjEaou8F1o",
-      "title": "설향 딸기 중과",
-      "source_text": "☆특가 8,990원\n설향 딸기 중과\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjEaou8F1o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8990,
-      "posted_at_utc": "2026-12-08T12:52:15+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6091,6 +6080,10 @@
     "99146": {
       "url": "https://blog.naver.com/mw5114/224509083395",
       "at": "2026-12-08T12:53:50.824647+00:00"
+    },
+    "99147": {
+      "url": "https://blog.naver.com/mw5114/224509084805",
+      "at": "2026-12-08T12:55:12.041653+00:00"
     }
   },
   "skipped": {
@@ -7312,12 +7305,7 @@
       "at": "2026-12-08T12:23:02.284575+00:00"
     }
   },
-  "in_flight": {
-    "id": 99147,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48064071573",
-    "at": "2026-12-08T12:54:27.041056+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
