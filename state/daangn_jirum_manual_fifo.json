@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98991,
-  "pending": [
-    {
-      "id": 98977,
-      "source_post_url": "https://t.me/jirum/98977",
-      "original_purchase_url": "https://link.coupang.com/a/jiTNvVe3tA",
-      "source_text": "4,200원 (뽐뿌)\n오리온 다이제샌드 우도땅콩맛 8p, 392g, 1개(4,200원/와우무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTNvVe3tA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:04:26+00:00",
-      "title": "오리온 다이제샌드 우도땅콩맛 8p, 392g, 1개(4,200원/와우무배)",
-      "sale_price_krw": 4200,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Sk8N83Ef_wMtol6j9Dn58rlwK4FZLx52--7Hoxd9dAmhrsjmrOeBW9Fypaw4mYV4e8N3CI-6tggwcQT4z50e3zAU8TqtccXvlVsTQeydLYWQO84EnyVyiPn28Jb_oG9U284FJ8e4pjIrRHFw0OWepLu7JVBoqnVnFajHqGQgZDFfjeV8VVKNVOCTnPn9X4-rrSp_mOFCTZkBe3WdY_pEejFFCKJGkqVpw6ofSffFmTMwDVi7966XyqYHjWzFSAWiVfcF2jbscLSLkTlAxeaF9eQuYg2Tmbx757rpx2An2dC3RcbIAaTx1HxU351u-D9nqLmn2lMRfELAVDKb_2IA4Q.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796695933,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8588669962",
-          "item_id": "24618366416",
-          "vendor_item_id": "94484326836"
-        },
-        "run_id": "47967910116"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 98977,
-    "status": "CLAIMED",
-    "run_id": "47968879579",
-    "at": "2026-12-08T02:17:22.217095+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7510,6 +7480,16 @@
       "vendor_item_id": "96098201062",
       "at": "2026-12-08T02:16:47.488220+00:00",
       "run_id": "47968452712"
+    },
+    "98977": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EB%8B%A4%EC%9D%B4%EC%A0%9C%EC%83%8C%EB%93%9C-%EC%9A%B0%EB%8F%84%EB%95%85%EC%BD%A9%EB%A7%9B-8p-392g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PxqBBLod?from=write",
+      "posted_at_utc": "2026-12-08T02:04:26+00:00",
+      "product_id": "8588669962",
+      "item_id": "24618366416",
+      "vendor_item_id": "94484326836",
+      "at": "2026-12-08T02:17:42.219008+00:00",
+      "run_id": "47968879579"
     }
   },
   "skipped_non_coupang": 1964,
