@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99125,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99125,
+      "source_message_id": 99125,
+      "source_post_url": "https://t.me/jirum/99125",
+      "original_purchase_url": "https://link.coupang.com/a/jjvygw7Bbo",
+      "title": "필립스 에센셜케어 헤어 드라이기 1200W",
+      "source_text": "☆특가 10,900원\n필립스 에센셜케어 헤어 드라이기 1200W\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjvygw7Bbo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10900,
+      "posted_at_utc": "2026-12-08T10:51:42+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796727507,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7061201241",
+          "item_id": "19293525412"
+        },
+        "run_id": "48044073942"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7291,28 +7314,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99125,
-      "source_message_id": 99125,
-      "source_post_url": "https://t.me/jirum/99125",
-      "original_purchase_url": "https://link.coupang.com/a/jjvygw7Bbo",
-      "title": "필립스 에센셜케어 헤어 드라이기 1200W",
-      "source_text": "☆특가 10,900원\n필립스 에센셜케어 헤어 드라이기 1200W\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjvygw7Bbo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-08T10:51:42+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796727507,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7061201241",
-          "item_id": "19293525412"
-        },
-        "run_id": "48044073942"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
