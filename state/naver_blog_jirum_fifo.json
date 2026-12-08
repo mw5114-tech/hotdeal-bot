@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99043,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99040,
+      "source_message_id": 99040,
+      "source_post_url": "https://t.me/jirum/99040",
+      "original_purchase_url": "https://link.coupang.com/a/ji7S7lUTme",
+      "title": "나인웨어 퓨어 사각 파스타볼 2개",
+      "source_text": "☆특가 12,790원\n나인웨어 퓨어 사각 파스타볼 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji7S7lUTme\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12790,
+      "posted_at_utc": "2026-12-08T05:20:33+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796707680,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7721305581",
+          "item_id": "20723127672"
+        },
+        "run_id": "47993486138"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7203,28 +7226,6 @@
           "item_id": "26623797581"
         },
         "run_id": "47988977817"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99040,
-      "source_message_id": 99040,
-      "source_post_url": "https://t.me/jirum/99040",
-      "original_purchase_url": "https://link.coupang.com/a/ji7S7lUTme",
-      "title": "나인웨어 퓨어 사각 파스타볼 2개",
-      "source_text": "☆특가 12,790원\n나인웨어 퓨어 사각 파스타볼 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji7S7lUTme\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12790,
-      "posted_at_utc": "2026-12-08T05:20:33+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796707680,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7721305581",
-          "item_id": "20723127672"
-        },
-        "run_id": "47993486138"
       },
       "photo_prepare_failure_count": 1
     },
