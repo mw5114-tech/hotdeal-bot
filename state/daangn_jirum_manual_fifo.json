@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99060,
-  "pending": [],
+  "last_scanned_id": 99062,
+  "pending": [
+    {
+      "id": 99062,
+      "source_post_url": "https://t.me/jirum/99062",
+      "original_purchase_url": "https://link.coupang.com/a/jjccJm2xEZ",
+      "source_text": "☆특가 10,960원\n크라운 쿠크다스 초코케이크 121g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjccJm2xEZ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T06:20:57+00:00",
+      "title": "크라운 쿠크다스 초코케이크 121g 6개",
+      "sale_price_krw": 10960
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7752,7 +7762,7 @@
       "run_id": "47999844731"
     }
   },
-  "skipped_non_coupang": 2003,
+  "skipped_non_coupang": 2004,
   "skipped_expired": {
     "97455": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
