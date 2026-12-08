@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99003,
-  "pending": [
-    {
-      "id": 99002,
-      "source_post_url": "https://t.me/jirum/99002",
-      "original_purchase_url": "https://link.coupang.com/a/jiVWu9tWmG",
-      "source_text": "8,910원 (어미새)\n[쿠팡] 기꼬만 혼쯔유 3개 8,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiVWu9tWmG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:36:30+00:00",
-      "title": "[쿠팡] 기꼬만 혼쯔유 3개",
-      "sale_price_krw": 8910,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/UAoo9UhuTsngnOVEyxonjMMaf9s6BDesfNOUy-mNJ8Eauhm1ReiXu7YUW-of4W1gO1mBZBDKBZpkbMlqL3dkIJhNzTQcMVlAJS527JAByLvady0xnlQStXfvIu0n3juC4ywzjTzUtELftVaCRpb9hg497TdUF6oB-53RyxDwc5-nV8_eDmsIV2hMG6Bxwi_Vrj5mqtPgGf7e64FWHuGNiq2LzcO4CRoTX59Yny0jfZGw1J4k0YKLxI8qJCnNU-kEKVTxAl78yz6qQqAt9_AXDBkwO6ZRb8JCOqHxXHbYddqGvmQ7BN4wcpeWRVU2XV-tUL3y7w4KSGOhFpDQ_HEARQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99002,
-    "status": "CLAIMED",
-    "run_id": "47972318505",
-    "at": "2026-12-08T02:39:11.890776+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7527,6 +7510,16 @@
       "vendor_item_id": "81352051865",
       "at": "2026-12-08T02:37:30.833126+00:00",
       "run_id": "47972147622"
+    },
+    "99002": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B8%B0%EA%BC%AC%EB%A7%8C-%EC%A7%84%ED%95%9C-%EB%8B%A4%EC%8B%9C-%ED%98%BC%EC%AF%94%EC%9C%A0-3%EA%B0%9C-500ml-25%ED%95%A0%EC%9D%B8-AL19nZyP?from=write",
+      "posted_at_utc": "2026-12-08T02:36:30+00:00",
+      "product_id": "9016490184",
+      "item_id": "23546592253",
+      "vendor_item_id": "93409692331",
+      "at": "2026-12-08T02:39:31.464758+00:00",
+      "run_id": "47972318505"
     }
   },
   "skipped_non_coupang": 1972,
