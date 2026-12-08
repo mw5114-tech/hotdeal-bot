@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99065,
-  "pending": [
-    {
-      "id": 99065,
-      "source_message_id": 99065,
-      "source_post_url": "https://t.me/jirum/99065",
-      "original_purchase_url": "https://link.coupang.com/a/jjcZZKRKLY",
-      "title": "메디펫 응고형 매직 고양이 두부모래 10L 5개",
-      "source_text": "👍대박 19,800원 (34.0% 할인)\n메디펫 응고형 매직 고양이 두부모래 10L 5개\n📌 가격 현황\n- 정상가: 30,000원\n- 할인: 10,200원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjcZZKRKLY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19800,
-      "posted_at_utc": "2026-12-08T06:32:04+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6007,6 +5996,10 @@
     "99064": {
       "url": "https://blog.naver.com/mw5114/224508646046",
       "at": "2026-12-08T06:33:29.652938+00:00"
+    },
+    "99065": {
+      "url": "https://blog.naver.com/mw5114/224508647621",
+      "at": "2026-12-08T06:34:38.672831+00:00"
     }
   },
   "skipped": {
@@ -7200,12 +7193,7 @@
       "at": "2026-12-08T05:38:49.639326+00:00"
     }
   },
-  "in_flight": {
-    "id": 99065,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48003021264",
-    "at": "2026-12-08T06:33:52.432651+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
