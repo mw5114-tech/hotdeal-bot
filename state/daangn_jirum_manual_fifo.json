@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99188,
-  "pending": [
-    {
-      "id": 99188,
-      "source_post_url": "https://t.me/jirum/99188",
-      "original_purchase_url": "https://link.coupang.com/a/jjPXNJGbh6",
-      "source_text": "☆특가 9,660원\n곰곰 온가족 베이컨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjPXNJGbh6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:37:20+00:00",
-      "title": "곰곰 온가족 베이컨 1kg",
-      "sale_price_krw": 9660
-    }
-  ],
-  "in_flight": {
-    "id": 99188,
-    "status": "CLAIMED",
-    "run_id": "48095969954",
-    "at": "2026-12-08T15:39:01.780073+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2605,6 +2590,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T15:16:26.169827+00:00",
       "run_id": "48091269113"
+    },
+    "99188": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EC%98%A8%EA%B0%80%EC%A1%B1-%EB%B2%A0%EC%9D%B4%EC%BB%A8-%EB%83%89%EB%8F%99-1kg-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AL1naxWP?from=write",
+      "posted_at_utc": "2026-12-08T15:37:20+00:00",
+      "product_id": "8194712056",
+      "item_id": "23465856236",
+      "vendor_item_id": null,
+      "at": "2026-12-08T15:39:20.970622+00:00",
+      "run_id": "48095969954"
     }
   },
   "skipped_non_coupang": 2087,
