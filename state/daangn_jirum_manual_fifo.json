@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98991,
-  "pending": [
-    {
-      "id": 98989,
-      "source_post_url": "https://t.me/jirum/98989",
-      "original_purchase_url": "https://link.coupang.com/a/jiTmZQLSlo",
-      "source_text": "849,000원 (FM코리아)\n[쿠팡] MSI 모던 A16 LE 라이젠7 노트북 16GB/512GB 프리도스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiTmZQLSlo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T02:08:24+00:00",
-      "title": "[쿠팡] MSI 모던 A16 LE 라이젠7 노트북 16GB/512GB 프리도스",
-      "sale_price_krw": 849000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ABHvEUFV3i7YE154nSgklak8y0dJM7r3bwB4kl0PBqPfyrPeqib9Lkcjmodl7A35p-tnX6vWmoxpVWDKsGdku3q2Co-s-zzXCmfxC0UP9knogNV9UIhZxoou4OJGcWWY4ga4dayOym5CIU_wIfXPXx_0TkhR3XMfAIm-8G61hm66MtrRkWEIKO195NlBi-Rzj3V0NNatRV9VSYExhqL3G2l0nHhoimoUlovaLD2h35y4VxeOu3BkATwAXM6fyjTIZ6LxHZ8epnWLYUvvCZDHn8XGLq0TGDzBJDWrDMyKNVcZSfmUJTeJuFcUtVTWU5m9fu6FsE4rttcnGct3ynzgbw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 98989,
-    "status": "CLAIMED",
-    "run_id": "47968452712",
-    "at": "2026-12-08T02:16:30.753638+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7486,6 +7469,16 @@
       "item_id": "19443334862",
       "vendor_item_id": "86554306558",
       "at": "2026-12-08T02:14:39.007598+00:00",
+      "run_id": "47968452712"
+    },
+    "98989": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-MSI-2026-%EB%AA%A8%EB%8D%98-A16-LE-%EB%9D%BC%EC%9D%B4%EC%A0%A07-%EB%9D%BC%EC%9D%B4%EC%A0%A0-100-%EC%8B%9C%EB%A6%AC%EC%A6%88-%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98-Aeemmk1A?from=write",
+      "posted_at_utc": "2026-12-08T02:08:24+00:00",
+      "product_id": "9746118914",
+      "item_id": "29176913836",
+      "vendor_item_id": "96098201062",
+      "at": "2026-12-08T02:16:47.488220+00:00",
       "run_id": "47968452712"
     }
   },
