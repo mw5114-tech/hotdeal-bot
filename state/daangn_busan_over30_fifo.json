@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99114,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99110,
+      "source_post_url": "https://t.me/jirum/99110",
+      "original_purchase_url": "https://link.coupang.com/a/jjqC5pf4ZE",
+      "source_text": "☆특가 10,200원\n베지밀 비 달콤한 두유 190ml 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjqC5pf4ZE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T09:42:49+00:00",
+      "title": "베지밀 비 달콤한 두유 190ml 16개",
+      "sale_price_krw": 10200,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796723406,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8126806548",
+          "item_id": "6489190897"
+        },
+        "run_id": "48032322403"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8029,27 +8051,5 @@
       "at": "2026-12-08T09:15:33.942359+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99110,
-      "source_post_url": "https://t.me/jirum/99110",
-      "original_purchase_url": "https://link.coupang.com/a/jjqC5pf4ZE",
-      "source_text": "☆특가 10,200원\n베지밀 비 달콤한 두유 190ml 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjqC5pf4ZE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T09:42:49+00:00",
-      "title": "베지밀 비 달콤한 두유 190ml 16개",
-      "sale_price_krw": 10200,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796723406,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8126806548",
-          "item_id": "6489190897"
-        },
-        "run_id": "48032322403"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
