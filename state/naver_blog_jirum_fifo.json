@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99047,
-  "pending": [
-    {
-      "id": 99047,
-      "source_message_id": 99047,
-      "source_post_url": "https://t.me/jirum/99047",
-      "original_purchase_url": "https://link.coupang.com/a/ji8WOwS1e0",
-      "title": "엄마의선택 베이킹소다 2kg",
-      "source_text": "4,000원 (아카라이브)\n엄마의선택 베이킹소다 2kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji8WOwS1e0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4000,
-      "posted_at_utc": "2026-12-08T05:36:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5979,6 +5968,10 @@
     "99042": {
       "url": "https://blog.naver.com/mw5114/224508560291",
       "at": "2026-12-08T05:30:49.859033+00:00"
+    },
+    "99047": {
+      "url": "https://blog.naver.com/mw5114/224508571202",
+      "at": "2026-12-08T05:38:45.595438+00:00"
     }
   },
   "skipped": {
@@ -7168,12 +7161,7 @@
       "at": "2026-12-08T05:06:15.971853+00:00"
     }
   },
-  "in_flight": {
-    "id": 99047,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47995675962",
-    "at": "2026-12-08T05:38:00.151618+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
