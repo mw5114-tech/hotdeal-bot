@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99022,
-  "pending": [
-    {
-      "id": 99022,
-      "source_message_id": 99022,
-      "source_post_url": "https://t.me/jirum/99022",
-      "original_purchase_url": "https://link.coupang.com/a/ji1NMDQbim",
-      "title": "스테온 미끄럼방지 EVA 욕실화, 280mm, 그레이, 2개, 7900원, 무배",
-      "source_text": "7,900원 (뽐뿌)\n스테온 미끄럼방지 EVA 욕실화, 280mm, 그레이, 2개, 7900원, 무배\n📦 특가 바로가기\nhttps://link.coupang.com/a/ji1NMDQbim\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7900,
-      "posted_at_utc": "2026-12-08T03:56:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -5927,6 +5916,10 @@
     "99021": {
       "url": "https://blog.naver.com/mw5114/224508442537",
       "at": "2026-12-08T03:59:53.143017+00:00"
+    },
+    "99022": {
+      "url": "https://blog.naver.com/mw5114/224508443830",
+      "at": "2026-12-08T04:00:53.880830+00:00"
     }
   },
   "skipped": {
@@ -7112,12 +7105,7 @@
       "at": "2026-12-08T03:44:45.481170+00:00"
     }
   },
-  "in_flight": {
-    "id": 99022,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "47982608418",
-    "at": "2026-12-08T04:00:07.957220+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
