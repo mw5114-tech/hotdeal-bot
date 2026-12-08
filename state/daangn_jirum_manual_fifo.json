@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99215,
-  "pending": [
-    {
-      "id": 99215,
-      "source_post_url": "https://t.me/jirum/99215",
-      "original_purchase_url": "https://link.coupang.com/a/jkjz2uhhym",
-      "source_text": "☆특가 8,470원 (27.0% 할인)\n케라시스 두피 클리닉 단백질 샴푸 2개\n📌 가격 현황\n- 정상가: 11,603원\n- 할인: 3,133원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkjz2uhhym\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T22:31:47+00:00",
-      "title": "케라시스 두피 클리닉 단백질 샴푸 2개",
-      "sale_price_krw": 8470
-    }
-  ],
-  "in_flight": {
-    "id": 99215,
-    "status": "CLAIMED",
-    "run_id": "48177420816",
-    "at": "2026-12-08T22:32:52.804235+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2665,6 +2650,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T17:19:41.538646+00:00",
       "run_id": "48116598647"
+    },
+    "99215": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BC%80%EB%9D%BC%EC%8B%9C%EC%8A%A4-%EB%91%90%ED%94%BC-%ED%81%B4%EB%A6%AC%EB%8B%89-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EC%83%B4%ED%91%B8-980ml-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P1XnJMkA?from=write",
+      "posted_at_utc": "2026-12-08T22:31:47+00:00",
+      "product_id": "6523616015",
+      "item_id": "18038085663",
+      "vendor_item_id": "85192467061",
+      "at": "2026-12-08T22:33:12.881366+00:00",
+      "run_id": "48177420816"
     }
   },
   "skipped_non_coupang": 2107,
