@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98955,
-  "pending": [
-    {
-      "id": 98955,
-      "source_post_url": "https://t.me/jirum/98955",
-      "original_purchase_url": "https://link.coupang.com/a/jiRmuPFEyG",
-      "source_text": "☆특가 18,000원\n리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiRmuPFEyG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T01:29:18+00:00",
-      "title": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
-      "sale_price_krw": 18000
-    }
-  ],
-  "in_flight": {
-    "id": 98955,
-    "status": "CLAIMED",
-    "run_id": "47963065847",
-    "at": "2026-12-08T01:30:39.642200+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7405,6 +7390,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T01:29:20.861128+00:00",
       "run_id": "47962828988"
+    },
+    "98955": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A6%AC%ED%81%90-%EC%A7%84%ED%95%9C%EA%B2%94-%EA%BF%89%EA%BF%89%ED%95%9C-%EB%83%84%EC%83%88-%EC%9B%90%EC%9D%B8%EB%AC%BC%EC%A7%88-%EC%8B%B9-%EC%9D%BC%EB%B0%98%EB%93%9C%EB%9F%BC%EA%B2%B8%EC%9A%A9-%ED%94%84%EB%A0%88%EC%89%AC-%EB%9F%B0%EB%93%9C-35%ED%95%A0%EC%9D%B8-dyJ1Qkej?from=write",
+      "posted_at_utc": "2026-12-08T01:29:18+00:00",
+      "product_id": "9814701667",
+      "item_id": "18714537128",
+      "vendor_item_id": null,
+      "at": "2026-12-08T01:31:02.869191+00:00",
+      "run_id": "47963065847"
     }
   },
   "skipped_non_coupang": 1939,
