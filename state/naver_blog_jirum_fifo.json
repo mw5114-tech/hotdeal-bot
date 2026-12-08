@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99208,
-  "pending": [
-    {
-      "id": 99208,
-      "source_message_id": 99208,
-      "source_post_url": "https://t.me/jirum/99208",
-      "original_purchase_url": "https://link.coupang.com/a/jjWWqB8TE4",
-      "title": "휩퓸 딥워터 클렌징폼",
-      "source_text": "☆특가 8,280원\n휩퓸 딥워터 클렌징폼\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjWWqB8TE4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8280,
-      "posted_at_utc": "2026-12-08T17:14:59+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6155,6 +6144,10 @@
     "99207": {
       "url": "https://blog.naver.com/mw5114/224509291170",
       "at": "2026-12-08T17:14:51.301678+00:00"
+    },
+    "99208": {
+      "url": "https://blog.naver.com/mw5114/224509292191",
+      "at": "2026-12-08T17:17:27.396784+00:00"
     }
   },
   "skipped": {
@@ -7380,12 +7373,7 @@
       "at": "2026-12-08T15:05:13.224674+00:00"
     }
   },
-  "in_flight": {
-    "id": 99208,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48116205308",
-    "at": "2026-12-08T17:16:39.543078+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
