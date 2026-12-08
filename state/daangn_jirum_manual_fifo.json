@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99142,
-  "pending": [
-    {
-      "id": 99140,
-      "source_post_url": "https://t.me/jirum/99140",
-      "original_purchase_url": "https://link.coupang.com/a/jjBEwjgW8y",
-      "source_text": "☆특가 9,020원\n롯데웰푸드 크런키볼 76g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBEwjgW8y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T12:17:04+00:00",
-      "title": "롯데웰푸드 크런키볼 76g 6개",
-      "sale_price_krw": 9020,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796732690,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287385251",
-          "item_id": "20390290289",
-          "vendor_item_id": "3071855062"
-        },
-        "run_id": "48058218754"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2772,6 +2749,28 @@
           "item_id": "25983239714"
         },
         "run_id": "48058923078"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99140,
+      "source_post_url": "https://t.me/jirum/99140",
+      "original_purchase_url": "https://link.coupang.com/a/jjBEwjgW8y",
+      "source_text": "☆특가 9,020원\n롯데웰푸드 크런키볼 76g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjBEwjgW8y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T12:17:04+00:00",
+      "title": "롯데웰푸드 크런키볼 76g 6개",
+      "sale_price_krw": 9020,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796733072,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8287385251",
+          "item_id": "20390290289",
+          "vendor_item_id": "3071855062"
+        },
+        "run_id": "48059381442"
       },
       "photo_prepare_failure_count": 1
     }
