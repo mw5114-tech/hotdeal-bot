@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 98945,
-  "pending": [
-    {
-      "id": 98945,
-      "source_post_url": "https://t.me/jirum/98945",
-      "original_purchase_url": "https://link.coupang.com/a/jiLvnte1qC",
-      "source_text": "☆특가 13,940원\n뽀로로 노래하는 줄줄이 티슈\n📦 특가 바로가기\nhttps://link.coupang.com/a/jiLvnte1qC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T00:07:20+00:00",
-      "title": "뽀로로 노래하는 줄줄이 티슈",
-      "sale_price_krw": 13940
-    }
-  ],
-  "in_flight": {
-    "id": 98945,
-    "status": "CLAIMED",
-    "run_id": "47950886777",
-    "at": "2026-12-08T00:08:42.873166+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7325,6 +7310,16 @@
       "vendor_item_id": null,
       "at": "2026-12-08T00:06:20.916909+00:00",
       "run_id": "47950454421"
+    },
+    "98945": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%BD%80%EB%A1%9C%EB%A1%9C-%EB%85%B8%EB%9E%98%ED%95%98%EB%8A%94-%EC%A4%84%EC%A4%84%EC%9D%B4-%ED%8B%B0%EC%8A%88-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-A4nDak2d?from=write",
+      "posted_at_utc": "2026-12-08T00:07:20+00:00",
+      "product_id": "9433531864",
+      "item_id": "18332820082",
+      "vendor_item_id": null,
+      "at": "2026-12-08T00:09:03.851147+00:00",
+      "run_id": "47950886777"
     }
   },
   "skipped_non_coupang": 1938,
