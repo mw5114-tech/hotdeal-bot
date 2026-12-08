@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99219,
-  "pending": [],
+  "last_scanned_id": 99221,
+  "pending": [
+    {
+      "id": 99221,
+      "source_post_url": "https://t.me/jirum/99221",
+      "original_purchase_url": "https://link.coupang.com/a/jkmu0Z0RrM",
+      "source_text": "☆특가 18,120원 (27.5% 할인)\n제니베이커리 2믹스 쿠키 S, 320g, 1개\n📌 가격 현황\n- 정상가: 25,000원\n- 할인: 6,880원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkmu0Z0RrM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T23:12:37+00:00",
+      "title": "제니베이커리 2믹스 쿠키 S, 320g, 1개",
+      "sale_price_krw": 18120
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2692,7 +2702,7 @@
       "run_id": "48184162552"
     }
   },
-  "skipped_non_coupang": 2108,
+  "skipped_non_coupang": 2109,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
