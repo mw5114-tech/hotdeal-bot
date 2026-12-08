@@ -1,7 +1,38 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99177,
-  "pending": [],
+  "last_scanned_id": 99178,
+  "pending": [
+    {
+      "id": 99174,
+      "source_post_url": "https://t.me/jirum/99174",
+      "original_purchase_url": "https://link.coupang.com/a/jjNCzUJL64",
+      "source_text": "☆특가 6,460원\n곰곰 묵은지 900g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNCzUJL64\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T15:04:33+00:00",
+      "title": "곰곰 묵은지 900g",
+      "sale_price_krw": 6460,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796742707,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "5510956098",
+          "item_id": "8590057154"
+        },
+        "run_id": "48089144645"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99178,
+      "source_post_url": "https://t.me/jirum/99178",
+      "original_purchase_url": "https://link.coupang.com/a/jjN5v55num",
+      "source_text": "👍대박 79,000원 (33.6% 할인)\n브리츠 플러스 블루투스 스피커 BZ-GBUTTON 베이지\n📌 가격 현황\n- 정상가: 119,000원\n- 할인: 40,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjN5v55num\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T15:11:05+00:00",
+      "title": "브리츠 플러스 블루투스 스피커 BZ-GBUTTON 베이지",
+      "sale_price_krw": 79000
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2840,27 +2871,6 @@
           "item_id": "29306555353"
         },
         "run_id": "48085230192"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99174,
-      "source_post_url": "https://t.me/jirum/99174",
-      "original_purchase_url": "https://link.coupang.com/a/jjNCzUJL64",
-      "source_text": "☆특가 6,460원\n곰곰 묵은지 900g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNCzUJL64\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:04:33+00:00",
-      "title": "곰곰 묵은지 900g",
-      "sale_price_krw": 6460,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796742707,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5510956098",
-          "item_id": "8590057154"
-        },
-        "run_id": "48089144645"
       },
       "photo_prepare_failure_count": 1
     },
