@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99147,
-  "pending": [
-    {
-      "id": 99147,
-      "source_post_url": "https://t.me/jirum/99147",
-      "original_purchase_url": "https://link.coupang.com/a/jjEaou8F1o",
-      "source_text": "☆특가 8,990원\n설향 딸기 중과\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjEaou8F1o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T12:52:15+00:00",
-      "title": "설향 딸기 중과",
-      "sale_price_krw": 8990
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8141,6 +8131,12 @@
       "display_pct": 1,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-08T12:29:36.121454+00:00"
+    },
+    "99147": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-08T12:54:27.779976+00:00"
     }
   },
   "lowchart_deferred": [
