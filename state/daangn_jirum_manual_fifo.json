@@ -3,15 +3,6 @@
   "last_scanned_id": 99177,
   "pending": [
     {
-      "id": 99175,
-      "source_post_url": "https://t.me/jirum/99175",
-      "original_purchase_url": "https://link.coupang.com/a/jjNIWdINnE",
-      "source_text": "☆특가 7,010원\n파워오투 오렌지레몬 500ml 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNIWdINnE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T15:05:59+00:00",
-      "title": "파워오투 오렌지레몬 500ml 6개",
-      "sale_price_krw": 7010
-    },
-    {
       "id": 99176,
       "source_post_url": "https://t.me/jirum/99176",
       "original_purchase_url": "https://link.coupang.com/a/jjNKYjRFHo",
@@ -2889,6 +2880,27 @@
           "item_id": "8590057154"
         },
         "run_id": "48089144645"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99175,
+      "source_post_url": "https://t.me/jirum/99175",
+      "original_purchase_url": "https://link.coupang.com/a/jjNIWdINnE",
+      "source_text": "☆특가 7,010원\n파워오투 오렌지레몬 500ml 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jjNIWdINnE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-08T15:05:59+00:00",
+      "title": "파워오투 오렌지레몬 500ml 6개",
+      "sale_price_krw": 7010,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796742797,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8144847783",
+          "item_id": "19643291517"
+        },
+        "run_id": "48089565839"
       },
       "photo_prepare_failure_count": 1
     }
