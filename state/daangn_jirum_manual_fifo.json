@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99421,
-  "pending": [
-    {
-      "id": 99420,
-      "source_post_url": "https://t.me/jirum/99420",
-      "original_purchase_url": "https://link.coupang.com/a/jlcpSLvjPg",
-      "source_text": "☆특가 10,000원\n키친아트 오페라 계란말이팬 24cm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlcpSLvjPg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T11:19:08+00:00",
-      "title": "키친아트 오페라 계란말이팬 24cm",
-      "sale_price_krw": 10000,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796815589,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9587452972",
-          "item_id": "23271503932",
-          "vendor_item_id": "3000382719"
-        },
-        "run_id": "48290269336"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99420,
-    "status": "CLAIMED",
-    "run_id": "48291398059",
-    "at": "2026-12-09T11:26:55.889509+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3438,6 +3410,16 @@
       "vendor_item_id": "75820005767",
       "at": "2026-12-09T10:57:19.067728+00:00",
       "run_id": "48286208164"
+    },
+    "99420": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%82%A4%EC%B9%9C%EC%95%84%ED%8A%B8-%EC%98%A4%ED%8E%98%EB%9D%BC-%EA%B3%84%EB%9E%80%EB%A7%90%EC%9D%B4%ED%8C%AC-%EC%A3%BC%ED%99%A9-1%EA%B0%9C-24cm-25%ED%95%A0%EC%9D%B8-Aee1zXwA?from=write",
+      "posted_at_utc": "2026-12-09T11:19:08+00:00",
+      "product_id": "9587452972",
+      "item_id": "23271503932",
+      "vendor_item_id": "3000382719",
+      "at": "2026-12-09T11:27:15.847729+00:00",
+      "run_id": "48291398059"
     }
   },
   "skipped_non_coupang": 2223,
