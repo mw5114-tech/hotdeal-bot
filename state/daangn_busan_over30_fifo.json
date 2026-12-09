@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99492,
-  "pending": [
-    {
-      "id": 99492,
-      "source_post_url": "https://t.me/jirum/99492",
-      "original_purchase_url": "https://link.coupang.com/a/jluR8cAXcW",
-      "source_text": "4,930원 (어미새)\n서울우유 1급A우유, 3L, 1개 4,930원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jluR8cAXcW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:38:31+00:00",
-      "title": "서울우유 1급A우유, 3L, 1개",
-      "sale_price_krw": 4930,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/fdNFj-PsVxGklhJaHLvnW__qLdTjFjotvhj54rAgQe3MbMQipQL8gtswc5PLuykPDTXXV5IX158h6F0bvNVh202-GnaDhsOdF74V0fk8MMvgZFQ2mYEfdXo0wSFqLkF7Sq9CjxO-Ihd-ClsYl9cRWShaexJojoNQQGOzzZU497qvTcf3i2R3JGZ5NATCiV11PEYiVE-3PqyqGo9uWz3PyM5lBJ75iTkpWtvPkjQli3vUnqJ5B41EH9xFg04ko3E4htqrGut036YDRoEq8cc6kOCEonK0wvygHm0yohoXnjCjLuZBqVkt8gNY2tUiNjDJniqRord3IPm64sA6RxPzPw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99492,
-    "status": "CLAIMED",
-    "run_id": "48338959416",
-    "at": "2026-12-09T15:39:53.807818+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2436,6 +2419,17 @@
       "vendor_item_id": "91605361117",
       "at": "2026-12-09T15:24:39.426079+00:00",
       "run_id": "48335663150",
+      "members_only_verified_before_submit": true
+    },
+    "99492": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-1%EA%B8%89A%EC%9A%B0%EC%9C%A0-3L-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-j8aRnRRA?from=write",
+      "posted_at_utc": "2026-12-09T15:38:31+00:00",
+      "product_id": "130180913",
+      "item_id": "7459798706",
+      "vendor_item_id": "74750783515",
+      "at": "2026-12-09T15:40:11.414934+00:00",
+      "run_id": "48338959416",
       "members_only_verified_before_submit": true
     }
   },
