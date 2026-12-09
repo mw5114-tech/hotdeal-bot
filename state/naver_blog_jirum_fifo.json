@@ -1,28 +1,16 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99447,
+  "last_scanned_id": 99448,
   "pending": [
     {
-      "id": 99442,
-      "source_message_id": 99442,
-      "source_post_url": "https://t.me/jirum/99442",
-      "original_purchase_url": "https://link.coupang.com/a/jlic9UA1jo",
-      "title": "뽀로로 한입갈비만두 500g",
-      "source_text": "☆특가 8,450원\n뽀로로 한입갈비만두 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlic9UA1jo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8450,
-      "posted_at_utc": "2026-12-09T12:40:13+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796820417,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7456138318",
-          "item_id": "19423134762"
-        },
-        "run_id": "48303869742"
-      },
-      "photo_prepare_failure_count": 1
+      "id": 99448,
+      "source_message_id": 99448,
+      "source_post_url": "https://t.me/jirum/99448",
+      "original_purchase_url": "https://link.coupang.com/a/jliTbOFtam",
+      "title": "엠앤엠즈 크리스피 펀사이즈 초콜릿144g, 2개",
+      "source_text": "❤️초대박 11,090원 (43.0% 할인)\n엠앤엠즈 크리스피 펀사이즈 초콜릿144g, 2개\n📌 가격 현황\n- 정상가: 19,456원\n- 할인: 8,366원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jliTbOFtam\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11090,
+      "posted_at_utc": "2026-12-09T12:49:43+00:00"
     }
   ],
   "published": {
@@ -7814,14 +7802,16 @@
       "claimed_at": "2026-12-09T12:42:24.053584+00:00",
       "source_post_url": "https://t.me/jirum/99443",
       "at": "2026-12-09T12:42:55.268785+00:00"
+    },
+    "99442": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48305176689",
+      "claimed_at": "2026-12-09T12:48:21.365546+00:00",
+      "source_post_url": "https://t.me/jirum/99442",
+      "at": "2026-12-09T12:50:49.540335+00:00"
     }
   },
-  "in_flight": {
-    "id": 99442,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48305176689",
-    "at": "2026-12-09T12:48:21.365546+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
