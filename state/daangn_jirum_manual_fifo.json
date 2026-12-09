@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99313,
-  "pending": [
-    {
-      "id": 99308,
-      "source_post_url": "https://t.me/jirum/99308",
-      "original_purchase_url": "https://link.coupang.com/a/jkIhqC28js",
-      "source_text": "☆특가 1,224,230원 (8.5% 할인)\nLG전자 디오스 오브제컬렉션 김치톡톡 327L 3도어 스탠드형 김치냉장고 방문설치, 크림그레이, Z330MRRF21\n📌 가격 현황\n- 정상가: 1,338,330원\n- 할인: 114,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkIhqC28js\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T04:17:25+00:00",
-      "title": "LG전자 디오스 오브제컬렉션 김치톡톡 327L 3도어 스탠드형 김치냉장고 방문설치, 크림그레이, Z330MRRF21",
-      "sale_price_krw": 1224230,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796790285,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8762971800",
-          "item_id": "25481813409",
-          "vendor_item_id": "92731892323"
-        },
-        "run_id": "48227424451"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99308,
-    "status": "CLAIMED",
-    "run_id": "48228285007",
-    "at": "2026-12-09T04:25:14.207585+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3088,6 +3060,16 @@
       "vendor_item_id": "3912030012",
       "at": "2026-12-09T04:23:17.973174+00:00",
       "run_id": "48227939164"
+    },
+    "99308": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-LG%EC%A0%84%EC%9E%90-%EB%94%94%EC%98%A4%EC%8A%A4-%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98-%EA%B9%80%EC%B9%98%ED%86%A1%ED%86%A1-327L-3%EB%8F%84%EC%96%B4-%EC%8A%A4%ED%83%A0%EB%93%9C%ED%98%95-15%ED%95%A0%EC%9D%B8-Pk9GwKaj?from=write",
+      "posted_at_utc": "2026-12-09T04:17:25+00:00",
+      "product_id": "8762971800",
+      "item_id": "25481813409",
+      "vendor_item_id": "92731892323",
+      "at": "2026-12-09T04:25:33.165213+00:00",
+      "run_id": "48228285007"
     }
   },
   "skipped_non_coupang": 2157,
