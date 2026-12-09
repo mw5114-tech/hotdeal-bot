@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99513,
-      "source_post_url": "https://t.me/jirum/99513",
-      "original_purchase_url": "https://link.coupang.com/a/jlxs6np36a",
-      "source_text": "☆특가 4,390원\n오뚜기 꼬리까지 가득 찬 팥붕어빵 60g 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlxs6np36a\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:13:44+00:00",
-      "title": "오뚜기 꼬리까지 가득 찬 팥붕어빵 60g 8개",
-      "sale_price_krw": 4390
-    },
-    {
       "id": 99515,
       "source_post_url": "https://t.me/jirum/99515",
       "original_purchase_url": "https://link.coupang.com/a/jlxry7UPwi",
@@ -101,12 +92,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99513,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:40:23.137490+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3794,6 +3780,16 @@
       "item_id": "24607892481",
       "vendor_item_id": "91619254598",
       "at": "2026-12-09T16:40:02.817724+00:00",
+      "run_id": "48349910030"
+    },
+    "99513": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EA%BC%AC%EB%A6%AC%EA%B9%8C%EC%A7%80-%EA%B0%80%EB%93%9D-%EC%B0%AC-%ED%8C%A5%EB%B6%95%EC%96%B4%EB%B9%B5-%EB%83%89%EB%8F%99-60g-8%EA%B0%9C%EC%9E%85-35%ED%95%A0%EC%9D%B8-PxqnDpod?from=write",
+      "posted_at_utc": "2026-12-09T16:13:44+00:00",
+      "product_id": "7548360292",
+      "item_id": "19859280784",
+      "vendor_item_id": null,
+      "at": "2026-12-09T16:40:43.071053+00:00",
       "run_id": "48349910030"
     }
   },
