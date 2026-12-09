@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99595,
-  "pending": [
-    {
-      "id": 99595,
-      "source_message_id": 99595,
-      "source_post_url": "https://t.me/jirum/99595",
-      "original_purchase_url": "https://link.coupang.com/a/jl3wTURhmu",
-      "title": "클룹 애사비소다 오리지널 제로, 250ml, 24개",
-      "source_text": "13,240원 (아카라이브)\n클룹 애사비소다 오리지널 제로, 250ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl3wTURhmu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13240,
-      "posted_at_utc": "2026-12-09T23:43:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6543,6 +6532,10 @@
     "99594": {
       "url": "https://blog.naver.com/mw5114/224510750124",
       "at": "2026-12-09T23:48:42.147278+00:00"
+    },
+    "99595": {
+      "url": "https://blog.naver.com/mw5114/224510750992",
+      "at": "2026-12-09T23:49:44.741786+00:00"
     }
   },
   "skipped": {
@@ -8206,12 +8199,7 @@
       "at": "2026-12-09T22:59:30.451040+00:00"
     }
   },
-  "in_flight": {
-    "id": 99595,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48433172497",
-    "at": "2026-12-09T23:48:57.994722+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
