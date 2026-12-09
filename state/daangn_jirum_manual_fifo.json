@@ -3,15 +3,6 @@
   "last_scanned_id": 99297,
   "pending": [
     {
-      "id": 99296,
-      "source_post_url": "https://t.me/jirum/99296",
-      "original_purchase_url": "https://link.coupang.com/a/jkEvuSDXWe",
-      "source_text": "☆특가 5,210원\n크린랩 뽑아쓰는 크린백 중형 100매 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkEvuSDXWe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T03:24:37+00:00",
-      "title": "크린랩 뽑아쓰는 크린백 중형 100매 3개",
-      "sale_price_krw": 5210
-    },
-    {
       "id": 99297,
       "source_post_url": "https://t.me/jirum/99297",
       "original_purchase_url": "https://link.coupang.com/a/jkEwIQjJlY",
@@ -21,12 +12,7 @@
       "sale_price_krw": 10780
     }
   ],
-  "in_flight": {
-    "id": 99296,
-    "status": "CLAIMED",
-    "run_id": "48220741348",
-    "at": "2026-12-09T03:25:48.310987+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2994,6 +2980,16 @@
       "vendor_item_id": "85194080852",
       "at": "2026-12-09T03:20:58.353485+00:00",
       "run_id": "48220027116"
+    },
+    "99296": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A6%B0%EB%9E%A9-%EB%BD%91%EC%95%84%EC%93%B0%EB%8A%94-%ED%81%AC%EB%A6%B0%EB%B0%B1-%EC%A4%91-25cm-x-35cm-%EC%A4%91M-30%ED%95%A0%EC%9D%B8-Pwnmom6A?from=write",
+      "posted_at_utc": "2026-12-09T03:24:37+00:00",
+      "product_id": "7852093101",
+      "item_id": "21404387943",
+      "vendor_item_id": null,
+      "at": "2026-12-09T03:26:08.493061+00:00",
+      "run_id": "48220741348"
     }
   },
   "skipped_non_coupang": 2150,
