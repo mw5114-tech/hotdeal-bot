@@ -3,15 +3,6 @@
   "last_scanned_id": 99545,
   "pending": [
     {
-      "id": 99531,
-      "source_post_url": "https://t.me/jirum/99531",
-      "original_purchase_url": "https://link.coupang.com/a/jlyVLTYv24",
-      "source_text": "☆특가 9,350원\n하림 용가리 치킨 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlyVLTYv24\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:34:11+00:00",
-      "title": "하림 용가리 치킨 1kg",
-      "sale_price_krw": 9350
-    },
-    {
       "id": 99532,
       "source_post_url": "https://t.me/jirum/99532",
       "original_purchase_url": "https://link.coupang.com/a/jly7DHbeSG",
@@ -153,12 +144,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/lcmCrf2t5V4tkyQAAglPB-S2roRYCCR9iTtrFeysbNXJ3UmNoxg_fDivuSGDEiz52sX7Z0YCK9VfXsWbBQ_S7B8ULQIVblCdo4Xgo3ugnpGgAhoLi2IcPRZy9YLW64bdyPvCvyeEh375QamMG5MfQBktuC7ZDBFjcdQrHn2BKOvx_fqy_pzKGrb8cmrO_lQpU0HBVD2LbndAWTVs2bKSJLDqAPUHV44IzfR4McO49VXFgr73vYDKx8QKxhzMAXOFbg5acA0x4m6otunDSk59tzvd0WgV6kHB67LAe63rjUZSzhLuhwD0Dim3z7sslAkukYIVO73fzrjj7yiLZ1XXRQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99531,
-    "status": "CLAIMED",
-    "run_id": "48357777812",
-    "at": "2026-12-09T17:09:30.320736+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3946,6 +3932,16 @@
       "item_id": "335040161",
       "vendor_item_id": null,
       "at": "2026-12-09T17:09:11.946765+00:00",
+      "run_id": "48357777812"
+    },
+    "99531": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EC%9A%A9%EA%B0%80%EB%A6%AC-%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-1kg-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dYLMXpyP?from=write",
+      "posted_at_utc": "2026-12-09T16:34:11+00:00",
+      "product_id": "290174474",
+      "item_id": "21700590666",
+      "vendor_item_id": null,
+      "at": "2026-12-09T17:09:49.350140+00:00",
       "run_id": "48357777812"
     }
   },
