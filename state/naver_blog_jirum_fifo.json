@@ -1,16 +1,26 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99477,
+  "last_scanned_id": 99479,
   "pending": [
     {
-      "id": 99477,
-      "source_message_id": 99477,
-      "source_post_url": "https://t.me/jirum/99477",
-      "original_purchase_url": "https://link.coupang.com/a/jltaFPwc7U",
-      "title": "삼립 추억의 옛날 꿀호떡 1.12kg",
-      "source_text": "☆특가 8,760원\n삼립 추억의 옛날 꿀호떡 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltaFPwc7U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8760,
-      "posted_at_utc": "2026-12-09T15:13:36+00:00"
+      "id": 99478,
+      "source_message_id": 99478,
+      "source_post_url": "https://t.me/jirum/99478",
+      "original_purchase_url": "https://link.coupang.com/a/jltBwpYpyu",
+      "title": "비비고 왕교자 1.05kg",
+      "source_text": "☆특가 5,090원\n비비고 왕교자 1.05kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltBwpYpyu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5090,
+      "posted_at_utc": "2026-12-09T15:19:39+00:00"
+    },
+    {
+      "id": 99479,
+      "source_message_id": 99479,
+      "source_post_url": "https://t.me/jirum/99479",
+      "original_purchase_url": "https://link.coupang.com/a/jltOUNj5DU",
+      "title": "밀도 소화가 잘되는 우유로 만든 쌀식빵 480g",
+      "source_text": "☆특가 2,610원\n밀도 소화가 잘되는 우유로 만든 쌀식빵 480g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltOUNj5DU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2610,
+      "posted_at_utc": "2026-12-09T15:22:41+00:00"
     }
   ],
   "published": {
@@ -7856,14 +7866,16 @@
       "claimed_at": "2026-12-09T15:16:17.559610+00:00",
       "source_post_url": "https://t.me/jirum/99469",
       "at": "2026-12-09T15:20:31.087874+00:00"
+    },
+    "99477": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48335023752",
+      "claimed_at": "2026-12-09T15:20:44.589999+00:00",
+      "source_post_url": "https://t.me/jirum/99477",
+      "at": "2026-12-09T15:23:39.499129+00:00"
     }
   },
-  "in_flight": {
-    "id": 99477,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48335023752",
-    "at": "2026-12-09T15:20:44.589999+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
