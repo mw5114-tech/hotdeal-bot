@@ -942,6 +942,25 @@ class NaverQueueTests(unittest.TestCase):
                           {"name": "lowchart-retry-timer", "status": "in_progress"}]}]):
             self.assertTrue(claim_writer_finished(store, {"run_id": "999"}))
 
+    def test_naver_auth_pause_releases_claim_and_resumes_after_secret_change(self):
+        from gh_only.naver_blog_jirum import checkpoint_pre_submit_editor_access, naver_auth_blocked
+        s = state()
+        ingest(s, [deal(95496)])
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch.dict(os.environ, {"NAVER_BLOG_STORAGE_STATE_JSON": "old-test-session",
+                                    "GITHUB_RUN_ID": "auth-test"}):
+            claim_before_publish(store, 95496)
+            checkpoint_pre_submit_editor_access(store, 95496, 401)
+            self.assertTrue(naver_auth_blocked(store.current))
+            self.assertIsNone(store.current["in_flight"])
+            self.assertTrue(scan(store)["auth"])
+            with patch("gh_only.naver_blog_jirum.prepare_next") as prep:
+                self.assertEqual(publish_batch(store), 0)
+                prep.assert_not_called()
+        with patch.dict(os.environ, {"NAVER_BLOG_STORAGE_STATE_JSON": "new-test-session"}):
+            self.assertFalse(naver_auth_blocked(store.current))
+        self.assertEqual(store.current["pending"][0]["id"], 95496)
+
     def test_daily_quota_kst_midnight_and_ceiling(self):
         from gh_only.naver_daily_quota import kst_day, allowed, normalized, daily_limit_message
         before = datetime(2026, 12, 7, 14, 59, 59, tzinfo=timezone.utc)

@@ -26,6 +26,12 @@ class NaverPreSubmitEditorAccessError(RuntimeError):
         super().__init__("NAVER_EDITOR_HTTP_DENIED")
 
 
+class NaverPreSubmitAuthError(NaverPreSubmitEditorAccessError):
+    """A proven login redirect, before any publication click."""
+    def __init__(self):
+        super().__init__(401)
+
+
 def open_editor_before_submit(page, *, timeout_error=None):
     """Retry one transient navigation failure; never retry access denials."""
     if timeout_error is None:
@@ -770,7 +776,14 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
             ):
                 raise RuntimeError("NAVER_ALERT_STILL_VISIBLE_STOP")
             page.wait_for_timeout(400)
-            frame, title, body_element = get_editor_frame(page)
+            try:
+                frame, title, body_element = get_editor_frame(page)
+            except RuntimeError as exc:
+                if str(exc) == "AUTH_REQUIRED_OR_EXPIRED":
+                    raise NaverPreSubmitAuthError() from exc
+                if str(exc) == "EDITOR_CONTROLS_NOT_VERIFIED":
+                    raise NaverPreSubmitEditorAccessError() from exc
+                raise
             if not section_empty(frame, "title") or not section_empty(frame, "body"):
                 raise RuntimeError("NAVER_EDITOR_NOT_EMPTY")
             apply_verified_title(page, frame, title, article["title"])

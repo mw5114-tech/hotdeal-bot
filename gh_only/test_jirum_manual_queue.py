@@ -687,6 +687,49 @@ class ManualQueueTests(unittest.TestCase):
         self.assertTrue(audit["may_already_be_published"])
         self.assertEqual(audit["claimed_run_id"], "failed-504")
 
+    def test_finished_writer_immediately_unblocks_recent_claim(self):
+        now = datetime.now(timezone.utc)
+        s, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        s["in_flight"] = {"id": 94744, "status": "CLAIMED",
+                          "run_id": "123", "at": now.isoformat()}
+        store = FakeStore(s)
+        with patch("gh_only.jirum_manual_queue.claim_writer_finished", return_value=True):
+            self.assertTrue(archive_abandoned_claim(store, reference=now))
+        self.assertEqual([x["id"] for x in store.value["pending"]], [94745])
+        self.assertIsNone(store.value["in_flight"])
+        self.assertNotIn("94744", store.value["published"])
+
+    def test_active_writer_never_unlocked_even_after_timeout(self):
+        now = datetime.now(timezone.utc)
+        s, _, _ = ingest(baseline(), [deal(94744)])
+        s["in_flight"] = {"id": 94744, "status": "CLAIMED",
+                          "run_id": "123", "at": (now - timedelta(hours=1)).isoformat()}
+        store = FakeStore(s)
+        with patch("gh_only.jirum_manual_queue.claim_writer_finished", return_value=False):
+            self.assertFalse(archive_abandoned_claim(store, reference=now))
+
+    def test_verified_receipt_retries_state_only_after_500(self):
+        from gh_only.jirum_manual_queue import finish
+        s, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        s["in_flight"] = {"id": 94744, "status": "CLAIMED",
+                          "run_id": "123", "at": datetime.now(timezone.utc).isoformat()}
+        store = FakeStore(s)
+        original_write = store.write
+        count = [0]
+        def flaky(state, sha, message):
+            count[0] += 1
+            if count[0] == 1:
+                raise RuntimeError("STATE_COMMIT_UNCERTAIN_NO_BLIND_RETRY")
+            return original_write(state, sha, message)
+        store.write = flaky
+        url = "https://cafe.daangn.com/kupang-teuggaye/posts/example"
+        finish(store, 94744, "123", {"status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                                     "post_url": url})
+        self.assertEqual(count[0], 2)
+        self.assertIsNone(store.value["in_flight"])
+        self.assertEqual(store.value["published"]["94744"]["post_url"], url)
+        self.assertEqual([r["id"] for r in store.value["pending"]], [94745])
+
     def test_recent_unknown_future_claims_are_never_auto_released(self):
         now = datetime.now(timezone.utc)
         for claimed in (now.isoformat(), "invalid",

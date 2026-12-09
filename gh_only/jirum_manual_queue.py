@@ -884,6 +884,38 @@ class GithubState:
         raise RuntimeError("DAANGN_GITHUB_409_SAFE_RETRIES_EXHAUSTED")
 
 
+def claim_writer_finished(store, flight) -> bool | None:
+    """Check the exact channel writer, not unrelated nested jobs or timers."""
+    run_id = str(flight.get("run_id") or "")
+    if not re.fullmatch(r"[0-9]{1,20}", run_id):
+        return None
+    if run_id == os.getenv("GITHUB_RUN_ID"):
+        return False
+    repo = getattr(store, "repo", None)
+    if repo != "mw5114-tech/hotdeal-bot":
+        return None
+    url = f"https://api.github.com/repos/{repo}/actions/runs/{run_id}"
+    try:
+        run = store.api("GET", url=url)
+        if str(run.get("id")) != run_id:
+            return None
+        if run.get("status") == "completed":
+            return True
+        # For a still-running parent, a uniquely named nested writer is
+        # sufficient; ambiguous or standalone names stay locked.
+        suffix = ("daangn-busan-over30 / daangn-independent" if busan_cafe_mode()
+                  else "daangn-cafe-independent / daangn-independent")
+        jobs = store.api("GET", url=url + "/jobs?per_page=100")
+        writers = [j for j in jobs.get("jobs", [])
+                   if str(j.get("name", "")).endswith(suffix)]
+        if len(writers) == 1 and writers[0].get("status") == "completed":
+            return True
+        return False
+    except Exception:
+        print("DAANGN_CLAIM_WRITER_STATUS_UNAVAILABLE")
+        return None
+
+
 def archive_abandoned_claim(store, *, reference: datetime | None = None) -> bool:
     """Quarantine a dead publisher's claim, without replaying that source ID.
 
@@ -896,7 +928,11 @@ def archive_abandoned_claim(store, *, reference: datetime | None = None) -> bool
         return False
     reference = reference or datetime.now(timezone.utc)
     claimed = _parse_utc(flight.get("at"))
-    if claimed is None or (reference - claimed).total_seconds() < STALE_CLAIM_SECONDS:
+    if claimed is None or claimed > reference:
+        return False
+    finished = claim_writer_finished(store, flight)
+    if finished is False or (finished is None and
+            (reference - claimed).total_seconds() < STALE_CLAIM_SECONDS):
         return False
     if not state["pending"] or state["pending"][0]["id"] != flight["id"]:
         raise RuntimeError("ABANDONED_CLAIM_FIFO_INCONSISTENT")
@@ -1562,7 +1598,38 @@ def finish(store: GithubState, source_id: int, run_id: str, outcome: dict) -> No
             "submit_attempted": bool(outcome.get("submit_attempted")),
             "checked_at": now_utc(),
         }
-    store.write(state, sha, f"state: finalize Jirum {source_id} without repeat")
+    try:
+        store.write(state, sha, f"state: finalize Jirum {source_id} without repeat")
+    except RuntimeError as exc:
+        if str(exc) != "STATE_COMMIT_UNCERTAIN_NO_BLIND_RETRY":
+            raise
+        # A verified receipt is immutable. Retry ONLY the state checkpoint,
+        # after a fresh read proves the original claim is still unchanged.
+        if not (outcome.get("status") == "POST_PUBLISHED_AND_FORMAT_VERIFIED"
+                and outcome.get("post_url")):
+            raise
+        for attempt in range(4):
+            latest, current_sha = store.read()
+            existing = latest["published"].get(str(source_id))
+            if (existing == state["published"][str(source_id)]
+                    and latest["in_flight"] is None
+                    and not any(p["id"] == source_id for p in latest["pending"])):
+                return
+            if (existing is not None or latest["in_flight"] != flight
+                    or not latest["pending"] or latest["pending"][0]["id"] != source_id):
+                raise RuntimeError("DAANGN_FINALIZE_RECOVERY_CONFLICT_NO_REPOST")
+            latest["pending"].pop(0)
+            latest["published"][str(source_id)] = state["published"][str(source_id)]
+            latest["in_flight"] = None
+            latest.pop("editor_access_block", None)
+            try:
+                store.write(latest, current_sha, "state: recover verified Daangn receipt only")
+                print("DAANGN_VERIFIED_RECEIPT_CHECKPOINT_RECOVERED")
+                return
+            except RuntimeError as retry_exc:
+                if str(retry_exc) != "STATE_COMMIT_UNCERTAIN_NO_BLIND_RETRY" or attempt == 3:
+                    raise
+                time.sleep(attempt + 1)
 
 
 def await_published_checkpoint(store, source_id: int, run_id: str,

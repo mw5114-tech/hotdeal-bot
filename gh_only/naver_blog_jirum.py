@@ -305,6 +305,18 @@ def claim_writer_finished(store: Store, claim: dict) -> bool | None:
         return None
 
 
+def naver_session_fingerprint():
+    # Opaque marker; no cookies or secret values in state or logs.
+    import hashlib
+    return hashlib.sha256(("naver-session-v1:" +
+        os.getenv("NAVER_BLOG_STORAGE_STATE_JSON", "")).encode()).hexdigest()
+
+
+def naver_auth_blocked(state):
+    block = state.get("naver_auth_block")
+    return isinstance(block, dict) and block.get("fingerprint") == naver_session_fingerprint()
+
+
 def scan(store: Store):
     from gh_only import naver_daily_quota as quota
     if not quota.can_publish():
@@ -315,6 +327,9 @@ def scan(store: Store):
     # against the latest SHA after a verified 409; never blindly repeat a PUT.
     for attempt in range(5):
         s, sha = store.read()
+        if naver_auth_blocked(s):
+            print("::warning::NAVER_AUTH_PAUSED_SESSION_REFRESH_REQUIRED")
+            return {"ready": False, "auth": True}
         archived = False
         if s["in_flight"] is not None:
             finished = claim_writer_finished(store, s["in_flight"])
@@ -374,7 +389,7 @@ def scan_with_source_wait(store: Store, expected_source_id: int = 0, *,
         # Never delay an already-ready oldest deal for a newer Oracle event.
         # The live batch rescans once after draining the known backlog.
         if (not expected_source_id or result.get("review") or result.get("quota")
-                or result.get("ready") or result.get("last_scanned_id", 0) >= expected_source_id):
+                or result.get("auth") or result.get("ready") or result.get("last_scanned_id", 0) >= expected_source_id):
             return result
         if attempt < 3:
             print("NAVER_WAIT_PUBLIC_SOURCE " + json.dumps({
@@ -773,7 +788,7 @@ class NaverPreSubmitEditorDeferred(RuntimeError):
         super().__init__("NAVER_PRE_SUBMIT_EDITOR_ACCESS_DEFERRED")
 
 
-def checkpoint_pre_submit_editor_access(store: Store, source_id: int, http_status) -> None:
+def checkpoint_pre_submit_editor_access(store: Store, source_id: int, http_status, *, auth=False) -> None:
     """Release only our exact claim after a typed, pre-click navigation error.
 
     Editor access is a channel-wide issue, not a defective product. Keep
@@ -799,6 +814,9 @@ def checkpoint_pre_submit_editor_access(store: Store, source_id: int, http_statu
             "at": now_utc(), "submit_attempted": False,
         }
         state["in_flight"] = None
+        if auth or http_status == 401:
+            state["naver_auth_block"] = {"fingerprint": naver_session_fingerprint(),
+                                         "detected_at": now_utc(), "reason": "AUTH_REQUIRED"}
         try:
             store.write(state, sha, "state: defer proven pre-submit editor access failure")
         except NaverStateConflict:
@@ -915,6 +933,9 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     from gh_only import naver_daily_quota as quota
     if not quota.can_publish():
         raise quota.NaverDailyQuotaReached()
+    if naver_auth_blocked(store.read()[0]):
+        print("::warning::NAVER_AUTH_PAUSED_SESSION_REFRESH_REQUIRED")
+        raise NaverPreSubmitEditorDeferred(None, 401)
     try:
         article = prepare_next(store)
     except NaverPreSubmitPhotoUnavailable:
@@ -1055,6 +1076,9 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         if not quota.can_publish():
             print("NAVER_DAILY_QUOTA_BATCH_STOP")
             break
+        if naver_auth_blocked(store.read()[0]):
+            print("::warning::NAVER_AUTH_PAUSED_SESSION_REFRESH_REQUIRED")
+            break
         expire_unclaimed_before_next(store)
         state, _ = store.read()
         if state["in_flight"] is not None:
@@ -1158,7 +1182,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
                 continue
             raise RuntimeError("NAVER_PHOTO_PRE_SUBMIT_UNEXPECTED_AUDIT")
         except NaverPreSubmitEditorDeferred as exc:
-            if exc.source_id != oldest_id:
+            if exc.source_id is not None and exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_PRE_SUBMIT_EDITOR_SOURCE_CHANGED")
             # Stop this channel's batch without probing the same denied
             # editor for every queued item. Other channels are independent.
@@ -1278,6 +1302,9 @@ def main():
         return publish_one(store)
     except quota.NaverDailyQuotaReached:
         print("NAVER_DAILY_QUOTA_PAUSED_NO_NEW_POST")
+        return 0
+    except NaverPreSubmitEditorDeferred:
+        print("NAVER_EDITOR_PAUSED_NO_NEW_POST")
         return 0
 
 

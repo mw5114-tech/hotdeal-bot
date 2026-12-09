@@ -47,6 +47,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      actions: read
     concurrency:
       group: daangn-busan-over30-fifo
       cancel-in-progress: false
