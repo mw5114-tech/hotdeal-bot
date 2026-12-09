@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99343,
-  "pending": [
-    {
-      "id": 99343,
-      "source_post_url": "https://t.me/jirum/99343",
-      "original_purchase_url": "https://link.coupang.com/a/jkROdYHEbs",
-      "source_text": "☆특가 9,160원\n그린핑거 마이키즈 프레쉬 한교동 에디션 로션, 500ml, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkROdYHEbs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:30:46+00:00",
-      "title": "그린핑거 마이키즈 프레쉬 한교동 에디션 로션, 500ml, 1개",
-      "sale_price_krw": 9160
-    }
-  ],
-  "in_flight": {
-    "id": 99343,
-    "status": "CLAIMED",
-    "run_id": "48244434662",
-    "at": "2026-12-09T06:32:39.495423+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2280,6 +2265,17 @@
       "vendor_item_id": null,
       "at": "2026-12-09T06:10:13.568171+00:00",
       "run_id": "48241427436",
+      "members_only_verified_before_submit": true
+    },
+    "99343": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B7%B8%EB%A6%B0%ED%95%91%EA%B1%B0-%EB%A7%88%EC%9D%B4%ED%82%A4%EC%A6%88-%ED%94%84%EB%A0%88%EC%89%AC-%ED%95%9C%EA%B5%90%EB%8F%99-%EC%97%90%EB%94%94%EC%85%98-%EB%A1%9C%EC%85%98-500ml-1-40%ED%95%A0%EC%9D%B8-jbEGgnQd?from=write",
+      "posted_at_utc": "2026-12-09T06:30:46+00:00",
+      "product_id": "8719972644",
+      "item_id": "25328763760",
+      "vendor_item_id": null,
+      "at": "2026-12-09T06:33:02.229120+00:00",
+      "run_id": "48244434662",
       "members_only_verified_before_submit": true
     }
   },
