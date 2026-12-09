@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99229,
-  "pending": [
-    {
-      "id": 99229,
-      "source_post_url": "https://t.me/jirum/99229",
-      "original_purchase_url": "https://link.coupang.com/a/jkpQm2euTk",
-      "source_text": "☆특가 3,180원\n돈시몬 착즙 만다린 감귤 주스, 1L, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkpQm2euTk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-08T23:59:25+00:00",
-      "title": "돈시몬 착즙 만다린 감귤 주스, 1L, 1개",
-      "sale_price_krw": 3180
-    }
-  ],
-  "in_flight": {
-    "id": 99229,
-    "status": "CLAIMED",
-    "run_id": "48191913818",
-    "at": "2026-12-09T00:00:25.838525+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2093,6 +2078,17 @@
       "vendor_item_id": "74784146014",
       "at": "2026-12-08T23:37:23.260590+00:00",
       "run_id": "48188311219",
+      "members_only_verified_before_submit": true
+    },
+    "99229": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%88%EC%8B%9C%EB%AA%AC-%EC%B0%A9%EC%A6%99-%EB%A7%8C%EB%8B%A4%EB%A6%B0-%EA%B0%90%EA%B7%A4-%EC%A3%BC%EC%8A%A4-1L-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-d9aByQYd?from=write",
+      "posted_at_utc": "2026-12-08T23:59:25+00:00",
+      "product_id": "7299734452",
+      "item_id": "19506949280",
+      "vendor_item_id": null,
+      "at": "2026-12-09T00:00:45.879300+00:00",
+      "run_id": "48191913818",
       "members_only_verified_before_submit": true
     }
   },
