@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99558,
-  "pending": [],
+  "last_scanned_id": 99560,
+  "pending": [
+    {
+      "id": 99560,
+      "source_post_url": "https://t.me/jirum/99560",
+      "original_purchase_url": "https://link.coupang.com/a/jlMYxUDmDY",
+      "source_text": "👍대박 9,970원 (39.6% 할인)\n올드페리도넛 시그니처 4종 (냉동), 680g, 1개입, 1개\n📌 가격 현황\n- 정상가: 16,510원\n- 할인: 6,540원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlMYxUDmDY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T19:50:44+00:00",
+      "title": "올드페리도넛 시그니처 4종 (냉동), 680g, 1개입, 1개",
+      "sale_price_krw": 9970
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3893,7 +3903,7 @@
       "run_id": "48376851851"
     }
   },
-  "skipped_non_coupang": 2283,
+  "skipped_non_coupang": 2284,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
