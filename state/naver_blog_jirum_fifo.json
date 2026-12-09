@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99240,
-  "pending": [
-    {
-      "id": 99240,
-      "source_message_id": 99240,
-      "source_post_url": "https://t.me/jirum/99240",
-      "original_purchase_url": "https://link.coupang.com/a/jkrbKLWc5A",
-      "title": "바겐슈타이거 엘로아 플래티넘 실리콘 수저 세트, 숟가락 + 젓가락, 2세트",
-      "source_text": "☆특가 8,900원 (25.8% 할인)\n바겐슈타이거 엘로아 플래티넘 실리콘 수저 세트, 숟가락 + 젓가락, 2세트\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkrbKLWc5A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-09T00:18:15+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7487,5 +7476,29 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99240,
+      "source_message_id": 99240,
+      "source_post_url": "https://t.me/jirum/99240",
+      "original_purchase_url": "https://link.coupang.com/a/jkrbKLWc5A",
+      "title": "바겐슈타이거 엘로아 플래티넘 실리콘 수저 세트, 숟가락 + 젓가락, 2세트",
+      "source_text": "☆특가 8,900원 (25.8% 할인)\n바겐슈타이거 엘로아 플래티넘 실리콘 수저 세트, 숟가락 + 젓가락, 2세트\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkrbKLWc5A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8900,
+      "posted_at_utc": "2026-12-09T00:18:15+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796775960,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9317781182",
+          "item_id": "28139821341",
+          "vendor_item_id": "95095318753"
+        },
+        "run_id": "48194901072"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
