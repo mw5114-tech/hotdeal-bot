@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99468,
-  "pending": [
-    {
-      "id": 99468,
-      "source_post_url": "https://t.me/jirum/99468",
-      "original_purchase_url": "https://link.coupang.com/a/jlsGbvd0vc",
-      "source_text": "☆특가 10,000원\n널담 단백질 비건 파운드 흑임자 140g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlsGbvd0vc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:06:43+00:00",
-      "title": "널담 단백질 비건 파운드 흑임자 140g 3개",
-      "sale_price_krw": 10000
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9075,5 +9065,27 @@
       "at": "2026-12-09T12:42:24.207233+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99468,
+      "source_post_url": "https://t.me/jirum/99468",
+      "original_purchase_url": "https://link.coupang.com/a/jlsGbvd0vc",
+      "source_text": "☆특가 10,000원\n널담 단백질 비건 파운드 흑임자 140g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlsGbvd0vc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T15:06:43+00:00",
+      "title": "널담 단백질 비건 파운드 흑임자 140g 3개",
+      "sale_price_krw": 10000,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796829244,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6595502398",
+          "item_id": "14900258250"
+        },
+        "run_id": "48332276114"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
