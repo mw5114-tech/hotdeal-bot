@@ -3,27 +3,6 @@
   "last_scanned_id": 99477,
   "pending": [
     {
-      "id": 99468,
-      "source_post_url": "https://t.me/jirum/99468",
-      "original_purchase_url": "https://link.coupang.com/a/jlsGbvd0vc",
-      "source_text": "☆특가 10,000원\n널담 단백질 비건 파운드 흑임자 140g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlsGbvd0vc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:06:43+00:00",
-      "title": "널담 단백질 비건 파운드 흑임자 140g 3개",
-      "sale_price_krw": 10000,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796829240,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6595502398",
-          "item_id": "14900258250"
-        },
-        "run_id": "48332276114"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99477,
       "source_post_url": "https://t.me/jirum/99477",
       "original_purchase_url": "https://link.coupang.com/a/jltaFPwc7U",
@@ -33,12 +12,7 @@
       "sale_price_krw": 8760
     }
   ],
-  "in_flight": {
-    "id": 99468,
-    "status": "CLAIMED",
-    "run_id": "48333689477",
-    "at": "2026-12-09T15:15:50.780646+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3546,6 +3520,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T15:13:07.913376+00:00",
       "run_id": "48333312821"
+    },
+    "99468": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%90%EB%8B%B4-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EB%B9%84%EA%B1%B4-%ED%8C%8C%EC%9A%B4%EB%93%9C-%ED%9D%91%EC%9E%84%EC%9E%90-%EB%83%89%EB%8F%99-140g-3%EA%B0%9C%EC%9E%85-25%ED%95%A0%EC%9D%B8-dGBRJzqP?from=write",
+      "posted_at_utc": "2026-12-09T15:06:43+00:00",
+      "product_id": "6595502398",
+      "item_id": "14900258250",
+      "vendor_item_id": null,
+      "at": "2026-12-09T15:16:13.621937+00:00",
+      "run_id": "48333689477"
     }
   },
   "skipped_non_coupang": 2262,
