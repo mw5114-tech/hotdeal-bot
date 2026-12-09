@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99363,
-  "pending": [
-    {
-      "id": 99363,
-      "source_post_url": "https://t.me/jirum/99363",
-      "original_purchase_url": "https://link.coupang.com/a/jkV4mgrKo0",
-      "source_text": "3,780원 (아카라이브)\n해태제과 계란 과자 45g 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkV4mgrKo0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T07:31:31+00:00",
-      "title": "해태제과 계란 과자 45g 5개",
-      "sale_price_krw": 3780,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Pdqi0wk2XFaUqRXyvqUERkq5HLkznJb4OJ1DzLRLVVSMlaKZbnUzRCBxE_SJ7_mi8JlHHE4IWsEjV8ly6oeWTiibAD-Yvx7BNnsbQUH1F3cJ3sVwz8ocCxgnRFttapzLIeCGxpCcGXPDyMTNXWjqmH5mM7JC5xyAXh46E15CJASauiPg1RiAb9J_0ZTfcQqiagjRRwP5WgGlpJb6XGJQn9rXShsO5LldKHYIX317VWWRyXctFzk-t1BiBvoEbz_m7gJBA7odqG9NuVzQwUqYLjSP_8RHOLaz98xjM7UZheRosqPTlWsKKebgjyWw0lq-OTGYHppj6UZXLjOWw0D5Gw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99363,
-    "status": "CLAIMED",
-    "run_id": "48252775356",
-    "at": "2026-12-09T07:33:20.324892+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3216,6 +3199,16 @@
       "item_id": "21567739517",
       "vendor_item_id": "86493938159",
       "at": "2026-12-09T07:32:45.970946+00:00",
+      "run_id": "48252775356"
+    },
+    "99363": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC-%EA%B3%84%EB%9E%80-%EA%B3%BC%EC%9E%90-45g-5%EA%B0%9C-5%ED%95%A0%EC%9D%B8-A3obZ0eA?from=write",
+      "posted_at_utc": "2026-12-09T07:31:31+00:00",
+      "product_id": "6994523654",
+      "item_id": "19421895089",
+      "vendor_item_id": null,
+      "at": "2026-12-09T07:33:41.013582+00:00",
       "run_id": "48252775356"
     }
   },
