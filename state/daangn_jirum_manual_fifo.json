@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99564,
-  "pending": [
-    {
-      "id": 99564,
-      "source_post_url": "https://t.me/jirum/99564",
-      "original_purchase_url": "https://link.coupang.com/a/jlVg04xoNo",
-      "source_text": "❤️초대박 3,600원 (40.0% 할인)\n롯데웰푸드 티코 밀크초코 저당 (냉동)\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 2,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlVg04xoNo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T21:46:51+00:00",
-      "title": "롯데웰푸드 티코 밀크초코 저당 (냉동)",
-      "sale_price_krw": 3600
-    }
-  ],
-  "in_flight": {
-    "id": 99564,
-    "status": "CLAIMED",
-    "run_id": "48413172725",
-    "at": "2026-12-09T21:49:24.890905+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3926,6 +3911,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T21:42:19.101415+00:00",
       "run_id": "48411898294"
+    },
+    "99564": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%ED%8B%B0%EC%BD%94-%EB%B0%80%ED%81%AC%EC%B4%88%EC%BD%94-%EC%A0%80%EB%8B%B9-%EB%83%89%EB%8F%99-15%EA%B0%9C-1%EA%B0%9C%EC%9E%85-3-45%ED%95%A0%EC%9D%B8-ArnOGOzA?from=write",
+      "posted_at_utc": "2026-12-09T21:46:51+00:00",
+      "product_id": "8595564200",
+      "item_id": "24923295996",
+      "vendor_item_id": null,
+      "at": "2026-12-09T21:49:44.371365+00:00",
+      "run_id": "48413172725"
     }
   },
   "skipped_non_coupang": 2284,
