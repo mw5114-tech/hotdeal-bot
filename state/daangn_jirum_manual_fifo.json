@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99330,
-  "pending": [
-    {
-      "id": 99330,
-      "source_post_url": "https://t.me/jirum/99330",
-      "original_purchase_url": "https://link.coupang.com/a/jkOH8zSJgq",
-      "source_text": "🔥🔥🔥무지성 3,000원 (69.0% 할인)🔥🔥🔥\nHEYBOT 펠티어선풍기 휴대용냉각기 에어컨선풍기 쿨젤선풍기 100단 급속냉각 3000mAh 무선 손선풍기\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,677원\n- 할인: 6,677원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkOH8zSJgq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T05:47:24+00:00",
-      "title": "HEYBOT 펠티어선풍기 휴대용냉각기 에어컨선풍기 쿨젤선풍기 100단 급속냉각 3000mAh 무선 손선풍기",
-      "sale_price_krw": 3000,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796795690,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9665048129",
-          "item_id": "28895271363",
-          "vendor_item_id": "95827769628"
-        },
-        "run_id": "48238785188"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99330,
-    "status": "CLAIMED",
-    "run_id": "48239632005",
-    "at": "2026-12-09T05:55:24.801089+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3108,6 +3080,16 @@
       "vendor_item_id": "74657634508",
       "at": "2026-12-09T05:26:29.731393+00:00",
       "run_id": "48235877831"
+    },
+    "99330": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-HEYBOT-%ED%8E%A0%ED%8B%B0%EC%96%B4%EC%84%A0%ED%92%8D%EA%B8%B0-%ED%9C%B4%EB%8C%80%EC%9A%A9%EB%83%89%EA%B0%81%EA%B8%B0-%EC%97%90%EC%96%B4%EC%BB%A8%EC%84%A0%ED%92%8D%EA%B8%B0-%EC%BF%A8%EC%A0%A4%EC%84%A0%ED%92%8D%EA%B8%B0-60%ED%95%A0%EC%9D%B8-dYLGOx3P?from=write",
+      "posted_at_utc": "2026-12-09T05:47:24+00:00",
+      "product_id": "9665048129",
+      "item_id": "28895271363",
+      "vendor_item_id": "95827769628",
+      "at": "2026-12-09T05:55:47.051317+00:00",
+      "run_id": "48239632005"
     }
   },
   "skipped_non_coupang": 2170,
