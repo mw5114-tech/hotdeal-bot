@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99353,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99352,
+      "source_post_url": "https://t.me/jirum/99352",
+      "original_purchase_url": "https://link.coupang.com/a/jkTzlZdtYG",
+      "source_text": "149,000원 (아카라이브)\n샥즈 오픈 런 프로 2 방수 골전도 블루투스 이어폰\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkTzlZdtYG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T06:56:25+00:00",
+      "title": "샥즈 오픈 런 프로 2 방수 골전도 블루투스 이어폰",
+      "sale_price_krw": 149000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/md1lohNsnezzZLUGnOe8T6BjOxGlJ_R79ONkJhez3NZZ8-4Ezhv6-zTCRrSmvZPPpP2aClpRe39ytY3pE28i-3aQJzTqxfK6iEGhH7xPS7t94Jxra_2-aYUQYF7tWoafbRKyhOpIVP46MuEXWxWpn2j_EMMdH08mtrppCjkZqOH8Ui9N1sERWON8OBokcVmawQgjye69Ay-X--h2xkbzMNTZl_Y639AZxL3gmsrb_RoyoTgsy1v041KBvWbrYEvY284kFRBG5nma1zHgqjIprN6GSNLWpRvE_RTA9gbaBfcs2jaXVqj4mkR9gonBWOzgdPwpXjgFFAbx41t8Sq-NDA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796799829,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9084568804",
+          "item_id": "29007415490",
+          "vendor_item_id": "91778307055"
+        },
+        "run_id": "48247816236"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8778,30 +8803,5 @@
       "at": "2026-12-09T06:50:04.277373+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99352,
-      "source_post_url": "https://t.me/jirum/99352",
-      "original_purchase_url": "https://link.coupang.com/a/jkTzlZdtYG",
-      "source_text": "149,000원 (아카라이브)\n샥즈 오픈 런 프로 2 방수 골전도 블루투스 이어폰\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkTzlZdtYG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:56:25+00:00",
-      "title": "샥즈 오픈 런 프로 2 방수 골전도 블루투스 이어폰",
-      "sale_price_krw": 149000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/md1lohNsnezzZLUGnOe8T6BjOxGlJ_R79ONkJhez3NZZ8-4Ezhv6-zTCRrSmvZPPpP2aClpRe39ytY3pE28i-3aQJzTqxfK6iEGhH7xPS7t94Jxra_2-aYUQYF7tWoafbRKyhOpIVP46MuEXWxWpn2j_EMMdH08mtrppCjkZqOH8Ui9N1sERWON8OBokcVmawQgjye69Ay-X--h2xkbzMNTZl_Y639AZxL3gmsrb_RoyoTgsy1v041KBvWbrYEvY284kFRBG5nma1zHgqjIprN6GSNLWpRvE_RTA9gbaBfcs2jaXVqj4mkR9gonBWOzgdPwpXjgFFAbx41t8Sq-NDA.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796799829,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9084568804",
-          "item_id": "29007415490",
-          "vendor_item_id": "91778307055"
-        },
-        "run_id": "48247816236"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
