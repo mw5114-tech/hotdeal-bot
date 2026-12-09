@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99339,
+  "last_scanned_id": 99342,
   "pending": [
     {
       "id": 99339,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/beREP0ITZWHlGZFia4TfDMwG8ehdI1JUILdV6XA0t-SqDoF2ETWR_PX3YEygOdA-IpEbkZVgtJsOYk77pFDnpd60G8lYvVnYQUCUq3XGPgP8cJshiXbsI3oamueA-YEyou1BeGzxUc_iBLjXuGLaY9PVjdxTK8TswTYX16MueHUvvKDm3t4yrnlPwdgtAyoOPTTT8uW7iGyKnsADd6SbSQv5YhPXlC-BOjQQQdoXlK73PpEJcRL9pVvUxhMqsS9y3F0TowKaBZv8jVjr_hcz_W8jACtoeLLsOYplqdl7rQQ-i68V80DflCim-vUH819Rf28OEk-4_85-nnYyrubN6A.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 99342,
+      "source_post_url": "https://t.me/jirum/99342",
+      "original_purchase_url": "https://link.coupang.com/a/jkRzha5pg4",
+      "source_text": "8,900원 (뽐뿌)\n[쿠팡]퀸헤나 (8,900원/무료배송)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkRzha5pg4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T06:29:29+00:00",
+      "title": "[쿠팡]퀸헤나 (8,900원/무료배송)",
+      "sale_price_krw": 8900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/I1r7itmu3A7QwvwpP9cFjKRxGil8qJGKN-vXnZOTvKIBOtDRCiKl1-6e8SS6U1DXqHNzVl8HYU9qPGOQBO6oJcZiLRW9FxbOFyC83e14UfzbCLDV5D_t_iMChgitfUOpSLVFy-VFrSRjmbyTX9hkDSfk7Yea3v2sKM5dmn3bDewnmKcyM8uzvQthZWz2kFamaE0V-cMbrDE9g6-tF_B71eslO8-sBUwYiiAMRFfwEDgCaDkniff_rn6wKziGgeu6q6Bc6X23Ic--SRm9EKTNe4azNT8FLWRaTrpJsAHe188JInhn-RwaEOwHvXDGDPm3HpDIo-3ceHf4hjA1gjhJfA.jpg"
     }
   ],
   "in_flight": null,
@@ -3135,7 +3146,7 @@
       "run_id": "48241656552"
     }
   },
-  "skipped_non_coupang": 2175,
+  "skipped_non_coupang": 2177,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
