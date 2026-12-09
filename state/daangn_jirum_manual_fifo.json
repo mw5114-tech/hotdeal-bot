@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99498,
-      "source_post_url": "https://t.me/jirum/99498",
-      "original_purchase_url": "https://link.coupang.com/a/jlwDZVpOuW",
-      "source_text": "☆특가 3,480원\n요플레 바이오플레 사과 130ml 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlwDZVpOuW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:02:12+00:00",
-      "title": "요플레 바이오플레 사과 130ml 16개",
-      "sale_price_krw": 3480
-    },
-    {
       "id": 99500,
       "source_post_url": "https://t.me/jirum/99500",
       "original_purchase_url": "https://link.coupang.com/a/jlwKEgaUg0",
@@ -206,12 +197,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99498,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:33:49.910696+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3809,6 +3795,16 @@
       "item_id": "10579451859",
       "vendor_item_id": null,
       "at": "2026-12-09T16:33:32.036136+00:00",
+      "run_id": "48349910030"
+    },
+    "99498": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9A%94%ED%94%8C%EB%A0%88-%EB%B0%94%EC%9D%B4%EC%98%A4%ED%94%8C%EB%A0%88-%EC%82%AC%EA%B3%BC-130ml-8%EA%B0%9C%EC%9E%85-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dpYVpa0j?from=write",
+      "posted_at_utc": "2026-12-09T16:02:12+00:00",
+      "product_id": "130232621",
+      "item_id": "19224724854",
+      "vendor_item_id": null,
+      "at": "2026-12-09T16:34:12.517379+00:00",
       "run_id": "48349910030"
     }
   },
