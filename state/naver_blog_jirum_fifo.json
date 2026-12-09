@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99420,
-  "pending": [],
+  "last_scanned_id": 99421,
+  "pending": [
+    {
+      "id": 99420,
+      "source_message_id": 99420,
+      "source_post_url": "https://t.me/jirum/99420",
+      "original_purchase_url": "https://link.coupang.com/a/jlcpSLvjPg",
+      "title": "키친아트 오페라 계란말이팬 24cm",
+      "source_text": "☆특가 10,000원\n키친아트 오페라 계란말이팬 24cm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlcpSLvjPg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10000,
+      "posted_at_utc": "2026-12-09T11:19:08+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796815575,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9587452972",
+          "item_id": "23271503932",
+          "vendor_item_id": "3000382719"
+        },
+        "run_id": "48290269336"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7788,29 +7812,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99420,
-      "source_message_id": 99420,
-      "source_post_url": "https://t.me/jirum/99420",
-      "original_purchase_url": "https://link.coupang.com/a/jlcpSLvjPg",
-      "title": "키친아트 오페라 계란말이팬 24cm",
-      "source_text": "☆특가 10,000원\n키친아트 오페라 계란말이팬 24cm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlcpSLvjPg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10000,
-      "posted_at_utc": "2026-12-09T11:19:08+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796815575,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9587452972",
-          "item_id": "23271503932",
-          "vendor_item_id": "3000382719"
-        },
-        "run_id": "48290269336"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
