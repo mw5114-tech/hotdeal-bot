@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99365,
-  "pending": [
-    {
-      "id": 99365,
-      "source_post_url": "https://t.me/jirum/99365",
-      "original_purchase_url": "https://link.coupang.com/a/jkW8OzZUjI",
-      "source_text": "16,900원 (아카라이브)\nMOVESPEED T300 100MB/s 고속 마이크로SD카드(64GB)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkW8OzZUjI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T07:46:26+00:00",
-      "title": "MOVESPEED T300 100MB/s 고속 마이크로SD카드(64GB)",
-      "sale_price_krw": 16900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/GW26ykOx5NMlM73f_HYOfyY6UvIzYRCD3DEfpw6owKCjlrGStu9rhwSKHAenE9ogMz4g3HyyPsJc9VFEn91CJ5xkQtjmxk3O0s1IO7Gf1HCLd1H2mS6_XSCXcc-mqvF4sGa9JW1Ow8eRqIaG5uJmpZMkSogWH4CWBFUFDEzb9Zojxidk0Dj_prNSU66w1nlk2nW4q1B19lOtpEf6Yuvh_NoiW9uQTkAe9CfYnZSj6FNITfoHeNHZMYroqUKSgbHUnfq2aAofVGmf0-mq9Ig58TTTdLGNdjPRkmjsCZTB1R-e_YMJ30cxAyZuJML-k5v9gSzKOyVo13xYWpfA4_TrgA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99365,
-    "status": "CLAIMED",
-    "run_id": "48254909045",
-    "at": "2026-12-09T07:48:01.006779+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3237,6 +3220,16 @@
       "vendor_item_id": "88742372084",
       "at": "2026-12-09T07:36:01.662796+00:00",
       "run_id": "48253027242"
+    },
+    "99365": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-MOVESPEED-T300-100MBs-%EA%B3%A0%EC%86%8D-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9CSD%EC%B9%B4%EB%93%9C-U3-V30-d9aBz6Yd?from=write",
+      "posted_at_utc": "2026-12-09T07:46:26+00:00",
+      "product_id": "9658551738",
+      "item_id": "28872442043",
+      "vendor_item_id": "92669499482",
+      "at": "2026-12-09T07:48:23.637633+00:00",
+      "run_id": "48254909045"
     }
   },
   "skipped_non_coupang": 2189,
