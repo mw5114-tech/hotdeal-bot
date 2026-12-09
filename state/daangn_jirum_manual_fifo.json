@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99503,
-      "source_post_url": "https://t.me/jirum/99503",
-      "original_purchase_url": "https://link.coupang.com/a/jlwSLG1VBc",
-      "source_text": "☆특가 3,100원\n푸디버디 부드러운 미니 핫도그 50g 6개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlwSLG1VBc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:05:32+00:00",
-      "title": "푸디버디 부드러운 미니 핫도그 50g 6개입",
-      "sale_price_krw": 3100
-    },
-    {
       "id": 99504,
       "source_post_url": "https://t.me/jirum/99504",
       "original_purchase_url": "https://link.coupang.com/a/jlwVbUB6I0",
@@ -177,12 +168,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99503,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:35:48.487885+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3810,6 +3796,16 @@
       "item_id": "24427234689",
       "vendor_item_id": "91441533229",
       "at": "2026-12-09T16:35:27.775758+00:00",
+      "run_id": "48349910030"
+    },
+    "99503": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%91%B8%EB%94%94%EB%B2%84%EB%94%94-%EB%B6%80%EB%93%9C%EB%9F%AC%EC%9A%B4-%EB%AF%B8%EB%8B%88-%ED%95%AB%EB%8F%84%EA%B7%B8-%EB%83%89%EB%8F%99-50g-6%EA%B0%9C%EC%9E%85-1-45%ED%95%A0%EC%9D%B8-PxqnDlzd?from=write",
+      "posted_at_utc": "2026-12-09T16:05:32+00:00",
+      "product_id": "7623057393",
+      "item_id": "20215040484",
+      "vendor_item_id": null,
+      "at": "2026-12-09T16:36:08.902279+00:00",
       "run_id": "48349910030"
     }
   },
