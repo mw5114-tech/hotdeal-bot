@@ -3,17 +3,6 @@
   "last_scanned_id": 99282,
   "pending": [
     {
-      "id": 99280,
-      "source_message_id": 99280,
-      "source_post_url": "https://t.me/jirum/99280",
-      "original_purchase_url": "https://link.coupang.com/a/jkBcEgpTaK",
-      "title": "과자 15종 세트",
-      "source_text": "22,800원 (아카라이브)\n과자 15종 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkBcEgpTaK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22800,
-      "posted_at_utc": "2026-12-09T02:39:34+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 99281,
       "source_message_id": 99281,
       "source_post_url": "https://t.me/jirum/99281",
@@ -7526,6 +7515,11 @@
     "99269": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-09T02:12:15.163911+00:00"
+    },
+    "99280": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-09T02:47:52.071646+00:00"
     }
   },
   "in_flight": null,
