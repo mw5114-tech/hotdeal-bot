@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99325,
-  "pending": [
-    {
-      "id": 99325,
-      "source_post_url": "https://t.me/jirum/99325",
-      "original_purchase_url": "https://link.coupang.com/a/jkMZHYpJe0",
-      "source_text": "3,450원 (어미새)\n[쿠팡] 참그린 식기세척기 액체세제 920ml 3,450원 무료배송\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkMZHYpJe0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T05:24:29+00:00",
-      "title": "[쿠팡] 참그린 식기세척기 액체세제 920ml 3,450원 무료배송",
-      "sale_price_krw": 3450,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EQCoFaqU7dkJlbRr1gOgDj7tvMIq0B97oLCXYLbAILMVSueJ7Fd01MLARW_5wlxa4fY27f7kXFzwAB4h5H1KdCGXF2CpcPtZE_dMtx4TVpZ_bTq0Nl-fSH_p71_wmELO_iMGdABbydh3sMXyRHo49IHyI17Dea-BfE8ei5Cmq-dmBsQ04gApQUmZapGA7vjiU-aykuo6buoSR9nULNr7uOL9ZpHuNTNCbzFoPYIr1rhWSR8x4h9Q_0pXrMr-_64nW81b763bcgUCqi2n6dZcnJQIputqn8w5AahSyxxXDmJ6tq4QTWmJ0t692u2eOGumE-Lx9tkkLbCbpkrf_i6jFg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99325,
-    "status": "CLAIMED",
-    "run_id": "48235877831",
-    "at": "2026-12-09T05:26:09.398401+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2249,6 +2232,17 @@
       "vendor_item_id": "3912030012",
       "at": "2026-12-09T04:23:19.470648+00:00",
       "run_id": "48227939164",
+      "members_only_verified_before_submit": true
+    },
+    "99325": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B0%B8%EA%B7%B8%EB%A6%B0-%ED%8A%B8%EB%A3%A8%EC%9B%8C%EC%8B%9C-%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0-%EC%95%A1%EC%B2%B4%EC%84%B8%EC%A0%9C-920ml-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-Pk9Gnbxj?from=write",
+      "posted_at_utc": "2026-12-09T05:24:29+00:00",
+      "product_id": "9062524961",
+      "item_id": "26965201982",
+      "vendor_item_id": "74657634508",
+      "at": "2026-12-09T05:26:29.184031+00:00",
+      "run_id": "48235877831",
       "members_only_verified_before_submit": true
     }
   },
