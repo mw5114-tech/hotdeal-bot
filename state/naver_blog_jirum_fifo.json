@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99349,
-  "pending": [
-    {
-      "id": 99346,
-      "source_message_id": 99346,
-      "source_post_url": "https://t.me/jirum/99346",
-      "original_purchase_url": "https://link.coupang.com/a/jkSQYGUdP2",
-      "title": "샌디스크 USB 3.0 플래시 드라이브 CZ410 (64GB)",
-      "source_text": "9,900원 (아카라이브)\n샌디스크 USB 3.0 플래시 드라이브 CZ410 (64GB)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkSQYGUdP2\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-09T06:46:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796799186,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8837782954",
-          "item_id": "25755455630",
-          "vendor_item_id": "92743680343"
-        },
-        "run_id": "48246457849"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6384,6 +6360,10 @@
     "99345": {
       "url": "https://blog.naver.com/mw5114/224509975604",
       "at": "2026-12-09T06:45:20.131176+00:00"
+    },
+    "99346": {
+      "url": "https://blog.naver.com/mw5114/224509990385",
+      "at": "2026-12-09T06:55:41.263544+00:00"
     }
   },
   "skipped": {
@@ -7656,12 +7636,7 @@
       "at": "2026-12-09T06:30:55.783703+00:00"
     }
   },
-  "in_flight": {
-    "id": 99346,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48247307810",
-    "at": "2026-12-09T06:54:59.038169+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
