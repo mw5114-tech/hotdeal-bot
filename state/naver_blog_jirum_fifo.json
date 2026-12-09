@@ -8122,7 +8122,12 @@
       "at": "2026-12-09T22:14:30.499563+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 99568,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "48417965888",
+    "at": "2026-12-09T22:20:41.278583+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
