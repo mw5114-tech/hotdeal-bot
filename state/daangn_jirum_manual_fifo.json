@@ -1,37 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99250,
-  "pending": [
-    {
-      "id": 99247,
-      "source_post_url": "https://t.me/jirum/99247",
-      "original_purchase_url": "https://link.coupang.com/a/jkscpITW5A",
-      "source_text": "9,020원 (어미새)\n롯데웰푸드 초코크런키볼, 76g, 6개, 9,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkscpITW5A\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T00:33:25+00:00",
-      "title": "롯데웰푸드 초코크런키볼, 76g, 6개,",
-      "sale_price_krw": 9020,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Ks6vfFbOFxlDJI0vKtwOb7Fmy7HhuN4l22Ll01Sq0YHYZvGOvkQiG52heK5Kqjv3au6uuVxH05nYZxeFYNtS7f1netNfvqpf84ViFf93_qfjKF2b7kZ6lzhGzdQmg9DC1BfF6uvnYfejftniQWDY0BtfiOlez7J2M-R7BR5lpH_O8QXuIIYU2yyWH7O7-eBBngvJN2Eknth14HOfubwmgChLwFXPG-tnooSuaUj2GjWSkaxAxdgjT3axDK8UTNaj7-ZWtHR6lqhoDly3cZpl5tR_hiYs3iY4r-3DWNW29QDtFnLyWndI_-Rw7m8gwGBDZx3F3T9nEltK7PM_q9WCog.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796776841,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287385251",
-          "item_id": "20390290289"
-        },
-        "run_id": "48197158781"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99247,
-    "status": "CLAIMED",
-    "run_id": "48198155114",
-    "at": "2026-12-09T00:41:14.468336+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2879,6 +2850,16 @@
       "vendor_item_id": "94973096620",
       "at": "2026-12-09T00:39:02.411278+00:00",
       "run_id": "48197768361"
+    },
+    "99247": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%ED%81%AC%EB%9F%B0%ED%82%A4%EB%B3%BC-76g-6%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9GVqGj?from=write",
+      "posted_at_utc": "2026-12-09T00:33:25+00:00",
+      "product_id": "8287385251",
+      "item_id": "20390290289",
+      "vendor_item_id": null,
+      "at": "2026-12-09T00:41:33.434827+00:00",
+      "run_id": "48198155114"
     }
   },
   "skipped_non_coupang": 2121,
