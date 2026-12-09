@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99398,
-  "pending": [
-    {
-      "id": 99398,
-      "source_post_url": "https://t.me/jirum/99398",
-      "original_purchase_url": "https://link.coupang.com/a/jk5FKGjtD2",
-      "source_text": "☆특가 20,040원\n곰곰 국내산 포기김치 4kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jk5FKGjtD2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T09:44:46+00:00",
-      "title": "곰곰 국내산 포기김치 4kg",
-      "sale_price_krw": 20040
-    }
-  ],
-  "in_flight": {
-    "id": 99398,
-    "status": "CLAIMED",
-    "run_id": "48274098824",
-    "at": "2026-12-09T09:46:41.579573+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3375,6 +3360,16 @@
       "vendor_item_id": "96115023469",
       "at": "2026-12-09T09:41:33.186033+00:00",
       "run_id": "48273217303"
+    },
+    "99398": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EA%B5%AD%EB%82%B4%EC%82%B0-%ED%8F%AC%EA%B8%B0-%EA%B9%80%EC%B9%98-4kg-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PMlL7O5A?from=write",
+      "posted_at_utc": "2026-12-09T09:44:46+00:00",
+      "product_id": "344626827",
+      "item_id": "1094728390",
+      "vendor_item_id": null,
+      "at": "2026-12-09T09:47:03.408445+00:00",
+      "run_id": "48274098824"
     }
   },
   "skipped_non_coupang": 2207,
