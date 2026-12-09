@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99428,
+  "last_scanned_id": 99430,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -2389,7 +2389,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1146,
+  "skipped_non_coupang": 1147,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4877,6 +4877,12 @@
       "source_post_url": "https://t.me/jirum/99408",
       "source_title": "쿠팡 지아자 나이트크림 3개",
       "at": "2026-12-09T10:26:22.397261+00:00"
+    },
+    "99430": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99430",
+      "source_title": "(어미새)",
+      "at": "2026-12-09T12:03:13.654641+00:00"
     }
   },
   "skipped_busan_discount": {
