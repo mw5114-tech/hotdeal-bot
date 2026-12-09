@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99424,
-  "pending": [
-    {
-      "id": 99424,
-      "source_post_url": "https://t.me/jirum/99424",
-      "original_purchase_url": "https://link.coupang.com/a/jldcY3HKYS",
-      "source_text": "☆특가 27,800원\n바이오더마 아토덤 피피밤 500ml + 200ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jldcY3HKYS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T11:30:13+00:00",
-      "title": "바이오더마 아토덤 피피밤 500ml + 200ml",
-      "sale_price_krw": 27800
-    }
-  ],
-  "in_flight": {
-    "id": 99424,
-    "status": "CLAIMED",
-    "run_id": "48292008222",
-    "at": "2026-12-09T11:31:47.907766+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3455,6 +3440,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T11:31:08.326806+00:00",
       "run_id": "48291788332"
+    },
+    "99424": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EC%9D%B4%EC%98%A4%EB%8D%94%EB%A7%88-%EC%95%84%ED%86%A0%EB%8D%A4-%ED%94%BC%ED%94%BC%EB%B0%A4-500ml-200ml-%EC%84%B8%ED%8A%B8-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PVpOKybj?from=write",
+      "posted_at_utc": "2026-12-09T11:30:13+00:00",
+      "product_id": "8462817424",
+      "item_id": "24452627058",
+      "vendor_item_id": null,
+      "at": "2026-12-09T11:32:07.201349+00:00",
+      "run_id": "48292008222"
     }
   },
   "skipped_non_coupang": 2223,
