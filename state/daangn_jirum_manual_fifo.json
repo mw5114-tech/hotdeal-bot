@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99321,
-  "pending": [],
+  "last_scanned_id": 99325,
+  "pending": [
+    {
+      "id": 99325,
+      "source_post_url": "https://t.me/jirum/99325",
+      "original_purchase_url": "https://link.coupang.com/a/jkMZHYpJe0",
+      "source_text": "3,450원 (어미새)\n[쿠팡] 참그린 식기세척기 액체세제 920ml 3,450원 무료배송\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkMZHYpJe0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T05:24:29+00:00",
+      "title": "[쿠팡] 참그린 식기세척기 액체세제 920ml 3,450원 무료배송",
+      "sale_price_krw": 3450,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/EQCoFaqU7dkJlbRr1gOgDj7tvMIq0B97oLCXYLbAILMVSueJ7Fd01MLARW_5wlxa4fY27f7kXFzwAB4h5H1KdCGXF2CpcPtZE_dMtx4TVpZ_bTq0Nl-fSH_p71_wmELO_iMGdABbydh3sMXyRHo49IHyI17Dea-BfE8ei5Cmq-dmBsQ04gApQUmZapGA7vjiU-aykuo6buoSR9nULNr7uOL9ZpHuNTNCbzFoPYIr1rhWSR8x4h9Q_0pXrMr-_64nW81b763bcgUCqi2n6dZcnJQIputqn8w5AahSyxxXDmJ6tq4QTWmJ0t692u2eOGumE-Lx9tkkLbCbpkrf_i6jFg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3072,7 +3084,7 @@
       "run_id": "48228285007"
     }
   },
-  "skipped_non_coupang": 2163,
+  "skipped_non_coupang": 2166,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
