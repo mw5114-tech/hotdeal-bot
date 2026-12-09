@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99248,
-  "pending": [],
+  "last_scanned_id": 99250,
+  "pending": [
+    {
+      "id": 99250,
+      "source_post_url": "https://t.me/jirum/99250",
+      "original_purchase_url": "https://link.coupang.com/a/jkst9bzTO0",
+      "source_text": "779,000원 (아카라이브)\nHP옴니북3 16 R5 40 16GB 512GB\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkst9bzTO0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T00:37:24+00:00",
+      "title": "HP옴니북3 16 R5 40 16GB 512GB",
+      "sale_price_krw": 779000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Rbbc7WJM7DCRMAp99HgT0OpfEzj2AryGTwWuSrCRCXcOcgn_N8WQgMfiWHVqjvvsXvp7og9lNAcpHzh6qCiL-xzW5D31v5Qtj9B1irL5Dgpmxwh6pzWJ6qV8ZUcN7b_8ytt8_xG6QfLDohguSgsw3W1hrYXpyg3TYO6aNkGRu9Ra-_I7habZa4fj5LagCtOUQbQIvfR2gc6pgNBvjlKjm56yx-vWJgzy1KAP8HaMWOTAp85FzIPxvqvV6j90CxTWKKrEVqJ_mRkXyPw1S4m-BroCxdKT-ZPWDQM_vV8myIYVW0OvOMU9O2SFKqTYoPrSfUJUsjDaETl1wVZDEs9kbw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2842,7 +2854,7 @@
       "run_id": "48197475197"
     }
   },
-  "skipped_non_coupang": 2120,
+  "skipped_non_coupang": 2121,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
