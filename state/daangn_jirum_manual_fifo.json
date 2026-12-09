@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99375,
-  "pending": [
-    {
-      "id": 99372,
-      "source_post_url": "https://t.me/jirum/99372",
-      "original_purchase_url": "https://link.coupang.com/a/jkZD0rc948",
-      "source_text": "👍대박 11,770원 (30.8% 할인)\n더미식 경상도 소고기뭇국, 350g, 3개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 5,230원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkZD0rc948\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T08:20:24+00:00",
-      "title": "더미식 경상도 소고기뭇국, 350g, 3개",
-      "sale_price_krw": 11770,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796804851,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8960510922",
-          "item_id": "26226166591"
-        },
-        "run_id": "48259984435"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99372,
-    "status": "CLAIMED",
-    "run_id": "48261022368",
-    "at": "2026-12-09T08:28:09.712939+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3297,6 +3270,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T08:25:46.021965+00:00",
       "run_id": "48260597382"
+    },
+    "99372": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%AF%B8%EC%8B%9D-%EA%B2%BD%EC%83%81%EB%8F%84-%EC%86%8C%EA%B3%A0%EA%B8%B0%EB%AD%87%EA%B5%AD-350g-3%EA%B0%9C-30%ED%95%A0%EC%9D%B8-daDGLyaP?from=write",
+      "posted_at_utc": "2026-12-09T08:20:24+00:00",
+      "product_id": "8960510922",
+      "item_id": "26226166591",
+      "vendor_item_id": null,
+      "at": "2026-12-09T08:28:32.747940+00:00",
+      "run_id": "48261022368"
     }
   },
   "skipped_non_coupang": 2193,
