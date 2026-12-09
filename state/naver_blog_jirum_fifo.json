@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99433,
-  "pending": [
-    {
-      "id": 99433,
-      "source_message_id": 99433,
-      "source_post_url": "https://t.me/jirum/99433",
-      "original_purchase_url": "https://link.coupang.com/a/jlgwE305kG",
-      "title": "마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩",
-      "source_text": "☆특가 26,880원 (23.2% 할인)\n마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩\n📌 가격 현황\n- 정상가: 35,000원\n- 할인: 8,120원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlgwE305kG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26880,
-      "posted_at_utc": "2026-12-09T12:16:38+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7831,5 +7820,28 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99433,
+      "source_message_id": 99433,
+      "source_post_url": "https://t.me/jirum/99433",
+      "original_purchase_url": "https://link.coupang.com/a/jlgwE305kG",
+      "title": "마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩",
+      "source_text": "☆특가 26,880원 (23.2% 할인)\n마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩\n📌 가격 현황\n- 정상가: 35,000원\n- 할인: 8,120원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlgwE305kG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 26880,
+      "posted_at_utc": "2026-12-09T12:16:38+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796819037,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9725900476",
+          "item_id": "29104952674"
+        },
+        "run_id": "48300053194"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
