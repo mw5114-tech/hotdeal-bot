@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99509,
-      "source_post_url": "https://t.me/jirum/99509",
-      "original_purchase_url": "https://link.coupang.com/a/jlw3VmEJB6",
-      "source_text": "☆특가 5,980원\n한성기업 프리미엄 김밥 재료세트 440g (10줄 분량)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlw3VmEJB6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:08:03+00:00",
-      "title": "한성기업 프리미엄 김밥 재료세트 440g (10줄 분량)",
-      "sale_price_krw": 5980
-    },
-    {
       "id": 99510,
       "source_post_url": "https://t.me/jirum/99510",
       "original_purchase_url": "https://link.coupang.com/a/jlw9QhvqLc",
@@ -130,12 +121,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99509,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:38:45.063398+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3803,6 +3789,16 @@
       "item_id": "383131363",
       "vendor_item_id": null,
       "at": "2026-12-09T16:38:29.516585+00:00",
+      "run_id": "48349910030"
+    },
+    "99509": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%9C%EC%84%B1%EA%B8%B0%EC%97%85-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EA%B9%80%EB%B0%A5-%EC%9E%AC%EB%A3%8C%EC%84%B8%ED%8A%B8S-440g-1%EC%84%B8%ED%8A%B8-40%ED%95%A0%EC%9D%B8-Pnn9gZVP?from=write",
+      "posted_at_utc": "2026-12-09T16:08:03+00:00",
+      "product_id": "161391931",
+      "item_id": "463575791",
+      "vendor_item_id": null,
+      "at": "2026-12-09T16:39:04.185008+00:00",
       "run_id": "48349910030"
     }
   },
