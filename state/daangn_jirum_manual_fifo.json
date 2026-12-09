@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99478,
-  "pending": [
-    {
-      "id": 99478,
-      "source_post_url": "https://t.me/jirum/99478",
-      "original_purchase_url": "https://link.coupang.com/a/jltBwpYpyu",
-      "source_text": "☆특가 5,090원\n비비고 왕교자 1.05kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltBwpYpyu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:19:39+00:00",
-      "title": "비비고 왕교자 1.05kg",
-      "sale_price_krw": 5090
-    }
-  ],
-  "in_flight": {
-    "id": 99478,
-    "status": "CLAIMED",
-    "run_id": "48335023752",
-    "at": "2026-12-09T15:21:38.689609+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3555,6 +3540,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T15:17:36.919924+00:00",
       "run_id": "48334077085"
+    },
+    "99478": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EC%99%95%EA%B5%90%EC%9E%90-%EB%83%89%EB%8F%99-105kg-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dZ7E3Brj?from=write",
+      "posted_at_utc": "2026-12-09T15:19:39+00:00",
+      "product_id": "158010844",
+      "item_id": "512566621",
+      "vendor_item_id": "4317597095",
+      "at": "2026-12-09T15:21:57.398908+00:00",
+      "run_id": "48335023752"
     }
   },
   "skipped_non_coupang": 2262,
