@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99250,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99247,
+      "source_message_id": 99247,
+      "source_post_url": "https://t.me/jirum/99247",
+      "original_purchase_url": "https://link.coupang.com/a/jkscpITW5A",
+      "title": "롯데웰푸드 초코크런키볼, 76g, 6개,",
+      "source_text": "9,020원 (어미새)\n롯데웰푸드 초코크런키볼, 76g, 6개, 9,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkscpITW5A\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9020,
+      "posted_at_utc": "2026-12-09T00:33:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796776817,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8287385251",
+          "item_id": "20390290289"
+        },
+        "run_id": "48197158781"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7500,28 +7523,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99247,
-      "source_message_id": 99247,
-      "source_post_url": "https://t.me/jirum/99247",
-      "original_purchase_url": "https://link.coupang.com/a/jkscpITW5A",
-      "title": "롯데웰푸드 초코크런키볼, 76g, 6개,",
-      "source_text": "9,020원 (어미새)\n롯데웰푸드 초코크런키볼, 76g, 6개, 9,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkscpITW5A\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9020,
-      "posted_at_utc": "2026-12-09T00:33:25+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796776817,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287385251",
-          "item_id": "20390290289"
-        },
-        "run_id": "48197158781"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
