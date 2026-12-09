@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99479,
-  "pending": [
-    {
-      "id": 99479,
-      "source_post_url": "https://t.me/jirum/99479",
-      "original_purchase_url": "https://link.coupang.com/a/jltOUNj5DU",
-      "source_text": "☆특가 2,610원\n밀도 소화가 잘되는 우유로 만든 쌀식빵 480g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltOUNj5DU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:22:41+00:00",
-      "title": "밀도 소화가 잘되는 우유로 만든 쌀식빵 480g",
-      "sale_price_krw": 2610
-    }
-  ],
-  "in_flight": {
-    "id": 99479,
-    "status": "CLAIMED",
-    "run_id": "48335663150",
-    "at": "2026-12-09T15:24:15.338327+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2423,6 +2408,17 @@
       "vendor_item_id": "4317597095",
       "at": "2026-12-09T15:22:01.863712+00:00",
       "run_id": "48335023752",
+      "members_only_verified_before_submit": true
+    },
+    "99479": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%80%EB%8F%84-%EC%86%8C%ED%99%94%EA%B0%80-%EC%9E%98%EB%90%98%EB%8A%94-%EC%9A%B0%EC%9C%A0%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%8C%80-%EC%8B%9D%EB%B9%B5-480g-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-jbE34ond?from=write",
+      "posted_at_utc": "2026-12-09T15:22:41+00:00",
+      "product_id": "8497210234",
+      "item_id": "24593744863",
+      "vendor_item_id": "91605361117",
+      "at": "2026-12-09T15:24:39.426079+00:00",
+      "run_id": "48335663150",
       "members_only_verified_before_submit": true
     }
   },
