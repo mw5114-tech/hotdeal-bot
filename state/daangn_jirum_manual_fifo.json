@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99496,
-      "source_post_url": "https://t.me/jirum/99496",
-      "original_purchase_url": "https://link.coupang.com/a/jlvzvAJQOa",
-      "source_text": "☆특가 4,130원\n고메 소바바 바삭 황금홀릭 후라이드 순살치킨 375g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlvzvAJQOa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:47:11+00:00",
-      "title": "고메 소바바 바삭 황금홀릭 후라이드 순살치킨 375g",
-      "sale_price_krw": 4130
-    },
-    {
       "id": 99497,
       "source_post_url": "https://t.me/jirum/99497",
       "original_purchase_url": "https://link.coupang.com/a/jlwkoZYjkq",
@@ -224,12 +215,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99496,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:32:35.851715+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3807,6 +3793,16 @@
       "item_id": "7459798706",
       "vendor_item_id": "74750783515",
       "at": "2026-12-09T16:31:53.447345+00:00",
+      "run_id": "48349910030"
+    },
+    "99496": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%86%8C%EB%B0%94%EB%B0%94-%EB%B0%94%EC%82%AD-%ED%99%A9%EA%B8%88%ED%99%80%EB%A6%AD-%ED%9B%84%EB%9D%BC%EC%9D%B4%EB%93%9C-%EC%88%9C%EC%82%B4%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-375g-50%ED%95%A0%EC%9D%B8-A3oR1QyA?from=write",
+      "posted_at_utc": "2026-12-09T15:47:11+00:00",
+      "product_id": "9440621860",
+      "item_id": "28078613618",
+      "vendor_item_id": "95035106901",
+      "at": "2026-12-09T16:32:56.779332+00:00",
       "run_id": "48349910030"
     }
   },
