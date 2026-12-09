@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99492,
+  "last_scanned_id": 99494,
   "pending": [
-    {
-      "id": 99482,
-      "source_message_id": 99482,
-      "source_post_url": "https://t.me/jirum/99482",
-      "original_purchase_url": "https://link.coupang.com/a/jluiFjvQMC",
-      "title": "하리보 메가파티 젤리 14개입",
-      "source_text": "3,490원 (어미새)\n하리보 메가파티 젤리 14개입 3,490원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jluiFjvQMC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3490,
-      "posted_at_utc": "2026-12-09T15:30:26+00:00"
-    },
     {
       "id": 99483,
       "source_message_id": 99483,
@@ -31,6 +21,16 @@
       "source_text": "4,930원 (어미새)\n서울우유 1급A우유, 3L, 1개 4,930원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jluR8cAXcW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 4930,
       "posted_at_utc": "2026-12-09T15:38:31+00:00"
+    },
+    {
+      "id": 99494,
+      "source_message_id": 99494,
+      "source_post_url": "https://t.me/jirum/99494",
+      "original_purchase_url": "https://link.coupang.com/a/jluWw0GFXM",
+      "title": "서울우유 1등급 A우유 3L 1통 농협카드",
+      "source_text": "4,680원 (아카라이브)\n서울우유 1등급 A우유 3L 1통 농협카드\n📦 특가 바로가기\nhttps://link.coupang.com/a/jluWw0GFXM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4680,
+      "posted_at_utc": "2026-12-09T15:39:24+00:00"
     }
   ],
   "published": {
@@ -7897,14 +7897,16 @@
       "claimed_at": "2026-12-09T15:31:16.967962+00:00",
       "source_post_url": "https://t.me/jirum/99479",
       "at": "2026-12-09T15:39:03.642936+00:00"
+    },
+    "99482": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48338959416",
+      "claimed_at": "2026-12-09T15:39:17.001169+00:00",
+      "source_post_url": "https://t.me/jirum/99482",
+      "at": "2026-12-09T15:40:22.520255+00:00"
     }
   },
-  "in_flight": {
-    "id": 99482,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48338959416",
-    "at": "2026-12-09T15:39:17.001169+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
