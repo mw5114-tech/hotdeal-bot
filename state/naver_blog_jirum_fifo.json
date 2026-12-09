@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99343,
-  "pending": [
-    {
-      "id": 99343,
-      "source_message_id": 99343,
-      "source_post_url": "https://t.me/jirum/99343",
-      "original_purchase_url": "https://link.coupang.com/a/jkROdYHEbs",
-      "title": "그린핑거 마이키즈 프레쉬 한교동 에디션 로션, 500ml, 1개",
-      "source_text": "☆특가 9,160원\n그린핑거 마이키즈 프레쉬 한교동 에디션 로션, 500ml, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkROdYHEbs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9160,
-      "posted_at_utc": "2026-12-09T06:30:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6359,6 +6348,10 @@
     "99342": {
       "url": "https://blog.naver.com/mw5114/224509956609",
       "at": "2026-12-09T06:32:12.683838+00:00"
+    },
+    "99343": {
+      "url": "https://blog.naver.com/mw5114/224509958281",
+      "at": "2026-12-09T06:33:25.821114+00:00"
     }
   },
   "skipped": {
@@ -7631,12 +7624,7 @@
       "at": "2026-12-09T06:30:55.783703+00:00"
     }
   },
-  "in_flight": {
-    "id": 99343,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48244251628",
-    "at": "2026-12-09T06:32:38.896574+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
