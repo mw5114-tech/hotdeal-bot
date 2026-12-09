@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99376,
-  "pending": [
-    {
-      "id": 99376,
-      "source_post_url": "https://t.me/jirum/99376",
-      "original_purchase_url": "https://link.coupang.com/a/jk0oNpfxzU",
-      "source_text": "👍대박 4,650원 (35.0% 할인)\n풀무원 롤유부초밥280g, 1개\n📌 가격 현황\n- 정상가: 7,154원\n- 할인: 2,504원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jk0oNpfxzU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T08:30:58+00:00",
-      "title": "풀무원 롤유부초밥280g, 1개",
-      "sale_price_krw": 4650
-    }
-  ],
-  "in_flight": {
-    "id": 99376,
-    "status": "CLAIMED",
-    "run_id": "48261647746",
-    "at": "2026-12-09T08:32:24.945879+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3305,6 +3290,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T08:30:10.951303+00:00",
       "run_id": "48261273475"
+    },
+    "99376": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EB%A1%A4%EC%9C%A0%EB%B6%80%EC%B4%88%EB%B0%A5-280g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-A0nlmeYd?from=write",
+      "posted_at_utc": "2026-12-09T08:30:58+00:00",
+      "product_id": "4354949869",
+      "item_id": "5114358320",
+      "vendor_item_id": "72423875119",
+      "at": "2026-12-09T08:32:44.114644+00:00",
+      "run_id": "48261647746"
     }
   },
   "skipped_non_coupang": 2193,
