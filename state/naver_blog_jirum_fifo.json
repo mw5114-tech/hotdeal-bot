@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99443,
-  "pending": [
-    {
-      "id": 99443,
-      "source_message_id": 99443,
-      "source_post_url": "https://t.me/jirum/99443",
-      "original_purchase_url": "https://link.coupang.com/a/jlieFDlw16",
-      "title": "살림백서 라이스 앤 허브 디퓨저 다우니퓨어코튼 500ml 2개",
-      "source_text": "☆특가 14,900원\n살림백서 라이스 앤 허브 디퓨저 다우니퓨어코튼 500ml 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlieFDlw16\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14900,
-      "posted_at_utc": "2026-12-09T12:40:34+00:00"
-    }
-  ],
+  "last_scanned_id": 99444,
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7795,14 +7784,16 @@
     "99430": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-09T12:03:04.347487+00:00"
+    },
+    "99443": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48303869742",
+      "claimed_at": "2026-12-09T12:42:24.053584+00:00",
+      "source_post_url": "https://t.me/jirum/99443",
+      "at": "2026-12-09T12:42:55.268785+00:00"
     }
   },
-  "in_flight": {
-    "id": 99443,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48303869742",
-    "at": "2026-12-09T12:42:24.053584+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
