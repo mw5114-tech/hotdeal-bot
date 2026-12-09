@@ -10,7 +10,13 @@
       "title": "코다노 트리플 슈레드 피자치즈 1kg 역대특가",
       "source_text": "☆특가 8,500원\n코다노 트리플 슈레드 피자치즈 1kg  역대특가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlwkoZYjkq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 8500,
-      "posted_at_utc": "2026-12-09T15:57:46+00:00"
+      "posted_at_utc": "2026-12-09T15:57:46+00:00",
+      "last_editor_access_failure": {
+        "run_id": "48353438935",
+        "http_status": 401,
+        "at": "2026-12-09T16:48:02.668106+00:00",
+        "submit_attempted": false
+      }
     },
     {
       "id": 99498,
@@ -8294,12 +8300,7 @@
       "at": "2026-12-09T16:47:32.259310+00:00"
     }
   },
-  "in_flight": {
-    "id": 99497,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48353438935",
-    "at": "2026-12-09T16:47:51.522898+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
@@ -8333,5 +8334,10 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [],
+  "naver_auth_block": {
+    "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
+    "detected_at": "2026-12-09T16:48:02.668160+00:00",
+    "reason": "AUTH_REQUIRED"
+  }
 }
