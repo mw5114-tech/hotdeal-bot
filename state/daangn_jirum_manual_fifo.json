@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99244,
-  "pending": [
-    {
-      "id": 99241,
-      "source_post_url": "https://t.me/jirum/99241",
-      "original_purchase_url": "https://link.coupang.com/a/jkrt6g1FWS",
-      "source_text": "8,900원 (아카라이브)\n불닭볶음면 140g, 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkrt6g1FWS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T00:23:26+00:00",
-      "title": "불닭볶음면 140g, 10개",
-      "sale_price_krw": 8900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/BjX3ZTxLlQxkK3JoeMlQj0O3r9eEdgHbO1cnBjBg7SPvGqeNyS4m85qAfN2WNNzEVCf5IHCZbhy8gBkVuQ4ixG1ofnc72pGpIw5EI2yYn021ErvuG391gbZECZkTKO3g3OgULHVNqRPKNGmM0tMYs1Biaq6cJ4BL-F1PN79Q0Z3muuME5yZoE4PrWLKFuviOURtxNB70Gis6u_yxtuaKRoWBn-t1TE_kLdBnii7nwcq_AoZWUTRJMMLj0azZjd5KVvJuOeAU6UwmVhriFsQsFZoHkEUp0sjfSI9yqgAgy601hiAWNnsgEuX2T2M0P99ASBwQg6ANmJEGSsB-J2zd4A.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796776244,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7460681274",
-          "item_id": "20174063477",
-          "vendor_item_id": "84994381134"
-        },
-        "run_id": "48195663185"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99241,
-    "status": "CLAIMED",
-    "run_id": "48196677836",
-    "at": "2026-12-09T00:31:28.545319+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2850,6 +2820,16 @@
       "vendor_item_id": "85510988829",
       "at": "2026-12-09T00:27:23.051592+00:00",
       "run_id": "48195927028"
+    },
+    "99241": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-140g-10%EA%B0%9C-5%ED%95%A0%EC%9D%B8-PBz9kzQP?from=write",
+      "posted_at_utc": "2026-12-09T00:23:26+00:00",
+      "product_id": "7460681274",
+      "item_id": "20174063477",
+      "vendor_item_id": "84994381134",
+      "at": "2026-12-09T00:31:47.063837+00:00",
+      "run_id": "48196677836"
     }
   },
   "skipped_non_coupang": 2118,
