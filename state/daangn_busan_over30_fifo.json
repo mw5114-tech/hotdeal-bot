@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99330,
-  "pending": [],
+  "last_scanned_id": 99333,
+  "pending": [
+    {
+      "id": 99333,
+      "source_post_url": "https://t.me/jirum/99333",
+      "original_purchase_url": "https://link.coupang.com/a/jkP7N0XMEm",
+      "source_text": "☆특가 14,300원\n서울우유 슈레드 모짜렐라 치즈 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkP7N0XMEm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T06:07:12+00:00",
+      "title": "서울우유 슈레드 모짜렐라 치즈 1kg",
+      "sale_price_krw": 14300
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2257,7 +2267,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1091,
+  "skipped_non_coupang": 1093,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
