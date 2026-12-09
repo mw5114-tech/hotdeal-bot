@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99263,
-  "pending": [
-    {
-      "id": 99260,
-      "source_post_url": "https://t.me/jirum/99260",
-      "original_purchase_url": "https://link.coupang.com/a/jkxbNxNNv2",
-      "source_text": "☆특가 6,990원\n농협 EPC 무항생제 인증 특란 1.8kg, 30구, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkxbNxNNv2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T01:42:13+00:00",
-      "title": "농협 EPC 무항생제 인증 특란 1.8kg, 30구, 1개",
-      "sale_price_krw": 6990
-    }
-  ],
-  "in_flight": {
-    "id": 99260,
-    "status": "CLAIMED",
-    "run_id": "48207249854",
-    "at": "2026-12-09T01:45:04.429364+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2159,6 +2144,17 @@
       "vendor_item_id": null,
       "at": "2026-12-09T00:37:36.982599+00:00",
       "run_id": "48197475197",
+      "members_only_verified_before_submit": true
+    },
+    "99260": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%ED%98%91-EPC-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%ED%8A%B9%EB%9E%80-18kg-30%EA%B5%AC-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PMlLVByA?from=write",
+      "posted_at_utc": "2026-12-09T01:42:13+00:00",
+      "product_id": "8641958127",
+      "item_id": "25079886116",
+      "vendor_item_id": null,
+      "at": "2026-12-09T01:45:24.414375+00:00",
+      "run_id": "48207249854",
       "members_only_verified_before_submit": true
     }
   },
