@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99567,
-  "pending": [
-    {
-      "id": 99567,
-      "source_post_url": "https://t.me/jirum/99567",
-      "original_purchase_url": "https://link.coupang.com/a/jlV1PqJBqS",
-      "source_text": "🔥🔥🔥무지성 3,990원 (53.0% 할인)🔥🔥🔥\n[로켓프레시] 풀무원 칼국수 김치\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,489원\n- 할인: 4,499원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlV1PqJBqS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T21:57:25+00:00",
-      "title": "[로켓프레시] 풀무원 칼국수 김치",
-      "sale_price_krw": 3990
-    }
-  ],
-  "in_flight": {
-    "id": 99567,
-    "status": "CLAIMED",
-    "run_id": "48415038496",
-    "at": "2026-12-09T21:59:06.895733+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3956,6 +3941,16 @@
       "vendor_item_id": "86341401184",
       "at": "2026-12-09T21:58:16.198324+00:00",
       "run_id": "48414807304"
+    },
+    "99567": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%B9%BC%EA%B5%AD%EC%88%98-%EA%B9%80%EC%B9%98-400g-1%EA%B0%9C-55%ED%95%A0%EC%9D%B8-Aqq5onMA?from=write",
+      "posted_at_utc": "2026-12-09T21:57:25+00:00",
+      "product_id": "7405926450",
+      "item_id": "19178200045",
+      "vendor_item_id": "86296146304",
+      "at": "2026-12-09T21:59:26.961076+00:00",
+      "run_id": "48415038496"
     }
   },
   "skipped_non_coupang": 2284,
