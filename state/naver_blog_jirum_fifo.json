@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99451,
-  "pending": [
-    {
-      "id": 99451,
-      "source_message_id": 99451,
-      "source_post_url": "https://t.me/jirum/99451",
-      "original_purchase_url": "https://link.coupang.com/a/jljmJN4yGq",
-      "title": "[쿠팡] 20m 신소재 프리미엄 대용량 문풍지 창문 틈새 바람막이 1개 8,900원 (무료)",
-      "source_text": "8,900원 (개드립)\n[쿠팡] 20m 신소재 프리미엄 대용량 문풍지 창문 틈새 바람막이 1개 8,900원 (무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jljmJN4yGq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-09T12:57:25+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "last_scanned_id": 99465,
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7817,6 +7805,18 @@
       "claimed_at": "2026-12-09T12:51:21.215569+00:00",
       "source_post_url": "https://t.me/jirum/99448",
       "at": "2026-12-09T12:58:07.388227+00:00"
+    },
+    "99451": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-09T15:02:11.702389+00:00"
+    },
+    "99433": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-09T15:02:11.703941+00:00"
+    },
+    "99441": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-09T15:02:11.703947+00:00"
     }
   },
   "in_flight": null,
@@ -7853,50 +7853,5 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99433,
-      "source_message_id": 99433,
-      "source_post_url": "https://t.me/jirum/99433",
-      "original_purchase_url": "https://link.coupang.com/a/jlgwE305kG",
-      "title": "마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩",
-      "source_text": "☆특가 26,880원 (23.2% 할인)\n마리끌레르 여성용 코듀로이 배색 카라 퀼팅 패딩\n📌 가격 현황\n- 정상가: 35,000원\n- 할인: 8,120원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlgwE305kG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26880,
-      "posted_at_utc": "2026-12-09T12:16:38+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796819417,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9725900476",
-          "item_id": "29104952674"
-        },
-        "run_id": "48301166672"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99441,
-      "source_message_id": 99441,
-      "source_post_url": "https://t.me/jirum/99441",
-      "original_purchase_url": "https://link.coupang.com/a/jlh8CI9M2C",
-      "title": "타타와 티타임 어쏘티드 쿠키 400g",
-      "source_text": "☆특가 4,400원\n타타와 티타임 어쏘티드 쿠키 400g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlh8CI9M2C\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4400,
-      "posted_at_utc": "2026-12-09T12:39:12+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796820751,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6305587105",
-          "item_id": "13060866981"
-        },
-        "run_id": "48305019003"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
