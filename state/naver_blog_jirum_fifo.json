@@ -1,16 +1,16 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99475,
+  "last_scanned_id": 99476,
   "pending": [
     {
-      "id": 99475,
-      "source_message_id": 99475,
-      "source_post_url": "https://t.me/jirum/99475",
-      "original_purchase_url": "https://link.coupang.com/a/jlsWZCas7o",
-      "title": "하림 닭볶음탕용 닭고기 (냉장) 1kg x 2팩",
-      "source_text": "☆특가 12,180원\n하림 닭볶음탕용 닭고기 (냉장) 1kg x 2팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlsWZCas7o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12180,
-      "posted_at_utc": "2026-12-09T15:10:30+00:00"
+      "id": 99476,
+      "source_message_id": 99476,
+      "source_post_url": "https://t.me/jirum/99476",
+      "original_purchase_url": "https://link.coupang.com/a/jls0WJjbu8",
+      "title": "삼양프레시 너비아니 1kg",
+      "source_text": "☆특가 8,500원\n삼양프레시 너비아니 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jls0WJjbu8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8500,
+      "posted_at_utc": "2026-12-09T15:11:24+00:00"
     }
   ],
   "published": {
@@ -7828,14 +7828,16 @@
     "99441": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-09T15:02:11.703947+00:00"
+    },
+    "99475": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48333036358",
+      "claimed_at": "2026-12-09T15:11:27.546689+00:00",
+      "source_post_url": "https://t.me/jirum/99475",
+      "at": "2026-12-09T15:12:23.326712+00:00"
     }
   },
-  "in_flight": {
-    "id": 99475,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48333036358",
-    "at": "2026-12-09T15:11:27.546689+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
