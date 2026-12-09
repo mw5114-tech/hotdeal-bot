@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99348,
-  "pending": [
-    {
-      "id": 99348,
-      "source_post_url": "https://t.me/jirum/99348",
-      "original_purchase_url": "https://link.coupang.com/a/jkSQYtYUfY",
-      "source_text": "3,960원 (아카라이브)\n크라운 카라멜콘 땅콩, 72g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkSQYtYUfY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:46:33+00:00",
-      "title": "크라운 카라멜콘 땅콩, 72g, 4개",
-      "sale_price_krw": 3960,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/OXloFfsQfdlkrS_dHbO5qimCBRkkclP5BbarD7SryD9309wJ9EZ2p0e3Yn5TcM-MJxyxh8YKBn_UwAR2U_O5VM03aavOoAlu8qFP0BH_75iI615Obkst_6aV9sdEwh7k1pZ4SYcla06IVZLehqEVbQ8jEAX3c27Szaz5JSLyWk6pYa4jPCXi2aWoQ_Zw2uOQ9CRpDqSdmQFZ8YYjd3m3JctWxCq9zedOWpJ-iS9-Dy_YqS5ZSyo3kxoyykgSkAT6rKTb82oBzb7VH0ltkplWJE45rwsFunQITemvBPXAWk-2-2rA1BPJ99UyfI5PCdV0_-lCf_6MmyxfRiX2yie0Fg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99348,
-    "status": "CLAIMED",
-    "run_id": "48246457849",
-    "at": "2026-12-09T06:50:03.199528+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3186,6 +3169,16 @@
       "item_id": "20090045181",
       "vendor_item_id": "87185426020",
       "at": "2026-12-09T06:49:53.524535+00:00",
+      "run_id": "48246457849"
+    },
+    "99348": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4-%EC%B9%B4%EB%9D%BC%EB%A9%9C%EC%BD%98-%EB%95%85%EC%BD%A9-72g-4%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dE3oB6VA?from=write",
+      "posted_at_utc": "2026-12-09T06:46:33+00:00",
+      "product_id": "156443946",
+      "item_id": "17905964911",
+      "vendor_item_id": "85068704777",
+      "at": "2026-12-09T06:50:22.108203+00:00",
       "run_id": "48246457849"
     }
   },
