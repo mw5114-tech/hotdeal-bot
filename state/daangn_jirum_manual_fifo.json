@@ -3,15 +3,6 @@
   "last_scanned_id": 99300,
   "pending": [
     {
-      "id": 99299,
-      "source_post_url": "https://t.me/jirum/99299",
-      "original_purchase_url": "https://link.coupang.com/a/jkEGZQkTwi",
-      "source_text": "☆특가 9,850원\n롯데웰푸드 모짜렐라 치즈스틱 800g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkEGZQkTwi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T03:27:13+00:00",
-      "title": "롯데웰푸드 모짜렐라 치즈스틱 800g",
-      "sale_price_krw": 9850
-    },
-    {
       "id": 99300,
       "source_post_url": "https://t.me/jirum/99300",
       "original_purchase_url": "https://link.coupang.com/a/jkEJOwzLX2",
@@ -21,12 +12,7 @@
       "sale_price_krw": 13600
     }
   ],
-  "in_flight": {
-    "id": 99299,
-    "status": "CLAIMED",
-    "run_id": "48221064725",
-    "at": "2026-12-09T03:29:28.932057+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3024,6 +3010,16 @@
       "vendor_item_id": "4159864529",
       "at": "2026-12-09T03:28:31.503913+00:00",
       "run_id": "48220904672"
+    },
+    "99299": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EB%AA%A8%EC%A7%9C%EB%A0%90%EB%9D%BC-%EC%B9%98%EC%A6%88%EC%8A%A4%ED%8B%B1%EB%83%89%EB%8F%99-800g-1%EA%B0%9C-dQz4pw2j?from=write",
+      "posted_at_utc": "2026-12-09T03:27:13+00:00",
+      "product_id": "2358331274",
+      "item_id": "4093093536",
+      "vendor_item_id": null,
+      "at": "2026-12-09T03:29:52.608232+00:00",
+      "run_id": "48221064725"
     }
   },
   "skipped_non_coupang": 2150,
