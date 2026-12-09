@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99556,
-  "pending": [
-    {
-      "id": 99556,
-      "source_post_url": "https://t.me/jirum/99556",
-      "original_purchase_url": "https://link.coupang.com/a/jlEZMaKDFQ",
-      "source_text": "☆특가 21,880원 (23.2% 할인)\n다향 무항생제 인증 통오리 백숙용 (냉장), 1.6kg, 2개\n📌 가격 현황\n- 정상가: 28,480원\n- 할인: 6,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlEZMaKDFQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T17:59:03+00:00",
-      "title": "다향 무항생제 인증 통오리 백숙용 (냉장), 1.6kg, 2개",
-      "sale_price_krw": 21880,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796839606,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "156688975",
-          "item_id": "27803706064",
-          "vendor_item_id": "86341394750"
-        },
-        "run_id": "48368439471"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99556,
-    "status": "CLAIMED",
-    "run_id": "48369844215",
-    "at": "2026-12-09T18:07:25.123033+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3899,6 +3871,16 @@
       "vendor_item_id": "85916843804",
       "at": "2026-12-09T17:26:12.295828+00:00",
       "run_id": "48361336497"
+    },
+    "99556": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A4%ED%96%A5-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%ED%86%B5%EC%98%A4%EB%A6%AC-%EB%B0%B1%EC%88%99%EC%9A%A9-%EB%83%89%EC%9E%A5-16kg-4%EA%B0%9C-65%ED%95%A0%EC%9D%B8-Aqq5zaRA?from=write",
+      "posted_at_utc": "2026-12-09T17:59:03+00:00",
+      "product_id": "156688975",
+      "item_id": "27803706064",
+      "vendor_item_id": "86341394750",
+      "at": "2026-12-09T18:07:44.554655+00:00",
+      "run_id": "48369844215"
     }
   },
   "skipped_non_coupang": 2282,
