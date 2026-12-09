@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99568,
-  "pending": [],
+  "last_scanned_id": 99571,
+  "pending": [
+    {
+      "id": 99571,
+      "source_post_url": "https://t.me/jirum/99571",
+      "original_purchase_url": "https://link.coupang.com/a/jlZnVl3imG",
+      "source_text": "9,860원 (개드립)\n[쿠팡] 이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개 9,860원 (무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlZnVl3imG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T22:45:25+00:00",
+      "title": "[쿠팡] 이롬 황성주 박사의 국산콩 두유 검은콩, 190ml, 24개 9,860원 (무료)",
+      "sale_price_krw": 9860,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/DKN3zPEOPsgP7mnf3Z1XkZ86P3INkBrlNZjKN7zwUznRS5pXeNt18eNYVz0ZdaFRBeVa-jlazQStVAWLPpgFTEIBWJ0XIKmFTP0CXlC6hlZ56wlkfvxw8SJCe7fcN0QmQaxmb7TOcFZrjlphGueX18Hf67KKk81c1SJ5jB9M_PXBleLvmmM7_mEEPm3gO6XBYBMS-WBDInWB_LZGzLt7shll8FZtXDAOnhEIHtll031ohVpd2LLPH8xeJnt8gMtqBh-xlhzdDXP_kk1vBNlD6F-Bz3ZUNtCkFel8aQfHuhdRGFgt0Ju0gFB8YLdV4qkkRYeSTvdjdXGJHya_pvY1Ag.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3973,7 +3985,7 @@
       "run_id": "48417336292"
     }
   },
-  "skipped_non_coupang": 2284,
+  "skipped_non_coupang": 2286,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4114,6 +4126,13 @@
       "source_title": "비비고 왕교자 1.715kg 1개 10,906원 (NH카드)",
       "posted_at_utc": "2026-12-09T15:30:29+00:00",
       "at": "2026-12-09T16:30:42.240965+00:00"
+    },
+    "99563": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99563",
+      "source_title": "청정원 짜지 않은 리치부어스트, 200g, 1개",
+      "posted_at_utc": "2026-12-09T21:45:28+00:00",
+      "at": "2026-12-09T22:46:14.383613+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -4526,27 +4545,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99563,
-      "source_post_url": "https://t.me/jirum/99563",
-      "original_purchase_url": "https://link.coupang.com/a/jlVaUzRrpI",
-      "source_text": "🔥🔥🔥무지성 2,490원 (50.2% 할인)🔥🔥🔥\n청정원 짜지 않은 리치부어스트, 200g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 2,510원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlVaUzRrpI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T21:45:28+00:00",
-      "title": "청정원 짜지 않은 리치부어스트, 200g, 1개",
-      "sale_price_krw": 2490,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796853585,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8892034680",
-          "item_id": "25959398020"
-        },
-        "run_id": "48414167859"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
