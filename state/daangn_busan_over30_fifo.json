@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99595,
-  "pending": [
-    {
-      "id": 99589,
-      "source_post_url": "https://t.me/jirum/99589",
-      "original_purchase_url": "https://link.coupang.com/a/jl3jFFNlvM",
-      "source_text": "7,120원 (아카라이브)\n모리나가 소금 카라멜 83g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl3jFFNlvM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T23:40:32+00:00",
-      "title": "모리나가 소금 카라멜 83g 3개",
-      "sale_price_krw": 7120,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/BoubY3i5SmZD9CRTavu3wkF32-9ZVGuKKLO4PdztXj0k4LfxaQR3KAIqYlY43Sr8AqpjimWp3kwv9NFRKlB3p8nALSDCtc5j-Nl6IPqt-GA0NT8RGPxeIqw9nn8N5Q4INDsgsRjkIYD_DJTm4CpBFE8awW2cayklAczJSZlgYfELqc-DWzOGPiWt9lUF755Nqz16sFYrksRZVEvIbPxqu_t4EjkT-NZRWLs_KUMlzHoz_Fl2zQmL9K32JKSU38pOJsfsniP4KjpPJWrSN7oiTApaJnorqAdEIMlZwsC_7Mre3Oydd_8StXr0dOnQ8fRBjBAVOUoFREIWA0HX-PI0LQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796860164,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9867602617",
-          "item_id": "27414134821",
-          "vendor_item_id": "94379729663"
-        },
-        "run_id": "48432768296"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9846,6 +9821,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-09T23:49:56.831662+00:00"
+    },
+    "99589": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": null,
+      "reference_source": null,
+      "at": "2026-12-09T23:51:31.613351+00:00"
     }
   },
   "lowchart_deferred": [
