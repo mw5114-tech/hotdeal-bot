@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99292,
-  "pending": [
-    {
-      "id": 99292,
-      "source_message_id": 99292,
-      "source_post_url": "https://t.me/jirum/99292",
-      "original_purchase_url": "https://link.coupang.com/a/jkDqNbCtl6",
-      "title": "제주 레몬 치즈 케익, 200g, 1개",
-      "source_text": "☆특가 4,410원\n제주 레몬 치즈 케익, 200g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkDqNbCtl6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4410,
-      "posted_at_utc": "2026-12-09T03:09:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6279,6 +6268,10 @@
     "99279": {
       "url": "https://blog.naver.com/mw5114/224509667865",
       "at": "2026-12-09T02:47:03.912000+00:00"
+    },
+    "99292": {
+      "url": "https://blog.naver.com/mw5114/224509700148",
+      "at": "2026-12-09T03:12:33.303018+00:00"
     }
   },
   "skipped": {
@@ -7527,12 +7520,7 @@
       "at": "2026-12-09T02:48:51.605848+00:00"
     }
   },
-  "in_flight": {
-    "id": 99292,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48218818306",
-    "at": "2026-12-09T03:11:47.593558+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
