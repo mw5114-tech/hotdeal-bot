@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99311,
-  "pending": [
-    {
-      "id": 99311,
-      "source_message_id": 99311,
-      "source_post_url": "https://t.me/jirum/99311",
-      "original_purchase_url": "https://link.coupang.com/a/jkIlGh8bcW",
-      "title": "히이즈 쉐이빙프로 수염자국 케어 피부보호 저자극 면도크림, 1개, 300ml",
-      "source_text": "23,700원 (아카라이브)\n히이즈 쉐이빙프로 수염자국 케어 피부보호 저자극 면도크림, 1개, 300ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkIlGh8bcW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 23700,
-      "posted_at_utc": "2026-12-09T04:19:25+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7574,6 +7562,11 @@
     "99283": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-09T03:49:08.155264+00:00"
+    },
+    "99311": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-09T04:21:41.262163+00:00"
     }
   },
   "in_flight": null,
