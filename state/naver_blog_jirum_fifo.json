@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99479,
+  "last_scanned_id": 99481,
   "pending": [
-    {
-      "id": 99478,
-      "source_message_id": 99478,
-      "source_post_url": "https://t.me/jirum/99478",
-      "original_purchase_url": "https://link.coupang.com/a/jltBwpYpyu",
-      "title": "비비고 왕교자 1.05kg",
-      "source_text": "☆특가 5,090원\n비비고 왕교자 1.05kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltBwpYpyu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5090,
-      "posted_at_utc": "2026-12-09T15:19:39+00:00"
-    },
     {
       "id": 99479,
       "source_message_id": 99479,
@@ -7873,14 +7863,16 @@
       "claimed_at": "2026-12-09T15:20:44.589999+00:00",
       "source_post_url": "https://t.me/jirum/99477",
       "at": "2026-12-09T15:23:39.499129+00:00"
+    },
+    "99478": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "48335663150",
+      "claimed_at": "2026-12-09T15:23:53.935630+00:00",
+      "source_post_url": "https://t.me/jirum/99478",
+      "at": "2026-12-09T15:31:02.994456+00:00"
     }
   },
-  "in_flight": {
-    "id": 99478,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48335663150",
-    "at": "2026-12-09T15:23:53.935630+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
