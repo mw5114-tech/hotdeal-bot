@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99375,
-  "pending": [
-    {
-      "id": 99374,
-      "source_post_url": "https://t.me/jirum/99374",
-      "original_purchase_url": "https://link.coupang.com/a/jkZIRJpzrM",
-      "source_text": "☆특가 10,700원 (17.7% 할인)\n호호바바 초간편 유모차 접이식 듀얼 컵홀더 3in1 거치대 + 유모차 걸이 2개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 2,300원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkZIRJpzrM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T08:21:30+00:00",
-      "title": "호호바바 초간편 유모차 접이식 듀얼 컵홀더 3in1 거치대 + 유모차 걸이 2개",
-      "sale_price_krw": 10700,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796804950,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9717558046",
-          "item_id": "29078706337"
-        },
-        "run_id": "48260223630"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99374,
-    "status": "CLAIMED",
-    "run_id": "48261273475",
-    "at": "2026-12-09T08:29:50.826531+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3307,6 +3280,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T08:28:32.747940+00:00",
       "run_id": "48261022368"
+    },
+    "99374": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%98%B8%ED%98%B8%EB%B0%94%EB%B0%94-%EC%B4%88%EA%B0%84%ED%8E%B8-%EC%9C%A0%EB%AA%A8%EC%B0%A8-%EC%A0%91%EC%9D%B4%EC%8B%9D-%EB%93%80%EC%96%BC-%EC%BB%B5%ED%99%80%EB%8D%94-3in1-%EA%B1%B0%EC%B9%98%EB%8C%80-20%ED%95%A0%EC%9D%B8-dZ7GOgNj?from=write",
+      "posted_at_utc": "2026-12-09T08:21:30+00:00",
+      "product_id": "9717558046",
+      "item_id": "29078706337",
+      "vendor_item_id": null,
+      "at": "2026-12-09T08:30:10.951303+00:00",
+      "run_id": "48261273475"
     }
   },
   "skipped_non_coupang": 2193,
