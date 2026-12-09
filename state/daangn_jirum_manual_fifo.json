@@ -3,15 +3,6 @@
   "last_scanned_id": 99443,
   "pending": [
     {
-      "id": 99442,
-      "source_post_url": "https://t.me/jirum/99442",
-      "original_purchase_url": "https://link.coupang.com/a/jlic9UA1jo",
-      "source_text": "☆특가 8,450원\n뽀로로 한입갈비만두 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlic9UA1jo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T12:40:13+00:00",
-      "title": "뽀로로 한입갈비만두 500g",
-      "sale_price_krw": 8450
-    },
-    {
       "id": 99443,
       "source_post_url": "https://t.me/jirum/99443",
       "original_purchase_url": "https://link.coupang.com/a/jlieFDlw16",
@@ -21,12 +12,7 @@
       "sale_price_krw": 14900
     }
   ],
-  "in_flight": {
-    "id": 99442,
-    "status": "CLAIMED",
-    "run_id": "48304101267",
-    "at": "2026-12-09T12:42:11.052946+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3484,6 +3470,16 @@
       "vendor_item_id": "85554136090",
       "at": "2026-12-09T11:55:02.485930+00:00",
       "run_id": "48296038196"
+    },
+    "99442": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%BD%80%EB%A1%9C%EB%A1%9C-%ED%95%9C%EC%9E%85%EA%B0%88%EB%B9%84%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-500g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-Aqq50VEA?from=write",
+      "posted_at_utc": "2026-12-09T12:40:13+00:00",
+      "product_id": "7456138318",
+      "item_id": "19423134762",
+      "vendor_item_id": null,
+      "at": "2026-12-09T12:42:30.277326+00:00",
+      "run_id": "48304101267"
     }
   },
   "skipped_non_coupang": 2235,
