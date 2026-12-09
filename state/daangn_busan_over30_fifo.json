@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99256,
-  "pending": [
-    {
-      "id": 99256,
-      "source_post_url": "https://t.me/jirum/99256",
-      "original_purchase_url": "https://link.coupang.com/a/jkwYPRQOFF",
-      "source_text": "☆특가 14,900원 (21.6% 할인)\n아기상어 스마트워치\n📌 가격 현황\n- 정상가: 19,000원\n- 할인: 4,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkwYPRQOFF\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T01:39:17+00:00",
-      "title": "아기상어 스마트워치",
-      "sale_price_krw": 14900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8475,6 +8465,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-09T01:19:53.947134+00:00"
+    },
+    "99256": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-09T01:40:50.885873+00:00"
     }
   },
   "lowchart_deferred": []
