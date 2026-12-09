@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99250,
-  "pending": [],
+  "last_scanned_id": 99254,
+  "pending": [
+    {
+      "id": 99254,
+      "source_post_url": "https://t.me/jirum/99254",
+      "original_purchase_url": "https://link.coupang.com/a/jkvuvC3i9Y",
+      "source_text": "☆특가 10,900원\n지아자 산양유 나이트크림, 50ml, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkvuvC3i9Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T01:18:27+00:00",
+      "title": "지아자 산양유 나이트크림, 50ml, 3개",
+      "sale_price_krw": 10900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2147,7 +2157,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1042,
+  "skipped_non_coupang": 1045,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
