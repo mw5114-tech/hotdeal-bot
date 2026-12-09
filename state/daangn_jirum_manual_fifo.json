@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99585,
-  "pending": [
-    {
-      "id": 99583,
-      "source_post_url": "https://t.me/jirum/99583",
-      "original_purchase_url": "https://link.coupang.com/a/jl152NfTuS",
-      "source_text": "🔥🔥🔥무지성 4,790원 (46.8% 할인)🔥🔥🔥\n파스키에 슬라이스 브리오쉬 (냉동)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 4,210원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl152NfTuS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T23:22:20+00:00",
-      "title": "파스키에 슬라이스 브리오쉬 (냉동)",
-      "sale_price_krw": 4790
-    }
-  ],
-  "in_flight": {
-    "id": 99583,
-    "status": "CLAIMED",
-    "run_id": "48429904501",
-    "at": "2026-12-09T23:23:46.241813+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4066,6 +4051,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T23:21:44.493542+00:00",
       "run_id": "48429511370"
+    },
+    "99583": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%8A%A4%ED%82%A4%EC%97%90-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EB%B8%8C%EB%A6%AC%EC%98%A4%EC%89%AC-%EB%83%89%EB%8F%99-500g-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-PW7p2kqP?from=write",
+      "posted_at_utc": "2026-12-09T23:22:20+00:00",
+      "product_id": "7520501422",
+      "item_id": "19723692357",
+      "vendor_item_id": null,
+      "at": "2026-12-09T23:24:05.886038+00:00",
+      "run_id": "48429904501"
     }
   },
   "skipped_non_coupang": 2292,
