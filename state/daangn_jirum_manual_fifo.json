@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99568,
-  "pending": [
-    {
-      "id": 99568,
-      "source_post_url": "https://t.me/jirum/99568",
-      "original_purchase_url": "https://link.coupang.com/a/jlWXPI7kZw",
-      "source_text": "🔥🔥🔥무지성 4,490원 (51.0% 할인)🔥🔥🔥\n고메 포테이토치즈 핫도그 (냉동)4개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,163원\n- 할인: 4,673원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlWXPI7kZw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T22:10:30+00:00",
-      "title": "고메 포테이토치즈 핫도그 (냉동)4개",
-      "sale_price_krw": 4490
-    }
-  ],
-  "in_flight": {
-    "id": 99568,
-    "status": "CLAIMED",
-    "run_id": "48417336292",
-    "at": "2026-12-09T22:12:08.268947+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3976,6 +3961,16 @@
       "vendor_item_id": "89936480276",
       "at": "2026-12-09T22:02:36.531087+00:00",
       "run_id": "48415674936"
+    },
+    "99568": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%A0%EB%A9%94-%ED%8F%AC%ED%85%8C%EC%9D%B4%ED%86%A0%EC%B9%98%EC%A6%88-%ED%95%AB%EB%8F%84%EA%B7%B8-%EB%83%89%EB%8F%99-100g-4%EA%B0%9C%EC%9E%85-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-d7aRG49A?from=write",
+      "posted_at_utc": "2026-12-09T22:10:30+00:00",
+      "product_id": "1160473650",
+      "item_id": "2137057672",
+      "vendor_item_id": "70135491831",
+      "at": "2026-12-09T22:12:27.935268+00:00",
+      "run_id": "48417336292"
     }
   },
   "skipped_non_coupang": 2284,
