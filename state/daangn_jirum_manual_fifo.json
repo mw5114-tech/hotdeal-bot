@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99363,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99358,
+      "source_post_url": "https://t.me/jirum/99358",
+      "original_purchase_url": "https://link.coupang.com/a/jkVIeRkCSi",
+      "source_text": "11,250원 (어미새)\n아사히 민티아 콜드 스매시 50정 10개세트 11,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkVIeRkCSi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T07:26:25+00:00",
+      "title": "아사히 민티아 콜드 스매시 50정 10개세트",
+      "sale_price_krw": 11250,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/UBZEiVTWclfftLIsFC-VjhmHtKoXxgy_OwZ1F5uHY44aNtyNNHExsh12lsbwlLVTjwYPqo_0lH-8DhLWNMnRY19emTT-FEPF5AZ6vNn8lqCrtQGCPKdubDJ6e3nZzQFMyuD5WZtxBOwzNVZVUD1DBuAFCgYGOO_w6QWv_9ZF6Yj0Be_tf9FDF5g0ZNnToUUdFHNV88cdghHnuhzjZ8E-HitkTcLTTweHRYonVtQFOAu2rj6irclqpkdkAF4WO8AXecQoVnrucLvhiJyNZ0TJFvkbSFLx1DEjIo9uy07b0q8cRHFGlwWKfPBrLPOq8BUsMgmCJeoT6QFv_gCDuCDoPQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796801617,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6175183670",
+          "item_id": "22143138307",
+          "vendor_item_id": "88742372084"
+        },
+        "run_id": "48252070683"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3578,30 +3603,6 @@
           "vendor_item_id": "92743680343"
         },
         "run_id": "48247398319"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99358,
-      "source_post_url": "https://t.me/jirum/99358",
-      "original_purchase_url": "https://link.coupang.com/a/jkVIeRkCSi",
-      "source_text": "11,250원 (어미새)\n아사히 민티아 콜드 스매시 50정 10개세트 11,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkVIeRkCSi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T07:26:25+00:00",
-      "title": "아사히 민티아 콜드 스매시 50정 10개세트",
-      "sale_price_krw": 11250,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/UBZEiVTWclfftLIsFC-VjhmHtKoXxgy_OwZ1F5uHY44aNtyNNHExsh12lsbwlLVTjwYPqo_0lH-8DhLWNMnRY19emTT-FEPF5AZ6vNn8lqCrtQGCPKdubDJ6e3nZzQFMyuD5WZtxBOwzNVZVUD1DBuAFCgYGOO_w6QWv_9ZF6Yj0Be_tf9FDF5g0ZNnToUUdFHNV88cdghHnuhzjZ8E-HitkTcLTTweHRYonVtQFOAu2rj6irclqpkdkAF4WO8AXecQoVnrucLvhiJyNZ0TJFvkbSFLx1DEjIo9uy07b0q8cRHFGlwWKfPBrLPOq8BUsMgmCJeoT6QFv_gCDuCDoPQ.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796801617,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6175183670",
-          "item_id": "22143138307",
-          "vendor_item_id": "88742372084"
-        },
-        "run_id": "48252070683"
       },
       "photo_prepare_failure_count": 1
     }
