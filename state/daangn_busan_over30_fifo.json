@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99297,
-  "pending": [
-    {
-      "id": 99297,
-      "source_post_url": "https://t.me/jirum/99297",
-      "original_purchase_url": "https://link.coupang.com/a/jkEwIQjJlY",
-      "source_text": "☆특가 10,780원\n탐사 반려동물 동결건조 북어 간식 120g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkEwIQjJlY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T03:24:54+00:00",
-      "title": "탐사 반려동물 동결건조 북어 간식 120g",
-      "sale_price_krw": 10780
-    }
-  ],
-  "in_flight": {
-    "id": 99297,
-    "status": "CLAIMED",
-    "run_id": "48220741348",
-    "at": "2026-12-09T03:26:48.480016+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2224,6 +2209,17 @@
       "item_id": "21404387943",
       "vendor_item_id": null,
       "at": "2026-12-09T03:26:14.221537+00:00",
+      "run_id": "48220741348",
+      "members_only_verified_before_submit": true
+    },
+    "99297": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%83%90%EC%82%AC-%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC-%EB%8F%99%EA%B2%B0%EA%B1%B4%EC%A1%B0-%EA%B0%84%EC%8B%9D-%EB%B6%81%EC%96%B4-120g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-ARO3Np3P?from=write",
+      "posted_at_utc": "2026-12-09T03:24:54+00:00",
+      "product_id": "7123888002",
+      "item_id": "17843708093",
+      "vendor_item_id": null,
+      "at": "2026-12-09T03:27:10.754228+00:00",
       "run_id": "48220741348",
       "members_only_verified_before_submit": true
     }
