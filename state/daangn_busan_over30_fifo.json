@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99334,
-  "pending": [
-    {
-      "id": 99334,
-      "source_post_url": "https://t.me/jirum/99334",
-      "original_purchase_url": "https://link.coupang.com/a/jkP9EDEvSK",
-      "source_text": "☆특가 7,350원\n샐러디 통밀 올리브 치아바타 690g 6개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkP9EDEvSK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:07:37+00:00",
-      "title": "샐러디 통밀 올리브 치아바타 690g 6개입",
-      "sale_price_krw": 7350
-    }
-  ],
-  "in_flight": {
-    "id": 99334,
-    "status": "CLAIMED",
-    "run_id": "48241427436",
-    "at": "2026-12-09T06:09:52.388058+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2269,6 +2254,17 @@
       "vendor_item_id": "95827769628",
       "at": "2026-12-09T05:55:55.940537+00:00",
       "run_id": "48239642391",
+      "members_only_verified_before_submit": true
+    },
+    "99334": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%90%EB%9F%AC%EB%94%94-%ED%86%B5%EB%B0%80-%EA%B0%80%EB%93%9D-%EC%AB%84%EA%B9%83%ED%95%9C-%EC%98%AC%EB%A6%AC%EB%B8%8C-%EC%B9%98%EC%95%84%EB%B0%94%ED%83%80-6%EA%B0%9C%EC%9E%85-%EB%83%89%EB%8F%99-6-35%ED%95%A0%EC%9D%B8-PW7qKg4P?from=write",
+      "posted_at_utc": "2026-12-09T06:07:37+00:00",
+      "product_id": "9252211443",
+      "item_id": "27366853271",
+      "vendor_item_id": null,
+      "at": "2026-12-09T06:10:13.568171+00:00",
+      "run_id": "48241427436",
       "members_only_verified_before_submit": true
     }
   },
