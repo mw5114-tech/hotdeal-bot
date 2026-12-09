@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99417,
-  "pending": [],
+  "last_scanned_id": 99420,
+  "pending": [
+    {
+      "id": 99420,
+      "source_post_url": "https://t.me/jirum/99420",
+      "original_purchase_url": "https://link.coupang.com/a/jlcpSLvjPg",
+      "source_text": "☆특가 10,000원\n키친아트 오페라 계란말이팬 24cm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlcpSLvjPg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T11:19:08+00:00",
+      "title": "키친아트 오페라 계란말이팬 24cm",
+      "sale_price_krw": 10000
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2378,7 +2388,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1141,
+  "skipped_non_coupang": 1143,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
