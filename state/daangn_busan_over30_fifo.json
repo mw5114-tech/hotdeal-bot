@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99395,
-  "pending": [
-    {
-      "id": 99395,
-      "source_post_url": "https://t.me/jirum/99395",
-      "original_purchase_url": "https://link.coupang.com/a/jk47bNJBNQ",
-      "source_text": "👍대박 180,600원 (39.0% 할인)\n마이디어 인덕션 3구 방문설치\n📌 가격 현황\n- 정상가: 296,066원\n- 할인: 115,466원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jk47bNJBNQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T09:36:58+00:00",
-      "title": "마이디어 인덕션 3구 방문설치",
-      "sale_price_krw": 180600
-    }
-  ],
-  "in_flight": {
-    "id": 99395,
-    "status": "CLAIMED",
-    "run_id": "48272699548",
-    "at": "2026-12-09T09:38:15.722488+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2346,6 +2331,17 @@
       "vendor_item_id": "72423875119",
       "at": "2026-12-09T08:32:42.696747+00:00",
       "run_id": "48261647746",
+      "members_only_verified_before_submit": true
+    },
+    "99395": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9D%B4%EB%94%94%EC%96%B4-%EC%9D%B8%EB%8D%95%EC%85%98-3%EA%B5%AC-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-MIR-W3400WH-%EC%9D%BC%EB%B0%98%ED%98%95-40%ED%95%A0%EC%9D%B8-A3obx4yA?from=write",
+      "posted_at_utc": "2026-12-09T09:36:58+00:00",
+      "product_id": "9122090891",
+      "item_id": "26833144975",
+      "vendor_item_id": "93803187698",
+      "at": "2026-12-09T09:38:36.394800+00:00",
+      "run_id": "48272699548",
       "members_only_verified_before_submit": true
     }
   },
