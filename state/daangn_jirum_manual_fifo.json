@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99304,
-  "pending": [
-    {
-      "id": 99304,
-      "source_post_url": "https://t.me/jirum/99304",
-      "original_purchase_url": "https://link.coupang.com/a/jkF5D7PFim",
-      "source_text": "🔥🔥🔥무지성 60,000원 (46.0% 할인)🔥🔥🔥\n삼천리자전거 스카바 500 접이식 킥보드\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 111,111원\n- 할인: 51,111원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkF5D7PFim\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T03:46:46+00:00",
-      "title": "삼천리자전거 스카바 500 접이식 킥보드",
-      "sale_price_krw": 60000
-    }
-  ],
-  "in_flight": {
-    "id": 99304,
-    "status": "CLAIMED",
-    "run_id": "48223511652",
-    "at": "2026-12-09T03:48:17.883253+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3045,6 +3030,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T03:36:34.091081+00:00",
       "run_id": "48222071788"
+    },
+    "99304": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%B2%9C%EB%A6%AC%EC%9E%90%EC%A0%84%EA%B1%B0-%EC%8A%A4%EC%B9%B4%EB%B0%94-500-%EC%A0%91%EC%9D%B4%EC%8B%9D-%ED%82%A5%EB%B3%B4%EB%93%9C-%EB%B8%94%EB%9E%99-1%EA%B0%9C-j8a662zA?from=write",
+      "posted_at_utc": "2026-12-09T03:46:46+00:00",
+      "product_id": "5202673742",
+      "item_id": "400482021",
+      "vendor_item_id": "74546424461",
+      "at": "2026-12-09T03:48:39.555927+00:00",
+      "run_id": "48223511652"
     }
   },
   "skipped_non_coupang": 2152,
