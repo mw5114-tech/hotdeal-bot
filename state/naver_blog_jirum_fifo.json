@@ -7830,7 +7830,12 @@
       "at": "2026-12-09T15:02:11.703947+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 99475,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "48333036358",
+    "at": "2026-12-09T15:11:27.546689+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
