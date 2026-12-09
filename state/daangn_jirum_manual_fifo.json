@@ -3,15 +3,6 @@
   "last_scanned_id": 99524,
   "pending": [
     {
-      "id": 99512,
-      "source_post_url": "https://t.me/jirum/99512",
-      "original_purchase_url": "https://link.coupang.com/a/jlxserSFfE",
-      "source_text": "☆특가 4,830원\n동원 딤섬 부추창펀 390g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlxserSFfE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T16:13:32+00:00",
-      "title": "동원 딤섬 부추창펀 390g 2개",
-      "sale_price_krw": 4830
-    },
-    {
       "id": 99513,
       "source_post_url": "https://t.me/jirum/99513",
       "original_purchase_url": "https://link.coupang.com/a/jlxs6np36a",
@@ -110,12 +101,7 @@
       "sale_price_krw": 2790
     }
   ],
-  "in_flight": {
-    "id": 99512,
-    "status": "CLAIMED",
-    "run_id": "48349910030",
-    "at": "2026-12-09T16:39:42.876553+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3793,6 +3779,16 @@
       "item_id": "463575791",
       "vendor_item_id": null,
       "at": "2026-12-09T16:39:04.185008+00:00",
+      "run_id": "48349910030"
+    },
+    "99512": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%99%EC%9B%90-%EB%94%A4%EC%84%AC-%EB%B6%80%EC%B6%94%EC%B0%BD%ED%8E%80-%EB%83%89%EB%8F%99-390g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-jvOE05oA?from=write",
+      "posted_at_utc": "2026-12-09T16:13:32+00:00",
+      "product_id": "8746777432",
+      "item_id": "24607892481",
+      "vendor_item_id": "91619254598",
+      "at": "2026-12-09T16:40:02.817724+00:00",
       "run_id": "48349910030"
     }
   },
