@@ -3,17 +3,6 @@
   "last_scanned_id": 99311,
   "pending": [
     {
-      "id": 99309,
-      "source_post_url": "https://t.me/jirum/99309",
-      "original_purchase_url": "https://link.coupang.com/a/jkIhf5MGC4",
-      "source_text": "2,930원 (루리웹)\n[쿠팡] 불닭 소스 오리지널 200g 1통 (2,930원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkIhf5MGC4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T04:18:25+00:00",
-      "title": "[쿠팡] 불닭 소스 오리지널 200g 1통 (2,930원/무료)",
-      "sale_price_krw": 2930,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IyRSITLup-TSLv29hHDAHvPV2gxrYIqTBeYf04HFUbWcW0WTTYU_I72O1JqLurwx-6QUBym3B0jkKYvcbqwCa7rb5OI0Ns_X2WIS54UXB0QqBoq_QA5pJd4mzHsvcyd0NwWI8uqBlKlp6Cqo6atgCPHFzxm2GpRtghRqSx4t-mZE6TxtOeBYMT0uVHMTGJQRrK61dks1JVQKWMyjtDGtAJRpR2p0JGVoyRlyg41ChFkb1GeFo3NWoFniOwqHdJLUSI6vSY_ipthtnYtKmVdN4V2Lk48lrwJNUQHsypVdz6oKLpa0ua6TZG_Hx5mkyOtFmy1ynGxHy7his2JegAtfag.jpg"
-    },
-    {
       "id": 99311,
       "source_post_url": "https://t.me/jirum/99311",
       "original_purchase_url": "https://link.coupang.com/a/jkIlGh8bcW",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/I6p7sH6L0a2k8tPgqmvIYSHOY2XMvM-16so0AVB9h4s4DKoEDSSQG7JqJGWNKyMOxmJRi7pAjMgd4IO9UvxRb_K-iDdO7I5IwM75BE4HRAaAw4n2dANUuOUaCcpLu0133KjGqW_1Q48ozGrvzeSYh_kiw8gTGJj7EzO6ECd9sqkokQW3XvE8WoE5fY5wviG1OhP_qmmtlEIbNGspAVgqUY2GmTyGj-ir-SfvHCaP7BZBbN8Enun7tgNJiQWX3UnSLvcolkdtqCoHIGFoDbPkLYqHRhaKdk5ZWo8DgXCXHjeDXUXacrDjx0ixDnpbg6qO-nbW_sFAG5hq37W0xr_i5Q.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99309,
-    "status": "CLAIMED",
-    "run_id": "48227585093",
-    "at": "2026-12-09T04:20:47.884180+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3068,6 +3052,16 @@
       "vendor_item_id": "74546424461",
       "at": "2026-12-09T03:48:39.555927+00:00",
       "run_id": "48223511652"
+    },
+    "99309": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%88%EB%8B%AD-%EC%86%8C%EC%8A%A4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-200g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-PmvGmMxd?from=write",
+      "posted_at_utc": "2026-12-09T04:18:25+00:00",
+      "product_id": "309382251",
+      "item_id": "975247318",
+      "vendor_item_id": null,
+      "at": "2026-12-09T04:21:05.575631+00:00",
+      "run_id": "48227585093"
     }
   },
   "skipped_non_coupang": 2156,
