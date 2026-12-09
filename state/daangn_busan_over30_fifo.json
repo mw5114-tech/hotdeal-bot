@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99579,
-  "pending": [
-    {
-      "id": 99579,
-      "source_post_url": "https://t.me/jirum/99579",
-      "original_purchase_url": "https://link.coupang.com/a/jl1yM2dNjU",
-      "source_text": "❤️초대박 4,980원 (44.7% 할인)\n롯데웰푸드 참치마요 삼각김밥 3개입\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 4,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl1yM2dNjU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T23:14:49+00:00",
-      "title": "롯데웰푸드 참치마요 삼각김밥 3개입",
-      "sale_price_krw": 4980
-    }
-  ],
-  "in_flight": {
-    "id": 99579,
-    "status": "CLAIMED",
-    "run_id": "48428689366",
-    "at": "2026-12-09T23:16:41.461357+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2852,6 +2837,17 @@
       "vendor_item_id": null,
       "at": "2026-12-09T23:15:29.112712+00:00",
       "run_id": "48428411899",
+      "members_only_verified_before_submit": true
+    },
+    "99579": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%B0%B8%EC%B9%98%EB%A7%88%EC%9A%94-%EC%82%BC%EA%B0%81%EA%B9%80%EB%B0%A5-3%EA%B0%9C%EC%9E%85-330g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-A0nvXvyd?from=write",
+      "posted_at_utc": "2026-12-09T23:14:49+00:00",
+      "product_id": "8687721625",
+      "item_id": "25265607590",
+      "vendor_item_id": null,
+      "at": "2026-12-09T23:17:08.961762+00:00",
+      "run_id": "48428689366",
       "members_only_verified_before_submit": true
     }
   },
