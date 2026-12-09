@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99243,
-  "pending": [
-    {
-      "id": 99243,
-      "source_post_url": "https://t.me/jirum/99243",
-      "original_purchase_url": "https://link.coupang.com/a/jkryuQVSP6",
-      "source_text": "15,600원 (아카라이브)\n티로그 납작복숭아 아이스티 홍차 제로, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkryuQVSP6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T00:24:29+00:00",
-      "title": "티로그 납작복숭아 아이스티 홍차 제로, 500ml, 24개",
-      "sale_price_krw": 15600,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jFXAPoHXumwlXI-hnl5fzscw5SJS04_Xo5GltiZxyQXrQMDffdbOA9789aMotN2KxQlztnWLZ08L1sXlwTe8lf3xZceKPqFol4owDdoZX1O8_v5T_TYoGGMhlYRoDa3M-Zh_BKMrRRK4s2M2dpY-J1P37tNDzGCA0aCgFKHhRz-GQhqqmDG0YNfGmSezbNNI2CPewZnbg6cHr46UBQw9Dk6WvZI9WtMdQst0o-AoXaRWfjcXcp0rgxeexdOulyLMzMKMwOjOFMZD43W_K8WUMEdzMsm00ou2A4_8bPkGgg0JySeNmnaCnxdomvqC0E3qG-wSG9d5dG6CjDYiGn7muA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99243,
-    "status": "CLAIMED",
-    "run_id": "48195927028",
-    "at": "2026-12-09T00:27:05.691566+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2826,6 +2809,16 @@
       "item_id": "18786976311",
       "vendor_item_id": "85918208946",
       "at": "2026-12-09T00:26:59.590466+00:00",
+      "run_id": "48195927028"
+    },
+    "99243": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8B%B0%EB%A1%9C%EA%B7%B8-%EB%82%A9%EC%9E%91%EB%B3%B5%EC%88%AD%EC%95%84-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%8B%B0-%ED%99%8D%EC%B0%A8-%EC%A0%9C%EB%A1%9C-500ml-24%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PVpYQzpj?from=write",
+      "posted_at_utc": "2026-12-09T00:24:29+00:00",
+      "product_id": "7683406470",
+      "item_id": "18357701518",
+      "vendor_item_id": "85510988829",
+      "at": "2026-12-09T00:27:23.051592+00:00",
       "run_id": "48195927028"
     }
   },
