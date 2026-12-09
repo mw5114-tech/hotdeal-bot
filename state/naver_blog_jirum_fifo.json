@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99250,
-  "pending": [
-    {
-      "id": 99250,
-      "source_message_id": 99250,
-      "source_post_url": "https://t.me/jirum/99250",
-      "original_purchase_url": "https://link.coupang.com/a/jkst9bzTO0",
-      "title": "HP옴니북3 16 R5 40 16GB 512GB",
-      "source_text": "779,000원 (아카라이브)\nHP옴니북3 16 R5 40 16GB 512GB\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkst9bzTO0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 779000,
-      "posted_at_utc": "2026-12-09T00:37:24+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6243,6 +6232,10 @@
     "99248": {
       "url": "https://blog.naver.com/mw5114/224509495638",
       "at": "2026-12-09T00:38:05.111547+00:00"
+    },
+    "99250": {
+      "url": "https://blog.naver.com/mw5114/224509497229",
+      "at": "2026-12-09T00:39:31.603295+00:00"
     }
   },
   "skipped": {
@@ -7473,12 +7466,7 @@
       "at": "2026-12-09T00:08:54.200203+00:00"
     }
   },
-  "in_flight": {
-    "id": 99250,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48197768361",
-    "at": "2026-12-09T00:38:41.154274+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
