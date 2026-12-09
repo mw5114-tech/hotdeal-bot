@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99411,
-  "pending": [],
+  "last_scanned_id": 99417,
+  "pending": [
+    {
+      "id": 99417,
+      "source_post_url": "https://t.me/jirum/99417",
+      "original_purchase_url": "https://link.coupang.com/a/jlaI8pyh0D",
+      "source_text": "👍대박 11,550원 (32.0% 할인)\n삼진어묵 꼬치사각 (냉동)1.016kg, 1개\n📌 가격 현황\n- 정상가: 16,985원\n- 할인: 5,435원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlaI8pyh0D\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T10:55:30+00:00",
+      "title": "삼진어묵 꼬치사각 (냉동)1.016kg, 1개",
+      "sale_price_krw": 11550
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2367,7 +2377,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1136,
+  "skipped_non_coupang": 1141,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
