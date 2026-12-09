@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99345,
-  "pending": [
-    {
-      "id": 99345,
-      "source_post_url": "https://t.me/jirum/99345",
-      "original_purchase_url": "https://link.coupang.com/a/jkSDTLkCXs",
-      "source_text": "☆특가 6,250원\n오뚜기 피자 이딸리아나 페퍼로니 살시챠 358g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkSDTLkCXs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:42:25+00:00",
-      "title": "오뚜기 피자 이딸리아나 페퍼로니 살시챠 358g",
-      "sale_price_krw": 6250
-    }
-  ],
-  "in_flight": {
-    "id": 99345,
-    "status": "CLAIMED",
-    "run_id": "48245851960",
-    "at": "2026-12-09T06:43:58.177816+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3164,6 +3149,16 @@
       "item_id": "29070548923",
       "vendor_item_id": "95996735895",
       "at": "2026-12-09T06:43:46.657633+00:00",
+      "run_id": "48245851960"
+    },
+    "99345": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%ED%94%BC%EC%9E%90-%EC%9D%B4%EB%94%B8%EB%A6%AC%EC%95%84%EB%82%98-%ED%8E%98%ED%8D%BC%EB%A1%9C%EB%8B%88-%EC%82%B4%EC%8B%9C%EC%B1%A0-%EB%83%89%EB%8F%99-358g-25%ED%95%A0%EC%9D%B8-jKalQvqP?from=write",
+      "posted_at_utc": "2026-12-09T06:42:25+00:00",
+      "product_id": "9378001009",
+      "item_id": "27839515215",
+      "vendor_item_id": "94799005666",
+      "at": "2026-12-09T06:44:17.993488+00:00",
       "run_id": "48245851960"
     }
   },
