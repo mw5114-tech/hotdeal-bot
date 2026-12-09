@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99294,
-  "pending": [
-    {
-      "id": 99294,
-      "source_post_url": "https://t.me/jirum/99294",
-      "original_purchase_url": "https://link.coupang.com/a/jkD4v1otuC",
-      "source_text": "🔥🔥🔥무지성 3,750원 (46.4% 할인)🔥🔥🔥\nCJ 바삭칩 트러플향 고단백 쌀과자 45g 3개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 3,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkD4v1otuC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T03:18:32+00:00",
-      "title": "CJ 바삭칩 트러플향 고단백 쌀과자 45g 3개",
-      "sale_price_krw": 3750
-    }
-  ],
-  "in_flight": {
-    "id": 99294,
-    "status": "CLAIMED",
-    "run_id": "48219866696",
-    "at": "2026-12-09T03:19:49.391376+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2964,6 +2949,16 @@
       "item_id": "2315369851",
       "vendor_item_id": null,
       "at": "2026-12-09T03:19:44.926468+00:00",
+      "run_id": "48219866696"
+    },
+    "99294": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-CJ-%EB%B0%94%EC%82%AD%EC%B9%A9-%ED%8A%B8%EB%9F%AC%ED%94%8C%ED%96%A5-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EC%8C%80%EA%B3%BC%EC%9E%90-45g-3%EA%B0%9C-50%ED%95%A0%EC%9D%B8-d7a3DEaA?from=write",
+      "posted_at_utc": "2026-12-09T03:18:32+00:00",
+      "product_id": "8405375805",
+      "item_id": "24304459590",
+      "vendor_item_id": null,
+      "at": "2026-12-09T03:20:08.285312+00:00",
       "run_id": "48219866696"
     }
   },
