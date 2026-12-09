@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99411,
-  "pending": [
-    {
-      "id": 99411,
-      "source_post_url": "https://t.me/jirum/99411",
-      "original_purchase_url": "https://link.coupang.com/a/jk8VUJ7W5A",
-      "source_text": "6,700원 (아카라이브)\nMODOOJ 초코킥, 15g, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jk8VUJ7W5A\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T10:31:26+00:00",
-      "title": "MODOOJ 초코킥, 15g, 30개",
-      "sale_price_krw": 6700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/pDeHqX3R5CpcwUlO42p8zdXaR1wePLHkgVQAhrVtEEBkPwxt8QCfOfqy8_H2VpoWG6jc4A_6tPD4HT7f5jFSpxNbTKcj6myjEfp6Rlca4S1ZwbtO_XYnSu-MbO4QOoP8oTKlYxd4BZI0O5Il6nFf4e7t7CiuoLdIg541mWaK8VjhMKFkqy_dAOYMjkYxheX65cajyzgzsgbWJ9GoL0aQVaQlqT6nOztc7vSzGoSJaIfARy_MNuUjIRSDRkApPb7li_zAzbI0yJDb-Ag011GeoyrDe6LyI5od7J4OnKFehU_26iXLf8E7C3tbmKTp7UYiWYaN-eT5WgklvNDj71BFdQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99411,
-    "status": "CLAIMED",
-    "run_id": "48282067852",
-    "at": "2026-12-09T10:32:44.458712+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3407,6 +3390,16 @@
       "vendor_item_id": "3000233225",
       "at": "2026-12-09T10:26:53.334986+00:00",
       "run_id": "48281024468"
+    },
+    "99411": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-MODOOJ-%EC%B4%88%EC%BD%94%ED%82%A5-15g-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9GN4Gj?from=write",
+      "posted_at_utc": "2026-12-09T10:31:26+00:00",
+      "product_id": "8774356123",
+      "item_id": "25675337841",
+      "vendor_item_id": "96177835299",
+      "at": "2026-12-09T10:33:04.737080+00:00",
+      "run_id": "48282067852"
     }
   },
   "skipped_non_coupang": 2215,
