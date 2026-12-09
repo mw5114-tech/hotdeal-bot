@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99582,
-  "pending": [
-    {
-      "id": 99582,
-      "source_post_url": "https://t.me/jirum/99582",
-      "original_purchase_url": "https://link.coupang.com/a/jl1VhC5QLk",
-      "source_text": "🔥🔥🔥무지성 3,560원 (55.5% 할인)🔥🔥🔥\n사옹원 프리미엄 해물파전 (냉동)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,000원\n- 할인: 4,440원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl1VhC5QLk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T23:19:54+00:00",
-      "title": "사옹원 프리미엄 해물파전 (냉동)",
-      "sale_price_krw": 3560
-    }
-  ],
-  "in_flight": {
-    "id": 99582,
-    "status": "CLAIMED",
-    "run_id": "48429511370",
-    "at": "2026-12-09T23:21:26.979705+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2874,6 +2859,17 @@
       "vendor_item_id": null,
       "at": "2026-12-09T23:19:41.864875+00:00",
       "run_id": "48429167526",
+      "members_only_verified_before_submit": true
+    },
+    "99582": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%98%B9%EC%9B%90-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%ED%95%B4%EB%AC%BC%ED%8C%8C%EC%A0%84-%EB%83%89%EB%8F%99-300g-2%EA%B0%9C-55%ED%95%A0%EC%9D%B8-PVpOy6vj?from=write",
+      "posted_at_utc": "2026-12-09T23:19:54+00:00",
+      "product_id": "8626762125",
+      "item_id": "25042414928",
+      "vendor_item_id": null,
+      "at": "2026-12-09T23:21:46.570838+00:00",
+      "run_id": "48429511370",
       "members_only_verified_before_submit": true
     }
   },
