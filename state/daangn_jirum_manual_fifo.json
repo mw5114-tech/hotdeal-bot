@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99428,
+  "last_scanned_id": 99430,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -3462,7 +3462,7 @@
       "run_id": "48296038196"
     }
   },
-  "skipped_non_coupang": 2225,
+  "skipped_non_coupang": 2226,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3773,6 +3773,12 @@
       "source_post_url": "https://t.me/jirum/99425",
       "source_title": "[쿠팡] 제주 타이벡 조생 감귤 10kg 23,900원 (무료배송)",
       "at": "2026-12-09T11:33:51.451849+00:00"
+    },
+    "99430": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99430",
+      "source_title": "(어미새)",
+      "at": "2026-12-09T12:03:11.749201+00:00"
     }
   },
   "single_test_repost_20261103": {
