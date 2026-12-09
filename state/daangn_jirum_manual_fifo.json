@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99244,
-  "pending": [],
+  "last_scanned_id": 99247,
+  "pending": [
+    {
+      "id": 99247,
+      "source_post_url": "https://t.me/jirum/99247",
+      "original_purchase_url": "https://link.coupang.com/a/jkscpITW5A",
+      "source_text": "9,020원 (어미새)\n롯데웰푸드 초코크런키볼, 76g, 6개, 9,020원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkscpITW5A\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T00:33:25+00:00",
+      "title": "롯데웰푸드 초코크런키볼, 76g, 6개,",
+      "sale_price_krw": 9020,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Ks6vfFbOFxlDJI0vKtwOb7Fmy7HhuN4l22Ll01Sq0YHYZvGOvkQiG52heK5Kqjv3au6uuVxH05nYZxeFYNtS7f1netNfvqpf84ViFf93_qfjKF2b7kZ6lzhGzdQmg9DC1BfF6uvnYfejftniQWDY0BtfiOlez7J2M-R7BR5lpH_O8QXuIIYU2yyWH7O7-eBBngvJN2Eknth14HOfubwmgChLwFXPG-tnooSuaUj2GjWSkaxAxdgjT3axDK8UTNaj7-ZWtHR6lqhoDly3cZpl5tR_hiYs3iY4r-3DWNW29QDtFnLyWndI_-Rw7m8gwGBDZx3F3T9nEltK7PM_q9WCog.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2832,7 +2844,7 @@
       "run_id": "48196677836"
     }
   },
-  "skipped_non_coupang": 2118,
+  "skipped_non_coupang": 2120,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
