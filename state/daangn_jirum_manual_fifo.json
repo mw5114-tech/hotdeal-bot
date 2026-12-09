@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99250,
-  "pending": [
-    {
-      "id": 99250,
-      "source_post_url": "https://t.me/jirum/99250",
-      "original_purchase_url": "https://link.coupang.com/a/jkst9bzTO0",
-      "source_text": "779,000원 (아카라이브)\nHP옴니북3 16 R5 40 16GB 512GB\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkst9bzTO0\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T00:37:24+00:00",
-      "title": "HP옴니북3 16 R5 40 16GB 512GB",
-      "sale_price_krw": 779000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Rbbc7WJM7DCRMAp99HgT0OpfEzj2AryGTwWuSrCRCXcOcgn_N8WQgMfiWHVqjvvsXvp7og9lNAcpHzh6qCiL-xzW5D31v5Qtj9B1irL5Dgpmxwh6pzWJ6qV8ZUcN7b_8ytt8_xG6QfLDohguSgsw3W1hrYXpyg3TYO6aNkGRu9Ra-_I7habZa4fj5LagCtOUQbQIvfR2gc6pgNBvjlKjm56yx-vWJgzy1KAP8HaMWOTAp85FzIPxvqvV6j90CxTWKKrEVqJ_mRkXyPw1S4m-BroCxdKT-ZPWDQM_vV8myIYVW0OvOMU9O2SFKqTYoPrSfUJUsjDaETl1wVZDEs9kbw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99250,
-    "status": "CLAIMED",
-    "run_id": "48197768361",
-    "at": "2026-12-09T00:38:41.627728+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2857,6 +2840,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T00:37:33.101729+00:00",
       "run_id": "48197475197"
+    },
+    "99250": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-HP-2026-%EC%98%B4%EB%8B%88%EB%B6%81-3-16-%EB%9D%BC%EC%9D%B4%EC%A0%A05-%EB%9D%BC%EC%9D%B4%EC%A0%A0-40-%EC%8B%9C%EB%A6%AC%EC%A6%88-25%ED%95%A0%EC%9D%B8-PVpYQobj?from=write",
+      "posted_at_utc": "2026-12-09T00:37:24+00:00",
+      "product_id": "9424963493",
+      "item_id": "28015783485",
+      "vendor_item_id": "94973096620",
+      "at": "2026-12-09T00:39:02.411278+00:00",
+      "run_id": "48197768361"
     }
   },
   "skipped_non_coupang": 2121,
