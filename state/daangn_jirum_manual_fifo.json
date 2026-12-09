@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99333,
-  "pending": [
-    {
-      "id": 99333,
-      "source_post_url": "https://t.me/jirum/99333",
-      "original_purchase_url": "https://link.coupang.com/a/jkP7N0XMEm",
-      "source_text": "☆특가 14,300원\n서울우유 슈레드 모짜렐라 치즈 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkP7N0XMEm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:07:12+00:00",
-      "title": "서울우유 슈레드 모짜렐라 치즈 1kg",
-      "sale_price_krw": 14300
-    }
-  ],
-  "in_flight": {
-    "id": 99333,
-    "status": "CLAIMED",
-    "run_id": "48241255527",
-    "at": "2026-12-09T06:08:28.682056+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3105,6 +3090,16 @@
       "vendor_item_id": "95827769628",
       "at": "2026-12-09T05:55:47.051317+00:00",
       "run_id": "48239632005"
+    },
+    "99333": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-%EC%8A%88%EB%A0%88%EB%93%9C-%EB%AA%A8%EC%A7%9C%EB%A0%90%EB%9D%BC-%EC%B9%98%EC%A6%88-1kg-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-dyJkxn0j?from=write",
+      "posted_at_utc": "2026-12-09T06:07:12+00:00",
+      "product_id": "130515366",
+      "item_id": "651682277",
+      "vendor_item_id": null,
+      "at": "2026-12-09T06:08:53.831903+00:00",
+      "run_id": "48241255527"
     }
   },
   "skipped_non_coupang": 2172,
