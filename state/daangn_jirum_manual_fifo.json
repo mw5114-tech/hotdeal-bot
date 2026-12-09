@@ -3,15 +3,6 @@
   "last_scanned_id": 99423,
   "pending": [
     {
-      "id": 99422,
-      "source_post_url": "https://t.me/jirum/99422",
-      "original_purchase_url": "https://link.coupang.com/a/jlc5fk41pk",
-      "source_text": "☆특가 3,780원\n롯데 빼빼로 오리지널 185g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlc5fk41pk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T11:28:28+00:00",
-      "title": "롯데 빼빼로 오리지널 185g",
-      "sale_price_krw": 3780
-    },
-    {
       "id": 99423,
       "source_post_url": "https://t.me/jirum/99423",
       "original_purchase_url": "https://link.coupang.com/a/jlc690xMTA",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9980
     }
   ],
-  "in_flight": {
-    "id": 99422,
-    "status": "CLAIMED",
-    "run_id": "48291788332",
-    "at": "2026-12-09T11:30:11.440722+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3444,6 +3430,16 @@
       "vendor_item_id": "3000382719",
       "at": "2026-12-09T11:27:15.847729+00:00",
       "run_id": "48291398059"
+    },
+    "99422": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%BC%EB%B9%BC%EB%A1%9C-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-185g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-AL1e8xVP?from=write",
+      "posted_at_utc": "2026-12-09T11:28:28+00:00",
+      "product_id": "7138286338",
+      "item_id": "152140922",
+      "vendor_item_id": null,
+      "at": "2026-12-09T11:30:29.418992+00:00",
+      "run_id": "48291788332"
     }
   },
   "skipped_non_coupang": 2223,
