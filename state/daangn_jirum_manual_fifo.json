@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99313,
-  "pending": [],
+  "last_scanned_id": 99319,
+  "pending": [
+    {
+      "id": 99319,
+      "source_post_url": "https://t.me/jirum/99319",
+      "original_purchase_url": "https://link.coupang.com/a/jkKVcJJqrk",
+      "source_text": "195,620원 (아카라이브)\n로지텍 GPW5 프로 X2 슈퍼 스트라이크 무선마우스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkKVcJJqrk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T04:55:25+00:00",
+      "title": "로지텍 GPW5 프로 X2 슈퍼 스트라이크 무선마우스",
+      "sale_price_krw": 195620,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ucrsGVUF2-sE8X2ClAHe7TXRz2zKMFnhpejumblL4ICZOMfbFD2vuJzw11bbLjseIuWkDAG-n9OsNMmslZprla6kt3Pds3ykCIUaTAf6Uc28Qcth7SNZGHXCr18fXwvCP79cLOlmNOu12Ect3bcimMMulY7wGaQ63c6wp7kuRLCIGfGMW3PPbHCx7Y2Y5RkF9IXRKm52SJQjzi6W2SLkeVBoG17NgtB0yuF89gSspzAK1J9dJHpy1Y2eirxzeKg3nv_TL02MQnETCpPUyJRMDTeMDHyHWIU6RmyHV5P--n5uptuPhQ7vmoR21hCEMls7ulKrSSqd-OcUTSYOYCwfKw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3072,7 +3084,7 @@
       "run_id": "48228285007"
     }
   },
-  "skipped_non_coupang": 2157,
+  "skipped_non_coupang": 2162,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
