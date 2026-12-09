@@ -3,28 +3,6 @@
   "last_scanned_id": 99234,
   "pending": [
     {
-      "id": 99230,
-      "source_message_id": 99230,
-      "source_post_url": "https://t.me/jirum/99230",
-      "original_purchase_url": "https://link.coupang.com/a/jkqlHnB4VM",
-      "title": "유니프랜드 40수후라이스 올스판 9부내의 상하의 세트",
-      "source_text": "☆특가 10,900원\n유니프랜드 40수후라이스 올스판 9부내의 상하의 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkqlHnB4VM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-09T00:06:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796775216,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9796335804",
-          "item_id": "29332800441"
-        },
-        "run_id": "48193028255"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99234,
       "source_message_id": 99234,
       "source_post_url": "https://t.me/jirum/99234",
@@ -6229,6 +6207,10 @@
     "99232": {
       "url": "https://blog.naver.com/mw5114/224509469231",
       "at": "2026-12-09T00:13:24.484436+00:00"
+    },
+    "99230": {
+      "url": "https://blog.naver.com/mw5114/224509472103",
+      "at": "2026-12-09T00:16:13.428164+00:00"
     }
   },
   "skipped": {
@@ -7459,12 +7441,7 @@
       "at": "2026-12-09T00:08:54.200203+00:00"
     }
   },
-  "in_flight": {
-    "id": 99230,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48193976146",
-    "at": "2026-12-09T00:15:26.056729+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
