@@ -3,29 +3,6 @@
   "last_scanned_id": 99595,
   "pending": [
     {
-      "id": 99587,
-      "source_message_id": 99587,
-      "source_post_url": "https://t.me/jirum/99587",
-      "original_purchase_url": "https://link.coupang.com/a/jl3jFVy1PU",
-      "title": "일본 모모야 스파이시 매운 칠리 10배 더 매운 라유 105g x 3개, 105g, 3개",
-      "source_text": "9,760원 (아카라이브)\n일본 모모야 스파이시 매운 칠리 10배 더 매운 라유 105g x 3개, 105g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl3jFVy1PU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9760,
-      "posted_at_utc": "2026-12-09T23:40:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796860043,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9480749830",
-          "item_id": "23950741446",
-          "vendor_item_id": "95543241791"
-        },
-        "run_id": "48432768296"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99589,
       "source_message_id": 99589,
       "source_post_url": "https://t.me/jirum/99589",
@@ -6583,6 +6560,10 @@
     "99595": {
       "url": "https://blog.naver.com/mw5114/224510750992",
       "at": "2026-12-09T23:49:44.741786+00:00"
+    },
+    "99587": {
+      "url": "https://blog.naver.com/mw5114/224510753120",
+      "at": "2026-12-09T23:52:13.413219+00:00"
     }
   },
   "skipped": {
@@ -8246,12 +8227,7 @@
       "at": "2026-12-09T22:59:30.451040+00:00"
     }
   },
-  "in_flight": {
-    "id": 99587,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48433172497",
-    "at": "2026-12-09T23:51:30.982989+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
