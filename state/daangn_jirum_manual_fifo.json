@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99475,
-  "pending": [
-    {
-      "id": 99475,
-      "source_post_url": "https://t.me/jirum/99475",
-      "original_purchase_url": "https://link.coupang.com/a/jlsWZCas7o",
-      "source_text": "☆특가 12,180원\n하림 닭볶음탕용 닭고기 (냉장) 1kg x 2팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlsWZCas7o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:10:30+00:00",
-      "title": "하림 닭볶음탕용 닭고기 (냉장) 1kg x 2팩",
-      "sale_price_krw": 12180
-    }
-  ],
-  "in_flight": {
-    "id": 99475,
-    "status": "CLAIMED",
-    "run_id": "48333036358",
-    "at": "2026-12-09T15:11:29.021300+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3505,6 +3490,16 @@
       "vendor_item_id": "88320169268",
       "at": "2026-12-09T12:51:37.526312+00:00",
       "run_id": "48305823628"
+    },
+    "99475": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95%EC%9A%A9-%EB%83%89%EC%9E%A5-1000g-2%EA%B0%9C-5%ED%95%A0%EC%9D%B8-ARO9EYWP?from=write",
+      "posted_at_utc": "2026-12-09T15:10:30+00:00",
+      "product_id": "1628662667",
+      "item_id": "19225066574",
+      "vendor_item_id": null,
+      "at": "2026-12-09T15:11:49.258879+00:00",
+      "run_id": "48333036358"
     }
   },
   "skipped_non_coupang": 2262,
