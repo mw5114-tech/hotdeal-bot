@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99558,
-  "pending": [
-    {
-      "id": 99558,
-      "source_post_url": "https://t.me/jirum/99558",
-      "original_purchase_url": "https://link.coupang.com/a/jlHZbw7eQC",
-      "source_text": "🔥🔥🔥무지성 5,690원 (45.5% 할인)🔥🔥🔥\n상하치즈 유기농 아기치즈 20매 2STEP, 360g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 10,440원\n- 할인: 4,750원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlHZbw7eQC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T18:40:54+00:00",
-      "title": "상하치즈 유기농 아기치즈 20매 2STEP, 360g, 1개",
-      "sale_price_krw": 5690
-    }
-  ],
-  "in_flight": {
-    "id": 99558,
-    "status": "CLAIMED",
-    "run_id": "48376851851",
-    "at": "2026-12-09T18:42:10.338334+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3896,6 +3881,16 @@
       "vendor_item_id": "86341394750",
       "at": "2026-12-09T18:07:44.554655+00:00",
       "run_id": "48369844215"
+    },
+    "99558": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%81%ED%95%98%EC%B9%98%EC%A6%88-%EC%9C%A0%EA%B8%B0%EB%86%8D-%EC%95%84%EA%B8%B0%EC%B9%98%EC%A6%88-20%EB%A7%A4-2STEP-360g-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-jvOEeLqA?from=write",
+      "posted_at_utc": "2026-12-09T18:40:54+00:00",
+      "product_id": "5080394723",
+      "item_id": "6891306599",
+      "vendor_item_id": "74183841058",
+      "at": "2026-12-09T18:42:31.412453+00:00",
+      "run_id": "48376851851"
     }
   },
   "skipped_non_coupang": 2283,
