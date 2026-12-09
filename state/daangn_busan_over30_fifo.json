@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99478,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99477,
+      "source_post_url": "https://t.me/jirum/99477",
+      "original_purchase_url": "https://link.coupang.com/a/jltaFPwc7U",
+      "source_text": "☆특가 8,760원\n삼립 추억의 옛날 꿀호떡 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltaFPwc7U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-09T15:13:36+00:00",
+      "title": "삼립 추억의 옛날 꿀호떡 1.12kg",
+      "sale_price_krw": 8760,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796829681,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "192137590",
+          "item_id": "549656348"
+        },
+        "run_id": "48333704603"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9111,27 +9133,6 @@
           "url_kind": "coupang_shortlink",
           "product_id": "6595502398",
           "item_id": "14900258250"
-        },
-        "run_id": "48333704603"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99477,
-      "source_post_url": "https://t.me/jirum/99477",
-      "original_purchase_url": "https://link.coupang.com/a/jltaFPwc7U",
-      "source_text": "☆특가 8,760원\n삼립 추억의 옛날 꿀호떡 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jltaFPwc7U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T15:13:36+00:00",
-      "title": "삼립 추억의 옛날 꿀호떡 1.12kg",
-      "sale_price_krw": 8760,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796829681,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "192137590",
-          "item_id": "549656348"
         },
         "run_id": "48333704603"
       },
