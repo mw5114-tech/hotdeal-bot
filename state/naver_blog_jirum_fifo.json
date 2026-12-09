@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99301,
-  "pending": [
-    {
-      "id": 99301,
-      "source_message_id": 99301,
-      "source_post_url": "https://t.me/jirum/99301",
-      "original_purchase_url": "https://link.coupang.com/a/jkEUKe1Wg0",
-      "title": "피지 모락셀라 냄새제거 부스터 캡슐 허브향 468g 26개입",
-      "source_text": "☆특가 13,410원\n피지 모락셀라 냄새제거 부스터 캡슐 허브향 468g 26개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkEUKe1Wg0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13410,
-      "posted_at_utc": "2026-12-09T03:30:19+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6311,6 +6300,10 @@
     "99299": {
       "url": "https://blog.naver.com/mw5114/224509721304",
       "at": "2026-12-09T03:30:17.477764+00:00"
+    },
+    "99301": {
+      "url": "https://blog.naver.com/mw5114/224509724190",
+      "at": "2026-12-09T03:32:47.643327+00:00"
     }
   },
   "skipped": {
@@ -7559,12 +7552,7 @@
       "at": "2026-12-09T02:48:51.605848+00:00"
     }
   },
-  "in_flight": {
-    "id": 99301,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48221225350",
-    "at": "2026-12-09T03:31:59.655751+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
