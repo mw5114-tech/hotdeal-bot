@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99444,
-  "pending": [],
+  "last_scanned_id": 99447,
+  "pending": [
+    {
+      "id": 99442,
+      "source_message_id": 99442,
+      "source_post_url": "https://t.me/jirum/99442",
+      "original_purchase_url": "https://link.coupang.com/a/jlic9UA1jo",
+      "title": "뽀로로 한입갈비만두 500g",
+      "source_text": "☆특가 8,450원\n뽀로로 한입갈비만두 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlic9UA1jo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8450,
+      "posted_at_utc": "2026-12-09T12:40:13+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796820417,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7456138318",
+          "item_id": "19423134762"
+        },
+        "run_id": "48303869742"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7847,28 +7870,6 @@
           "item_id": "29104952674"
         },
         "run_id": "48301166672"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99442,
-      "source_message_id": 99442,
-      "source_post_url": "https://t.me/jirum/99442",
-      "original_purchase_url": "https://link.coupang.com/a/jlic9UA1jo",
-      "title": "뽀로로 한입갈비만두 500g",
-      "source_text": "☆특가 8,450원\n뽀로로 한입갈비만두 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jlic9UA1jo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8450,
-      "posted_at_utc": "2026-12-09T12:40:13+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796820417,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7456138318",
-          "item_id": "19423134762"
-        },
-        "run_id": "48303869742"
       },
       "photo_prepare_failure_count": 1
     },
