@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99311,
-  "pending": [
-    {
-      "id": 99309,
-      "source_message_id": 99309,
-      "source_post_url": "https://t.me/jirum/99309",
-      "original_purchase_url": "https://link.coupang.com/a/jkIhf5MGC4",
-      "title": "[쿠팡] 불닭 소스 오리지널 200g 1통 (2,930원/무료)",
-      "source_text": "2,930원 (루리웹)\n[쿠팡] 불닭 소스 오리지널 200g 1통 (2,930원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkIhf5MGC4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2930,
-      "posted_at_utc": "2026-12-09T04:18:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796790320,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "309382251",
-          "item_id": "975247318"
-        },
-        "run_id": "48227424451"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6335,6 +6312,10 @@
     "99304": {
       "url": "https://blog.naver.com/mw5114/224509742780",
       "at": "2026-12-09T03:49:04.422548+00:00"
+    },
+    "99309": {
+      "url": "https://blog.naver.com/mw5114/224509783519",
+      "at": "2026-12-09T04:22:40.428055+00:00"
     }
   },
   "skipped": {
@@ -7592,12 +7573,7 @@
       "at": "2026-12-09T04:21:41.262163+00:00"
     }
   },
-  "in_flight": {
-    "id": 99309,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48227762821",
-    "at": "2026-12-09T04:21:52.719381+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
