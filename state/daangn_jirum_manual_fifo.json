@@ -3,15 +3,6 @@
   "last_scanned_id": 99345,
   "pending": [
     {
-      "id": 99344,
-      "source_post_url": "https://t.me/jirum/99344",
-      "original_purchase_url": "https://link.coupang.com/a/jkSA9YrEmO",
-      "source_text": "☆특가 2,600원\n백설 1분링 분말스틱 멸치디포리 60g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkSA9YrEmO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T06:41:48+00:00",
-      "title": "백설 1분링 분말스틱 멸치디포리 60g",
-      "sale_price_krw": 2600
-    },
-    {
       "id": 99345,
       "source_post_url": "https://t.me/jirum/99345",
       "original_purchase_url": "https://link.coupang.com/a/jkSDTLkCXs",
@@ -21,12 +12,7 @@
       "sale_price_krw": 6250
     }
   ],
-  "in_flight": {
-    "id": 99344,
-    "status": "CLAIMED",
-    "run_id": "48245851960",
-    "at": "2026-12-09T06:43:27.707244+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3164,6 +3150,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T06:33:00.021863+00:00",
       "run_id": "48244434662"
+    },
+    "99344": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B1%EC%84%A4-1%EB%B6%84%EB%A7%81-%EB%B6%84%EB%A7%90%EC%8A%A4%ED%8B%B1-%EB%A9%B8%EC%B9%98%EB%94%94%ED%8F%AC%EB%A6%AC-60g-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-d9aBN5nd?from=write",
+      "posted_at_utc": "2026-12-09T06:41:48+00:00",
+      "product_id": "9715365488",
+      "item_id": "29070548923",
+      "vendor_item_id": "95996735895",
+      "at": "2026-12-09T06:43:46.657633+00:00",
+      "run_id": "48245851960"
     }
   },
   "skipped_non_coupang": 2177,
