@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99232,
-  "pending": [
-    {
-      "id": 99232,
-      "source_post_url": "https://t.me/jirum/99232",
-      "original_purchase_url": "https://link.coupang.com/a/jkquWzaIKW",
-      "source_text": "👍대박 18,750원 (30.6% 할인)\n글래드 매직랩, 미니사이즈 3개\n📌 가격 현황\n- 정상가: 27,000원\n- 할인: 8,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkquWzaIKW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T00:08:35+00:00",
-      "title": "글래드 매직랩, 미니사이즈 3개",
-      "sale_price_krw": 18750
-    }
-  ],
-  "in_flight": {
-    "id": 99232,
-    "status": "CLAIMED",
-    "run_id": "48193347481",
-    "at": "2026-12-09T00:10:26.819487+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2104,6 +2089,17 @@
       "vendor_item_id": null,
       "at": "2026-12-09T00:00:45.879300+00:00",
       "run_id": "48191913818",
+      "members_only_verified_before_submit": true
+    },
+    "99232": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B8%80%EB%9E%98%EB%93%9C-%EB%A7%A4%EC%A7%81%EB%9E%A9-40m-3%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PMlL44WA?from=write",
+      "posted_at_utc": "2026-12-09T00:08:35+00:00",
+      "product_id": "7281521260",
+      "item_id": "20176718423",
+      "vendor_item_id": "95509626352",
+      "at": "2026-12-09T00:10:47.062740+00:00",
+      "run_id": "48193347481",
       "members_only_verified_before_submit": true
     }
   },
