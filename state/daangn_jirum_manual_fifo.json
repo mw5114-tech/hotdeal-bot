@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99581,
-  "pending": [
-    {
-      "id": 99581,
-      "source_post_url": "https://t.me/jirum/99581",
-      "original_purchase_url": "https://link.coupang.com/a/jl1MisuH1M",
-      "source_text": "👍대박 6,090원 (39.1% 할인)\n하림 닭가슴살 블랙페퍼\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl1MisuH1M\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T23:17:52+00:00",
-      "title": "하림 닭가슴살 블랙페퍼",
-      "sale_price_krw": 6090
-    }
-  ],
-  "in_flight": {
-    "id": 99581,
-    "status": "CLAIMED",
-    "run_id": "48429167526",
-    "at": "2026-12-09T23:19:17.666105+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4046,6 +4031,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T23:17:00.384543+00:00",
       "run_id": "48428689366"
+    },
+    "99581": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4-%EB%B8%94%EB%9E%99%ED%8E%98%ED%8D%BC-510g-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-PwnlLevA?from=write",
+      "posted_at_utc": "2026-12-09T23:17:52+00:00",
+      "product_id": "6795965704",
+      "item_id": "16024424232",
+      "vendor_item_id": null,
+      "at": "2026-12-09T23:19:39.517816+00:00",
+      "run_id": "48429167526"
     }
   },
   "skipped_non_coupang": 2290,
