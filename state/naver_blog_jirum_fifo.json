@@ -3,17 +3,6 @@
   "last_scanned_id": 99325,
   "pending": [
     {
-      "id": 99321,
-      "source_message_id": 99321,
-      "source_post_url": "https://t.me/jirum/99321",
-      "original_purchase_url": "https://link.coupang.com/a/jkLQTHBvX2",
-      "title": "프로월드컵 남녀 겨울신발 방한 방품 데일리 따뜻한 털 슬리퍼 방한화",
-      "source_text": "☆특가 9,790원\n프로월드컵 남녀 겨울신발 방한 방품 데일리 따뜻한 털 슬리퍼 방한화\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkLQTHBvX2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9790,
-      "posted_at_utc": "2026-12-09T05:07:24+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99325,
       "source_message_id": 99325,
       "source_post_url": "https://t.me/jirum/99325",
@@ -7606,6 +7595,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-09T05:08:46.695617+00:00"
+    },
+    "99321": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-09T05:28:32.661124+00:00"
     }
   },
   "in_flight": null,
