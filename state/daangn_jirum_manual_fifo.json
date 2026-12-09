@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99363,
-  "pending": [
-    {
-      "id": 99358,
-      "source_post_url": "https://t.me/jirum/99358",
-      "original_purchase_url": "https://link.coupang.com/a/jkVIeRkCSi",
-      "source_text": "11,250원 (어미새)\n아사히 민티아 콜드 스매시 50정 10개세트 11,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jkVIeRkCSi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-09T07:26:25+00:00",
-      "title": "아사히 민티아 콜드 스매시 50정 10개세트",
-      "sale_price_krw": 11250,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/UBZEiVTWclfftLIsFC-VjhmHtKoXxgy_OwZ1F5uHY44aNtyNNHExsh12lsbwlLVTjwYPqo_0lH-8DhLWNMnRY19emTT-FEPF5AZ6vNn8lqCrtQGCPKdubDJ6e3nZzQFMyuD5WZtxBOwzNVZVUD1DBuAFCgYGOO_w6QWv_9ZF6Yj0Be_tf9FDF5g0ZNnToUUdFHNV88cdghHnuhzjZ8E-HitkTcLTTweHRYonVtQFOAu2rj6irclqpkdkAF4WO8AXecQoVnrucLvhiJyNZ0TJFvkbSFLx1DEjIo9uy07b0q8cRHFGlwWKfPBrLPOq8BUsMgmCJeoT6QFv_gCDuCDoPQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796801617,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6175183670",
-          "item_id": "22143138307",
-          "vendor_item_id": "88742372084"
-        },
-        "run_id": "48252070683"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99358,
-    "status": "CLAIMED",
-    "run_id": "48253027242",
-    "at": "2026-12-09T07:35:45.115695+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3240,6 +3210,16 @@
       "vendor_item_id": null,
       "at": "2026-12-09T07:33:41.013582+00:00",
       "run_id": "48252775356"
+    },
+    "99358": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%82%AC%ED%9E%88-%EB%AF%BC%ED%8B%B0%EC%95%84-%EC%BD%9C%EB%93%9C-%EC%8A%A4%EB%A7%A4%EC%8B%9C-50%EC%A0%95-10%EA%B0%9C%EC%84%B8%ED%8A%B8-dZ7GmGej?from=write",
+      "posted_at_utc": "2026-12-09T07:26:25+00:00",
+      "product_id": "6175183670",
+      "item_id": "22143138307",
+      "vendor_item_id": "88742372084",
+      "at": "2026-12-09T07:36:01.662796+00:00",
+      "run_id": "48253027242"
     }
   },
   "skipped_non_coupang": 2188,
