@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99919,
-  "pending": [
-    {
-      "id": 99919,
-      "source_post_url": "https://t.me/jirum/99919",
-      "original_purchase_url": "https://link.coupang.com/a/jnFnm9bndk",
-      "source_text": "☆특가 4,200원\n영주마실 사과 소과 5~6개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnFnm9bndk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T22:59:36+00:00",
-      "title": "영주마실 사과 소과 5~6개입",
-      "sale_price_krw": 4200
-    }
-  ],
-  "in_flight": {
-    "id": 99919,
-    "status": "CLAIMED",
-    "run_id": "48668084211",
-    "at": "2026-12-10T23:01:16.167294+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5046,6 +5031,16 @@
       "vendor_item_id": "83445393018",
       "at": "2026-12-10T22:57:33.911420+00:00",
       "run_id": "48667291385"
+    },
+    "99919": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%81%EC%A3%BC%EB%A7%88%EC%8B%A4-%EC%82%AC%EA%B3%BC-%EC%86%8C%EA%B3%BC-56%EA%B0%9C%EC%9E%85-1%EA%B0%9C-1kg-20%ED%95%A0%EC%9D%B8-Pnn28eyP?from=write",
+      "posted_at_utc": "2026-12-10T22:59:36+00:00",
+      "product_id": "8990198850",
+      "item_id": "26333585134",
+      "vendor_item_id": null,
+      "at": "2026-12-10T23:01:36.514241+00:00",
+      "run_id": "48668084211"
     }
   },
   "skipped_non_coupang": 2510,
