@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99665,
-  "pending": [
-    {
-      "id": 99665,
-      "source_post_url": "https://t.me/jirum/99665",
-      "original_purchase_url": "https://link.coupang.com/a/jmnX5JZxIW",
-      "source_text": "9,700원 (FM코리아)\n[쿠팡] 디벨라 토마토 퓨레, 680g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmnX5JZxIW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T04:30:30+00:00",
-      "title": "[쿠팡] 디벨라 토마토 퓨레, 680g, 4개",
-      "sale_price_krw": 9700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/CzvvI850Pri-ARes8U7GBZ6f0brYNrIDAuvrE0pZCEz0Wy-XnjoAJld-AxiX5EylJNar-T7pl2KbZedWPyRBv9-UaN3rK63I_Hx1zta6V3mJ553lcQgcxliLOx-tRSkrJ68X22VEWMlH--hwYSzVxory2uKj5sy1h4YPw--oCgxNMGxf2xZkonE2oywbGMre8d5Xgxl9SbsG0YZFa93PkwgTGntG94Lki5gwuhw_sDpb-d3ul8ADj7R-MxKXLhttyZRGCGvY8mpITntYGwCqMEj4scAB0lYt8SttfXiHaj5j1SCcOqgah5zHlsz7y-GD7frSNJLKZi0Q1kf6gXjkLQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99665,
-    "status": "CLAIMED",
-    "run_id": "48472527466",
-    "at": "2026-12-10T04:32:06.692962+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4307,6 +4290,16 @@
       "item_id": "26956731752",
       "vendor_item_id": "94677026966",
       "at": "2026-12-10T04:31:49.518937+00:00",
+      "run_id": "48472527466"
+    },
+    "99665": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%94%94%EB%B2%A8%EB%9D%BC-%ED%86%A0%EB%A7%88%ED%86%A0-%ED%93%A8%EB%A0%88-680g-4%EA%B0%9C-10%ED%95%A0%EC%9D%B8-j8aRxKzA?from=write",
+      "posted_at_utc": "2026-12-10T04:30:30+00:00",
+      "product_id": "256658696",
+      "item_id": "18172704287",
+      "vendor_item_id": "85321999826",
+      "at": "2026-12-10T04:32:24.311176+00:00",
       "run_id": "48472527466"
     }
   },
