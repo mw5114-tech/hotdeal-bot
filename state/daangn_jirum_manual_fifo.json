@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99632,
+  "last_scanned_id": 99641,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -4223,7 +4223,7 @@
       "run_id": "48455206894"
     }
   },
-  "skipped_non_coupang": 2322,
+  "skipped_non_coupang": 2330,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4726,6 +4726,12 @@
       "source_post_url": "https://t.me/jirum/99553",
       "source_title": "",
       "at": "2026-12-09T17:25:25.537139+00:00"
+    },
+    "99641": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99641",
+      "source_title": "(어미새)",
+      "at": "2026-12-10T03:14:16.644792+00:00"
     }
   },
   "single_test_repost_20261103": {
