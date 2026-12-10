@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99650,
-  "pending": [
-    {
-      "id": 99650,
-      "source_post_url": "https://t.me/jirum/99650",
-      "original_purchase_url": "https://link.coupang.com/a/jmj6PqZuIS",
-      "source_text": "12,250원 (더쿠)\n[쿠팡] 캐나다드라이 진저에일 토닉, 250ml, 30개 (12,250원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmj6PqZuIS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T03:35:25+00:00",
-      "title": "[쿠팡] 캐나다드라이 진저에일 토닉, 250ml, 30개 (12,250원)",
-      "sale_price_krw": 12250,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iH38eVMSTuuYH1YYat9V3zBgWOWE6lKLXB2gnVkNJuIFhq3NdrgffpYdAx1kFgD4hy20Qnz_kIsOlua0NzceEch5lIVDT0oc_N-9b9WZZesSU6inSa4Hqe1bBdwb6X-D_pLrh7PVz0Wzy7HU4zZs9OSewr395ztVgPjef7kC0nvWZJnBp_nJJDIzgVGvFPD2jSv_5fAQm0GLvJ8-S11Wg8WWYha-kHpSXgC-gdZqx-GJUFJoEQu2CkCdWBJpLkZHOkAp6JN4q00ptVHT4qEU717BkUpAPj7gKdPS-ml4Gyfg_p3Z6SsdHHZHAwk-Qr_AaUFBrFocmIh9Z7N5oN8BgA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99650,
-    "status": "CLAIMED",
-    "run_id": "48465593617",
-    "at": "2026-12-10T03:37:11.332999+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4268,6 +4251,16 @@
       "vendor_item_id": "85010559714",
       "at": "2026-12-10T03:26:14.660050+00:00",
       "run_id": "48464222854"
+    },
+    "99650": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BA%90%EB%82%98%EB%8B%A4%EB%93%9C%EB%9D%BC%EC%9D%B4-%EC%A7%84%EC%A0%80%EC%97%90%EC%9D%BC-%ED%86%A0%EB%8B%89-250ml-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PwnlkoZA?from=write",
+      "posted_at_utc": "2026-12-10T03:35:25+00:00",
+      "product_id": "8591387797",
+      "item_id": "1063687",
+      "vendor_item_id": "3001012630",
+      "at": "2026-12-10T03:37:31.829161+00:00",
+      "run_id": "48465593617"
     }
   },
   "skipped_non_coupang": 2334,
