@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99808,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99807,
+      "source_post_url": "https://t.me/jirum/99807",
+      "original_purchase_url": "https://link.coupang.com/a/jmRs3pCgWy",
+      "source_text": "☆특가 13,460원\n신라명과 달보드레 카스테라 576g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmRs3pCgWy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T11:21:12+00:00",
+      "title": "신라명과 달보드레 카스테라 576g",
+      "sale_price_krw": 13460,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796902182,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "1260993885",
+          "item_id": "2262045898"
+        },
+        "run_id": "48534608859"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10322,27 +10344,5 @@
       "at": "2026-12-10T11:22:17.685223+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99807,
-      "source_post_url": "https://t.me/jirum/99807",
-      "original_purchase_url": "https://link.coupang.com/a/jmRs3pCgWy",
-      "source_text": "☆특가 13,460원\n신라명과 달보드레 카스테라 576g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmRs3pCgWy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T11:21:12+00:00",
-      "title": "신라명과 달보드레 카스테라 576g",
-      "sale_price_krw": 13460,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796902182,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1260993885",
-          "item_id": "2262045898"
-        },
-        "run_id": "48534608859"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
