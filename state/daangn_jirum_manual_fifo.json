@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99628,
-  "pending": [
-    {
-      "id": 99628,
-      "source_post_url": "https://t.me/jirum/99628",
-      "original_purchase_url": "https://link.coupang.com/a/jmekQUlq9Y",
-      "source_text": "🔥🔥🔥무지성 4,600원 (71.0% 할인)🔥🔥🔥\n크리스마스 미니 트리 풀세트 엘레강스 28cm\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,860원\n- 할인: 11,260원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmekQUlq9Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T02:13:35+00:00",
-      "title": "크리스마스 미니 트리 풀세트 엘레강스 28cm",
-      "sale_price_krw": 4600
-    }
-  ],
-  "in_flight": {
-    "id": 99628,
-    "status": "CLAIMED",
-    "run_id": "48454806564",
-    "at": "2026-12-10T02:14:36.397492+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4216,6 +4201,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T02:11:57.022759+00:00",
       "run_id": "48454408313"
+    },
+    "99628": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8A%B8%EB%A6%AC-%ED%92%80%EC%84%B8%ED%8A%B8-%EB%AF%B8%EB%8B%88-%EC%84%B8%ED%8A%B8%ED%8A%B8%EB%A6%AC-%EC%97%98%EB%A0%88%EA%B0%95%EC%8A%A4-28cm-40%ED%95%A0%EC%9D%B8-P2nRp3oP?from=write",
+      "posted_at_utc": "2026-12-10T02:13:35+00:00",
+      "product_id": "8204354310",
+      "item_id": "23528545060",
+      "vendor_item_id": null,
+      "at": "2026-12-10T02:14:55.859362+00:00",
+      "run_id": "48454806564"
     }
   },
   "skipped_non_coupang": 2319,
