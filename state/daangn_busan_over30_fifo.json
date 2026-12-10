@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99912,
-  "pending": [
-    {
-      "id": 99912,
-      "source_post_url": "https://t.me/jirum/99912",
-      "original_purchase_url": "https://link.coupang.com/a/jnBrx3JRYa",
-      "source_text": "👍대박 12,110원 (39.0% 할인)\n엘라스틴 프로폴리테라 손상 모발용 헤어트리트먼트300ml, 2개\n📌 가격 현황\n- 정상가: 19,852원\n- 할인: 7,742원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnBrx3JRYa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T22:04:34+00:00",
-      "title": "엘라스틴 프로폴리테라 손상 모발용 헤어트리트먼트300ml, 2개",
-      "sale_price_krw": 12110,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796940739,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7473870457",
-          "item_id": "18138680213",
-          "vendor_item_id": "88458021569"
-        },
-        "run_id": "48658511785"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99912,
-    "status": "CLAIMED",
-    "run_id": "48659836614",
-    "at": "2026-12-10T22:12:52.916254+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3239,6 +3211,17 @@
       "vendor_item_id": "92378167476",
       "at": "2026-12-10T20:55:04.556702+00:00",
       "run_id": "48645155835",
+      "members_only_verified_before_submit": true
+    },
+    "99912": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B4-%ED%94%84%EB%A1%9C%ED%8F%B4%EB%A6%AC%ED%85%8C%EB%9D%BC-%EC%86%90%EC%83%81-%EB%AA%A8%EB%B0%9C%EC%9A%A9-%ED%97%A4%EC%96%B4%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-300ml-40%ED%95%A0%EC%9D%B8-dXnLnRwA?from=write",
+      "posted_at_utc": "2026-12-10T22:04:34+00:00",
+      "product_id": "7473870457",
+      "item_id": "18138680213",
+      "vendor_item_id": "88458021569",
+      "at": "2026-12-10T22:13:13.265941+00:00",
+      "run_id": "48659836614",
       "members_only_verified_before_submit": true
     }
   },
