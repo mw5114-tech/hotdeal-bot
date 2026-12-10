@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99782,
-  "pending": [
-    {
-      "id": 99781,
-      "source_post_url": "https://t.me/jirum/99781",
-      "original_purchase_url": "https://link.coupang.com/a/jmMkTKEfhl",
-      "source_text": "1,099,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMkTKEfhl\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T10:10:26+00:00",
-      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
-      "sale_price_krw": 1099000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ZMNAOgzjhLh8NPXI5Hvu1JgWBr4m-0c5TTGfL1qSQZMRlp6wtYhgKNsa22SiYs-vuuuwZ-6p23KbyexbBgCJF_kR4wFalMwtY8vupTwNL-6BR59NmTvnPQmfFKoUaFl_lyv8LK_6YJaVYMGlWKxGzYLTdm6V-zGLSa2Nk6LmQuPAGSFz2RL-9PB_02pORbJraJaZt4hoBGjE5F6noKXGhuUGQmg_I_Jx11ZAzk6tJNlDbNSIaGUb-QTHTNXjJPZEI4uO1x-gB3VBK7fjbYku7hfmNP0K6-C0rI1sHIAmSBvXjubazppT1WG14LVjLzRnbnnGGtbbmYFMZnsGmfZbOw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99781,
-    "status": "CLAIMED",
-    "run_id": "48522271861",
-    "at": "2026-12-10T10:13:06.912953+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4618,6 +4601,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T10:09:00.254586+00:00",
       "run_id": "48521740657"
+    },
+    "99781": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-HP-2026-%EC%98%B4%EB%8B%88%EB%B6%815-%EC%97%90%EC%96%B4-14-%EC%BD%94%EC%96%B45-%EC%BD%94%EC%96%B4-%EC%8B%9C%EB%A6%AC%EC%A6%883-%EC%8A%A4%EB%AA%A8%ED%81%AC-%EC%8B%A4%EB%B2%84-14-PBzR6zkP?from=write",
+      "posted_at_utc": "2026-12-10T10:10:26+00:00",
+      "product_id": "9867825557",
+      "item_id": "29559339735",
+      "vendor_item_id": "96464510184",
+      "at": "2026-12-10T10:13:24.835108+00:00",
+      "run_id": "48522271861"
     }
   },
   "skipped_non_coupang": 2425,
