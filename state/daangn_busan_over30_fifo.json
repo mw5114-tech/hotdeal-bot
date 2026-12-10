@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99713,
-  "pending": [
-    {
-      "id": 99713,
-      "source_post_url": "https://t.me/jirum/99713",
-      "original_purchase_url": "https://link.coupang.com/a/jmx7clwjOS",
-      "source_text": "26,860원 (뽐뿌)\n[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmx7clwjOS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T06:51:29+00:00",
-      "title": "[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)",
-      "sale_price_krw": 26860,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/SDVsrQbm5kszG9a0tIDel3lc-5fKy-Z8Kxx_AQ7qllPwE-k4sE0bK1Quhtl1s_76qbUq2QQHn_c90APK3soTAAu10K99muKeUrOsjgaCohGurjnsRSRzh5ycIgdW0bxtqDEOwKiOiLU9Izumb_RZ-_Qq4eTiVcc4JqY-zoGpvuScZoqR3RECpypBhhap9S3Nq95Us6jcYRgqa9ov8mfiUH9wwXEZlcBwB1g5HC8O-ONl9eLi_pKvbKxLusX4ABWhixK18mfI7yV939xVYolWeEGiDjAX5wnKY-wvwAp-loGwLUdVdlzYm0_PW2-Ct2yLt0WqYyVE-ivalTRMUwc8qA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10110,5 +10098,29 @@
       "at": "2026-12-10T06:44:36.538433+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99713,
+      "source_post_url": "https://t.me/jirum/99713",
+      "original_purchase_url": "https://link.coupang.com/a/jmx7clwjOS",
+      "source_text": "26,860원 (뽐뿌)\n[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmx7clwjOS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T06:51:29+00:00",
+      "title": "[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)",
+      "sale_price_krw": 26860,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/SDVsrQbm5kszG9a0tIDel3lc-5fKy-Z8Kxx_AQ7qllPwE-k4sE0bK1Quhtl1s_76qbUq2QQHn_c90APK3soTAAu10K99muKeUrOsjgaCohGurjnsRSRzh5ycIgdW0bxtqDEOwKiOiLU9Izumb_RZ-_Qq4eTiVcc4JqY-zoGpvuScZoqR3RECpypBhhap9S3Nq95Us6jcYRgqa9ov8mfiUH9wwXEZlcBwB1g5HC8O-ONl9eLi_pKvbKxLusX4ABWhixK18mfI7yV939xVYolWeEGiDjAX5wnKY-wvwAp-loGwLUdVdlzYm0_PW2-Ct2yLt0WqYyVE-ivalTRMUwc8qA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796885931,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9208918472",
+          "item_id": "27200218134"
+        },
+        "run_id": "48490863414"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
