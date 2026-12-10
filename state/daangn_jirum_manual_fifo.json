@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99791,
+  "last_scanned_id": 99799,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -4643,7 +4643,7 @@
       "run_id": "48527320544"
     }
   },
-  "skipped_non_coupang": 2431,
+  "skipped_non_coupang": 2439,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4819,6 +4819,13 @@
       "source_title": "메이지 마카다미아 초콜릿 대용량팩 180g, 180g, 1개",
       "posted_at_utc": "2026-12-10T09:38:25+00:00",
       "at": "2026-12-10T10:39:58.731601+00:00"
+    },
+    "99777": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99777",
+      "source_title": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리",
+      "posted_at_utc": "2026-12-10T10:08:03+00:00",
+      "at": "2026-12-10T11:18:05.564759+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -5255,28 +5262,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99777,
-      "source_post_url": "https://t.me/jirum/99777",
-      "original_purchase_url": "https://link.coupang.com/a/jmMeYcnALQ",
-      "source_text": "❤️초대박 7,710원 (44.0% 할인)\nNUNUHANA 슬림형 다용도  이동식 틈새 트롤리\n📌 가격 현황\n- 정상가: 13,768원\n- 할인: 6,058원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMeYcnALQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T10:08:03+00:00",
-      "title": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리",
-      "sale_price_krw": 7710,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796898129,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9869257256",
-          "item_id": "29564373057",
-          "vendor_item_id": "96194864931"
-        },
-        "run_id": "48523148169"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
