@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99669,
-  "pending": [
-    {
-      "id": 99668,
-      "source_post_url": "https://t.me/jirum/99668",
-      "original_purchase_url": "https://link.coupang.com/a/jmnX5vZ98S",
-      "source_text": "9,750원 (FM코리아)\n[쿠팡] 삼양라면 120g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmnX5vZ98S\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T04:31:29+00:00",
-      "title": "[쿠팡] 삼양라면 120g 20개",
-      "sale_price_krw": 9750,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DFn55RkEn8RJx8FPL_Ww9DDhSmJx0kgv7f_mw-mhh0HFwdgoKJ91ZdlA-aGyKPoBNHysX0M16hlDQn8SLQtLXGER3JdvEWyvA3YVlq7eWL7J4YjHrXGxNFcCZP9KYy33lnLw9tHFKoiop3jpjhW7p8NsA0kuzRhmL1H0lSVRsKRNMF_A78keMiZe67hUhn4_nC1G3a7mKGQsX1-3yocvgMnGjnnolN7Ovo1ZCJ4NFCd8ycPOsYjL2g4sWI4XZV6ghZnw3JQI1BrphPmkyuD92fS0dhDlAWSanISp0uG2zVhAsVfjUi33Wbg6hcPGCKjUcffQlmMwkfeZYJlnPsUqfA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99668,
-    "status": "CLAIMED",
-    "run_id": "48472692399",
-    "at": "2026-12-10T04:33:23.499594+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4327,6 +4310,16 @@
       "item_id": "17640421359",
       "vendor_item_id": "84806047115",
       "at": "2026-12-10T04:33:17.412364+00:00",
+      "run_id": "48472692399"
+    },
+    "99668": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91%EB%9D%BC%EB%A9%B4-20%EA%B0%9C-10%ED%95%A0%EC%9D%B8-jvOE79qA?from=write",
+      "posted_at_utc": "2026-12-10T04:31:29+00:00",
+      "product_id": "7460637047",
+      "item_id": "10418573719",
+      "vendor_item_id": "3028289385",
+      "at": "2026-12-10T04:33:44.278366+00:00",
       "run_id": "48472692399"
     }
   },
