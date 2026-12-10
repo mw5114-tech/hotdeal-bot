@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99730,
-  "pending": [
-    {
-      "id": 99730,
-      "source_post_url": "https://t.me/jirum/99730",
-      "original_purchase_url": "https://link.coupang.com/a/jmCT6JLLsi",
-      "source_text": "11,900원 (FM코리아)\n[쿠팡] 환타 제로 파인애플 190ml 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmCT6JLLsi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T07:58:26+00:00",
-      "title": "[쿠팡] 환타 제로 파인애플 190ml 30개",
-      "sale_price_krw": 11900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IEzOPGjolw5PU0zkv--63Ub5gqYI7hYebsFeddNYjHyeV4nVuAxVPJaoA9hju-TGjwQ2FKZu4LWT-Jf8D_k8HB34NrEvCIOaWcRhZ3x3sV7_ZkDNgjGg0sFm6dJDMTCpyedUEVzH-Dss0o2BYw1S-CKVdG36T2s1UlkxxFbimNOHTMb6bWnNChXeUPHJ3ABHkB0nuTupxGCFQ7b1WvJ9ji3gXqfecVGcszAzFzETE9fRfcMaVvRW_IOSyEFjxiB2RaTsenDTroHUgu3FQlIILP3wBuSzI5YzO3YdUPYjuPXRiqWtK3fZv6YDZikemSFoA_den7MD_UqgSbvgVYAcgg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10143,6 +10131,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-10T07:45:56.482086+00:00"
+    },
+    "99730": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-10T07:59:39.069545+00:00"
     }
   },
   "lowchart_deferred": []
