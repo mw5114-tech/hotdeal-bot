@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99609,
-  "pending": [
-    {
-      "id": 99609,
-      "source_message_id": 99609,
-      "source_post_url": "https://t.me/jirum/99609",
-      "original_purchase_url": "https://link.coupang.com/a/jl8PMuy0jc",
-      "title": "AHC 마스터즈 아쿠아 리치 선크림, 30ml",
-      "source_text": "☆특가 14,120원\nAHC 마스터즈 아쿠아 리치 선크림, 30ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl8PMuy0jc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14120,
-      "posted_at_utc": "2026-12-10T00:56:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6567,6 +6556,10 @@
     "99607": {
       "url": "https://blog.naver.com/mw5114/224510817118",
       "at": "2026-12-10T00:53:36.641425+00:00"
+    },
+    "99609": {
+      "url": "https://blog.naver.com/mw5114/224510823887",
+      "at": "2026-12-10T00:58:59.699563+00:00"
     }
   },
   "skipped": {
@@ -8234,12 +8227,7 @@
       "at": "2026-12-10T00:43:37.137967+00:00"
     }
   },
-  "in_flight": {
-    "id": 99609,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48444234520",
-    "at": "2026-12-10T00:58:13.015322+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
