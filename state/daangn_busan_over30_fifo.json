@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99706,
-  "pending": [],
+  "last_scanned_id": 99709,
+  "pending": [
+    {
+      "id": 99709,
+      "source_post_url": "https://t.me/jirum/99709",
+      "original_purchase_url": "https://link.coupang.com/a/jmxxOno0gC",
+      "source_text": "291,260원 (FM코리아)\n[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmxxOno0gC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T06:43:25+00:00",
+      "title": "[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW",
+      "sale_price_krw": 291260,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/PmIeq6E1xpSA7nVmASUL84jG9_-ISQnsozuw5JfXTnXSXL6C7tCiut5CyLdC9WZgqVdo0RKfNIByOVwJV0fY78EeB0A_F6qfAc49Nu8MWS7p9qSB8fNJdAf55A7zDCDpmLWb1nhzSFHEpKUSuxhMPcaMrRf__--bOvRuRvn4z1NxKYnz6eA8D7i592BNBOZLdQhqU-Df5gDQFRfY9TGgpH34RMRjOAPEL3PV12u10xiYgj0xm1V2ZnxB4Sv-Ix_ti_aMyS9a7JkKNw45kYpp38iJSTz25WV3-zY4ntzQ7ksDlv7OlvLM6pSe3RQUazaaZs8lzD4ARbGGnwk0IuQy0A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2994,7 +3006,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1292,
+  "skipped_non_coupang": 1294,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
