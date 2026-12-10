@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99776,
-  "pending": [
-    {
-      "id": 99776,
-      "source_message_id": 99776,
-      "source_post_url": "https://t.me/jirum/99776",
-      "original_purchase_url": "https://link.coupang.com/a/jmMaJQpgHI",
-      "title": "룰루맘 리얼이구마 20g 20개",
-      "source_text": "☆특가 24,210원\n룰루맘 리얼이구마 20g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMaJQpgHI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 24210,
-      "posted_at_utc": "2026-12-10T10:07:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6743,6 +6732,10 @@
     "99771": {
       "url": "https://blog.naver.com/mw5114/224511514698",
       "at": "2026-12-10T10:03:12.630926+00:00"
+    },
+    "99776": {
+      "url": "https://blog.naver.com/mw5114/224511520121",
+      "at": "2026-12-10T10:09:28.118979+00:00"
     }
   },
   "skipped": {
@@ -8435,12 +8428,7 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": {
-    "id": 99776,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48521740657",
-    "at": "2026-12-10T10:08:39.540097+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
