@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99651,
-  "pending": [
-    {
-      "id": 99651,
-      "source_message_id": 99651,
-      "source_post_url": "https://t.me/jirum/99651",
-      "original_purchase_url": "https://link.coupang.com/a/jmkAfHRZNQ",
-      "title": "버터와플 이즈니, 4개, 158g 158g*4개",
-      "source_text": "☆특가 8,200원\n버터와플 이즈니, 4개, 158g 158g*4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmkAfHRZNQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8200,
-      "posted_at_utc": "2026-12-10T03:41:02+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6603,6 +6592,10 @@
     "99650": {
       "url": "https://blog.naver.com/mw5114/224511040635",
       "at": "2026-12-10T03:43:11.220901+00:00"
+    },
+    "99651": {
+      "url": "https://blog.naver.com/mw5114/224511042358",
+      "at": "2026-12-10T03:44:34.383598+00:00"
     }
   },
   "skipped": {
@@ -8278,12 +8271,7 @@
       "at": "2026-12-10T03:14:14.067051+00:00"
     }
   },
-  "in_flight": {
-    "id": 99651,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48466206215",
-    "at": "2026-12-10T03:43:48.754562+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
