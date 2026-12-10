@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99784,
-  "pending": [
-    {
-      "id": 99781,
-      "source_message_id": 99781,
-      "source_post_url": "https://t.me/jirum/99781",
-      "original_purchase_url": "https://link.coupang.com/a/jmMkTKEfhl",
-      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
-      "source_text": "1,099,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMkTKEfhl\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 1099000,
-      "posted_at_utc": "2026-12-10T10:10:26+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796897819,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9867825557",
-          "item_id": "29559339735",
-          "vendor_item_id": "96464510184"
-        },
-        "run_id": "48521966470"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6768,6 +6744,10 @@
     "99784": {
       "url": "https://blog.naver.com/mw5114/224511528941",
       "at": "2026-12-10T10:19:15.807930+00:00"
+    },
+    "99781": {
+      "url": "https://blog.naver.com/mw5114/224511531136",
+      "at": "2026-12-10T10:21:49.814378+00:00"
     }
   },
   "skipped": {
@@ -8460,12 +8440,7 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": {
-    "id": 99781,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48523105537",
-    "at": "2026-12-10T10:21:06.134645+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
