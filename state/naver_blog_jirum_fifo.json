@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99600,
-  "pending": [],
+  "last_scanned_id": 99601,
+  "pending": [
+    {
+      "id": 99600,
+      "source_message_id": 99600,
+      "source_post_url": "https://t.me/jirum/99600",
+      "original_purchase_url": "https://link.coupang.com/a/jl7llPf2l2",
+      "title": "프릴 시크릿 오브 그린파워 알로에베라 주방세제 1L 1개",
+      "source_text": "🔥🔥🔥무지성 2,700원 (51.0% 할인)🔥🔥🔥\n프릴 시크릿 오브 그린파워 알로에베라 주방세제 1L 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,510원\n- 할인: 2,810원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl7llPf2l2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2700,
+      "posted_at_utc": "2026-12-10T00:35:45+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796863399,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6300052131",
+          "item_id": "17215655400",
+          "vendor_item_id": "84387521187"
+        },
+        "run_id": "48441281052"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8209,6 +8233,10 @@
     "99567": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-09T22:59:30.451040+00:00"
+    },
+    "99589": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-10T00:43:37.137967+00:00"
     }
   },
   "in_flight": null,
@@ -8245,54 +8273,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99589,
-      "source_message_id": 99589,
-      "source_post_url": "https://t.me/jirum/99589",
-      "original_purchase_url": "https://link.coupang.com/a/jl3jFFNlvM",
-      "title": "모리나가 소금 카라멜 83g 3개",
-      "source_text": "7,120원 (아카라이브)\n모리나가 소금 카라멜 83g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl3jFFNlvM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7120,
-      "posted_at_utc": "2026-12-09T23:40:32+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796860716,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9867602617",
-          "item_id": "27414134821",
-          "vendor_item_id": "94379729663"
-        },
-        "run_id": "48434428206"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99600,
-      "source_message_id": 99600,
-      "source_post_url": "https://t.me/jirum/99600",
-      "original_purchase_url": "https://link.coupang.com/a/jl7llPf2l2",
-      "title": "프릴 시크릿 오브 그린파워 알로에베라 주방세제 1L 1개",
-      "source_text": "🔥🔥🔥무지성 2,700원 (51.0% 할인)🔥🔥🔥\n프릴 시크릿 오브 그린파워 알로에베라 주방세제 1L 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,510원\n- 할인: 2,810원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl7llPf2l2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2700,
-      "posted_at_utc": "2026-12-10T00:35:45+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796863399,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6300052131",
-          "item_id": "17215655400",
-          "vendor_item_id": "84387521187"
-        },
-        "run_id": "48441281052"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
