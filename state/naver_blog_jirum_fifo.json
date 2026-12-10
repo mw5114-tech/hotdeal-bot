@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99734,
-  "pending": [
-    {
-      "id": 99731,
-      "source_message_id": 99731,
-      "source_post_url": "https://t.me/jirum/99731",
-      "original_purchase_url": "https://link.coupang.com/a/jmC2VomipE",
-      "title": "[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g",
-      "source_text": "10,700원 (FM코리아)\n[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmC2VomipE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10700,
-      "posted_at_utc": "2026-12-10T08:00:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8421,7 +8410,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 99731,
+      "source_message_id": 99731,
+      "source_post_url": "https://t.me/jirum/99731",
+      "original_purchase_url": "https://link.coupang.com/a/jmC2VomipE",
+      "title": "[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g",
+      "source_text": "10,700원 (FM코리아)\n[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmC2VomipE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10700,
+      "posted_at_utc": "2026-12-10T08:00:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796890064,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9289819939",
+          "item_id": "27534129683",
+          "vendor_item_id": "94489709070"
+        },
+        "run_id": "48500697563"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
