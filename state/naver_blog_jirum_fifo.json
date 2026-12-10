@@ -3,17 +3,6 @@
   "last_scanned_id": 99848,
   "pending": [
     {
-      "id": 99845,
-      "source_message_id": 99845,
-      "source_post_url": "https://t.me/jirum/99845",
-      "original_purchase_url": "https://link.coupang.com/a/jm4X9NbfdQ",
-      "title": "메이지 밀크 초콜릿 50g 10개",
-      "source_text": "☆특가 16,680원\n메이지 밀크 초콜릿 50g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm4X9NbfdQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16680,
-      "posted_at_utc": "2026-12-10T14:30:08+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99846,
       "source_message_id": 99846,
       "source_post_url": "https://t.me/jirum/99846",
@@ -8541,6 +8530,11 @@
     "99832": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-10T14:29:08.923011+00:00"
+    },
+    "99845": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-10T14:37:41.490370+00:00"
     }
   },
   "in_flight": null,
