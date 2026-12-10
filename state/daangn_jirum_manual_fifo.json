@@ -1,7 +1,41 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99782,
-  "pending": [],
+  "last_scanned_id": 99784,
+  "pending": [
+    {
+      "id": 99777,
+      "source_post_url": "https://t.me/jirum/99777",
+      "original_purchase_url": "https://link.coupang.com/a/jmMeYcnALQ",
+      "source_text": "❤️초대박 7,710원 (44.0% 할인)\nNUNUHANA 슬림형 다용도  이동식 틈새 트롤리\n📌 가격 현황\n- 정상가: 13,768원\n- 할인: 6,058원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMeYcnALQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T10:08:03+00:00",
+      "title": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리",
+      "sale_price_krw": 7710,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796897747,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9869257256",
+          "item_id": "29564373057",
+          "vendor_item_id": "96194864931"
+        },
+        "run_id": "48521966470"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 99784,
+      "source_post_url": "https://t.me/jirum/99784",
+      "original_purchase_url": "https://link.coupang.com/a/jmMCBdoQea",
+      "source_text": "5,620원 (아카라이브)\n엘반 폰단테 밀크향 토피, 150g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMCBdoQea\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T10:14:25+00:00",
+      "title": "엘반 폰단테 밀크향 토피, 150g, 2개",
+      "sale_price_krw": 5620,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/qQ5xYPNrFWtkFRY-Fgapks9BmXqw5181w00gCOZkrvhJ3FzZILCxLibjZ7r8gKLFDPPmMuDu0TtXFp-RfVW6jXWwsYJweimE8mlzunDcwDyC7sryamZ-o3Z1lVMxFkOVZVeBvR4HqdunYr1t-lcjwDLc6LELcZI25_RoLdvJs6gOLfAoJ4yPLU2egVvOq-iixpDPI0vwpLSnZuFdq7gRxcD43axac_q09MeRFzUqM0LAXSRREZldJPjjkNjtmaiOYb0hraKaJ50zZejejSovnYKsPvRgY8l8KLNMfCd8fC5frecD8_kljWSuJkd9KxSJLE5lIetkToR1ev9FEWjhYg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4613,7 +4647,7 @@
       "run_id": "48522271861"
     }
   },
-  "skipped_non_coupang": 2425,
+  "skipped_non_coupang": 2426,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5240,28 +5274,6 @@
           "vendor_item_id": "92275652269"
         },
         "run_id": "48521548725"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99777,
-      "source_post_url": "https://t.me/jirum/99777",
-      "original_purchase_url": "https://link.coupang.com/a/jmMeYcnALQ",
-      "source_text": "❤️초대박 7,710원 (44.0% 할인)\nNUNUHANA 슬림형 다용도  이동식 틈새 트롤리\n📌 가격 현황\n- 정상가: 13,768원\n- 할인: 6,058원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMeYcnALQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T10:08:03+00:00",
-      "title": "NUNUHANA 슬림형 다용도 이동식 틈새 트롤리",
-      "sale_price_krw": 7710,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796897747,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9869257256",
-          "item_id": "29564373057",
-          "vendor_item_id": "96194864931"
-        },
-        "run_id": "48521966470"
       },
       "photo_prepare_failure_count": 1
     }
