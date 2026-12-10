@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99714,
-  "pending": [
-    {
-      "id": 99713,
-      "source_message_id": 99713,
-      "source_post_url": "https://t.me/jirum/99713",
-      "original_purchase_url": "https://link.coupang.com/a/jmx7clwjOS",
-      "title": "[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)",
-      "source_text": "26,860원 (뽐뿌)\n[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmx7clwjOS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26860,
-      "posted_at_utc": "2026-12-10T06:51:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796885909,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9208918472",
-          "item_id": "27200218134"
-        },
-        "run_id": "48490863414"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6683,6 +6660,10 @@
     "99709": {
       "url": "https://blog.naver.com/mw5114/224511283166",
       "at": "2026-12-10T06:45:26.152623+00:00"
+    },
+    "99713": {
+      "url": "https://blog.naver.com/mw5114/224511303493",
+      "at": "2026-12-10T06:59:54.949292+00:00"
     }
   },
   "skipped": {
@@ -8375,12 +8356,7 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": {
-    "id": 99713,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48491705518",
-    "at": "2026-12-10T06:59:04.443700+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
