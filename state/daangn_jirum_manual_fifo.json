@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99696,
-  "pending": [
-    {
-      "id": 99696,
-      "source_post_url": "https://t.me/jirum/99696",
-      "original_purchase_url": "https://link.coupang.com/a/jmtEimVr3I",
-      "source_text": "☆특가 84,000원 (16.0% 할인)\n바니랜드 아기상어 뮤직플레이\n📌 가격 현황\n- 정상가: 100,000원\n- 할인: 16,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtEimVr3I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:47:53+00:00",
-      "title": "바니랜드 아기상어 뮤직플레이",
-      "sale_price_krw": 84000
-    }
-  ],
-  "in_flight": {
-    "id": 99696,
-    "status": "CLAIMED",
-    "run_id": "48482293600",
-    "at": "2026-12-10T05:50:27.056356+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4365,6 +4350,16 @@
       "item_id": "25574836431",
       "vendor_item_id": "93128257410",
       "at": "2026-12-10T05:50:05.522850+00:00",
+      "run_id": "48482293600"
+    },
+    "99696": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EB%8B%88%EB%9E%9C%EB%93%9C-%EC%95%84%EA%B8%B0%EC%83%81%EC%96%B4-%EB%AE%A4%EC%A7%81%ED%94%8C%EB%A0%88%EC%9D%B4-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EC%84%B8%ED%8A%B8-15%ED%95%A0%EC%9D%B8-PVpOOx4j?from=write",
+      "posted_at_utc": "2026-12-10T05:47:53+00:00",
+      "product_id": "8771447948",
+      "item_id": "25556689219",
+      "vendor_item_id": null,
+      "at": "2026-12-10T05:50:45.923769+00:00",
       "run_id": "48482293600"
     }
   },
