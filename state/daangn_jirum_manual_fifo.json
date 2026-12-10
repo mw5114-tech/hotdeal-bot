@@ -1,37 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99714,
-  "pending": [
-    {
-      "id": 99713,
-      "source_post_url": "https://t.me/jirum/99713",
-      "original_purchase_url": "https://link.coupang.com/a/jmx7clwjOS",
-      "source_text": "26,860원 (뽐뿌)\n[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmx7clwjOS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T06:51:29+00:00",
-      "title": "[쿠팡]오토캐스트 2in1 미니 피코 무선 카플레이 (무료/26,860원)",
-      "sale_price_krw": 26860,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/SDVsrQbm5kszG9a0tIDel3lc-5fKy-Z8Kxx_AQ7qllPwE-k4sE0bK1Quhtl1s_76qbUq2QQHn_c90APK3soTAAu10K99muKeUrOsjgaCohGurjnsRSRzh5ycIgdW0bxtqDEOwKiOiLU9Izumb_RZ-_Qq4eTiVcc4JqY-zoGpvuScZoqR3RECpypBhhap9S3Nq95Us6jcYRgqa9ov8mfiUH9wwXEZlcBwB1g5HC8O-ONl9eLi_pKvbKxLusX4ABWhixK18mfI7yV939xVYolWeEGiDjAX5wnKY-wvwAp-loGwLUdVdlzYm0_PW2-Ct2yLt0WqYyVE-ivalTRMUwc8qA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796885939,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9208918472",
-          "item_id": "27200218134"
-        },
-        "run_id": "48490863414"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99713,
-    "status": "CLAIMED",
-    "run_id": "48491772007",
-    "at": "2026-12-10T06:59:40.111242+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4450,6 +4421,16 @@
       "vendor_item_id": "96040080208",
       "at": "2026-12-10T06:45:01.271885+00:00",
       "run_id": "48489739082"
+    },
+    "99713": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%ED%86%A0%EC%BA%90%EC%8A%A4%ED%8A%B8-%EB%AF%B8%EB%8B%88-%ED%94%BC%EC%BD%94-%EB%AC%B4%EC%84%A0-%EC%95%A0%ED%94%8C-%EC%B9%B4%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%98%A4%ED%86%A0-2-i-5%ED%95%A0%EC%9D%B8-dYLM7wYP?from=write",
+      "posted_at_utc": "2026-12-10T06:51:29+00:00",
+      "product_id": "9208918472",
+      "item_id": "27200218134",
+      "vendor_item_id": null,
+      "at": "2026-12-10T06:59:58.809849+00:00",
+      "run_id": "48491772007"
     }
   },
   "skipped_non_coupang": 2377,
