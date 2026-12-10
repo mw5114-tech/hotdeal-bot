@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99649,
-  "pending": [
-    {
-      "id": 99648,
-      "source_message_id": 99648,
-      "source_post_url": "https://t.me/jirum/99648",
-      "original_purchase_url": "https://link.coupang.com/a/jmj37drfj2",
-      "title": "돼지목살 양념구이 1kg (500g+500g) + 오징어볶음(300g) 서비스증정",
-      "source_text": "☆특가 10,900원\n돼지목살 양념구이 1kg (500g+500g) + 오징어볶음(300g) 서비스증정\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmj37drfj2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-10T03:33:47+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8308,7 +8297,30 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 99648,
+      "source_message_id": 99648,
+      "source_post_url": "https://t.me/jirum/99648",
+      "original_purchase_url": "https://link.coupang.com/a/jmj37drfj2",
+      "title": "돼지목살 양념구이 1kg (500g+500g) + 오징어볶음(300g) 서비스증정",
+      "source_text": "☆특가 10,900원\n돼지목살 양념구이 1kg (500g+500g) + 오징어볶음(300g) 서비스증정\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmj37drfj2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10900,
+      "posted_at_utc": "2026-12-10T03:33:47+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796874053,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9826303295",
+          "item_id": "29431183513"
+        },
+        "run_id": "48465426797"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
