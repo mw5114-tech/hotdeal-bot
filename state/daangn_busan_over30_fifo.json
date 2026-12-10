@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99802,
-  "pending": [
-    {
-      "id": 99800,
-      "source_post_url": "https://t.me/jirum/99800",
-      "original_purchase_url": "https://link.coupang.com/a/jmQ7IbU21Y",
-      "source_text": "7,650원 (아카라이브)\n켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ7IbU21Y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T11:17:24+00:00",
-      "title": "켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개",
-      "sale_price_krw": 7650,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Pk5yRdc5AtU_9pwJVoT2j6lO_s6OFqBUcfk8Gy1eDVChIq-Fi6I1IsRRy5-R5P1PJITozUpo7XQpPLz_PGpA8gWv_BuU1pqi1qoqc6u41V5PEtTw-ZJG4kfzhkWASIRkS_LFUlsYpHUvKmYf9SRK6Z8vPrb-YR3VKksjcc0izRThqJO_xmpxOTP1_T4LD_GtYNswdmtp9otIi1Pg0K_Dc7pt2STsLkVviIq7uCp2BQfyLsV7j8VafR8dCMLDwKACOjLmhiZBPcIMWaOSuD79DJwtvlzn3fzdBkHRPnIye6DVgoayCVa1YckWBX9uft1npL09e7TcfDpO25S7phTFQQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10289,5 +10277,30 @@
       "at": "2026-12-10T10:16:37.133185+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99800,
+      "source_post_url": "https://t.me/jirum/99800",
+      "original_purchase_url": "https://link.coupang.com/a/jmQ7IbU21Y",
+      "source_text": "7,650원 (아카라이브)\n켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ7IbU21Y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T11:17:24+00:00",
+      "title": "켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개",
+      "sale_price_krw": 7650,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Pk5yRdc5AtU_9pwJVoT2j6lO_s6OFqBUcfk8Gy1eDVChIq-Fi6I1IsRRy5-R5P1PJITozUpo7XQpPLz_PGpA8gWv_BuU1pqi1qoqc6u41V5PEtTw-ZJG4kfzhkWASIRkS_LFUlsYpHUvKmYf9SRK6Z8vPrb-YR3VKksjcc0izRThqJO_xmpxOTP1_T4LD_GtYNswdmtp9otIi1Pg0K_Dc7pt2STsLkVviIq7uCp2BQfyLsV7j8VafR8dCMLDwKACOjLmhiZBPcIMWaOSuD79DJwtvlzn3fzdBkHRPnIye6DVgoayCVa1YckWBX9uft1npL09e7TcfDpO25S7phTFQQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796901893,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "5201258",
+          "item_id": "18179326268",
+          "vendor_item_id": "3034534210"
+        },
+        "run_id": "48533942150"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
