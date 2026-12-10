@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99725,
-  "pending": [
-    {
-      "id": 99725,
-      "source_post_url": "https://t.me/jirum/99725",
-      "original_purchase_url": "https://link.coupang.com/a/jmBT04QzDM",
-      "source_text": "5,700원 (아카라이브)\n햇살담은 청정원 두번달여 더 진한 진간장골드, 1.7L, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmBT04QzDM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T07:44:25+00:00",
-      "title": "햇살담은 청정원 두번달여 더 진한 진간장골드, 1.7L, 1개",
-      "sale_price_krw": 5700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DawLPgqfl9IP6Ej6lGliASX15oZ0KwNJeTdJkDFzn-QJ6hgLZ7EvoiRxTofpEIX3D_ms5A4uJDgrhNZR5_EylK7W5PGF4REYNP1ZQoxKNbz938qCxpUItWBj6gFEcgAmyINK-Q7Zz6MS5xZSizTP9T91Au4BZrgug4dWY9mEqW66Dd61QmbgWd33Ej0lStdlj2VVNzop0Py0oThF5GjE7LR3A8ay2P5uYNZErRdhXiXZxSF-CLFCHfr9x4HY18twE5UyGItYNfWIud9f0NuVn2sgTCOev43iUHcbi59RdH5ialNCKE4VV0kFeqZPsarKr6F3UD3uGexjwMECUgoa7w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99725,
-    "status": "CLAIMED",
-    "run_id": "48498326776",
-    "at": "2026-12-10T07:45:56.858630+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4478,6 +4461,16 @@
       "vendor_item_id": "84993760344",
       "at": "2026-12-10T07:38:12.745090+00:00",
       "run_id": "48497100751"
+    },
+    "99725": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%96%87%EC%82%B4%EB%8B%B4%EC%9D%80-%EC%B2%AD%EC%A0%95%EC%9B%90-%EB%91%90%EB%B2%88%EB%8B%AC%EC%97%AC-%EB%8D%94-%EC%A7%84%ED%95%9C-%EC%A7%84%EA%B0%84%EC%9E%A5%EA%B3%A8%EB%93%9C-17L-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A4nRzEgd?from=write",
+      "posted_at_utc": "2026-12-10T07:44:25+00:00",
+      "product_id": "8180215449",
+      "item_id": "19103779711",
+      "vendor_item_id": "71300180471",
+      "at": "2026-12-10T07:46:20.155418+00:00",
+      "run_id": "48498326776"
     }
   },
   "skipped_non_coupang": 2384,
