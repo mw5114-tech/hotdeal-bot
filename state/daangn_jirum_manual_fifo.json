@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99759,
-  "pending": [
-    {
-      "id": 99759,
-      "source_post_url": "https://t.me/jirum/99759",
-      "original_purchase_url": "https://link.coupang.com/a/jmHgjqiTxA",
-      "source_text": "15,070원 (FM코리아)\n[쿠팡] 풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmHgjqiTxA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T08:59:25+00:00",
-      "title": "[쿠팡] 풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 2개",
-      "sale_price_krw": 15070,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qiH6dDYHv1mVZ0N7tXWFsfZzW8O8gNToSNwDA-gURdZY5rK2J5JgicgSk33tFAtkPrs-IeMXusZhDyHCV8P4P87Qax6NjbYBg19YUjOUiLJ58CKFzeasaCfuU73IyriVBWqKP5E1JjmATa7YwgloRXgZCQT-S9-Poh0iMk0eht8CneqUNffzhGiu9V0LLl2nbh0RkxhQP_vVAudweLOrcX-UbC6OGu4eLbqvSsGXuM4k96Y5AstZ4x26MV6rB1RNfzGh5yfle5soCQLUaWQmveZhE1A04XjiwfWvMXDKv3SZ4T5JkBp8R3eaGAc_TZOx1aJyuvheg_DIbd4yiXrHzQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99759,
-    "status": "CLAIMED",
-    "run_id": "48509965742",
-    "at": "2026-12-10T09:00:39.954509+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4587,6 +4570,16 @@
       "item_id": "20832852579",
       "vendor_item_id": null,
       "at": "2026-12-10T09:00:28.903046+00:00",
+      "run_id": "48509965742"
+    },
+    "99759": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%B1%84%EC%9A%B4-%EA%B9%80%EC%B9%98%EC%99%95%EB%A7%8C%EB%91%90-%EB%83%89%EB%8F%99-2%EA%B0%9C-14kg-30%ED%95%A0%EC%9D%B8-AL1eM7WP?from=write",
+      "posted_at_utc": "2026-12-10T08:59:25+00:00",
+      "product_id": "7022727598",
+      "item_id": "19233869089",
+      "vendor_item_id": "86350322916",
+      "at": "2026-12-10T09:01:00.167543+00:00",
       "run_id": "48509965742"
     }
   },
