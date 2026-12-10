@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99785,
-  "pending": [
-    {
-      "id": 99785,
-      "source_post_url": "https://t.me/jirum/99785",
-      "original_purchase_url": "https://link.coupang.com/a/jmM3rsknEy",
-      "source_text": "☆특가 5,200원\n스카트 사계절 습기제거제 옷장 쏙 300g 10개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmM3rsknEy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T10:19:26+00:00",
-      "title": "스카트 사계절 습기제거제 옷장 쏙 300g 10개입",
-      "sale_price_krw": 5200
-    }
-  ],
-  "in_flight": {
-    "id": 99785,
-    "status": "CLAIMED",
-    "run_id": "48523843257",
-    "at": "2026-12-10T10:21:03.993113+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4636,6 +4621,16 @@
       "vendor_item_id": "85092057336",
       "at": "2026-12-10T10:17:31.309462+00:00",
       "run_id": "48523148169"
+    },
+    "99785": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%EC%B9%B4%ED%8A%B8-%EC%82%AC%EA%B3%84%EC%A0%88-%EC%8A%B5%EA%B8%B0%EC%A0%9C%EA%B1%B0%EC%A0%9C-%EC%98%B7%EC%9E%A5-%EC%8F%99-%EB%B3%B8%ED%92%88-10P-300g-1-40%ED%95%A0%EC%9D%B8-P5aROKKP?from=write",
+      "posted_at_utc": "2026-12-10T10:19:26+00:00",
+      "product_id": "7042979309",
+      "item_id": "25663003170",
+      "vendor_item_id": null,
+      "at": "2026-12-10T10:21:23.948496+00:00",
+      "run_id": "48523843257"
     }
   },
   "skipped_non_coupang": 2426,
