@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99642,
-  "pending": [
-    {
-      "id": 99642,
-      "source_message_id": 99642,
-      "source_post_url": "https://t.me/jirum/99642",
-      "original_purchase_url": "https://link.coupang.com/a/jmi6JTlqHQ",
-      "title": "보스 QC 헤드폰",
-      "source_text": "279,000원 (아카라이브)\n보스 QC 헤드폰\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmi6JTlqHQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 279000,
-      "posted_at_utc": "2026-12-10T03:21:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6587,6 +6576,10 @@
     "99632": {
       "url": "https://blog.naver.com/mw5114/224510932262",
       "at": "2026-12-10T02:18:18.809974+00:00"
+    },
+    "99642": {
+      "url": "https://blog.naver.com/mw5114/224511017174",
+      "at": "2026-12-10T03:23:23.065065+00:00"
     }
   },
   "skipped": {
@@ -8262,12 +8255,7 @@
       "at": "2026-12-10T03:14:14.067051+00:00"
     }
   },
-  "in_flight": {
-    "id": 99642,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48463790153",
-    "at": "2026-12-10T03:22:35.352247+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
