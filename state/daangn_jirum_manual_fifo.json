@@ -3,17 +3,6 @@
   "last_scanned_id": 99900,
   "pending": [
     {
-      "id": 99898,
-      "source_post_url": "https://t.me/jirum/99898",
-      "original_purchase_url": "https://link.coupang.com/a/jnghh12Kmi",
-      "source_text": "16,680원 (어미새)\n메이지 밀크 초콜릿 50g×10개 16,680원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnghh12Kmi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T17:09:25+00:00",
-      "title": "메이지 밀크 초콜릿 50g×10개",
-      "sale_price_krw": 16680,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iszxsNXeEEBRHyNk7lw53IoONwjCCzsAlmiX9TJ0oRLj0irst5_p1gID9f3AmGuJujcYPDNjXWiMutLD5wIfkcEg07gixuFPYdMn8FACTpEyzKvvsAc9H_2aU9SkY_UFp0spyLsChXBswwZtvBjG9JbxXgpAN2ergu5zRJcV7zVA-bEZW78zn_YdmiCAb32L0ajW-XmtfjaxIXkoRm7Oq-FOX5qXMXYQ81gKfO4lkjObiw0lkGpqG7iTUC2-p0KK3rFo8NGynpI-iHObyNZPTppLttyY_jFxCLhXpC85k_0Jownf14pxMSHc43vmwfleOEex4yQp0BhHzNV6fFmSjg.jpg"
-    },
-    {
       "id": 99899,
       "source_post_url": "https://t.me/jirum/99899",
       "original_purchase_url": "https://link.coupang.com/a/jnghhYC4XI",
@@ -36,12 +25,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/ckJzREK71pKrvSo6XFrOJOb0wsHbEEBJMa46DYGj1RQjNioCDIUxzXf6ogEtBSEEI609j_WuzOj3l8HibvycdLuky5dxPPecMezhsdpLeekZ3QTuxNtSZ0DH85ehDgHqWjWYZHENnZ-FMIwCRADZWXNB0gh1K1IWNnWEZHndeuHjZlhiG09YbLBtnMegorLgnEZR7r2vlfYjcAVjMxltLaBGpniey2Xph_W1JIY80V5yUSv9FWU-lCV-e1KgSJUgoDSePYKVJQ8x4I1TRunN01laDHdIQvs_b37enlgl8NvkOZbTpmY1Yl6TRNoFpECvxKwYQ4GgJSlcX73O79imtw.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99898,
-    "status": "CLAIMED",
-    "run_id": "48601194749",
-    "at": "2026-12-10T17:11:59.462763+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4930,6 +4914,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T16:23:15.947017+00:00",
       "run_id": "48591935057"
+    },
+    "99898": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%94%EC%9D%B4%EC%A7%80-%EB%B0%80%ED%81%AC-%EC%B4%88%EC%BD%9C%EB%A6%BF-50g10%EA%B0%9C-j8aEBl7A?from=write",
+      "posted_at_utc": "2026-12-10T17:09:25+00:00",
+      "product_id": "8266298883",
+      "item_id": "25281071803",
+      "vendor_item_id": "92276648257",
+      "at": "2026-12-10T17:12:18.098966+00:00",
+      "run_id": "48601194749"
     }
   },
   "skipped_non_coupang": 2504,
