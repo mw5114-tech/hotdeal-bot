@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99906,
-  "pending": [
-    {
-      "id": 99906,
-      "source_post_url": "https://t.me/jirum/99906",
-      "original_purchase_url": "https://link.coupang.com/a/jntMLY7wLk",
-      "source_text": "53,150원 (아카라이브)\nAULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드\n📦 특가 바로가기\nhttps://link.coupang.com/a/jntMLY7wLk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T20:18:25+00:00",
-      "title": "AULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드",
-      "sale_price_krw": 53150,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/MIRqVwv0ox9TRj0p8zPJUVzxdLIAATSH6nsRBfIZ_gXztdik9-yE9e2xjpVvQuLbzrs2HZC_-BiV5koJy7pYSI1qvnVRM1zx6f0y9DtB5VTmJyrCbwfNxad4ifAMJ_TSFh4EDlbO7gki1DdIqZ8cs1YyOteQbF1SGKInGUuPduYVC7hfWKthxcp9kV1ZEEJT0aGrmbw3IQw-fmeJL4OsCnmYTkV-TZX9z-4zEPKmTgmG7Z6nViWN4b7RubgIbEgFErWUTzczcxUwxiXUhcRTD1UXxVoLaxPStwJNB1mvvZXiywHCvNL-Zw53vj007WwlJC61zD-KzR1TjssNMd4L1g.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796934334,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8542445191",
-          "item_id": "24733668211",
-          "vendor_item_id": "91742522534"
-        },
-        "run_id": "48638464221"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99906,
-    "status": "CLAIMED",
-    "run_id": "48639793340",
-    "at": "2026-12-10T20:27:33.300480+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4971,6 +4941,16 @@
       "vendor_item_id": "89734786323",
       "at": "2026-12-10T19:31:10.298326+00:00",
       "run_id": "48628802526"
+    },
+    "99906": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-AULA-F108-%ED%94%84%EB%A1%9C-104%ED%82%A4-%EC%BB%A4%EC%8A%A4%ED%84%B0%EB%A7%88%EC%9D%B4%EC%A7%95-%EA%B8%B0%EA%B3%84%EC%8B%9D-3%EB%AA%A8%EB%93%9C-%EC%9C%A0%EB%AC%B4%EC%84%A0-%ED%82%A4%EB%B3%B4%EB%93%9C-P5apn7vP?from=write",
+      "posted_at_utc": "2026-12-10T20:18:25+00:00",
+      "product_id": "8542445191",
+      "item_id": "24733668211",
+      "vendor_item_id": "91742522534",
+      "at": "2026-12-10T20:27:50.910918+00:00",
+      "run_id": "48639793340"
     }
   },
   "skipped_non_coupang": 2506,
