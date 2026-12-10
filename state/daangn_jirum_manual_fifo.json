@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99808,
-  "pending": [
-    {
-      "id": 99808,
-      "source_post_url": "https://t.me/jirum/99808",
-      "original_purchase_url": "https://link.coupang.com/a/jmRHSY9kQ0",
-      "source_text": "☆특가 3,480원\n아이소이 아크니 닥터 1st 스피디 마스크 20ml, 1개입, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmRHSY9kQ0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T11:24:33+00:00",
-      "title": "아이소이 아크니 닥터 1st 스피디 마스크 20ml, 1개입, 2개",
-      "sale_price_krw": 3480
-    }
-  ],
-  "in_flight": {
-    "id": 99808,
-    "status": "CLAIMED",
-    "run_id": "48535137499",
-    "at": "2026-12-10T11:25:56.818453+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4685,6 +4670,16 @@
       "item_id": "18179326268",
       "vendor_item_id": "3034534210",
       "at": "2026-12-10T11:25:42.464206+00:00",
+      "run_id": "48535137499"
+    },
+    "99808": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9D%B4%EC%86%8C%EC%9D%B4-%EC%95%84%ED%81%AC%EB%8B%88-%EB%8B%A5%ED%84%B0-1st-%EC%8A%A4%ED%94%BC%EB%94%94-%EB%A7%88%EC%8A%A4%ED%81%AC-20ml-1%EA%B0%9C%EC%9E%85-60%ED%95%A0%EC%9D%B8-dZ7EkZ9j?from=write",
+      "posted_at_utc": "2026-12-10T11:24:33+00:00",
+      "product_id": "7305098061",
+      "item_id": "19518576900",
+      "vendor_item_id": null,
+      "at": "2026-12-10T11:26:20.170752+00:00",
       "run_id": "48535137499"
     }
   },
