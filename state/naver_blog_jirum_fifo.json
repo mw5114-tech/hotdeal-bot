@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99875,
-  "pending": [
-    {
-      "id": 99875,
-      "source_message_id": 99875,
-      "source_post_url": "https://t.me/jirum/99875",
-      "original_purchase_url": "https://link.coupang.com/a/jm9HpV5AFo",
-      "title": "리솔라 멸균우유 1L 6개",
-      "source_text": "☆특가 6,800원\n리솔라 멸균우유 1L 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm9HpV5AFo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6800,
-      "posted_at_utc": "2026-12-10T15:36:19+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6855,6 +6844,10 @@
     "99873": {
       "url": "https://blog.naver.com/mw5114/224511829135",
       "at": "2026-12-10T15:36:12.771970+00:00"
+    },
+    "99875": {
+      "url": "https://blog.naver.com/mw5114/224511830563",
+      "at": "2026-12-10T15:38:15.001324+00:00"
     }
   },
   "skipped": {
@@ -8566,12 +8559,7 @@
       "at": "2026-12-10T15:37:09.872933+00:00"
     }
   },
-  "in_flight": {
-    "id": 99875,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48582382285",
-    "at": "2026-12-10T15:37:28.142564+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
