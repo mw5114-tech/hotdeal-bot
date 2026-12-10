@@ -3,28 +3,6 @@
   "last_scanned_id": 99706,
   "pending": [
     {
-      "id": 99699,
-      "source_message_id": 99699,
-      "source_post_url": "https://t.me/jirum/99699",
-      "original_purchase_url": "https://link.coupang.com/a/jmtXAKLwqW",
-      "title": "햇반 스팸 김치볶음밥 컵 (냉동), 220g",
-      "source_text": "☆특가 5,740원\n햇반 스팸 김치볶음밥 컵 (냉동), 220g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtXAKLwqW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5740,
-      "posted_at_utc": "2026-12-10T05:52:14+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796882405,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8488695228",
-          "item_id": "24595995203"
-        },
-        "run_id": "48482629930"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99706,
       "source_message_id": 99706,
       "source_post_url": "https://t.me/jirum/99706",
@@ -6681,6 +6659,10 @@
     "99701": {
       "url": "https://blog.naver.com/mw5114/224511220446",
       "at": "2026-12-10T06:00:15.729427+00:00"
+    },
+    "99699": {
+      "url": "https://blog.naver.com/mw5114/224511267755",
+      "at": "2026-12-10T06:33:48.540734+00:00"
     }
   },
   "skipped": {
@@ -8373,12 +8355,7 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": {
-    "id": 99699,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48488190323",
-    "at": "2026-12-10T06:33:00.734166+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
