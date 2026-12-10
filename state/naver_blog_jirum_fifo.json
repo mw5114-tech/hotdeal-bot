@@ -3,29 +3,6 @@
   "last_scanned_id": 99807,
   "pending": [
     {
-      "id": 99800,
-      "source_message_id": 99800,
-      "source_post_url": "https://t.me/jirum/99800",
-      "original_purchase_url": "https://link.coupang.com/a/jmQ7IbU21Y",
-      "title": "켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개",
-      "source_text": "7,650원 (아카라이브)\n켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ7IbU21Y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7650,
-      "posted_at_utc": "2026-12-10T11:17:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796901869,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5201258",
-          "item_id": "18179326268",
-          "vendor_item_id": "3034534210"
-        },
-        "run_id": "48533942150"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99807,
       "source_message_id": 99807,
       "source_post_url": "https://t.me/jirum/99807",
@@ -6802,6 +6779,10 @@
     "99806": {
       "url": "https://blog.naver.com/mw5114/224511587664",
       "at": "2026-12-10T11:24:32.859246+00:00"
+    },
+    "99800": {
+      "url": "https://blog.naver.com/mw5114/224511588818",
+      "at": "2026-12-10T11:25:50.134371+00:00"
     }
   },
   "skipped": {
@@ -8494,12 +8475,7 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": {
-    "id": 99800,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48534156512",
-    "at": "2026-12-10T11:25:04.359751+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
