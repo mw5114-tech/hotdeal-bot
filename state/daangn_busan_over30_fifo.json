@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99918,
-  "pending": [
-    {
-      "id": 99917,
-      "source_post_url": "https://t.me/jirum/99917",
-      "original_purchase_url": "https://link.coupang.com/a/jnEvflgXeK",
-      "source_text": "93,840원 (아카라이브)\n로지텍 MX 마스터 3S 무선마우스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnEvflgXeK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T22:48:25+00:00",
-      "title": "로지텍 MX 마스터 3S 무선마우스",
-      "sale_price_krw": 93840,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/QK7aEnluSwwcQeD6eU9FuBMYrymQ0-RhT6iCieSaflgn1HK_JyBi4OS_UrUtQt4S9RMTsRkggs7WFZCO1afEMrgaCWfJHJbBe0rIP5ifnZ4064dtJgv06_LKkmHX41C5fK1DBGr0krM_eXayaeovRL4t4LU_RGCtZuhgkc7odaa_NTGYhGFlwbiHzX7WJ3Ufb1z8tEK0paiK1EwAhAz4eMoiObrHXMEI7u0vU_jgeYzdIp-6H15LK3Akmfr1HqthSgaKrfRvp_2fEzv_1qH1grxrkMhjWfv_Al2Dm2Ug-J5MRkEiTN8aMAp2VhWaZrtf7W-qU2Tts7XEWseYu86CwA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796943330,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9856184963",
-          "item_id": "29520870403",
-          "vendor_item_id": "83445393018"
-        },
-        "run_id": "48666185535"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10659,5 +10634,30 @@
       "at": "2026-12-10T22:53:49.603013+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99917,
+      "source_post_url": "https://t.me/jirum/99917",
+      "original_purchase_url": "https://link.coupang.com/a/jnEvflgXeK",
+      "source_text": "93,840원 (아카라이브)\n로지텍 MX 마스터 3S 무선마우스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnEvflgXeK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T22:48:25+00:00",
+      "title": "로지텍 MX 마스터 3S 무선마우스",
+      "sale_price_krw": 93840,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QK7aEnluSwwcQeD6eU9FuBMYrymQ0-RhT6iCieSaflgn1HK_JyBi4OS_UrUtQt4S9RMTsRkggs7WFZCO1afEMrgaCWfJHJbBe0rIP5ifnZ4064dtJgv06_LKkmHX41C5fK1DBGr0krM_eXayaeovRL4t4LU_RGCtZuhgkc7odaa_NTGYhGFlwbiHzX7WJ3Ufb1z8tEK0paiK1EwAhAz4eMoiObrHXMEI7u0vU_jgeYzdIp-6H15LK3Akmfr1HqthSgaKrfRvp_2fEzv_1qH1grxrkMhjWfv_Al2Dm2Ug-J5MRkEiTN8aMAp2VhWaZrtf7W-qU2Tts7XEWseYu86CwA.jpg",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796943704,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9856184963",
+          "item_id": "29520870403",
+          "vendor_item_id": "83445393018"
+        },
+        "run_id": "48667300374"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
