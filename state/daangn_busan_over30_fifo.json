@@ -3,30 +3,6 @@
   "last_scanned_id": 99808,
   "pending": [
     {
-      "id": 99800,
-      "source_post_url": "https://t.me/jirum/99800",
-      "original_purchase_url": "https://link.coupang.com/a/jmQ7IbU21Y",
-      "source_text": "7,650원 (아카라이브)\n켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ7IbU21Y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T11:17:24+00:00",
-      "title": "켈로그 오곡 푸레이크 시리얼, 1.2kg, 1개",
-      "sale_price_krw": 7650,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Pk5yRdc5AtU_9pwJVoT2j6lO_s6OFqBUcfk8Gy1eDVChIq-Fi6I1IsRRy5-R5P1PJITozUpo7XQpPLz_PGpA8gWv_BuU1pqi1qoqc6u41V5PEtTw-ZJG4kfzhkWASIRkS_LFUlsYpHUvKmYf9SRK6Z8vPrb-YR3VKksjcc0izRThqJO_xmpxOTP1_T4LD_GtYNswdmtp9otIi1Pg0K_Dc7pt2STsLkVviIq7uCp2BQfyLsV7j8VafR8dCMLDwKACOjLmhiZBPcIMWaOSuD79DJwtvlzn3fzdBkHRPnIye6DVgoayCVa1YckWBX9uft1npL09e7TcfDpO25S7phTFQQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796901893,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5201258",
-          "item_id": "18179326268",
-          "vendor_item_id": "3034534210"
-        },
-        "run_id": "48533942150"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99808,
       "source_post_url": "https://t.me/jirum/99808",
       "original_purchase_url": "https://link.coupang.com/a/jmRHSY9kQ0",
@@ -36,12 +12,7 @@
       "sale_price_krw": 3480
     }
   ],
-  "in_flight": {
-    "id": 99800,
-    "status": "CLAIMED",
-    "run_id": "48535135453",
-    "at": "2026-12-10T11:25:24.789055+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3118,6 +3089,17 @@
       "vendor_item_id": null,
       "at": "2026-12-10T11:22:53.220949+00:00",
       "run_id": "48534156512",
+      "members_only_verified_before_submit": true
+    },
+    "99800": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BC%88%EB%A1%9C%EA%B7%B8-%EC%98%A4%EA%B3%A1-%ED%91%B8%EB%A0%88%EC%9D%B4%ED%81%AC-%EC%8B%9C%EB%A6%AC%EC%96%BC-12kg-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-P2nR9JZP?from=write",
+      "posted_at_utc": "2026-12-10T11:17:24+00:00",
+      "product_id": "5201258",
+      "item_id": "18179326268",
+      "vendor_item_id": "3034534210",
+      "at": "2026-12-10T11:25:43.724772+00:00",
+      "run_id": "48535135453",
       "members_only_verified_before_submit": true
     }
   },
