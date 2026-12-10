@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99893,
+  "last_scanned_id": 99895,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -3170,7 +3170,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1421,
+  "skipped_non_coupang": 1423,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5187,6 +5187,20 @@
       "source_title": "[쿠팡]TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)",
       "posted_at_utc": "2026-12-10T13:22:25+00:00",
       "at": "2026-12-10T14:29:00.719622+00:00"
+    },
+    "99878": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99878",
+      "source_title": "빙그레 투게더 초콜릿밀크 710ml",
+      "posted_at_utc": "2026-12-10T15:40:17+00:00",
+      "at": "2026-12-10T17:07:40.361885+00:00"
+    },
+    "99879": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99879",
+      "source_title": "반찬단지 꽈리고추 메추리알 장조림 1kg",
+      "posted_at_utc": "2026-12-10T15:42:25+00:00",
+      "at": "2026-12-10T17:07:40.361896+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -10509,48 +10523,5 @@
       "at": "2026-12-10T16:22:41.219478+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99878,
-      "source_post_url": "https://t.me/jirum/99878",
-      "original_purchase_url": "https://link.coupang.com/a/jm9YWlUBEq",
-      "source_text": "☆특가 4,950원\n빙그레 투게더 초콜릿밀크 710ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm9YWlUBEq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T15:40:17+00:00",
-      "title": "빙그레 투게더 초콜릿밀크 710ml",
-      "sale_price_krw": 4950,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796919584,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "130186039",
-          "item_id": "383131357"
-        },
-        "run_id": "48589867023"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 99879,
-      "source_post_url": "https://t.me/jirum/99879",
-      "original_purchase_url": "https://link.coupang.com/a/jm98pl5u2u",
-      "source_text": "☆특가 7,280원\n반찬단지 꽈리고추 메추리알 장조림 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm98pl5u2u\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T15:42:25+00:00",
-      "title": "반찬단지 꽈리고추 메추리알 장조림 1kg",
-      "sale_price_krw": 7280,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796919637,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "207974480",
-          "item_id": "616444634"
-        },
-        "run_id": "48589867023"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
