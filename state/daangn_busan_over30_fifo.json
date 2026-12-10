@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99818,
-  "pending": [],
+  "last_scanned_id": 99833,
+  "pending": [
+    {
+      "id": 99832,
+      "source_post_url": "https://t.me/jirum/99832",
+      "original_purchase_url": "https://link.coupang.com/a/jmZ3zgpLIO",
+      "source_text": "195,460원 (뽐뿌)\n[쿠팡]TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmZ3zgpLIO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T13:22:25+00:00",
+      "title": "[쿠팡]TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)",
+      "sale_price_krw": 195460,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/EGd6UWb8O6daKooRGb7hyrR9yHNPkGj_qX5NceeUVKdJzUaNoimjlU3sizTztlU4w6NhAxCpcJuzQ2zKRVH3sbspQG2PWr-Iyb9n-2KiXGC-NeVk3jq_n2N3-txv60oKjkkIhMIQoAwA4Xnv24ZBq7faWerBXOmi-xVSqVZBfBuD9bDGKjYqa4e4sywpqZWjcr3QqH6vlVtSvjXNU59F2r1jX_UxXyaZsxlWj0j5OM3gzpZtEwlMvYOGBSyb1sYykinyJfaRBV6Ti-iGkZVocQOhxwT6B0iRJ3LTCbqcnklAr8j9WDp_J_kwQCOhQmupFEscOB0tNXtYYXhtjYfysA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3126,7 +3138,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1367,
+  "skipped_non_coupang": 1381,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
