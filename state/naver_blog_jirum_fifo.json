@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99848,
-  "pending": [
-    {
-      "id": 99843,
-      "source_message_id": 99843,
-      "source_post_url": "https://t.me/jirum/99843",
-      "original_purchase_url": "https://link.coupang.com/a/jm4LYsYATI",
-      "title": "샤오미 미지아 스마트 대용량 가습기 2 4.5L",
-      "source_text": "34,680원 (아카라이브)\n샤오미 미지아 스마트 대용량 가습기 2 4.5L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm4LYsYATI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 34680,
-      "posted_at_utc": "2026-12-10T14:28:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796913314,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6715680029",
-          "item_id": "15606397918",
-          "vendor_item_id": "84046744852"
-        },
-        "run_id": "48568273035"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6836,6 +6812,10 @@
     "99848": {
       "url": "https://blog.naver.com/mw5114/224511782281",
       "at": "2026-12-10T14:40:45.989189+00:00"
+    },
+    "99843": {
+      "url": "https://blog.naver.com/mw5114/224511784518",
+      "at": "2026-12-10T14:43:12.113563+00:00"
     }
   },
   "skipped": {
@@ -8542,12 +8522,7 @@
       "at": "2026-12-10T14:37:41.490370+00:00"
     }
   },
-  "in_flight": {
-    "id": 99843,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48569305232",
-    "at": "2026-12-10T14:42:31.435266+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
