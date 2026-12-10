@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99665,
-  "pending": [],
+  "last_scanned_id": 99669,
+  "pending": [
+    {
+      "id": 99666,
+      "source_post_url": "https://t.me/jirum/99666",
+      "original_purchase_url": "https://link.coupang.com/a/jmn9F0B940",
+      "source_text": "☆특가 18,120원\n제니베이커리 2믹스 쿠키 S 320g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmn9F0B940\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T04:31:00+00:00",
+      "title": "제니베이커리 2믹스 쿠키 S 320g",
+      "sale_price_krw": 18120
+    },
+    {
+      "id": 99668,
+      "source_post_url": "https://t.me/jirum/99668",
+      "original_purchase_url": "https://link.coupang.com/a/jmnX5vZ98S",
+      "source_text": "9,750원 (FM코리아)\n[쿠팡] 삼양라면 120g 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmnX5vZ98S\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T04:31:29+00:00",
+      "title": "[쿠팡] 삼양라면 120g 20개",
+      "sale_price_krw": 9750,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/DFn55RkEn8RJx8FPL_Ww9DDhSmJx0kgv7f_mw-mhh0HFwdgoKJ91ZdlA-aGyKPoBNHysX0M16hlDQn8SLQtLXGER3JdvEWyvA3YVlq7eWL7J4YjHrXGxNFcCZP9KYy33lnLw9tHFKoiop3jpjhW7p8NsA0kuzRhmL1H0lSVRsKRNMF_A78keMiZe67hUhn4_nC1G3a7mKGQsX1-3yocvgMnGjnnolN7Ovo1ZCJ4NFCd8ycPOsYjL2g4sWI4XZV6ghZnw3JQI1BrphPmkyuD92fS0dhDlAWSanISp0uG2zVhAsVfjUi33Wbg6hcPGCKjUcffQlmMwkfeZYJlnPsUqfA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2983,7 +3004,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1264,
+  "skipped_non_coupang": 1266,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
