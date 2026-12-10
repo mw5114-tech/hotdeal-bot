@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99624,
-  "pending": [
-    {
-      "id": 99624,
-      "source_post_url": "https://t.me/jirum/99624",
-      "original_purchase_url": "https://link.coupang.com/a/jmd5WxJNrU",
-      "source_text": "☆특가 14,150원\n스타벅스 카페라떼 200ml×10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmd5WxJNrU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T02:10:14+00:00",
-      "title": "스타벅스 카페라떼 200ml×10개",
-      "sale_price_krw": 14150
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9897,6 +9887,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-10T01:37:52.052855+00:00"
+    },
+    "99624": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": null,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-10T02:11:38.219025+00:00"
     }
   },
   "lowchart_deferred": []
