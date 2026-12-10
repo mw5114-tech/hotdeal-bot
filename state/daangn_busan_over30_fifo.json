@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99643,
-  "pending": [
-    {
-      "id": 99643,
-      "source_post_url": "https://t.me/jirum/99643",
-      "original_purchase_url": "https://link.coupang.com/a/jmjkkZO8Q0",
-      "source_text": "👍대박 8,340원 (32.0% 할인)\n[로켓프레시] 백설 한입쏙 비엔나 소시지120g, 4개\n📌 가격 현황\n- 정상가: 12,265원\n- 할인: 3,925원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmjkkZO8Q0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T03:23:27+00:00",
-      "title": "[로켓프레시] 백설 한입쏙 비엔나 소시지120g, 4개",
-      "sale_price_krw": 8340
-    }
-  ],
-  "in_flight": {
-    "id": 99643,
-    "status": "CLAIMED",
-    "run_id": "48464055396",
-    "at": "2026-12-10T03:24:37.132680+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2951,6 +2936,17 @@
       "vendor_item_id": null,
       "at": "2026-12-10T02:17:54.727513+00:00",
       "run_id": "48455206894",
+      "members_only_verified_before_submit": true
+    },
+    "99643": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B1%EC%84%A4-%ED%95%9C%EC%9E%85%EC%8F%99-%EB%B9%84%EC%97%94%EB%82%98-%EC%86%8C%EC%8B%9C%EC%A7%80-120g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-Pk9wqlBj?from=write",
+      "posted_at_utc": "2026-12-10T03:23:27+00:00",
+      "product_id": "8299791117",
+      "item_id": "24036852575",
+      "vendor_item_id": "91057168538",
+      "at": "2026-12-10T03:24:54.963518+00:00",
+      "run_id": "48464055396",
       "members_only_verified_before_submit": true
     }
   },
