@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99669,
-  "pending": [],
+  "last_scanned_id": 99671,
+  "pending": [
+    {
+      "id": 99671,
+      "source_post_url": "https://t.me/jirum/99671",
+      "original_purchase_url": "https://link.coupang.com/a/jmoBUnGb2y",
+      "source_text": "9,450원 (아카라이브)\n삼양라면 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmoBUnGb2y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T04:38:25+00:00",
+      "title": "삼양라면 20개",
+      "sale_price_krw": 9450,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/osPiIRBsW6j7GK6zfMoSkROjtio1V54Nz8mmGWQQzkyYS3bn3cCIHMHQI3gVok4dsCWYT-34wljk_N9AYl6cZRIW2gY9_DT046VqzbpHDL_5W42yFvefg-1eBBFJTyyaqg2rJvn-hn88t9dpY_ruqILUDq143GoKoNLZVg5nos1zAh0xlJKBFfW4qmTt8fE-UbFHHfuaASAHxHtvifAM6wtWFAKU_aK86TAteQuwCui0fTZ2oGy0Ixv403Waddm6eNo31NRmYX3VwOycJYFdGKtsrwoiQv5HNdwewpCLmCps8gaXD3uRvfcmQzx3QST-bLW8xto1hDqJuxQEHA46Wg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2983,7 +2995,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1266,
+  "skipped_non_coupang": 1267,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
