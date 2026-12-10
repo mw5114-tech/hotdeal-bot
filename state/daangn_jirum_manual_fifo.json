@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99848,
-  "pending": [
-    {
-      "id": 99848,
-      "source_post_url": "https://t.me/jirum/99848",
-      "original_purchase_url": "https://link.coupang.com/a/jm48aNOzRc",
-      "source_text": "8,310원 (어미새)\n설향 딸기 대과 500g, 8,310원 (신한카드)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm48aNOzRc\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T14:33:25+00:00",
-      "title": "설향 딸기 대과 500g, 8,310원 (신한카드)",
-      "sale_price_krw": 8310,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/MJC3AwxOjeYJ5ExNj_4ehl678q24UY3ryWK63rq5Frwgz0l3BhDOkhrgD-B0b4SYyGU3UhcAVKKBHiKOz9s12o6QNl3yQAZILn-59xTje37ZTMlrsNgCvNeLtd4--3XcVYnGpdF_PQeIe4CBKaGUQOmrX5LU9CvO8zF2Yl_EWR3pX9nsV7laEkRiEpDndLNqW6NiCEIf_fOeHhAHtTJ8e2e_lm98CcwaKTu5-degB6hh4M6tpYOeJA1D2Ae7wqfua5JxX_0cE0CyYGhCYujMhZp_eWvKGvw4D9AMmuzs1MhjNM9qBuDzD7Br70nu_Dc4HyoFsgZnGGu3qcXezli_LQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99848,
-    "status": "CLAIMED",
-    "run_id": "48569305232",
-    "at": "2026-12-10T14:35:35.701582+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4798,6 +4781,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T14:34:54.588253+00:00",
       "run_id": "48568684418"
+    },
+    "99848": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%A4%ED%96%A5-%EB%94%B8%EA%B8%B0-%EB%8C%80%EA%B3%BC-500g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dlk2e8BP?from=write",
+      "posted_at_utc": "2026-12-10T14:33:25+00:00",
+      "product_id": "7708594893",
+      "item_id": "20657657272",
+      "vendor_item_id": "79445011579",
+      "at": "2026-12-10T14:35:54.759248+00:00",
+      "run_id": "48569305232"
     }
   },
   "skipped_non_coupang": 2470,
