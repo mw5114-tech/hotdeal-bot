@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99920,
-  "pending": [
-    {
-      "id": 99920,
-      "source_message_id": 99920,
-      "source_post_url": "https://t.me/jirum/99920",
-      "original_purchase_url": "https://link.coupang.com/a/jnGgPJNHDE",
-      "title": "롯데웰푸드 월드콘 아이스크림 (냉동)",
-      "source_text": "☆특가 5,280원\n롯데웰푸드 월드콘 아이스크림 (냉동)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnGgPJNHDE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5280,
-      "posted_at_utc": "2026-12-10T23:12:07+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6923,6 +6912,10 @@
     "99919": {
       "url": "https://blog.naver.com/mw5114/224512001461",
       "at": "2026-12-10T23:01:59.255917+00:00"
+    },
+    "99920": {
+      "url": "https://blog.naver.com/mw5114/224512010921",
+      "at": "2026-12-10T23:14:55.510985+00:00"
     }
   },
   "skipped": {
@@ -8661,12 +8654,7 @@
       "at": "2026-12-10T21:26:24.238277+00:00"
     }
   },
-  "in_flight": {
-    "id": 99920,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48670156340",
-    "at": "2026-12-10T23:14:08.335038+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
