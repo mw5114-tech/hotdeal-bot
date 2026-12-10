@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99865,
-  "pending": [
-    {
-      "id": 99865,
-      "source_message_id": 99865,
-      "source_post_url": "https://t.me/jirum/99865",
-      "original_purchase_url": "https://link.coupang.com/a/jm8y1W28IK",
-      "title": "면사랑 얼큰 짬뽕 수제비 1.182kg 6인분",
-      "source_text": "☆특가 14,090원\n면사랑 얼큰 짬뽕 수제비 1.182kg 6인분\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm8y1W28IK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14090,
-      "posted_at_utc": "2026-12-10T15:20:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6847,6 +6836,10 @@
     "99864": {
       "url": "https://blog.naver.com/mw5114/224511818703",
       "at": "2026-12-10T15:22:01.608697+00:00"
+    },
+    "99865": {
+      "url": "https://blog.naver.com/mw5114/224511819551",
+      "at": "2026-12-10T15:23:03.521053+00:00"
     }
   },
   "skipped": {
@@ -8553,12 +8546,7 @@
       "at": "2026-12-10T14:37:41.490370+00:00"
     }
   },
-  "in_flight": {
-    "id": 99865,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48579003477",
-    "at": "2026-12-10T15:22:17.462803+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
