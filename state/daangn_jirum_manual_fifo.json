@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99599,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99598,
+      "source_post_url": "https://t.me/jirum/99598",
+      "original_purchase_url": "https://link.coupang.com/a/jl5KgJAAwK",
+      "source_text": "10,970원 (아카라이브)\n팔도도시락 컵라면 86g, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl5KgJAAwK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T00:14:25+00:00",
+      "title": "팔도도시락 컵라면 86g, 15개",
+      "sale_price_krw": 10970,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Vva5sGDqq1hPS9Zlm8pq35qma4MsGbiHf2nB_R0qMxyP8mvdIvArK9lnzrE8y62I-GQBXs3YLqqkqufD9dJBbnwlhN3ri6DyJfQINmjbDdloxV_8K6881Yf8hDahd-AjICPUQjFkusbr2oAlvAFH0EEZJ7O_PIQxpUdbP5_JTDSbBRI_t_bmaBSJhYueHhDEZEg6vUtVS_TDtKe1wMdqDzqydt1SIvRJ3eEFdaVfHJGSGE8Em0j93v2lHhqeHhdJrwmEYWuGx0D470mEbHcRWXqyJks5b0Qvvf4Sp3YggL8EaTcOiB3lsv08isLfZciXpCxuV4lk1SS0DFEqMP9d0w.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796862097,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "21183056",
+          "item_id": "24281387348",
+          "vendor_item_id": "94207183067"
+        },
+        "run_id": "48437995239"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4703,30 +4728,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99598,
-      "source_post_url": "https://t.me/jirum/99598",
-      "original_purchase_url": "https://link.coupang.com/a/jl5KgJAAwK",
-      "source_text": "10,970원 (아카라이브)\n팔도도시락 컵라면 86g, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl5KgJAAwK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T00:14:25+00:00",
-      "title": "팔도도시락 컵라면 86g, 15개",
-      "sale_price_krw": 10970,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Vva5sGDqq1hPS9Zlm8pq35qma4MsGbiHf2nB_R0qMxyP8mvdIvArK9lnzrE8y62I-GQBXs3YLqqkqufD9dJBbnwlhN3ri6DyJfQINmjbDdloxV_8K6881Yf8hDahd-AjICPUQjFkusbr2oAlvAFH0EEZJ7O_PIQxpUdbP5_JTDSbBRI_t_bmaBSJhYueHhDEZEg6vUtVS_TDtKe1wMdqDzqydt1SIvRJ3eEFdaVfHJGSGE8Em0j93v2lHhqeHhdJrwmEYWuGx0D470mEbHcRWXqyJks5b0Qvvf4Sp3YggL8EaTcOiB3lsv08isLfZciXpCxuV4lk1SS0DFEqMP9d0w.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796862097,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "21183056",
-          "item_id": "24281387348",
-          "vendor_item_id": "94207183067"
-        },
-        "run_id": "48437995239"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
