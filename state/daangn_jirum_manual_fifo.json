@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99652,
-  "pending": [],
+  "last_scanned_id": 99654,
+  "pending": [
+    {
+      "id": 99654,
+      "source_post_url": "https://t.me/jirum/99654",
+      "original_purchase_url": "https://link.coupang.com/a/jmlxrmj38e",
+      "source_text": "9,880원 (아카라이브)\n프루토프루타 제로슈거 레몬맛 레몬워터 유통기한임박 2027.03.26일까지, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmlxrmj38e\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T03:55:25+00:00",
+      "title": "프루토프루타 제로슈거 레몬맛 레몬워터 유통기한임박 2027.03.26일까지, 500ml, 24개",
+      "sale_price_krw": 9880,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YeeQVV2bOkHZu5gFc92apEFnFv4wYiTa7AbSTOMAekBZtI76wSN5sxsMNgjrBq60modTshNBL0NTgUjs64jf7WFjt4PrWHMrQtmKwgTgnlmb2nl1wsu5xbdHbvwa1e0jIdsieUbPHz3i59vBYBUqx-D_lmSwKqNblPiJf9zY02aI8zXcdFz-eiJWgIjVFV4UQTgTFZjsq0DUTRP_POhvJQOATw6mvwo9-d-0mZNMhGrIuj0V2KHOABfuP8jh4Zvzt99Da2BHSSQCte15ofVkAI6XJF00hlX-nxCc922-plTjqgHUmlIPfT8OCxgzcPjvjfVYheBWRvvXztqrsIlk7A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4283,7 +4295,7 @@
       "run_id": "48467699346"
     }
   },
-  "skipped_non_coupang": 2334,
+  "skipped_non_coupang": 2335,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
