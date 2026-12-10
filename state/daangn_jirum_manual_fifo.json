@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99701,
-  "pending": [
-    {
-      "id": 99701,
-      "source_post_url": "https://t.me/jirum/99701",
-      "original_purchase_url": "https://link.coupang.com/a/jmukZ98BsO",
-      "source_text": "☆특가 10,110원\n비셰프 고구마무스 1kg 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmukZ98BsO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:57:31+00:00",
-      "title": "비셰프 고구마무스 1kg 2개",
-      "sale_price_krw": 10110
-    }
-  ],
-  "in_flight": {
-    "id": 99701,
-    "status": "CLAIMED",
-    "run_id": "48483560305",
-    "at": "2026-12-10T05:58:53.238654+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4386,6 +4371,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T05:52:24.914630+00:00",
       "run_id": "48482629930"
+    },
+    "99701": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EC%85%B0%ED%94%84-%EA%B3%A0%EA%B5%AC%EB%A7%88%EB%AC%B4%EC%8A%A4-1kg-2%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Pk9wwvxj?from=write",
+      "posted_at_utc": "2026-12-10T05:57:31+00:00",
+      "product_id": "7851094825",
+      "item_id": "21400299564",
+      "vendor_item_id": null,
+      "at": "2026-12-10T05:59:13.724165+00:00",
+      "run_id": "48483560305"
     }
   },
   "skipped_non_coupang": 2367,
