@@ -1,17 +1,16 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99833,
+  "last_scanned_id": 99843,
   "pending": [
     {
-      "id": 99832,
-      "source_message_id": 99832,
-      "source_post_url": "https://t.me/jirum/99832",
-      "original_purchase_url": "https://link.coupang.com/a/jmZ3zgpLIO",
-      "title": "[쿠팡]TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)",
-      "source_text": "195,460원 (뽐뿌)\n[쿠팡]TEEVOGO 건조분쇄기 음식물 처리기 (195,460원/와우무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmZ3zgpLIO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 195460,
-      "posted_at_utc": "2026-12-10T13:22:25+00:00",
-      "identity_prepare_failure_count": 1
+      "id": 99843,
+      "source_message_id": 99843,
+      "source_post_url": "https://t.me/jirum/99843",
+      "original_purchase_url": "https://link.coupang.com/a/jm4LYsYATI",
+      "title": "샤오미 미지아 스마트 대용량 가습기 2 4.5L",
+      "source_text": "34,680원 (아카라이브)\n샤오미 미지아 스마트 대용량 가습기 2 4.5L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm4LYsYATI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 34680,
+      "posted_at_utc": "2026-12-10T14:28:25+00:00"
     }
   ],
   "published": {
@@ -8507,6 +8506,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-10T12:31:16.538742+00:00"
+    },
+    "99832": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-10T14:29:08.923011+00:00"
     }
   },
   "in_flight": null,
