@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99915,
-  "pending": [
-    {
-      "id": 99915,
-      "source_post_url": "https://t.me/jirum/99915",
-      "original_purchase_url": "https://link.coupang.com/a/jnC4HqyKbs",
-      "source_text": "13,960원 (FM코리아)\n[쿠팡와우] 비타500 제로 스파클링, 250ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnC4HqyKbs\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T22:28:25+00:00",
-      "title": "[쿠팡와우] 비타500 제로 스파클링, 250ml, 24개",
-      "sale_price_krw": 13960,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Lcy6FcZCYELdRY0b78977ApWsYnyXzBjVTJaNveAqczdOE6da83R3jHQFR6ZpSSEForrEzgPVWUXaQ4wo7h03lGQanZZLDlmw1XXZegCjlr6RuRTHpMmyc3JZRc8V16G6KlFxGZ5Ojk1HcS6chBHFbCGLd2lUkYYxaEn4FbOkcb0IZV5vgpZDAeHyh0Ay9E4k9Q6YtSQIHqk0aIKSrKR0pJhnCjmclZz2oTNb4IMG5cenf_EvqfLiRiyt9wqOEOLUT9IXtkUFqDsAXVm9NvaQCxvOtlX-AwQZTdjtiTEQn83tj4tytCClU4l60RKEwtEEQ2vT9aY8kW6m-x-Gn86ng.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99915,
-    "status": "CLAIMED",
-    "run_id": "48662789929",
-    "at": "2026-12-10T22:29:48.874563+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5018,6 +5001,16 @@
       "vendor_item_id": "92402067365",
       "at": "2026-12-10T22:24:15.418807+00:00",
       "run_id": "48661734728"
+    },
+    "99915": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%ED%83%80500-%EC%A0%9C%EB%A1%9C-%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81-250ml-24%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dzr2rJMd?from=write",
+      "posted_at_utc": "2026-12-10T22:28:25+00:00",
+      "product_id": "7295759110",
+      "item_id": "18590072599",
+      "vendor_item_id": "85726392835",
+      "at": "2026-12-10T22:30:08.687421+00:00",
+      "run_id": "48662789929"
     }
   },
   "skipped_non_coupang": 2509,
