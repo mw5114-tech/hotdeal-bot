@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99754,
-  "pending": [],
+  "last_scanned_id": 99759,
+  "pending": [
+    {
+      "id": 99758,
+      "source_post_url": "https://t.me/jirum/99758",
+      "original_purchase_url": "https://link.coupang.com/a/jmHhOWrHtQ",
+      "source_text": "☆특가 9,240원\n곰곰 설향딸기 L사이즈 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmHhOWrHtQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T08:58:43+00:00",
+      "title": "곰곰 설향딸기 L사이즈 500g",
+      "sale_price_krw": 9240
+    },
+    {
+      "id": 99759,
+      "source_post_url": "https://t.me/jirum/99759",
+      "original_purchase_url": "https://link.coupang.com/a/jmHgjqiTxA",
+      "source_text": "15,070원 (FM코리아)\n[쿠팡] 풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmHgjqiTxA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T08:59:25+00:00",
+      "title": "[쿠팡] 풀무원 제대로 채운 김치왕만두 (냉동), 1.4kg, 2개",
+      "sale_price_krw": 15070,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/qiH6dDYHv1mVZ0N7tXWFsfZzW8O8gNToSNwDA-gURdZY5rK2J5JgicgSk33tFAtkPrs-IeMXusZhDyHCV8P4P87Qax6NjbYBg19YUjOUiLJ58CKFzeasaCfuU73IyriVBWqKP5E1JjmATa7YwgloRXgZCQT-S9-Poh0iMk0eht8CneqUNffzhGiu9V0LLl2nbh0RkxhQP_vVAudweLOrcX-UbC6OGu4eLbqvSsGXuM4k96Y5AstZ4x26MV6rB1RNfzGh5yfle5soCQLUaWQmveZhE1A04XjiwfWvMXDKv3SZ4T5JkBp8R3eaGAc_TZOx1aJyuvheg_DIbd4yiXrHzQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3038,7 +3059,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1325,
+  "skipped_non_coupang": 1328,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
