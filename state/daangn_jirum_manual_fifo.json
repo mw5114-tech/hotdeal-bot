@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99730,
-  "pending": [
-    {
-      "id": 99730,
-      "source_post_url": "https://t.me/jirum/99730",
-      "original_purchase_url": "https://link.coupang.com/a/jmCT6JLLsi",
-      "source_text": "11,900원 (FM코리아)\n[쿠팡] 환타 제로 파인애플 190ml 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmCT6JLLsi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T07:58:26+00:00",
-      "title": "[쿠팡] 환타 제로 파인애플 190ml 30개",
-      "sale_price_krw": 11900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IEzOPGjolw5PU0zkv--63Ub5gqYI7hYebsFeddNYjHyeV4nVuAxVPJaoA9hju-TGjwQ2FKZu4LWT-Jf8D_k8HB34NrEvCIOaWcRhZ3x3sV7_ZkDNgjGg0sFm6dJDMTCpyedUEVzH-Dss0o2BYw1S-CKVdG36T2s1UlkxxFbimNOHTMb6bWnNChXeUPHJ3ABHkB0nuTupxGCFQ7b1WvJ9ji3gXqfecVGcszAzFzETE9fRfcMaVvRW_IOSyEFjxiB2RaTsenDTroHUgu3FQlIILP3wBuSzI5YzO3YdUPYjuPXRiqWtK3fZv6YDZikemSFoA_den7MD_UqgSbvgVYAcgg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99730,
-    "status": "CLAIMED",
-    "run_id": "48500383956",
-    "at": "2026-12-10T07:59:36.983585+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4488,6 +4471,16 @@
       "vendor_item_id": "71300180471",
       "at": "2026-12-10T07:46:20.155418+00:00",
       "run_id": "48498326776"
+    },
+    "99730": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%EC%A0%9C%EB%A1%9C-%ED%8C%8C%EC%9D%B8%EC%95%A0%ED%94%8C-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-190ml-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-d7aRvq4A?from=write",
+      "posted_at_utc": "2026-12-10T07:58:26+00:00",
+      "product_id": "7272135076",
+      "item_id": "27774021090",
+      "vendor_item_id": "94734447100",
+      "at": "2026-12-10T07:59:56.140054+00:00",
+      "run_id": "48500383956"
     }
   },
   "skipped_non_coupang": 2388,
