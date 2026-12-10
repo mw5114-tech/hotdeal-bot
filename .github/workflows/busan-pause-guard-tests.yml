@@ -1,4 +1,4 @@
-name: Tests | Busan 30% members-only routing and editor guards
+name: Tests | Busan 45% members-only routing and editor guards
 on:
   push:
     branches: [main]
@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m unittest -v gh_only.test_busan_member_visibility gh_only.test_jirum_manual_publisher
+      - run: python -m unittest -v gh_only.test_busan_member_visibility gh_only.test_jirum_manual_publisher gh_only.test_jirum_manual_queue
       - name: Verify routing and guard before submit
         run: |
           python - <<'PY'
@@ -41,14 +41,16 @@ jobs:
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in cafe
           assert "DAANGN_BUSAN_CAFE_MODE:" not in cafe
           assert "https://cafe.daangn.com/kupang-teuggaye" in cafe
-          assert "30%+ members only" in busan
+          assert "45%+ members only" in busan
           from gh_only.jirum_manual_queue import busan_discount_eligible
           def deal(pct, sale):
               return {"title": f"상품 [{pct}%할인]", "busan_price_evidence": {"display_pct": pct, "sale": sale, "reference": 10000, "reference_source": "lowchart_public_history"}}
-          assert busan_discount_eligible(deal(30, 7250))
-          assert not busan_discount_eligible(deal(25, 7251))
-          assert not busan_discount_eligible(deal(30, 7251))
+          assert busan_discount_eligible(deal(45, 5750))
+          assert busan_discount_eligible(deal(45, 5500))
+          assert not busan_discount_eligible(deal(40, 5751))
+          assert not busan_discount_eligible(deal(45, 5751))
+          assert not busan_discount_eligible(deal(30, 7250))
           pub=Path("gh_only/jirum_manual_publisher.py").read_text()
           assert pub.index('result["busan_members_only_verified_before_submit"] = verify_busan_members_only(page)') < pub.index('submit.click(timeout=10000)')
-          print("BUSAN_30_MEMBERS_ONLY_ROUTING_OK")
+          print("BUSAN_45_MEMBERS_ONLY_ROUTING_OK")
           PY
