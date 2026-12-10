@@ -3,17 +3,6 @@
   "last_scanned_id": 99698,
   "pending": [
     {
-      "id": 99697,
-      "source_message_id": 99697,
-      "source_post_url": "https://t.me/jirum/99697",
-      "original_purchase_url": "https://link.coupang.com/a/jmtB4JPb08",
-      "title": "[쿠팡] 초고농축 국산 캡슐세제 100개입 (5,900원/무배)",
-      "source_text": "5,900원 (딜바다)\n[쿠팡] 초고농축 국산 캡슐세제 100개입 (5,900원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtB4JPb08\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5900,
-      "posted_at_utc": "2026-12-10T05:48:24+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 99698,
       "source_message_id": 99698,
       "source_post_url": "https://t.me/jirum/99698",
@@ -8335,6 +8324,11 @@
     "99654": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-10T05:04:07.490033+00:00"
+    },
+    "99697": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
   "in_flight": null,
