@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99706,
-  "pending": [],
+  "last_scanned_id": 99709,
+  "pending": [
+    {
+      "id": 99709,
+      "source_post_url": "https://t.me/jirum/99709",
+      "original_purchase_url": "https://link.coupang.com/a/jmxxOno0gC",
+      "source_text": "291,260원 (FM코리아)\n[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmxxOno0gC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T06:43:25+00:00",
+      "title": "[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW",
+      "sale_price_krw": 291260,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/PmIeq6E1xpSA7nVmASUL84jG9_-ISQnsozuw5JfXTnXSXL6C7tCiut5CyLdC9WZgqVdo0RKfNIByOVwJV0fY78EeB0A_F6qfAc49Nu8MWS7p9qSB8fNJdAf55A7zDCDpmLWb1nhzSFHEpKUSuxhMPcaMrRf__--bOvRuRvn4z1NxKYnz6eA8D7i592BNBOZLdQhqU-Df5gDQFRfY9TGgpH34RMRjOAPEL3PV12u10xiYgj0xm1V2ZnxB4Sv-Ix_ti_aMyS9a7JkKNw45kYpp38iJSTz25WV3-zY4ntzQ7ksDlv7OlvLM6pSe3RQUazaaZs8lzD4ARbGGnwk0IuQy0A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4413,7 +4425,7 @@
       "run_id": "48488190323"
     }
   },
-  "skipped_non_coupang": 2371,
+  "skipped_non_coupang": 2373,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4575,6 +4587,13 @@
       "source_title": "프루토프루타 제로슈거 레몬맛 레몬워터 유통기한임박 2027.03.26일까지, 500ml, 24개",
       "posted_at_utc": "2026-12-10T03:55:25+00:00",
       "at": "2026-12-10T05:04:05.870290+00:00"
+    },
+    "99679": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99679",
+      "source_title": "인트라젠 반려동물 플러스 영양제 5개입 4개",
+      "posted_at_utc": "2026-12-10T05:34:04+00:00",
+      "at": "2026-12-10T06:44:12.114914+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -5011,28 +5030,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99679,
-      "source_post_url": "https://t.me/jirum/99679",
-      "original_purchase_url": "https://link.coupang.com/a/jmsE6QROW4",
-      "source_text": "🔥🔥🔥무지성 5,460원 (86.0% 할인)🔥🔥🔥\n인트라젠 반려동물 플러스 영양제 5개입 4개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 39,000원\n- 할인: 33,540원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmsE6QROW4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:34:04+00:00",
-      "title": "인트라젠 반려동물 플러스 영양제 5개입 4개",
-      "sale_price_krw": 5460,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796881677,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "243953644",
-          "item_id": "29220704977",
-          "vendor_item_id": "92654136797"
-        },
-        "run_id": "48481472957"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
