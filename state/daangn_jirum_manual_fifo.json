@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99672,
-  "pending": [
-    {
-      "id": 99672,
-      "source_post_url": "https://t.me/jirum/99672",
-      "original_purchase_url": "https://link.coupang.com/a/jmqtP5n37s",
-      "source_text": "☆특가 1,089,030원 (12.0% 할인)\n삼성전자 Bespoke 651L 양문형 냉장고 방문설치, 코타 화이트, 코타 화이트, RS70F65Q2Y\n📌 가격 현황\n- 정상가: 1,237,890원\n- 할인: 148,860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmqtP5n37s\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:03:33+00:00",
-      "title": "삼성전자 Bespoke 651L 양문형 냉장고 방문설치, 코타 화이트, 코타 화이트, RS70F65Q2Y",
-      "sale_price_krw": 1089030
-    }
-  ],
-  "in_flight": {
-    "id": 99672,
-    "status": "CLAIMED",
-    "run_id": "48476653006",
-    "at": "2026-12-10T05:04:29.262794+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4346,6 +4331,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T04:39:52.214301+00:00",
       "run_id": "48473531006"
+    },
+    "99672": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-Bespoke-651L-%EC%96%91%EB%AC%B8%ED%98%95-%EB%83%89%EC%9E%A5%EA%B3%A0-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-RS-20%ED%95%A0%EC%9D%B8-daD4ZqaP?from=write",
+      "posted_at_utc": "2026-12-10T05:03:33+00:00",
+      "product_id": "8660047964",
+      "item_id": "26323542716",
+      "vendor_item_id": "93300885107",
+      "at": "2026-12-10T05:04:49.620221+00:00",
+      "run_id": "48476653006"
     }
   },
   "skipped_non_coupang": 2346,
