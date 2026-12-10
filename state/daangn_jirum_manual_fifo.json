@@ -1,7 +1,39 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99802,
-  "pending": [],
+  "last_scanned_id": 99806,
+  "pending": [
+    {
+      "id": 99803,
+      "source_post_url": "https://t.me/jirum/99803",
+      "original_purchase_url": "https://link.coupang.com/a/jmQ3hnrHEq",
+      "source_text": "14,090원 (아카라이브)\n허쉬 초콜릿 드링크 딸기 멸균우유, 190ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ3hnrHEq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T11:18:25+00:00",
+      "title": "허쉬 초콜릿 드링크 딸기 멸균우유, 190ml, 24개",
+      "sale_price_krw": 14090,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Xt5hWhuY0rPMCr-zFuIHFEHA-DElw9iPHIGO7Af1RBcv3izlMk3bRncxm6S9bwLEiR9fgs52zHGJVSX2q4V7x3-ylsc8DCLZs-gRbs9A1RNtoJ-TbgBO7qLJV_slTO1elyvvJ117yV_AocUvF85mh454PjcQiAbc3lV7waGvWyS6kI6KNXTVVo1bGpU1nhtORYrgCjyoXVGSEC3MsxSSVsmcsZYOvM-KOwLyWHYEgfsY9FsQrYwb46RkmzLuQ4SVyVQ8rqSJdaKLqea-qKKUAmrRIJCacC6yyPkPM6uJ0Fhd0aLdTJQ17VzczYUsJLJ9mVUzbEpLXNvwhOOW7S36bA.jpg"
+    },
+    {
+      "id": 99804,
+      "source_post_url": "https://t.me/jirum/99804",
+      "original_purchase_url": "https://link.coupang.com/a/jmQ3hgKGAu",
+      "source_text": "9,880원 (아카라이브)\n부르본 호화 루만도 9개입, 115.2g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmQ3hgKGAu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T11:18:29+00:00",
+      "title": "부르본 호화 루만도 9개입, 115.2g, 3개",
+      "sale_price_krw": 9880,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/jQne0K4MXJbm1zWkzMlMKNmWC8dnZ4ekQUMjP7_lGQoJUYbtSCKZVz3wO4Y_qNciASyJH2rHdJnfJpvpkIQYKa18R0hXwg__gL-txmzy5MYoqYlMD54NtAx2ujf0s0ZB3MrukQa8yrVVV0lxtpHSo0GDbNcAd096pRmQRxcDFhyp33HfCHe_SctjLZ-Jrc9rhGvu1GmM6QSw9Ts1dzvsZ-ddlInTnOPFDDM13pzqtfeQY6_uaMIjwfs8FYi1-6VSFEbM35LdtOXtJY1_c27TLN4K3D-hjt9-IQxaHVs0mA0Zx__xQdUqgwLO7G_ld40A-2RKtAb3O27xjzmO1mpPcg.jpg"
+    },
+    {
+      "id": 99806,
+      "source_post_url": "https://t.me/jirum/99806",
+      "original_purchase_url": "https://link.coupang.com/a/jmRkmGJ1tQ",
+      "source_text": "☆특가 12,900원\n다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 1L 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmRkmGJ1tQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T11:19:14+00:00",
+      "title": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 1L 4개",
+      "sale_price_krw": 12900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4643,7 +4675,7 @@
       "run_id": "48527320544"
     }
   },
-  "skipped_non_coupang": 2441,
+  "skipped_non_coupang": 2442,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
