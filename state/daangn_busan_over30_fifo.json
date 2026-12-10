@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99809,
-  "pending": [
-    {
-      "id": 99809,
-      "source_post_url": "https://t.me/jirum/99809",
-      "original_purchase_url": "https://link.coupang.com/a/jmS3nin3Tg",
-      "source_text": "3,690원 (아카라이브)\n오타후쿠 텐까스 새우맛 우동 후레이크, 100g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmS3nin3Tg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T11:44:26+00:00",
-      "title": "오타후쿠 텐까스 새우맛 우동 후레이크, 100g, 1개",
-      "sale_price_krw": 3690,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Tc1Xsxe0lEdM7mI71nNrBQ0eItX-g9L2r1QE73l844CoQtEkBLlAEyL2UMZ0jb7JS6P4GgOtD-3tx8R883ZpVdWLSzdHsYmn4rhXYGQpOxscWdoBWZcGhdHIsMgVE0V1OBL28hkOz092Mclx6Zg9bkvIImHnJI3pJoZHa3GH-9YBIPZAzAKDO16ZncVDcI9bZdEWPhg2gLkS1hBUXEi-yfne7pNkY3LjlORm7lWf65Ek9yYpP-lbxYWYxppT9fkY71p4KwiTdg5cPQc6c2ToAgfwXiJPhF4N1wyjrxoQeFHP58OtV8X43MY4WvJLg-Aq2IClr82MSy4g4lMhx4nZzw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99809,
-    "status": "CLAIMED",
-    "run_id": "48538555605",
-    "at": "2026-12-10T11:46:08.830867+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3118,6 +3101,17 @@
       "vendor_item_id": null,
       "at": "2026-12-10T11:26:15.535746+00:00",
       "run_id": "48535135453",
+      "members_only_verified_before_submit": true
+    },
+    "99809": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%ED%83%80%ED%9B%84%EC%BF%A0-%ED%85%90%EA%B9%8C%EC%8A%A4-%EC%83%88%EC%9A%B0%EB%A7%9B-%EC%9A%B0%EB%8F%99-%ED%9B%84%EB%A0%88%EC%9D%B4%ED%81%AC-1%EA%B0%9C-100g-40%ED%95%A0%EC%9D%B8-Pk9wbKBj?from=write",
+      "posted_at_utc": "2026-12-10T11:44:26+00:00",
+      "product_id": "8722021315",
+      "item_id": "25335934525",
+      "vendor_item_id": "92313813665",
+      "at": "2026-12-10T11:46:27.851012+00:00",
+      "run_id": "48538555605",
       "members_only_verified_before_submit": true
     }
   },
