@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99679,
-  "pending": [],
+  "last_scanned_id": 99696,
+  "pending": [
+    {
+      "id": 99695,
+      "source_post_url": "https://t.me/jirum/99695",
+      "original_purchase_url": "https://link.coupang.com/a/jmtxFCioyy",
+      "source_text": "33,340원 (어미새)\n인기글) 이치란 라멘 5개입, 2개 33,340원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtxFCioyy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T05:47:25+00:00",
+      "title": "인기글) 이치란 라멘 5개입, 2개",
+      "sale_price_krw": 33340,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/gNKfK5s-qRuMy2fNbcoCJquuC8918qNtLACL4up1HqWcBwK1LmlvzSrfUGKRnzbeHhUgyukbZknhE24rMR07bzspFfoPXJ2n2vFV5Dk6ZxGqZRb4HA9jMYia7NJInGMBLWQWcs48KisUJaGxIOGjALhA_cO7ZGwtKJECfAcgZH-e-nOfiBeQxLWxEZwgr6mhO17KBtplGNaD1oaZOUVqdKxk2M_fxrnRQgNihtta_Ixvt59gC-3JGfP1DXoklevLXBj-zNAy7us8BYWvsC_MAF9JlkYioT43S8cqYDHPqYabFaDbKojVaUdrEdTOXdgmSvv-YQko2Pwg8CvT2Uwiog.jpg"
+    },
+    {
+      "id": 99696,
+      "source_post_url": "https://t.me/jirum/99696",
+      "original_purchase_url": "https://link.coupang.com/a/jmtEimVr3I",
+      "source_text": "☆특가 84,000원 (16.0% 할인)\n바니랜드 아기상어 뮤직플레이\n📌 가격 현황\n- 정상가: 100,000원\n- 할인: 16,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtEimVr3I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T05:47:53+00:00",
+      "title": "바니랜드 아기상어 뮤직플레이",
+      "sale_price_krw": 84000
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2983,7 +3004,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1273,
+  "skipped_non_coupang": 1288,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
