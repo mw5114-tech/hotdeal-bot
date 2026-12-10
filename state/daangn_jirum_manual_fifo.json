@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99847,
-  "pending": [
-    {
-      "id": 99847,
-      "source_post_url": "https://t.me/jirum/99847",
-      "original_purchase_url": "https://link.coupang.com/a/jm43j7CT9w",
-      "source_text": "☆특가 7,620원\n완전두유 뼈건강엔 검은콩 고칼슘 두유 190ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm43j7CT9w\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T14:31:18+00:00",
-      "title": "완전두유 뼈건강엔 검은콩 고칼슘 두유 190ml 24개",
-      "sale_price_krw": 7620
-    }
-  ],
-  "in_flight": {
-    "id": 99847,
-    "status": "CLAIMED",
-    "run_id": "48568684418",
-    "at": "2026-12-10T14:34:32.067832+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4785,6 +4770,16 @@
       "item_id": "2315369893",
       "vendor_item_id": null,
       "at": "2026-12-10T14:34:17.244537+00:00",
+      "run_id": "48568684418"
+    },
+    "99847": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%99%84%EC%A0%84%EB%91%90%EC%9C%A0-%EB%BC%88%EA%B1%B4%EA%B0%95%EC%97%94-%EA%B2%80%EC%9D%80%EC%BD%A9-%EA%B3%A0%EC%B9%BC%EC%8A%98-%EB%91%90%EC%9C%A0-190ml-24%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PwnDJoyA?from=write",
+      "posted_at_utc": "2026-12-10T14:31:18+00:00",
+      "product_id": "8002873491",
+      "item_id": "26918150564",
+      "vendor_item_id": null,
+      "at": "2026-12-10T14:34:54.588253+00:00",
       "run_id": "48568684418"
     }
   },
