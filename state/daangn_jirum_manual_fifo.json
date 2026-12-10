@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99818,
-  "pending": [
-    {
-      "id": 99818,
-      "source_post_url": "https://t.me/jirum/99818",
-      "original_purchase_url": "https://link.coupang.com/a/jmWoFNlh6G",
-      "source_text": "☆특가 5,400원\n이니스프리 화산송이 모공 바하 클렌징 폼, 150g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmWoFNlh6G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T12:30:10+00:00",
-      "title": "이니스프리 화산송이 모공 바하 클렌징 폼, 150g, 1개",
-      "sale_price_krw": 5400
-    }
-  ],
-  "in_flight": {
-    "id": 99818,
-    "status": "CLAIMED",
-    "run_id": "48546343594",
-    "at": "2026-12-10T12:31:31.977758+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4756,6 +4741,16 @@
       "vendor_item_id": "83494443638",
       "at": "2026-12-10T12:28:16.597389+00:00",
       "run_id": "48545647819"
+    },
+    "99818": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%8B%88%EC%8A%A4%ED%94%84%EB%A6%AC-%ED%99%94%EC%82%B0%EC%86%A1%EC%9D%B4-%EB%AA%A8%EA%B3%B5-%EB%B0%94%ED%95%98-%ED%81%B4%EB%A0%8C%EC%A7%95-%ED%8F%BC-150g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-d9aR8NOd?from=write",
+      "posted_at_utc": "2026-12-10T12:30:10+00:00",
+      "product_id": "8209844068",
+      "item_id": "17990592306",
+      "vendor_item_id": null,
+      "at": "2026-12-10T12:31:51.950115+00:00",
+      "run_id": "48546343594"
     }
   },
   "skipped_non_coupang": 2446,
