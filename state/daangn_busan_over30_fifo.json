@@ -3,27 +3,6 @@
   "last_scanned_id": 99892,
   "pending": [
     {
-      "id": 99878,
-      "source_post_url": "https://t.me/jirum/99878",
-      "original_purchase_url": "https://link.coupang.com/a/jm9YWlUBEq",
-      "source_text": "☆특가 4,950원\n빙그레 투게더 초콜릿밀크 710ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm9YWlUBEq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T15:40:17+00:00",
-      "title": "빙그레 투게더 초콜릿밀크 710ml",
-      "sale_price_krw": 4950,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796917645,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "130186039",
-          "item_id": "383131357"
-        },
-        "run_id": "48583244689"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99879,
       "source_post_url": "https://t.me/jirum/99879",
       "original_purchase_url": "https://link.coupang.com/a/jm98pl5u2u",
@@ -10551,5 +10530,27 @@
       "at": "2026-12-10T15:41:34.351023+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99878,
+      "source_post_url": "https://t.me/jirum/99878",
+      "original_purchase_url": "https://link.coupang.com/a/jm9YWlUBEq",
+      "source_text": "☆특가 4,950원\n빙그레 투게더 초콜릿밀크 710ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm9YWlUBEq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T15:40:17+00:00",
+      "title": "빙그레 투게더 초콜릿밀크 710ml",
+      "sale_price_krw": 4950,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796919584,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "130186039",
+          "item_id": "383131357"
+        },
+        "run_id": "48589867023"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
