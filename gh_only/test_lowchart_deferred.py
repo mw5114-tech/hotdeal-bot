@@ -93,7 +93,7 @@ class DeferredTests(unittest.TestCase):
                 order.append(mid)
                 if mid==94744:
                     raise d.DeferredLowchart(mid,IDENTITY)
-                return {"source_id":mid,"title":"상품 [30%할인]","busan_price_evidence":{"display_pct":30,"sale":7000,"reference":10000,"reference_source":"lowchart_public_history"}}
+                return {"source_id":mid,"title":"상품 [45%할인]","busan_price_evidence":{"display_pct":45,"sale":5750,"reference":10000,"reference_source":"lowchart_public_history"}}
             with patch.dict("os.environ",{"JIRUM_LOWCHART_DEFERRED_ENABLED":"true","GITHUB_RUN_ID":"offline","DAANGN_BUSAN_CAFE_MODE":busan,"JIRUM_REQUIRE_FRESH_POST":"false"}),patch("gh_only.jirum_manual_queue.build_next",side_effect=build),patch("gh_only.jirum_manual_publisher.publish_one",return_value={"status":"POST_PUBLISHED_AND_FORMAT_VERIFIED","post_url":"https://cafe.daangn.com/f97o44/posts/offline","submit_attempted":True,"busan_members_only_verified_before_submit":True}) as publish:
                 self.assertEqual(q.publish_pending(store,drain=True,clock=lambda:0),0)
             self.assertEqual(order,[94744,94745])
