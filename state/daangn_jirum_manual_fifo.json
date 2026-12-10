@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99784,
-  "pending": [
-    {
-      "id": 99784,
-      "source_post_url": "https://t.me/jirum/99784",
-      "original_purchase_url": "https://link.coupang.com/a/jmMCBdoQea",
-      "source_text": "5,620원 (아카라이브)\n엘반 폰단테 밀크향 토피, 150g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmMCBdoQea\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T10:14:25+00:00",
-      "title": "엘반 폰단테 밀크향 토피, 150g, 2개",
-      "sale_price_krw": 5620,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qQ5xYPNrFWtkFRY-Fgapks9BmXqw5181w00gCOZkrvhJ3FzZILCxLibjZ7r8gKLFDPPmMuDu0TtXFp-RfVW6jXWwsYJweimE8mlzunDcwDyC7sryamZ-o3Z1lVMxFkOVZVeBvR4HqdunYr1t-lcjwDLc6LELcZI25_RoLdvJs6gOLfAoJ4yPLU2egVvOq-iixpDPI0vwpLSnZuFdq7gRxcD43axac_q09MeRFzUqM0LAXSRREZldJPjjkNjtmaiOYb0hraKaJ50zZejejSovnYKsPvRgY8l8KLNMfCd8fC5frecD8_kljWSuJkd9KxSJLE5lIetkToR1ev9FEWjhYg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99784,
-    "status": "CLAIMED",
-    "run_id": "48523148169",
-    "at": "2026-12-10T10:17:13.338017+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4628,6 +4611,16 @@
       "vendor_item_id": "96464510184",
       "at": "2026-12-10T10:13:24.835108+00:00",
       "run_id": "48522271861"
+    },
+    "99784": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%98%EB%B0%98-%ED%8F%B0%EB%8B%A8%ED%85%8C-%EB%B0%80%ED%81%AC%ED%96%A5-%ED%86%A0%ED%94%BC-150g-2%EA%B0%9C-10%ED%95%A0%EC%9D%B8-d9aRE9xd?from=write",
+      "posted_at_utc": "2026-12-10T10:14:25+00:00",
+      "product_id": "7193516330",
+      "item_id": "17929737721",
+      "vendor_item_id": "85092057336",
+      "at": "2026-12-10T10:17:31.309462+00:00",
+      "run_id": "48523148169"
     }
   },
   "skipped_non_coupang": 2426,
