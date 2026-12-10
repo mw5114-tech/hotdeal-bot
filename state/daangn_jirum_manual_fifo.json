@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99931,
-  "pending": [],
+  "last_scanned_id": 99933,
+  "pending": [
+    {
+      "id": 99933,
+      "source_post_url": "https://t.me/jirum/99933",
+      "original_purchase_url": "https://link.coupang.com/a/jnIvmdhDhI",
+      "source_text": "13,960원 (아카라이브)\n비타500 제로 스파클링, 250ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnIvmdhDhI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T23:44:26+00:00",
+      "title": "비타500 제로 스파클링, 250ml, 24개",
+      "sale_price_krw": 13960,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/KURtwqY-KwsK89hsb6c5s-8se8o_IlMtV8W3DRSfmPFoRKBJCJsI4D5HXVUOu8BzVQ7YvI21fD3nmtuOf2WCvoG0JRMzLNpWhhqMqGSQA_2hvoeE6KiIZhMTOBQ2UYO4svD8EV_6aJMs2VVNslygzQsGNVjQIxPMIQU1av5rrjxjy10JzOhNFjJd9RLyiXDX2vwJgCSLXpbApPAeUuzMHppHCq3pv7xL0M3SeGQiGvPk5OepxmlkWpWQEMr9nQ-KXuLo6gAkHh0-hpZ72UWarm2QXzeeH4Ks00mXgnPPF3-tyuhuvFE5HiRsZMCj1dJtRt-zFWXT3UEon9iik1x5cQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5123,7 +5135,7 @@
       "run_id": "48671032227"
     }
   },
-  "skipped_non_coupang": 2514,
+  "skipped_non_coupang": 2515,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
