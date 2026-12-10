@@ -3,15 +3,6 @@
   "last_scanned_id": 99847,
   "pending": [
     {
-      "id": 99846,
-      "source_post_url": "https://t.me/jirum/99846",
-      "original_purchase_url": "https://link.coupang.com/a/jm40FXoiaG",
-      "source_text": "☆특가 15,150원\n아카페라 바닐라라떼 240ml 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm40FXoiaG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T14:30:42+00:00",
-      "title": "아카페라 바닐라라떼 240ml 20개",
-      "sale_price_krw": 15150
-    },
-    {
       "id": 99847,
       "source_post_url": "https://t.me/jirum/99847",
       "original_purchase_url": "https://link.coupang.com/a/jm43j7CT9w",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7620
     }
   ],
-  "in_flight": {
-    "id": 99846,
-    "status": "CLAIMED",
-    "run_id": "48568684418",
-    "at": "2026-12-10T14:33:57.523763+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4785,6 +4771,16 @@
       "vendor_item_id": "84046744852",
       "at": "2026-12-10T14:31:35.118303+00:00",
       "run_id": "48568273035"
+    },
+    "99846": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%B9%B4%ED%8E%98%EB%9D%BC-%EB%B0%94%EB%8B%90%EB%9D%BC%EB%9D%BC%EB%96%BC-240ml-20%EA%B0%9C-15%ED%95%A0%EC%9D%B8-d9al3wxd?from=write",
+      "posted_at_utc": "2026-12-10T14:30:42+00:00",
+      "product_id": "1301524802",
+      "item_id": "2315369893",
+      "vendor_item_id": null,
+      "at": "2026-12-10T14:34:17.244537+00:00",
+      "run_id": "48568684418"
     }
   },
   "skipped_non_coupang": 2470,
