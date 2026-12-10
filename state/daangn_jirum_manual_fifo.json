@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99701,
-  "pending": [
-    {
-      "id": 99700,
-      "source_post_url": "https://t.me/jirum/99700",
-      "original_purchase_url": "https://link.coupang.com/a/jmtZxttCo0",
-      "source_text": "☆특가 23,200원\n[☕ 아카페라 심플리 로어슈거 라떼 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtZxttCo0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:52:41+00:00",
-      "title": "[☕ 아카페라 심플리 로어슈거 라떼 20개",
-      "sale_price_krw": 23200,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796882453,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6413041501",
-          "item_id": "13761775839"
-        },
-        "run_id": "48482932902"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99700,
-    "status": "CLAIMED",
-    "run_id": "48483938707",
-    "at": "2026-12-10T06:01:18.973712+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4418,6 +4391,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T06:00:42.865913+00:00",
       "run_id": "48483772452"
+    },
+    "99700": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%B9%B4%ED%8E%98%EB%9D%BC-%EC%8B%AC%ED%94%8C%EB%A6%AC-%EB%A1%9C%EC%96%B4%EC%8A%88%EA%B1%B0-%EB%9D%BC%EB%96%BC-%EB%AC%B4%EB%9D%BC%EB%B2%A8-400ml-20%EA%B0%9C-15%ED%95%A0%EC%9D%B8-d9aRRyYd?from=write",
+      "posted_at_utc": "2026-12-10T05:52:41+00:00",
+      "product_id": "6413041501",
+      "item_id": "13761775839",
+      "vendor_item_id": null,
+      "at": "2026-12-10T06:01:39.122807+00:00",
+      "run_id": "48483938707"
     }
   },
   "skipped_non_coupang": 2367,
