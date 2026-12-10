@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99736,
-  "pending": [
-    {
-      "id": 99731,
-      "source_post_url": "https://t.me/jirum/99731",
-      "original_purchase_url": "https://link.coupang.com/a/jmC2VomipE",
-      "source_text": "10,700원 (FM코리아)\n[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmC2VomipE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T08:00:25+00:00",
-      "title": "[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g",
-      "sale_price_krw": 10700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/m4roqcjvPtZ7-49GF3q2rAP_Z9VIIHUt-fPrjAz1QP9aWKwqjft_WGRzCc8yE7lzzPL42wh19hm2WP23oBKdXk9KrO5bYCSrkQj7-IxRkmvASFHXnwc1c8WNXMW7jNFb0BXWwI4Zp2DmeRDTDwcVg6ALNWtA8iOICnZisiIm_xuVMBWRTN1SXzi0S9IqAbsM9OOJGio1v9H_Ft3fL2HIldZA5T2YwuHLj182wSk75NYST5hI0PICQo--XKmB-alLQ4AxUV67tvFKlD-LMdffKMmf5NgP14Xlxhkne1ny5DjHFV63TNK0jGAOIQ30icmOdiObRvPjy-097466ZVzvjA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796890075,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9289819939",
-          "item_id": "27534129683",
-          "vendor_item_id": "94489709070"
-        },
-        "run_id": "48500697563"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 99731,
-    "status": "CLAIMED",
-    "run_id": "48501743684",
-    "at": "2026-12-10T08:08:22.149716+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4511,6 +4481,16 @@
       "vendor_item_id": "94734447100",
       "at": "2026-12-10T07:59:56.140054+00:00",
       "run_id": "48500383956"
+    },
+    "99731": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4-%EC%BA%94%EB%94%94-%ED%8F%AC%EB%8F%84%ED%96%A5-8%EA%B0%9C-34g-10%ED%95%A0%EC%9D%B8-daD4K8xP?from=write",
+      "posted_at_utc": "2026-12-10T08:00:25+00:00",
+      "product_id": "9289819939",
+      "item_id": "27534129683",
+      "vendor_item_id": "94489709070",
+      "at": "2026-12-10T08:08:43.238252+00:00",
+      "run_id": "48501743684"
     }
   },
   "skipped_non_coupang": 2393,
