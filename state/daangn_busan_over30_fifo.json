@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99900,
-  "pending": [
-    {
-      "id": 99900,
-      "source_post_url": "https://t.me/jirum/99900",
-      "original_purchase_url": "https://link.coupang.com/a/jnghhS3Gs8",
-      "source_text": "940,380원 (어미새)\n삼성전자 Bespoke 905L AI 4도어 940,380원 (삼성/KB국민)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnghhS3Gs8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T17:09:34+00:00",
-      "title": "삼성전자 Bespoke 905L AI 4도어 940,380원 (삼성/KB국민)",
-      "sale_price_krw": 940380,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ckJzREK71pKrvSo6XFrOJOb0wsHbEEBJMa46DYGj1RQjNioCDIUxzXf6ogEtBSEEI609j_WuzOj3l8HibvycdLuky5dxPPecMezhsdpLeekZ3QTuxNtSZ0DH85ehDgHqWjWYZHENnZ-FMIwCRADZWXNB0gh1K1IWNnWEZHndeuHjZlhiG09YbLBtnMegorLgnEZR7r2vlfYjcAVjMxltLaBGpniey2Xph_W1JIY80V5yUSv9FWU-lCV-e1KgSJUgoDSePYKVJQ8x4I1TRunN01laDHdIQvs_b37enlgl8NvkOZbTpmY1Yl6TRNoFpECvxKwYQ4GgJSlcX73O79imtw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99900,
-    "status": "CLAIMED",
-    "run_id": "48601194749",
-    "at": "2026-12-10T17:13:16.856043+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3194,6 +3177,17 @@
       "item_id": "15001556575",
       "vendor_item_id": "82224417712",
       "at": "2026-12-10T17:12:52.427410+00:00",
+      "run_id": "48601194749",
+      "members_only_verified_before_submit": true
+    },
+    "99900": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-Bespoke-905L-AI-4%EB%8F%84%EC%96%B4-%EB%83%89%EC%9E%A5%EA%B3%A0-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-45%ED%95%A0%EC%9D%B8-dQzO2X8j?from=write",
+      "posted_at_utc": "2026-12-10T17:09:34+00:00",
+      "product_id": "8680030286",
+      "item_id": "25197702923",
+      "vendor_item_id": "92194350860",
+      "at": "2026-12-10T17:13:37.819025+00:00",
       "run_id": "48601194749",
       "members_only_verified_before_submit": true
     }
