@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99730,
-  "pending": [],
+  "last_scanned_id": 99734,
+  "pending": [
+    {
+      "id": 99731,
+      "source_post_url": "https://t.me/jirum/99731",
+      "original_purchase_url": "https://link.coupang.com/a/jmC2VomipE",
+      "source_text": "10,700원 (FM코리아)\n[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmC2VomipE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T08:00:25+00:00",
+      "title": "[쿠팡와우] 이클립스 캔디 포도향, 8개, 34g",
+      "sale_price_krw": 10700,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/m4roqcjvPtZ7-49GF3q2rAP_Z9VIIHUt-fPrjAz1QP9aWKwqjft_WGRzCc8yE7lzzPL42wh19hm2WP23oBKdXk9KrO5bYCSrkQj7-IxRkmvASFHXnwc1c8WNXMW7jNFb0BXWwI4Zp2DmeRDTDwcVg6ALNWtA8iOICnZisiIm_xuVMBWRTN1SXzi0S9IqAbsM9OOJGio1v9H_Ft3fL2HIldZA5T2YwuHLj182wSk75NYST5hI0PICQo--XKmB-alLQ4AxUV67tvFKlD-LMdffKMmf5NgP14Xlxhkne1ny5DjHFV63TNK0jGAOIQ30icmOdiObRvPjy-097466ZVzvjA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3005,7 +3017,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1309,
+  "skipped_non_coupang": 1312,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
