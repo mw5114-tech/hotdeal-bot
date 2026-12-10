@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99906,
-  "pending": [
-    {
-      "id": 99906,
-      "source_post_url": "https://t.me/jirum/99906",
-      "original_purchase_url": "https://link.coupang.com/a/jntMLY7wLk",
-      "source_text": "53,150원 (아카라이브)\nAULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드\n📦 특가 바로가기\nhttps://link.coupang.com/a/jntMLY7wLk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T20:18:25+00:00",
-      "title": "AULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드",
-      "sale_price_krw": 53150,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/MIRqVwv0ox9TRj0p8zPJUVzxdLIAATSH6nsRBfIZ_gXztdik9-yE9e2xjpVvQuLbzrs2HZC_-BiV5koJy7pYSI1qvnVRM1zx6f0y9DtB5VTmJyrCbwfNxad4ifAMJ_TSFh4EDlbO7gki1DdIqZ8cs1YyOteQbF1SGKInGUuPduYVC7hfWKthxcp9kV1ZEEJT0aGrmbw3IQw-fmeJL4OsCnmYTkV-TZX9z-4zEPKmTgmG7Z6nViWN4b7RubgIbEgFErWUTzczcxUwxiXUhcRTD1UXxVoLaxPStwJNB1mvvZXiywHCvNL-Zw53vj007WwlJC61zD-KzR1TjssNMd4L1g.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796934339,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8542445191",
-          "item_id": "24733668211",
-          "vendor_item_id": "91742522534"
-        },
-        "run_id": "48638464221"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10600,5 +10575,30 @@
       "at": "2026-12-10T17:20:31.055737+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99906,
+      "source_post_url": "https://t.me/jirum/99906",
+      "original_purchase_url": "https://link.coupang.com/a/jntMLY7wLk",
+      "source_text": "53,150원 (아카라이브)\nAULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드\n📦 특가 바로가기\nhttps://link.coupang.com/a/jntMLY7wLk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T20:18:25+00:00",
+      "title": "AULA F108 프로 104키 커스터마이징 기계식 3모드 유무선 키보드",
+      "sale_price_krw": 53150,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/MIRqVwv0ox9TRj0p8zPJUVzxdLIAATSH6nsRBfIZ_gXztdik9-yE9e2xjpVvQuLbzrs2HZC_-BiV5koJy7pYSI1qvnVRM1zx6f0y9DtB5VTmJyrCbwfNxad4ifAMJ_TSFh4EDlbO7gki1DdIqZ8cs1YyOteQbF1SGKInGUuPduYVC7hfWKthxcp9kV1ZEEJT0aGrmbw3IQw-fmeJL4OsCnmYTkV-TZX9z-4zEPKmTgmG7Z6nViWN4b7RubgIbEgFErWUTzczcxUwxiXUhcRTD1UXxVoLaxPStwJNB1mvvZXiywHCvNL-Zw53vj007WwlJC61zD-KzR1TjssNMd4L1g.jpg",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796934726,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8542445191",
+          "item_id": "24733668211",
+          "vendor_item_id": "91742522534"
+        },
+        "run_id": "48639802481"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
