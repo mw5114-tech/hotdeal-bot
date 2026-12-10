@@ -3,27 +3,6 @@
   "last_scanned_id": 99724,
   "pending": [
     {
-      "id": 99723,
-      "source_post_url": "https://t.me/jirum/99723",
-      "original_purchase_url": "https://link.coupang.com/a/jmARzCqTka",
-      "source_text": "☆특가 9,260원\n마니커에프앤지 크런치팝 스윗허니맛 (냉동), 320g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmARzCqTka\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T07:28:50+00:00",
-      "title": "마니커에프앤지 크런치팝 스윗허니맛 (냉동), 320g, 3개",
-      "sale_price_krw": 9260,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796888193,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8850232977",
-          "item_id": "25851271957"
-        },
-        "run_id": "48496112073"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 99724,
       "source_post_url": "https://t.me/jirum/99724",
       "original_purchase_url": "https://link.coupang.com/a/jmBkyZT1EG",
@@ -35,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/ZjUQINwmiO9b26dzW-N1tRUe8VzesQHw24Mno9S3SM1iQjrsnKjpXg-0eN3rXIayGAT9BdYoaKKcdB0OP3dx75zZH4Bvi0ZrF08MGmdeKLrhjfWwS7Zytb-cb-uXAWzVDFKRJRtAC9stmEQs6rArcTWP1qcEcsGjEDEzcer8jmYzR_na82vOOhLOyd0ZK1Cn_QKD7MkGDiK0qhxBzgnkhjqmeFcRae3v3UE_CuAEaBx83w3rzNRC-Wj6Yz2L19skHjpqRAjsDRnix4IWmahR62upBrtHxiENLYV5WgfP86tU8AHDGwYDnXmm1Ap6v7Tf6tN1A6FYLuVKKsDII0L-HQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99723,
-    "status": "CLAIMED",
-    "run_id": "48497104523",
-    "at": "2026-12-10T07:37:15.318958+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3029,6 +3003,17 @@
       "vendor_item_id": "93032094306",
       "at": "2026-12-10T06:33:38.829462+00:00",
       "run_id": "48488190323",
+      "members_only_verified_before_submit": true
+    },
+    "99723": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%ED%81%AC%EB%9F%B0%EC%B9%98%ED%8C%9D-%EC%8A%A4%EC%9C%97%ED%97%88%EB%8B%88%EB%A7%9B-%EB%83%89%EB%8F%99-320g-3%EA%B0%9C-35%ED%95%A0%EC%9D%B8-PovoZEMA?from=write",
+      "posted_at_utc": "2026-12-10T07:28:50+00:00",
+      "product_id": "8850232977",
+      "item_id": "25851271957",
+      "vendor_item_id": null,
+      "at": "2026-12-10T07:37:41.757758+00:00",
+      "run_id": "48497104523",
       "members_only_verified_before_submit": true
     }
   },
