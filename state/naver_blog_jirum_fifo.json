@@ -8403,7 +8403,12 @@
       "at": "2026-12-10T05:50:37.826396+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 99751,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "48508119122",
+    "at": "2026-12-10T08:48:54.208190+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
