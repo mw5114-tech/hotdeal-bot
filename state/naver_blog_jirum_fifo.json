@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99614,
-  "pending": [
-    {
-      "id": 99614,
-      "source_message_id": 99614,
-      "source_post_url": "https://t.me/jirum/99614",
-      "original_purchase_url": "https://link.coupang.com/a/jmbGyls2Jo",
-      "title": "도드람한돈 1등급 등심 카레용 (냉장), 300g, 1개",
-      "source_text": "☆특가 5,860원\n도드람한돈 1등급 등심 카레용 (냉장), 300g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmbGyls2Jo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5860,
-      "posted_at_utc": "2026-12-10T01:36:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6571,6 +6560,10 @@
     "99609": {
       "url": "https://blog.naver.com/mw5114/224510823887",
       "at": "2026-12-10T00:58:59.699563+00:00"
+    },
+    "99614": {
+      "url": "https://blog.naver.com/mw5114/224510877741",
+      "at": "2026-12-10T01:38:40.270943+00:00"
     }
   },
   "skipped": {
@@ -8238,12 +8231,7 @@
       "at": "2026-12-10T00:43:37.137967+00:00"
     }
   },
-  "in_flight": {
-    "id": 99614,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48449856033",
-    "at": "2026-12-10T01:37:53.278567+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
