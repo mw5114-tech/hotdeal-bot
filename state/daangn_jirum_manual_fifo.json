@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99698,
-  "pending": [
-    {
-      "id": 99698,
-      "source_post_url": "https://t.me/jirum/99698",
-      "original_purchase_url": "https://link.coupang.com/a/jmtJ487CAC",
-      "source_text": "☆특가 11,160원 (14.2% 할인)\n그린핑거 판테딘 저자극 영양보습 유아 멀티 스틱밤, 19g, 1개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 1,840원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmtJ487CAC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:49:11+00:00",
-      "title": "그린핑거 판테딘 저자극 영양보습 유아 멀티 스틱밤, 19g, 1개",
-      "sale_price_krw": 11160
-    }
-  ],
-  "in_flight": {
-    "id": 99698,
-    "status": "CLAIMED",
-    "run_id": "48482629930",
-    "at": "2026-12-10T05:52:02.674886+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4376,6 +4361,16 @@
       "vendor_item_id": null,
       "at": "2026-12-10T05:50:45.923769+00:00",
       "run_id": "48482293600"
+    },
+    "99698": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B7%B8%EB%A6%B0%ED%95%91%EA%B1%B0-%ED%8C%90%ED%85%8C%EB%94%98-%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%98%81%EC%96%91%EB%B3%B4%EC%8A%B5-%EC%9C%A0%EC%95%84-%EB%A9%80%ED%8B%B0-%EC%8A%A4%ED%8B%B1%EB%B0%A4-19g-25%ED%95%A0%EC%9D%B8-Pxqnn8Dd?from=write",
+      "posted_at_utc": "2026-12-10T05:49:11+00:00",
+      "product_id": "9662791733",
+      "item_id": "28887706550",
+      "vendor_item_id": null,
+      "at": "2026-12-10T05:52:24.914630+00:00",
+      "run_id": "48482629930"
     }
   },
   "skipped_non_coupang": 2367,
