@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99614,
-  "pending": [],
+  "last_scanned_id": 99624,
+  "pending": [
+    {
+      "id": 99624,
+      "source_post_url": "https://t.me/jirum/99624",
+      "original_purchase_url": "https://link.coupang.com/a/jmd5WxJNrU",
+      "source_text": "☆특가 14,150원\n스타벅스 카페라떼 200ml×10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmd5WxJNrU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T02:10:14+00:00",
+      "title": "스타벅스 카페라떼 200ml×10개",
+      "sale_price_krw": 14150
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4193,7 +4203,7 @@
       "run_id": "48449856033"
     }
   },
-  "skipped_non_coupang": 2307,
+  "skipped_non_coupang": 2316,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4341,6 +4351,13 @@
       "source_title": "청정원 짜지 않은 리치부어스트, 200g, 1개",
       "posted_at_utc": "2026-12-09T21:45:28+00:00",
       "at": "2026-12-09T22:46:14.383613+00:00"
+    },
+    "99608": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/99608",
+      "source_title": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
+      "posted_at_utc": "2026-12-10T00:52:31+00:00",
+      "at": "2026-12-10T02:11:09.394724+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -4753,28 +4770,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 99608,
-      "source_post_url": "https://t.me/jirum/99608",
-      "original_purchase_url": "https://link.coupang.com/a/jl8xFahZsW",
-      "source_text": "👍대박 7,690원 (31.0% 할인)\n첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개\n📌 가격 현황\n- 정상가: 11,145원\n- 할인: 3,455원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl8xFahZsW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T00:52:31+00:00",
-      "title": "첵스초코 오곡으로 만든 시리얼, 1.2kg, 1개",
-      "sale_price_krw": 7690,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796864785,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6714273287",
-          "item_id": "154877",
-          "vendor_item_id": "3000091965"
-        },
-        "run_id": "48444614974"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
