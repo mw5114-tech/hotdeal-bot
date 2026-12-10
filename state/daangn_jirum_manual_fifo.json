@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99709,
-  "pending": [
-    {
-      "id": 99709,
-      "source_post_url": "https://t.me/jirum/99709",
-      "original_purchase_url": "https://link.coupang.com/a/jmxxOno0gC",
-      "source_text": "291,260원 (FM코리아)\n[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmxxOno0gC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T06:43:25+00:00",
-      "title": "[쿠팡] 한성 27인치 QHD mini LED 모니터 TFG27Q32PM1152ZMW",
-      "sale_price_krw": 291260,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/PmIeq6E1xpSA7nVmASUL84jG9_-ISQnsozuw5JfXTnXSXL6C7tCiut5CyLdC9WZgqVdo0RKfNIByOVwJV0fY78EeB0A_F6qfAc49Nu8MWS7p9qSB8fNJdAf55A7zDCDpmLWb1nhzSFHEpKUSuxhMPcaMrRf__--bOvRuRvn4z1NxKYnz6eA8D7i592BNBOZLdQhqU-Df5gDQFRfY9TGgpH34RMRjOAPEL3PV12u10xiYgj0xm1V2ZnxB4Sv-Ix_ti_aMyS9a7JkKNw45kYpp38iJSTz25WV3-zY4ntzQ7ksDlv7OlvLM6pSe3RQUazaaZs8lzD4ARbGGnwk0IuQy0A.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 99709,
-    "status": "CLAIMED",
-    "run_id": "48489739082",
-    "at": "2026-12-10T06:44:38.519755+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4428,6 +4411,16 @@
       "vendor_item_id": "93032094306",
       "at": "2026-12-10T06:33:41.633504+00:00",
       "run_id": "48488190323"
+    },
+    "99709": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%9C%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0-QHD-Fast-IPS-QD-Mini-LED-320-20%ED%95%A0%EC%9D%B8-P1XRkvzA?from=write",
+      "posted_at_utc": "2026-12-10T06:43:25+00:00",
+      "product_id": "9729476564",
+      "item_id": "29115528509",
+      "vendor_item_id": "96040080208",
+      "at": "2026-12-10T06:45:01.271885+00:00",
+      "run_id": "48489739082"
     }
   },
   "skipped_non_coupang": 2373,
