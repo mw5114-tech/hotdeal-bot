@@ -3,15 +3,6 @@
   "last_scanned_id": 99669,
   "pending": [
     {
-      "id": 99666,
-      "source_post_url": "https://t.me/jirum/99666",
-      "original_purchase_url": "https://link.coupang.com/a/jmn9F0B940",
-      "source_text": "☆특가 18,120원\n제니베이커리 2믹스 쿠키 S 320g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmn9F0B940\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T04:31:00+00:00",
-      "title": "제니베이커리 2믹스 쿠키 S 320g",
-      "sale_price_krw": 18120
-    },
-    {
       "id": 99668,
       "source_post_url": "https://t.me/jirum/99668",
       "original_purchase_url": "https://link.coupang.com/a/jmnX5vZ98S",
@@ -23,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/DFn55RkEn8RJx8FPL_Ww9DDhSmJx0kgv7f_mw-mhh0HFwdgoKJ91ZdlA-aGyKPoBNHysX0M16hlDQn8SLQtLXGER3JdvEWyvA3YVlq7eWL7J4YjHrXGxNFcCZP9KYy33lnLw9tHFKoiop3jpjhW7p8NsA0kuzRhmL1H0lSVRsKRNMF_A78keMiZe67hUhn4_nC1G3a7mKGQsX1-3yocvgMnGjnnolN7Ovo1ZCJ4NFCd8ycPOsYjL2g4sWI4XZV6ghZnw3JQI1BrphPmkyuD92fS0dhDlAWSanISp0uG2zVhAsVfjUi33Wbg6hcPGCKjUcffQlmMwkfeZYJlnPsUqfA.jpg"
     }
   ],
-  "in_flight": {
-    "id": 99666,
-    "status": "CLAIMED",
-    "run_id": "48472692399",
-    "at": "2026-12-10T04:32:57.562421+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4327,6 +4313,16 @@
       "vendor_item_id": "85321999826",
       "at": "2026-12-10T04:32:24.311176+00:00",
       "run_id": "48472527466"
+    },
+    "99666": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%EB%8B%88%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC-2%EB%AF%B9%EC%8A%A4-%EC%BF%A0%ED%82%A4-S-320g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pk9wRQxj?from=write",
+      "posted_at_utc": "2026-12-10T04:31:00+00:00",
+      "product_id": "7085189302",
+      "item_id": "17640421359",
+      "vendor_item_id": "84806047115",
+      "at": "2026-12-10T04:33:17.412364+00:00",
+      "run_id": "48472692399"
     }
   },
   "skipped_non_coupang": 2345,
