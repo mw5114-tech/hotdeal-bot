@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99599,
-  "pending": [
-    {
-      "id": 99598,
-      "source_message_id": 99598,
-      "source_post_url": "https://t.me/jirum/99598",
-      "original_purchase_url": "https://link.coupang.com/a/jl5KgJAAwK",
-      "title": "팔도도시락 컵라면 86g, 15개",
-      "source_text": "10,970원 (아카라이브)\n팔도도시락 컵라면 86g, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jl5KgJAAwK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10970,
-      "posted_at_utc": "2026-12-10T00:14:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6555,6 +6544,10 @@
     "99596": {
       "url": "https://blog.naver.com/mw5114/224510755083",
       "at": "2026-12-09T23:54:25.894574+00:00"
+    },
+    "99598": {
+      "url": "https://blog.naver.com/mw5114/224510777356",
+      "at": "2026-12-10T00:17:36.839185+00:00"
     }
   },
   "skipped": {
@@ -8218,12 +8211,7 @@
       "at": "2026-12-09T22:59:30.451040+00:00"
     }
   },
-  "in_flight": {
-    "id": 99598,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48437995239",
-    "at": "2026-12-10T00:16:49.718290+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
