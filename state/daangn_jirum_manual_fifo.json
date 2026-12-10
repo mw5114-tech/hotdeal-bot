@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99688,
-  "pending": [
-    {
-      "id": 99679,
-      "source_post_url": "https://t.me/jirum/99679",
-      "original_purchase_url": "https://link.coupang.com/a/jmsE6QROW4",
-      "source_text": "🔥🔥🔥무지성 5,460원 (86.0% 할인)🔥🔥🔥\n인트라젠 반려동물 플러스 영양제 5개입 4개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 39,000원\n- 할인: 33,540원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmsE6QROW4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T05:34:04+00:00",
-      "title": "인트라젠 반려동물 플러스 영양제 5개입 4개",
-      "sale_price_krw": 5460,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796881294,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "243953644",
-          "item_id": "29220704977",
-          "vendor_item_id": "92654136797"
-        },
-        "run_id": "48480641082"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4958,5 +4935,28 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 99679,
+      "source_post_url": "https://t.me/jirum/99679",
+      "original_purchase_url": "https://link.coupang.com/a/jmsE6QROW4",
+      "source_text": "🔥🔥🔥무지성 5,460원 (86.0% 할인)🔥🔥🔥\n인트라젠 반려동물 플러스 영양제 5개입 4개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 39,000원\n- 할인: 33,540원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmsE6QROW4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-10T05:34:04+00:00",
+      "title": "인트라젠 반려동물 플러스 영양제 5개입 4개",
+      "sale_price_krw": 5460,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1796881677,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "243953644",
+          "item_id": "29220704977",
+          "vendor_item_id": "92654136797"
+        },
+        "run_id": "48481472957"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
