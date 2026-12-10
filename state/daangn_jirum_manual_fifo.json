@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99739,
-  "pending": [
-    {
-      "id": 99739,
-      "source_post_url": "https://t.me/jirum/99739",
-      "original_purchase_url": "https://link.coupang.com/a/jmEdklbblQ",
-      "source_text": "☆특가 33,950원\n제니퍼룸 미니 오븐 토스터 12L 오트밀\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmEdklbblQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T08:15:44+00:00",
-      "title": "제니퍼룸 미니 오븐 토스터 12L 오트밀",
-      "sale_price_krw": 33950
-    }
-  ],
-  "in_flight": {
-    "id": 99739,
-    "status": "CLAIMED",
-    "run_id": "48503021814",
-    "at": "2026-12-10T08:16:45.273502+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4506,6 +4491,16 @@
       "vendor_item_id": "94489709070",
       "at": "2026-12-10T08:08:43.238252+00:00",
       "run_id": "48501743684"
+    },
+    "99739": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%EB%8B%88%ED%8D%BC%EB%A3%B8-%EB%AF%B8%EB%8B%88-%EC%98%A4%EB%B8%90-%ED%86%A0%EC%8A%A4%ED%84%B0-%EC%98%A4%ED%8A%B8%EB%B0%80-JR-OT12OM-20%ED%95%A0%EC%9D%B8-PwnlVn6A?from=write",
+      "posted_at_utc": "2026-12-10T08:15:44+00:00",
+      "product_id": "24205802",
+      "item_id": "19069815052",
+      "vendor_item_id": null,
+      "at": "2026-12-10T08:17:03.741170+00:00",
+      "run_id": "48503021814"
     }
   },
   "skipped_non_coupang": 2395,
