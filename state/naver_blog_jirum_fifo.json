@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99849,
-  "pending": [
-    {
-      "id": 99849,
-      "source_message_id": 99849,
-      "source_post_url": "https://t.me/jirum/99849",
-      "original_purchase_url": "https://link.coupang.com/a/jm6qmeJWFw",
-      "title": "해태제과 사브레 황치즈크렘 12p, 202g",
-      "source_text": "☆특가 4,100원\n해태제과 사브레 황치즈크렘 12p, 202g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jm6qmeJWFw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4100,
-      "posted_at_utc": "2026-12-10T14:50:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6827,6 +6816,10 @@
     "99843": {
       "url": "https://blog.naver.com/mw5114/224511784518",
       "at": "2026-12-10T14:43:12.113563+00:00"
+    },
+    "99849": {
+      "url": "https://blog.naver.com/mw5114/224511793203",
+      "at": "2026-12-10T14:52:55.792734+00:00"
     }
   },
   "skipped": {
@@ -8533,12 +8526,7 @@
       "at": "2026-12-10T14:37:41.490370+00:00"
     }
   },
-  "in_flight": {
-    "id": 99849,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48572867825",
-    "at": "2026-12-10T14:52:07.996558+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
