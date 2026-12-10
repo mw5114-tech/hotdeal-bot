@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99901,
-  "pending": [
-    {
-      "id": 99898,
-      "source_post_url": "https://t.me/jirum/99898",
-      "original_purchase_url": "https://link.coupang.com/a/jnghh12Kmi",
-      "source_text": "16,680원 (어미새)\n메이지 밀크 초콜릿 50g×10개 16,680원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnghh12Kmi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T17:09:25+00:00",
-      "title": "메이지 밀크 초콜릿 50g×10개",
-      "sale_price_krw": 16680,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iszxsNXeEEBRHyNk7lw53IoONwjCCzsAlmiX9TJ0oRLj0irst5_p1gID9f3AmGuJujcYPDNjXWiMutLD5wIfkcEg07gixuFPYdMn8FACTpEyzKvvsAc9H_2aU9SkY_UFp0spyLsChXBswwZtvBjG9JbxXgpAN2ergu5zRJcV7zVA-bEZW78zn_YdmiCAb32L0ajW-XmtfjaxIXkoRm7Oq-FOX5qXMXYQ81gKfO4lkjObiw0lkGpqG7iTUC2-p0KK3rFo8NGynpI-iHObyNZPTppLttyY_jFxCLhXpC85k_0Jownf14pxMSHc43vmwfleOEex4yQp0BhHzNV6fFmSjg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796922999,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8266298883",
-          "item_id": "25281071803",
-          "vendor_item_id": "92276648257"
-        },
-        "run_id": "48601194749"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10568,6 +10543,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-10T16:22:41.219478+00:00"
+    },
+    "99898": {
+      "status": "NOT_VERIFIED_AT_LEAST_30",
+      "display_pct": null,
+      "reference_source": null,
+      "at": "2026-12-10T17:18:35.947049+00:00"
     }
   },
   "lowchart_deferred": []
