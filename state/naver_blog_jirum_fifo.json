@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 99671,
-  "pending": [],
+  "last_scanned_id": 99672,
+  "pending": [
+    {
+      "id": 99672,
+      "source_message_id": 99672,
+      "source_post_url": "https://t.me/jirum/99672",
+      "original_purchase_url": "https://link.coupang.com/a/jmqtP5n37s",
+      "title": "삼성전자 Bespoke 651L 양문형 냉장고 방문설치, 코타 화이트, 코타 화이트, RS70F65Q2Y",
+      "source_text": "☆특가 1,089,030원 (12.0% 할인)\n삼성전자 Bespoke 651L 양문형 냉장고 방문설치, 코타 화이트, 코타 화이트, RS70F65Q2Y\n📌 가격 현황\n- 정상가: 1,237,890원\n- 할인: 148,860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmqtP5n37s\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 1089030,
+      "posted_at_utc": "2026-12-10T05:03:33+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8301,6 +8312,10 @@
     "99648": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-10T04:35:36.424249+00:00"
+    },
+    "99654": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-10T05:04:07.490033+00:00"
     }
   },
   "in_flight": null,
@@ -8337,31 +8352,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99654,
-      "source_message_id": 99654,
-      "source_post_url": "https://t.me/jirum/99654",
-      "original_purchase_url": "https://link.coupang.com/a/jmlxrmj38e",
-      "title": "프루토프루타 제로슈거 레몬맛 레몬워터 유통기한임박 2027.03.26일까지, 500ml, 24개",
-      "source_text": "9,880원 (아카라이브)\n프루토프루타 제로슈거 레몬맛 레몬워터 유통기한임박 2027.03.26일까지, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jmlxrmj38e\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9880,
-      "posted_at_utc": "2026-12-10T03:55:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796875730,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9845200974",
-          "item_id": "29490712641",
-          "vendor_item_id": "96398523846"
-        },
-        "run_id": "48468908926"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
