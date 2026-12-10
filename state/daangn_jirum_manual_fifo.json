@@ -3,15 +3,6 @@
   "last_scanned_id": 99931,
   "pending": [
     {
-      "id": 99929,
-      "source_post_url": "https://t.me/jirum/99929",
-      "original_purchase_url": "https://link.coupang.com/a/jnGCnb4uei",
-      "source_text": "☆특가 56,530원 (19.2% 할인)\n콩지래빗 리얼 터치 스마트폰\n📌 가격 현황\n- 정상가: 70,000원\n- 할인: 13,470원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnGCnb4uei\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-10T23:16:58+00:00",
-      "title": "콩지래빗 리얼 터치 스마트폰",
-      "sale_price_krw": 56530
-    },
-    {
       "id": 99930,
       "source_post_url": "https://t.me/jirum/99930",
       "original_purchase_url": "https://link.coupang.com/a/jnGzMNzBf2",
@@ -32,12 +23,7 @@
       "sale_price_krw": 16220
     }
   ],
-  "in_flight": {
-    "id": 99929,
-    "status": "CLAIMED",
-    "run_id": "48671032227",
-    "at": "2026-12-10T23:20:35.821462+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5126,6 +5112,16 @@
       "vendor_item_id": "3046762303",
       "at": "2026-12-10T23:19:25.663031+00:00",
       "run_id": "48670816943"
+    },
+    "99929": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%A9%EC%A7%80%EB%9E%98%EB%B9%97-%EB%A6%AC%EC%96%BC-%ED%84%B0%EC%B9%98-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-j8aE3mQA?from=write",
+      "posted_at_utc": "2026-12-10T23:16:58+00:00",
+      "product_id": "8480618444",
+      "item_id": "24617286344",
+      "vendor_item_id": null,
+      "at": "2026-12-10T23:20:53.672967+00:00",
+      "run_id": "48671032227"
     }
   },
   "skipped_non_coupang": 2514,
