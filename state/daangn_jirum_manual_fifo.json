@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100028,
-  "pending": [
-    {
-      "id": 100028,
-      "source_post_url": "https://t.me/jirum/100028",
-      "original_purchase_url": "https://link.coupang.com/a/jn98Sw497I",
-      "source_text": "☆특가 16,700원\n삼양 불닭볶음면 큰컵 105g 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn98Sw497I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T06:10:08+00:00",
-      "title": "삼양 불닭볶음면 큰컵 105g 16개",
-      "sale_price_krw": 16700
-    }
-  ],
-  "in_flight": {
-    "id": 100028,
-    "status": "CLAIMED",
-    "run_id": "48726284681",
-    "at": "2026-12-11T06:11:51.883182+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5356,6 +5341,16 @@
       "vendor_item_id": "92261414256",
       "at": "2026-12-11T06:07:56.495656+00:00",
       "run_id": "48725757071"
+    },
+    "100028": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4-%ED%81%B0%EC%BB%B5-105g-16%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dJ3wZLkj?from=write",
+      "posted_at_utc": "2026-12-11T06:10:08+00:00",
+      "product_id": "3630576",
+      "item_id": "17883669",
+      "vendor_item_id": null,
+      "at": "2026-12-11T06:12:12.324336+00:00",
+      "run_id": "48726284681"
     }
   },
   "skipped_non_coupang": 2585,
