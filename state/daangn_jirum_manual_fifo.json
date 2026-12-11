@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100050,
-  "pending": [
-    {
-      "id": 100050,
-      "source_post_url": "https://t.me/jirum/100050",
-      "original_purchase_url": "https://link.coupang.com/a/jogBe0IsQC",
-      "source_text": "☆특가 7,900원 (20.2% 할인)\n아띠래빗 유아 논슬립 길이조절 옷걸이, 샌드베이지, 20개\n📌 가격 현황\n- 정상가: 9,900원\n- 할인: 2,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jogBe0IsQC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T07:40:29+00:00",
-      "title": "아띠래빗 유아 논슬립 길이조절 옷걸이, 샌드베이지, 20개",
-      "sale_price_krw": 7900
-    }
-  ],
-  "in_flight": {
-    "id": 100050,
-    "status": "CLAIMED",
-    "run_id": "48738328007",
-    "at": "2026-12-11T07:41:27.831213+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5466,6 +5451,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T07:39:35.235392+00:00",
       "run_id": "48738022529"
+    },
+    "100050": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%9D%A0%EB%9E%98%EB%B9%97-%EC%9C%A0%EC%95%84-%EB%85%BC%EC%8A%AC%EB%A6%BD-%EA%B8%B8%EC%9D%B4%EC%A1%B0%EC%A0%88-%EC%98%B7%EA%B1%B8%EC%9D%B4-%EC%83%8C%EB%93%9C%EB%B2%A0%EC%9D%B4%EC%A7%80-20%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PW7nq7MP?from=write",
+      "posted_at_utc": "2026-12-11T07:40:29+00:00",
+      "product_id": "7493107191",
+      "item_id": "19597292509",
+      "vendor_item_id": null,
+      "at": "2026-12-11T07:41:47.533247+00:00",
+      "run_id": "48738328007"
     }
   },
   "skipped_non_coupang": 2595,
