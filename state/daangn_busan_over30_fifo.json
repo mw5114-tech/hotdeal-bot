@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100027,
-  "pending": [
-    {
-      "id": 100027,
-      "source_post_url": "https://t.me/jirum/100027",
-      "original_purchase_url": "https://link.coupang.com/a/jn9SGMpufs",
-      "source_text": "👍대박 8,670원 (36.0% 할인)\n[로켓프레시] 풀무원 지구식단 메밀두유면, 150g, 6개\n📌 가격 현황\n- 정상가: 13,547원\n- 할인: 4,877원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn9SGMpufs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T06:06:28+00:00",
-      "title": "[로켓프레시] 풀무원 지구식단 메밀두유면, 150g, 6개",
-      "sale_price_krw": 8670
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10857,6 +10847,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-11T05:26:48.801429+00:00"
+    },
+    "100027": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 30,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-11T06:07:34.022094+00:00"
     }
   },
   "lowchart_deferred": []
