@@ -3,17 +3,6 @@
   "last_scanned_id": 100039,
   "pending": [
     {
-      "id": 100038,
-      "source_post_url": "https://t.me/jirum/100038",
-      "original_purchase_url": "https://link.coupang.com/a/jodAJO7Ram",
-      "source_text": "8,300원 (아카라이브)\n롯데웰푸드 쌀로별 고소한맛 78g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jodAJO7Ram\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T06:59:25+00:00",
-      "title": "롯데웰푸드 쌀로별 고소한맛 78g 10개",
-      "sale_price_krw": 8300,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iVokvEJhNpQ8tb6hqDrrYWJUmiAlT7VCztxkCHDKAlClq-iCFBGaOZ-HYnz0sAyPMKo7hJoYC2LNVCopX2FshYzR2xdyFI-wBbOVyjJuuFN8Qxpq2OwkMVck4OLE8F4nss5URyEzwGunsjPRMHB4XP-hiXUQY6FWxKT59iqaZmwRNxAVwxq6fJDTpjpa5brNFYo6e3Ry6zKYu3WSgai1FdhIsYciWl6KNjS0uYlPckzZ33xXlrZCgs6GS_7SoALzVOzDstCFrSuI6mjnakAv77AQbRnXVlV92Pr_7ZnP7hijzqo1S7lZ01fOJ3xq5_I5xTDjjrrPz1bCdGJ519GLXg.jpg"
-    },
-    {
       "id": 100039,
       "source_post_url": "https://t.me/jirum/100039",
       "original_purchase_url": "https://link.coupang.com/a/jodAJGOmRg",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/Au0pxlJ0pmpcOK6y3Jx8cV4OrJMPUv8u-R87dV7dXq0Wp20aNJAni3DEQ777q5Q3OoEgz42l1e_v_-UFknESpsoFpo0jlOqvMrozp4_L1DZGyLfd2XFQk-zgFR653ET_28q1XvPssI63plamqNThLEjXlw9_ZaAI925cWL5h3LJx2gtMFADRIZsBmt5NqRgSQCC56Tk1hOGh2G5kxfxnyf-I0ENAMCBdRS1B_b2qRsw1sKxnr0AM3QhzeP6i4_i6ogD6ZT5Sq3pKe0D8YVCknksTyJnXZnvtZzbYJ1TdoGMw6K_fQaU2165m3x2cECudQ_Mki2dHfG5Z5I6GIG5sUQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 100038,
-    "status": "CLAIMED",
-    "run_id": "48732692954",
-    "at": "2026-12-11T07:00:34.022230+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5409,6 +5393,16 @@
       "vendor_item_id": "70888570417",
       "at": "2026-12-11T06:43:09.924729+00:00",
       "run_id": "48730342605"
+    },
+    "100038": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%8C%80%EB%A1%9C%EB%B3%84-%EA%B3%A0%EC%86%8C%ED%95%9C%EB%A7%9B-78g-10%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dDWYE6VP?from=write",
+      "posted_at_utc": "2026-12-11T06:59:25+00:00",
+      "product_id": "7836611933",
+      "item_id": "23358230327",
+      "vendor_item_id": "85129876144",
+      "at": "2026-12-11T07:00:56.534427+00:00",
+      "run_id": "48732692954"
     }
   },
   "skipped_non_coupang": 2591,
