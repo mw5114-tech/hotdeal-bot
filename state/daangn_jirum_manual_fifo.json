@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100184,
-  "pending": [
-    {
-      "id": 100184,
-      "source_post_url": "https://t.me/jirum/100184",
-      "original_purchase_url": "https://link.coupang.com/a/joRGjzQv12",
-      "source_text": "5,460원 (아카라이브)\n온더바디 벨먼 스파 히말라야 핑크솔트 담은 클렌징폼, 200ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/joRGjzQv12\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T16:20:26+00:00",
-      "title": "온더바디 벨먼 스파 히말라야 핑크솔트 담은 클렌징폼, 200ml",
-      "sale_price_krw": 5460,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/aJFa1MKPfp5ijtpaioFqgfDhSFmi1l1JifGaNW1WfF9JjbYQ0U0HyiLojtPm3XZbvO2cDb-wzooZ5aMOuJrCZVtNd7Kt8ygf8t2OAJlU_8zmj4957JlbTPTUCs7m6iX-3FOMEPKWhg9Fqni4U0npu-_JdQxDPeE53w7ZEO1XycJMJx8xpWLMcPiucT8cXPIvTMhNJ2TQ6ledfb-GCP63-6w_2ZL-mTM9f7_ft9IviSo68gUYkJiAK_dF1JM2DdhEyq0RF1Zlz7zfO0pa1YILBulj1e6ovHU2VxzfrEsVT_LAhRXkWedzkGsp-3VCBwIyponFyntl9PK73CBA2aeyOQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100184,
-    "status": "CLAIMED",
-    "run_id": "48823926854",
-    "at": "2026-12-11T16:22:01.427541+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5878,6 +5861,16 @@
       "vendor_item_id": "3000415630",
       "at": "2026-12-11T16:05:25.971067+00:00",
       "run_id": "48820498245"
+    },
+    "100184": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A8%EB%8D%94%EB%B0%94%EB%94%94-%EB%B2%A8%EB%A8%BC-%EC%8A%A4%ED%8C%8C-%ED%9E%88%EB%A7%90%EB%9D%BC%EC%95%BC-%ED%95%91%ED%81%AC%EC%86%94%ED%8A%B8-%EB%8B%B4%EC%9D%80-%ED%81%B4%EB%A0%8C%EC%A7%95%ED%8F%BC-200ml-1%EA%B0%9C-dXnXzZwA?from=write",
+      "posted_at_utc": "2026-12-11T16:20:26+00:00",
+      "product_id": "7073120006",
+      "item_id": "27966722954",
+      "vendor_item_id": "88341481417",
+      "at": "2026-12-11T16:22:20.936670+00:00",
+      "run_id": "48823926854"
     }
   },
   "skipped_non_coupang": 2681,
