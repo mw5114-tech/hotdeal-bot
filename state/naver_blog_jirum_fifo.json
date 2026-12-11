@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100048,
-  "pending": [
-    {
-      "id": 100048,
-      "source_message_id": 100048,
-      "source_post_url": "https://t.me/jirum/100048",
-      "original_purchase_url": "https://link.coupang.com/a/jogjrUnpHU",
-      "title": "널담 마카롱 감동세트 8종 (냉동)",
-      "source_text": "☆특가 9,400원 (21.7% 할인)\n널담 마카롱 감동세트 8종 (냉동)\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 2,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jogjrUnpHU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9400,
-      "posted_at_utc": "2026-12-11T07:36:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7075,6 +7064,10 @@
     "100044": {
       "url": "https://blog.naver.com/mw5114/224512599656",
       "at": "2026-12-11T07:30:18.690080+00:00"
+    },
+    "100048": {
+      "url": "https://blog.naver.com/mw5114/224512610398",
+      "at": "2026-12-11T07:38:37.065057+00:00"
     }
   },
   "skipped": {
@@ -8835,12 +8828,7 @@
       "at": "2026-12-11T07:26:26.101012+00:00"
     }
   },
-  "in_flight": {
-    "id": 100048,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48737784366",
-    "at": "2026-12-11T07:37:50.505046+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
