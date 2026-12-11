@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100125,
-  "pending": [
-    {
-      "id": 100125,
-      "source_post_url": "https://t.me/jirum/100125",
-      "original_purchase_url": "https://link.coupang.com/a/joDiGxSHK0",
-      "source_text": "☆특가 12,790원\n코코도르 그란데 디퓨저 양재동 꽃시장 500ml 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joDiGxSHK0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T12:58:09+00:00",
-      "title": "코코도르 그란데 디퓨저 양재동 꽃시장 500ml 2개",
-      "sale_price_krw": 12790
-    }
-  ],
-  "in_flight": {
-    "id": 100125,
-    "status": "CLAIMED",
-    "run_id": "48787503923",
-    "at": "2026-12-11T12:59:49.527613+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5676,6 +5661,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T12:40:19.678139+00:00",
       "run_id": "48784331617"
+    },
+    "100125": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%EC%BD%94%EB%8F%84%EB%A5%B4-%EA%B7%B8%EB%9E%80%EB%8D%B0-%EB%94%94%ED%93%A8%EC%A0%80-%EC%96%91%EC%9E%AC%EB%8F%99%EA%BD%83%EC%8B%9C%EC%9E%A5-500ml-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pov2b3MA?from=write",
+      "posted_at_utc": "2026-12-11T12:58:09+00:00",
+      "product_id": "7342089551",
+      "item_id": "18873478630",
+      "vendor_item_id": null,
+      "at": "2026-12-11T13:00:10.682789+00:00",
+      "run_id": "48787503923"
     }
   },
   "skipped_non_coupang": 2644,
