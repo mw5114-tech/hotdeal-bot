@@ -3,17 +3,6 @@
   "last_scanned_id": 99997,
   "pending": [
     {
-      "id": 99995,
-      "source_post_url": "https://t.me/jirum/99995",
-      "original_purchase_url": "https://link.coupang.com/a/jnY9Jc3fJQ",
-      "source_text": "7,360원 (어미새)\n하인즈 토마토 바질 파스타 소스, 350g, 4개 7,360원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnY9Jc3fJQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T03:37:25+00:00",
-      "title": "하인즈 토마토 바질 파스타 소스, 350g, 4개",
-      "sale_price_krw": 7360,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/XfKlbQ1UJc2cKkv2lMhItiDgvsK1I_T4p-tFPjOZAFSw9ewvU5SMXvz5CHGk_S8AkR9LnHS-iocf0n5SuSM8ekvgGnJglgM67tiHMsOgzK7IUPOqQNj-PnsjxGCRctiufzNAEgJP66VzT6KhbDZUS0kpjPQTHMza56kE0xeXUgpVEYKDJiveoC-B_HqfyBwcPTm8pIrXug48IZ4BNtlRPQADMdOuRhk64IqMYkgtlqKvN5Y-9edEGIaqGA_5odcPAstdQzlAtsZ1qGL5nKOQdDKOlfVTdnCqTJZIEYA-3NZvioTAMEyZpSopj-pJZx0xPDiIHzVgWbSTL3z2cxonIg.jpg"
-    },
-    {
       "id": 99997,
       "source_post_url": "https://t.me/jirum/99997",
       "original_purchase_url": "https://link.coupang.com/a/jnZfytXnj2",
@@ -23,12 +12,7 @@
       "sale_price_krw": 12510
     }
   ],
-  "in_flight": {
-    "id": 99995,
-    "status": "CLAIMED",
-    "run_id": "48707232037",
-    "at": "2026-12-11T03:38:23.006069+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5297,6 +5281,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T03:36:22.722068+00:00",
       "run_id": "48706857895"
+    },
+    "99995": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B8%EC%A6%88-%ED%86%A0%EB%A7%88%ED%86%A0-%EB%B0%94%EC%A7%88-%ED%8C%8C%EC%8A%A4%ED%83%80-%EC%86%8C%EC%8A%A4-350g-4%EA%B0%9C-10%ED%95%A0%EC%9D%B8-P2nV5JoP?from=write",
+      "posted_at_utc": "2026-12-11T03:37:25+00:00",
+      "product_id": "7298097582",
+      "item_id": "18785585925",
+      "vendor_item_id": "85916854498",
+      "at": "2026-12-11T03:38:43.147079+00:00",
+      "run_id": "48707232037"
     }
   },
   "skipped_non_coupang": 2560,
