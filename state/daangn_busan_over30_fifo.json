@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99950,
-  "pending": [],
+  "pending": [
+    {
+      "id": 99950,
+      "source_post_url": "https://t.me/jirum/99950",
+      "original_purchase_url": "https://link.coupang.com/a/jnLY5bRfUW",
+      "source_text": "☆특가 6,970원\n스타벅스 미디엄 로스트 아메리카노 원두커피믹스 30개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnLY5bRfUW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T00:32:04+00:00",
+      "title": "스타벅스 미디엄 로스트 아메리카노 원두커피믹스 30개입",
+      "sale_price_krw": 6970,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796949601,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8421637006",
+          "item_id": "24359298301"
+        },
+        "run_id": "48682514320"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10742,27 +10764,5 @@
       "at": "2026-12-11T00:26:51.134081+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 99950,
-      "source_post_url": "https://t.me/jirum/99950",
-      "original_purchase_url": "https://link.coupang.com/a/jnLY5bRfUW",
-      "source_text": "☆특가 6,970원\n스타벅스 미디엄 로스트 아메리카노 원두커피믹스 30개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnLY5bRfUW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T00:32:04+00:00",
-      "title": "스타벅스 미디엄 로스트 아메리카노 원두커피믹스 30개입",
-      "sale_price_krw": 6970,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796949601,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8421637006",
-          "item_id": "24359298301"
-        },
-        "run_id": "48682514320"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
