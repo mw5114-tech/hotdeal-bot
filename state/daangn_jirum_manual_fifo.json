@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100158,
-  "pending": [],
+  "last_scanned_id": 100161,
+  "pending": [
+    {
+      "id": 100159,
+      "source_post_url": "https://t.me/jirum/100159",
+      "original_purchase_url": "https://link.coupang.com/a/joMEKo2l4u",
+      "source_text": "☆특가 8,010원\nS&B 골든카레 중간매운맛 220g 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joMEKo2l4u\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T15:09:05+00:00",
+      "title": "S&B 골든카레 중간매운맛 220g 3개",
+      "sale_price_krw": 8010
+    },
+    {
+      "id": 100160,
+      "source_post_url": "https://t.me/jirum/100160",
+      "original_purchase_url": "https://link.coupang.com/a/joME5y0lgG",
+      "source_text": "☆특가 25,730원 (24.4% 할인)\n곰곰 달콤한 스테비아 대추방울토마토, 1kg, 5개\n📌 가격 현황\n- 정상가: 34,030원\n- 할인: 8,300원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joME5y0lgG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T15:09:09+00:00",
+      "title": "곰곰 달콤한 스테비아 대추방울토마토, 1kg, 5개",
+      "sale_price_krw": 25730
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5783,7 +5802,7 @@
       "run_id": "48810049219"
     }
   },
-  "skipped_non_coupang": 2664,
+  "skipped_non_coupang": 2665,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
