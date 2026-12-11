@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100039,
-  "pending": [
-    {
-      "id": 100039,
-      "source_post_url": "https://t.me/jirum/100039",
-      "original_purchase_url": "https://link.coupang.com/a/jodAJGOmRg",
-      "source_text": "20,990원 (FM코리아)\n[쿠팡] VXE R1 SE+ 화이트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jodAJGOmRg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T06:59:29+00:00",
-      "title": "[쿠팡] VXE R1 SE+ 화이트",
-      "sale_price_krw": 20990,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Au0pxlJ0pmpcOK6y3Jx8cV4OrJMPUv8u-R87dV7dXq0Wp20aNJAni3DEQ777q5Q3OoEgz42l1e_v_-UFknESpsoFpo0jlOqvMrozp4_L1DZGyLfd2XFQk-zgFR653ET_28q1XvPssI63plamqNThLEjXlw9_ZaAI925cWL5h3LJx2gtMFADRIZsBmt5NqRgSQCC56Tk1hOGh2G5kxfxnyf-I0ENAMCBdRS1B_b2qRsw1sKxnr0AM3QhzeP6i4_i6ogD6ZT5Sq3pKe0D8YVCknksTyJnXZnvtZzbYJ1TdoGMw6K_fQaU2165m3x2cECudQ_Mki2dHfG5Z5I6GIG5sUQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100039,
-    "status": "CLAIMED",
-    "run_id": "48732692954",
-    "at": "2026-12-11T07:02:47.485394+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5407,6 +5390,16 @@
       "item_id": "23358230327",
       "vendor_item_id": "85129876144",
       "at": "2026-12-11T07:00:56.534427+00:00",
+      "run_id": "48732692954"
+    },
+    "100039": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-VXE-R1-SE-%ED%99%94%EC%9D%B4%ED%8A%B8-j8aEx7JA?from=write",
+      "posted_at_utc": "2026-12-11T06:59:29+00:00",
+      "product_id": "8040293164",
+      "item_id": "22509077126",
+      "vendor_item_id": "89551172536",
+      "at": "2026-12-11T07:03:02.934519+00:00",
       "run_id": "48732692954"
     }
   },
