@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100154,
-  "pending": [
-    {
-      "id": 100154,
-      "source_message_id": 100154,
-      "source_post_url": "https://t.me/jirum/100154",
-      "original_purchase_url": "https://link.coupang.com/a/joMeUWgNwa",
-      "title": "더바디샵 브리티쉬 로즈 바디 요거트 200ml",
-      "source_text": "☆특가 16,720원\n더바디샵 브리티쉬 로즈 바디 요거트 200ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/joMeUWgNwa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16720,
-      "posted_at_utc": "2026-12-11T15:03:15+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7195,6 +7184,10 @@
     "100143": {
       "url": "https://blog.naver.com/mw5114/224512995089",
       "at": "2026-12-11T14:31:37.049747+00:00"
+    },
+    "100154": {
+      "url": "https://blog.naver.com/mw5114/224513024817",
+      "at": "2026-12-11T15:05:31.783349+00:00"
     }
   },
   "skipped": {
@@ -8989,12 +8982,7 @@
       "at": "2026-12-11T15:04:26.423215+00:00"
     }
   },
-  "in_flight": {
-    "id": 100154,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48809225179",
-    "at": "2026-12-11T15:04:43.219873+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
