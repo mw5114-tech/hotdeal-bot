@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100044,
-  "pending": [
-    {
-      "id": 100044,
-      "source_post_url": "https://t.me/jirum/100044",
-      "original_purchase_url": "https://link.coupang.com/a/jofFdolWdE",
-      "source_text": "11,180원 (어미새)\nAHC 선스틱 14g, 2개 11,180원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofFdolWdE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T07:28:25+00:00",
-      "title": "AHC 선스틱 14g, 2개",
-      "sale_price_krw": 11180,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/VLZby5wltFLBHKbhTwX8pbtGGyUXFPgtxoU4omwJ-B3ZiLnoMpY7theCX0NTPtlRNKs7DXjrMgE2ps4AiR-3EivC4BzIdHbvXYHgsX2ts1-1NMJ83EThXlKqil3ruGY9gj8ZBYss23tBSmpf5TSnr-MWwqer6sdk5VHik9YkOS4G_Sxqiveq4Lp6jO27Tia28qmm2Vd1Pev67W5XUAkG91Xr-M0YhOvgAnHXUOeyKrlz1gLSoEF8arySnKY_OoaSLKwfu3MlyOzy84dxcDUK4LfonTPoFO4tNwpYVZE6BEZF7HoeIFy3em00QDvlunhc2kvBoRG4NnoNIx9gdimv3w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100044,
-    "status": "CLAIMED",
-    "run_id": "48736664285",
-    "at": "2026-12-11T07:29:32.944257+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5438,6 +5421,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T07:25:48.329093+00:00",
       "run_id": "48735950482"
+    },
+    "100044": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-AHC-%EB%A7%88%EC%8A%A4%ED%84%B0%EC%A6%88-%EC%97%90%EC%96%B4%EB%A6%AC%EC%B9%98-%EC%84%A0%EC%8A%A4%ED%8B%B1-SPF50-PA-14-5%ED%95%A0%EC%9D%B8-AL1m9M3P?from=write",
+      "posted_at_utc": "2026-12-11T07:28:25+00:00",
+      "product_id": "7088737172",
+      "item_id": "17657649305",
+      "vendor_item_id": null,
+      "at": "2026-12-11T07:29:55.409302+00:00",
+      "run_id": "48736664285"
     }
   },
   "skipped_non_coupang": 2592,
