@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100118,
-  "pending": [
-    {
-      "id": 100118,
-      "source_message_id": 100118,
-      "source_post_url": "https://t.me/jirum/100118",
-      "original_purchase_url": "https://link.coupang.com/a/joAfHHUlHw",
-      "title": "루나 블러 커버 쿠션 미니 SPF40 PA++ 5g 1호 바닐라",
-      "source_text": "☆특가 4,360원\n루나 블러 커버 쿠션 미니 SPF40 PA++ 5g 1호 바닐라\n📦 특가 바로가기\nhttps://link.coupang.com/a/joAfHHUlHw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4360,
-      "posted_at_utc": "2026-12-11T12:15:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7155,6 +7144,10 @@
     "100117": {
       "url": "https://blog.naver.com/mw5114/224512881336",
       "at": "2026-12-11T12:17:04.155445+00:00"
+    },
+    "100118": {
+      "url": "https://blog.naver.com/mw5114/224512882349",
+      "at": "2026-12-11T12:18:15.410322+00:00"
     }
   },
   "skipped": {
@@ -8939,12 +8932,7 @@
       "at": "2026-12-11T11:29:23.052719+00:00"
     }
   },
-  "in_flight": {
-    "id": 100118,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48780669394",
-    "at": "2026-12-11T12:17:27.166656+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
