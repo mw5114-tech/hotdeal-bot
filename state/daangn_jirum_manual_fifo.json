@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100182,
-  "pending": [
-    {
-      "id": 100182,
-      "source_post_url": "https://t.me/jirum/100182",
-      "original_purchase_url": "https://link.coupang.com/a/joQowKXpUO",
-      "source_text": "11,470원 (FM코리아)\n[쿠팡] 농심 사리곰탕면 110g, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joQowKXpUO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T16:02:33+00:00",
-      "title": "[쿠팡] 농심 사리곰탕면 110g, 15개",
-      "sale_price_krw": 11470,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Ls5ACQfqh6Ay7OGb9k5EG6JsPAK7fO97SBG1HcMHYnylypsGZGcKhjGw1QJjww8FmiDD0f8WolGI5dyf8fdq30Bjy787eEFg9C122Cpy-nU0xnpakTBk2TzyfHrW3097bppL6CByGzHpAGtesJtLNxUkF4NGCwxSV8wPvVuneXlE9pCOM7UxMeUk8E6rXpkAnKZ_y0HUE0WHW2xVUXWmM1QbFsbg-paAaCU37dMGtOPSSjvv60UhtuLrxOi3nmW9rclZHCJDazHGArveYrRsykVyrcS6eDVd1854TD-X9WEQYdm0F4pjDPPPsvKo57wEfbHu3D7_D08EGkoCJSWIjw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100182,
-    "status": "CLAIMED",
-    "run_id": "48820498245",
-    "at": "2026-12-11T16:05:06.235347+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5867,6 +5850,16 @@
       "item_id": "19296890992",
       "vendor_item_id": "86411503827",
       "at": "2026-12-11T16:04:29.551286+00:00",
+      "run_id": "48820498245"
+    },
+    "100182": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%EC%8B%AC-%EC%82%AC%EB%A6%AC%EA%B3%B0%ED%83%95%EB%A9%B4-110g-15%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dgxNzNZj?from=write",
+      "posted_at_utc": "2026-12-11T16:02:33+00:00",
+      "product_id": "2437845",
+      "item_id": "1044016",
+      "vendor_item_id": "3000415630",
+      "at": "2026-12-11T16:05:25.971067+00:00",
       "run_id": "48820498245"
     }
   },
