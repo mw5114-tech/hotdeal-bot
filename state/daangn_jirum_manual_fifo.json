@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100198,
-  "pending": [
-    {
-      "id": 100198,
-      "source_post_url": "https://t.me/jirum/100198",
-      "original_purchase_url": "https://link.coupang.com/a/jpgCHPuQkC",
-      "source_text": "☆특가 11,890원 (25.7% 할인)\n환타 제로 오렌지 탄산음료, 350ml, 24개\n📌 가격 현황\n- 정상가: 16,000원\n- 할인: 4,110원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpgCHPuQkC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T22:08:26+00:00",
-      "title": "환타 제로 오렌지 탄산음료, 350ml, 24개",
-      "sale_price_krw": 11890
-    }
-  ],
-  "in_flight": {
-    "id": 100198,
-    "status": "CLAIMED",
-    "run_id": "48886184289",
-    "at": "2026-12-11T22:09:39.669483+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5956,6 +5941,16 @@
       "vendor_item_id": "89521487556",
       "at": "2026-12-11T21:47:59.845752+00:00",
       "run_id": "48882647998"
+    },
+    "100198": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%EC%A0%9C%EB%A1%9C-%EC%98%A4%EB%A0%8C%EC%A7%80-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-350ml-24%EA%B0%9C-30%ED%95%A0%EC%9D%B8-Arn6DKQA?from=write",
+      "posted_at_utc": "2026-12-11T22:08:26+00:00",
+      "product_id": "7854756118",
+      "item_id": "24339151623",
+      "vendor_item_id": null,
+      "at": "2026-12-11T22:09:57.318242+00:00",
+      "run_id": "48886184289"
     }
   },
   "skipped_non_coupang": 2685,
