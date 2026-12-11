@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100021,
-  "pending": [
-    {
-      "id": 100021,
-      "source_post_url": "https://t.me/jirum/100021",
-      "original_purchase_url": "https://link.coupang.com/a/jn6E07XhSu",
-      "source_text": "👍대박 2,023,030원 (33.0% 할인)\nHisense하이센스 4K ULED QD Mini LED 스마트TV 75인치\n📌 가격 현황\n- 정상가: 3,019,448원\n- 할인: 996,418원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn6E07XhSu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T05:21:24+00:00",
-      "title": "Hisense하이센스 4K ULED QD Mini LED 스마트TV 75인치",
-      "sale_price_krw": 2023030
-    }
-  ],
-  "in_flight": {
-    "id": 100021,
-    "status": "CLAIMED",
-    "run_id": "48720112965",
-    "at": "2026-12-11T05:22:29.277697+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5326,6 +5311,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T04:13:11.852835+00:00",
       "run_id": "48711458915"
+    },
+    "100021": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Hisense%ED%95%98%EC%9D%B4%EC%84%BC%EC%8A%A4-4K-ULED-QD-Mini-LED-%EC%8A%A4%EB%A7%88-10%ED%95%A0%EC%9D%B8-dlk2JoBP?from=write",
+      "posted_at_utc": "2026-12-11T05:21:24+00:00",
+      "product_id": "8789673468",
+      "item_id": "25581831306",
+      "vendor_item_id": "92572771794",
+      "at": "2026-12-11T05:22:49.050467+00:00",
+      "run_id": "48720112965"
     }
   },
   "skipped_non_coupang": 2581,
