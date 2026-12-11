@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99997,
-  "pending": [
-    {
-      "id": 99997,
-      "source_post_url": "https://t.me/jirum/99997",
-      "original_purchase_url": "https://link.coupang.com/a/jnZfytXnj2",
-      "source_text": "☆특가 12,510원\n곰곰 대패우삼겹 800g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnZfytXnj2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T03:37:42+00:00",
-      "title": "곰곰 대패우삼겹 800g",
-      "sale_price_krw": 12510
-    }
-  ],
-  "in_flight": {
-    "id": 99997,
-    "status": "CLAIMED",
-    "run_id": "48707232037",
-    "at": "2026-12-11T03:39:17.990475+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5295,6 +5280,16 @@
       "item_id": "18785585925",
       "vendor_item_id": "85916854498",
       "at": "2026-12-11T03:38:43.147079+00:00",
+      "run_id": "48707232037"
+    },
+    "99997": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EB%8C%80%ED%8C%A8%EC%9A%B0%EC%82%BC%EA%B2%B9-%EB%83%89%EB%8F%99-800g-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-Aee2abKA?from=write",
+      "posted_at_utc": "2026-12-11T03:37:42+00:00",
+      "product_id": "1194652230",
+      "item_id": "2177454508",
+      "vendor_item_id": "70175530083",
+      "at": "2026-12-11T03:39:39.245546+00:00",
       "run_id": "48707232037"
     }
   },
