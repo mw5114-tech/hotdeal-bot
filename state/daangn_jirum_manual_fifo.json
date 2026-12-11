@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100129,
-  "pending": [
-    {
-      "id": 100129,
-      "source_post_url": "https://t.me/jirum/100129",
-      "original_purchase_url": "https://link.coupang.com/a/joEptGJt7I",
-      "source_text": "☆특가 21,100원 (27.2% 할인)\n아티제 바스크 치즈케이크, 500g, 1개\n📌 가격 현황\n- 정상가: 29,000원\n- 할인: 7,900원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joEptGJt7I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T13:13:41+00:00",
-      "title": "아티제 바스크 치즈케이크, 500g, 1개",
-      "sale_price_krw": 21100
-    }
-  ],
-  "in_flight": {
-    "id": 100129,
-    "status": "CLAIMED",
-    "run_id": "48790025125",
-    "at": "2026-12-11T13:15:14.292942+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5696,6 +5681,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T13:11:10.453265+00:00",
       "run_id": "48789311892"
+    },
+    "100129": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%ED%8B%B0%EC%A0%9C-%EB%B0%94%EC%8A%A4%ED%81%AC-%EC%B9%98%EC%A6%88%EC%BC%80%EC%9D%B4%ED%81%AC-500g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-AL1mGOQP?from=write",
+      "posted_at_utc": "2026-12-11T13:13:41+00:00",
+      "product_id": "5202818247",
+      "item_id": "7255586435",
+      "vendor_item_id": "74547096325",
+      "at": "2026-12-11T13:15:36.472364+00:00",
+      "run_id": "48790025125"
     }
   },
   "skipped_non_coupang": 2646,
