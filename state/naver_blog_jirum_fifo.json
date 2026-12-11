@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100021,
-  "pending": [
-    {
-      "id": 100021,
-      "source_message_id": 100021,
-      "source_post_url": "https://t.me/jirum/100021",
-      "original_purchase_url": "https://link.coupang.com/a/jn6E07XhSu",
-      "title": "Hisense하이센스 4K ULED QD Mini LED 스마트TV 75인치",
-      "source_text": "👍대박 2,023,030원 (33.0% 할인)\nHisense하이센스 4K ULED QD Mini LED 스마트TV 75인치\n📌 가격 현황\n- 정상가: 3,019,448원\n- 할인: 996,418원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn6E07XhSu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2023030,
-      "posted_at_utc": "2026-12-11T05:21:24+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7027,6 +7016,10 @@
     "100003": {
       "url": "https://blog.naver.com/mw5114/224512339197",
       "at": "2026-12-11T04:04:30.155241+00:00"
+    },
+    "100021": {
+      "url": "https://blog.naver.com/mw5114/224512434546",
+      "at": "2026-12-11T05:23:17.251126+00:00"
     }
   },
   "skipped": {
@@ -8783,12 +8776,7 @@
       "at": "2026-12-11T05:22:05.911136+00:00"
     }
   },
-  "in_flight": {
-    "id": 100021,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48720112965",
-    "at": "2026-12-11T05:22:28.215762+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
