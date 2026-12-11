@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100133,
-  "pending": [
-    {
-      "id": 100133,
-      "source_post_url": "https://t.me/jirum/100133",
-      "original_purchase_url": "https://link.coupang.com/a/joGO24kmn6",
-      "source_text": "☆특가 13,960원 (23.3% 할인)\n도이캄 착즙 98% 망고 주스, 200ml, 12개\n📌 가격 현황\n- 정상가: 18,200원\n- 할인: 4,240원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joGO24kmn6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T13:47:26+00:00",
-      "title": "도이캄 착즙 98% 망고 주스, 200ml, 12개",
-      "sale_price_krw": 13960
-    }
-  ],
-  "in_flight": {
-    "id": 100133,
-    "status": "CLAIMED",
-    "run_id": "48795621422",
-    "at": "2026-12-11T13:48:54.327589+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5706,6 +5691,16 @@
       "vendor_item_id": "74547096325",
       "at": "2026-12-11T13:15:36.472364+00:00",
       "run_id": "48790025125"
+    },
+    "100133": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%84%EC%9D%B4%EC%BA%84-%EC%B0%A9%EC%A6%99-98-%EB%A7%9D%EA%B3%A0-%EC%A3%BC%EC%8A%A4-200ml-12%EA%B0%9C-30%ED%95%A0%EC%9D%B8-A6aNmYOj?from=write",
+      "posted_at_utc": "2026-12-11T13:47:26+00:00",
+      "product_id": "1858697121",
+      "item_id": "3159496212",
+      "vendor_item_id": "71147053835",
+      "at": "2026-12-11T13:49:13.831526+00:00",
+      "run_id": "48795621422"
     }
   },
   "skipped_non_coupang": 2648,
