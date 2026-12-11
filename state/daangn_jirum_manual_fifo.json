@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100199,
-  "pending": [
-    {
-      "id": 100199,
-      "source_post_url": "https://t.me/jirum/100199",
-      "original_purchase_url": "https://link.coupang.com/a/jpiA4nLOH6",
-      "source_text": "👍대박 8,990원 (34.0% 할인)\n곰곰 국내산 딸기500g(대과), 1팩\n📌 가격 현황\n- 정상가: 13,621원\n- 할인: 4,631원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpiA4nLOH6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T22:36:03+00:00",
-      "title": "곰곰 국내산 딸기500g(대과), 1팩",
-      "sale_price_krw": 8990
-    }
-  ],
-  "in_flight": {
-    "id": 100199,
-    "status": "CLAIMED",
-    "run_id": "48890607895",
-    "at": "2026-12-11T22:37:27.693080+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5966,6 +5951,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T22:09:57.318242+00:00",
       "run_id": "48886184289"
+    },
+    "100199": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%EA%B5%AD%EB%82%B4%EC%82%B0-%EB%94%B8%EA%B8%B0-500g%EB%8C%80%EA%B3%BC-1%ED%8C%A9-15%ED%95%A0%EC%9D%B8-dZ7zJ7ej?from=write",
+      "posted_at_utc": "2026-12-11T22:36:03+00:00",
+      "product_id": "4650530853",
+      "item_id": "5797807689",
+      "vendor_item_id": "73096293638",
+      "at": "2026-12-11T22:37:46.355521+00:00",
+      "run_id": "48890607895"
     }
   },
   "skipped_non_coupang": 2685,
