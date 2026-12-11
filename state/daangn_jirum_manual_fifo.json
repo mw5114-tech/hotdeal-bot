@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100003,
-  "pending": [
-    {
-      "id": 100003,
-      "source_post_url": "https://t.me/jirum/100003",
-      "original_purchase_url": "https://link.coupang.com/a/jn0ZJNeQ4y",
-      "source_text": "☆특가 10,500원\n해피데이 국내생산 포켓형 대용량 핫팩 150g 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn0ZJNeQ4y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T04:02:07+00:00",
-      "title": "해피데이 국내생산 포켓형 대용량 핫팩 150g 30개",
-      "sale_price_krw": 10500
-    }
-  ],
-  "in_flight": {
-    "id": 100003,
-    "status": "CLAIMED",
-    "run_id": "48710277822",
-    "at": "2026-12-11T04:03:43.949909+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5306,6 +5291,16 @@
       "vendor_item_id": "70175530083",
       "at": "2026-12-11T03:39:39.245546+00:00",
       "run_id": "48707232037"
+    },
+    "100003": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B5%AD%EB%82%B4%EC%83%9D%EC%82%B0%ED%95%B4%ED%94%BC%EB%8D%B0%EC%9D%B4-%ED%8F%AC%EC%BC%93%ED%98%95-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%95%AB%ED%8C%A9-150g-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dgx2Lbwj?from=write",
+      "posted_at_utc": "2026-12-11T04:02:07+00:00",
+      "product_id": "7746926863",
+      "item_id": "20799940266",
+      "vendor_item_id": null,
+      "at": "2026-12-11T04:04:03.387655+00:00",
+      "run_id": "48710277822"
     }
   },
   "skipped_non_coupang": 2565,
