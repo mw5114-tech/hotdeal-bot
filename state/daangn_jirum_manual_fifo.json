@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100128,
-  "pending": [
-    {
-      "id": 100128,
-      "source_post_url": "https://t.me/jirum/100128",
-      "original_purchase_url": "https://link.coupang.com/a/joD7mUZVMi",
-      "source_text": "☆특가 12,850원\n코피코 카푸치노 캔디, 800g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joD7mUZVMi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T13:09:36+00:00",
-      "title": "코피코 카푸치노 캔디, 800g, 2개",
-      "sale_price_krw": 12850
-    }
-  ],
-  "in_flight": {
-    "id": 100128,
-    "status": "CLAIMED",
-    "run_id": "48789311892",
-    "at": "2026-12-11T13:10:52.602461+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5686,6 +5671,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T13:00:10.682789+00:00",
       "run_id": "48787503923"
+    },
+    "100128": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%ED%94%BC%EC%BD%94-%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8-%EC%BA%94%EB%94%94-800g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jbEXlv7d?from=write",
+      "posted_at_utc": "2026-12-11T13:09:36+00:00",
+      "product_id": "8243623760",
+      "item_id": "25184836423",
+      "vendor_item_id": null,
+      "at": "2026-12-11T13:11:10.453265+00:00",
+      "run_id": "48789311892"
     }
   },
   "skipped_non_coupang": 2646,
