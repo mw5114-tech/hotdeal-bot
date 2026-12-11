@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 99944,
-  "pending": [
-    {
-      "id": 99944,
-      "source_message_id": 99944,
-      "source_post_url": "https://t.me/jirum/99944",
-      "original_purchase_url": "https://link.coupang.com/a/jnLeIqwzLw",
-      "title": "듀라셀 오리지널 AAA 건전지, 20개입, 1개",
-      "source_text": "👍대박 10,430원 (30.0% 할인)\n듀라셀 오리지널 AAA 건전지, 20개입, 1개\n📌 가격 현황\n- 정상가: 14,900원\n- 할인: 4,470원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnLeIqwzLw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10430,
-      "posted_at_utc": "2026-12-11T00:21:36+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -6963,6 +6952,10 @@
     "99942": {
       "url": "https://blog.naver.com/mw5114/224512066642",
       "at": "2026-12-11T00:19:46.504553+00:00"
+    },
+    "99944": {
+      "url": "https://blog.naver.com/mw5114/224512071078",
+      "at": "2026-12-11T00:24:01.206769+00:00"
     }
   },
   "skipped": {
@@ -8706,12 +8699,7 @@
       "at": "2026-12-11T00:18:42.841076+00:00"
     }
   },
-  "in_flight": {
-    "id": 99944,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48681022036",
-    "at": "2026-12-11T00:23:13.595524+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
