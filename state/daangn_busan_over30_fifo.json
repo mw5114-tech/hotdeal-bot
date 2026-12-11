@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100051,
-  "pending": [],
+  "last_scanned_id": 100064,
+  "pending": [
+    {
+      "id": 100062,
+      "source_post_url": "https://t.me/jirum/100062",
+      "original_purchase_url": "https://link.coupang.com/a/joj1pv7nwG",
+      "source_text": "69,900원 (딜바다)\n[쿠팡] 동해안 제철 알베기 알도루묵 (69,900원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/joj1pv7nwG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T08:29:26+00:00",
+      "title": "[쿠팡] 동해안 제철 알베기 알도루묵 (69,900원/무배)",
+      "sale_price_krw": 69900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ReoK_CGxo5X-PLwqVHEdVAY7w3eX7fEYktdoVM-M3jZjYpD1G69kTCLxBybdXZ03PTiRQwb-2M9IUewUOcNZuUM-X7CQwiTwD3ZwmNsTLQvGEndtkOn4u15YhLKO3CwHsi3VaqGcG-35HCXlZKjYA3pk7fXXgsGFP_qpIvHz0-VCX3YuvanCNhgye38RltNOMrhEm1wkKrsksYzWn6r7_RiulcwUKtPmHkKLssJjKu4Sq8O57AxPT6rTpcdS6vLQpBGFpgWkNc7kOKW2xQbTuNN_gHiWfl7Ql5Qn7OEpw9_h3EUS-imGBiR2qNs_wYWjPWbPR68lWHt5092hk3jtTA.jpg"
+    },
+    {
+      "id": 100064,
+      "source_post_url": "https://t.me/jirum/100064",
+      "original_purchase_url": "https://link.coupang.com/a/jokbXCbvSS",
+      "source_text": "🔥🔥🔥무지성 2,980원 (47.0% 할인)🔥🔥🔥\n라이트앤조이 애플사이다비니거\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,623원\n- 할인: 2,643원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jokbXCbvSS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T08:30:46+00:00",
+      "title": "라이트앤조이 애플사이다비니거",
+      "sale_price_krw": 2980
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3269,7 +3290,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1516,
+  "skipped_non_coupang": 1527,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
