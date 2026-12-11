@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99942,
-  "pending": [
-    {
-      "id": 99942,
-      "source_post_url": "https://t.me/jirum/99942",
-      "original_purchase_url": "https://link.coupang.com/a/jnKUm1n3fg",
-      "source_text": "☆특가 4,750원\n롯데웰푸드 빈츠 프리미어 황치즈 치플레, 204g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnKUm1n3fg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T00:17:01+00:00",
-      "title": "롯데웰푸드 빈츠 프리미어 황치즈 치플레, 204g, 1개",
-      "sale_price_krw": 4750
-    }
-  ],
-  "in_flight": {
-    "id": 99942,
-    "status": "CLAIMED",
-    "run_id": "48680346015",
-    "at": "2026-12-11T00:19:00.531158+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5146,6 +5131,16 @@
       "vendor_item_id": "85726392835",
       "at": "2026-12-10T23:45:47.806869+00:00",
       "run_id": "48675311732"
+    },
+    "99942": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EB%B9%88%EC%B8%A0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4-%ED%99%A9%EC%B9%98%EC%A6%88-%EC%B9%98%ED%94%8C%EB%A0%88-204g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Pov255qA?from=write",
+      "posted_at_utc": "2026-12-11T00:17:01+00:00",
+      "product_id": "9811450316",
+      "item_id": "29383410936",
+      "vendor_item_id": null,
+      "at": "2026-12-11T00:19:19.711524+00:00",
+      "run_id": "48680346015"
     }
   },
   "skipped_non_coupang": 2522,
