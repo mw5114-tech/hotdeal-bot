@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100103,
+  "last_scanned_id": 100105,
   "pending": [
     {
       "id": 100103,
@@ -8900,6 +8900,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-11T09:27:31.903454+00:00"
+    },
+    "100090": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-11T11:06:42.680295+00:00"
     }
   },
   "in_flight": null,
@@ -8936,30 +8940,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100090,
-      "source_message_id": 100090,
-      "source_post_url": "https://t.me/jirum/100090",
-      "original_purchase_url": "https://link.coupang.com/a/joqpLkXvVs",
-      "title": "오마뎅 풍년방앗간 떡꼬치 (냉동), 320g, 1개",
-      "source_text": "🔥🔥🔥무지성 2,990원 (47.5% 할인)🔥🔥🔥\n오마뎅 풍년방앗간 떡꼬치 (냉동), 320g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,700원\n- 할인: 2,710원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joqpLkXvVs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2990,
-      "posted_at_utc": "2026-12-11T09:57:50+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796983861,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8401111294",
-          "item_id": "24284715428"
-        },
-        "run_id": "48760167895"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
