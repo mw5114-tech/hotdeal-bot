@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100041,
-  "pending": [
-    {
-      "id": 100041,
-      "source_message_id": 100041,
-      "source_post_url": "https://t.me/jirum/100041",
-      "original_purchase_url": "https://link.coupang.com/a/jofmeyrF8e",
-      "title": "에이스엠앤티 한입 초코 미니 도나스, 20g, 20개",
-      "source_text": "☆특가 6,630원\n에이스엠앤티 한입 초코 미니 도나스, 20g, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofmeyrF8e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6630,
-      "posted_at_utc": "2026-12-11T07:23:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7067,6 +7056,10 @@
     "100040": {
       "url": "https://blog.naver.com/mw5114/224512592786",
       "at": "2026-12-11T07:25:00.455756+00:00"
+    },
+    "100041": {
+      "url": "https://blog.naver.com/mw5114/224512594517",
+      "at": "2026-12-11T07:26:20.794489+00:00"
     }
   },
   "skipped": {
@@ -8823,12 +8816,7 @@
       "at": "2026-12-11T05:22:05.911136+00:00"
     }
   },
-  "in_flight": {
-    "id": 100041,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48735950482",
-    "at": "2026-12-11T07:25:33.791413+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
