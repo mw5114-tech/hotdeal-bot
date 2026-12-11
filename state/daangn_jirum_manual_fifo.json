@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100157,
-  "pending": [
-    {
-      "id": 100157,
-      "source_post_url": "https://t.me/jirum/100157",
-      "original_purchase_url": "https://link.coupang.com/a/joMsTB5m1Y",
-      "source_text": "☆특가 7,090원\n조인 무항생제 신선 특란 1.8kg 30구\n📦 특가 바로가기\nhttps://link.coupang.com/a/joMsTB5m1Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T15:06:24+00:00",
-      "title": "조인 무항생제 신선 특란 1.8kg 30구",
-      "sale_price_krw": 7090
-    }
-  ],
-  "in_flight": {
-    "id": 100157,
-    "status": "CLAIMED",
-    "run_id": "48809804188",
-    "at": "2026-12-11T15:07:46.018346+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5776,6 +5761,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T15:06:39.442456+00:00",
       "run_id": "48809475695"
+    },
+    "100157": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EC%8B%A0%EC%84%A0-%ED%8A%B9%EB%9E%80-18kg-30%EA%B5%AC-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-jbEXBaad?from=write",
+      "posted_at_utc": "2026-12-11T15:06:24+00:00",
+      "product_id": "8609429313",
+      "item_id": "24969634153",
+      "vendor_item_id": "91975230643",
+      "at": "2026-12-11T15:08:09.279193+00:00",
+      "run_id": "48809804188"
     }
   },
   "skipped_non_coupang": 2664,
