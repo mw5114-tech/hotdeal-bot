@@ -3,17 +3,6 @@
   "last_scanned_id": 99942,
   "pending": [
     {
-      "id": 99940,
-      "source_message_id": 99940,
-      "source_post_url": "https://t.me/jirum/99940",
-      "original_purchase_url": "https://link.coupang.com/a/jnKNaCM7tQ",
-      "title": "[쿠팡] MANTU 아웃도어 접이식 캠핑 웨건",
-      "source_text": "17,410원 (FM코리아)\n[쿠팡] MANTU 아웃도어 접이식 캠핑 웨건\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnKNaCM7tQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17410,
-      "posted_at_utc": "2026-12-11T00:16:24+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 99942,
       "source_message_id": 99942,
       "source_post_url": "https://t.me/jirum/99942",
@@ -8706,6 +8695,11 @@
     "99906": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-10T21:26:24.238277+00:00"
+    },
+    "99940": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-11T00:18:42.841076+00:00"
     }
   },
   "in_flight": null,
