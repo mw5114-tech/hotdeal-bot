@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100044,
-  "pending": [
-    {
-      "id": 100044,
-      "source_post_url": "https://t.me/jirum/100044",
-      "original_purchase_url": "https://link.coupang.com/a/jofFdolWdE",
-      "source_text": "11,180원 (어미새)\nAHC 선스틱 14g, 2개 11,180원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofFdolWdE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T07:28:25+00:00",
-      "title": "AHC 선스틱 14g, 2개",
-      "sale_price_krw": 11180,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/VLZby5wltFLBHKbhTwX8pbtGGyUXFPgtxoU4omwJ-B3ZiLnoMpY7theCX0NTPtlRNKs7DXjrMgE2ps4AiR-3EivC4BzIdHbvXYHgsX2ts1-1NMJ83EThXlKqil3ruGY9gj8ZBYss23tBSmpf5TSnr-MWwqer6sdk5VHik9YkOS4G_Sxqiveq4Lp6jO27Tia28qmm2Vd1Pev67W5XUAkG91Xr-M0YhOvgAnHXUOeyKrlz1gLSoEF8arySnKY_OoaSLKwfu3MlyOzy84dxcDUK4LfonTPoFO4tNwpYVZE6BEZF7HoeIFy3em00QDvlunhc2kvBoRG4NnoNIx9gdimv3w.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10929,6 +10917,12 @@
       "display_pct": 40,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-11T07:25:27.636064+00:00"
+    },
+    "100044": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 5,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-11T07:29:32.242607+00:00"
     }
   },
   "lowchart_deferred": []
