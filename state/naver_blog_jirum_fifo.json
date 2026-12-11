@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100195,
-  "pending": [
-    {
-      "id": 100195,
-      "source_message_id": 100195,
-      "source_post_url": "https://t.me/jirum/100195",
-      "original_purchase_url": "https://link.coupang.com/a/jo601hDqGy",
-      "title": "베키아에누보 비프치즈 치아바타 195g 3봉 선택시",
-      "source_text": "☆특가 25,410원\n베키아에누보 비프치즈 치아바타 195g 3봉 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jo601hDqGy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 25410,
-      "posted_at_utc": "2026-12-11T19:53:59+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7267,6 +7256,10 @@
     "100194": {
       "url": "https://blog.naver.com/mw5114/224513140404",
       "at": "2026-12-11T19:54:56.503355+00:00"
+    },
+    "100195": {
+      "url": "https://blog.naver.com/mw5114/224513140703",
+      "at": "2026-12-11T19:56:15.413551+00:00"
     }
   },
   "skipped": {
@@ -9070,12 +9063,7 @@
       "at": "2026-12-11T19:51:15.971865+00:00"
     }
   },
-  "in_flight": {
-    "id": 100195,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48862542090",
-    "at": "2026-12-11T19:55:27.915823+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
