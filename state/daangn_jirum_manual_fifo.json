@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100195,
-  "pending": [
-    {
-      "id": 100195,
-      "source_post_url": "https://t.me/jirum/100195",
-      "original_purchase_url": "https://link.coupang.com/a/jo601hDqGy",
-      "source_text": "☆특가 25,410원\n베키아에누보 비프치즈 치아바타 195g 3봉 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jo601hDqGy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T19:53:59+00:00",
-      "title": "베키아에누보 비프치즈 치아바타 195g 3봉 선택시",
-      "sale_price_krw": 25410
-    }
-  ],
-  "in_flight": {
-    "id": 100195,
-    "status": "CLAIMED",
-    "run_id": "48863238491",
-    "at": "2026-12-11T19:55:27.822524+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5926,6 +5911,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T19:53:15.448945+00:00",
       "run_id": "48862542090"
+    },
+    "100195": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B2%A0%ED%82%A4%EC%95%84%EC%97%90%EB%88%84%EB%B3%B4-%EB%B9%84%ED%94%84%EC%B9%98%EC%A6%88-%EC%B9%98%EC%95%84%EB%B0%94%ED%83%80-%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98-%EB%83%89%EB%8F%99-195g-3%EA%B0%9C%EC%9E%85-1%EA%B0%9C-Pwn7MW5A?from=write",
+      "posted_at_utc": "2026-12-11T19:53:59+00:00",
+      "product_id": "9378011279",
+      "item_id": "27839554026",
+      "vendor_item_id": null,
+      "at": "2026-12-11T19:55:50.030289+00:00",
+      "run_id": "48863238491"
     }
   },
   "skipped_non_coupang": 2685,
