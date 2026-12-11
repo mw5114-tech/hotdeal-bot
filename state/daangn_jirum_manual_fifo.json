@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100007,
-  "pending": [
-    {
-      "id": 100007,
-      "source_post_url": "https://t.me/jirum/100007",
-      "original_purchase_url": "https://link.coupang.com/a/jn1cPacaQe",
-      "source_text": "☆특가 29,020원\n펩시 제로슈거 라임향 제로카페인 355ml 48개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn1cPacaQe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T04:05:05+00:00",
-      "title": "펩시 제로슈거 라임향 제로카페인 355ml 48개",
-      "sale_price_krw": 29020,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1796962336,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8680308800",
-          "item_id": "25871296937"
-        },
-        "run_id": "48710644873"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100007,
-    "status": "CLAIMED",
-    "run_id": "48711458915",
-    "at": "2026-12-11T04:12:51.428295+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5328,6 +5301,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T04:04:03.387655+00:00",
       "run_id": "48710277822"
+    },
+    "100007": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%A9%EC%8B%9C-%EC%A0%9C%EB%A1%9C-%EC%8A%88%EA%B1%B0-%EB%9D%BC%EC%9E%84%ED%96%A5-%EC%A0%9C%EB%A1%9C-%EC%B9%B4%ED%8E%98%EC%9D%B8-355ml-48%EA%B0%9C-1%ED%95%A0%EC%9D%B8-dyJ2qlBj?from=write",
+      "posted_at_utc": "2026-12-11T04:05:05+00:00",
+      "product_id": "8680308800",
+      "item_id": "25871296937",
+      "vendor_item_id": null,
+      "at": "2026-12-11T04:13:11.852835+00:00",
+      "run_id": "48711458915"
     }
   },
   "skipped_non_coupang": 2568,
