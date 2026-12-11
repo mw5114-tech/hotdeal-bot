@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100133,
-  "pending": [
-    {
-      "id": 100133,
-      "source_message_id": 100133,
-      "source_post_url": "https://t.me/jirum/100133",
-      "original_purchase_url": "https://link.coupang.com/a/joGO24kmn6",
-      "title": "도이캄 착즙 98% 망고 주스, 200ml, 12개",
-      "source_text": "☆특가 13,960원 (23.3% 할인)\n도이캄 착즙 98% 망고 주스, 200ml, 12개\n📌 가격 현황\n- 정상가: 18,200원\n- 할인: 4,240원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joGO24kmn6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13960,
-      "posted_at_utc": "2026-12-11T13:47:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7179,6 +7168,10 @@
     "100129": {
       "url": "https://blog.naver.com/mw5114/224512929204",
       "at": "2026-12-11T13:16:00.380845+00:00"
+    },
+    "100133": {
+      "url": "https://blog.naver.com/mw5114/224512958033",
+      "at": "2026-12-11T13:49:35.058537+00:00"
     }
   },
   "skipped": {
@@ -8968,12 +8961,7 @@
       "at": "2026-12-11T13:48:26.340490+00:00"
     }
   },
-  "in_flight": {
-    "id": 100133,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48795621422",
-    "at": "2026-12-11T13:48:47.185974+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
