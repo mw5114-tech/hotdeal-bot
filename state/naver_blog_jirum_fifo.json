@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100129,
-  "pending": [
-    {
-      "id": 100129,
-      "source_message_id": 100129,
-      "source_post_url": "https://t.me/jirum/100129",
-      "original_purchase_url": "https://link.coupang.com/a/joEptGJt7I",
-      "title": "아티제 바스크 치즈케이크, 500g, 1개",
-      "source_text": "☆특가 21,100원 (27.2% 할인)\n아티제 바스크 치즈케이크, 500g, 1개\n📌 가격 현황\n- 정상가: 29,000원\n- 할인: 7,900원\n📦 특가 바로가기\nhttps://link.coupang.com/a/joEptGJt7I\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21100,
-      "posted_at_utc": "2026-12-11T13:13:41+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7175,6 +7164,10 @@
     "100128": {
       "url": "https://blog.naver.com/mw5114/224512925616",
       "at": "2026-12-11T13:11:39.741008+00:00"
+    },
+    "100129": {
+      "url": "https://blog.naver.com/mw5114/224512929204",
+      "at": "2026-12-11T13:16:00.380845+00:00"
     }
   },
   "skipped": {
@@ -8959,12 +8952,7 @@
       "at": "2026-12-11T11:29:23.052719+00:00"
     }
   },
-  "in_flight": {
-    "id": 100129,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48790025125",
-    "at": "2026-12-11T13:15:14.443669+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
