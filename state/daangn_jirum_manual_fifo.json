@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100142,
-  "pending": [
-    {
-      "id": 100142,
-      "source_post_url": "https://t.me/jirum/100142",
-      "original_purchase_url": "https://link.coupang.com/a/joJHM7Kna8",
-      "source_text": "☆특가 8,900원\n남양 이오 미니 제로 유산균 음료 120ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joJHM7Kna8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T14:27:47+00:00",
-      "title": "남양 이오 미니 제로 유산균 음료 120ml 24개",
-      "sale_price_krw": 8900
-    }
-  ],
-  "in_flight": {
-    "id": 100142,
-    "status": "CLAIMED",
-    "run_id": "48802740418",
-    "at": "2026-12-11T14:29:32.014488+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5726,6 +5711,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T14:28:17.182366+00:00",
       "run_id": "48802449724"
+    },
+    "100142": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%A8%EC%96%91%EC%9D%B4%EC%98%A4-%EB%AF%B8%EB%8B%88-%EC%A0%9C%EB%A1%9C-%EC%9C%A0%EC%82%B0%EA%B7%A0-%EC%9D%8C%EB%A3%8C-120ml-24%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Pov2nv9A?from=write",
+      "posted_at_utc": "2026-12-11T14:27:47+00:00",
+      "product_id": "9523840208",
+      "item_id": "28370017230",
+      "vendor_item_id": null,
+      "at": "2026-12-11T14:29:56.515504+00:00",
+      "run_id": "48802740418"
     }
   },
   "skipped_non_coupang": 2655,
