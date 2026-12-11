@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100117,
-  "pending": [
-    {
-      "id": 100117,
-      "source_post_url": "https://t.me/jirum/100117",
-      "original_purchase_url": "https://link.coupang.com/a/joAbPV9InQ",
-      "source_text": "☆특가 7,600원\n천하장사 더건강하닭 할라피뇨 앤 치즈 소시지 728g\n📦 특가 바로가기\nhttps://link.coupang.com/a/joAbPV9InQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T12:14:38+00:00",
-      "title": "천하장사 더건강하닭 할라피뇨 앤 치즈 소시지 728g",
-      "sale_price_krw": 7600
-    }
-  ],
-  "in_flight": {
-    "id": 100117,
-    "status": "CLAIMED",
-    "run_id": "48780669394",
-    "at": "2026-12-11T12:16:18.315574+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5636,6 +5621,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T12:15:11.706654+00:00",
       "run_id": "48780460503"
+    },
+    "100117": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B1%B4%EA%B0%95%ED%95%98%EB%8B%AD-%ED%95%A0%EB%9D%BC%ED%94%BC%EB%87%A8-%EC%95%A4-%EC%B9%98%EC%A6%88-%EC%86%8C%EC%8B%9C%EC%A7%80-728g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-Pnn2QzDP?from=write",
+      "posted_at_utc": "2026-12-11T12:14:38+00:00",
+      "product_id": "7401142287",
+      "item_id": "19677606991",
+      "vendor_item_id": null,
+      "at": "2026-12-11T12:16:39.842195+00:00",
+      "run_id": "48780669394"
     }
   },
   "skipped_non_coupang": 2640,
