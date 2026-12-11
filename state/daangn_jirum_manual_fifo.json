@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 99991,
-  "pending": [
-    {
-      "id": 99991,
-      "source_post_url": "https://t.me/jirum/99991",
-      "original_purchase_url": "https://link.coupang.com/a/jnY0Z4vmwe",
-      "source_text": "☆특가 10,860원\n하림 팝콘치킨 1.2kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jnY0Z4vmwe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T03:34:25+00:00",
-      "title": "하림 팝콘치킨 1.2kg",
-      "sale_price_krw": 10860
-    }
-  ],
-  "in_flight": {
-    "id": 99991,
-    "status": "CLAIMED",
-    "run_id": "48706857895",
-    "at": "2026-12-11T03:36:03.023806+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5275,6 +5260,16 @@
       "item_id": "2773704418",
       "vendor_item_id": null,
       "at": "2026-12-11T03:35:45.945253+00:00",
+      "run_id": "48706857895"
+    },
+    "99991": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%ED%8C%9D%EC%BD%98%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-12kg-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dYLbNYgP?from=write",
+      "posted_at_utc": "2026-12-11T03:34:25+00:00",
+      "product_id": "2287357977",
+      "item_id": "3931696161",
+      "vendor_item_id": null,
+      "at": "2026-12-11T03:36:22.722068+00:00",
       "run_id": "48706857895"
     }
   },
