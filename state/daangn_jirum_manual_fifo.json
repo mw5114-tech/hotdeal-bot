@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100041,
-  "pending": [
-    {
-      "id": 100041,
-      "source_post_url": "https://t.me/jirum/100041",
-      "original_purchase_url": "https://link.coupang.com/a/jofmeyrF8e",
-      "source_text": "☆특가 6,630원\n에이스엠앤티 한입 초코 미니 도나스, 20g, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofmeyrF8e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T07:23:06+00:00",
-      "title": "에이스엠앤티 한입 초코 미니 도나스, 20g, 20개",
-      "sale_price_krw": 6630
-    }
-  ],
-  "in_flight": {
-    "id": 100041,
-    "status": "CLAIMED",
-    "run_id": "48735950482",
-    "at": "2026-12-11T07:25:28.180023+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5425,6 +5410,16 @@
       "item_id": "25361712181",
       "vendor_item_id": null,
       "at": "2026-12-11T07:24:34.295168+00:00",
+      "run_id": "48735950482"
+    },
+    "100041": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EC%9D%B4%EC%8A%A4%EC%97%A0%EC%95%A4%ED%8B%B0-%ED%95%9C%EC%9E%85-%EC%B4%88%EC%BD%94-%EB%AF%B8%EB%8B%88-%EB%8F%84%EB%82%98%EC%8A%A4-20g-20%EA%B0%9C-40%ED%95%A0%EC%9D%B8-P2nVaRnP?from=write",
+      "posted_at_utc": "2026-12-11T07:23:06+00:00",
+      "product_id": "8514731399",
+      "item_id": "24649393111",
+      "vendor_item_id": null,
+      "at": "2026-12-11T07:25:48.329093+00:00",
       "run_id": "48735950482"
     }
   },
