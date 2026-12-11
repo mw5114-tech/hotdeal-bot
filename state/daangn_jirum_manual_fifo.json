@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100176,
-  "pending": [
-    {
-      "id": 100176,
-      "source_post_url": "https://t.me/jirum/100176",
-      "original_purchase_url": "https://link.coupang.com/a/joPsTt7G0W",
-      "source_text": "54,000원 (아카라이브)\nApple 정품 아이폰 18맥스 맥세이프 실리콘 케이스\n📦 특가 바로가기\nhttps://link.coupang.com/a/joPsTt7G0W\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T15:49:29+00:00",
-      "title": "Apple 정품 아이폰 18맥스 맥세이프 실리콘 케이스",
-      "sale_price_krw": 54000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LQzeJfylMw51Vyi7qkxYyt6ZmyfKSbqANcXNc_2Z6P0Fkws1cXcP_PT_oHQyLSPFArNJj2YMimxhM4XU7N0zBYZSpXgRyyY5WUgH-esPcGMwfrwerTrAUu09sx_-U_xEBSzJtR6h3p-KaCT6hPlgOGm3n6YfrgXipqjyfvxUHCVCL3p8LVysVyBrt_QO5Q_2Eex6Z1i5JBpvGPcdxwddzm0y-4vvh6L-FN8QXpDRRJrnMuWs7DIA0Bp2DZ4EeBJsaypP02ZOZG40bE2QMOfQCfxCG0_oaM-hMf01rsEgsLVd9cu7-KvgbDnP_qJgGHupCQqAbvEcSk-Z04LLJY_Eeg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797004619,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7258036500",
-          "item_id": "29122359888",
-          "vendor_item_id": "96041182406"
-        },
-        "run_id": "48818012078"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100176,
-    "status": "CLAIMED",
-    "run_id": "48819364967",
-    "at": "2026-12-11T15:58:49.969354+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5851,6 +5821,16 @@
       "vendor_item_id": "96160068415",
       "at": "2026-12-11T15:50:47.100560+00:00",
       "run_id": "48818012078"
+    },
+    "100176": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Apple-%EC%A0%95%ED%92%88-%EC%95%84%EC%9D%B4%ED%8F%B0-18%EB%A7%A5%EC%8A%A4-%EB%A7%A5%EC%84%B8%EC%9D%B4%ED%94%84-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%BC%80%EC%9D%B4%EC%8A%A4-Pxqzb7Ld?from=write",
+      "posted_at_utc": "2026-12-11T15:49:29+00:00",
+      "product_id": "7258036500",
+      "item_id": "29122359888",
+      "vendor_item_id": "96041182406",
+      "at": "2026-12-11T15:59:06.529287+00:00",
+      "run_id": "48819364967"
     }
   },
   "skipped_non_coupang": 2677,
