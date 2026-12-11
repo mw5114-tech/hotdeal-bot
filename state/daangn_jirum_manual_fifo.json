@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100035,
-  "pending": [
-    {
-      "id": 100035,
-      "source_post_url": "https://t.me/jirum/100035",
-      "original_purchase_url": "https://link.coupang.com/a/jocn5LZUbY",
-      "source_text": "❤️초대박 8,900원 (43.0% 할인)\n아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스\n📌 가격 현황\n- 정상가: 15,614원\n- 할인: 6,714원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jocn5LZUbY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T06:41:33+00:00",
-      "title": "아로마티카 바이탈라이징 로즈마리 컨센트레이티드 에센스",
-      "sale_price_krw": 8900
-    }
-  ],
-  "in_flight": {
-    "id": 100035,
-    "status": "CLAIMED",
-    "run_id": "48730342605",
-    "at": "2026-12-11T06:42:50.918931+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5386,6 +5371,16 @@
       "vendor_item_id": "4703935466",
       "at": "2026-12-11T06:24:15.647827+00:00",
       "run_id": "48727903648"
+    },
+    "100035": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%A1%9C%EB%A7%88%ED%8B%B0%EC%B9%B4-%EB%B0%94%EC%9D%B4%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95-%EB%A1%9C%EC%A6%88%EB%A7%88%EB%A6%AC-%EC%BB%A8%EC%84%BC%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8B%B0%EB%93%9C-%EC%97%90%EC%84%BC%EC%8A%A4-100-45%ED%95%A0%EC%9D%B8-PVplGDOj?from=write",
+      "posted_at_utc": "2026-12-11T06:41:33+00:00",
+      "product_id": "1602056521",
+      "item_id": "2736372765",
+      "vendor_item_id": "70888570417",
+      "at": "2026-12-11T06:43:09.924729+00:00",
+      "run_id": "48730342605"
     }
   },
   "skipped_non_coupang": 2589,
