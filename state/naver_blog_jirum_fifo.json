@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100044,
-  "pending": [
-    {
-      "id": 100044,
-      "source_message_id": 100044,
-      "source_post_url": "https://t.me/jirum/100044",
-      "original_purchase_url": "https://link.coupang.com/a/jofFdolWdE",
-      "title": "AHC 선스틱 14g, 2개",
-      "source_text": "11,180원 (어미새)\nAHC 선스틱 14g, 2개 11,180원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofFdolWdE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11180,
-      "posted_at_utc": "2026-12-11T07:28:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7071,6 +7060,10 @@
     "100041": {
       "url": "https://blog.naver.com/mw5114/224512594517",
       "at": "2026-12-11T07:26:20.794489+00:00"
+    },
+    "100044": {
+      "url": "https://blog.naver.com/mw5114/224512599656",
+      "at": "2026-12-11T07:30:18.690080+00:00"
     }
   },
   "skipped": {
@@ -8831,12 +8824,7 @@
       "at": "2026-12-11T07:26:26.101012+00:00"
     }
   },
-  "in_flight": {
-    "id": 100044,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48736664285",
-    "at": "2026-12-11T07:29:31.131283+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
