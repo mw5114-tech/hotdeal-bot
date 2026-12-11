@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100116,
-  "pending": [
-    {
-      "id": 100116,
-      "source_post_url": "https://t.me/jirum/100116",
-      "original_purchase_url": "https://link.coupang.com/a/joz3oVFmfI",
-      "source_text": "☆특가 15,040원\n상하목장 유기농 저지방 우유 900ml 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joz3oVFmfI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T12:12:43+00:00",
-      "title": "상하목장 유기농 저지방 우유 900ml 4개",
-      "sale_price_krw": 15040
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11076,6 +11066,12 @@
       "display_pct": 5,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-11T12:13:28.226501+00:00"
+    },
+    "100116": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-11T12:14:49.724245+00:00"
     }
   },
   "lowchart_deferred": []
