@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100118,
-  "pending": [
-    {
-      "id": 100118,
-      "source_post_url": "https://t.me/jirum/100118",
-      "original_purchase_url": "https://link.coupang.com/a/joAfHHUlHw",
-      "source_text": "☆특가 4,360원\n루나 블러 커버 쿠션 미니 SPF40 PA++ 5g 1호 바닐라\n📦 특가 바로가기\nhttps://link.coupang.com/a/joAfHHUlHw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T12:15:30+00:00",
-      "title": "루나 블러 커버 쿠션 미니 SPF40 PA++ 5g 1호 바닐라",
-      "sale_price_krw": 4360
-    }
-  ],
-  "in_flight": {
-    "id": 100118,
-    "status": "CLAIMED",
-    "run_id": "48780868637",
-    "at": "2026-12-11T12:17:28.670766+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5646,6 +5631,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T12:16:39.842195+00:00",
       "run_id": "48780669394"
+    },
+    "100118": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EA%B1%B4%EB%B7%B0%ED%8B%B0-%EB%A3%A8%EB%82%98-%EB%B8%94%EB%9F%AC-%EC%BB%A4%EB%B2%84-%EC%BF%A0%EC%85%98-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EB%AF%B8%EB%8B%88-SPF40-65%ED%95%A0%EC%9D%B8-Pnn2Qn9P?from=write",
+      "posted_at_utc": "2026-12-11T12:15:30+00:00",
+      "product_id": "8103934501",
+      "item_id": "22932387386",
+      "vendor_item_id": null,
+      "at": "2026-12-11T12:17:47.802255+00:00",
+      "run_id": "48780868637"
     }
   },
   "skipped_non_coupang": 2640,
