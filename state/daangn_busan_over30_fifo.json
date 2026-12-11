@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100007,
-  "pending": [
-    {
-      "id": 100007,
-      "source_post_url": "https://t.me/jirum/100007",
-      "original_purchase_url": "https://link.coupang.com/a/jn1cPacaQe",
-      "source_text": "☆특가 29,020원\n펩시 제로슈거 라임향 제로카페인 355ml 48개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn1cPacaQe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T04:05:05+00:00",
-      "title": "펩시 제로슈거 라임향 제로카페인 355ml 48개",
-      "sale_price_krw": 29020
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -10841,5 +10831,27 @@
       "at": "2026-12-11T04:03:45.469286+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100007,
+      "source_post_url": "https://t.me/jirum/100007",
+      "original_purchase_url": "https://link.coupang.com/a/jn1cPacaQe",
+      "source_text": "☆특가 29,020원\n펩시 제로슈거 라임향 제로카페인 355ml 48개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn1cPacaQe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T04:05:05+00:00",
+      "title": "펩시 제로슈거 라임향 제로카페인 355ml 48개",
+      "sale_price_krw": 29020,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796962338,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8680308800",
+          "item_id": "25871296937"
+        },
+        "run_id": "48710644873"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
