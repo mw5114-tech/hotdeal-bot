@@ -3,17 +3,6 @@
   "last_scanned_id": 100064,
   "pending": [
     {
-      "id": 100062,
-      "source_message_id": 100062,
-      "source_post_url": "https://t.me/jirum/100062",
-      "original_purchase_url": "https://link.coupang.com/a/joj1pv7nwG",
-      "title": "[쿠팡] 동해안 제철 알베기 알도루묵 (69,900원/무배)",
-      "source_text": "69,900원 (딜바다)\n[쿠팡] 동해안 제철 알베기 알도루묵 (69,900원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/joj1pv7nwG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 69900,
-      "posted_at_utc": "2026-12-11T08:29:26+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 100064,
       "source_message_id": 100064,
       "source_post_url": "https://t.me/jirum/100064",
@@ -8860,6 +8849,11 @@
     "100042": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-11T07:26:26.101012+00:00"
+    },
+    "100062": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-11T08:32:29.089138+00:00"
     }
   },
   "in_flight": null,
