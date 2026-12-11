@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100129,
-  "pending": [],
+  "last_scanned_id": 100132,
+  "pending": [
+    {
+      "id": 100132,
+      "source_post_url": "https://t.me/jirum/100132",
+      "original_purchase_url": "https://link.coupang.com/a/joFw14Nnzw",
+      "source_text": "5,900원 (더쿠)\n[쿠팡] 기모양말 5켤레 5,900원 (5,900원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/joFw14Nnzw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T13:30:25+00:00",
+      "title": "[쿠팡] 기모양말 5켤레 5,900원 (5,900원)",
+      "sale_price_krw": 5900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YDsiZlo-6rj2Tb35AFYM00LeRuUrve-Co6EzV3kkCqT4-YwOv3Mxjc80C_LFtP4j3T5fTMhz6qqSSpymL0R4MrJIDepNYYQQfDy_Hfwfxbo1r5wu7KjBJYtskev3ny_dimwysrezB9vtYQUy6pXConVAwL8bP_o8QHYBZD1JrttdaotMFSUpYrF7s6WjhX_9mjNkE5AKg20g0pR74PM2fCZEOt_Pd2CNcb3maVM74xepMQU3reHeUvoaqpDEEaJmRrMehGGY-AWIpD2dCz8AvJHSp87oiggl1bLgJ97Pcmq30LWVk9G9YPGKfAgp7QlTdfCPSbSjxNW5JGcvcnyMWQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5693,7 +5705,7 @@
       "run_id": "48790025125"
     }
   },
-  "skipped_non_coupang": 2646,
+  "skipped_non_coupang": 2648,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
