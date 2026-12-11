@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100029,
-  "pending": [],
+  "last_scanned_id": 100030,
+  "pending": [
+    {
+      "id": 100029,
+      "source_message_id": 100029,
+      "source_post_url": "https://t.me/jirum/100029",
+      "original_purchase_url": "https://link.coupang.com/a/joabV081Zs",
+      "title": "까페리얼 아메리카노 블랙 무라벨 350ml 20개",
+      "source_text": "☆특가 11,690원\n까페리얼 아메리카노 블랙 무라벨 350ml 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joabV081Zs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11690,
+      "posted_at_utc": "2026-12-11T06:10:49+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796969928,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9555798032",
+          "item_id": "28513534475"
+        },
+        "run_id": "48726284681"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8822,30 +8845,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100029,
-      "source_message_id": 100029,
-      "source_post_url": "https://t.me/jirum/100029",
-      "original_purchase_url": "https://link.coupang.com/a/joabV081Zs",
-      "title": "까페리얼 아메리카노 블랙 무라벨 350ml 20개",
-      "source_text": "☆특가 11,690원\n까페리얼 아메리카노 블랙 무라벨 350ml 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joabV081Zs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11690,
-      "posted_at_utc": "2026-12-11T06:10:49+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796969928,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9555798032",
-          "item_id": "28513534475"
-        },
-        "run_id": "48726284681"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
