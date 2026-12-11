@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 99958,
+  "last_scanned_id": 99963,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -5203,7 +5203,7 @@
       "run_id": "48689098246"
     }
   },
-  "skipped_non_coupang": 2531,
+  "skipped_non_coupang": 2535,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5829,6 +5829,12 @@
       "source_post_url": "https://t.me/jirum/99945",
       "source_title": "위칙 소독 섬유유연제 리필 1.7L 2개",
       "at": "2026-12-11T00:25:27.446843+00:00"
+    },
+    "99963": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/99963",
+      "source_title": "￦1,396,370 (퀘이사존)",
+      "at": "2026-12-11T01:50:06.660874+00:00"
     }
   },
   "single_test_repost_20261103": {
