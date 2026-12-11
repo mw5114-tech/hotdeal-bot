@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100064,
-  "pending": [],
+  "last_scanned_id": 100065,
+  "pending": [
+    {
+      "id": 100064,
+      "source_post_url": "https://t.me/jirum/100064",
+      "original_purchase_url": "https://link.coupang.com/a/jokbXCbvSS",
+      "source_text": "🔥🔥🔥무지성 2,980원 (47.0% 할인)🔥🔥🔥\n라이트앤조이 애플사이다비니거\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,623원\n- 할인: 2,643원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jokbXCbvSS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T08:30:46+00:00",
+      "title": "라이트앤조이 애플사이다비니거",
+      "sale_price_krw": 2980,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796978224,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8618783983",
+          "item_id": "25192799267",
+          "vendor_item_id": "87417518929"
+        },
+        "run_id": "48745349094"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3269,7 +3292,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1527,
+  "skipped_non_coupang": 1528,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -10955,28 +10978,5 @@
       "at": "2026-12-11T07:42:44.420650+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100064,
-      "source_post_url": "https://t.me/jirum/100064",
-      "original_purchase_url": "https://link.coupang.com/a/jokbXCbvSS",
-      "source_text": "🔥🔥🔥무지성 2,980원 (47.0% 할인)🔥🔥🔥\n라이트앤조이 애플사이다비니거\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,623원\n- 할인: 2,643원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jokbXCbvSS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T08:30:46+00:00",
-      "title": "라이트앤조이 애플사이다비니거",
-      "sale_price_krw": 2980,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796978224,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8618783983",
-          "item_id": "25192799267",
-          "vendor_item_id": "87417518929"
-        },
-        "run_id": "48745349094"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
