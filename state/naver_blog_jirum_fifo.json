@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100143,
-  "pending": [
-    {
-      "id": 100143,
-      "source_message_id": 100143,
-      "source_post_url": "https://t.me/jirum/100143",
-      "original_purchase_url": "https://link.coupang.com/a/joJLtaNDVc",
-      "title": "마이셰프 북창동 소고기 순두부찌개 밀키트 620g 2인분",
-      "source_text": "☆특가 6,210원\n마이셰프 북창동 소고기 순두부찌개 밀키트 620g 2인분\n📦 특가 바로가기\nhttps://link.coupang.com/a/joJLtaNDVc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6210,
-      "posted_at_utc": "2026-12-11T14:28:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7191,6 +7180,10 @@
     "100142": {
       "url": "https://blog.naver.com/mw5114/224512993946",
       "at": "2026-12-11T14:30:19.762021+00:00"
+    },
+    "100143": {
+      "url": "https://blog.naver.com/mw5114/224512995089",
+      "at": "2026-12-11T14:31:37.049747+00:00"
     }
   },
   "skipped": {
@@ -8980,12 +8973,7 @@
       "at": "2026-12-11T13:48:26.340490+00:00"
     }
   },
-  "in_flight": {
-    "id": 100143,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48802971783",
-    "at": "2026-12-11T14:30:48.573506+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
