@@ -3,15 +3,6 @@
   "last_scanned_id": 100041,
   "pending": [
     {
-      "id": 100040,
-      "source_post_url": "https://t.me/jirum/100040",
-      "original_purchase_url": "https://link.coupang.com/a/jofkB5z1Ou",
-      "source_text": "☆특가 4,790원\n베타그로 버팔로 윙스틱 (냉동), 800g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jofkB5z1Ou\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T07:22:45+00:00",
-      "title": "베타그로 버팔로 윙스틱 (냉동), 800g, 1개",
-      "sale_price_krw": 4790
-    },
-    {
       "id": 100041,
       "source_post_url": "https://t.me/jirum/100041",
       "original_purchase_url": "https://link.coupang.com/a/jofmeyrF8e",
@@ -21,12 +12,7 @@
       "sale_price_krw": 6630
     }
   ],
-  "in_flight": {
-    "id": 100040,
-    "status": "CLAIMED",
-    "run_id": "48735950482",
-    "at": "2026-12-11T07:24:15.750846+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5425,6 +5411,16 @@
       "vendor_item_id": "89551172536",
       "at": "2026-12-11T07:03:02.934519+00:00",
       "run_id": "48732692954"
+    },
+    "100040": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B2%A0%ED%83%80%EA%B7%B8%EB%A1%9C-%EB%B2%84%ED%8C%94%EB%A1%9C-%EC%9C%99%EC%8A%A4%ED%8B%B1-%EB%83%89%EB%8F%99-800g-1%EA%B0%9C-60%ED%95%A0%EC%9D%B8-Pk92ppMj?from=write",
+      "posted_at_utc": "2026-12-11T07:22:45+00:00",
+      "product_id": "8729144057",
+      "item_id": "25361712181",
+      "vendor_item_id": null,
+      "at": "2026-12-11T07:24:34.295168+00:00",
+      "run_id": "48735950482"
     }
   },
   "skipped_non_coupang": 2591,
