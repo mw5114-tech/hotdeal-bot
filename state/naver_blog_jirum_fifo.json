@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100100,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100100,
+      "source_message_id": 100100,
+      "source_post_url": "https://t.me/jirum/100100",
+      "original_purchase_url": "https://link.coupang.com/a/jospCkNTtk",
+      "title": "앵커 슬라이스 체다치즈 960g 80매 역대급 최저가",
+      "source_text": "☆특가 12,620원\n앵커 슬라이스 체다치즈 960g 80매 역대급 최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jospCkNTtk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12620,
+      "posted_at_utc": "2026-12-11T10:25:47+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1796985186,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6460333318",
+          "item_id": "14057860631"
+        },
+        "run_id": "48763567260"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8932,28 +8955,6 @@
           "item_id": "24284715428"
         },
         "run_id": "48760167895"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100100,
-      "source_message_id": 100100,
-      "source_post_url": "https://t.me/jirum/100100",
-      "original_purchase_url": "https://link.coupang.com/a/jospCkNTtk",
-      "title": "앵커 슬라이스 체다치즈 960g 80매 역대급 최저가",
-      "source_text": "☆특가 12,620원\n앵커 슬라이스 체다치즈 960g 80매 역대급 최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jospCkNTtk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12620,
-      "posted_at_utc": "2026-12-11T10:25:47+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1796985186,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6460333318",
-          "item_id": "14057860631"
-        },
-        "run_id": "48763567260"
       },
       "photo_prepare_failure_count": 1
     }
