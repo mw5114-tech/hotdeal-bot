@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100070,
-  "pending": [],
+  "last_scanned_id": 100074,
+  "pending": [
+    {
+      "id": 100073,
+      "source_post_url": "https://t.me/jirum/100073",
+      "original_purchase_url": "https://link.coupang.com/a/jol5TwkCMS",
+      "source_text": "￦21,500 (퀘이사존)\n[쿠팡] HACCP인증 당일제조 국내산 전라도 총각김치 5kg (21,500원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jol5TwkCMS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T08:58:25+00:00",
+      "title": "￦21,500 (퀘이사존)",
+      "sale_price_krw": 21500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/UUuZtGsYt7OBEdaBPPQgxO3RT0T2E-CpFTQ_PwZg_dvUfqADVKFuSqXTw24rubd0bHoVnp7UlRAV2yI2l-2EoAK3uuJ5_IEk1JsSPdaO6Ey2p5iVgF3vu-l_wtAhmsmewYtXb8sqY-zYy2SzMv6YXCMexJDXGurNxIcPY6zgYkM8-qFbJ4t2SllBjeerwoBFuoXG7IrTzCGpTC5zOf0SgXncoPamyWd-XPwQDebXBd0JHbWjIAEghUfwhwzIueUnSa55IbRv0giub20O5kR0JHTkIvvorjhzUgNeyC4nsGSkzARZpgGyC3HHxM-lnKV9hTHgmAdbMNaZcHF3Cn6SEw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5493,7 +5505,7 @@
       "run_id": "48748088304"
     }
   },
-  "skipped_non_coupang": 2611,
+  "skipped_non_coupang": 2614,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
