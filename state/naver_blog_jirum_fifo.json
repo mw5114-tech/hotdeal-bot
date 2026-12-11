@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100022,
-  "pending": [
-    {
-      "id": 100022,
-      "source_message_id": 100022,
-      "source_post_url": "https://t.me/jirum/100022",
-      "original_purchase_url": "https://link.coupang.com/a/jn6T3shxjU",
-      "title": "팔도 비빔면, 15개",
-      "source_text": "☆특가 9,000원\n팔도 비빔면, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jn6T3shxjU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9000,
-      "posted_at_utc": "2026-12-11T05:24:48+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7031,6 +7020,10 @@
     "100021": {
       "url": "https://blog.naver.com/mw5114/224512434546",
       "at": "2026-12-11T05:23:17.251126+00:00"
+    },
+    "100022": {
+      "url": "https://blog.naver.com/mw5114/224512440201",
+      "at": "2026-12-11T05:27:40.285167+00:00"
     }
   },
   "skipped": {
@@ -8787,12 +8780,7 @@
       "at": "2026-12-11T05:22:05.911136+00:00"
     }
   },
-  "in_flight": {
-    "id": 100022,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48720612972",
-    "at": "2026-12-11T05:26:54.117502+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
