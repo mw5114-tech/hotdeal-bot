@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100142,
-  "pending": [
-    {
-      "id": 100142,
-      "source_post_url": "https://t.me/jirum/100142",
-      "original_purchase_url": "https://link.coupang.com/a/joJHM7Kna8",
-      "source_text": "☆특가 8,900원\n남양 이오 미니 제로 유산균 음료 120ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/joJHM7Kna8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T14:27:47+00:00",
-      "title": "남양 이오 미니 제로 유산균 음료 120ml 24개",
-      "sale_price_krw": 8900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11152,6 +11142,12 @@
       "display_pct": 30,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-11T13:48:59.206426+00:00"
+    },
+    "100142": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 10,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-11T14:29:33.520124+00:00"
     }
   },
   "lowchart_deferred": []
