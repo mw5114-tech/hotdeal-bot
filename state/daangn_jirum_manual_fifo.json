@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100144,
+  "last_scanned_id": 100154,
   "pending": [
     {
       "id": 100144,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/swzqWz2HcoOkSD_J-heueMgWiAp0VBQi8Q34HPGJWZ20PjMRF2acH7tXmjsIdRnWZVltwecZUcX2aw1sgTh5OVnJoGS4kAG8xeVqHiy9YOx7I0OlN1UYPFJTGO5hMLzgB2qVKPLUefCcTvL15wsNn4o2NWlk-k620ZAytIIWKqdziM08_HYrhL06ODepjsIwjSyWiX9z5wSdA7zx2dWvGIOTnkjrng35UEC_cxwcAFzsOF-1vRRqZtAkShC6maLMMez0dVuZcyeoEZ9kBF07JscvdrrW1wMf9fne47rjnffZeuX0F03SgE_tKuPhQhTiIYsA72z0ebB6yZS1pJ6w0Q.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100154,
+      "source_post_url": "https://t.me/jirum/100154",
+      "original_purchase_url": "https://link.coupang.com/a/joMeUWgNwa",
+      "source_text": "☆특가 16,720원\n더바디샵 브리티쉬 로즈 바디 요거트 200ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/joMeUWgNwa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-11T15:03:15+00:00",
+      "title": "더바디샵 브리티쉬 로즈 바디 요거트 200ml",
+      "sale_price_krw": 16720
     }
   ],
   "in_flight": null,
@@ -5746,7 +5755,7 @@
       "run_id": "48802971783"
     }
   },
-  "skipped_non_coupang": 2655,
+  "skipped_non_coupang": 2664,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
