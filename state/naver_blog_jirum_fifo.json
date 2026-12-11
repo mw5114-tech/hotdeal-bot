@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100184,
-  "pending": [
-    {
-      "id": 100184,
-      "source_message_id": 100184,
-      "source_post_url": "https://t.me/jirum/100184",
-      "original_purchase_url": "https://link.coupang.com/a/joRGjzQv12",
-      "title": "온더바디 벨먼 스파 히말라야 핑크솔트 담은 클렌징폼, 200ml",
-      "source_text": "5,460원 (아카라이브)\n온더바디 벨먼 스파 히말라야 핑크솔트 담은 클렌징폼, 200ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/joRGjzQv12\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5460,
-      "posted_at_utc": "2026-12-11T16:20:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7247,6 +7236,10 @@
     "100182": {
       "url": "https://blog.naver.com/mw5114/224513065563",
       "at": "2026-12-11T16:06:30.869094+00:00"
+    },
+    "100184": {
+      "url": "https://blog.naver.com/mw5114/224513073923",
+      "at": "2026-12-11T16:22:44.083964+00:00"
     }
   },
   "skipped": {
@@ -9041,12 +9034,7 @@
       "at": "2026-12-11T15:04:26.423215+00:00"
     }
   },
-  "in_flight": {
-    "id": 100184,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48823926854",
-    "at": "2026-12-11T16:21:57.535744+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
