@@ -3,15 +3,6 @@
   "last_scanned_id": 100194,
   "pending": [
     {
-      "id": 100192,
-      "source_post_url": "https://t.me/jirum/100192",
-      "original_purchase_url": "https://link.coupang.com/a/jo6KZeTgke",
-      "source_text": "☆특가 24,720원\n농심 신라면 더 레드 125g 32봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jo6KZeTgke\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T19:50:21+00:00",
-      "title": "농심 신라면 더 레드 125g 32봉",
-      "sale_price_krw": 24720
-    },
-    {
       "id": 100193,
       "source_post_url": "https://t.me/jirum/100193",
       "original_purchase_url": "https://link.coupang.com/a/jo6MNHrXq0",
@@ -30,12 +21,7 @@
       "sale_price_krw": 20620
     }
   ],
-  "in_flight": {
-    "id": 100192,
-    "status": "CLAIMED",
-    "run_id": "48862542090",
-    "at": "2026-12-11T19:51:54.753302+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5914,6 +5900,16 @@
       "vendor_item_id": "88039348178",
       "at": "2026-12-11T17:07:19.353745+00:00",
       "run_id": "48832499801"
+    },
+    "100192": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8B%A0%EB%9D%BC%EB%A9%B4-%EB%8D%94-%EB%A0%88%EB%93%9C-125g-32%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dZ7zlqrj?from=write",
+      "posted_at_utc": "2026-12-11T19:50:21+00:00",
+      "product_id": "7506292867",
+      "item_id": "19665673897",
+      "vendor_item_id": "86771347417",
+      "at": "2026-12-11T19:52:16.799970+00:00",
+      "run_id": "48862542090"
     }
   },
   "skipped_non_coupang": 2685,
