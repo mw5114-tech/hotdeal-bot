@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100083,
-  "pending": [
-    {
-      "id": 100083,
-      "source_post_url": "https://t.me/jirum/100083",
-      "original_purchase_url": "https://link.coupang.com/a/jon8N3Ac4O",
-      "source_text": "☆특가 40원\n풀무원샘물 무라벨, 2L, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jon8N3Ac4O\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T09:26:01+00:00",
-      "title": "풀무원샘물 무라벨, 2L, 24개",
-      "sale_price_krw": 40
-    }
-  ],
-  "in_flight": {
-    "id": 100083,
-    "status": "CLAIMED",
-    "run_id": "48754170363",
-    "at": "2026-12-11T09:27:49.452240+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5506,6 +5491,16 @@
       "vendor_item_id": "82813056939",
       "at": "2026-12-11T08:48:51.782561+00:00",
       "run_id": "48748088304"
+    },
+    "100083": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90%EC%83%98%EB%AC%BC-%EB%AC%B4%EB%9D%BC%EB%B2%A8-2L-24%EA%B0%9C-95%ED%95%A0%EC%9D%B8-PwnD73kA?from=write",
+      "posted_at_utc": "2026-12-11T09:26:01+00:00",
+      "product_id": "6239512369",
+      "item_id": "18743957351",
+      "vendor_item_id": null,
+      "at": "2026-12-11T09:28:10.057401+00:00",
+      "run_id": "48754170363"
     }
   },
   "skipped_non_coupang": 2622,
