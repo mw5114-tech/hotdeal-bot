@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100101,
-  "pending": [
-    {
-      "id": 100101,
-      "source_post_url": "https://t.me/jirum/100101",
-      "original_purchase_url": "https://link.coupang.com/a/jothCkQBZQ",
-      "source_text": "☆특가 8,370원\n에어후레쉬 크리스탈워터 화장실용 방향제 본품, 400ml, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jothCkQBZQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T10:37:59+00:00",
-      "title": "에어후레쉬 크리스탈워터 화장실용 방향제 본품, 400ml, 2개",
-      "sale_price_krw": 8370
-    }
-  ],
-  "in_flight": {
-    "id": 100101,
-    "status": "CLAIMED",
-    "run_id": "48765586172",
-    "at": "2026-12-11T10:39:13.270895+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5566,6 +5551,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T10:34:36.668699+00:00",
       "run_id": "48764789435"
+    },
+    "100101": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EC%96%B4%ED%9B%84%EB%A0%88%EC%89%AC-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88%EC%9B%8C%ED%84%B0-%ED%99%94%EC%9E%A5%EC%8B%A4%EC%9A%A9-%EB%B0%A9%ED%96%A5%EC%A0%9C-%EB%B3%B8%ED%92%88-400ml-2-35%ED%95%A0%EC%9D%B8-AROp8EWP?from=write",
+      "posted_at_utc": "2026-12-11T10:37:59+00:00",
+      "product_id": "8466062018",
+      "item_id": "24495691021",
+      "vendor_item_id": null,
+      "at": "2026-12-11T10:39:35.998090+00:00",
+      "run_id": "48765586172"
     }
   },
   "skipped_non_coupang": 2633,
