@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100395,
-  "pending": [
-    {
-      "id": 100395,
-      "source_post_url": "https://t.me/jirum/100395",
-      "original_purchase_url": "https://link.coupang.com/a/jqrNxR90TI",
-      "source_text": "☆특가 9,900원\n한울 매일 아침 든든한 가뿐 고구마 80g 7봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqrNxR90TI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T15:12:24+00:00",
-      "title": "한울 매일 아침 든든한 가뿐 고구마 80g 7봉",
-      "sale_price_krw": 9900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11812,6 +11802,12 @@
       "display_pct": 35,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T15:09:43.605545+00:00"
+    },
+    "100395": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 15,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T15:14:03.344742+00:00"
     }
   },
   "lowchart_deferred": []
