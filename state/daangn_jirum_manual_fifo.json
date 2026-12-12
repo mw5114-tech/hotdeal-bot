@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100279,
-  "pending": [
-    {
-      "id": 100279,
-      "source_post_url": "https://t.me/jirum/100279",
-      "original_purchase_url": "https://link.coupang.com/a/jpF8A6flDw",
-      "source_text": "☆특가 12,910원\n덴마크 락토프리 크리미 카라멜라떼 250ml 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpF8A6flDw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T04:05:28+00:00",
-      "title": "덴마크 락토프리 크리미 카라멜라떼 250ml 12개",
-      "sale_price_krw": 12910
-    }
-  ],
-  "in_flight": {
-    "id": 100279,
-    "status": "CLAIMED",
-    "run_id": "48928818121",
-    "at": "2026-12-12T04:07:53.439939+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6275,6 +6260,16 @@
       "item_id": "3306694424",
       "vendor_item_id": null,
       "at": "2026-12-12T04:07:20.676161+00:00",
+      "run_id": "48928818121"
+    },
+    "100279": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B4%EB%A7%88%ED%81%AC-%EC%86%8C%ED%99%94%EA%B0%80-%EC%9E%98%EB%90%98%EB%8A%94-%EC%9A%B0%EC%9C%A0%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%86%8D%EC%9D%B4-%ED%8E%B8%EC%95%88%ED%95%9C-%EB%9D%BD%ED%86%A0%ED%94%84%EB%A6%AC-%ED%81%AC%EB%A6%AC%EB%AF%B8-10%ED%95%A0%EC%9D%B8-d9aYJL8d?from=write",
+      "posted_at_utc": "2026-12-12T04:05:28+00:00",
+      "product_id": "9337530378",
+      "item_id": "27689269938",
+      "vendor_item_id": null,
+      "at": "2026-12-12T04:08:17.152010+00:00",
       "run_id": "48928818121"
     }
   },
