@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100340,
-  "pending": [
-    {
-      "id": 100339,
-      "source_post_url": "https://t.me/jirum/100339",
-      "original_purchase_url": "https://link.coupang.com/a/jp4sL9XCM0",
-      "source_text": "☆특가 16,740원\n엘로이 크림치즈 28g × 40개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp4sL9XCM0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T09:45:52+00:00",
-      "title": "엘로이 크림치즈 28g × 40개",
-      "sale_price_krw": 16740,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797069200,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "2316104307",
-          "item_id": "19233098453"
-        },
-        "run_id": "48959556832"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7177,6 +7155,12 @@
       "source_post_url": "https://t.me/jirum/100325",
       "source_title": "[쿠팡] 팔도 비빔면, 15개",
       "at": "2026-12-12T09:06:38.260790+00:00"
+    },
+    "100339": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/100339",
+      "source_title": "엘로이 크림치즈 28g × 40개",
+      "at": "2026-12-12T09:55:06.095725+00:00"
     }
   },
   "single_test_repost_20261103": {
