@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100427,
-  "pending": [
-    {
-      "id": 100427,
-      "source_post_url": "https://t.me/jirum/100427",
-      "original_purchase_url": "https://link.coupang.com/a/jqzNKamqwm",
-      "source_text": "3,600원 (FM코리아)\n[쿠팡] 배홍동 막국수 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqzNKamqwm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T17:05:26+00:00",
-      "title": "[쿠팡] 배홍동 막국수 8개",
-      "sale_price_krw": 3600,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/PeNgSE5WclN59YajkjJO88G8JBLsu4jyMZQhQur2h0AQQ0-yX21NLidbNHrxX4dJ10GTRXxhTKO3lST3uUOq2z6_2Ut7WWdecr7iMYHCkYsiA1KK_G0tKlwkryl_jHF_Dti8M5OT7v5sGUhot9-SCoLZ-K-Yyl-4jl2sx2cZOcU9vuFgLFXnhumzM7BxNUfbT8BHD2rxobuKfRC2qcFLfnX32h2n4dOlb6mQM4PaT7NTaFSQWRFjVYS0m9oknKZhdo5JRfYsfbTQXq9RkmQzlY-y4crrJ85f49fj3r8UGwc2PGE40t1XyoiSjyyiYQ9XGIElwtczakdKfNwWXPRu4w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100427,
-    "status": "CLAIMED",
-    "run_id": "49001609524",
-    "at": "2026-12-12T17:06:57.221897+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6528,6 +6511,16 @@
       "vendor_item_id": "95156155559",
       "at": "2026-12-12T15:14:24.050446+00:00",
       "run_id": "48990049811"
+    },
+    "100427": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B0%ED%99%8D%EB%8F%99-%EB%A7%89%EA%B5%AD%EC%88%98-114g-8%EA%B0%9C-60%ED%95%A0%EC%9D%B8-PovgnpJA?from=write",
+      "posted_at_utc": "2026-12-12T17:05:26+00:00",
+      "product_id": "9395708044",
+      "item_id": "27904109931",
+      "vendor_item_id": "94842575850",
+      "at": "2026-12-12T17:07:16.325903+00:00",
+      "run_id": "49001609524"
     }
   },
   "skipped_non_coupang": 2831,
