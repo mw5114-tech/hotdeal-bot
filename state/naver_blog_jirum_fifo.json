@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100402,
+  "last_scanned_id": 100419,
   "pending": [
     {
       "id": 100402,
@@ -12,6 +12,16 @@
       "sale_price_krw": 8900,
       "posted_at_utc": "2026-12-12T15:24:30+00:00",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100419,
+      "source_message_id": 100419,
+      "source_post_url": "https://t.me/jirum/100419",
+      "original_purchase_url": "https://link.coupang.com/a/jquNCxgYWy",
+      "title": "첵스초코 오곡으로 만든 마시멜로 시리얼, 400g, 3개",
+      "source_text": "11,280원 (아카라이브)\n첵스초코 오곡으로 만든 마시멜로 시리얼, 400g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jquNCxgYWy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11280,
+      "posted_at_utc": "2026-12-12T15:55:41+00:00"
     }
   ],
   "published": {
