@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100220,
-  "pending": [
-    {
-      "id": 100220,
-      "source_post_url": "https://t.me/jirum/100220",
-      "original_purchase_url": "https://link.coupang.com/a/jpplpyRs6K",
-      "source_text": "☆특가 6,120원\n샤워메이트 블루밍 바디워시 로즈 앤 체리블러썸, 900g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpplpyRs6K\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T00:10:28+00:00",
-      "title": "샤워메이트 블루밍 바디워시 로즈 앤 체리블러썸, 900g, 2개",
-      "sale_price_krw": 6120
-    }
-  ],
-  "in_flight": {
-    "id": 100220,
-    "status": "CLAIMED",
-    "run_id": "48904789793",
-    "at": "2026-12-12T00:21:57.800123+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6055,6 +6040,16 @@
       "item_id": "26180289111",
       "vendor_item_id": "93159859784",
       "at": "2026-12-12T00:21:54.478090+00:00",
+      "run_id": "48904789793"
+    },
+    "100220": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%A4%EC%9B%8C%EB%A9%94%EC%9D%B4%ED%8A%B8-%EB%B8%94%EB%A3%A8%EB%B0%8D-%EB%B0%94%EB%94%94%EC%9B%8C%EC%8B%9C-%EB%A1%9C%EC%A6%88-%EC%95%A4-%EC%B2%B4%EB%A6%AC%EB%B8%94%EB%9F%AC%EC%8D%B8-900g-2-35%ED%95%A0%EC%9D%B8-A3og4J8A?from=write",
+      "posted_at_utc": "2026-12-12T00:10:28+00:00",
+      "product_id": "9498961688",
+      "item_id": "26014337537",
+      "vendor_item_id": null,
+      "at": "2026-12-12T00:22:16.859277+00:00",
       "run_id": "48904789793"
     }
   },
