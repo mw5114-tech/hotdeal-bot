@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100325,
-  "pending": [
-    {
-      "id": 100325,
-      "source_post_url": "https://t.me/jirum/100325",
-      "original_purchase_url": "https://link.coupang.com/a/jp0VxKiUVg",
-      "source_text": "9,000원 (FM코리아)\n[쿠팡] 팔도 비빔면, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp0VxKiUVg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T08:57:25+00:00",
-      "title": "[쿠팡] 팔도 비빔면, 15개",
-      "sale_price_krw": 9000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/L7eQTCIzWxix-LS4N9V_BDVk3jbbx4NcTQbIY3t2EI6d9OFEBvvp6e87FlhBMWMtfOua9EfQ165T9GSZOYy8tVi9olFIVz4CUuX6lShm3aOQ3pwTxk42DfgE-jB91cyLS0zCC8tkwBlqfgsl7gnfY6Q90UQ0gVGR6DGBDJl3YF_uqHd2G5E27SMY_a4d8d7LihOWtomlTunIgCpoXeoRUP50U5OQQb2k6-_xHRMroNj41qEZDga6XzurTB25jE5P7Kqd3ltyT90upRwmd4MqvBxf84fS_kEszNEx86Gc_YZBvq0nZnRWwFyrkvRppCi8ZV9vpFsDTRtW40hjF3ZCAg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7225,5 +7213,30 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100325,
+      "source_post_url": "https://t.me/jirum/100325",
+      "original_purchase_url": "https://link.coupang.com/a/jp0VxKiUVg",
+      "source_text": "9,000원 (FM코리아)\n[쿠팡] 팔도 비빔면, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp0VxKiUVg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T08:57:25+00:00",
+      "title": "[쿠팡] 팔도 비빔면, 15개",
+      "sale_price_krw": 9000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/L7eQTCIzWxix-LS4N9V_BDVk3jbbx4NcTQbIY3t2EI6d9OFEBvvp6e87FlhBMWMtfOua9EfQ165T9GSZOYy8tVi9olFIVz4CUuX6lShm3aOQ3pwTxk42DfgE-jB91cyLS0zCC8tkwBlqfgsl7gnfY6Q90UQ0gVGR6DGBDJl3YF_uqHd2G5E27SMY_a4d8d7LihOWtomlTunIgCpoXeoRUP50U5OQQb2k6-_xHRMroNj41qEZDga6XzurTB25jE5P7Kqd3ltyT90upRwmd4MqvBxf84fS_kEszNEx86Gc_YZBvq0nZnRWwFyrkvRppCi8ZV9vpFsDTRtW40hjF3ZCAg.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797066285,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7075663719",
+          "item_id": "23376673306",
+          "vendor_item_id": "85068699354"
+        },
+        "run_id": "48955084768"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
