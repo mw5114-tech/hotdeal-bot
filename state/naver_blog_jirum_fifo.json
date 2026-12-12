@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100419,
+  "last_scanned_id": 100425,
   "pending": [
     {
       "id": 100419,
@@ -12,6 +12,16 @@
       "sale_price_krw": 11280,
       "posted_at_utc": "2026-12-12T15:55:41+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100425,
+      "source_message_id": 100425,
+      "source_post_url": "https://t.me/jirum/100425",
+      "original_purchase_url": "https://link.coupang.com/a/jqx5joHRp6",
+      "title": "풀무원 알리오 올리오 파스타 144g 10개",
+      "source_text": "9,370원 (어미새)\n풀무원 알리오 올리오 파스타 144g 10개 9,370원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqx5joHRp6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9370,
+      "posted_at_utc": "2026-12-12T16:41:28+00:00"
     }
   ],
   "published": {
@@ -9407,6 +9417,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-12T15:56:40.109423+00:00"
+    },
+    "100394": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-12T16:42:11.160476+00:00"
     }
   },
   "in_flight": null,
@@ -9443,30 +9457,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100394,
-      "source_message_id": 100394,
-      "source_post_url": "https://t.me/jirum/100394",
-      "original_purchase_url": "https://link.coupang.com/a/jqrFhQB4XA",
-      "title": "피그인더가든 프레쉬믹스 베이직샐러드 65g 2개",
-      "source_text": "☆특가 2,550원\n피그인더가든 프레쉬믹스 베이직샐러드 65g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqrFhQB4XA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2550,
-      "posted_at_utc": "2026-12-12T15:10:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797089064,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7487758475",
-          "item_id": "19573719520"
-        },
-        "run_id": "48990507473"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
