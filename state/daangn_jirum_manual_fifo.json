@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100434,
-  "pending": [
-    {
-      "id": 100433,
-      "source_post_url": "https://t.me/jirum/100433",
-      "original_purchase_url": "https://link.coupang.com/a/jqYMqOy6lU",
-      "source_text": "☆특가 16,860원 (23.4% 할인)\n손바닥 사운드북 고래야 놀자\n📌 가격 현황\n- 정상가: 22,000원\n- 할인: 5,140원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqYMqOy6lU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T22:53:57+00:00",
-      "title": "손바닥 사운드북 고래야 놀자",
-      "sale_price_krw": 16860,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797116477,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1321447693",
-          "item_id": "2342542947"
-        },
-        "run_id": "49037024781"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7409,6 +7387,12 @@
       "source_post_url": "https://t.me/jirum/100425",
       "source_title": "풀무원 알리오 올리오 파스타 144g 10개",
       "at": "2026-12-12T16:44:04.857750+00:00"
+    },
+    "100433": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/100433",
+      "source_title": "손바닥 사운드북 고래야 놀자",
+      "at": "2026-12-12T23:03:06.122330+00:00"
     }
   },
   "single_test_repost_20261103": {
