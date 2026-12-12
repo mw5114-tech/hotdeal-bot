@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100252,
-  "pending": [
-    {
-      "id": 100252,
-      "source_post_url": "https://t.me/jirum/100252",
-      "original_purchase_url": "https://link.coupang.com/a/jpxpJzESWW",
-      "source_text": "6,730원 (어미새)\n타바스코 핫소스, 150ml, 6,730원 쿠팡\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpxpJzESWW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T02:04:24+00:00",
-      "title": "타바스코 핫소스, 150ml, 6,730원 쿠팡",
-      "sale_price_krw": 6730,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TKSJArfBlXfpfjJ9CiZb9v4QC_FvL7wZ1MlMsYg4O1jcG1c8YIn8livLzGIDNzJF5Ja234v2DDfRKeUOHZyFktOHaz-qYufjZObwUMLSTAVCKxRWoatfelp-Wn1OgbxaXELBixb2O_MP2Q7d7Rf4HCkoBkhf0E5kNRgoz5UnpL414OxIUzrlou_CWoaXmAu_4JHCH7uRKXZZxbc-Uen2fdH6usEsAGOC4oIikSDM19TnmUg0FfS3JnO4hRC--D9DXcsU5GTunYpOonjdFCgGag4A_p9D1miWZr29V4Q_UekpEjDK1BJg4QmNtPubzy0-uPcSSZEB0C1Mubon4ELhaw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11471,6 +11459,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T01:51:11.384121+00:00"
+    },
+    "100252": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T02:05:26.943301+00:00"
     }
   },
   "lowchart_deferred": []
