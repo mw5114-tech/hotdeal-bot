@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100298,
-  "pending": [],
+  "last_scanned_id": 100299,
+  "pending": [
+    {
+      "id": 100298,
+      "source_post_url": "https://t.me/jirum/100298",
+      "original_purchase_url": "https://link.coupang.com/a/jpQqb9y1fg",
+      "source_text": "☆특가 8,990원\n맛 병아리콩 20p, 400g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpQqb9y1fg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T06:29:22+00:00",
+      "title": "맛 병아리콩 20p, 400g, 1개",
+      "sale_price_krw": 8990,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797057404,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9793883596",
+          "item_id": "29323933799"
+        },
+        "run_id": "48941864022"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3346,7 +3368,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1661,
+  "skipped_non_coupang": 1662,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -11592,27 +11614,5 @@
       "at": "2026-12-12T05:27:35.636254+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100298,
-      "source_post_url": "https://t.me/jirum/100298",
-      "original_purchase_url": "https://link.coupang.com/a/jpQqb9y1fg",
-      "source_text": "☆특가 8,990원\n맛 병아리콩 20p, 400g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpQqb9y1fg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T06:29:22+00:00",
-      "title": "맛 병아리콩 20p, 400g, 1개",
-      "sale_price_krw": 8990,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797057404,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9793883596",
-          "item_id": "29323933799"
-        },
-        "run_id": "48941864022"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
