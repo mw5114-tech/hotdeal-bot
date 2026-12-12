@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100359,
-  "pending": [
-    {
-      "id": 100359,
-      "source_post_url": "https://t.me/jirum/100359",
-      "original_purchase_url": "https://link.coupang.com/a/jqdMFyXcdM",
-      "source_text": "❤️초대박 5,000원 (44.4% 할인)\n루나 컨실팟 7g, 22호 베이지, 1개\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 4,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqdMFyXcdM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T11:56:18+00:00",
-      "title": "루나 컨실팟 7g, 22호 베이지, 1개",
-      "sale_price_krw": 5000
-    }
-  ],
-  "in_flight": {
-    "id": 100359,
-    "status": "CLAIMED",
-    "run_id": "48971358308",
-    "at": "2026-12-12T11:57:30.078721+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6436,6 +6421,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T11:56:30.036229+00:00",
       "run_id": "48971182346"
+    },
+    "100359": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A3%A8%EB%82%98-%EC%BB%A8%EC%8B%A4%ED%8C%9F-7g-22%ED%98%B8-%EB%B2%A0%EC%9D%B4%EC%A7%80-1%EA%B0%9C-45%ED%95%A0%EC%9D%B8-Pxqz5RDd?from=write",
+      "posted_at_utc": "2026-12-12T11:56:18+00:00",
+      "product_id": "6576976040",
+      "item_id": "14238499900",
+      "vendor_item_id": null,
+      "at": "2026-12-12T11:57:49.080929+00:00",
+      "run_id": "48971358308"
     }
   },
   "skipped_non_coupang": 2781,
