@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100359,
-  "pending": [
-    {
-      "id": 100359,
-      "source_message_id": 100359,
-      "source_post_url": "https://t.me/jirum/100359",
-      "original_purchase_url": "https://link.coupang.com/a/jqdMFyXcdM",
-      "title": "루나 컨실팟 7g, 22호 베이지, 1개",
-      "source_text": "❤️초대박 5,000원 (44.4% 할인)\n루나 컨실팟 7g, 22호 베이지, 1개\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 4,000원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqdMFyXcdM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5000,
-      "posted_at_utc": "2026-12-12T11:56:18+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7475,6 +7464,10 @@
     "100358": {
       "url": "https://blog.naver.com/mw5114/224513803246",
       "at": "2026-12-12T11:56:55.574317+00:00"
+    },
+    "100359": {
+      "url": "https://blog.naver.com/mw5114/224513804208",
+      "at": "2026-12-12T11:58:07.741295+00:00"
     }
   },
   "skipped": {
@@ -9347,12 +9340,7 @@
       "at": "2026-12-12T11:43:24.922700+00:00"
     }
   },
-  "in_flight": {
-    "id": 100359,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48971182346",
-    "at": "2026-12-12T11:57:22.321416+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
