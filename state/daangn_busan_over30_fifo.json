@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100255,
-  "pending": [
-    {
-      "id": 100253,
-      "source_post_url": "https://t.me/jirum/100253",
-      "original_purchase_url": "https://link.coupang.com/a/jpxTUeLEbY",
-      "source_text": "☆특가 28,410원\n뽀로로 아이스크림 가게 놀이\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpxTUeLEbY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T02:10:12+00:00",
-      "title": "뽀로로 아이스크림 가게 놀이",
-      "sale_price_krw": 28410
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11475,6 +11465,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T02:05:26.943301+00:00"
+    },
+    "100253": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T02:11:40.560319+00:00"
     }
   },
   "lowchart_deferred": []
