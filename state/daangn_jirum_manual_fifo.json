@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100284,
-  "pending": [
-    {
-      "id": 100284,
-      "source_post_url": "https://t.me/jirum/100284",
-      "original_purchase_url": "https://link.coupang.com/a/jpIQCEI8fk",
-      "source_text": "7,290원 (더쿠)\n[쿠팡] 리코스 라운드 나쵸칩 + 나쵸 치즈소스 2개, 654g, 1세트 (7,290원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpIQCEI8fk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T04:44:25+00:00",
-      "title": "[쿠팡] 리코스 라운드 나쵸칩 + 나쵸 치즈소스 2개, 654g, 1세트 (7,290원)",
-      "sale_price_krw": 7290,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/JSYJque03-ia23gh4lFlKdexgx1vsEs6dYFxSgT-XWBZyhjongAYHPpdOzttVGVPdqAwanIWN8Uatrsc8cACr1c46eLW3CKslPllHlxnpOpwRmnsMH8ut42bj6I2NksPI67Xeyy98LKIvWHf2OGydjx2ADH-6wUE1UTvwmX1tcntp8yYH_JJMF4SQGaaLBdDjwt7jJuLfjWJExbYMeOjIYfDy3U9k3qJijQ7M-NR68OUwyGWwaAMy9NVdhJhkZ93ZOhjZ6grsVrLZY2BcYjvbrS3fOy-1IT9_yWzSjn7uH0n_Ol9-1dRMjja8fdK8hw-dbX0GjY7Str79uYGU_oWSA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100284,
-    "status": "CLAIMED",
-    "run_id": "48932471489",
-    "at": "2026-12-12T04:45:56.152649+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6308,6 +6291,16 @@
       "vendor_item_id": "85072873775",
       "at": "2026-12-12T04:44:59.754583+00:00",
       "run_id": "48932345246"
+    },
+    "100284": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A6%AC%EC%BD%94%EC%8A%A4-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%82%98%EC%B5%B8%EC%B9%A9-%EB%82%98%EC%B5%B8-%EC%B9%98%EC%A6%88%EC%86%8C%EC%8A%A4-2%EA%B0%9C-654g-1%EC%84%B8-20%ED%95%A0%EC%9D%B8-PxqzM4od?from=write",
+      "posted_at_utc": "2026-12-12T04:44:25+00:00",
+      "product_id": "1388259291",
+      "item_id": "2423835296",
+      "vendor_item_id": "70417914647",
+      "at": "2026-12-12T04:46:14.960641+00:00",
+      "run_id": "48932471489"
     }
   },
   "skipped_non_coupang": 2732,
