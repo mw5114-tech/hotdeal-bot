@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100308,
-  "pending": [
-    {
-      "id": 100308,
-      "source_post_url": "https://t.me/jirum/100308",
-      "original_purchase_url": "https://link.coupang.com/a/jpTn4zGngi",
-      "source_text": "☆특가 5,980원\n풀무원 꼬마돈까스 400g.2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpTn4zGngi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T07:10:52+00:00",
-      "title": "풀무원 꼬마돈까스 400g.2개",
-      "sale_price_krw": 5980
-    }
-  ],
-  "in_flight": {
-    "id": 100308,
-    "status": "CLAIMED",
-    "run_id": "48945570706",
-    "at": "2026-12-12T07:12:18.125126+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6376,6 +6361,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T06:55:16.396220+00:00",
       "run_id": "48944035034"
+    },
+    "100308": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EA%BC%AC%EB%A7%88-%EB%8F%88%EA%B9%8C%EC%8A%A4-%EB%83%89%EB%8F%99-400g-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dE3VevDA?from=write",
+      "posted_at_utc": "2026-12-12T07:10:52+00:00",
+      "product_id": "7345082002",
+      "item_id": "19790002580",
+      "vendor_item_id": null,
+      "at": "2026-12-12T07:12:37.283060+00:00",
+      "run_id": "48945570706"
     }
   },
   "skipped_non_coupang": 2745,
