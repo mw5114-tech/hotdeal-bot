@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100276,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100275,
+      "source_post_url": "https://t.me/jirum/100275",
+      "original_purchase_url": "https://link.coupang.com/a/jpFCrKFK9c",
+      "source_text": "☆특가 10,690원 (28.0% 할인)\n멜라노씨씨 딥클리어 효소 세안\n📌 가격 현황\n- 정상가: 14,847원\n- 할인: 4,157원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpFCrKFK9c\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T03:58:13+00:00",
+      "title": "멜라노씨씨 딥클리어 효소 세안",
+      "sale_price_krw": 10690,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797048288,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6660323590",
+          "item_id": "22207916131",
+          "vendor_item_id": "89254014711"
+        },
+        "run_id": "48928061565"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11515,28 +11538,5 @@
       "at": "2026-12-12T04:01:46.655195+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100275,
-      "source_post_url": "https://t.me/jirum/100275",
-      "original_purchase_url": "https://link.coupang.com/a/jpFCrKFK9c",
-      "source_text": "☆특가 10,690원 (28.0% 할인)\n멜라노씨씨 딥클리어 효소 세안\n📌 가격 현황\n- 정상가: 14,847원\n- 할인: 4,157원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpFCrKFK9c\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:58:13+00:00",
-      "title": "멜라노씨씨 딥클리어 효소 세안",
-      "sale_price_krw": 10690,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797048288,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6660323590",
-          "item_id": "22207916131",
-          "vendor_item_id": "89254014711"
-        },
-        "run_id": "48928061565"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
