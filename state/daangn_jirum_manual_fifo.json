@@ -3,15 +3,6 @@
   "last_scanned_id": 100275,
   "pending": [
     {
-      "id": 100274,
-      "source_post_url": "https://t.me/jirum/100274",
-      "original_purchase_url": "https://link.coupang.com/a/jpFzNlBnLE",
-      "source_text": "☆특가 14,310원\n동화약품 소다활 제로 매실맛 500ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpFzNlBnLE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:57:37+00:00",
-      "title": "동화약품 소다활 제로 매실맛 500ml 24개",
-      "sale_price_krw": 14310
-    },
-    {
       "id": 100275,
       "source_post_url": "https://t.me/jirum/100275",
       "original_purchase_url": "https://link.coupang.com/a/jpFCrKFK9c",
@@ -21,12 +12,7 @@
       "sale_price_krw": 10690
     }
   ],
-  "in_flight": {
-    "id": 100274,
-    "status": "CLAIMED",
-    "run_id": "48928061565",
-    "at": "2026-12-12T03:58:56.875918+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6245,6 +6231,16 @@
       "vendor_item_id": "70417914647",
       "at": "2026-12-12T03:47:14.762970+00:00",
       "run_id": "48926958539"
+    },
+    "100274": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%99%ED%99%94%EC%95%BD%ED%92%88-%EC%86%8C%EB%8B%A4%ED%99%9C-%EC%A0%9C%EB%A1%9C-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-%EB%A7%A4%EC%8B%A4%EB%A7%9B-24%EA%B0%9C-500ml-30%ED%95%A0%EC%9D%B8-PovgXg7A?from=write",
+      "posted_at_utc": "2026-12-12T03:57:37+00:00",
+      "product_id": "9511470201",
+      "item_id": "28344293692",
+      "vendor_item_id": null,
+      "at": "2026-12-12T03:59:18.087089+00:00",
+      "run_id": "48928061565"
     }
   },
   "skipped_non_coupang": 2730,
