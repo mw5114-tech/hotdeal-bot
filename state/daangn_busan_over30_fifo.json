@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100393,
-  "pending": [
-    {
-      "id": 100393,
-      "source_post_url": "https://t.me/jirum/100393",
-      "original_purchase_url": "https://link.coupang.com/a/jqrvSuyS4a",
-      "source_text": "☆특가 6,360원\n신라명과 밀브랜 저당 통밀식빵 420g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqrvSuyS4a\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T15:08:25+00:00",
-      "title": "신라명과 밀브랜 저당 통밀식빵 420g 2개",
-      "sale_price_krw": 6360
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11800,6 +11790,12 @@
       "display_pct": 20,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T13:59:13.954204+00:00"
+    },
+    "100393": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 35,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T15:09:43.605545+00:00"
     }
   },
   "lowchart_deferred": []
