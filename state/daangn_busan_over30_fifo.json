@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100265,
-  "pending": [
-    {
-      "id": 100263,
-      "source_post_url": "https://t.me/jirum/100263",
-      "original_purchase_url": "https://link.coupang.com/a/jpBpNZsIAS",
-      "source_text": "12,900원 (아카라이브)\n쿠크다스 케이크, 154g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpBpNZsIAS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:00:24+00:00",
-      "title": "쿠크다스 케이크, 154g, 6개",
-      "sale_price_krw": 12900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qdjYhIaFB_LXd9WO71RhU9m1A8L_eQ5HZqoyqb0N_gKsIkTvcjY7NUAO1bPUdefsqucuJdQtRvCJ2_tvHJ5J5RQbRNR8yLYKffXgl3aD0IfVabABZ7VvXu_OD1VO4akHIiqle67cBC4r6G0fyfSqdX5vjst3pGDPsW8rREI8MA6MPX82H_MAUv07DUiv7xMzZ7ZVwrYPWWJVNUsCw1HOsGSEx2YlXKNtUhlcscW1OWB3tlerIdF6dt0oVi0dYfNEBQC3pbtlOO8Ikz7Hi36c5edAunIKkh2WPriC9A5cOjlNNnLzIWABwLCtay04WU_KBmH1PWamEKJA_3S28A1nIA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797044862,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1662883334",
-          "item_id": "19421825726",
-          "vendor_item_id": "86533235973"
-        },
-        "run_id": "48922617644"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11496,6 +11471,12 @@
       "display_pct": 20,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T02:11:40.560319+00:00"
+    },
+    "100263": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T03:08:09.806845+00:00"
     }
   },
   "lowchart_deferred": []
