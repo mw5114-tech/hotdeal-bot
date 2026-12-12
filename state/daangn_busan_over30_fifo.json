@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100439,
-  "pending": [],
+  "last_scanned_id": 100440,
+  "pending": [
+    {
+      "id": 100437,
+      "source_post_url": "https://t.me/jirum/100437",
+      "original_purchase_url": "https://link.coupang.com/a/jq01DrWWzc",
+      "source_text": "☆특가 49,900원 (25.5% 할인)\n베베루트 링크형 카시트 발판\n📌 가격 현황\n- 정상가: 67,000원\n- 할인: 17,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq01DrWWzc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T23:25:22+00:00",
+      "title": "베베루트 링크형 카시트 발판",
+      "sale_price_krw": 49900,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797118377,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6511949711",
+          "item_id": "14387376811"
+        },
+        "run_id": "49040105965"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3379,7 +3401,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1759,
+  "skipped_non_coupang": 1760,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -11870,27 +11892,5 @@
       "at": "2026-12-12T23:19:31.910252+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100437,
-      "source_post_url": "https://t.me/jirum/100437",
-      "original_purchase_url": "https://link.coupang.com/a/jq01DrWWzc",
-      "source_text": "☆특가 49,900원 (25.5% 할인)\n베베루트 링크형 카시트 발판\n📌 가격 현황\n- 정상가: 67,000원\n- 할인: 17,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq01DrWWzc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T23:25:22+00:00",
-      "title": "베베루트 링크형 카시트 발판",
-      "sale_price_krw": 49900,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797118377,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6511949711",
-          "item_id": "14387376811"
-        },
-        "run_id": "49040105965"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
