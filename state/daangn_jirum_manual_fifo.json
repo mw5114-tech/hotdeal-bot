@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100270,
-  "pending": [
-    {
-      "id": 100270,
-      "source_post_url": "https://t.me/jirum/100270",
-      "original_purchase_url": "https://link.coupang.com/a/jpD3t6LnwG",
-      "source_text": "☆특가 9,980원\n24개.가격\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpD3t6LnwG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:36:19+00:00",
-      "title": "24개.가격",
-      "sale_price_krw": 9980
-    }
-  ],
-  "in_flight": {
-    "id": 100270,
-    "status": "CLAIMED",
-    "run_id": "48926116289",
-    "at": "2026-12-12T03:37:52.193062+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6216,6 +6201,16 @@
       "vendor_item_id": "77953378940",
       "at": "2026-12-12T03:31:39.418315+00:00",
       "run_id": "48925469970"
+    },
+    "100270": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%BF%A0%EC%95%84%EC%8B%9C%EC%8A%A4-%EB%A8%B9%EB%8A%94%EC%83%98%EB%AC%BC-%EB%AC%B4%EB%9D%BC%EB%B2%A8-2L-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Arn6B1oA?from=write",
+      "posted_at_utc": "2026-12-12T03:36:19+00:00",
+      "product_id": "8773906801",
+      "item_id": "25531248347",
+      "vendor_item_id": null,
+      "at": "2026-12-12T03:38:11.573417+00:00",
+      "run_id": "48926116289"
     }
   },
   "skipped_non_coupang": 2728,
