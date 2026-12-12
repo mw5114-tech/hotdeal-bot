@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100298,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100297,
+      "source_message_id": 100297,
+      "source_post_url": "https://t.me/jirum/100297",
+      "original_purchase_url": "https://link.coupang.com/a/jpPYefFvW0",
+      "title": "덴마크 그린덴마크 아몬드 190ml 24개",
+      "source_text": "☆특가 10,730원\n덴마크 그린덴마크 아몬드 190ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpPYefFvW0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10730,
+      "posted_at_utc": "2026-12-12T06:23:04+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797057221,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9192497385",
+          "item_id": "13431334496"
+        },
+        "run_id": "48941354991"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9299,28 +9322,6 @@
           "item_id": "16401060914"
         },
         "run_id": "48940729177"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100297,
-      "source_message_id": 100297,
-      "source_post_url": "https://t.me/jirum/100297",
-      "original_purchase_url": "https://link.coupang.com/a/jpPYefFvW0",
-      "title": "덴마크 그린덴마크 아몬드 190ml 24개",
-      "source_text": "☆특가 10,730원\n덴마크 그린덴마크 아몬드 190ml 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpPYefFvW0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10730,
-      "posted_at_utc": "2026-12-12T06:23:04+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797057221,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9192497385",
-          "item_id": "13431334496"
-        },
-        "run_id": "48941354991"
       },
       "photo_prepare_failure_count": 1
     },
