@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100340,
-  "pending": [],
+  "last_scanned_id": 100341,
+  "pending": [
+    {
+      "id": 100341,
+      "source_message_id": 100341,
+      "source_post_url": "https://t.me/jirum/100341",
+      "original_purchase_url": "https://link.coupang.com/a/jp5dlwSYfI",
+      "title": "오리온 콤보 12 PACKS 과자세트, 미쯔블랙 6p + 초코칩미니 6p",
+      "source_text": "6,840원 (아카라이브)\n오리온 콤보 12 PACKS 과자세트, 미쯔블랙 6p + 초코칩미니 6p\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp5dlwSYfI\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6840,
+      "posted_at_utc": "2026-12-12T09:57:25+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9293,6 +9304,10 @@
     "100311": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-12T08:58:29.402204+00:00"
+    },
+    "100325": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-12T09:58:11.251327+00:00"
     }
   },
   "in_flight": null,
@@ -9330,29 +9345,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100325,
-      "source_message_id": 100325,
-      "source_post_url": "https://t.me/jirum/100325",
-      "original_purchase_url": "https://link.coupang.com/a/jp0VxKiUVg",
-      "title": "[쿠팡] 팔도 비빔면, 15개",
-      "source_text": "9,000원 (FM코리아)\n[쿠팡] 팔도 비빔면, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp0VxKiUVg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9000,
-      "posted_at_utc": "2026-12-12T08:57:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797066701,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7075663719",
-          "item_id": "23376673306",
-          "vendor_item_id": "85068699354"
-        },
-        "run_id": "48955680419"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100339,
       "source_message_id": 100339,
