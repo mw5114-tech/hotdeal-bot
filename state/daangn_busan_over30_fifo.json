@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100304,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100302,
+      "source_post_url": "https://t.me/jirum/100302",
+      "original_purchase_url": "https://link.coupang.com/a/jpRQSDYMSa",
+      "source_text": "36,620원 (FM코리아)\n[쿠팡] 밀카 알프스밀크90g 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpRQSDYMSa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T06:50:25+00:00",
+      "title": "[쿠팡] 밀카 알프스밀크90g 15개",
+      "sale_price_krw": 36620,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/abK6NN0kO0lNXSzawOWgBxOMDcofC90gBKA9G4cPXTIAX6aDv3YXwbtu8JdBytoS6uLND753WFsM2qYQ2fQtR_PfFFmiiKPjNZUzooVoxL0mwtacEMgWDW0w9Y8thN5n80sK0BRRhoEBY5p3n_DcfoEqFISJdnk9-TY-RkrzeNEpTivRAPXfnVbQcQjDckgbMeRTsPWyp6ApXXFstV_4NCe4om2U5havgtJZ-ubJ7T61-aIE6T24RfiDe1d4nNWfLLD9fAtuB4AMb6gmXoYMc8Bzi3ZD6yT-cey65-XtooIZTA3SUghAUv7NJrO0vooNuszdH1p1_gEDiT16Qjv9DQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797058645,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7211790165",
+          "item_id": "29305955706",
+          "vendor_item_id": "96221299992"
+        },
+        "run_id": "48943769393"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11621,30 +11646,5 @@
       "at": "2026-12-12T06:54:58.192692+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100302,
-      "source_post_url": "https://t.me/jirum/100302",
-      "original_purchase_url": "https://link.coupang.com/a/jpRQSDYMSa",
-      "source_text": "36,620원 (FM코리아)\n[쿠팡] 밀카 알프스밀크90g 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpRQSDYMSa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T06:50:25+00:00",
-      "title": "[쿠팡] 밀카 알프스밀크90g 15개",
-      "sale_price_krw": 36620,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/abK6NN0kO0lNXSzawOWgBxOMDcofC90gBKA9G4cPXTIAX6aDv3YXwbtu8JdBytoS6uLND753WFsM2qYQ2fQtR_PfFFmiiKPjNZUzooVoxL0mwtacEMgWDW0w9Y8thN5n80sK0BRRhoEBY5p3n_DcfoEqFISJdnk9-TY-RkrzeNEpTivRAPXfnVbQcQjDckgbMeRTsPWyp6ApXXFstV_4NCe4om2U5havgtJZ-ubJ7T61-aIE6T24RfiDe1d4nNWfLLD9fAtuB4AMb6gmXoYMc8Bzi3ZD6yT-cey65-XtooIZTA3SUghAUv7NJrO0vooNuszdH1p1_gEDiT16Qjv9DQ.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797058645,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7211790165",
-          "item_id": "29305955706",
-          "vendor_item_id": "96221299992"
-        },
-        "run_id": "48943769393"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
