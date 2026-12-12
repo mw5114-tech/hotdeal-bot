@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100304,
-  "pending": [
-    {
-      "id": 100304,
-      "source_post_url": "https://t.me/jirum/100304",
-      "original_purchase_url": "https://link.coupang.com/a/jpR58Ygxoq",
-      "source_text": "☆특가 9,830원\n곰곰 단백질바 50g 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpR58Ygxoq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T06:52:50+00:00",
-      "title": "곰곰 단백질바 50g 12개",
-      "sale_price_krw": 9830
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11623,6 +11613,12 @@
       "display_pct": 20,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T06:53:25.107279+00:00"
+    },
+    "100304": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 10,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T06:54:58.192692+00:00"
     }
   },
   "lowchart_deferred": [
