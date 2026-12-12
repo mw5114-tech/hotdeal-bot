@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100354,
-  "pending": [],
+  "last_scanned_id": 100355,
+  "pending": [
+    {
+      "id": 100355,
+      "source_message_id": 100355,
+      "source_post_url": "https://t.me/jirum/100355",
+      "original_purchase_url": "https://link.coupang.com/a/jqcNryv7gO",
+      "title": "셰프초이스 한돈 양념 돼지 불고기1kg, 2개",
+      "source_text": "❤️초대박 15,150원 (41.0% 할인)\n셰프초이스 한돈 양념 돼지 불고기1kg, 2개\n📌 가격 현황\n- 정상가: 25,678원\n- 할인: 10,528원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqcNryv7gO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15150,
+      "posted_at_utc": "2026-12-12T11:42:29+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9322,6 +9333,10 @@
     "100341": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-12T11:25:18.290411+00:00"
+    },
+    "100348": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-12T11:43:24.922700+00:00"
     }
   },
   "in_flight": null,
@@ -9358,31 +9373,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100348,
-      "source_message_id": 100348,
-      "source_post_url": "https://t.me/jirum/100348",
-      "original_purchase_url": "https://link.coupang.com/a/jp7MV5e7oG",
-      "title": "타바스코 핫소스 150ml",
-      "source_text": "☆특가 6,730원 (27.0% 할인)\n타바스코 핫소스 150ml\n📌 가격 현황\n- 정상가: 9,219원\n- 할인: 2,489원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp7MV5e7oG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6730,
-      "posted_at_utc": "2026-12-12T10:32:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797072387,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "177233",
-          "item_id": "27958659466",
-          "vendor_item_id": "3000043290"
-        },
-        "run_id": "48964320527"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
