@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100280,
-  "pending": [
-    {
-      "id": 100280,
-      "source_post_url": "https://t.me/jirum/100280",
-      "original_purchase_url": "https://link.coupang.com/a/jpHu9RjGYC",
-      "source_text": "☆특가 57,510원\n하베브릭스 5IN1 플레이볼 센터 완구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpHu9RjGYC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T04:24:33+00:00",
-      "title": "하베브릭스 5IN1 플레이볼 센터 완구",
-      "sale_price_krw": 57510
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11547,6 +11537,12 @@
       "display_pct": 10,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-12T04:07:52.669316+00:00"
+    },
+    "100280": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-12T04:25:35.414844+00:00"
     }
   },
   "lowchart_deferred": []
