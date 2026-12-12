@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100368,
-  "pending": [],
+  "last_scanned_id": 100370,
+  "pending": [
+    {
+      "id": 100370,
+      "source_post_url": "https://t.me/jirum/100370",
+      "original_purchase_url": "https://link.coupang.com/a/jqgmv4DvWu",
+      "source_text": "19,810원 (아카라이브)\n롯데웰푸드 빅 크런키, 82g, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqgmv4DvWu\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T12:33:25+00:00",
+      "title": "롯데웰푸드 빅 크런키, 82g, 12개",
+      "sale_price_krw": 19810,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ieKcDbyQZJr6cn9JAdHpdhdyNYCluhwTT12itOhh6v6OWdZ3V5VDTaptDl_TGkn2vITaeqTfHoRJY7SpLEgLLRk-wWzjsFwLoWwEbYZ4O7tRW3wLdl7SubzTST1p-44bvQ7HP3Jnk50zp4_Zxr0qfrYWnZxCoFsSPcfaqv9G8r-oQbz-enqUQPO8z6VWkLxtRfH0SKuszPH6BHYaNNQNwADGA8fhvP1f8qTbDqO5XTgtQtXXdz_aTawYMdUd-N8-2Eeaz-y9RJMDWosO6vznLPoDluA9Cl5CgVkaHPabF9su8lRR0dRuaVM3yB35Mi678dYlutPuDkDNM03aWNuBRw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6463,7 +6475,7 @@
       "run_id": "48973159410"
     }
   },
-  "skipped_non_coupang": 2784,
+  "skipped_non_coupang": 2785,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
