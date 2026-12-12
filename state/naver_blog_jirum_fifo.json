@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100427,
-  "pending": [
-    {
-      "id": 100427,
-      "source_message_id": 100427,
-      "source_post_url": "https://t.me/jirum/100427",
-      "original_purchase_url": "https://link.coupang.com/a/jqzNKamqwm",
-      "title": "[쿠팡] 배홍동 막국수 8개",
-      "source_text": "3,600원 (FM코리아)\n[쿠팡] 배홍동 막국수 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqzNKamqwm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-12T17:05:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7511,6 +7500,10 @@
     "100395": {
       "url": "https://blog.naver.com/mw5114/224513967613",
       "at": "2026-12-12T15:14:49.000449+00:00"
+    },
+    "100427": {
+      "url": "https://blog.naver.com/mw5114/224514030771",
+      "at": "2026-12-12T17:10:07.309766+00:00"
     }
   },
   "skipped": {
@@ -9426,12 +9419,7 @@
       "at": "2026-12-12T17:09:16.404464+00:00"
     }
   },
-  "in_flight": {
-    "id": 100427,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49001609524",
-    "at": "2026-12-12T17:09:21.122388+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
