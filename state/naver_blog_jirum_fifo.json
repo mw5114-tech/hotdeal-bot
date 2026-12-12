@@ -3,16 +3,6 @@
   "last_scanned_id": 100220,
   "pending": [
     {
-      "id": 100206,
-      "source_message_id": 100206,
-      "source_post_url": "https://t.me/jirum/100206",
-      "original_purchase_url": "https://link.coupang.com/a/jplWjXWNAO",
-      "title": "폴앤박 고슬 딸기, 250g, 1개",
-      "source_text": "☆특가 4,620원\n폴앤박 고슬 딸기, 250g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jplWjXWNAO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4620,
-      "posted_at_utc": "2026-12-11T23:22:49+00:00"
-    },
-    {
       "id": 100207,
       "source_message_id": 100207,
       "source_post_url": "https://t.me/jirum/100207",
@@ -7359,6 +7349,10 @@
     "100205": {
       "url": "https://blog.naver.com/mw5114/224513246036",
       "at": "2026-12-12T00:20:03.869722+00:00"
+    },
+    "100206": {
+      "url": "https://blog.naver.com/mw5114/224513246775",
+      "at": "2026-12-12T00:21:04.286734+00:00"
     }
   },
   "skipped": {
@@ -9162,12 +9156,7 @@
       "at": "2026-12-11T19:51:15.971865+00:00"
     }
   },
-  "in_flight": {
-    "id": 100206,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48904789793",
-    "at": "2026-12-12T00:20:18.867735+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
