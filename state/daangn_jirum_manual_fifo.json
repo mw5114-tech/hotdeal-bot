@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100231,
-  "pending": [
-    {
-      "id": 100231,
-      "source_post_url": "https://t.me/jirum/100231",
-      "original_purchase_url": "https://link.coupang.com/a/jpsYZtI5p6",
-      "source_text": "12,460원 (아카라이브)\n토레타 무라벨 이온음료, 340ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpsYZtI5p6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T01:02:24+00:00",
-      "title": "토레타 무라벨 이온음료, 340ml, 20개",
-      "sale_price_krw": 12460,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/GBKUuQh1Wo0H4lq5bZx0RiBXAAaiyppAEGNS3CNRWDqheyCYNR1Auu0OPi7KUUXqU25EDLrLpAE0ma3109YjQr3gg0lz6dh1g4yvscweTuJPd0-x6LRV3Kjbur__fumVfYso2o3qnlgDZGkcK7WB1ge451howzC0bN4-EEJ7eoD_ujB1oIe6jbBCfSi5VOkMS_naSzVFzj7dKaYfcXPomLqUebdy_E3vvQ0UjCpe4azLO8UcPGyxxURmpVqMvp8Y5ZaKzIhmbCk2zblIDQwK7jEqCzxolRuu1fAUW05aYX-mcJqSz8ryfY850kGy7ZF5-wIdHBuFL3k9BZueU1sajQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100231,
-    "status": "CLAIMED",
-    "run_id": "48910198737",
-    "at": "2026-12-12T01:04:16.472460+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6108,6 +6091,16 @@
       "vendor_item_id": "93082693153",
       "at": "2026-12-12T01:02:57.001683+00:00",
       "run_id": "48910046911"
+    },
+    "100231": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%86%A0%EB%A0%88%ED%83%80-%EB%AC%B4%EB%9D%BC%EB%B2%A8-%EC%9D%B4%EC%98%A8%EC%9D%8C%EB%A3%8C-340ml-20%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jKaEaYMP?from=write",
+      "posted_at_utc": "2026-12-12T01:02:24+00:00",
+      "product_id": "6959793257",
+      "item_id": "16939061524",
+      "vendor_item_id": "88378292406",
+      "at": "2026-12-12T01:04:37.948845+00:00",
+      "run_id": "48910198737"
     }
   },
   "skipped_non_coupang": 2701,
