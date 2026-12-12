@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100316,
-  "pending": [
-    {
-      "id": 100316,
-      "source_post_url": "https://t.me/jirum/100316",
-      "original_purchase_url": "https://link.coupang.com/a/jpXuPXTYHY",
-      "source_text": "21,900원 (뽐뿌)\n암막 후드 기내용목베개 (21900/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpXuPXTYHY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T08:09:25+00:00",
-      "title": "암막 후드 기내용목베개 (21900/무배)",
-      "sale_price_krw": 21900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IeJq47YkgxCiLXqKogaQ07l7FTJSi4exxglILLYtJEkaSNhJTU6o-ZazJiookcWbXJAv4o_O2PNsLvdlKswPo4iIDZ-NQGMKAV6eCDNdl-NE4Izw855YCBLlYylVQ6zWNCinYzgapg2XkDjjYQljT1bnAckNpkiUD5577xaHwjuzwiZSIT0-AubaZI3ArsberW2NV4-Lq9kUcnz-i0tnfrixR-pz1wQKo9sPl0AqSHi5Uds82mO6fC10aV78vpGiKaHlji8AGzLAeS6gIcGMgxrioCfovQ47ZhuZTyY1ZA6si4TUDDe89X8Nwz4GhzZkfxR-Y2AWDFsMSi6wOKYTzQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100316,
-    "status": "CLAIMED",
-    "run_id": "48950772382",
-    "at": "2026-12-12T08:12:14.511324+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6398,6 +6381,16 @@
       "vendor_item_id": "81744840472",
       "at": "2026-12-12T07:31:11.594377+00:00",
       "run_id": "48947251743"
+    },
+    "100316": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%94%EB%A7%89-%ED%9B%84%EB%93%9C-%EA%B8%B0%EB%82%B4%EC%9A%A9%EB%AA%A9%EB%B2%A0%EA%B0%9C-21900%EB%AC%B4%EB%B0%B0-dpY4y5gj?from=write",
+      "posted_at_utc": "2026-12-12T08:09:25+00:00",
+      "product_id": "9854249627",
+      "item_id": "29515609506",
+      "vendor_item_id": "96422520692",
+      "at": "2026-12-12T08:12:30.540775+00:00",
+      "run_id": "48950772382"
     }
   },
   "skipped_non_coupang": 2749,
