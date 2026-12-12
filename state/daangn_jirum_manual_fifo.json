@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100326,
-  "pending": [],
+  "last_scanned_id": 100340,
+  "pending": [
+    {
+      "id": 100339,
+      "source_post_url": "https://t.me/jirum/100339",
+      "original_purchase_url": "https://link.coupang.com/a/jp4sL9XCM0",
+      "source_text": "☆특가 16,740원\n엘로이 크림치즈 28g × 40개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp4sL9XCM0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T09:45:52+00:00",
+      "title": "엘로이 크림치즈 28g × 40개",
+      "sale_price_krw": 16740
+    },
+    {
+      "id": 100340,
+      "source_post_url": "https://t.me/jirum/100340",
+      "original_purchase_url": "https://link.coupang.com/a/jp4t6J3Psi",
+      "source_text": "☆특가 6,030원\n리츠 샌드위치 크래커 치즈 96g × 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp4t6J3Psi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T09:46:10+00:00",
+      "title": "리츠 샌드위치 크래커 치즈 96g × 6개",
+      "sale_price_krw": 6030
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6393,7 +6412,7 @@
       "run_id": "48950772382"
     }
   },
-  "skipped_non_coupang": 2758,
+  "skipped_non_coupang": 2770,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
