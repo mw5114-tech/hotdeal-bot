@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100340,
-  "pending": [
-    {
-      "id": 100340,
-      "source_post_url": "https://t.me/jirum/100340",
-      "original_purchase_url": "https://link.coupang.com/a/jp4t6J3Psi",
-      "source_text": "☆특가 6,030원\n리츠 샌드위치 크래커 치즈 96g × 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp4t6J3Psi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T09:46:10+00:00",
-      "title": "리츠 샌드위치 크래커 치즈 96g × 6개",
-      "sale_price_krw": 6030,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797069271,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8169416991",
-          "item_id": "11930414938"
-        },
-        "run_id": "48959556832"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7247,5 +7225,27 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100340,
+      "source_post_url": "https://t.me/jirum/100340",
+      "original_purchase_url": "https://link.coupang.com/a/jp4t6J3Psi",
+      "source_text": "☆특가 6,030원\n리츠 샌드위치 크래커 치즈 96g × 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp4t6J3Psi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T09:46:10+00:00",
+      "title": "리츠 샌드위치 크래커 치즈 96g × 6개",
+      "sale_price_krw": 6030,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797069686,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8169416991",
+          "item_id": "11930414938"
+        },
+        "run_id": "48960229810"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
