@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100317,
-  "pending": [],
+  "last_scanned_id": 100325,
+  "pending": [
+    {
+      "id": 100325,
+      "source_post_url": "https://t.me/jirum/100325",
+      "original_purchase_url": "https://link.coupang.com/a/jp0VxKiUVg",
+      "source_text": "9,000원 (FM코리아)\n[쿠팡] 팔도 비빔면, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp0VxKiUVg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T08:57:25+00:00",
+      "title": "[쿠팡] 팔도 비빔면, 15개",
+      "sale_price_krw": 9000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/L7eQTCIzWxix-LS4N9V_BDVk3jbbx4NcTQbIY3t2EI6d9OFEBvvp6e87FlhBMWMtfOua9EfQ165T9GSZOYy8tVi9olFIVz4CUuX6lShm3aOQ3pwTxk42DfgE-jB91cyLS0zCC8tkwBlqfgsl7gnfY6Q90UQ0gVGR6DGBDJl3YF_uqHd2G5E27SMY_a4d8d7LihOWtomlTunIgCpoXeoRUP50U5OQQb2k6-_xHRMroNj41qEZDga6XzurTB25jE5P7Kqd3ltyT90upRwmd4MqvBxf84fS_kEszNEx86Gc_YZBvq0nZnRWwFyrkvRppCi8ZV9vpFsDTRtW40hjF3ZCAg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3357,7 +3369,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1671,
+  "skipped_non_coupang": 1678,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5423,6 +5435,13 @@
       "source_title": "다향 1등급 훈제오리, 300g, 2개",
       "posted_at_utc": "2026-12-11T23:18:45+00:00",
       "at": "2026-12-12T00:18:58.946024+00:00"
+    },
+    "100311": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100311",
+      "source_title": "120개1개.가격 6",
+      "posted_at_utc": "2026-12-12T07:30:11+00:00",
+      "at": "2026-12-12T08:58:17.801108+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -11651,27 +11670,5 @@
       "at": "2026-12-12T08:18:38.723571+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100311,
-      "source_post_url": "https://t.me/jirum/100311",
-      "original_purchase_url": "https://link.coupang.com/a/jpULDJu7um",
-      "source_text": "☆특가 470원\n120개1개.가격 6\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpULDJu7um\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T07:30:11+00:00",
-      "title": "120개1개.가격 6",
-      "sale_price_krw": 470,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797061462,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9616382867",
-          "item_id": "28713657565"
-        },
-        "run_id": "48947978218"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
