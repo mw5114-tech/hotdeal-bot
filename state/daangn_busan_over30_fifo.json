@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100227,
+  "last_scanned_id": 100229,
   "pending": [
     {
       "id": 100225,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/EBz4FHZ2-WKOIAVk30FJlFYQ3y-itr3A1LwTh0MX3dm99MujeRY6TTu6xsJnsKQmlPcAJKyZEEp1GS6V7VrKcCGUvTWjqlduR5phwczc5owWI-uK7sk43ZsOP9AmkFzh9QQZgBKbz5C6r_20GoltKn_ZrmGXCvCpO0J8sIlPJFwr5Ti_eLONSJwATz8gPof3j8T_5ujhi1ot84eQ2wd_hXixBNzUluXq0cXYrpNWOFBrcVEiCebmd_D4Ahc8ZvwNMV54fSs75hACvhaIptIDNblUUpy6qyuwZN-r1GHETwAU44Qi3vJ2vKr7xST7csa6DfkJLRUVmPb7lHoZWYV0cw.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100229,
+      "source_post_url": "https://t.me/jirum/100229",
+      "original_purchase_url": "https://link.coupang.com/a/jpsLHLrmh2",
+      "source_text": "5,800원 (아카라이브)\n콜루시 통밀 크래커, 250g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpsLHLrmh2\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T00:59:25+00:00",
+      "title": "콜루시 통밀 크래커, 250g, 2개",
+      "sale_price_krw": 5800,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/J8gkwHfKbSiT86B9h62bLG23pvfevGAXzwRGbnsP1ncdrprWbr-ZCo1JmLBmTQ9LqAp2q_JtCjsMPuWJ4pM4NacxQmzeNXGqS65ooKi1FDEPMBDlHd2qI9JXrHpXQWsWDq6ZuIUGmzqeCn0vMhT6-aE3_-LCM4IjrkCwA6gKRQ7J5CQlye9tD7g3kk2LHPW5R-qjB5Ofiig3r2uc5oJyP0JrpGRKhz36OdkTwdMCMndq88IiGJgS1lvA1dBf_t9CwyHfZorLvVipmupLhLMKDMoWxCzHtDeePLyffVST9kExbrJGgn4QccDZTaMiOWUYSDFt1PTAvf5MvZzDKaGXXg.jpg"
     }
   ],
   "in_flight": null,
@@ -3337,7 +3348,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1621,
+  "skipped_non_coupang": 1622,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
