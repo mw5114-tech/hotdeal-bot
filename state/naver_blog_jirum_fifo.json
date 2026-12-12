@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100279,
-  "pending": [
-    {
-      "id": 100279,
-      "source_message_id": 100279,
-      "source_post_url": "https://t.me/jirum/100279",
-      "original_purchase_url": "https://link.coupang.com/a/jpF8A6flDw",
-      "title": "덴마크 락토프리 크리미 카라멜라떼 250ml 12개",
-      "source_text": "☆특가 12,910원\n덴마크 락토프리 크리미 카라멜라떼 250ml 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpF8A6flDw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12910,
-      "posted_at_utc": "2026-12-12T04:05:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7411,6 +7400,10 @@
     "100278": {
       "url": "https://blog.naver.com/mw5114/224513430941",
       "at": "2026-12-12T04:09:59.720207+00:00"
+    },
+    "100279": {
+      "url": "https://blog.naver.com/mw5114/224513431902",
+      "at": "2026-12-12T04:11:05.532187+00:00"
     }
   },
   "skipped": {
@@ -9224,12 +9217,7 @@
       "at": "2026-12-12T01:31:11.677274+00:00"
     }
   },
-  "in_flight": {
-    "id": 100279,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48928800657",
-    "at": "2026-12-12T04:10:17.117015+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
