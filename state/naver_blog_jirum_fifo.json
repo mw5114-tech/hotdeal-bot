@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100272,
-  "pending": [
-    {
-      "id": 100272,
-      "source_message_id": 100272,
-      "source_post_url": "https://t.me/jirum/100272",
-      "original_purchase_url": "https://link.coupang.com/a/jpEDewWjrE",
-      "title": "[쿠팡] 리코스나쵸칩454g+소스2개",
-      "source_text": "7,290원 (FM코리아)\n[쿠팡] 리코스나쵸칩454g+소스2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpEDewWjrE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7290,
-      "posted_at_utc": "2026-12-12T03:45:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7391,6 +7380,10 @@
     "100270": {
       "url": "https://blog.naver.com/mw5114/224513406887",
       "at": "2026-12-12T03:38:40.055003+00:00"
+    },
+    "100272": {
+      "url": "https://blog.naver.com/mw5114/224513413730",
+      "at": "2026-12-12T03:47:40.217224+00:00"
     }
   },
   "skipped": {
@@ -9204,12 +9197,7 @@
       "at": "2026-12-12T01:31:11.677274+00:00"
     }
   },
-  "in_flight": {
-    "id": 100272,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48926958539",
-    "at": "2026-12-12T03:46:52.860759+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
