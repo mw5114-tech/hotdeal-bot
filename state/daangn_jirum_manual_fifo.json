@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100276,
-  "pending": [
-    {
-      "id": 100276,
-      "source_post_url": "https://t.me/jirum/100276",
-      "original_purchase_url": "https://link.coupang.com/a/jpFIOYUItU",
-      "source_text": "☆특가 10,080원\n빙그레 메로나맛 우유 240ml 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpFIOYUItU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:59:39+00:00",
-      "title": "빙그레 메로나맛 우유 240ml 12개",
-      "sale_price_krw": 10080
-    }
-  ],
-  "in_flight": {
-    "id": 100276,
-    "status": "CLAIMED",
-    "run_id": "48928303829",
-    "at": "2026-12-12T04:01:47.498889+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6246,6 +6231,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T03:59:18.087089+00:00",
       "run_id": "48928061565"
+    },
+    "100276": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%99%EA%B7%B8%EB%A0%88-%EB%A9%94%EB%A1%9C%EB%82%98%EB%A7%9B-%EC%9A%B0%EC%9C%A0-240ml-12%EA%B0%9C-40%ED%95%A0%EC%9D%B8-j8a189qA?from=write",
+      "posted_at_utc": "2026-12-12T03:59:39+00:00",
+      "product_id": "7209453906",
+      "item_id": "19977725449",
+      "vendor_item_id": "92307758374",
+      "at": "2026-12-12T04:02:06.403978+00:00",
+      "run_id": "48928303829"
     }
   },
   "skipped_non_coupang": 2730,
