@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100444,
-  "pending": [],
+  "last_scanned_id": 100446,
+  "pending": [
+    {
+      "id": 100445,
+      "source_post_url": "https://t.me/jirum/100445",
+      "original_purchase_url": "https://link.coupang.com/a/jq3e2dqiVo",
+      "source_text": "14,990원 (아카라이브)\n파워에이드 제로, 600ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3e2dqiVo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T23:57:25+00:00",
+      "title": "파워에이드 제로, 600ml, 20개",
+      "sale_price_krw": 14990,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/vJgGL-DoHZVIkOzX2lHa3NP1zr2NHIW0LNyn0tl18zE2GvaqBM8Iw2eoYMghlzVH5vFHVmCko1H9MaSriCTAYXnrqSaOn184QOEOTFAlKjh2c4RneiCLglW0-i1_7RWbu6-GBBoC6omY861qokxzFXJ1nvkhNQOoVST6W1MOwj6x3S5FF27MeXlxV5bCGQikdKOz_raez2dp9plzyZNnYZwGEoVKKha8TjK5Gis0ZBMTUuJaxgLG5kI7ifoe0w1pLbofi2j65XS8YW_hLAaahCAYcskRCxmDosVgHIrQfuD_zv-GKvBqiN9gQS5CQttiPE9rB3KWELT5LL1l_iHilQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6583,7 +6595,7 @@
       "run_id": "49042325717"
     }
   },
-  "skipped_non_coupang": 2839,
+  "skipped_non_coupang": 2840,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
