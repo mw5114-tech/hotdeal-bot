@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100255,
-  "pending": [
-    {
-      "id": 100253,
-      "source_message_id": 100253,
-      "source_post_url": "https://t.me/jirum/100253",
-      "original_purchase_url": "https://link.coupang.com/a/jpxTUeLEbY",
-      "title": "뽀로로 아이스크림 가게 놀이",
-      "source_text": "☆특가 28,410원\n뽀로로 아이스크림 가게 놀이\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpxTUeLEbY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 28410,
-      "posted_at_utc": "2026-12-12T02:10:12+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7371,6 +7360,10 @@
     "100252": {
       "url": "https://blog.naver.com/mw5114/224513329243",
       "at": "2026-12-12T02:06:07.441055+00:00"
+    },
+    "100253": {
+      "url": "https://blog.naver.com/mw5114/224513335069",
+      "at": "2026-12-12T02:12:26.678383+00:00"
     }
   },
   "skipped": {
@@ -9184,12 +9177,7 @@
       "at": "2026-12-12T01:31:11.677274+00:00"
     }
   },
-  "in_flight": {
-    "id": 100253,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48917563608",
-    "at": "2026-12-12T02:11:39.873475+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
