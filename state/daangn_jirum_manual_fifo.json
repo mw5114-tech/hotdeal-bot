@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100298,
-  "pending": [
-    {
-      "id": 100298,
-      "source_post_url": "https://t.me/jirum/100298",
-      "original_purchase_url": "https://link.coupang.com/a/jpQqb9y1fg",
-      "source_text": "☆특가 8,990원\n맛 병아리콩 20p, 400g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpQqb9y1fg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T06:29:22+00:00",
-      "title": "맛 병아리콩 20p, 400g, 1개",
-      "sale_price_krw": 8990
-    }
-  ],
-  "in_flight": {
-    "id": 100298,
-    "status": "CLAIMED",
-    "run_id": "48941864022",
-    "at": "2026-12-12T06:33:48.839852+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6336,6 +6321,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T05:27:53.670816+00:00",
       "run_id": "48936234830"
+    },
+    "100298": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%80%EB%8B%B9-%EA%B3%A0%EC%8B%9D%EC%9D%B4%EC%84%AC%EC%9C%A0-%EB%A7%9B-%EB%B3%91%EC%95%84%EB%A6%AC%EC%BD%A9-20p-400g-1%EA%B0%9C-daD95v8P?from=write",
+      "posted_at_utc": "2026-12-12T06:29:22+00:00",
+      "product_id": "9793883596",
+      "item_id": "29323933799",
+      "vendor_item_id": null,
+      "at": "2026-12-12T06:34:04.756909+00:00",
+      "run_id": "48941864022"
     }
   },
   "skipped_non_coupang": 2740,
