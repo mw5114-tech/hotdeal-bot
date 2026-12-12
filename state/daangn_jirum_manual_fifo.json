@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100289,
-  "pending": [
-    {
-      "id": 100289,
-      "source_post_url": "https://t.me/jirum/100289",
-      "original_purchase_url": "https://link.coupang.com/a/jpLUbNr4bA",
-      "source_text": "☆특가 7,030원\n오션스프레이 크랜베리 주스, 3L, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpLUbNr4bA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T05:26:10+00:00",
-      "title": "오션스프레이 크랜베리 주스, 3L, 1개",
-      "sale_price_krw": 7030
-    }
-  ],
-  "in_flight": {
-    "id": 100289,
-    "status": "CLAIMED",
-    "run_id": "48936234830",
-    "at": "2026-12-12T05:27:33.738413+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6326,6 +6311,16 @@
       "vendor_item_id": "91059584352",
       "at": "2026-12-12T05:25:56.275217+00:00",
       "run_id": "48936056356"
+    },
+    "100289": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EC%85%98%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4-%ED%81%AC%EB%9E%9C%EB%B2%A0%EB%A6%AC-%EC%A3%BC%EC%8A%A4-3L-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A4n4712d?from=write",
+      "posted_at_utc": "2026-12-12T05:26:10+00:00",
+      "product_id": "1650628",
+      "item_id": "15272570913",
+      "vendor_item_id": null,
+      "at": "2026-12-12T05:27:53.670816+00:00",
+      "run_id": "48936234830"
     }
   },
   "skipped_non_coupang": 2735,
