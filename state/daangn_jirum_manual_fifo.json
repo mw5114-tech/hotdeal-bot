@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100446,
-  "pending": [
-    {
-      "id": 100445,
-      "source_post_url": "https://t.me/jirum/100445",
-      "original_purchase_url": "https://link.coupang.com/a/jq3e2dqiVo",
-      "source_text": "14,990원 (아카라이브)\n파워에이드 제로, 600ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3e2dqiVo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T23:57:25+00:00",
-      "title": "파워에이드 제로, 600ml, 20개",
-      "sale_price_krw": 14990,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/vJgGL-DoHZVIkOzX2lHa3NP1zr2NHIW0LNyn0tl18zE2GvaqBM8Iw2eoYMghlzVH5vFHVmCko1H9MaSriCTAYXnrqSaOn184QOEOTFAlKjh2c4RneiCLglW0-i1_7RWbu6-GBBoC6omY861qokxzFXJ1nvkhNQOoVST6W1MOwj6x3S5FF27MeXlxV5bCGQikdKOz_raez2dp9plzyZNnYZwGEoVKKha8TjK5Gis0ZBMTUuJaxgLG5kI7ifoe0w1pLbofi2j65XS8YW_hLAaahCAYcskRCxmDosVgHIrQfuD_zv-GKvBqiN9gQS5CQttiPE9rB3KWELT5LL1l_iHilQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100445,
-    "status": "CLAIMED",
-    "run_id": "49043004076",
-    "at": "2026-12-12T23:58:37.870688+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6598,6 +6581,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T23:51:06.862244+00:00",
       "run_id": "49042325717"
+    },
+    "100445": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%9B%8C%EC%97%90%EC%9D%B4%EB%93%9C-%EC%A0%9C%EB%A1%9C-600ml-20%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dpYxJ30j?from=write",
+      "posted_at_utc": "2026-12-12T23:57:25+00:00",
+      "product_id": "7168704316",
+      "item_id": "15509101",
+      "vendor_item_id": "90861125615",
+      "at": "2026-12-12T23:58:59.110674+00:00",
+      "run_id": "49043004076"
     }
   },
   "skipped_non_coupang": 2840,
