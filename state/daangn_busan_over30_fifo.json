@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100316,
-  "pending": [
-    {
-      "id": 100316,
-      "source_post_url": "https://t.me/jirum/100316",
-      "original_purchase_url": "https://link.coupang.com/a/jpXuPXTYHY",
-      "source_text": "21,900원 (뽐뿌)\n암막 후드 기내용목베개 (21900/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpXuPXTYHY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T08:09:25+00:00",
-      "title": "암막 후드 기내용목베개 (21900/무배)",
-      "sale_price_krw": 21900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IeJq47YkgxCiLXqKogaQ07l7FTJSi4exxglILLYtJEkaSNhJTU6o-ZazJiookcWbXJAv4o_O2PNsLvdlKswPo4iIDZ-NQGMKAV6eCDNdl-NE4Izw855YCBLlYylVQ6zWNCinYzgapg2XkDjjYQljT1bnAckNpkiUD5577xaHwjuzwiZSIT0-AubaZI3ArsberW2NV4-Lq9kUcnz-i0tnfrixR-pz1wQKo9sPl0AqSHi5Uds82mO6fC10aV78vpGiKaHlji8AGzLAeS6gIcGMgxrioCfovQ47ZhuZTyY1ZA6si4TUDDe89X8Nwz4GhzZkfxR-Y2AWDFsMSi6wOKYTzQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11676,6 +11664,30 @@
           "item_id": "28713657565"
         },
         "run_id": "48947978218"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100316,
+      "source_post_url": "https://t.me/jirum/100316",
+      "original_purchase_url": "https://link.coupang.com/a/jpXuPXTYHY",
+      "source_text": "21,900원 (뽐뿌)\n암막 후드 기내용목베개 (21900/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpXuPXTYHY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T08:09:25+00:00",
+      "title": "암막 후드 기내용목베개 (21900/무배)",
+      "sale_price_krw": 21900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/IeJq47YkgxCiLXqKogaQ07l7FTJSi4exxglILLYtJEkaSNhJTU6o-ZazJiookcWbXJAv4o_O2PNsLvdlKswPo4iIDZ-NQGMKAV6eCDNdl-NE4Izw855YCBLlYylVQ6zWNCinYzgapg2XkDjjYQljT1bnAckNpkiUD5577xaHwjuzwiZSIT0-AubaZI3ArsberW2NV4-Lq9kUcnz-i0tnfrixR-pz1wQKo9sPl0AqSHi5Uds82mO6fC10aV78vpGiKaHlji8AGzLAeS6gIcGMgxrioCfovQ47ZhuZTyY1ZA6si4TUDDe89X8Nwz4GhzZkfxR-Y2AWDFsMSi6wOKYTzQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797063409,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9854249627",
+          "item_id": "29515609506",
+          "vendor_item_id": "96422520692"
+        },
+        "run_id": "48950772382"
       },
       "photo_prepare_failure_count": 1
     }
