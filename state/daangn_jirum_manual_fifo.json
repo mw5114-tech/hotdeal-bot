@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100429,
-  "pending": [],
+  "last_scanned_id": 100433,
+  "pending": [
+    {
+      "id": 100433,
+      "source_post_url": "https://t.me/jirum/100433",
+      "original_purchase_url": "https://link.coupang.com/a/jqYMqOy6lU",
+      "source_text": "☆특가 16,860원 (23.4% 할인)\n손바닥 사운드북 고래야 놀자\n📌 가격 현황\n- 정상가: 22,000원\n- 할인: 5,140원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqYMqOy6lU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T22:53:57+00:00",
+      "title": "손바닥 사운드북 고래야 놀자",
+      "sale_price_krw": 16860
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6523,7 +6533,7 @@
       "run_id": "49001609524"
     }
   },
-  "skipped_non_coupang": 2833,
+  "skipped_non_coupang": 2836,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
