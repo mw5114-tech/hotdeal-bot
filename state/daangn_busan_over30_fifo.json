@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100425,
-  "pending": [
-    {
-      "id": 100425,
-      "source_post_url": "https://t.me/jirum/100425",
-      "original_purchase_url": "https://link.coupang.com/a/jqx5joHRp6",
-      "source_text": "9,370원 (어미새)\n풀무원 알리오 올리오 파스타 144g 10개 9,370원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqx5joHRp6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T16:41:28+00:00",
-      "title": "풀무원 알리오 올리오 파스타 144g 10개",
-      "sale_price_krw": 9370,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/F3ozd_0My25Aorq7LuMH5cy1-61wQOwM26wWkGAGOVsbJYS9lEWmcoQUnp2JkhthaBX-grkRDG6sbk2AviCrRWR98BHjLFdhGpIrRH9uIweQBt7CE9GlUpPgZrCZ8HtRY4AIXDIeagGPhVvgDBoyWlhbC3wAryltro7EmNrJl1Wm7DE9l9YEP--yWpo8yfC22rk4M83DM0BQqjyekzhSjr5wS8fO_g8dmAIkQKlxkSNHqpI89bFMI93axiXbxD-x_SwCdyNhMXHKphpVOOdPrlLV4ItoiW_xY7McN46FIoYQ2bB_aJ5ON-Ja_A2khoz5lx4-BccVRDP6Lii8cThh8w.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797094116,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7240127905",
-          "item_id": "29306310286",
-          "vendor_item_id": "96221636190"
-        },
-        "run_id": "48999135564"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -11847,5 +11822,30 @@
       "at": "2026-12-12T15:14:03.344742+00:00"
     }
   },
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100425,
+      "source_post_url": "https://t.me/jirum/100425",
+      "original_purchase_url": "https://link.coupang.com/a/jqx5joHRp6",
+      "source_text": "9,370원 (어미새)\n풀무원 알리오 올리오 파스타 144g 10개 9,370원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqx5joHRp6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T16:41:28+00:00",
+      "title": "풀무원 알리오 올리오 파스타 144g 10개",
+      "sale_price_krw": 9370,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/F3ozd_0My25Aorq7LuMH5cy1-61wQOwM26wWkGAGOVsbJYS9lEWmcoQUnp2JkhthaBX-grkRDG6sbk2AviCrRWR98BHjLFdhGpIrRH9uIweQBt7CE9GlUpPgZrCZ8HtRY4AIXDIeagGPhVvgDBoyWlhbC3wAryltro7EmNrJl1Wm7DE9l9YEP--yWpo8yfC22rk4M83DM0BQqjyekzhSjr5wS8fO_g8dmAIkQKlxkSNHqpI89bFMI93axiXbxD-x_SwCdyNhMXHKphpVOOdPrlLV4ItoiW_xY7McN46FIoYQ2bB_aJ5ON-Ja_A2khoz5lx4-BccVRDP6Lii8cThh8w.jpg",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797094500,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7240127905",
+          "item_id": "29306310286",
+          "vendor_item_id": "96221636190"
+        },
+        "run_id": "48999820077"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
