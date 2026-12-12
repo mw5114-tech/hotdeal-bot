@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100247,
-  "pending": [
-    {
-      "id": 100247,
-      "source_message_id": 100247,
-      "source_post_url": "https://t.me/jirum/100247",
-      "original_purchase_url": "https://link.coupang.com/a/jpwteT22pM",
-      "title": "써모스 플+스 반반 보온도시락 TKLG-1000",
-      "source_text": "☆특가 35,010원 (29.0% 할인)\n써모스 플+스 반반 보온도시락 TKLG-1000\n📌 가격 현황\n- 정상가: 49,310원\n- 할인: 14,300원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpwteT22pM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 35010,
-      "posted_at_utc": "2026-12-12T01:50:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7359,6 +7348,10 @@
     "100245": {
       "url": "https://blog.naver.com/mw5114/224513309302",
       "at": "2026-12-12T01:43:44.936667+00:00"
+    },
+    "100247": {
+      "url": "https://blog.naver.com/mw5114/224513316697",
+      "at": "2026-12-12T01:51:57.990470+00:00"
     }
   },
   "skipped": {
@@ -9172,12 +9165,7 @@
       "at": "2026-12-12T01:31:11.677274+00:00"
     }
   },
-  "in_flight": {
-    "id": 100247,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48915419638",
-    "at": "2026-12-12T01:51:09.942995+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
