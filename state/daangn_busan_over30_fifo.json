@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100308,
-  "pending": [],
+  "last_scanned_id": 100310,
+  "pending": [
+    {
+      "id": 100310,
+      "source_post_url": "https://t.me/jirum/100310",
+      "original_purchase_url": "https://link.coupang.com/a/jpUDCiksOy",
+      "source_text": "11,950원 (아카라이브)\n하늘보리 에코 무라벨, 1.5L, 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpUDCiksOy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T07:29:24+00:00",
+      "title": "하늘보리 에코 무라벨, 1.5L, 12개",
+      "sale_price_krw": 11950,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/hoJsJHuZMXWj7FhqQTMssgRdJVpKH0wnPAnhlddRwHu10PV2tyezTpZ2mKHiuKRlZ1zoZdFrA9wpDbduz0o03AbkfBwj4vfc7ZU5bpK6oJLw8V-nYPPyO85CkESTuxxVVKE6zCMIQ71GKEu55W7wlqqWYUq71VwaayyZJfNP6ht9FtW3FnVOeqavnSjNODtbNe2bsMng_KRYMUZMz1atMZfGW-kRoL2kmqBGKfg_t8yp0xt6FBFHJi-ZsRySd8_1y0SnvHdmoHOwPH5TylEfl6rpyi7wF4t2qOXJBmulY3fpeowwVQLOyeV78ms078kGukLN8Q-gUxfVWxRbi4pBig.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3357,7 +3369,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1666,
+  "skipped_non_coupang": 1667,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
