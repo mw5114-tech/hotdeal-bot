@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100348,
-  "pending": [
-    {
-      "id": 100348,
-      "source_message_id": 100348,
-      "source_post_url": "https://t.me/jirum/100348",
-      "original_purchase_url": "https://link.coupang.com/a/jp7MV5e7oG",
-      "title": "타바스코 핫소스 150ml",
-      "source_text": "☆특가 6,730원 (27.0% 할인)\n타바스코 핫소스 150ml\n📌 가격 현황\n- 정상가: 9,219원\n- 할인: 2,489원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp7MV5e7oG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6730,
-      "posted_at_utc": "2026-12-12T10:32:24+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9416,6 +9405,29 @@
         },
         "run_id": "48961426833"
       }
+    },
+    {
+      "id": 100348,
+      "source_message_id": 100348,
+      "source_post_url": "https://t.me/jirum/100348",
+      "original_purchase_url": "https://link.coupang.com/a/jp7MV5e7oG",
+      "title": "타바스코 핫소스 150ml",
+      "source_text": "☆특가 6,730원 (27.0% 할인)\n타바스코 핫소스 150ml\n📌 가격 현황\n- 정상가: 9,219원\n- 할인: 2,489원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jp7MV5e7oG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6730,
+      "posted_at_utc": "2026-12-12T10:32:24+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797071965,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "177233",
+          "item_id": "27958659466",
+          "vendor_item_id": "3000043290"
+        },
+        "run_id": "48963754262"
+      },
+      "photo_prepare_failure_count": 1
     }
   ],
   "naver_auth_block": {
