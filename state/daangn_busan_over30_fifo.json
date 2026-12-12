@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100270,
-  "pending": [],
+  "last_scanned_id": 100272,
+  "pending": [
+    {
+      "id": 100272,
+      "source_post_url": "https://t.me/jirum/100272",
+      "original_purchase_url": "https://link.coupang.com/a/jpEDewWjrE",
+      "source_text": "7,290원 (FM코리아)\n[쿠팡] 리코스나쵸칩454g+소스2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpEDewWjrE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T03:45:25+00:00",
+      "title": "[쿠팡] 리코스나쵸칩454g+소스2개",
+      "sale_price_krw": 7290,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/O3DBUwTunDmvpMmsM-Gz_43vcsC8bUd0Uythfie5fX1tMpDzIisGULmZ_WIUNvCVBY55qRtkQr9CVWeuvxkRyBYkzMMhwItwrFg9amgWRkC0dZGssjbUoHx5WhHOI_UQH_TX2AgtUDCs25IEhBnAmjMmhF2mJmsLLgNlXc3fTLkJyEm_hWa2H1O3a_GNdgP-7KI5hYomK9Ghk07YrbPH7vehjS3bcaNbGB-yWwx9Kk2SKAL_Qo5JawJOsfm_a4fhwQLXvyYvBp6W3ZH2fUA_hNQSuDGEGOixKBriwSSOh_2Hxo5-UdzNFIjNGPr9P8GiY96e8eijItrWSYpFn5opPg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3335,7 +3347,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1649,
+  "skipped_non_coupang": 1650,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
