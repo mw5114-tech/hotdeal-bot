@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100269,
-  "pending": [
-    {
-      "id": 100269,
-      "source_post_url": "https://t.me/jirum/100269",
-      "original_purchase_url": "https://link.coupang.com/a/jpDzKlhZsG",
-      "source_text": "👍대박 8,300원 (35.0% 할인)\n폴메디슨 키즈 아토 표백제 + 계량스푼 세트\n📌 가격 현황\n- 정상가: 12,769원\n- 할인: 4,469원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpDzKlhZsG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T03:29:37+00:00",
-      "title": "폴메디슨 키즈 아토 표백제 + 계량스푼 세트",
-      "sale_price_krw": 8300
-    }
-  ],
-  "in_flight": {
-    "id": 100269,
-    "status": "CLAIMED",
-    "run_id": "48925469970",
-    "at": "2026-12-12T03:31:19.463366+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6206,6 +6191,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T03:30:10.280589+00:00",
       "run_id": "48925341900"
+    },
+    "100269": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%B4%EB%A9%94%EB%94%94%EC%8A%A8-%ED%82%A4%EC%A6%88-%EC%95%84%ED%86%A0-%ED%91%9C%EB%B0%B1%EC%A0%9C-%EA%B3%84%EB%9F%89%EC%8A%A4%ED%91%BC-%EC%84%B8%ED%8A%B8-1kg-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dE3V8R9A?from=write",
+      "posted_at_utc": "2026-12-12T03:29:37+00:00",
+      "product_id": "7608447802",
+      "item_id": "20144371346",
+      "vendor_item_id": "77953378940",
+      "at": "2026-12-12T03:31:39.418315+00:00",
+      "run_id": "48925469970"
     }
   },
   "skipped_non_coupang": 2728,
