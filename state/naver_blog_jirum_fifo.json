@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100444,
-  "pending": [],
+  "last_scanned_id": 100446,
+  "pending": [
+    {
+      "id": 100445,
+      "source_message_id": 100445,
+      "source_post_url": "https://t.me/jirum/100445",
+      "original_purchase_url": "https://link.coupang.com/a/jq3e2dqiVo",
+      "title": "파워에이드 제로, 600ml, 20개",
+      "source_text": "14,990원 (아카라이브)\n파워에이드 제로, 600ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3e2dqiVo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14990,
+      "posted_at_utc": "2026-12-12T23:57:25+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9451,6 +9462,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-12T23:38:31.268163+00:00"
+    },
+    "100433": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-12T23:58:07.749315+00:00"
     }
   },
   "in_flight": null,
@@ -9487,30 +9502,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100433,
-      "source_message_id": 100433,
-      "source_post_url": "https://t.me/jirum/100433",
-      "original_purchase_url": "https://link.coupang.com/a/jqYMqOy6lU",
-      "title": "손바닥 사운드북 고래야 놀자",
-      "source_text": "☆특가 16,860원 (23.4% 할인)\n손바닥 사운드북 고래야 놀자\n📌 가격 현황\n- 정상가: 22,000원\n- 할인: 5,140원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqYMqOy6lU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16860,
-      "posted_at_utc": "2026-12-12T22:53:57+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797116865,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1321447693",
-          "item_id": "2342542947"
-        },
-        "run_id": "49037617540"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
