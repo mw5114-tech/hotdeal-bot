@@ -3,15 +3,6 @@
   "last_scanned_id": 100220,
   "pending": [
     {
-      "id": 100205,
-      "source_post_url": "https://t.me/jirum/100205",
-      "original_purchase_url": "https://link.coupang.com/a/jplM7XFLFY",
-      "source_text": "☆특가 14,430원\n외갓집 진심 육개장 (냉동) 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jplM7XFLFY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-11T23:20:45+00:00",
-      "title": "외갓집 진심 육개장 (냉동) 4개",
-      "sale_price_krw": 14430
-    },
-    {
       "id": 100206,
       "source_post_url": "https://t.me/jirum/100206",
       "original_purchase_url": "https://link.coupang.com/a/jplWjXWNAO",
@@ -77,12 +68,7 @@
       "sale_price_krw": 6120
     }
   ],
-  "in_flight": {
-    "id": 100205,
-    "status": "CLAIMED",
-    "run_id": "48904789793",
-    "at": "2026-12-12T00:19:13.183798+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6051,6 +6037,16 @@
       "vendor_item_id": null,
       "at": "2026-12-11T23:18:54.411672+00:00",
       "run_id": "48896646480"
+    },
+    "100205": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%99%B8%EA%B0%93%EC%A7%91-%EC%A7%84%EC%8B%AC-%EC%9C%A1%EA%B0%9C%EC%9E%A5-%EB%83%89%EB%8F%99-600g-4%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dE3Vby9A?from=write",
+      "posted_at_utc": "2026-12-11T23:20:45+00:00",
+      "product_id": "251108024",
+      "item_id": "792445939",
+      "vendor_item_id": null,
+      "at": "2026-12-12T00:19:32.590909+00:00",
+      "run_id": "48904789793"
     }
   },
   "skipped_non_coupang": 2696,
