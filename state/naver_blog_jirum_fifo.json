@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100221,
-  "pending": [
-    {
-      "id": 100221,
-      "source_message_id": 100221,
-      "source_post_url": "https://t.me/jirum/100221",
-      "original_purchase_url": "https://link.coupang.com/a/jppZGrpOoK",
-      "title": "널담 고단백 배꼽 베이글 플레인 (냉동), 18개, 140g",
-      "source_text": "☆특가 14,850원\n널담 고단백 배꼽 베이글 플레인 (냉동), 18개, 140g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jppZGrpOoK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14850,
-      "posted_at_utc": "2026-12-12T00:19:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7327,6 +7316,10 @@
     "100220": {
       "url": "https://blog.naver.com/mw5114/224513251110",
       "at": "2026-12-12T00:27:30.165412+00:00"
+    },
+    "100221": {
+      "url": "https://blog.naver.com/mw5114/224513251887",
+      "at": "2026-12-12T00:28:34.449699+00:00"
     }
   },
   "skipped": {
@@ -9130,12 +9123,7 @@
       "at": "2026-12-11T19:51:15.971865+00:00"
     }
   },
-  "in_flight": {
-    "id": 100221,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48904951945",
-    "at": "2026-12-12T00:27:47.049244+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
