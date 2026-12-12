@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100374,
-  "pending": [
-    {
-      "id": 100374,
-      "source_post_url": "https://t.me/jirum/100374",
-      "original_purchase_url": "https://link.coupang.com/a/jqh4YhAlTo",
-      "source_text": "19,270원 (어미새)\n쵸코하임, 284g, 6개 19,270원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqh4YhAlTo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T12:57:25+00:00",
-      "title": "쵸코하임, 284g, 6개",
-      "sale_price_krw": 19270,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/O60wKMnxSPNJL9EmAZRXTMrUbwkvVA_cBUVc2BfHVVhdmtLN-K9YA_GMXfBNzMGgRJrprSFEh4p3_-YEGt-6eIricJ0auxtPHo-Iwfkp2NwBGtVHHW0ObSKcqcB3hZLekWKVLoawVnYJ35vzT2ixw6TU1mkcozqLSFKOu3oquxEqdG6Gz07qlRr5RqEq0EAK6OU2A_yHOLDexuUiwZo6iuPVL8hhDGlrSk1R5RO0ogDic083ac5EA_U-r5NtPlxFtLCGXR7tBgMhNLME8wu0Kyz7keMD7GoyuR5y3H49dbWfuddjlGba62VJuF_rwqlXzg62NZeADImyPalBKcQ-3w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100374,
-    "status": "CLAIMED",
-    "run_id": "48976979387",
-    "at": "2026-12-12T12:58:43.620625+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6478,6 +6461,16 @@
       "vendor_item_id": null,
       "at": "2026-12-12T12:17:42.325103+00:00",
       "run_id": "48973159410"
+    },
+    "100374": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B5%B8%EC%BD%94%ED%95%98%EC%9E%84-284g-6%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PBzmx71P?from=write",
+      "posted_at_utc": "2026-12-12T12:57:25+00:00",
+      "product_id": "7699389578",
+      "item_id": "18038869020",
+      "vendor_item_id": "85193229571",
+      "at": "2026-12-12T12:59:04.304446+00:00",
+      "run_id": "48976979387"
     }
   },
   "skipped_non_coupang": 2788,
