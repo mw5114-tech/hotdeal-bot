@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100270,
-  "pending": [
-    {
-      "id": 100270,
-      "source_message_id": 100270,
-      "source_post_url": "https://t.me/jirum/100270",
-      "original_purchase_url": "https://link.coupang.com/a/jpD3t6LnwG",
-      "title": "24개.가격",
-      "source_text": "☆특가 9,980원\n24개.가격\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpD3t6LnwG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9980,
-      "posted_at_utc": "2026-12-12T03:36:19+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7387,6 +7376,10 @@
     "100269": {
       "url": "https://blog.naver.com/mw5114/224513401932",
       "at": "2026-12-12T03:32:04.189359+00:00"
+    },
+    "100270": {
+      "url": "https://blog.naver.com/mw5114/224513406887",
+      "at": "2026-12-12T03:38:40.055003+00:00"
     }
   },
   "skipped": {
@@ -9200,12 +9193,7 @@
       "at": "2026-12-12T01:31:11.677274+00:00"
     }
   },
-  "in_flight": {
-    "id": 100270,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48926116289",
-    "at": "2026-12-12T03:37:53.751114+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
