@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100255,
-  "pending": [
-    {
-      "id": 100253,
-      "source_post_url": "https://t.me/jirum/100253",
-      "original_purchase_url": "https://link.coupang.com/a/jpxTUeLEbY",
-      "source_text": "☆특가 28,410원\n뽀로로 아이스크림 가게 놀이\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpxTUeLEbY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T02:10:12+00:00",
-      "title": "뽀로로 아이스크림 가게 놀이",
-      "sale_price_krw": 28410
-    }
-  ],
-  "in_flight": {
-    "id": 100253,
-    "status": "CLAIMED",
-    "run_id": "48917563608",
-    "at": "2026-12-12T02:11:42.101353+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6176,6 +6161,16 @@
       "vendor_item_id": "3000043290",
       "at": "2026-12-12T02:05:41.667547+00:00",
       "run_id": "48916928212"
+    },
+    "100253": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%BD%80%EB%A1%9C%EB%A1%9C-%EC%95%84%EC%9D%B4%EC%8A%A4%ED%81%AC%EB%A6%BC-%EA%B0%80%EA%B2%8C-%EB%86%80%EC%9D%B4-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EC%84%B8%ED%8A%B8-20%ED%95%A0%EC%9D%B8-dGBOyp5P?from=write",
+      "posted_at_utc": "2026-12-12T02:10:12+00:00",
+      "product_id": "3299742",
+      "item_id": "15331680",
+      "vendor_item_id": null,
+      "at": "2026-12-12T02:12:00.117121+00:00",
+      "run_id": "48917563608"
     }
   },
   "skipped_non_coupang": 2717,
