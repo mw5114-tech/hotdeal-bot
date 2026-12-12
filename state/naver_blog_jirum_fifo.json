@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100312,
-  "pending": [
-    {
-      "id": 100311,
-      "source_message_id": 100311,
-      "source_post_url": "https://t.me/jirum/100311",
-      "original_purchase_url": "https://link.coupang.com/a/jpULDJu7um",
-      "title": "120개1개.가격 6",
-      "source_text": "☆특가 470원\n120개1개.가격 6\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpULDJu7um\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 470,
-      "posted_at_utc": "2026-12-12T07:30:11+00:00",
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9328,7 +9316,30 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100311,
+      "source_message_id": 100311,
+      "source_post_url": "https://t.me/jirum/100311",
+      "original_purchase_url": "https://link.coupang.com/a/jpULDJu7um",
+      "title": "120개1개.가격 6",
+      "source_text": "☆특가 470원\n120개1개.가격 6\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpULDJu7um\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 470,
+      "posted_at_utc": "2026-12-12T07:30:11+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797061286,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9616382867",
+          "item_id": "28713657565"
+        },
+        "run_id": "48947383722"
+      }
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
