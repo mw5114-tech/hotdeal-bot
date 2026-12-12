@@ -3,15 +3,6 @@
   "last_scanned_id": 100279,
   "pending": [
     {
-      "id": 100277,
-      "source_post_url": "https://t.me/jirum/100277",
-      "original_purchase_url": "https://link.coupang.com/a/jpF7zzOgI9",
-      "source_text": "☆특가 7,790원\n하림 냉장 닭다리 600g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpF7zzOgI9\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T04:05:14+00:00",
-      "title": "하림 냉장 닭다리 600g",
-      "sale_price_krw": 7790
-    },
-    {
       "id": 100278,
       "source_post_url": "https://t.me/jirum/100278",
       "original_purchase_url": "https://link.coupang.com/a/jpF749f5H2",
@@ -30,12 +21,7 @@
       "sale_price_krw": 12910
     }
   ],
-  "in_flight": {
-    "id": 100277,
-    "status": "CLAIMED",
-    "run_id": "48928818121",
-    "at": "2026-12-12T04:06:32.069666+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6274,6 +6260,16 @@
       "vendor_item_id": "92307758374",
       "at": "2026-12-12T04:02:06.403978+00:00",
       "run_id": "48928303829"
+    },
+    "100277": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EB%8B%AD%EB%8B%A4%EB%A6%AC-%EB%83%89%EC%9E%A5-600g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-AO3bXYnA?from=write",
+      "posted_at_utc": "2026-12-12T04:05:14+00:00",
+      "product_id": "1628662862",
+      "item_id": "2778352329",
+      "vendor_item_id": null,
+      "at": "2026-12-12T04:06:51.806448+00:00",
+      "run_id": "48928818121"
     }
   },
   "skipped_non_coupang": 2730,
