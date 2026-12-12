@@ -3,17 +3,6 @@
   "last_scanned_id": 100229,
   "pending": [
     {
-      "id": 100225,
-      "source_message_id": 100225,
-      "source_post_url": "https://t.me/jirum/100225",
-      "original_purchase_url": "https://link.coupang.com/a/jprk9Lm1lY",
-      "title": "[쿠팡] 스케쳐스 여성용 고 런 엘리베이트 2.0",
-      "source_text": "46,500원 (FM코리아)\n[쿠팡] 스케쳐스 여성용 고 런 엘리베이트 2.0\n📦 특가 바로가기\nhttps://link.coupang.com/a/jprk9Lm1lY\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 46500,
-      "posted_at_utc": "2026-12-12T00:39:26+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 100229,
       "source_message_id": 100229,
       "source_post_url": "https://t.me/jirum/100229",
@@ -9147,6 +9136,11 @@
     "100188": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-11T19:51:15.971865+00:00"
+    },
+    "100225": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-12T01:00:36.154530+00:00"
     }
   },
   "in_flight": null,
