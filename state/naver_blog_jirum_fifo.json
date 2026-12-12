@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100304,
-  "pending": [
-    {
-      "id": 100304,
-      "source_message_id": 100304,
-      "source_post_url": "https://t.me/jirum/100304",
-      "original_purchase_url": "https://link.coupang.com/a/jpR58Ygxoq",
-      "title": "곰곰 단백질바 50g 12개",
-      "source_text": "☆특가 9,830원\n곰곰 단백질바 50g 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpR58Ygxoq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9830,
-      "posted_at_utc": "2026-12-12T06:52:50+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7447,6 +7436,10 @@
     "100303": {
       "url": "https://blog.naver.com/mw5114/224513571880",
       "at": "2026-12-12T06:58:58.463937+00:00"
+    },
+    "100304": {
+      "url": "https://blog.naver.com/mw5114/224513572810",
+      "at": "2026-12-12T07:00:05.068267+00:00"
     }
   },
   "skipped": {
@@ -9269,12 +9262,7 @@
       "at": "2026-12-12T06:58:04.140158+00:00"
     }
   },
-  "in_flight": {
-    "id": 100304,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "48944035034",
-    "at": "2026-12-12T06:59:18.715381+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
