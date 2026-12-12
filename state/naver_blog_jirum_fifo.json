@@ -3,17 +3,6 @@
   "last_scanned_id": 100419,
   "pending": [
     {
-      "id": 100402,
-      "source_message_id": 100402,
-      "source_post_url": "https://t.me/jirum/100402",
-      "original_purchase_url": "https://link.coupang.com/a/jqsz9k9Yqa",
-      "title": "14mm 주사위 100개",
-      "source_text": "8,900원 (아카라이브)\n14mm 주사위 100개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jqsz9k9Yqa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-12T15:24:30+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 100419,
       "source_message_id": 100419,
       "source_post_url": "https://t.me/jirum/100419",
@@ -9412,6 +9401,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-12T13:01:15.439771+00:00"
+    },
+    "100402": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-12T15:56:40.109423+00:00"
     }
   },
   "in_flight": null,
