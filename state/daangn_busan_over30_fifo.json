@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100348,
+  "last_scanned_id": 100350,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -3357,7 +3357,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1696,
+  "skipped_non_coupang": 1697,
   "skipped_expired": {
     "96999": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -6314,6 +6314,12 @@
       "source_post_url": "https://t.me/jirum/100348",
       "source_title": "타바스코 핫소스 150ml",
       "at": "2026-12-12T10:35:41.114912+00:00"
+    },
+    "100350": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/100350",
+      "source_title": "(어미새)",
+      "at": "2026-12-12T10:55:17.396408+00:00"
     }
   },
   "skipped_busan_discount": {
