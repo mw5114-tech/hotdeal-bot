@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100230,
-  "pending": [
-    {
-      "id": 100230,
-      "source_post_url": "https://t.me/jirum/100230",
-      "original_purchase_url": "https://link.coupang.com/a/jpsUxRdML6",
-      "source_text": "8,160원 (아카라이브)\n포스트 크랜베리 아몬드 그래놀라, 500g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jpsUxRdML6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T01:01:24+00:00",
-      "title": "포스트 크랜베리 아몬드 그래놀라, 500g, 2개",
-      "sale_price_krw": 8160,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HFQ7RLG4KC3YbNuU4sSph4UjnEHh2T9ogNYMLXgCX-awE-gxg_RjV8GMcP-8akD75n-njnZ6mmsvWMwi3ZiBuTkDHyC_uQbUcjBbX6QBGjIIFDcqAd5hgfy1XJn4EUgDYI9nWOk0MmZxH3tp3kKAQp5YPOBS412U_h27MbALkaiFHoIR9Q8iSI2kPzD_BZce9BYx0Zo2KAg3KXSc9rkHKfcb7eTZLvVxlblh0HTQ6MnUxPViJzqsrFDhmweiWChv1T9n3e0tUYOyBk12ayCjoxDo3o1VM_K3cucaCHKG6l7sG7sL2mkT7vxgcZe0ukGsPudfaoLkHzHhqZBvbn5iSQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100230,
-    "status": "CLAIMED",
-    "run_id": "48910046911",
-    "at": "2026-12-12T01:02:37.665775+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6098,6 +6081,16 @@
       "vendor_item_id": "86041577489",
       "at": "2026-12-12T01:01:13.762849+00:00",
       "run_id": "48909788608"
+    },
+    "100230": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%ED%81%AC%EB%9E%9C%EB%B2%A0%EB%A6%AC-%EC%95%84%EB%AA%AC%EB%93%9C-%EA%B7%B8%EB%9E%98%EB%86%80%EB%9D%BC-500g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-Pk9n9X4j?from=write",
+      "posted_at_utc": "2026-12-12T01:01:24+00:00",
+      "product_id": "257055522",
+      "item_id": "24736243740",
+      "vendor_item_id": "93082693153",
+      "at": "2026-12-12T01:02:57.001683+00:00",
+      "run_id": "48910046911"
     }
   },
   "skipped_non_coupang": 2701,
