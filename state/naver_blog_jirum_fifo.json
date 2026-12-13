@@ -3,28 +3,6 @@
   "last_scanned_id": 100641,
   "pending": [
     {
-      "id": 100638,
-      "source_message_id": 100638,
-      "source_post_url": "https://t.me/jirum/100638",
-      "original_purchase_url": "https://link.coupang.com/a/jr5X7UvHXg",
-      "title": "풀무원 꼬마 돈까스 400g 2개",
-      "source_text": "☆특가 5,980원\n풀무원 꼬마 돈까스 400g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr5X7UvHXg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5980,
-      "posted_at_utc": "2026-12-13T15:02:09+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797174574,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7345082002",
-          "item_id": "19790002580"
-        },
-        "run_id": "49125112460"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100641,
       "source_message_id": 100641,
       "source_post_url": "https://t.me/jirum/100641",
@@ -7689,6 +7667,10 @@
     "100640": {
       "url": "https://blog.naver.com/mw5114/224514941067",
       "at": "2026-12-13T15:06:53.368412+00:00"
+    },
+    "100638": {
+      "url": "https://blog.naver.com/mw5114/224514942180",
+      "at": "2026-12-13T15:08:08.377266+00:00"
     }
   },
   "skipped": {
@@ -9835,12 +9817,7 @@
       "at": "2026-12-13T15:02:22.036249+00:00"
     }
   },
-  "in_flight": {
-    "id": 100638,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49125428423",
-    "at": "2026-12-13T15:07:19.651001+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
