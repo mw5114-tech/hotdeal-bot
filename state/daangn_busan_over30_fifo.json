@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100570,
-  "pending": [],
+  "last_scanned_id": 100573,
+  "pending": [
+    {
+      "id": 100573,
+      "source_post_url": "https://t.me/jirum/100573",
+      "original_purchase_url": "https://link.coupang.com/a/jrJV7Q0P3Q",
+      "source_text": "☆특가 159,970원 (27.0% 할인)\n쿠첸 브레인 IH 전기압력밥솥 6인용\n📌 가격 현황\n- 정상가: 219,137원\n- 할인: 59,167원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrJV7Q0P3Q\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T09:53:50+00:00",
+      "title": "쿠첸 브레인 IH 전기압력밥솥 6인용",
+      "sale_price_krw": 159970
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -146,7 +156,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1831,
+  "skipped_non_coupang": 1833,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -238,6 +248,13 @@
       "source_title": "키친서울 페퍼로니 화덕피자 130g",
       "posted_at_utc": "2026-12-13T08:20:33+00:00",
       "at": "2026-12-13T09:33:26.167701+00:00"
+    },
+    "100563": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100563",
+      "source_title": "[쿠팡] 애플워치 시리즈 12 42mm",
+      "posted_at_utc": "2026-12-13T08:38:29+00:00",
+      "at": "2026-12-13T09:54:28.059152+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1450,31 +1467,6 @@
       "at": "2026-12-13T09:33:50.978226+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100563,
-      "source_post_url": "https://t.me/jirum/100563",
-      "original_purchase_url": "https://link.coupang.com/a/jrEtq3UieO",
-      "source_text": "519,900원 (FM코리아)\n[쿠팡] 애플워치 시리즈 12 42mm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrEtq3UieO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T08:38:29+00:00",
-      "title": "[쿠팡] 애플워치 시리즈 12 42mm",
-      "sale_price_krw": 519900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ayJf5iX0XkP2TNla5WevU19jLN_C4UPFPuhk3RI7jGMaX9Xkme_1wlzG2XSfXM4_1mHlUcaO98g9-e73Ot28XiaT9ijKtlfJ6_6iNpXb3E02dEF-8ZcbBRRWrRqgtEv1XUaSy2cQZ5F1lQB_Vt1S3iX7KOqwFncEjfKC2z2-3dyBCVBxyZQw2tbRe5suFI41TWQNMRLo6SiI5DHzFK58AawcpfSqeLI2j36xZ7lsRSzreWwvQr3YgqoMXbjmNkE-y4iOzQcUmTvksglDrFEwVRmI4kaKE-9IPgbOkefKpmFSnFs7ItAmDZ15BGUk0QvlIFFe7jviV5YESlq_h63CdQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797151923,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9729236367",
-          "item_id": "29114703467",
-          "vendor_item_id": "96039291655"
-        },
-        "run_id": "49088834912"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
