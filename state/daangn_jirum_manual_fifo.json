@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100704,
-  "pending": [
-    {
-      "id": 100703,
-      "source_post_url": "https://t.me/jirum/100703",
-      "original_purchase_url": "https://link.coupang.com/a/jsDCOMJjTU",
-      "source_text": "☆특가 4,330원 (13.4% 할인)\n엠앤엠즈 밀크, 145g, 1개\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 670원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsDCOMJjTU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T22:53:07+00:00",
-      "title": "엠앤엠즈 밀크, 145g, 1개",
-      "sale_price_krw": 4330,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797202854,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8288956292",
-          "item_id": "21487612887"
-        },
-        "run_id": "49175327818"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100703,
-    "status": "CLAIMED",
-    "run_id": "49176011121",
-    "at": "2026-12-13T23:01:31.118429+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7038,6 +7011,16 @@
       "vendor_item_id": "92141028091",
       "at": "2026-12-13T22:44:11.447367+00:00",
       "run_id": "49173969487"
+    },
+    "100703": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%A0%EC%95%A4%EC%97%A0%EC%A6%88-%EB%B0%80%ED%81%AC-145g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-d7avbGXA?from=write",
+      "posted_at_utc": "2026-12-13T22:53:07+00:00",
+      "product_id": "8288956292",
+      "item_id": "21487612887",
+      "vendor_item_id": null,
+      "at": "2026-12-13T23:01:49.615386+00:00",
+      "run_id": "49176011121"
     }
   },
   "skipped_non_coupang": 2984,
