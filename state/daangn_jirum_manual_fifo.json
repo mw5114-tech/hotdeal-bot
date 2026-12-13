@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100664,
-  "pending": [
-    {
-      "id": 100664,
-      "source_post_url": "https://t.me/jirum/100664",
-      "original_purchase_url": "https://link.coupang.com/a/jr8oTiAcfY",
-      "source_text": "☆특가 10,770원\n마니커 바사삭 후라이드 핫 치킨봉 300g 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr8oTiAcfY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:36:11+00:00",
-      "title": "마니커 바사삭 후라이드 핫 치킨봉 300g 3팩",
-      "sale_price_krw": 10770
-    }
-  ],
-  "in_flight": {
-    "id": 100664,
-    "status": "CLAIMED",
-    "run_id": "49128825601",
-    "at": "2026-12-13T15:38:23.255656+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6966,6 +6951,16 @@
       "vendor_item_id": "91732462872",
       "at": "2026-12-13T15:35:36.579057+00:00",
       "run_id": "49128514340"
+    },
+    "100664": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%EB%B0%94%EC%82%AC%EC%82%AD-%ED%9B%84%EB%9D%BC%EC%9D%B4%EB%93%9C-%ED%95%AB-%EC%B9%98%ED%82%A8%EB%B4%89-%EB%83%89%EB%8F%99-300g-45%ED%95%A0%EC%9D%B8-P1XZe9kA?from=write",
+      "posted_at_utc": "2026-12-13T15:36:11+00:00",
+      "product_id": "9440778352",
+      "item_id": "28088203017",
+      "vendor_item_id": "95044554247",
+      "at": "2026-12-13T15:38:43.857124+00:00",
+      "run_id": "49128825601"
     }
   },
   "skipped_non_coupang": 2969,
