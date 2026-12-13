@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100450,
-  "pending": [],
+  "last_scanned_id": 100451,
+  "pending": [
+    {
+      "id": 100448,
+      "source_post_url": "https://t.me/jirum/100448",
+      "original_purchase_url": "https://link.coupang.com/a/jq3jtLjOqy",
+      "source_text": "14,220원 (아카라이브)\n환타 파인애플, 350ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3jtLjOqy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-12T23:58:25+00:00",
+      "title": "환타 파인애플, 350ml, 24개",
+      "sale_price_krw": 14220,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Nvop_Crzj6kqcPv_svOXKxf_1jDXFoKPaB2gFUWYBB4VUQSzVCWbxACC2qTYmhsBf3EePG7XlbzQVswOAkpL8xnC_l8mki0UsEJpfdD1vmpXrscppKSwF8NHk2hi6yE9GH7jr0Xi-a1vrk25FvIMaQCHcV3jDuKZIi3G6nTcVbxjEL2OrVRwBIc92LNtmbaObmzJHUpwXsO_AbPBugGRbT5Imk0X35Cf4fACU9cqUENxm_mRD7uWxpCa5fJQRBpMkG-Fd5HWndc9ff-3MJjvagUIkv_WAvqhqiWJzXPQAW6bzL__dOIDncbqU32KXuP9IAznTvJr16CuGXNeKvw31g.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797120348,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8144847015",
+          "item_id": "24371258214",
+          "vendor_item_id": "3001012639"
+        },
+        "run_id": "49043115769"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6603,7 +6628,7 @@
       "run_id": "49043509825"
     }
   },
-  "skipped_non_coupang": 2842,
+  "skipped_non_coupang": 2843,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7539,30 +7564,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100448,
-      "source_post_url": "https://t.me/jirum/100448",
-      "original_purchase_url": "https://link.coupang.com/a/jq3jtLjOqy",
-      "source_text": "14,220원 (아카라이브)\n환타 파인애플, 350ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3jtLjOqy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-12T23:58:25+00:00",
-      "title": "환타 파인애플, 350ml, 24개",
-      "sale_price_krw": 14220,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Nvop_Crzj6kqcPv_svOXKxf_1jDXFoKPaB2gFUWYBB4VUQSzVCWbxACC2qTYmhsBf3EePG7XlbzQVswOAkpL8xnC_l8mki0UsEJpfdD1vmpXrscppKSwF8NHk2hi6yE9GH7jr0Xi-a1vrk25FvIMaQCHcV3jDuKZIi3G6nTcVbxjEL2OrVRwBIc92LNtmbaObmzJHUpwXsO_AbPBugGRbT5Imk0X35Cf4fACU9cqUENxm_mRD7uWxpCa5fJQRBpMkG-Fd5HWndc9ff-3MJjvagUIkv_WAvqhqiWJzXPQAW6bzL__dOIDncbqU32KXuP9IAznTvJr16CuGXNeKvw31g.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797120348,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8144847015",
-          "item_id": "24371258214",
-          "vendor_item_id": "3001012639"
-        },
-        "run_id": "49043115769"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
