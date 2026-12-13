@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100678,
-  "pending": [
-    {
-      "id": 100678,
-      "source_post_url": "https://t.me/jirum/100678",
-      "original_purchase_url": "https://link.coupang.com/a/jsbXkTqpie",
-      "source_text": "☆특가 9,800원\n한끼통살 곤드레현미 영양주먹밥 100g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsbXkTqpie\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T16:25:56+00:00",
-      "title": "한끼통살 곤드레현미 영양주먹밥 100g 10개",
-      "sale_price_krw": 9800
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8297,6 +8287,27 @@
           "url_kind": "coupang_shortlink",
           "product_id": "7130939",
           "item_id": "31557153"
+        },
+        "run_id": "49133976514"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100678,
+      "source_post_url": "https://t.me/jirum/100678",
+      "original_purchase_url": "https://link.coupang.com/a/jsbXkTqpie",
+      "source_text": "☆특가 9,800원\n한끼통살 곤드레현미 영양주먹밥 100g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsbXkTqpie\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T16:25:56+00:00",
+      "title": "한끼통살 곤드레현미 영양주먹밥 100g 10개",
+      "sale_price_krw": 9800,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797179691,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7612368583",
+          "item_id": "20260901085"
         },
         "run_id": "49133976514"
       },
