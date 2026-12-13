@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100668,
+  "last_scanned_id": 100675,
   "pending": [
     {
       "id": 100668,
@@ -12,6 +12,16 @@
       "sale_price_krw": 10850,
       "posted_at_utc": "2026-12-13T15:54:44+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100675,
+      "source_message_id": 100675,
+      "source_post_url": "https://t.me/jirum/100675",
+      "original_purchase_url": "https://link.coupang.com/a/jsbO8PQkcC",
+      "title": "라이킹 이탈리아 포지타노 레몬캔디 500g",
+      "source_text": "☆특가 5,640원\n라이킹 이탈리아 포지타노 레몬캔디 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsbO8PQkcC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5640,
+      "posted_at_utc": "2026-12-13T16:24:05+00:00"
     }
   ],
   "published": {
@@ -9840,6 +9850,18 @@
     "100613": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-13T15:02:22.036249+00:00"
+    },
+    "100637": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T16:24:48.109786+00:00"
+    },
+    "100642": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T16:24:48.109812+00:00"
+    },
+    "100644": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T16:24:48.109815+00:00"
     }
   },
   "in_flight": null,
@@ -9877,73 +9899,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100637,
-      "source_message_id": 100637,
-      "source_post_url": "https://t.me/jirum/100637",
-      "original_purchase_url": "https://link.coupang.com/a/jr5VQMRGZE",
-      "title": "제스프리 제주 골드키위 650g",
-      "source_text": "☆특가 7,630원\n제스프리 제주 골드키위 650g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr5VQMRGZE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7630,
-      "posted_at_utc": "2026-12-13T15:01:38+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797174977,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "345582389",
-          "item_id": "1097532719",
-          "vendor_item_id": "5619766024"
-        },
-        "run_id": "49125814340"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100642,
-      "source_message_id": 100642,
-      "source_post_url": "https://t.me/jirum/100642",
-      "original_purchase_url": "https://link.coupang.com/a/jr6NQ0Wtki",
-      "title": "스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정 최저가",
-      "source_text": "☆특가 21,640원\n스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr6NQ0Wtki\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21640,
-      "posted_at_utc": "2026-12-13T15:13:49+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797175656,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9309609507",
-          "item_id": "29424779522"
-        },
-        "run_id": "49127086359"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100644,
-      "source_message_id": 100644,
-      "source_post_url": "https://t.me/jirum/100644",
-      "original_purchase_url": "https://link.coupang.com/a/jr65tpuwE1",
-      "title": "리틀클라우드 엉금엉금 노래하는 아기 공룡 장난감",
-      "source_text": "☆특가 11,140원\n리틀클라우드 엉금엉금 노래하는 아기 공룡 장난감\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr65tpuwE1\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11140,
-      "posted_at_utc": "2026-12-13T15:17:48+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797175891,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7401471695",
-          "item_id": "19158210904"
-        },
-        "run_id": "49127478972"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100663,
       "source_message_id": 100663,
