@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100668,
-  "pending": [],
+  "last_scanned_id": 100675,
+  "pending": [
+    {
+      "id": 100675,
+      "source_post_url": "https://t.me/jirum/100675",
+      "original_purchase_url": "https://link.coupang.com/a/jsbO8PQkcC",
+      "source_text": "☆특가 5,640원\n라이킹 이탈리아 포지타노 레몬캔디 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsbO8PQkcC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T16:24:05+00:00",
+      "title": "라이킹 이탈리아 포지타노 레몬캔디 500g",
+      "sale_price_krw": 5640
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6983,7 +6993,7 @@
       "run_id": "49130190249"
     }
   },
-  "skipped_non_coupang": 2970,
+  "skipped_non_coupang": 2976,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7271,6 +7281,13 @@
       "source_title": "32g.24개 가격",
       "posted_at_utc": "2026-12-13T10:55:41+00:00",
       "at": "2026-12-13T12:13:25.934784+00:00"
+    },
+    "100642": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100642",
+      "source_title": "스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정 최저가",
+      "posted_at_utc": "2026-12-13T15:13:49+00:00",
+      "at": "2026-12-13T16:24:43.155296+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8235,27 +8252,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100642,
-      "source_post_url": "https://t.me/jirum/100642",
-      "original_purchase_url": "https://link.coupang.com/a/jr6NQ0Wtki",
-      "source_text": "☆특가 21,640원\n스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr6NQ0Wtki\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:13:49+00:00",
-      "title": "스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정 최저가",
-      "sale_price_krw": 21640,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797175669,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9309609507",
-          "item_id": "29424779522"
-        },
-        "run_id": "49127158832"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
