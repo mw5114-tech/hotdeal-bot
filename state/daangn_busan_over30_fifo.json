@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100505,
+  "last_scanned_id": 100509,
   "pending": [
     {
       "id": 100505,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/q-8muW5vR0odxyNT-caS55SqeS8zqtLyggmdBYSMF-zKtBMJvO8ngtqcsTOy2Iwj03qLWb383elJS5J1Zk-stwPgNpMRAJYRbdballlq3WU6s9dA0-7koCxjaLwV6ZmKQIYkTVXBOwqrex10XbU50UnOn3PcRGHtHiwL5s-As0tsXOMEJ81KnB-M9HriydChIc65ANirh0HmyuPHcbjMgtCLWOYPONE2YlOEC81iLil09vbpuI6moidV-Rd72IU0svdfgvpgYMqkc8FDqjN6jZWkDP0QSCkPS_QTXjRN4zVz7gGnVkHF5-Dd80nkYv_l4YeA99AfW7_3ifIv1UlS3g.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100509,
+      "source_post_url": "https://t.me/jirum/100509",
+      "original_purchase_url": "https://link.coupang.com/a/jrovXWdJVk",
+      "source_text": "☆특가 19,710원 (27.0% 할인)\n퓨어닷 NEW 소독 물티슈 캡형\n📌 가격 현황\n- 정상가: 27,000원\n- 할인: 7,290원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrovXWdJVk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T04:54:04+00:00",
+      "title": "퓨어닷 NEW 소독 물티슈 캡형",
+      "sale_price_krw": 19710
     }
   ],
   "in_flight": null,
@@ -159,7 +168,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1792,
+  "skipped_non_coupang": 1795,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
