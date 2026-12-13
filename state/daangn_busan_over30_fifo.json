@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100513,
-  "pending": [],
+  "last_scanned_id": 100516,
+  "pending": [
+    {
+      "id": 100516,
+      "source_post_url": "https://t.me/jirum/100516",
+      "original_purchase_url": "https://link.coupang.com/a/jrqs1t8xki",
+      "source_text": "12,900원 (뽐뿌)\n[쿠팡]미늄 수압상승 다기능 샤워기 헤드 필터 5개 (12,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqs1t8xki\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T05:22:24+00:00",
+      "title": "[쿠팡]미늄 수압상승 다기능 샤워기 헤드 필터 5개 (12,900원/무료)",
+      "sale_price_krw": 12900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/eaF5mOdaidtNwzHC1oVk3e2p-64zaz5rVcRI76KoD4ypRc0BzZxP_pS35NlIXhfwe9B9m9PJstt_RnH5SMH_EbwtEXjOb-mAeiXsQBxQ4__F-7tz4Xa0nJejsZPlmeSqevE_kJJC5hsehxYmSvGPP8YTwxRaXaTcVJL7R_iSX6KNp6v76PjqjpmKbqP0kPLmHmEULkKv2oNL9O5Xpzsk7ZHfRi-EiF-V5jD9vQ8qRbR-Dtho5DocWX2fLFdZyLWX3lz85D5uSQXUVhUVl0SnXVOi6lMYooLzLOGBGLgxeiUbreWUUtYN8dcDjGSFYvr3bN07oHf56TrMTOoSUsgguQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -146,7 +158,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1797,
+  "skipped_non_coupang": 1799,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
