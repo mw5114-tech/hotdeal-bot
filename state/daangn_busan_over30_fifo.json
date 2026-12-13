@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100537,
-  "pending": [],
+  "last_scanned_id": 100538,
+  "pending": [
+    {
+      "id": 100538,
+      "source_post_url": "https://t.me/jirum/100538",
+      "original_purchase_url": "https://link.coupang.com/a/jrxTNxXo1Q",
+      "source_text": "492,200원 (아카라이브)\n머이크론 t710 2tb 로켓직구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrxTNxXo1Q\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T07:06:25+00:00",
+      "title": "머이크론 t710 2tb 로켓직구",
+      "sale_price_krw": 492200,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/pF5dcYyrn0yUtwT2tXWWjfmV5aC2gFQqPKUJJM0j5H2bustaxD_FUTKOK2DN1CsPqlg2bnl0Enbeo1mONA3puu7mCIutpe-sn20CH6AAJYd361K8B4qJ_iJo3250s3dtMTxt_IK64B6f9-z3Xps7tcg2DdMMCpYlHYt5CQx1Hi0HYWb2N6wmTFvfVJ_htXg7UTVzckIk4EhlRMYvmyJ5uBbRDbgcnt99H00ey12ZUxh05VlMVFS-GOf6Eie5cTH5BRdyM0EkMOB0FWhPOYOKiGWEjCqC6WTM6d-invcTsSbtMC1YrO5zEY0FS3Bqn0PtRuvB7pnxxkUi7bTGuKk6MA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -210,6 +222,13 @@
       "source_title": "쿠팡)아수스 프로아트 PX13 128GB/1TB(6,373,280/0)",
       "posted_at_utc": "2026-12-13T05:26:24+00:00",
       "at": "2026-12-13T06:34:24.683634+00:00"
+    },
+    "100524": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100524",
+      "source_title": "네파 보온 방풍 패딩 넥워머",
+      "posted_at_utc": "2026-12-13T06:00:09+00:00",
+      "at": "2026-12-13T07:07:04.178956+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1386,28 +1405,6 @@
       "at": "2026-12-13T06:45:38.905724+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100524,
-      "source_post_url": "https://t.me/jirum/100524",
-      "original_purchase_url": "https://link.coupang.com/a/jrteJwc7tk",
-      "source_text": "🔥🔥🔥무지성 7,500원 (50.0% 할인)🔥🔥🔥\n네파 보온 방풍 패딩 넥워머\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 7,500원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrteJwc7tk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T06:00:09+00:00",
-      "title": "네파 보온 방풍 패딩 넥워머",
-      "sale_price_krw": 7500,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797142429,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9277758451",
-          "item_id": "27465676580"
-        },
-        "run_id": "49075051302"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
