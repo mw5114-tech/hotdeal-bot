@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100555,
+  "last_scanned_id": 100563,
   "pending": [
     {
       "id": 100555,
@@ -12,6 +12,26 @@
       "sale_price_krw": 8900,
       "posted_at_utc": "2026-12-13T08:20:33+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100562,
+      "source_message_id": 100562,
+      "source_post_url": "https://t.me/jirum/100562",
+      "original_purchase_url": "https://link.coupang.com/a/jrEtrbuP7c",
+      "title": "[쿠팡] 조지아 블랙 무라벨 커피, 370ml, 20개",
+      "source_text": "15,060원 (FM코리아)\n[쿠팡] 조지아 블랙 무라벨 커피, 370ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrEtrbuP7c\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15060,
+      "posted_at_utc": "2026-12-13T08:38:25+00:00"
+    },
+    {
+      "id": 100563,
+      "source_message_id": 100563,
+      "source_post_url": "https://t.me/jirum/100563",
+      "original_purchase_url": "https://link.coupang.com/a/jrEtq3UieO",
+      "title": "[쿠팡] 애플워치 시리즈 12 42mm",
+      "source_text": "519,900원 (FM코리아)\n[쿠팡] 애플워치 시리즈 12 42mm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrEtq3UieO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 519900,
+      "posted_at_utc": "2026-12-13T08:38:29+00:00"
     }
   ],
   "published": {
@@ -9675,6 +9695,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T08:28:20.927098+00:00"
+    },
+    "100541": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T08:39:10.260584+00:00"
     }
   },
   "in_flight": null,
@@ -9711,31 +9735,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100541,
-      "source_message_id": 100541,
-      "source_post_url": "https://t.me/jirum/100541",
-      "original_purchase_url": "https://link.coupang.com/a/jrzBcxl51U",
-      "title": "주원산오리 싸먹는 오리슬라이스, 80g, 12개",
-      "source_text": "👍대박 16,150원 (34.0% 할인)\n주원산오리 싸먹는 오리슬라이스, 80g, 12개\n📌 가격 현황\n- 정상가: 24,470원\n- 할인: 8,320원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrzBcxl51U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16150,
-      "posted_at_utc": "2026-12-13T07:29:11+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797147799,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6340164091",
-          "item_id": "19225490242",
-          "vendor_item_id": "86342136959"
-        },
-        "run_id": "49082655322"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
