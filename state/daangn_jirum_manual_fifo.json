@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100475,
-  "pending": [],
+  "last_scanned_id": 100478,
+  "pending": [
+    {
+      "id": 100478,
+      "source_post_url": "https://t.me/jirum/100478",
+      "original_purchase_url": "https://link.coupang.com/a/jreTntBr0S",
+      "source_text": "☆특가 10,400원\n카프 PTC 공기순환난방 미니 온풍기 KF-FH01\n📦 특가 바로가기\nhttps://link.coupang.com/a/jreTntBr0S\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T02:39:25+00:00",
+      "title": "카프 PTC 공기순환난방 미니 온풍기 KF-FH01",
+      "sale_price_krw": 10400
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6643,7 +6653,7 @@
       "run_id": "49056085152"
     }
   },
-  "skipped_non_coupang": 2858,
+  "skipped_non_coupang": 2860,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
