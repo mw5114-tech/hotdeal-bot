@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100591,
-  "pending": [
-    {
-      "id": 100591,
-      "source_post_url": "https://t.me/jirum/100591",
-      "original_purchase_url": "https://link.coupang.com/a/jrOU6XrgeO",
-      "source_text": "☆특가 17,650원\n못난이 한입 삼겹살 800g 2팩 총 1.6kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrOU6XrgeO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T11:03:35+00:00",
-      "title": "못난이 한입 삼겹살 800g 2팩 총 1.6kg",
-      "sale_price_krw": 17650
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1528,6 +1518,27 @@
           "item_id": "26350387580"
         },
         "run_id": "49101574577"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100591,
+      "source_post_url": "https://t.me/jirum/100591",
+      "original_purchase_url": "https://link.coupang.com/a/jrOU6XrgeO",
+      "source_text": "☆특가 17,650원\n못난이 한입 삼겹살 800g 2팩 총 1.6kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrOU6XrgeO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T11:03:35+00:00",
+      "title": "못난이 한입 삼겹살 800g 2팩 총 1.6kg",
+      "sale_price_krw": 17650,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797160274,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8519725404",
+          "item_id": "24799271878"
+        },
+        "run_id": "49101646137"
       },
       "photo_prepare_failure_count": 1
     }
