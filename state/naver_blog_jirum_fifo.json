@@ -3,17 +3,6 @@
   "last_scanned_id": 100702,
   "pending": [
     {
-      "id": 100699,
-      "source_message_id": 100699,
-      "source_post_url": "https://t.me/jirum/100699",
-      "original_purchase_url": "https://link.coupang.com/a/jsCVwb8AZo",
-      "title": "이클립스 워터멜론향 캔디, 30g, 8개",
-      "source_text": "👍대박 8,480원 (33.0% 할인)\n이클립스 워터멜론향 캔디, 30g, 8개\n📌 가격 현황\n- 정상가: 12,657원\n- 할인: 4,177원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsCVwb8AZo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8480,
-      "posted_at_utc": "2026-12-13T22:43:21+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100701,
       "source_message_id": 100701,
       "source_post_url": "https://t.me/jirum/100701",
@@ -9946,6 +9935,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-13T22:48:27.846440+00:00"
+    },
+    "100699": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-13T22:55:57.175381+00:00"
     }
   },
   "in_flight": null,
