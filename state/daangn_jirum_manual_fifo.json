@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100450,
-  "pending": [
-    {
-      "id": 100450,
-      "source_post_url": "https://t.me/jirum/100450",
-      "original_purchase_url": "https://link.coupang.com/a/jq3GT9DCdo",
-      "source_text": "🔥🔥🔥무지성 9,990원 (57.0% 할인)🔥🔥🔥\n팬틴 프레스티지 데미지 리페어 캡슐 트리트먼트 튜브 300ml 3개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 23,233원\n- 할인: 13,243원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3GT9DCdo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T00:02:40+00:00",
-      "title": "팬틴 프레스티지 데미지 리페어 캡슐 트리트먼트 튜브 300ml 3개",
-      "sale_price_krw": 9990
-    }
-  ],
-  "in_flight": {
-    "id": 100450,
-    "status": "CLAIMED",
-    "run_id": "49043509825",
-    "at": "2026-12-13T00:05:23.965960+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6606,6 +6591,16 @@
       "vendor_item_id": "90861125615",
       "at": "2026-12-12T23:58:59.110674+00:00",
       "run_id": "49043004076"
+    },
+    "100450": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%AC%ED%8B%B4-%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80-%EB%8D%B0%EB%AF%B8%EC%A7%80-%EB%A6%AC%ED%8E%98%EC%96%B4-%EC%BA%A1%EC%8A%90-%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8-%ED%8A%9C%EB%B8%8C-3%EA%B0%9C-300ml-j8aV4DqA?from=write",
+      "posted_at_utc": "2026-12-13T00:02:40+00:00",
+      "product_id": "9832449144",
+      "item_id": "29450681405",
+      "vendor_item_id": "96359946616",
+      "at": "2026-12-13T00:05:40.451060+00:00",
+      "run_id": "49043509825"
     }
   },
   "skipped_non_coupang": 2842,
