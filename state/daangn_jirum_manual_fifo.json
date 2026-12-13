@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100640,
-  "pending": [
-    {
-      "id": 100640,
-      "source_post_url": "https://t.me/jirum/100640",
-      "original_purchase_url": "https://link.coupang.com/a/jr575nAPrE",
-      "source_text": "☆특가 30,530원\n정식품 달콤한 베지밀B 병두유 190ml 40병\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr575nAPrE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:04:24+00:00",
-      "title": "정식품 달콤한 베지밀B 병두유 190ml 40병",
-      "sale_price_krw": 30530
-    }
-  ],
-  "in_flight": {
-    "id": 100640,
-    "status": "CLAIMED",
-    "run_id": "49125428423",
-    "at": "2026-12-13T15:06:40.627655+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6926,6 +6911,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T15:05:14.602381+00:00",
       "run_id": "49125112460"
+    },
+    "100640": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B2%A0%EC%A7%80%EB%B0%80-%EB%B9%84-%EB%8B%AC%EC%BD%A4%ED%95%9C-%EB%91%90%EC%9C%A0-190ml-40%EA%B0%9C-1%ED%95%A0%EC%9D%B8-PmvQYbod?from=write",
+      "posted_at_utc": "2026-12-13T15:04:24+00:00",
+      "product_id": "1653686",
+      "item_id": "19606368031",
+      "vendor_item_id": null,
+      "at": "2026-12-13T15:06:58.466324+00:00",
+      "run_id": "49125428423"
     }
   },
   "skipped_non_coupang": 2951,
