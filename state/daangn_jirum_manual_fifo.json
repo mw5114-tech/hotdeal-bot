@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100712,
-  "pending": [
-    {
-      "id": 100712,
-      "source_post_url": "https://t.me/jirum/100712",
-      "original_purchase_url": "https://link.coupang.com/a/jsFdAWc6P6",
-      "source_text": "☆특가 10,080원 (22.5% 할인)\n바잇미 미니 스포츠 공 3종 반려동물 장난감, 혼합 색상, 5.5cm, 1세트\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 2,920원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsFdAWc6P6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:15:25+00:00",
-      "title": "바잇미 미니 스포츠 공 3종 반려동물 장난감, 혼합 색상, 5.5cm, 1세트",
-      "sale_price_krw": 10080
-    }
-  ],
-  "in_flight": {
-    "id": 100712,
-    "status": "CLAIMED",
-    "run_id": "49177671003",
-    "at": "2026-12-13T23:17:15.589823+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7086,6 +7071,16 @@
       "vendor_item_id": "3867275835",
       "at": "2026-12-13T23:14:18.600030+00:00",
       "run_id": "49177273997"
+    },
+    "100712": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EC%9E%87%EB%AF%B8-%EB%AF%B8%EB%8B%88-%EC%8A%A4%ED%8F%AC%EC%B8%A0-%EA%B3%B5-3%EC%A2%85-%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC-%EC%9E%A5%EB%82%9C%EA%B0%90-%ED%98%BC%ED%95%A9-%EC%83%89%EC%83%81-1-25%ED%95%A0%EC%9D%B8-d9av38xd?from=write",
+      "posted_at_utc": "2026-12-13T23:15:25+00:00",
+      "product_id": "7589607902",
+      "item_id": "20052898668",
+      "vendor_item_id": null,
+      "at": "2026-12-13T23:17:33.978187+00:00",
+      "run_id": "49177671003"
     }
   },
   "skipped_non_coupang": 2985,
