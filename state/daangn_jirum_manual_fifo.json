@@ -3,28 +3,6 @@
   "last_scanned_id": 100581,
   "pending": [
     {
-      "id": 100579,
-      "source_post_url": "https://t.me/jirum/100579",
-      "original_purchase_url": "https://link.coupang.com/a/jrKXpQSJOK",
-      "source_text": "☆특가 15,400원\n더본코리아 인생 목뼈 순살 감자탕 900g 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrKXpQSJOK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T10:08:07+00:00",
-      "title": "더본코리아 인생 목뼈 순살 감자탕 900g 3팩",
-      "sale_price_krw": 15400,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797156927,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9621239885",
-          "item_id": "28762312957",
-          "vendor_item_id": "95700505320"
-        },
-        "run_id": "49096543686"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100581,
       "source_post_url": "https://t.me/jirum/100581",
       "original_purchase_url": "https://link.coupang.com/a/jrLbP37GMu",
@@ -7984,5 +7962,28 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100579,
+      "source_post_url": "https://t.me/jirum/100579",
+      "original_purchase_url": "https://link.coupang.com/a/jrKXpQSJOK",
+      "source_text": "☆특가 15,400원\n더본코리아 인생 목뼈 순살 감자탕 900g 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrKXpQSJOK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T10:08:07+00:00",
+      "title": "더본코리아 인생 목뼈 순살 감자탕 900g 3팩",
+      "sale_price_krw": 15400,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797157304,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9621239885",
+          "item_id": "28762312957",
+          "vendor_item_id": "95700505320"
+        },
+        "run_id": "49097196883"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
