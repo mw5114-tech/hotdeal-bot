@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100642,
-  "pending": [
-    {
-      "id": 100642,
-      "source_post_url": "https://t.me/jirum/100642",
-      "original_purchase_url": "https://link.coupang.com/a/jr6NQ0Wtki",
-      "source_text": "☆특가 21,640원\n스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr6NQ0Wtki\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:13:49+00:00",
-      "title": "스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정 최저가",
-      "sale_price_krw": 21640
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8187,5 +8177,27 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100642,
+      "source_post_url": "https://t.me/jirum/100642",
+      "original_purchase_url": "https://link.coupang.com/a/jr6NQ0Wtki",
+      "source_text": "☆특가 21,640원\n스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr6NQ0Wtki\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T15:13:49+00:00",
+      "title": "스타벅스 돌체구스토 홀리데이 어드벤트 캘린더 24캡슐 + 홀리데이 머그 증정 최저가",
+      "sale_price_krw": 21640,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797175282,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9309609507",
+          "item_id": "29424779522"
+        },
+        "run_id": "49126394123"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
