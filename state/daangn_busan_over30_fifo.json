@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100565,
-  "pending": [],
+  "last_scanned_id": 100570,
+  "pending": [
+    {
+      "id": 100570,
+      "source_post_url": "https://t.me/jirum/100570",
+      "original_purchase_url": "https://link.coupang.com/a/jrIkJFF5Pw",
+      "source_text": "6,900원 (뽐뿌)\n[쿠팡]라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrIkJFF5Pw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T09:32:34+00:00",
+      "title": "[쿠팡]라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료)",
+      "sale_price_krw": 6900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/X5BDUp23VcRw4UOXozziRTr4hIKimDQaq_y5MnWtGan2mpWmmkF-rnghLN4S5Uv2ylOHnkZ-MU7e5W3zwYg3ET1buWP9TfeJGwqgTvUcVcS_KDfQT5lhnvWSucX3k-g1rCkYZB8mKQCT1deSB8SeIEf-lyOOMKCAPLfa7RA9CTEBAog6NOuRoBLIUF2XsuzhrB6Jsr_vx6iKySjf7ZM0j6EvIV-ujh-g7vn6domcUUhjdlcxXegPVpPPjJTlTCo7--e6V0iXst4litROC25gcmrkFmkYhd0JG6OxjqpzNoYPYtXqhITSrQMph_lVao9EdzyFMjGgdrnY8Rf7WVAg2g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -146,7 +158,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1827,
+  "skipped_non_coupang": 1831,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -224,6 +236,20 @@
       "source_title": "[쿠팡] 카프 PTC 공기순환난방 미니 온풍기",
       "posted_at_utc": "2026-12-13T07:32:25+00:00",
       "at": "2026-12-13T08:39:11.079596+00:00"
+    },
+    "100554": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100554",
+      "source_title": "광천김 3대째 달인 재래 캔김 30g 10개",
+      "posted_at_utc": "2026-12-13T08:20:25+00:00",
+      "at": "2026-12-13T09:33:26.167693+00:00"
+    },
+    "100555": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100555",
+      "source_title": "키친서울 페퍼로니 화덕피자 130g",
+      "posted_at_utc": "2026-12-13T08:20:33+00:00",
+      "at": "2026-12-13T09:33:26.167701+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1431,49 +1457,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100554,
-      "source_post_url": "https://t.me/jirum/100554",
-      "original_purchase_url": "https://link.coupang.com/a/jrDgfJGn6W",
-      "source_text": "☆특가 33,220원\n광천김 3대째 달인 재래 캔김 30g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrDgfJGn6W\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T08:20:25+00:00",
-      "title": "광천김 3대째 달인 재래 캔김 30g 10개",
-      "sale_price_krw": 33220,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797150848,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "281297205",
-          "item_id": "29022646315"
-        },
-        "run_id": "49087178030"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100555,
-      "source_post_url": "https://t.me/jirum/100555",
-      "original_purchase_url": "https://link.coupang.com/a/jrDgNrphHU",
-      "source_text": "☆특가 8,900원\n키친서울 페퍼로니 화덕피자 130g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrDgNrphHU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T08:20:33+00:00",
-      "title": "키친서울 페퍼로니 화덕피자 130g",
-      "sale_price_krw": 8900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797150927,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9328079869",
-          "item_id": "27653026552",
-          "vendor_item_id": "94615436256"
-        },
-        "run_id": "49087250527"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100563,
       "source_post_url": "https://t.me/jirum/100563",
