@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100477,
-  "pending": [
-    {
-      "id": 100475,
-      "source_post_url": "https://t.me/jirum/100475",
-      "original_purchase_url": "https://link.coupang.com/a/jrdMM3gRlQ",
-      "source_text": "☆특가 9,210원\n루글리오 포마스 올리브오일 1L💥 Pet 올리브유 이탈리아, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrdMM3gRlQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T02:23:56+00:00",
-      "title": "루글리오 포마스 올리브오일 1L💥 Pet 올리브유 이탈리아, 1개",
-      "sale_price_krw": 9210,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797129033,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "4898078899",
-          "item_id": "6387979393"
-        },
-        "run_id": "49056085152"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6482,6 +6460,12 @@
       "source_post_url": "https://t.me/jirum/100468",
       "source_title": "에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개",
       "at": "2026-12-13T01:49:21.490615+00:00"
+    },
+    "100475": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/100475",
+      "source_title": "루글리오 포마스 올리브오일 1L💥 Pet 올리브유 이탈리아, 1개",
+      "at": "2026-12-13T02:32:19.987124+00:00"
     }
   },
   "skipped_busan_discount": {
