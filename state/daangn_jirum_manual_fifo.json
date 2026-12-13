@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100543,
+  "last_scanned_id": 100553,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -6763,7 +6763,7 @@
       "run_id": "49082369259"
     }
   },
-  "skipped_non_coupang": 2889,
+  "skipped_non_coupang": 2899,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7030,6 +7030,13 @@
       "source_title": "메이지 스트로베리 초콜릿 BOX 120g 26개입",
       "posted_at_utc": "2026-12-13T03:46:30+00:00",
       "at": "2026-12-13T04:55:23.378535+00:00"
+    },
+    "100533": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100533",
+      "source_title": "비비드키친 저칼로리 치킨양념소스, 320g, 2개",
+      "posted_at_utc": "2026-12-13T06:34:55+00:00",
+      "at": "2026-12-13T08:20:58.493915+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7880,27 +7887,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100533,
-      "source_post_url": "https://t.me/jirum/100533",
-      "original_purchase_url": "https://link.coupang.com/a/jrvILBTdEi",
-      "source_text": "☆특가 4,640원 (22.7% 할인)\n비비드키친 저칼로리 치킨양념소스, 320g, 2개\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,360원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrvILBTdEi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T06:34:55+00:00",
-      "title": "비비드키친 저칼로리 치킨양념소스, 320g, 2개",
-      "sale_price_krw": 4640,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797144588,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8413329981",
-          "item_id": "24334672826"
-        },
-        "run_id": "49078101348"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
