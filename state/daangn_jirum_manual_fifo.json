@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100699,
-  "pending": [],
+  "last_scanned_id": 100700,
+  "pending": [
+    {
+      "id": 100696,
+      "source_post_url": "https://t.me/jirum/100696",
+      "original_purchase_url": "https://link.coupang.com/a/jsCD1e7WMe",
+      "source_text": "4,000원 (FM코리아)\n[쿠팡] 닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsCD1e7WMe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T22:40:25+00:00",
+      "title": "[쿠팡] 닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개",
+      "sale_price_krw": 4000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/qqFuzFM8hqX7A-iO2jk8cIUsLIEBVZOP21PXwjMNAPoYES3fLfp7NwNVLFBNlaEwB7CubUbyFmNVGkCuQsyJwkzjPSF2yuT4R3_R4UY28Pcb49Emdmmoyv9AZDXz22Hf7FN5zaTz_NyauKqcAvUEwxlrqbKkoo1JrMWUPHgyJ0sRQcBsyGHPJW0Zft4oAJO0mbu-wnuPzC-LkrCHwBt3K_gcfC88Yjj0zbIQyx5FZiGx_N4zEPuvLdmv0tFr7r7yn10XmbgOB4ehqpezG_f9J00d37XWqYq3FCkeX2NuS7kJrfWoByjwtl-ktvJ6C30631EIE96uNqOLvnA3Nr6-4g.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797202048,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "2156485851",
+          "item_id": "19167892996",
+          "vendor_item_id": "86286194726"
+        },
+        "run_id": "49173969487"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7013,7 +7038,7 @@
       "run_id": "49173969487"
     }
   },
-  "skipped_non_coupang": 2983,
+  "skipped_non_coupang": 2984,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8353,30 +8378,6 @@
   },
   "archived_through_id": 98642,
   "lowchart_deferred": [
-    {
-      "id": 100696,
-      "source_post_url": "https://t.me/jirum/100696",
-      "original_purchase_url": "https://link.coupang.com/a/jsCD1e7WMe",
-      "source_text": "4,000원 (FM코리아)\n[쿠팡] 닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsCD1e7WMe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T22:40:25+00:00",
-      "title": "[쿠팡] 닥터지 레드 블레미쉬 오일 컨트롤 페이퍼, 70매입, 2개",
-      "sale_price_krw": 4000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qqFuzFM8hqX7A-iO2jk8cIUsLIEBVZOP21PXwjMNAPoYES3fLfp7NwNVLFBNlaEwB7CubUbyFmNVGkCuQsyJwkzjPSF2yuT4R3_R4UY28Pcb49Emdmmoyv9AZDXz22Hf7FN5zaTz_NyauKqcAvUEwxlrqbKkoo1JrMWUPHgyJ0sRQcBsyGHPJW0Zft4oAJO0mbu-wnuPzC-LkrCHwBt3K_gcfC88Yjj0zbIQyx5FZiGx_N4zEPuvLdmv0tFr7r7yn10XmbgOB4ehqpezG_f9J00d37XWqYq3FCkeX2NuS7kJrfWoByjwtl-ktvJ6C30631EIE96uNqOLvnA3Nr6-4g.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797202048,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "2156485851",
-          "item_id": "19167892996",
-          "vendor_item_id": "86286194726"
-        },
-        "run_id": "49173969487"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100699,
       "source_post_url": "https://t.me/jirum/100699",
