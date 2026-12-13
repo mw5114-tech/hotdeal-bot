@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100505,
+  "last_scanned_id": 100509,
   "pending": [
     {
       "id": 100505,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/q-8muW5vR0odxyNT-caS55SqeS8zqtLyggmdBYSMF-zKtBMJvO8ngtqcsTOy2Iwj03qLWb383elJS5J1Zk-stwPgNpMRAJYRbdballlq3WU6s9dA0-7koCxjaLwV6ZmKQIYkTVXBOwqrex10XbU50UnOn3PcRGHtHiwL5s-As0tsXOMEJ81KnB-M9HriydChIc65ANirh0HmyuPHcbjMgtCLWOYPONE2YlOEC81iLil09vbpuI6moidV-Rd72IU0svdfgvpgYMqkc8FDqjN6jZWkDP0QSCkPS_QTXjRN4zVz7gGnVkHF5-Dd80nkYv_l4YeA99AfW7_3ifIv1UlS3g.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100509,
+      "source_post_url": "https://t.me/jirum/100509",
+      "original_purchase_url": "https://link.coupang.com/a/jrovXWdJVk",
+      "source_text": "☆특가 19,710원 (27.0% 할인)\n퓨어닷 NEW 소독 물티슈 캡형\n📌 가격 현황\n- 정상가: 27,000원\n- 할인: 7,290원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrovXWdJVk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T04:54:04+00:00",
+      "title": "퓨어닷 NEW 소독 물티슈 캡형",
+      "sale_price_krw": 19710
     }
   ],
   "in_flight": null,
@@ -6706,7 +6715,7 @@
       "run_id": "49062067702"
     }
   },
-  "skipped_non_coupang": 2871,
+  "skipped_non_coupang": 2874,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -6966,6 +6975,13 @@
       "source_title": "안성탕면 해물맛 112g, 80개",
       "posted_at_utc": "2026-12-12T16:56:41+00:00",
       "at": "2026-12-12T20:08:26.239339+00:00"
+    },
+    "100497": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100497",
+      "source_title": "메이지 스트로베리 초콜릿 BOX 120g 26개입",
+      "posted_at_utc": "2026-12-13T03:46:30+00:00",
+      "at": "2026-12-13T04:55:23.378535+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7738,27 +7754,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100497,
-      "source_post_url": "https://t.me/jirum/100497",
-      "original_purchase_url": "https://link.coupang.com/a/jrjGB65llY",
-      "source_text": "☆특가 5,960원\n메이지 스트로베리 초콜릿 BOX 120g 26개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrjGB65llY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T03:46:30+00:00",
-      "title": "메이지 스트로베리 초콜릿 BOX 120g 26개입",
-      "sale_price_krw": 5960,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797134380,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287884252",
-          "item_id": "24290646468"
-        },
-        "run_id": "49063818446"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
