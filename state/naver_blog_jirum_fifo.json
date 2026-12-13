@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100565,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100564,
+      "source_message_id": 100564,
+      "source_post_url": "https://t.me/jirum/100564",
+      "original_purchase_url": "https://link.coupang.com/a/jrExTzEM8G",
+      "title": "[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)",
+      "source_text": "15,580원 (FM코리아)\n[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrExTzEM8G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15580,
+      "posted_at_utc": "2026-12-13T08:39:24+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797151681,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9143515625",
+          "item_id": "26974495935",
+          "vendor_item_id": "93943366131"
+        },
+        "run_id": "49088193430"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9708,29 +9732,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100564,
-      "source_message_id": 100564,
-      "source_post_url": "https://t.me/jirum/100564",
-      "original_purchase_url": "https://link.coupang.com/a/jrExTzEM8G",
-      "title": "[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)",
-      "source_text": "15,580원 (FM코리아)\n[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrExTzEM8G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15580,
-      "posted_at_utc": "2026-12-13T08:39:24+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797151681,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9143515625",
-          "item_id": "26974495935",
-          "vendor_item_id": "93943366131"
-        },
-        "run_id": "49088193430"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100555,
       "source_message_id": 100555,
