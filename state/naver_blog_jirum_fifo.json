@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100704,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100703,
+      "source_message_id": 100703,
+      "source_post_url": "https://t.me/jirum/100703",
+      "original_purchase_url": "https://link.coupang.com/a/jsDCOMJjTU",
+      "title": "엠앤엠즈 밀크, 145g, 1개",
+      "source_text": "☆특가 4,330원 (13.4% 할인)\n엠앤엠즈 밀크, 145g, 1개\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 670원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsDCOMJjTU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4330,
+      "posted_at_utc": "2026-12-13T22:53:07+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797203184,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8288956292",
+          "item_id": "21487612887"
+        },
+        "run_id": "49175327818"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10004,28 +10027,6 @@
         },
         "run_id": "49175327818"
       }
-    },
-    {
-      "id": 100703,
-      "source_message_id": 100703,
-      "source_post_url": "https://t.me/jirum/100703",
-      "original_purchase_url": "https://link.coupang.com/a/jsDCOMJjTU",
-      "title": "엠앤엠즈 밀크, 145g, 1개",
-      "source_text": "☆특가 4,330원 (13.4% 할인)\n엠앤엠즈 밀크, 145g, 1개\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 670원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsDCOMJjTU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4330,
-      "posted_at_utc": "2026-12-13T22:53:07+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797203184,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8288956292",
-          "item_id": "21487612887"
-        },
-        "run_id": "49175327818"
-      },
-      "photo_prepare_failure_count": 1
     },
     {
       "id": 100704,
