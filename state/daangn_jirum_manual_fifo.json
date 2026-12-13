@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100611,
-  "pending": [
-    {
-      "id": 100606,
-      "source_post_url": "https://t.me/jirum/100606",
-      "original_purchase_url": "https://link.coupang.com/a/jrUcUxmWES",
-      "source_text": "☆특가 17,370원\nCJ 고메 소바바 레드핫 순살치킨 240g 5개 선택시\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrUcUxmWES\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T12:17:34+00:00",
-      "title": "CJ 고메 소바바 레드핫 순살치킨 240g 5개 선택시",
-      "sale_price_krw": 17370,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797164685,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9399878300",
-          "item_id": "27957101068"
-        },
-        "run_id": "49108580691"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100606,
-    "status": "CLAIMED",
-    "run_id": "49109201642",
-    "at": "2026-12-13T12:25:47.593464+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6888,6 +6861,16 @@
       "vendor_item_id": "94637720468",
       "at": "2026-12-13T12:21:32.134621+00:00",
       "run_id": "49108768748"
+    },
+    "100606": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-CJ%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9-%EC%86%8C%EB%B0%94%EB%B0%94-%EB%A0%88%EB%93%9C%ED%95%AB-%EC%88%9C%EC%82%B4%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-240g-4%EA%B0%9C-PovZeBqA?from=write",
+      "posted_at_utc": "2026-12-13T12:17:34+00:00",
+      "product_id": "9399878300",
+      "item_id": "27957101068",
+      "vendor_item_id": null,
+      "at": "2026-12-13T12:26:08.844725+00:00",
+      "run_id": "49109201642"
     }
   },
   "skipped_non_coupang": 2933,
