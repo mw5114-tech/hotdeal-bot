@@ -3,17 +3,6 @@
   "last_scanned_id": 100712,
   "pending": [
     {
-      "id": 100711,
-      "source_message_id": 100711,
-      "source_post_url": "https://t.me/jirum/100711",
-      "original_purchase_url": "https://link.coupang.com/a/jsE3DQIECq",
-      "title": "삼육오점이사 전자레인지용 팝콘 카라멜맛, 70g, 6개",
-      "source_text": "☆특가 6,120원 (12.6% 할인)\n삼육오점이사 전자레인지용 팝콘 카라멜맛, 70g, 6개\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 880원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsE3DQIECq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6120,
-      "posted_at_utc": "2026-12-13T23:13:10+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100712,
       "source_message_id": 100712,
       "source_post_url": "https://t.me/jirum/100712",
@@ -9974,6 +9963,11 @@
     "100694": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-13T23:18:43.896998+00:00"
+    },
+    "100711": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-13T23:21:49.617686+00:00"
     }
   },
   "in_flight": null,
