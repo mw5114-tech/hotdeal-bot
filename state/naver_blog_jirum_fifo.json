@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100523,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100523,
+      "source_message_id": 100523,
+      "source_post_url": "https://t.me/jirum/100523",
+      "original_purchase_url": "https://link.coupang.com/a/jrqZTYIKMm",
+      "title": "곰곰 깐메추리알 500g",
+      "source_text": "☆특가 4,680원\n곰곰 깐메추리알 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqZTYIKMm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4680,
+      "posted_at_utc": "2026-12-13T05:28:48+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797140711,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "2009541167",
+          "item_id": "17836424460"
+        },
+        "run_id": "49071892094"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9681,28 +9704,6 @@
           "vendor_item_id": "70533187684"
         },
         "run_id": "49070732255"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100523,
-      "source_message_id": 100523,
-      "source_post_url": "https://t.me/jirum/100523",
-      "original_purchase_url": "https://link.coupang.com/a/jrqZTYIKMm",
-      "title": "곰곰 깐메추리알 500g",
-      "source_text": "☆특가 4,680원\n곰곰 깐메추리알 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqZTYIKMm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4680,
-      "posted_at_utc": "2026-12-13T05:28:48+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797140711,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "2009541167",
-          "item_id": "17836424460"
-        },
-        "run_id": "49071892094"
       },
       "photo_prepare_failure_count": 1
     },
