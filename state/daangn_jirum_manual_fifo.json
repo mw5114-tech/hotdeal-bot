@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100487,
-  "pending": [
-    {
-      "id": 100486,
-      "source_post_url": "https://t.me/jirum/100486",
-      "original_purchase_url": "https://link.coupang.com/a/jrhk7o1emW",
-      "source_text": "👍대박 10,680원 (33.0% 할인)\n아토팜 MLE 페이스 유아로션\n📌 가격 현황\n- 정상가: 15,940원\n- 할인: 5,260원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrhk7o1emW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T03:13:40+00:00",
-      "title": "아토팜 MLE 페이스 유아로션",
-      "sale_price_krw": 10680,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797132055,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9844397514",
-          "item_id": "22426759578",
-          "vendor_item_id": "89471446911"
-        },
-        "run_id": "49060470739"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100486,
-    "status": "CLAIMED",
-    "run_id": "49061051506",
-    "at": "2026-12-13T03:22:44.186688+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6689,6 +6661,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T03:18:06.081136+00:00",
       "run_id": "49060732996"
+    },
+    "100486": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%ED%86%A0%ED%8C%9C-MLE-%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%9C%A0%EC%95%84%EB%A1%9C%EC%85%98-80ml-1%EA%B0%9C-PW7VWN4P?from=write",
+      "posted_at_utc": "2026-12-13T03:13:40+00:00",
+      "product_id": "9844397514",
+      "item_id": "22426759578",
+      "vendor_item_id": "89471446911",
+      "at": "2026-12-13T03:22:59.794961+00:00",
+      "run_id": "49061051506"
     }
   },
   "skipped_non_coupang": 2865,
