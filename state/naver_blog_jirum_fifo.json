@@ -3,17 +3,6 @@
   "last_scanned_id": 100501,
   "pending": [
     {
-      "id": 100499,
-      "source_message_id": 100499,
-      "source_post_url": "https://t.me/jirum/100499",
-      "original_purchase_url": "https://link.coupang.com/a/jrk6HMOG5Y",
-      "title": "WD BLACK SN7100 직구 2TB 40만 / 1TB 25만",
-      "source_text": "399,600원 (아카라이브)\nWD BLACK SN7100 직구 2TB 40만 / 1TB 25만\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrk6HMOG5Y\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 399600,
-      "posted_at_utc": "2026-12-13T04:07:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100500,
       "source_message_id": 100500,
       "source_post_url": "https://t.me/jirum/100500",
@@ -9571,6 +9560,11 @@
     "100479": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-13T03:41:41.228678+00:00"
+    },
+    "100499": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-13T04:14:40.828317+00:00"
     }
   },
   "in_flight": null,
