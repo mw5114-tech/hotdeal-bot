@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100534,
-  "pending": [
-    {
-      "id": 100534,
-      "source_post_url": "https://t.me/jirum/100534",
-      "original_purchase_url": "https://link.coupang.com/a/jrvJq4S2pM",
-      "source_text": "☆특가 11,490원\n대용량 소금과자900g.1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrvJq4S2pM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T06:35:04+00:00",
-      "title": "대용량 소금과자900g.1개",
-      "sale_price_krw": 11490,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797144273,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9693358954",
-          "item_id": "28992432561"
-        },
-        "run_id": "49077439675"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1400,6 +1378,12 @@
       "display_pct": 30,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-13T06:37:00.092548+00:00"
+    },
+    "100534": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 2,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-13T06:45:38.905724+00:00"
     }
   },
   "lowchart_deferred": [
