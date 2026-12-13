@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100600,
-  "pending": [
-    {
-      "id": 100600,
-      "source_message_id": 100600,
-      "source_post_url": "https://t.me/jirum/100600",
-      "original_purchase_url": "https://link.coupang.com/a/jrSpCCVmvY",
-      "title": "샤바스 비코지 국내제조 빨래바구니 45L",
-      "source_text": "☆특가 4,260원\n샤바스 비코지 국내제조 빨래바구니 45L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrSpCCVmvY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4260,
-      "posted_at_utc": "2026-12-13T11:52:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7635,6 +7624,10 @@
     "100597": {
       "url": "https://blog.naver.com/mw5114/224514739983",
       "at": "2026-12-13T11:44:02.905238+00:00"
+    },
+    "100600": {
+      "url": "https://blog.naver.com/mw5114/224514749747",
+      "at": "2026-12-13T11:54:31.345853+00:00"
     }
   },
   "skipped": {
@@ -9754,12 +9747,7 @@
       "at": "2026-12-13T11:50:37.709684+00:00"
     }
   },
-  "in_flight": {
-    "id": 100600,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49106229844",
-    "at": "2026-12-13T11:53:44.208381+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
