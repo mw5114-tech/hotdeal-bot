@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100600,
-  "pending": [],
+  "last_scanned_id": 100603,
+  "pending": [
+    {
+      "id": 100603,
+      "source_post_url": "https://t.me/jirum/100603",
+      "original_purchase_url": "https://link.coupang.com/a/jrTP7fq6O4",
+      "source_text": "☆특가 8,820원 (26.5% 할인)\n동원산업 짜먹는 간편명란 (냉동), 300g, 1개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,180원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrTP7fq6O4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T12:12:25+00:00",
+      "title": "동원산업 짜먹는 간편명란 (냉동), 300g, 1개",
+      "sale_price_krw": 8820
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -157,7 +167,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1847,
+  "skipped_non_coupang": 1849,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -256,6 +266,13 @@
       "source_title": "[쿠팡] 애플워치 시리즈 12 42mm",
       "posted_at_utc": "2026-12-13T08:38:29+00:00",
       "at": "2026-12-13T09:54:28.059152+00:00"
+    },
+    "100590": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100590",
+      "source_title": "32g.24개 가격",
+      "posted_at_utc": "2026-12-13T10:55:41+00:00",
+      "at": "2026-12-13T12:13:25.788120+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1540,28 +1557,6 @@
       "at": "2026-12-13T11:43:15.540801+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100590,
-      "source_post_url": "https://t.me/jirum/100590",
-      "original_purchase_url": "https://link.coupang.com/a/jrOl9AV11o",
-      "source_text": "☆특가 14,380원\n32g.24개 가격\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrOl9AV11o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T10:55:41+00:00",
-      "title": "32g.24개 가격",
-      "sale_price_krw": 14380,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797160169,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8243623760",
-          "item_id": "26350387580"
-        },
-        "run_id": "49101574577"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
