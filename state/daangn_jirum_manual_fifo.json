@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100596,
-  "pending": [
-    {
-      "id": 100594,
-      "source_post_url": "https://t.me/jirum/100594",
-      "original_purchase_url": "https://link.coupang.com/a/jrPxFa0Pxk",
-      "source_text": "☆특가 29,880원\n푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrPxFa0Pxk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T11:12:17+00:00",
-      "title": "푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개",
-      "sale_price_krw": 29880,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797160804,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9158486594",
-          "item_id": "26975495156"
-        },
-        "run_id": "49102486261"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100594,
-    "status": "CLAIMED",
-    "run_id": "49103153839",
-    "at": "2026-12-13T11:20:28.327597+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6838,6 +6811,16 @@
       "vendor_item_id": "86203382061",
       "at": "2026-12-13T11:15:59.491698+00:00",
       "run_id": "49102608792"
+    },
+    "100594": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%91%B8%EB%93%9C%EC%95%A4%ED%94%BD-%EC%B9%9C%EB%93%A4%EB%AF%B8-%EB%B0%B1%EB%AF%B8-%ED%8A%B9%EB%93%B1%EA%B8%89-1%EA%B0%9C-10kg-10%ED%95%A0%EC%9D%B8-dlkzL6qP?from=write",
+      "posted_at_utc": "2026-12-13T11:12:17+00:00",
+      "product_id": "9158486594",
+      "item_id": "26975495156",
+      "vendor_item_id": null,
+      "at": "2026-12-13T11:20:47.834266+00:00",
+      "run_id": "49103153839"
     }
   },
   "skipped_non_coupang": 2925,
