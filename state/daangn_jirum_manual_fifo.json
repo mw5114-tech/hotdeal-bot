@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100706,
-  "pending": [
-    {
-      "id": 100706,
-      "source_post_url": "https://t.me/jirum/100706",
-      "original_purchase_url": "https://link.coupang.com/a/jsEHkJWAdU",
-      "source_text": "🔥🔥🔥무지성 10,110원 (49.0% 할인)🔥🔥🔥\n피지오겔 아쿠아 포맨 하이드레이팅 젤 로션 올인원, 100ml, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 19,824원\n- 할인: 9,714원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsEHkJWAdU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:08:08+00:00",
-      "title": "피지오겔 아쿠아 포맨 하이드레이팅 젤 로션 올인원, 100ml, 1개",
-      "sale_price_krw": 10110
-    }
-  ],
-  "in_flight": {
-    "id": 100706,
-    "status": "CLAIMED",
-    "run_id": "49176849771",
-    "at": "2026-12-13T23:09:26.757223+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7046,6 +7031,16 @@
       "vendor_item_id": "95964435965",
       "at": "2026-12-13T23:04:25.651733+00:00",
       "run_id": "49176269902"
+    },
+    "100706": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A7%80%EC%98%A4%EA%B2%94-%EC%95%84%EC%BF%A0%EC%95%84-%ED%8F%AC%EB%A7%A8-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A0%88%EC%9D%B4%ED%8C%85-%EC%A0%A4-%EB%A1%9C%EC%85%98-%EC%98%AC%EC%9D%B8%EC%9B%90-100ml-50%ED%95%A0%EC%9D%B8-jbEKzGDd?from=write",
+      "posted_at_utc": "2026-12-13T23:08:08+00:00",
+      "product_id": "8697327456",
+      "item_id": "25679497469",
+      "vendor_item_id": "92668871942",
+      "at": "2026-12-13T23:09:47.067703+00:00",
+      "run_id": "49176849771"
     }
   },
   "skipped_non_coupang": 2984,
