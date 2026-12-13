@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100596,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100595,
+      "source_message_id": 100595,
+      "source_post_url": "https://t.me/jirum/100595",
+      "original_purchase_url": "https://link.coupang.com/a/jrPx6GoQ0W",
+      "title": "빼빼로 크런키, 140g, 5개",
+      "source_text": "15,120원 (아카라이브)\n빼빼로 크런키, 140g, 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrPx6GoQ0W\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15120,
+      "posted_at_utc": "2026-12-13T11:13:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797160828,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9335321426",
+          "item_id": "18955059564",
+          "vendor_item_id": "86203382061"
+        },
+        "run_id": "49102486261"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9804,29 +9828,6 @@
         },
         "run_id": "49102310671"
       }
-    },
-    {
-      "id": 100595,
-      "source_message_id": 100595,
-      "source_post_url": "https://t.me/jirum/100595",
-      "original_purchase_url": "https://link.coupang.com/a/jrPx6GoQ0W",
-      "title": "빼빼로 크런키, 140g, 5개",
-      "source_text": "15,120원 (아카라이브)\n빼빼로 크런키, 140g, 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrPx6GoQ0W\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15120,
-      "posted_at_utc": "2026-12-13T11:13:25+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797160828,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9335321426",
-          "item_id": "18955059564",
-          "vendor_item_id": "86203382061"
-        },
-        "run_id": "49102486261"
-      },
-      "photo_prepare_failure_count": 1
     }
   ],
   "naver_auth_block": {
