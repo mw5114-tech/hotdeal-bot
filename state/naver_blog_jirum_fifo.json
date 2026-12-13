@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100543,
-  "pending": [
-    {
-      "id": 100543,
-      "source_message_id": 100543,
-      "source_post_url": "https://t.me/jirum/100543",
-      "original_purchase_url": "https://link.coupang.com/a/jrzKZAXnJA",
-      "title": "[쿠팡] 티즐 스파클링 레몬말차, 350ml, 20개",
-      "source_text": "9,060원 (FM코리아)\n[쿠팡] 티즐 스파클링 레몬말차, 350ml, 20개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrzKZAXnJA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9060,
-      "posted_at_utc": "2026-12-13T07:32:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7603,6 +7592,10 @@
     "100534": {
       "url": "https://blog.naver.com/mw5114/224514477935",
       "at": "2026-12-13T06:48:32.867903+00:00"
+    },
+    "100543": {
+      "url": "https://blog.naver.com/mw5114/224514526752",
+      "at": "2026-12-13T07:42:21.455950+00:00"
     }
   },
   "skipped": {
@@ -9663,12 +9656,7 @@
       "at": "2026-12-13T07:41:27.659700+00:00"
     }
   },
-  "in_flight": {
-    "id": 100543,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49082655322",
-    "at": "2026-12-13T07:41:34.708631+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
