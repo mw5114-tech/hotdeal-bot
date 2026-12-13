@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100598,
-  "pending": [],
+  "last_scanned_id": 100600,
+  "pending": [
+    {
+      "id": 100600,
+      "source_post_url": "https://t.me/jirum/100600",
+      "original_purchase_url": "https://link.coupang.com/a/jrSpCCVmvY",
+      "source_text": "☆특가 4,260원\n샤바스 비코지 국내제조 빨래바구니 45L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrSpCCVmvY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T11:52:27+00:00",
+      "title": "샤바스 비코지 국내제조 빨래바구니 45L",
+      "sale_price_krw": 4260
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -146,7 +156,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1846,
+  "skipped_non_coupang": 1847,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
