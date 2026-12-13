@@ -3,28 +3,6 @@
   "last_scanned_id": 100523,
   "pending": [
     {
-      "id": 100519,
-      "source_post_url": "https://t.me/jirum/100519",
-      "original_purchase_url": "https://link.coupang.com/a/jrqN8IeQiO",
-      "source_text": "☆특가 11,900원\n글라스락 렌지쿡 촉촉한 햇밥용기 정사각 440ml 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqN8IeQiO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T05:26:09+00:00",
-      "title": "글라스락 렌지쿡 촉촉한 햇밥용기 정사각 440ml 3개",
-      "sale_price_krw": 11900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797140058,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1354114623",
-          "item_id": "18243273904",
-          "vendor_item_id": "74757610288"
-        },
-        "run_id": "49071573201"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100520,
       "source_post_url": "https://t.me/jirum/100520",
       "original_purchase_url": "https://link.coupang.com/a/jrqKJJjbsy",
@@ -1395,6 +1373,29 @@
       "at": "2026-12-13T05:30:46.699744+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100519,
+      "source_post_url": "https://t.me/jirum/100519",
+      "original_purchase_url": "https://link.coupang.com/a/jrqN8IeQiO",
+      "source_text": "☆특가 11,900원\n글라스락 렌지쿡 촉촉한 햇밥용기 정사각 440ml 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqN8IeQiO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T05:26:09+00:00",
+      "title": "글라스락 렌지쿡 촉촉한 햇밥용기 정사각 440ml 3개",
+      "sale_price_krw": 11900,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797140498,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "1354114623",
+          "item_id": "18243273904",
+          "vendor_item_id": "74757610288"
+        },
+        "run_id": "49072347080"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
