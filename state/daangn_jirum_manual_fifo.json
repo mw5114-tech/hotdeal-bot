@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100665,
-  "pending": [
-    {
-      "id": 100665,
-      "source_post_url": "https://t.me/jirum/100665",
-      "original_purchase_url": "https://link.coupang.com/a/jr8xeAZxEy",
-      "source_text": "☆특가 16,660원\n박스당 약 🔥 역대급 최저가! 일반 쿠크다스와 달리 폭신하고 부드러운 케이크 타입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr8xeAZxEy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:38:03+00:00",
-      "title": "박스당 약 🔥 역대급 최저가! 일반 쿠크다스와 달리 폭신하고 부드러운 케이크 타입",
-      "sale_price_krw": 16660,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797176726,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1662883334",
-          "item_id": "27240314312"
-        },
-        "run_id": "49128965760"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100665,
-    "status": "CLAIMED",
-    "run_id": "49129681939",
-    "at": "2026-12-13T15:45:54.589977+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6988,6 +6961,16 @@
       "vendor_item_id": "95044554247",
       "at": "2026-12-13T15:38:43.857124+00:00",
       "run_id": "49128825601"
+    },
+    "100665": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BF%A0%ED%81%AC%EB%8B%A4%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-%EA%B3%BC%EC%9E%90-77g-15%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dJ3Y7X7j?from=write",
+      "posted_at_utc": "2026-12-13T15:38:03+00:00",
+      "product_id": "1662883334",
+      "item_id": "27240314312",
+      "vendor_item_id": null,
+      "at": "2026-12-13T15:46:14.454579+00:00",
+      "run_id": "49129681939"
     }
   },
   "skipped_non_coupang": 2969,
