@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100716,
-  "pending": [
-    {
-      "id": 100716,
-      "source_post_url": "https://t.me/jirum/100716",
-      "original_purchase_url": "https://link.coupang.com/a/jsGcSsqB9U",
-      "source_text": "🔥🔥🔥무지성 8,560원 (46.0% 할인)🔥🔥🔥\n페리페라 브이 쉐딩 9.5g, 001 내추럴브라운, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,852원\n- 할인: 7,292원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsGcSsqB9U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:29:15+00:00",
-      "title": "페리페라 브이 쉐딩 9.5g, 001 내추럴브라운, 1개",
-      "sale_price_krw": 8560
-    }
-  ],
-  "in_flight": {
-    "id": 100716,
-    "status": "CLAIMED",
-    "run_id": "49179035913",
-    "at": "2026-12-13T23:32:38.395875+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7096,6 +7081,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T23:17:33.978187+00:00",
       "run_id": "49177671003"
+    },
+    "100716": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%98%EB%A6%AC%ED%8E%98%EB%9D%BC-%EB%B8%8C%EC%9D%B4-%EC%89%90%EB%94%A9-95g-001-%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B8%8C%EB%9D%BC%EC%9A%B4-1%EA%B0%9C-j8avzXaA?from=write",
+      "posted_at_utc": "2026-12-13T23:29:15+00:00",
+      "product_id": "7159279972",
+      "item_id": "18014269498",
+      "vendor_item_id": "94131862882",
+      "at": "2026-12-13T23:32:59.854053+00:00",
+      "run_id": "49179035913"
     }
   },
   "skipped_non_coupang": 2986,
