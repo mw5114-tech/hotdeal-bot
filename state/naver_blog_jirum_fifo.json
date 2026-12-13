@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100618,
-  "pending": [],
+  "last_scanned_id": 100622,
+  "pending": [
+    {
+      "id": 100622,
+      "source_message_id": 100622,
+      "source_post_url": "https://t.me/jirum/100622",
+      "original_purchase_url": "https://link.coupang.com/a/jrX5ZuuycK",
+      "title": "못난이 한입 삼겹살 (냉동), 800g, 2팩",
+      "source_text": "☆특가 17,650원 (26.0% 할인)\n못난이 한입 삼겹살 (냉동), 800g, 2팩\n📌 가격 현황\n- 정상가: 23,851원\n- 할인: 6,201원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrX5ZuuycK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 17650,
+      "posted_at_utc": "2026-12-13T13:11:58+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9784,6 +9795,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T13:12:13.167519+00:00"
+    },
+    "100603": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T13:13:14.908884+00:00"
     }
   },
   "in_flight": null,
@@ -9821,28 +9836,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100603,
-      "source_message_id": 100603,
-      "source_post_url": "https://t.me/jirum/100603",
-      "original_purchase_url": "https://link.coupang.com/a/jrTP7fq6O4",
-      "title": "동원산업 짜먹는 간편명란 (냉동), 300g, 1개",
-      "source_text": "☆특가 8,820원 (26.5% 할인)\n동원산업 짜먹는 간편명란 (냉동), 300g, 1개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,180원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrTP7fq6O4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8820,
-      "posted_at_utc": "2026-12-13T12:12:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797165003,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8118472219",
-          "item_id": "23019691770"
-        },
-        "run_id": "49109049664"
-      }
-    },
     {
       "id": 100613,
       "source_message_id": 100613,
