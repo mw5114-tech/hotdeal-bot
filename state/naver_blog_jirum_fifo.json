@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100498,
-  "pending": [
-    {
-      "id": 100497,
-      "source_message_id": 100497,
-      "source_post_url": "https://t.me/jirum/100497",
-      "original_purchase_url": "https://link.coupang.com/a/jrjGB65llY",
-      "title": "메이지 스트로베리 초콜릿 BOX 120g 26개입",
-      "source_text": "☆특가 5,960원\n메이지 스트로베리 초콜릿 BOX 120g 26개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrjGB65llY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5960,
-      "posted_at_utc": "2026-12-13T03:46:30+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797134387,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8287884252",
-          "item_id": "24290646468"
-        },
-        "run_id": "49063530877"
-      }
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9687,6 +9664,28 @@
         "run_id": "49063530877"
       },
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100497,
+      "source_message_id": 100497,
+      "source_post_url": "https://t.me/jirum/100497",
+      "original_purchase_url": "https://link.coupang.com/a/jrjGB65llY",
+      "title": "메이지 스트로베리 초콜릿 BOX 120g 26개입",
+      "source_text": "☆특가 5,960원\n메이지 스트로베리 초콜릿 BOX 120g 26개입\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrjGB65llY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5960,
+      "posted_at_utc": "2026-12-13T03:46:30+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797134806,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8287884252",
+          "item_id": "24290646468"
+        },
+        "run_id": "49064324486"
+      }
     }
   ],
   "naver_auth_block": {
