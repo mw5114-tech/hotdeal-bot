@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100523,
-  "pending": [
-    {
-      "id": 100518,
-      "source_message_id": 100518,
-      "source_post_url": "https://t.me/jirum/100518",
-      "original_purchase_url": "https://link.coupang.com/a/jrqGSWX0vI",
-      "title": "탐사 샘물, 2L, 18개",
-      "source_text": "☆특가 8,350원\n탐사 샘물, 2L, 18개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqGSWX0vI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8350,
-      "posted_at_utc": "2026-12-13T05:24:31+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797140431,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7689270513",
-          "item_id": "20877904725"
-        },
-        "run_id": "49071892094"
-      }
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9774,6 +9751,28 @@
         "run_id": "49071892094"
       },
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100518,
+      "source_message_id": 100518,
+      "source_post_url": "https://t.me/jirum/100518",
+      "original_purchase_url": "https://link.coupang.com/a/jrqGSWX0vI",
+      "title": "탐사 샘물, 2L, 18개",
+      "source_text": "☆특가 8,350원\n탐사 샘물, 2L, 18개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrqGSWX0vI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8350,
+      "posted_at_utc": "2026-12-13T05:24:31+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797140855,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7689270513",
+          "item_id": "20877904725"
+        },
+        "run_id": "49072794870"
+      }
     }
   ],
   "naver_auth_block": {
