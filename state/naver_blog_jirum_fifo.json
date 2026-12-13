@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100463,
-  "pending": [],
+  "last_scanned_id": 100468,
+  "pending": [
+    {
+      "id": 100468,
+      "source_message_id": 100468,
+      "source_post_url": "https://t.me/jirum/100468",
+      "original_purchase_url": "https://link.coupang.com/a/jra7FBXtg4",
+      "title": "에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개",
+      "source_text": "🔥🔥🔥무지성 4,450원 (55.5% 할인)🔥🔥🔥\n에뛰드 대용량 마이 래쉬 세럼 속눈썹 영양제, 18g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 5,550원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jra7FBXtg4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4450,
+      "posted_at_utc": "2026-12-13T01:46:40+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9484,6 +9495,10 @@
     "100454": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-13T01:25:30.157416+00:00"
+    },
+    "100459": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T01:47:23.327490+00:00"
     }
   },
   "in_flight": null,
@@ -9520,31 +9535,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100459,
-      "source_message_id": 100459,
-      "source_post_url": "https://t.me/jirum/100459",
-      "original_purchase_url": "https://link.coupang.com/a/jq5xmU7mqO",
-      "title": "제이엠솔루션 멀티 히아 워터풀 보습 토너 패드 100p + 리필 100p 세트",
-      "source_text": "👍대박 11,900원 (37.0% 할인)\n제이엠솔루션 멀티 히아 워터풀 보습 토너 패드 100p + 리필 100p 세트\n📌 가격 현황\n- 정상가: 18,889원\n- 할인: 6,989원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq5xmU7mqO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11900,
-      "posted_at_utc": "2026-12-13T00:28:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797122635,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9727757197",
-          "item_id": "29110394037",
-          "vendor_item_id": "96035141837"
-        },
-        "run_id": "49046465158"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
