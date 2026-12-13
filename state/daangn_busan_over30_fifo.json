@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100665,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100663,
+      "source_post_url": "https://t.me/jirum/100663",
+      "original_purchase_url": "https://link.coupang.com/a/jr8imAQHcW",
+      "source_text": "☆특가 14,310원\n밀크앤허니 호두타르트 특 610g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr8imAQHcW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T15:34:42+00:00",
+      "title": "밀크앤허니 호두타르트 특 610g",
+      "sale_price_krw": 14310,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797176526,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "218296701",
+          "item_id": "675779215",
+          "vendor_item_id": "4741595230"
+        },
+        "run_id": "49128650587"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1673,28 +1696,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100663,
-      "source_post_url": "https://t.me/jirum/100663",
-      "original_purchase_url": "https://link.coupang.com/a/jr8imAQHcW",
-      "source_text": "☆특가 14,310원\n밀크앤허니 호두타르트 특 610g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr8imAQHcW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:34:42+00:00",
-      "title": "밀크앤허니 호두타르트 특 610g",
-      "sale_price_krw": 14310,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797176526,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "218296701",
-          "item_id": "675779215",
-          "vendor_item_id": "4741595230"
-        },
-        "run_id": "49128650587"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100665,
       "source_post_url": "https://t.me/jirum/100665",
