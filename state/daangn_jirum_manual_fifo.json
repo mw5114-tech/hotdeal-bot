@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100612,
-  "pending": [
-    {
-      "id": 100612,
-      "source_post_url": "https://t.me/jirum/100612",
-      "original_purchase_url": "https://link.coupang.com/a/jrU2jfr7CK",
-      "source_text": "👍대박 12,510원 (32.0% 할인)\n실리만 국내생산 이지웨이 실리콘 찜기 팟 900ml 스트로베리레드 1개\n📌 가격 현황\n- 정상가: 18,397원\n- 할인: 5,887원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrU2jfr7CK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T12:29:10+00:00",
-      "title": "실리만 국내생산 이지웨이 실리콘 찜기 팟 900ml 스트로베리레드 1개",
-      "sale_price_krw": 12510
-    }
-  ],
-  "in_flight": {
-    "id": 100612,
-    "status": "CLAIMED",
-    "run_id": "49109723574",
-    "at": "2026-12-13T12:30:50.862550+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6886,6 +6871,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T12:26:08.844725+00:00",
       "run_id": "49109201642"
+    },
+    "100612": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8B%A4%EB%A6%AC%EB%A7%8C-%EA%B5%AD%EB%82%B4%EC%83%9D%EC%82%B0-%EC%9D%B4%EC%A7%80%EC%9B%A8%EC%9D%B4-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%B0%9C%EA%B8%B0-%ED%8C%9F-900ml-%EC%8A%A4%ED%8A%B8%EB%A1%9C%EB%B2%A0%EB%A6%AC-35%ED%95%A0%EC%9D%B8-dpYxlWWj?from=write",
+      "posted_at_utc": "2026-12-13T12:29:10+00:00",
+      "product_id": "8581928086",
+      "item_id": "24875511684",
+      "vendor_item_id": "91882359110",
+      "at": "2026-12-13T12:31:09.905963+00:00",
+      "run_id": "49109723574"
     }
   },
   "skipped_non_coupang": 2933,
