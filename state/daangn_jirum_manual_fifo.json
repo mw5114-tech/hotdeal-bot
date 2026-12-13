@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100534,
-  "pending": [
-    {
-      "id": 100534,
-      "source_post_url": "https://t.me/jirum/100534",
-      "original_purchase_url": "https://link.coupang.com/a/jrvJq4S2pM",
-      "source_text": "☆특가 11,490원\n대용량 소금과자900g.1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrvJq4S2pM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T06:35:04+00:00",
-      "title": "대용량 소금과자900g.1개",
-      "sale_price_krw": 11490,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797144285,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9693358954",
-          "item_id": "28992432561"
-        },
-        "run_id": "49077439675"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100534,
-    "status": "CLAIMED",
-    "run_id": "49078193859",
-    "at": "2026-12-13T06:45:19.709733+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6758,6 +6731,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T06:37:17.638684+00:00",
       "run_id": "49077315059"
+    },
+    "100534": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%8B%88-%EC%86%8C%EA%B8%88-%ED%81%AC%EB%9E%98%EC%BB%A4-%EC%94%A8%EC%8F%A0%ED%8A%B8%ED%81%AC%EB%9E%98%EC%BB%A4-%EB%8C%80%EC%9A%A9%EB%9F%89-%EC%86%8C%EA%B8%88%EA%B3%BC%EC%9E%90-1%EA%B0%9C-900g-2%ED%95%A0%EC%9D%B8-PVpk5VMj?from=write",
+      "posted_at_utc": "2026-12-13T06:35:04+00:00",
+      "product_id": "9693358954",
+      "item_id": "28992432561",
+      "vendor_item_id": null,
+      "at": "2026-12-13T06:45:39.904110+00:00",
+      "run_id": "49078193859"
     }
   },
   "skipped_non_coupang": 2884,
