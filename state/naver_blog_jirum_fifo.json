@@ -3,17 +3,6 @@
   "last_scanned_id": 100496,
   "pending": [
     {
-      "id": 100493,
-      "source_message_id": 100493,
-      "source_post_url": "https://t.me/jirum/100493",
-      "original_purchase_url": "https://link.coupang.com/a/jriF5bs4Ps",
-      "title": "필립스 소닉케어 3100 시리즈(HX4039/23) 더블핸들 전동칫솔 2종 세트",
-      "source_text": "75,800원 (아카라이브)\n필립스 소닉케어 3100 시리즈(HX4039/23) 더블핸들 전동칫솔 2종 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jriF5bs4Ps\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 75800,
-      "posted_at_utc": "2026-12-13T03:33:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100494,
       "source_message_id": 100494,
       "source_post_url": "https://t.me/jirum/100494",
@@ -9617,7 +9606,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100493,
+      "source_message_id": 100493,
+      "source_post_url": "https://t.me/jirum/100493",
+      "original_purchase_url": "https://link.coupang.com/a/jriF5bs4Ps",
+      "title": "필립스 소닉케어 3100 시리즈(HX4039/23) 더블핸들 전동칫솔 2종 세트",
+      "source_text": "75,800원 (아카라이브)\n필립스 소닉케어 3100 시리즈(HX4039/23) 더블핸들 전동칫솔 2종 세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jriF5bs4Ps\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 75800,
+      "posted_at_utc": "2026-12-13T03:33:25+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797133659,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6136644207",
+          "item_id": "27677699655",
+          "vendor_item_id": "94639753738"
+        },
+        "run_id": "49062610710"
+      }
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
