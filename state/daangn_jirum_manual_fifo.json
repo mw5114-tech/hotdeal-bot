@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100622,
-  "pending": [
-    {
-      "id": 100622,
-      "source_post_url": "https://t.me/jirum/100622",
-      "original_purchase_url": "https://link.coupang.com/a/jrX5ZuuycK",
-      "source_text": "☆특가 17,650원 (26.0% 할인)\n못난이 한입 삼겹살 (냉동), 800g, 2팩\n📌 가격 현황\n- 정상가: 23,851원\n- 할인: 6,201원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrX5ZuuycK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T13:11:58+00:00",
-      "title": "못난이 한입 삼겹살 (냉동), 800g, 2팩",
-      "sale_price_krw": 17650
-    }
-  ],
-  "in_flight": {
-    "id": 100622,
-    "status": "CLAIMED",
-    "run_id": "49113874303",
-    "at": "2026-12-13T13:13:39.253670+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6906,6 +6891,16 @@
       "vendor_item_id": "72042945220",
       "at": "2026-12-13T13:10:00.057201+00:00",
       "run_id": "49113496834"
+    },
+    "100622": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%BB%EB%82%9C%EC%9D%B4-%ED%95%9C%EC%9E%85-%EC%82%BC%EA%B2%B9%EC%82%B4-%EB%83%89%EB%8F%99-800g-1%ED%8C%A9-jvOVbDLA?from=write",
+      "posted_at_utc": "2026-12-13T13:11:58+00:00",
+      "product_id": "7881160880",
+      "item_id": "21553852803",
+      "vendor_item_id": "88606470248",
+      "at": "2026-12-13T13:13:58.954671+00:00",
+      "run_id": "49113874303"
     }
   },
   "skipped_non_coupang": 2937,
