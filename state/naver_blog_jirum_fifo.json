@@ -9782,7 +9782,12 @@
       "at": "2026-12-13T12:13:34.968080+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 100606,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "49109233430",
+    "at": "2026-12-13T12:25:48.413258+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
