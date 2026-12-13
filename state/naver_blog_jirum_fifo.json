@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100685,
-  "pending": [
-    {
-      "id": 100685,
-      "source_message_id": 100685,
-      "source_post_url": "https://t.me/jirum/100685",
-      "original_purchase_url": "https://link.coupang.com/a/jscef0g9o4",
-      "title": "오뚜기 옛날 쌀국수 멸치맛 92g 24개",
-      "source_text": "☆특가 19,000원\n오뚜기 옛날 쌀국수 멸치맛 92g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jscef0g9o4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19000,
-      "posted_at_utc": "2026-12-13T16:29:45+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797179946,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8438952031",
-          "item_id": "25042580415"
-        },
-        "run_id": "49134252332"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10079,6 +10056,28 @@
           "url_kind": "coupang_shortlink",
           "product_id": "7580973743",
           "item_id": "20053819747"
+        },
+        "run_id": "49135394172"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100685,
+      "source_message_id": 100685,
+      "source_post_url": "https://t.me/jirum/100685",
+      "original_purchase_url": "https://link.coupang.com/a/jscef0g9o4",
+      "title": "오뚜기 옛날 쌀국수 멸치맛 92g 24개",
+      "source_text": "☆특가 19,000원\n오뚜기 옛날 쌀국수 멸치맛 92g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jscef0g9o4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 19000,
+      "posted_at_utc": "2026-12-13T16:29:45+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797180518,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8438952031",
+          "item_id": "25042580415"
         },
         "run_id": "49135394172"
       },
