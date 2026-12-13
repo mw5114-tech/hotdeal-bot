@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100605,
-  "pending": [
-    {
-      "id": 100605,
-      "source_post_url": "https://t.me/jirum/100605",
-      "original_purchase_url": "https://link.coupang.com/a/jrT3QNLJe0",
-      "source_text": "☆특가 15,710원 (23.0% 할인)\n[로켓프레시] 호주산 우삼겹 바로구이 대패 (냉동)\n📌 가격 현황\n- 정상가: 20,403원\n- 할인: 4,693원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrT3QNLJe0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T12:15:31+00:00",
-      "title": "[로켓프레시] 호주산 우삼겹 바로구이 대패 (냉동)",
-      "sale_price_krw": 15710
-    }
-  ],
-  "in_flight": {
-    "id": 100605,
-    "status": "CLAIMED",
-    "run_id": "49108390774",
-    "at": "2026-12-13T12:17:13.851627+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6856,6 +6841,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T11:54:01.905617+00:00",
       "run_id": "49106229844"
+    },
+    "100605": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%98%B8%EC%A3%BC%EC%82%B0-%EC%9A%B0%EC%82%BC%EA%B2%B9-%EB%B0%94%EB%A1%9C%EA%B5%AC%EC%9D%B4-%EB%8C%80%ED%8C%A8-%EB%83%89%EB%8F%99-2%ED%8C%A9-500g-20%ED%95%A0%EC%9D%B8-A3ow9apA?from=write",
+      "posted_at_utc": "2026-12-13T12:15:31+00:00",
+      "product_id": "7792214488",
+      "item_id": "21759559077",
+      "vendor_item_id": "88808540280",
+      "at": "2026-12-13T12:17:31.808688+00:00",
+      "run_id": "49108390774"
     }
   },
   "skipped_non_coupang": 2929,
