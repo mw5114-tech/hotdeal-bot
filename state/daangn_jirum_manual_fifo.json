@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100591,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100591,
+      "source_post_url": "https://t.me/jirum/100591",
+      "original_purchase_url": "https://link.coupang.com/a/jrOU6XrgeO",
+      "source_text": "☆특가 17,650원\n못난이 한입 삼겹살 800g 2팩 총 1.6kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrOU6XrgeO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T11:03:35+00:00",
+      "title": "못난이 한입 삼겹살 800g 2팩 총 1.6kg",
+      "sale_price_krw": 17650,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797160280,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8519725404",
+          "item_id": "24799271878"
+        },
+        "run_id": "49101646137"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7067,6 +7089,13 @@
       "source_title": "비비드키친 저칼로리 치킨양념소스, 320g, 2개",
       "posted_at_utc": "2026-12-13T06:34:55+00:00",
       "at": "2026-12-13T08:20:58.493915+00:00"
+    },
+    "100579": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100579",
+      "source_title": "더본코리아 인생 목뼈 순살 감자탕 900g 3팩",
+      "posted_at_utc": "2026-12-13T10:08:07+00:00",
+      "at": "2026-12-13T11:11:35.248339+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -7973,28 +8002,6 @@
   "archived_through_id": 98642,
   "lowchart_deferred": [
     {
-      "id": 100579,
-      "source_post_url": "https://t.me/jirum/100579",
-      "original_purchase_url": "https://link.coupang.com/a/jrKXpQSJOK",
-      "source_text": "☆특가 15,400원\n더본코리아 인생 목뼈 순살 감자탕 900g 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrKXpQSJOK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T10:08:07+00:00",
-      "title": "더본코리아 인생 목뼈 순살 감자탕 900g 3팩",
-      "sale_price_krw": 15400,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797157304,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9621239885",
-          "item_id": "28762312957",
-          "vendor_item_id": "95700505320"
-        },
-        "run_id": "49097196883"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100590,
       "source_post_url": "https://t.me/jirum/100590",
       "original_purchase_url": "https://link.coupang.com/a/jrOl9AV11o",
@@ -8012,27 +8019,6 @@
           "item_id": "26350387580"
         },
         "run_id": "49101580011"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100591,
-      "source_post_url": "https://t.me/jirum/100591",
-      "original_purchase_url": "https://link.coupang.com/a/jrOU6XrgeO",
-      "source_text": "☆특가 17,650원\n못난이 한입 삼겹살 800g 2팩 총 1.6kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrOU6XrgeO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T11:03:35+00:00",
-      "title": "못난이 한입 삼겹살 800g 2팩 총 1.6kg",
-      "sale_price_krw": 17650,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797160280,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8519725404",
-          "item_id": "24799271878"
-        },
-        "run_id": "49101646137"
       },
       "photo_prepare_failure_count": 1
     }
