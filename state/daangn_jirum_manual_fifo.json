@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100698,
-  "pending": [
-    {
-      "id": 100698,
-      "source_post_url": "https://t.me/jirum/100698",
-      "original_purchase_url": "https://link.coupang.com/a/jsCD05AszQ",
-      "source_text": "10,670원 (FM코리아)\n[쿠팡와우] 미닛메이드 레몬에이드 탄산음료, 355ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsCD05AszQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T22:40:33+00:00",
-      "title": "[쿠팡와우] 미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
-      "sale_price_krw": 10670,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/WaEbM6BJNv7DG_s2pNu-501Gtd4mYf2xuQHDitcQTuS-F5naEzbaHOCGZ7d-Zz37AyZVPzsOQAtrRiTTisRiZx1xWIyeqYesIF4d0PvO2b4leKrpN07yYBeEPTQbaAx22TxywvB7t1VSzR7ocKqkz2Ef-JgDNkYDoyx3ahoyE-cjDUkN_LEY4MGo_Oa4iscrNFKnZ4zpxQZinLIcQjm7mXL0PFR5ll4qdkNaQgJ191o_GpbXQ_91JHTR9E-XuUroPS4tESp3ubkgeLpW1WdVjJlVhet9loeY0O6wrlOXrppty1iWVJuvo9UdTOFE9XIkvfg72ODQy_DzoeDSEn6HqQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100698,
-    "status": "CLAIMED",
-    "run_id": "49173969487",
-    "at": "2026-12-13T22:43:53.543818+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7018,6 +7001,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T22:32:20.133047+00:00",
       "run_id": "49172905276"
+    },
+    "100698": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%8B%9B%EB%A9%94%EC%9D%B4%EB%93%9C-%EB%A0%88%EB%AA%AC%EC%97%90%EC%9D%B4%EB%93%9C-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-355ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PwneMD6A?from=write",
+      "posted_at_utc": "2026-12-13T22:40:33+00:00",
+      "product_id": "8187326904",
+      "item_id": "23416154964",
+      "vendor_item_id": "92141028091",
+      "at": "2026-12-13T22:44:11.447367+00:00",
+      "run_id": "49173969487"
     }
   },
   "skipped_non_coupang": 2983,
