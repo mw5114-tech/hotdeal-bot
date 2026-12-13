@@ -12,7 +12,7 @@
       "sale_price_krw": 10400,
       "identity_prepare_failure_count": 1,
       "lowchart_retry": {
-        "phase": "retry",
+        "phase": "cache",
         "not_before": 1797130069,
         "identity": {
           "status": "EXACT_ITEM_IDENTIFIED",
