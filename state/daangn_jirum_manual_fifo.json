@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100610,
-  "pending": [
-    {
-      "id": 100607,
-      "source_post_url": "https://t.me/jirum/100607",
-      "original_purchase_url": "https://link.coupang.com/a/jrUllkJxKe",
-      "source_text": "☆특가 24,880원 (7.9% 할인)\n카누 다크 로스트 아메리카노 원두커피스틱 150개입\n📌 가격 현황\n- 정상가: 27,000원\n- 할인: 2,120원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrUllkJxKe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T12:19:28+00:00",
-      "title": "카누 다크 로스트 아메리카노 원두커피스틱 150개입",
-      "sale_price_krw": 24880
-    }
-  ],
-  "in_flight": {
-    "id": 100607,
-    "status": "CLAIMED",
-    "run_id": "49108768748",
-    "at": "2026-12-13T12:21:09.146245+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6866,6 +6851,16 @@
       "vendor_item_id": "88808540280",
       "at": "2026-12-13T12:17:31.808688+00:00",
       "run_id": "49108390774"
+    },
+    "100607": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B9%B4%EB%88%84-%EB%8B%A4%ED%81%AC-%EB%A1%9C%EC%8A%A4%ED%8A%B8-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-%EC%9B%90%EB%91%90%EC%BB%A4%ED%94%BC%EC%8A%A4%ED%8B%B1-900mg-150-10%ED%95%A0%EC%9D%B8-dZ7pNKxj?from=write",
+      "posted_at_utc": "2026-12-13T12:19:28+00:00",
+      "product_id": "8533621700",
+      "item_id": "20230299794",
+      "vendor_item_id": "94637720468",
+      "at": "2026-12-13T12:21:32.134621+00:00",
+      "run_id": "49108768748"
     }
   },
   "skipped_non_coupang": 2932,
