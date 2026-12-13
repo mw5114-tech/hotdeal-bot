@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100581,
+  "last_scanned_id": 100583,
   "pending": [
     {
       "id": 100581,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/F2sqFDEsnrw7k79ltUhZO_EXd4Z6y0aGEXDgmmx93cQB2VUsE15jovItLbArPXFDTQRJv-sJTC3tJVba18IgDccRe_YaFhIVY6wsEBKt9u06I2kKacm0VM7fXCwLZA2kV-aIIoee9kkFNrO4TGvidYpWjMxx00ICYHvVdcLEekjA6vMg5KuxTr4mtFYNIxlz7CIL5-s-KZtBk7MUvIHqKp3He_7aBzX4HggAD-u4a40sW8l_wzLUegNlz12t9CdegV6bgHS46wu288Xiah_jukLMiUpKQQcqxW-TmAmm4TEBrPfyRjdVcuxwULsFu-00P9dX9e6QuSc7naOcnOS9rQ.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100583,
+      "source_post_url": "https://t.me/jirum/100583",
+      "original_purchase_url": "https://link.coupang.com/a/jrM9oazwPc",
+      "source_text": "☆특가 49,000원\n맥포머스 타일즈 베이직 자석블럭 100p\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrM9oazwPc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T10:38:49+00:00",
+      "title": "맥포머스 타일즈 베이직 자석블럭 100p",
+      "sale_price_krw": 49000
     }
   ],
   "in_flight": null,
@@ -159,7 +168,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1837,
+  "skipped_non_coupang": 1838,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
