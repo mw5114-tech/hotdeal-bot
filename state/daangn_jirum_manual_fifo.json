@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100720,
-  "pending": [
-    {
-      "id": 100720,
-      "source_post_url": "https://t.me/jirum/100720",
-      "original_purchase_url": "https://link.coupang.com/a/jsG0Z9EeZw",
-      "source_text": "❤️초대박 5,950원 (44.0% 할인)\n에뛰드 립 앤 아이 리무버, 320ml, 1개\n📌 가격 현황\n- 정상가: 10,625원\n- 할인: 4,675원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsG0Z9EeZw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:40:34+00:00",
-      "title": "에뛰드 립 앤 아이 리무버, 320ml, 1개",
-      "sale_price_krw": 5950
-    }
-  ],
-  "in_flight": {
-    "id": 100720,
-    "status": "CLAIMED",
-    "run_id": "49180242123",
-    "at": "2026-12-13T23:42:15.442947+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7126,6 +7111,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T23:37:26.664139+00:00",
       "run_id": "49179604268"
+    },
+    "100720": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EB%9B%B0%EB%93%9C-%EB%A6%BD-%EC%95%A4-%EC%95%84%EC%9D%B4-%EB%A6%AC%EB%AC%B4%EB%B2%84-320ml-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dZ7K9y5j?from=write",
+      "posted_at_utc": "2026-12-13T23:40:34+00:00",
+      "product_id": "4946372",
+      "item_id": "2331120896",
+      "vendor_item_id": "93494714689",
+      "at": "2026-12-13T23:42:36.553953+00:00",
+      "run_id": "49180242123"
     }
   },
   "skipped_non_coupang": 2986,
