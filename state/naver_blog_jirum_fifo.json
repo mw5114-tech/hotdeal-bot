@@ -3,17 +3,6 @@
   "last_scanned_id": 100454,
   "pending": [
     {
-      "id": 100452,
-      "source_message_id": 100452,
-      "source_post_url": "https://t.me/jirum/100452",
-      "original_purchase_url": "https://link.coupang.com/a/jq3VRQ2VAO",
-      "title": "벨킨 BoostCharge 프로 Qi2 15W 마그네틱 무선 충전 스탠드 보조배터리 10000mAh",
-      "source_text": "❤️초대박 32,000원 (41.0% 할인)\n벨킨 BoostCharge  프로 Qi2 15W 마그네틱 무선 충전 스탠드 보조배터리 10000mAh\n📌 가격 현황\n- 정상가: 54,237원\n- 할인: 22,237원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jq3VRQ2VAO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 32000,
-      "posted_at_utc": "2026-12-13T00:06:03+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100454,
       "source_message_id": 100454,
       "source_post_url": "https://t.me/jirum/100454",
@@ -9485,6 +9474,11 @@
     "100433": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-12T23:58:07.749315+00:00"
+    },
+    "100452": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-13T00:19:13.110045+00:00"
     }
   },
   "in_flight": null,
