@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100720,
+  "last_scanned_id": 100721,
   "pending": [],
   "published": {
     "95495": {
@@ -9982,6 +9982,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T23:46:45.096442+00:00"
+    },
+    "100701": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T23:53:46.156153+00:00"
     }
   },
   "in_flight": null,
@@ -10019,28 +10023,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100701,
-      "source_message_id": 100701,
-      "source_post_url": "https://t.me/jirum/100701",
-      "original_purchase_url": "https://link.coupang.com/a/jsDh47R7kq",
-      "title": "선릉식 칼칼양념 2인분, 330g, 4개",
-      "source_text": "☆특가 7,190원\n선릉식 칼칼양념 2인분, 330g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsDh47R7kq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7190,
-      "posted_at_utc": "2026-12-13T22:48:26+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797203494,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9724861591",
-          "item_id": "29047604588"
-        },
-        "run_id": "49176494588"
-      }
-    },
     {
       "id": 100704,
       "source_message_id": 100704,
