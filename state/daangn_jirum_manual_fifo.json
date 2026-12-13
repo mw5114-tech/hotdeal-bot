@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100570,
-  "pending": [
-    {
-      "id": 100570,
-      "source_post_url": "https://t.me/jirum/100570",
-      "original_purchase_url": "https://link.coupang.com/a/jrIkJFF5Pw",
-      "source_text": "6,900원 (뽐뿌)\n[쿠팡]라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrIkJFF5Pw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T09:32:34+00:00",
-      "title": "[쿠팡]라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료)",
-      "sale_price_krw": 6900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/X5BDUp23VcRw4UOXozziRTr4hIKimDQaq_y5MnWtGan2mpWmmkF-rnghLN4S5Uv2ylOHnkZ-MU7e5W3zwYg3ET1buWP9TfeJGwqgTvUcVcS_KDfQT5lhnvWSucX3k-g1rCkYZB8mKQCT1deSB8SeIEf-lyOOMKCAPLfa7RA9CTEBAog6NOuRoBLIUF2XsuzhrB6Jsr_vx6iKySjf7ZM0j6EvIV-ujh-g7vn6domcUUhjdlcxXegPVpPPjJTlTCo7--e6V0iXst4litROC25gcmrkFmkYhd0JG6OxjqpzNoYPYtXqhITSrQMph_lVao9EdzyFMjGgdrnY8Rf7WVAg2g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100570,
-    "status": "CLAIMED",
-    "run_id": "49093279136",
-    "at": "2026-12-13T09:33:50.236285+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6788,6 +6771,16 @@
       "vendor_item_id": "90388882746",
       "at": "2026-12-13T08:39:47.254965+00:00",
       "run_id": "49088193430"
+    },
+    "100570": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BC%EC%8E%84%EB%8A%90-%EC%96%91%EB%A9%B4-%ED%97%A4%EB%93%9C-%EB%B0%94%EB%94%94-%EB%B8%8C%EB%9F%AC%EC%89%AC-%EA%B0%81%EC%A7%88-%EC%A0%9C%EA%B1%B0-%EC%BB%A4%EB%B8%8C%EB%93%9C-1%EA%B0%9C%EC%9E%85-1-15%ED%95%A0%EC%9D%B8-daDbReaP?from=write",
+      "posted_at_utc": "2026-12-13T09:32:34+00:00",
+      "product_id": "9824197230",
+      "item_id": "29424472110",
+      "vendor_item_id": "96177962809",
+      "at": "2026-12-13T09:34:10.053507+00:00",
+      "run_id": "49093279136"
     }
   },
   "skipped_non_coupang": 2910,
