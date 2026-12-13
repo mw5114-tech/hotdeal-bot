@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100600,
-  "pending": [
-    {
-      "id": 100600,
-      "source_post_url": "https://t.me/jirum/100600",
-      "original_purchase_url": "https://link.coupang.com/a/jrSpCCVmvY",
-      "source_text": "☆특가 4,260원\n샤바스 비코지 국내제조 빨래바구니 45L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrSpCCVmvY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T11:52:27+00:00",
-      "title": "샤바스 비코지 국내제조 빨래바구니 45L",
-      "sale_price_krw": 4260
-    }
-  ],
-  "in_flight": {
-    "id": 100600,
-    "status": "CLAIMED",
-    "run_id": "49106229844",
-    "at": "2026-12-13T11:53:46.713236+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -158,6 +143,17 @@
       "vendor_item_id": "94842575850",
       "at": "2026-12-12T17:07:17.998312+00:00",
       "run_id": "49001609524",
+      "members_only_verified_before_submit": true
+    },
+    "100600": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EC%BD%94%EC%A7%80-%EA%B5%AD%EB%82%B4%EC%A0%9C%EC%A1%B0-%ED%86%B5%EA%B8%B0%EC%84%B1-%EC%A2%8B%EC%9D%80-%EC%84%B8%ED%83%81-%EB%B9%A8%EB%9E%98%EB%B0%94%EA%B5%AC%EB%8B%88-45L-%EA%B7%B8%EB%A0%88%EC%9D%B4-45%ED%95%A0%EC%9D%B8-dpYxKkzj?from=write",
+      "posted_at_utc": "2026-12-13T11:52:27+00:00",
+      "product_id": "9047597088",
+      "item_id": "26553291708",
+      "vendor_item_id": null,
+      "at": "2026-12-13T11:54:05.700315+00:00",
+      "run_id": "49106229844",
       "members_only_verified_before_submit": true
     }
   },
