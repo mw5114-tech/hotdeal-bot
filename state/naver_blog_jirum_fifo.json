@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100544,
+  "last_scanned_id": 100547,
   "pending": [],
   "published": {
     "95495": {
@@ -9654,6 +9654,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T07:41:27.659700+00:00"
+    },
+    "100538": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T08:13:40.744650+00:00"
     }
   },
   "in_flight": null,
@@ -9691,28 +9695,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100538,
-      "source_message_id": 100538,
-      "source_post_url": "https://t.me/jirum/100538",
-      "original_purchase_url": "https://link.coupang.com/a/jrxTNxXo1Q",
-      "title": "머이크론 t710 2tb 로켓직구",
-      "source_text": "492,200원 (아카라이브)\n머이크론 t710 2tb 로켓직구\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrxTNxXo1Q\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 492200,
-      "posted_at_utc": "2026-12-13T07:06:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797146356,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9416415646",
-          "item_id": "27982323798"
-        },
-        "run_id": "49080634867"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100541,
       "source_message_id": 100541,
