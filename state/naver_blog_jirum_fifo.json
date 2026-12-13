@@ -3,17 +3,6 @@
   "last_scanned_id": 100704,
   "pending": [
     {
-      "id": 100702,
-      "source_message_id": 100702,
-      "source_post_url": "https://t.me/jirum/100702",
-      "original_purchase_url": "https://link.coupang.com/a/jsDhPVevWC",
-      "title": "Nissin 닛신 UFO 유에프오 야키소바 볶음면 128g, 12개",
-      "source_text": "21,600원 (어미새)\nNissin 닛신 UFO 유에프오 야키소바 볶음면 128g, 12개 21,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsDhPVevWC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21600,
-      "posted_at_utc": "2026-12-13T22:49:25+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 100703,
       "source_message_id": 100703,
       "source_post_url": "https://t.me/jirum/100703",
@@ -9951,6 +9940,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T22:55:57.175381+00:00"
+    },
+    "100702": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-13T23:00:32.458447+00:00"
     }
   },
   "in_flight": null,
