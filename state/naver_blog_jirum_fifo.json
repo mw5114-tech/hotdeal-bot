@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100487,
-  "pending": [
-    {
-      "id": 100487,
-      "source_message_id": 100487,
-      "source_post_url": "https://t.me/jirum/100487",
-      "original_purchase_url": "https://link.coupang.com/a/jrhxZJp7ZI",
-      "title": "유기농레몬주스500ml.2개",
-      "source_text": "☆특가 8,790원\n유기농레몬주스500ml.2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrhxZJp7ZI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8790,
-      "posted_at_utc": "2026-12-13T03:16:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7567,6 +7556,10 @@
     "100482": {
       "url": "https://blog.naver.com/mw5114/224514291552",
       "at": "2026-12-13T03:07:36.321495+00:00"
+    },
+    "100487": {
+      "url": "https://blog.naver.com/mw5114/224514300555",
+      "at": "2026-12-13T03:18:32.728844+00:00"
     }
   },
   "skipped": {
@@ -9523,12 +9516,7 @@
       "at": "2026-12-13T02:33:39.631540+00:00"
     }
   },
-  "in_flight": {
-    "id": 100487,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49060732996",
-    "at": "2026-12-13T03:17:45.796489+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
