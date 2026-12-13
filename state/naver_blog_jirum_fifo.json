@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100524,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100524,
+      "source_message_id": 100524,
+      "source_post_url": "https://t.me/jirum/100524",
+      "original_purchase_url": "https://link.coupang.com/a/jrteJwc7tk",
+      "title": "네파 보온 방풍 패딩 넥워머",
+      "source_text": "🔥🔥🔥무지성 7,500원 (50.0% 할인)🔥🔥🔥\n네파 보온 방풍 패딩 넥워머\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 7,500원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrteJwc7tk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7500,
+      "posted_at_utc": "2026-12-13T06:00:09+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797142026,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9277758451",
+          "item_id": "27465676580"
+        },
+        "run_id": "49074434802"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9601,6 +9624,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-13T05:31:11.121866+00:00"
+    },
+    "100511": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T06:07:18.495008+00:00"
+    },
+    "100512": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T06:07:18.495017+00:00"
     }
   },
   "in_flight": null,
@@ -9638,52 +9669,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100511,
-      "source_message_id": 100511,
-      "source_post_url": "https://t.me/jirum/100511",
-      "original_purchase_url": "https://link.coupang.com/a/jro2od3VDg",
-      "title": "오레오 민트초코 샌드위치 쿠키, 80g, 6개",
-      "source_text": "5,810원 (아카라이브)\n오레오 민트초코 샌드위치 쿠키, 80g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jro2od3VDg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5810,
-      "posted_at_utc": "2026-12-13T05:02:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797139322,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6867928523",
-          "item_id": "18627165326",
-          "vendor_item_id": "85762538009"
-        },
-        "run_id": "49070732255"
-      }
-    },
-    {
-      "id": 100512,
-      "source_message_id": 100512,
-      "source_post_url": "https://t.me/jirum/100512",
-      "original_purchase_url": "https://link.coupang.com/a/jrpaYpfAJw",
-      "title": "마니커 닭터의자연 무항생제 인증 1등급 닭 아랫날개 윙 (냉장), 500g, 1개",
-      "source_text": "👍대박 5,830원 (31.0% 할인)\n마니커 닭터의자연 무항생제 인증 1등급 닭 아랫날개 윙 (냉장), 500g, 1개\n📌 가격 현황\n- 정상가: 8,449원\n- 할인: 2,619원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrpaYpfAJw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5830,
-      "posted_at_utc": "2026-12-13T05:03:19+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797139379,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1478827583",
-          "item_id": "2540564684",
-          "vendor_item_id": "70533187684"
-        },
-        "run_id": "49070732255"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100518,
       "source_message_id": 100518,
@@ -9771,28 +9756,6 @@
           "item_id": "17836424460"
         },
         "run_id": "49073180470"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100524,
-      "source_message_id": 100524,
-      "source_post_url": "https://t.me/jirum/100524",
-      "original_purchase_url": "https://link.coupang.com/a/jrteJwc7tk",
-      "title": "네파 보온 방풍 패딩 넥워머",
-      "source_text": "🔥🔥🔥무지성 7,500원 (50.0% 할인)🔥🔥🔥\n네파 보온 방풍 패딩 넥워머\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 7,500원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrteJwc7tk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7500,
-      "posted_at_utc": "2026-12-13T06:00:09+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797142026,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9277758451",
-          "item_id": "27465676580"
-        },
-        "run_id": "49074434802"
       },
       "photo_prepare_failure_count": 1
     }
