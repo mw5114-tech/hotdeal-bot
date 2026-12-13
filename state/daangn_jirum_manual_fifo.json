@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100692,
-  "pending": [
-    {
-      "id": 100691,
-      "source_post_url": "https://t.me/jirum/100691",
-      "original_purchase_url": "https://link.coupang.com/a/jsydec2WRM",
-      "source_text": "👍대박 10,990원 (38.0% 할인)\n하동품애 GAP 설향 딸기, 500g(중과), 1개\n📌 가격 현황\n- 정상가: 17,726원\n- 할인: 6,736원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsydec2WRM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T21:37:23+00:00",
-      "title": "하동품애 GAP 설향 딸기, 500g(중과), 1개",
-      "sale_price_krw": 10990,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797198419,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6239222106",
-          "item_id": "12659841761",
-          "vendor_item_id": "79927109425"
-        },
-        "run_id": "49167194579"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100691,
-    "status": "CLAIMED",
-    "run_id": "49168212532",
-    "at": "2026-12-13T21:48:53.918378+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7009,6 +6981,16 @@
       "vendor_item_id": null,
       "at": "2026-12-13T15:51:13.893828+00:00",
       "run_id": "49130190249"
+    },
+    "100691": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%8F%99%ED%92%88%EC%95%A0-GAP-%EC%84%A4%ED%96%A5-%EB%94%B8%EA%B8%B0-500g%EC%A4%91%EA%B3%BC-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dgxKrWxj?from=write",
+      "posted_at_utc": "2026-12-13T21:37:23+00:00",
+      "product_id": "6239222106",
+      "item_id": "12659841761",
+      "vendor_item_id": "79927109425",
+      "at": "2026-12-13T21:49:12.799938+00:00",
+      "run_id": "49168212532"
     }
   },
   "skipped_non_coupang": 2982,
