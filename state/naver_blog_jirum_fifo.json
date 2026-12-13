@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100570,
+  "last_scanned_id": 100572,
   "pending": [],
   "published": {
     "95495": {
@@ -9679,6 +9679,14 @@
     "100555": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-13T09:33:32.902551+00:00"
+    },
+    "100563": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T09:54:26.788351+00:00"
+    },
+    "100564": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-13T09:54:26.788360+00:00"
     }
   },
   "in_flight": null,
@@ -9715,54 +9723,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100563,
-      "source_message_id": 100563,
-      "source_post_url": "https://t.me/jirum/100563",
-      "original_purchase_url": "https://link.coupang.com/a/jrEtq3UieO",
-      "title": "[쿠팡] 애플워치 시리즈 12 42mm",
-      "source_text": "519,900원 (FM코리아)\n[쿠팡] 애플워치 시리즈 12 42mm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrEtq3UieO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 519900,
-      "posted_at_utc": "2026-12-13T08:38:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797152042,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9729236367",
-          "item_id": "29114703467",
-          "vendor_item_id": "96039291655"
-        },
-        "run_id": "49088777861"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100564,
-      "source_message_id": 100564,
-      "source_post_url": "https://t.me/jirum/100564",
-      "original_purchase_url": "https://link.coupang.com/a/jrExTzEM8G",
-      "title": "[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)",
-      "source_text": "15,580원 (FM코리아)\n[쿠팡] 삼양 1963 라면 131g, 16개, (4 X 1개 X 4)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrExTzEM8G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15580,
-      "posted_at_utc": "2026-12-13T08:39:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797152166,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9143515625",
-          "item_id": "26974495935",
-          "vendor_item_id": "93943366131"
-        },
-        "run_id": "49089044453"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
