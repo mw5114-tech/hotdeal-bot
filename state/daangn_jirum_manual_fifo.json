@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100718,
-  "pending": [
-    {
-      "id": 100718,
-      "source_post_url": "https://t.me/jirum/100718",
-      "original_purchase_url": "https://link.coupang.com/a/jsGDOmSqPY",
-      "source_text": "☆특가 269,000원\nApple 2026 애플워치 SE3 알루미늄 케이스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsGDOmSqPY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:35:20+00:00",
-      "title": "Apple 2026 애플워치 SE3 알루미늄 케이스",
-      "sale_price_krw": 269000
-    }
-  ],
-  "in_flight": {
-    "id": 100718,
-    "status": "CLAIMED",
-    "run_id": "49179604268",
-    "at": "2026-12-13T23:37:07.697807+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7116,6 +7101,16 @@
       "vendor_item_id": "90994002643",
       "at": "2026-12-13T23:34:14.971865+00:00",
       "run_id": "49179326280"
+    },
+    "100718": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Apple-2026-%EC%95%A0%ED%94%8C%EC%9B%8C%EC%B9%98-SE3-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EC%8A%A4%ED%83%80%EB%9D%BC%EC%9D%B4-25%ED%95%A0%EC%9D%B8-j8avzYWA?from=write",
+      "posted_at_utc": "2026-12-13T23:35:20+00:00",
+      "product_id": "9729220370",
+      "item_id": "29114651316",
+      "vendor_item_id": null,
+      "at": "2026-12-13T23:37:26.664139+00:00",
+      "run_id": "49179604268"
     }
   },
   "skipped_non_coupang": 2986,
