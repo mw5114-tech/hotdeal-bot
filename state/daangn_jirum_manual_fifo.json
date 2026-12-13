@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100534,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100531,
+      "source_post_url": "https://t.me/jirum/100531",
+      "original_purchase_url": "https://link.coupang.com/a/jrvxBuLzBA",
+      "source_text": "23,900원 (FM코리아)\n[쿠팡] 마르튜브 치이카와 야간 무드등\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrvxBuLzBA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T06:33:29+00:00",
+      "title": "[쿠팡] 마르튜브 치이카와 야간 무드등",
+      "sale_price_krw": 23900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/PGUuL4KUgaOS57IlEUCvweAaIS8g78Ji1H7Ts19l8wfkZggoF0ZTgxeSX5DRrkqt4w0Y_2GvDjyoOJFVi7_DplFtNst5PKUU_sbpFKDsHmCf78m5f1yxQWW8WyR1bNMZRedq4kNmDoVhJyLTe5mML3Be83MXg_yoDoDDf6WljbheLfVEv6QJeii7y_5YCMKBbffU5Nm6fwlk9WaIsjEQalwKI_EAIMrjQzlfl0aIefgs7mFQsGEVosGbw0MDZB4NZE5geF4fuk5LNi8nXrfdG9SO46_2_vOfvOaNyGZJ4gjUZK3tQhptEmA-CoUNFtQ1_Csn3SpgLu5tdTFG2gsRpg.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797144052,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9581696893",
+          "item_id": "28601636074",
+          "vendor_item_id": "95536744724"
+        },
+        "run_id": "49077315059"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7833,30 +7858,6 @@
   },
   "archived_through_id": 98642,
   "lowchart_deferred": [
-    {
-      "id": 100531,
-      "source_post_url": "https://t.me/jirum/100531",
-      "original_purchase_url": "https://link.coupang.com/a/jrvxBuLzBA",
-      "source_text": "23,900원 (FM코리아)\n[쿠팡] 마르튜브 치이카와 야간 무드등\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrvxBuLzBA\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T06:33:29+00:00",
-      "title": "[쿠팡] 마르튜브 치이카와 야간 무드등",
-      "sale_price_krw": 23900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/PGUuL4KUgaOS57IlEUCvweAaIS8g78Ji1H7Ts19l8wfkZggoF0ZTgxeSX5DRrkqt4w0Y_2GvDjyoOJFVi7_DplFtNst5PKUU_sbpFKDsHmCf78m5f1yxQWW8WyR1bNMZRedq4kNmDoVhJyLTe5mML3Be83MXg_yoDoDDf6WljbheLfVEv6QJeii7y_5YCMKBbffU5Nm6fwlk9WaIsjEQalwKI_EAIMrjQzlfl0aIefgs7mFQsGEVosGbw0MDZB4NZE5geF4fuk5LNi8nXrfdG9SO46_2_vOfvOaNyGZJ4gjUZK3tQhptEmA-CoUNFtQ1_Csn3SpgLu5tdTFG2gsRpg.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797144052,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9581696893",
-          "item_id": "28601636074",
-          "vendor_item_id": "95536744724"
-        },
-        "run_id": "49077315059"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100533,
       "source_post_url": "https://t.me/jirum/100533",
