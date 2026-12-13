@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100595,
-  "pending": [],
+  "last_scanned_id": 100596,
+  "pending": [
+    {
+      "id": 100594,
+      "source_post_url": "https://t.me/jirum/100594",
+      "original_purchase_url": "https://link.coupang.com/a/jrPxFa0Pxk",
+      "source_text": "☆특가 29,880원\n푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrPxFa0Pxk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T11:12:17+00:00",
+      "title": "푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개",
+      "sale_price_krw": 29880,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797160784,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9158486594",
+          "item_id": "26975495156"
+        },
+        "run_id": "49102486261"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -146,7 +168,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1845,
+  "skipped_non_coupang": 1846,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -1530,27 +1552,6 @@
           "item_id": "26350387580"
         },
         "run_id": "49101574577"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100594,
-      "source_post_url": "https://t.me/jirum/100594",
-      "original_purchase_url": "https://link.coupang.com/a/jrPxFa0Pxk",
-      "source_text": "☆특가 29,880원\n푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jrPxFa0Pxk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T11:12:17+00:00",
-      "title": "푸드앤픽 친들미 백미 특등급, 특등급, 10kg 1개",
-      "sale_price_krw": 29880,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797160784,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9158486594",
-          "item_id": "26975495156"
-        },
-        "run_id": "49102486261"
       },
       "photo_prepare_failure_count": 1
     }
