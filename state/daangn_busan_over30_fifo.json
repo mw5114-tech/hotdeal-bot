@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100641,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100639,
+      "source_post_url": "https://t.me/jirum/100639",
+      "original_purchase_url": "https://link.coupang.com/a/jr51A0NLKS",
+      "source_text": "☆특가 6,500원\n올가홀푸드 밀가루 ZERO 순어묵 봉 210g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr51A0NLKS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-13T15:02:56+00:00",
+      "title": "올가홀푸드 밀가루 ZERO 순어묵 봉 210g",
+      "sale_price_krw": 6500,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797174695,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7548610516",
+          "item_id": "19860371353"
+        },
+        "run_id": "49125250077"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1632,27 +1654,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100639,
-      "source_post_url": "https://t.me/jirum/100639",
-      "original_purchase_url": "https://link.coupang.com/a/jr51A0NLKS",
-      "source_text": "☆특가 6,500원\n올가홀푸드 밀가루 ZERO 순어묵 봉 210g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jr51A0NLKS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T15:02:56+00:00",
-      "title": "올가홀푸드 밀가루 ZERO 순어묵 봉 210g",
-      "sale_price_krw": 6500,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797174695,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7548610516",
-          "item_id": "19860371353"
-        },
-        "run_id": "49125250077"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100641,
       "source_post_url": "https://t.me/jirum/100641",
