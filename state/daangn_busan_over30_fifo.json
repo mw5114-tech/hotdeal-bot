@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100795,
-  "pending": [],
+  "last_scanned_id": 100797,
+  "pending": [
+    {
+      "id": 100797,
+      "source_post_url": "https://t.me/jirum/100797",
+      "original_purchase_url": "https://link.coupang.com/a/jsXrbBdgpo",
+      "source_text": "☆특가 10,140원\n프로쉬 레드오렌지 맨손 주방세제 500ml 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXrbBdgpo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T03:30:22+00:00",
+      "title": "프로쉬 레드오렌지 맨손 주방세제 500ml 2개",
+      "sale_price_krw": 10140
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -245,7 +255,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1941,
+  "skipped_non_coupang": 1942,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
