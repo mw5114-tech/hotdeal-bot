@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100826,
+  "last_scanned_id": 100828,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -278,7 +278,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1953,
+  "skipped_non_coupang": 1954,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -1167,6 +1167,12 @@
       "source_post_url": "https://t.me/jirum/100825",
       "source_title": "QCY 에일리 버즈 프로 세미 인이어 ANC 블루투스 이어폰, 블루, HT10",
       "at": "2026-12-14T05:30:24.740127+00:00"
+    },
+    "100828": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/100828",
+      "source_title": "￦251,990 (퀘이사존)",
+      "at": "2026-12-14T05:32:22.717249+00:00"
     }
   },
   "skipped_busan_discount": {
