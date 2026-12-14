@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100937,
-  "pending": [
-    {
-      "id": 100937,
-      "source_post_url": "https://t.me/jirum/100937",
-      "original_purchase_url": "https://link.coupang.com/a/jts3nyjkwS",
-      "source_text": "☆특가 8,010원\n프로즌 원팩 마라탕 매운맛 470g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jts3nyjkwS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T10:52:47+00:00",
-      "title": "프로즌 원팩 마라탕 매운맛 470g",
-      "sale_price_krw": 8010
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2686,6 +2676,27 @@
           "product_id": "7007253927",
           "item_id": "19225639632",
           "vendor_item_id": "86342280666"
+        },
+        "run_id": "49269636538"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100937,
+      "source_post_url": "https://t.me/jirum/100937",
+      "original_purchase_url": "https://link.coupang.com/a/jts3nyjkwS",
+      "source_text": "☆특가 8,010원\n프로즌 원팩 마라탕 매운맛 470g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jts3nyjkwS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:52:47+00:00",
+      "title": "프로즌 원팩 마라탕 매운맛 470g",
+      "sale_price_krw": 8010,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797246069,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7449465138",
+          "item_id": "19390320711"
         },
         "run_id": "49269636538"
       },
