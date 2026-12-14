@@ -3,17 +3,6 @@
   "last_scanned_id": 100851,
   "pending": [
     {
-      "id": 100849,
-      "source_post_url": "https://t.me/jirum/100849",
-      "original_purchase_url": "https://link.coupang.com/a/jtaShoCP2O",
-      "source_text": "2,930원 (FM코리아)\n[쿠팡] 불닭 소스 오리지널 200g 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShoCP2O\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T06:39:24+00:00",
-      "title": "[쿠팡] 불닭 소스 오리지널 200g 1개",
-      "sale_price_krw": 2930,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/t23oVMB1Ame-DbLaPhMPgkmmCjstHqhNjwjF2Eov9AC35LZyuk1XP3v8dDHjTuc45ueqrhpGUMHqGdyIhN12ENtlRqbo_WH8CvWNE7z-3TcI7whjqlSDyHWHbIf-2HIWonJSACSGSNFetBu_YMYNDv5zq6Gg-rpA3RQuVVhmzMd3k5EQT1Qq740_k7yCANJCAzK7Y_CkY1X8nFS_LtQuvazCxGbceCz5iuLYmsSmspT6_QLK2-2XwLDPdIYR8N0wGlZ4mFRpqGwIR3IL5m74HrGrYb0rDQP2ql3TTWRlnCRlcAOWvKz6CviV_3-V-ihU6iS5HlmmglDqDT4xe8G8Jw.jpg"
-    },
-    {
       "id": 100850,
       "source_post_url": "https://t.me/jirum/100850",
       "original_purchase_url": "https://link.coupang.com/a/jtaShlfT4u",
@@ -2419,6 +2408,30 @@
       "at": "2026-12-14T06:20:40.761422+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100849,
+      "source_post_url": "https://t.me/jirum/100849",
+      "original_purchase_url": "https://link.coupang.com/a/jtaShoCP2O",
+      "source_text": "2,930원 (FM코리아)\n[쿠팡] 불닭 소스 오리지널 200g 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShoCP2O\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T06:39:24+00:00",
+      "title": "[쿠팡] 불닭 소스 오리지널 200g 1개",
+      "sale_price_krw": 2930,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/t23oVMB1Ame-DbLaPhMPgkmmCjstHqhNjwjF2Eov9AC35LZyuk1XP3v8dDHjTuc45ueqrhpGUMHqGdyIhN12ENtlRqbo_WH8CvWNE7z-3TcI7whjqlSDyHWHbIf-2HIWonJSACSGSNFetBu_YMYNDv5zq6Gg-rpA3RQuVVhmzMd3k5EQT1Qq740_k7yCANJCAzK7Y_CkY1X8nFS_LtQuvazCxGbceCz5iuLYmsSmspT6_QLK2-2XwLDPdIYR8N0wGlZ4mFRpqGwIR3IL5m74HrGrYb0rDQP2ql3TTWRlnCRlcAOWvKz6CviV_3-V-ihU6iS5HlmmglDqDT4xe8G8Jw.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797230798,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "309382251",
+          "item_id": "975247318"
+        },
+        "run_id": "49228887065"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
