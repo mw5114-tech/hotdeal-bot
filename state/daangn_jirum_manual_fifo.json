@@ -3,17 +3,6 @@
   "last_scanned_id": 100917,
   "pending": [
     {
-      "id": 100911,
-      "source_post_url": "https://t.me/jirum/100911",
-      "original_purchase_url": "https://link.coupang.com/a/jtpr38YA8b",
-      "source_text": "4,800원 (뽐뿌)\n[쿠팡]드라이브온 차량용 핸드폰 거치대 흡착 대시보드 (4,800원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpr38YA8b\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T10:03:25+00:00",
-      "title": "[쿠팡]드라이브온 차량용 핸드폰 거치대 흡착 대시보드 (4,800원/무료)",
-      "sale_price_krw": 4800,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/dqPpa6i32wd2fJtsmHiH5bjcDhj1qhVXHQnDndxkpo4c2UDl2AJ8mGzYmmZaK0GdY9lx_wZPfIC6JOBudbUKai4E4rASi2JxRznbY4t6iPJw1uz8CTtKf4b1nirTfAUKnybR4-8AO3M-JSUSFhTRVltV2hDkQoAth00dwJvPVASGrFNywrxEBqgm7n7wJhpXUVKgkO50emFugGvxzRNV08OS33kPVmYSl-ppAZJSUojMJ1gxF0KaLup_kBKuuTl9lvG0aMSQCjrU5zq2xb4sv0Lgu8q2Qrm0wHcuvM9IZv9PWzNdmNUcyBwvwulrkHB-WKc-Na6fVMFD8L4fgA4fyA.jpg"
-    },
-    {
       "id": 100912,
       "source_post_url": "https://t.me/jirum/100912",
       "original_purchase_url": "https://link.coupang.com/a/jtpr34xTgW",
@@ -45,12 +34,7 @@
       "sale_price_krw": 9420
     }
   ],
-  "in_flight": {
-    "id": 100911,
-    "status": "CLAIMED",
-    "run_id": "49260986320",
-    "at": "2026-12-14T10:04:55.164832+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1248,6 +1232,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T09:32:44.280929+00:00",
       "run_id": "49255056336"
+    },
+    "100911": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%EC%98%A8-%EC%B0%A8%EB%9F%89%EC%9A%A9-%ED%95%B8%EB%93%9C%ED%8F%B0-%EA%B1%B0%EC%B9%98%EB%8C%80-%ED%9D%A1%EC%B0%A9-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-%EB%A9%94%ED%8A%B8-%EB%B8%94%EB%9E%99-10%ED%95%A0%EC%9D%B8-dDWv6wxP?from=write",
+      "posted_at_utc": "2026-12-14T10:03:25+00:00",
+      "product_id": "9793678504",
+      "item_id": "29323126837",
+      "vendor_item_id": "96237610698",
+      "at": "2026-12-14T10:05:15.894287+00:00",
+      "run_id": "49260986320"
     }
   },
   "skipped_non_coupang": 3095,
