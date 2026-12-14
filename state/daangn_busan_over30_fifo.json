@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100975,
-  "pending": [],
+  "last_scanned_id": 100984,
+  "pending": [
+    {
+      "id": 100983,
+      "source_post_url": "https://t.me/jirum/100983",
+      "original_purchase_url": "https://link.coupang.com/a/jtIu3Ww7We",
+      "source_text": "☆특가 11,400원\n어장금 가자미살 생선까스 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIu3Ww7We\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T14:28:57+00:00",
+      "title": "어장금 가자미살 생선까스 500g",
+      "sale_price_krw": 11400
+    },
+    {
+      "id": 100984,
+      "source_post_url": "https://t.me/jirum/100984",
+      "original_purchase_url": "https://link.coupang.com/a/jtIv3hJhYr",
+      "source_text": "☆특가 5,900원\n킨더 부에노 미니 97g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIv3hJhYr\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T14:29:10+00:00",
+      "title": "킨더 부에노 미니 97g",
+      "sale_price_krw": 5900
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +297,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2050,
+  "skipped_non_coupang": 2057,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -496,6 +515,13 @@
       "source_title": "다향 바베큐 통삼겹 450g 2팩",
       "posted_at_utc": "2026-12-14T10:52:28+00:00",
       "at": "2026-12-14T12:17:25.962769+00:00"
+    },
+    "100963": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100963",
+      "source_title": "에어팟 프로3",
+      "posted_at_utc": "2026-12-14T12:22:25+00:00",
+      "at": "2026-12-14T14:29:48.283567+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2644,31 +2670,6 @@
       "at": "2026-12-14T13:22:30.212774+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100963,
-      "source_post_url": "https://t.me/jirum/100963",
-      "original_purchase_url": "https://link.coupang.com/a/jtznVvkrW8",
-      "source_text": "264,350원 (어미새)\n에어팟 프로3 264,350원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtznVvkrW8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T12:22:25+00:00",
-      "title": "에어팟 프로3",
-      "sale_price_krw": 264350,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/cDeStu7dyzRYeEbVoqd7zxq-eYiEqG34hWu7d_seX2CPYaqTdaH2TJ47jc6vfgyqrvIRMqxiV49sDGdXKuLFRYv2ofSbI1yHW-KlCEOduNxitXEHh8iM4xgbthuxqCO7aTi2UzTptt2mcxfB6aL0B4cobfIucacMejbUk7R3mshc9GMXe5rt89nthfQK3503vZnVULONINO1aBz6mOSaeCXhfAm-v4IbWiiWQBC8cuhj0RZAxtOdN2osSqgF7E4V80P-qx7NmILfDSVJKMm6nNyNxzD9qLAAljrZNmYkMbMm3DOeYEcg_I_zELEwZBb13bny4Fw1bZSJ-6IEBz1hvg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797251766,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9024163013",
-          "item_id": "26462308675",
-          "vendor_item_id": "93437588392"
-        },
-        "run_id": "49286512001"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
