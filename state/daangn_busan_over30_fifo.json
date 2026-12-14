@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100768,
-  "pending": [
-    {
-      "id": 100768,
-      "source_post_url": "https://t.me/jirum/100768",
-      "original_purchase_url": "https://link.coupang.com/a/jsQElx2zhk",
-      "source_text": "10,670원 (아카라이브)\n미닛메이드 레몬에이드 탄산음료, 355ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsQElx2zhk\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T01:56:28+00:00",
-      "title": "미닛메이드 레몬에이드 탄산음료, 355ml, 24개",
-      "sale_price_krw": 10670,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/YYafd2Tt8GLXL8qrFjS8LzZDgtifIINmzgZzrQkgdAvpnZBjlgNDNqoYslWhji6Ha5wlVDCPulbBYl3S2IZbFKoagQIYv8sAKy0vk4UfRAMc2CBCSV5E5ifwdRE1MvLYUqJEuv_oYz7rXwd6zCx7zXog3wJ_4ELRwWvmGWz_OJfUSEWsCPyipn87fwJjRx6qT7trqZF4rkjMfHDECxut2pzk8KpRWY0IWY-iI-6iYdMLz922n-y8mv9g4ZSLhDkiD3H9UakwNia1j5ynBRyi09DVm7IIeUo8ebgdx7c2tWBUDcDSMHgD5MgV2cvI8bdm733OaZ3xBKK_4InrupVvJg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2105,6 +2093,12 @@
       "display_pct": null,
       "reference_source": null,
       "at": "2026-12-14T01:59:26.533555+00:00"
+    },
+    "100768": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-14T02:02:39.070551+00:00"
     }
   },
   "lowchart_deferred": [],
