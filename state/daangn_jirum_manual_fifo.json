@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100862,
+  "last_scanned_id": 100866,
   "pending": [
     {
       "id": 100862,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/BNqhABD3qR4ANFRP0XYuedMA5RMy8JPfVo0EPqwu8lNvqYJrZu5CEOIlLZWOMjieqz4CPnfKf-fAH_AH1tgOd3tTN7yuUYrUVJc5DGddCtVsKgPSs27ZgPkgr6Bth5X0BWDlG1I2CRzwkbP6VZR1JMegeylBLW6v90NrIUiqm1uKXsNPx6GopDqUr0jI7XOsHuiI0SR2m2wMXGYwf35NgQpP8PNje6rEoC6KBkK0pCfAvRBBsrLKkR4M0FsNH4W3PeDGCcdFsGAQ-oxbMnHCD76HQcpgYGszuOFpM0KEJV6hXm3C6w9xGDLHjMcGJbBkd_5Be2fPomspnDe1K0MOcw.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100866,
+      "source_post_url": "https://t.me/jirum/100866",
+      "original_purchase_url": "https://link.coupang.com/a/jtdAwOXsku",
+      "source_text": "12,520원 (더쿠)\n[쿠팡] 빽다방 아메리카노 스틱커피 100개입 (12,520원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtdAwOXsku\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T07:17:25+00:00",
+      "title": "[쿠팡] 빽다방 아메리카노 스틱커피 100개입 (12,520원)",
+      "sale_price_krw": 12520,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YN9TmP7RtovYcKhbvzjOtEOZgWETsOfqPkjp59rEa5ed_K5WgPfrKxpoS_yG265Cbgs56NejmUJsp3K5kgf8Tn5YMM1GKlJVbbeU9AwrSIzmC7ceOFvnH75l_1EASl6Oz2KPGwRaywrudkXJFAJW8bmkRNpfBEIIZjXiOoE5C_MKYo5FN0FtdbnJQyYVgGbu5TzI9xBodUlLKXH-EixEpNZqNqYyk-pAH0JB9ISoXqt-R3cydtBtK7KUyTWpFeLHwNRNunpRFh1bL479-e8HSSC3Lv-A2lQ8ChNaI5DF0t0bLR0jrJT8ibutY38JgD_RioHHlS2ZuBM-w1iy1hKxTQ.jpg"
     }
   ],
   "in_flight": null,
@@ -1195,7 +1206,7 @@
       "run_id": "49230629216"
     }
   },
-  "skipped_non_coupang": 3052,
+  "skipped_non_coupang": 3055,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
