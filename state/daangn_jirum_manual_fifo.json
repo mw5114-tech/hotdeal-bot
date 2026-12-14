@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100781,
-  "pending": [],
+  "last_scanned_id": 100784,
+  "pending": [
+    {
+      "id": 100784,
+      "source_post_url": "https://t.me/jirum/100784",
+      "original_purchase_url": "https://link.coupang.com/a/jsVSYPTt24",
+      "source_text": "☆특가 14,010원\n오레오 치즈케이크 (냉동), 210g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsVSYPTt24\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T03:08:39+00:00",
+      "title": "오레오 치즈케이크 (냉동), 210g, 2개",
+      "sale_price_krw": 14010
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7253,7 +7263,7 @@
       "run_id": "49200401874"
     }
   },
-  "skipped_non_coupang": 3018,
+  "skipped_non_coupang": 3020,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7604,6 +7614,13 @@
       "source_title": "[쿠팡와우] 이클립스 워터멜론향 캔디 30g 8개",
       "posted_at_utc": "2026-12-14T01:26:29+00:00",
       "at": "2026-12-14T02:37:32.952032+00:00"
+    },
+    "100765": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100765",
+      "source_title": "클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개",
+      "posted_at_utc": "2026-12-14T01:55:29+00:00",
+      "at": "2026-12-14T03:09:34.626320+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8742,30 +8759,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100765,
-      "source_post_url": "https://t.me/jirum/100765",
-      "original_purchase_url": "https://link.coupang.com/a/jsQzUWHljU",
-      "source_text": "21,020원 (아카라이브)\n클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsQzUWHljU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T01:55:29+00:00",
-      "title": "클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개",
-      "sale_price_krw": 21020,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jSBKvoJagdt4-lDmDhLA8h-m33UzuL7izqWZjnpOqUNBfL66m5gHSCwrMhm0arjwsj587bboDPt2hQfonxmoZQkyhU8N_YiGsjKufH9dkDLAt_LJBaRCgpXPJ4-CpTszR0PufBMfmNQ5ljVOgYfnTZn0hk1EjQE222B4X-riImqqh2fCava4EWzJWRZEcmweKpk2LDDmghTlCLnnRRSMasE9LQyYeNrtsFeevKeX-XCyTu5HWYDPIIWw7I0o3fAX_dMPASw6Tgc4-PN7rNBJfpvj_6oyDva_eoVvAn5DNTw3qAyC7mroQyEGTZi0Bm1wZz6ith6-tRtUKQ6pX0WvXA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797214308,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8997099646",
-          "item_id": "29231299538",
-          "vendor_item_id": "93338017594"
-        },
-        "run_id": "49195887329"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
