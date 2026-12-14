@@ -3,27 +3,6 @@
   "last_scanned_id": 100991,
   "pending": [
     {
-      "id": 100986,
-      "source_post_url": "https://t.me/jirum/100986",
-      "original_purchase_url": "https://link.coupang.com/a/jtIDl1bPH2",
-      "source_text": "☆특가 9,890원\n바로 데워먹는 야채찜 200g 3팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIDl1bPH2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T14:30:49+00:00",
-      "title": "바로 데워먹는 야채찜 200g 3팩",
-      "sale_price_krw": 9890,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797259163,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7078106806",
-          "item_id": "19307431527"
-        },
-        "run_id": "49310033232"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100987,
       "source_post_url": "https://t.me/jirum/100987",
       "original_purchase_url": "https://link.coupang.com/a/jtIE6J7QGa",
@@ -54,12 +33,7 @@
       "sale_price_krw": 5500
     }
   ],
-  "in_flight": {
-    "id": 100986,
-    "status": "CLAIMED",
-    "run_id": "49311800555",
-    "at": "2026-12-14T14:45:08.748420+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1376,6 +1350,16 @@
       "item_id": "24478041454",
       "vendor_item_id": null,
       "at": "2026-12-14T14:45:03.110065+00:00",
+      "run_id": "49311800555"
+    },
+    "100986": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EB%A1%9C-%EB%8D%B0%EC%9B%8C%EB%A8%B9%EB%8A%94-%EC%95%BC%EC%B1%84%EC%B0%9C-%EB%83%89%EB%8F%99-200g-3%ED%8C%A9-35%ED%95%A0%EC%9D%B8-Aee657vA?from=write",
+      "posted_at_utc": "2026-12-14T14:30:49+00:00",
+      "product_id": "7078106806",
+      "item_id": "19307431527",
+      "vendor_item_id": null,
+      "at": "2026-12-14T14:45:28.142178+00:00",
       "run_id": "49311800555"
     }
   },
