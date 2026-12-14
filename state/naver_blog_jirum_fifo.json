@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100864,
+  "last_scanned_id": 100866,
   "pending": [
     {
       "id": 100862,
@@ -12,6 +12,16 @@
       "sale_price_krw": 15920,
       "posted_at_utc": "2026-12-14T07:08:29+00:00",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100866,
+      "source_message_id": 100866,
+      "source_post_url": "https://t.me/jirum/100866",
+      "original_purchase_url": "https://link.coupang.com/a/jtdAwOXsku",
+      "title": "[쿠팡] 빽다방 아메리카노 스틱커피 100개입 (12,520원)",
+      "source_text": "12,520원 (더쿠)\n[쿠팡] 빽다방 아메리카노 스틱커피 100개입 (12,520원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtdAwOXsku\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12520,
+      "posted_at_utc": "2026-12-14T07:17:25+00:00"
     }
   ],
   "published": {
@@ -10299,6 +10309,10 @@
     "100841": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T07:15:03.224277+00:00"
+    },
+    "100843": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T07:18:36.411866+00:00"
     }
   },
   "in_flight": null,
@@ -10336,29 +10350,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100843,
-      "source_message_id": 100843,
-      "source_post_url": "https://t.me/jirum/100843",
-      "original_purchase_url": "https://link.coupang.com/a/js9fem6CZg",
-      "title": "나이키 헤리티지 레트로 더플백 13L 스카이블루",
-      "source_text": "☆특가 22,000원\n나이키 헤리티지 레트로 더플백 13L 스카이블루\n📦 특가 바로가기\nhttps://link.coupang.com/a/js9fem6CZg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22000,
-      "posted_at_utc": "2026-12-14T06:15:36+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797230245,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8717552511",
-          "item_id": "25320216264",
-          "vendor_item_id": "96057199264"
-        },
-        "run_id": "49227471125"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100845,
       "source_message_id": 100845,
