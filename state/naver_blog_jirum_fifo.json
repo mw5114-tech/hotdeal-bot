@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100815,
-  "pending": [],
+  "last_scanned_id": 100818,
+  "pending": [
+    {
+      "id": 100816,
+      "source_message_id": 100816,
+      "source_post_url": "https://t.me/jirum/100816",
+      "original_purchase_url": "https://link.coupang.com/a/js1NBy7CmG",
+      "title": "[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개",
+      "source_text": "6,030원 (FM코리아)\n[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBy7CmG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6030,
+      "posted_at_utc": "2026-12-14T04:32:25+00:00"
+    },
+    {
+      "id": 100817,
+      "source_message_id": 100817,
+      "source_post_url": "https://t.me/jirum/100817",
+      "original_purchase_url": "https://link.coupang.com/a/js1NBsyAMK",
+      "title": "빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml",
+      "source_text": "9,700원 (어미새)\n빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml 9,700원\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBsyAMK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9700,
+      "posted_at_utc": "2026-12-14T04:32:29+00:00"
+    },
+    {
+      "id": 100818,
+      "source_message_id": 100818,
+      "source_post_url": "https://t.me/jirum/100818",
+      "original_purchase_url": "https://link.coupang.com/a/js1NBnT8tU",
+      "title": "[쿠팡] 맥널티커피 오르조 제로 보리차 500ml 20페트",
+      "source_text": "11,760원 (FM코리아)\n[쿠팡] 맥널티커피 오르조 제로 보리차 500ml 20페트\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBnT8tU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11760,
+      "posted_at_utc": "2026-12-14T04:32:32+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10196,6 +10227,10 @@
     "100789": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T04:17:30.697547+00:00"
+    },
+    "100798": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T04:33:26.206435+00:00"
     }
   },
   "in_flight": null,
@@ -10233,28 +10268,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100798,
-      "source_message_id": 100798,
-      "source_post_url": "https://t.me/jirum/100798",
-      "original_purchase_url": "https://link.coupang.com/a/jsXD2g0cDY",
-      "title": "핫식스 더킹 퍼플 그레이프 355ml 24캔",
-      "source_text": "☆특가 18,380원\n핫식스 더킹 퍼플 그레이프 355ml 24캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXD2g0cDY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18380,
-      "posted_at_utc": "2026-12-14T03:33:16+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797221962,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7855692517",
-          "item_id": "21483923742"
-        },
-        "run_id": "49210685141"
-      }
-    },
     {
       "id": 100800,
       "source_message_id": 100800,
