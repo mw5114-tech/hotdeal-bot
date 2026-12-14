@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100991,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100987,
+      "source_post_url": "https://t.me/jirum/100987",
+      "original_purchase_url": "https://link.coupang.com/a/jtIE6J7QGa",
+      "source_text": "☆특가 9,510원\n비비고 얇은피 진한 김치만두 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIE6J7QGa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T14:31:13+00:00",
+      "title": "비비고 얇은피 진한 김치만두 1.12kg",
+      "sale_price_krw": 9510,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797259226,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9091676539",
+          "item_id": "26719082869"
+        },
+        "run_id": "49309760981"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2699,28 +2721,6 @@
       "at": "2026-12-14T14:43:16.617836+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100987,
-      "source_post_url": "https://t.me/jirum/100987",
-      "original_purchase_url": "https://link.coupang.com/a/jtIE6J7QGa",
-      "source_text": "☆특가 9,510원\n비비고 얇은피 진한 김치만두 1.12kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIE6J7QGa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T14:31:13+00:00",
-      "title": "비비고 얇은피 진한 김치만두 1.12kg",
-      "sale_price_krw": 9510,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797259226,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9091676539",
-          "item_id": "26719082869"
-        },
-        "run_id": "49309760981"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
