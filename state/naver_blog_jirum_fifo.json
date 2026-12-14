@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100818,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100817,
+      "source_message_id": 100817,
+      "source_post_url": "https://t.me/jirum/100817",
+      "original_purchase_url": "https://link.coupang.com/a/js1NBsyAMK",
+      "title": "빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml",
+      "source_text": "9,700원 (어미새)\n빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml 9,700원\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBsyAMK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9700,
+      "posted_at_utc": "2026-12-14T04:32:29+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797223215,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8622271792",
+          "item_id": "25014823448",
+          "vendor_item_id": "95337365395"
+        },
+        "run_id": "49213062397"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10200,6 +10224,10 @@
     "100798": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T04:33:26.206435+00:00"
+    },
+    "100800": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T04:36:06.690308+00:00"
     }
   },
   "in_flight": null,
@@ -10237,28 +10265,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100800,
-      "source_message_id": 100800,
-      "source_post_url": "https://t.me/jirum/100800",
-      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
-      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
-      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3520,
-      "posted_at_utc": "2026-12-14T03:34:37+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797222022,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9359979812",
-          "item_id": "29299223998"
-        },
-        "run_id": "49210685141"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100806,
       "source_message_id": 100806,
@@ -10321,29 +10327,6 @@
           "product_id": "8169416991",
           "item_id": "11930414938",
           "vendor_item_id": "85130084631"
-        },
-        "run_id": "49213062397"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100817,
-      "source_message_id": 100817,
-      "source_post_url": "https://t.me/jirum/100817",
-      "original_purchase_url": "https://link.coupang.com/a/js1NBsyAMK",
-      "title": "빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml",
-      "source_text": "9,700원 (어미새)\n빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml 9,700원\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBsyAMK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9700,
-      "posted_at_utc": "2026-12-14T04:32:29+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797223215,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8622271792",
-          "item_id": "25014823448",
-          "vendor_item_id": "95337365395"
         },
         "run_id": "49213062397"
       },
