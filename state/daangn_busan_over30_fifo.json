@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100726,
+  "last_scanned_id": 100727,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -234,7 +234,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1912,
+  "skipped_non_coupang": 1913,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -361,6 +361,13 @@
       "source_title": "이클립스 워터멜론향 캔디, 30g, 8개",
       "posted_at_utc": "2026-12-13T22:43:21+00:00",
       "at": "2026-12-14T00:23:57.107712+00:00"
+    },
+    "100715": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100715",
+      "source_title": "그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개",
+      "posted_at_utc": "2026-12-13T23:28:42+00:00",
+      "at": "2026-12-14T00:37:18.866812+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1945,28 +1952,6 @@
       "at": "2026-12-13T23:37:08.909903+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100715,
-      "source_post_url": "https://t.me/jirum/100715",
-      "original_purchase_url": "https://link.coupang.com/a/jsGaqjua6e",
-      "source_text": "☆특가 13,960원 (17.9% 할인)\n그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 3,040원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsGaqjua6e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:28:42+00:00",
-      "title": "그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개",
-      "sale_price_krw": 13960,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797205405,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8563962913",
-          "item_id": "24869097757"
-        },
-        "run_id": "49179816940"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
