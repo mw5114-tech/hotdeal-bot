@@ -3,15 +3,6 @@
   "last_scanned_id": 100984,
   "pending": [
     {
-      "id": 100983,
-      "source_post_url": "https://t.me/jirum/100983",
-      "original_purchase_url": "https://link.coupang.com/a/jtIu3Ww7We",
-      "source_text": "☆특가 11,400원\n어장금 가자미살 생선까스 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIu3Ww7We\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T14:28:57+00:00",
-      "title": "어장금 가자미살 생선까스 500g",
-      "sale_price_krw": 11400
-    },
-    {
       "id": 100984,
       "source_post_url": "https://t.me/jirum/100984",
       "original_purchase_url": "https://link.coupang.com/a/jtIv3hJhYr",
@@ -2450,5 +2441,27 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100983,
+      "source_post_url": "https://t.me/jirum/100983",
+      "original_purchase_url": "https://link.coupang.com/a/jtIu3Ww7We",
+      "source_text": "☆특가 11,400원\n어장금 가자미살 생선까스 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIu3Ww7We\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T14:28:57+00:00",
+      "title": "어장금 가자미살 생선까스 500g",
+      "sale_price_krw": 11400,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797258952,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "5293747745",
+          "item_id": "7620742932"
+        },
+        "run_id": "49309476198"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
