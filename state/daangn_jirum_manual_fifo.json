@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100851,
-  "pending": [
-    {
-      "id": 100851,
-      "source_post_url": "https://t.me/jirum/100851",
-      "original_purchase_url": "https://link.coupang.com/a/jtaShhHAHs",
-      "source_text": "12,680원 (FM코리아)\n[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShhHAHs\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T06:39:32+00:00",
-      "title": "[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개",
-      "sale_price_krw": 12680,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/BFpg_UwgHiKtbeAJAG-w9JpmPTPnNBeroOeuiTHspUrgmphG23ozh7PqArJCUqr-BtD6UNUyzbTghvkZTwFfjokQVezZLhRKsr_G1Z-SyJaEKvLaBZZ4sFfsGiTKaVTHtuhPCbQ2s3X4LzezAUBfVD8IFC_CmSB7P9-zgMLVHMTCh0JOSXRzncmDS-qa6HFPifUntQShgz3WqIknJ2fXRFHIthNSURO488xf5xU7HnqgR-sTI0sJxiWARcRdnqz9ZyTzMncQjMExYQyGBk5hMFq4ZAYxymOyhRj8vAmwo15uOkLj4REFSep43W1aq9KKKuQ1qt84kvPNSd1qCAdrNg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2166,6 +2154,30 @@
           "product_id": "6713729969",
           "item_id": "26343656315",
           "vendor_item_id": "93419737191"
+        },
+        "run_id": "49228887065"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100851,
+      "source_post_url": "https://t.me/jirum/100851",
+      "original_purchase_url": "https://link.coupang.com/a/jtaShhHAHs",
+      "source_text": "12,680원 (FM코리아)\n[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShhHAHs\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T06:39:32+00:00",
+      "title": "[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개",
+      "sale_price_krw": 12680,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/BFpg_UwgHiKtbeAJAG-w9JpmPTPnNBeroOeuiTHspUrgmphG23ozh7PqArJCUqr-BtD6UNUyzbTghvkZTwFfjokQVezZLhRKsr_G1Z-SyJaEKvLaBZZ4sFfsGiTKaVTHtuhPCbQ2s3X4LzezAUBfVD8IFC_CmSB7P9-zgMLVHMTCh0JOSXRzncmDS-qa6HFPifUntQShgz3WqIknJ2fXRFHIthNSURO488xf5xU7HnqgR-sTI0sJxiWARcRdnqz9ZyTzMncQjMExYQyGBk5hMFq4ZAYxymOyhRj8vAmwo15uOkLj4REFSep43W1aq9KKKuQ1qt84kvPNSd1qCAdrNg.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797230929,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9785454495",
+          "item_id": "29297375136",
+          "vendor_item_id": "96213190997"
         },
         "run_id": "49228887065"
       },
