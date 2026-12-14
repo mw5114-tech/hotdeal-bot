@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100828,
-  "pending": [],
+  "last_scanned_id": 100835,
+  "pending": [
+    {
+      "id": 100835,
+      "source_post_url": "https://t.me/jirum/100835",
+      "original_purchase_url": "https://link.coupang.com/a/js6IHAVkfA",
+      "source_text": "☆특가 12,520원\n100개입, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js6IHAVkfA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T05:40:16+00:00",
+      "title": "100개입, 1개",
+      "sale_price_krw": 12520
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +288,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1954,
+  "skipped_non_coupang": 1960,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -433,6 +443,13 @@
       "source_title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
       "posted_at_utc": "2026-12-14T03:44:28+00:00",
       "at": "2026-12-14T05:04:19.154207+00:00"
+    },
+    "100816": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100816",
+      "source_title": "[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개",
+      "posted_at_utc": "2026-12-14T04:32:25+00:00",
+      "at": "2026-12-14T05:41:21.218108+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2324,30 +2341,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100816,
-      "source_post_url": "https://t.me/jirum/100816",
-      "original_purchase_url": "https://link.coupang.com/a/js1NBy7CmG",
-      "source_text": "6,030원 (FM코리아)\n[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBy7CmG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:32:25+00:00",
-      "title": "[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개",
-      "sale_price_krw": 6030,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/prybkgQRG4Av6WA-eIe_ybCLyCoYHs7uwFPwqxI1e-mu-2fFwVPxzjYcmQ6uRGCbsdLttpoQymkgY3lagIvA-S8ZhMuREV11bNnc4dSYx7sbNliU0ffbIhSdrtCe_gFM3BYMvYA9Uia0SFuIuX4380gkBdqqa6R4sKZLG_l63-mn78NLYMlQ3Er-bX-6WbkgDC9LprX_gdMDX_ovuda3_WE73IuDuLxjUsnXYVVu0TYdF2R2DPUqgMC0iILnozk8eeAaqXdqkyT0ITvrR5reqUi14K0BInd4n1ogR6aYCnfm5ePyQMOsyD2VqtdygeKuXDKf9DyrBMa2iyGAt51SZQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797223547,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8169416991",
-          "item_id": "11930414938",
-          "vendor_item_id": "85130084631"
-        },
-        "run_id": "49213818803"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100821,
       "source_post_url": "https://t.me/jirum/100821",
