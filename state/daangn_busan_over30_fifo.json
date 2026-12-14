@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100781,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100780,
+      "source_post_url": "https://t.me/jirum/100780",
+      "original_purchase_url": "https://link.coupang.com/a/jsTzYNSKui",
+      "source_text": "279,040원 (아카라이브)\nApple 2025 에어팟 프로 3 USB-C 블루투스 이어폰\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsTzYNSKui\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T02:37:25+00:00",
+      "title": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
+      "sale_price_krw": 279040,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/REulXHg-Mn_W-HItm5CSprhtvfMwCBzVi6wYrj1ABQbnyyZaKsOq-b6kB1cPqBREuDfwvHSBE1ETXtBsmE2lZ916XPxS4kqNiPCyv1JclKKkLfeeb1VB3EBFyAcrhbmLOy5JBnBeSG2H7alBzdsnxJBYkIeFDqr1IeJkQOgojar2MrVdCNq0AmUN7hZCZq7zLNC3FAFPM0lMDWwbOSPNz4jdOjHlFFDi479BhgxgiMPiHvLv644Gti1SII0LwWY9do3rU9Pwv09IFJVRwaE8IO4H4gISEzGUM0MEj0-HlWobiPGKKUxqq_JFCxJ_7THxAiFNoMmmvUvSPnXxv0z18A.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797216335,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9024163013",
+          "item_id": "26462308675",
+          "vendor_item_id": "93437588392"
+        },
+        "run_id": "49199812399"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2119,31 +2144,6 @@
       "at": "2026-12-14T02:44:27.744397+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100780,
-      "source_post_url": "https://t.me/jirum/100780",
-      "original_purchase_url": "https://link.coupang.com/a/jsTzYNSKui",
-      "source_text": "279,040원 (아카라이브)\nApple 2025 에어팟 프로 3 USB-C 블루투스 이어폰\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsTzYNSKui\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T02:37:25+00:00",
-      "title": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
-      "sale_price_krw": 279040,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/REulXHg-Mn_W-HItm5CSprhtvfMwCBzVi6wYrj1ABQbnyyZaKsOq-b6kB1cPqBREuDfwvHSBE1ETXtBsmE2lZ916XPxS4kqNiPCyv1JclKKkLfeeb1VB3EBFyAcrhbmLOy5JBnBeSG2H7alBzdsnxJBYkIeFDqr1IeJkQOgojar2MrVdCNq0AmUN7hZCZq7zLNC3FAFPM0lMDWwbOSPNz4jdOjHlFFDi479BhgxgiMPiHvLv644Gti1SII0LwWY9do3rU9Pwv09IFJVRwaE8IO4H4gISEzGUM0MEj0-HlWobiPGKKUxqq_JFCxJ_7THxAiFNoMmmvUvSPnXxv0z18A.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797216335,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9024163013",
-          "item_id": "26462308675",
-          "vendor_item_id": "93437588392"
-        },
-        "run_id": "49199812399"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
