@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100727,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100726,
+      "source_message_id": 100726,
+      "source_post_url": "https://t.me/jirum/100726",
+      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
+      "title": "코카콜라 제로 무라벨, 370ml, 24개",
+      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14830,
+      "posted_at_utc": "2026-12-14T00:23:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797208204,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6955197525",
+          "item_id": "17771296119",
+          "vendor_item_id": "88377301303"
+        },
+        "run_id": "49184719772"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9990,6 +10014,14 @@
     "100704": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T00:24:03.795417+00:00"
+    },
+    "100714": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T00:30:23.518324+00:00"
+    },
+    "100715": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T00:30:23.518333+00:00"
     }
   },
   "in_flight": null,
@@ -10026,75 +10058,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100714,
-      "source_message_id": 100714,
-      "source_post_url": "https://t.me/jirum/100714",
-      "original_purchase_url": "https://link.coupang.com/a/jsF3gx5Pa0",
-      "title": "매일바이오 무가당 저지방 그릭요거트, 400g, 2개",
-      "source_text": "☆특가 5,540원 (20.9% 할인)\n매일바이오 무가당 저지방 그릭요거트, 400g, 2개\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 1,460원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsF3gx5Pa0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5540,
-      "posted_at_utc": "2026-12-13T23:27:05+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797205340,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9414172505",
-          "item_id": "28006566106"
-        },
-        "run_id": "49179326280"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100715,
-      "source_message_id": 100715,
-      "source_post_url": "https://t.me/jirum/100715",
-      "original_purchase_url": "https://link.coupang.com/a/jsGaqjua6e",
-      "title": "그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개",
-      "source_text": "☆특가 13,960원 (17.9% 할인)\n그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 3,040원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsGaqjua6e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13960,
-      "posted_at_utc": "2026-12-13T23:28:42+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797205725,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8563962913",
-          "item_id": "24869097757"
-        },
-        "run_id": "49180242123"
-      }
-    },
-    {
-      "id": 100726,
-      "source_message_id": 100726,
-      "source_post_url": "https://t.me/jirum/100726",
-      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
-      "title": "코카콜라 제로 무라벨, 370ml, 24개",
-      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14830,
-      "posted_at_utc": "2026-12-14T00:23:25+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797208204,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6955197525",
-          "item_id": "17771296119",
-          "vendor_item_id": "88377301303"
-        },
-        "run_id": "49184719772"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
