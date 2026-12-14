@@ -3,17 +3,6 @@
   "last_scanned_id": 100812,
   "pending": [
     {
-      "id": 100801,
-      "source_message_id": 100801,
-      "source_post_url": "https://t.me/jirum/100801",
-      "original_purchase_url": "https://link.coupang.com/a/jsXNrjxHci",
-      "title": "[쿠팡] 리큐 진한겔 하이브리드 세탁세제 드럼용 2.7L (6,940원)",
-      "source_text": "6,940원 (더쿠)\n[쿠팡] 리큐 진한겔 하이브리드 세탁세제 드럼용 2.7L (6,940원)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXNrjxHci\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6940,
-      "posted_at_utc": "2026-12-14T03:36:24+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 100805,
       "source_message_id": 100805,
       "source_post_url": "https://t.me/jirum/100805",
@@ -10216,6 +10205,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-14T03:50:24.293117+00:00"
+    },
+    "100801": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-14T04:08:50.629579+00:00"
     }
   },
   "in_flight": null,
