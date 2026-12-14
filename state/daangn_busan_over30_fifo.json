@@ -1,31 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100810,
-  "pending": [
-    {
-      "id": 100809,
-      "source_post_url": "https://t.me/jirum/100809",
-      "original_purchase_url": "https://link.coupang.com/a/jsYrjy08ey",
-      "source_text": "16,660원 (FM코리아)\n[쿠팡] 쿠크다스 케이크 과자, 77g, 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYrjy08ey\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:45:28+00:00",
-      "title": "[쿠팡] 쿠크다스 케이크 과자, 77g, 15개",
-      "sale_price_krw": 16660,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/p2r7Tjle8X_SUmBfiMANSoz6NRsAwexs7PANxprb-4zQ3Wof0f371Gwq1GVW6SR-06InIZC57KSZDa3_iKcrV9PJw6oc2-88Hv3qLML1RX8c5gyP0NaWs9UdqNTo6otLNAVoF_RW5m2krEA2xnNWrQ0hiMVLdAuG3TWu81SQtQmCKRbfj3oCNsbvsewRDGzuntdsVn0gHG8oqpk2sWo8ZzLEXZylMxq9e_AYd-9Gz2GVCdLMB_PUsc6DXZ38ztv7OAmEECxPeiUYbTFsrtU3N-WDxP2cmBbd_INOaSjjixoDqFS7bddfhV1J-4vaJAVeOfTCNzA58Ewu_m0VPQyXPg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797220493,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1662883334",
-          "item_id": "27240314312"
-        },
-        "run_id": "49207670639"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2248,6 +2224,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-14T03:54:14.214155+00:00"
+    },
+    "100809": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 10,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-14T03:55:54.619326+00:00"
     }
   },
   "lowchart_deferred": [
