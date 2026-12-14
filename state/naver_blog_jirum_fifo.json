@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100884,
+  "last_scanned_id": 100885,
   "pending": [
     {
       "id": 100884,
@@ -12,6 +12,16 @@
       "sale_price_krw": 55000,
       "posted_at_utc": "2026-12-14T08:35:25+00:00",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 100885,
+      "source_message_id": 100885,
+      "source_post_url": "https://t.me/jirum/100885",
+      "original_purchase_url": "https://link.coupang.com/a/jtj9H5dkOq",
+      "title": "비비드키친 저칼로리 토마토케찹320g2개",
+      "source_text": "☆특가 4,340원\n비비드키친 저칼로리 토마토케찹320g2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtj9H5dkOq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4340,
+      "posted_at_utc": "2026-12-14T08:48:17+00:00"
     }
   ],
   "published": {
@@ -10333,6 +10343,10 @@
     "100857": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T08:07:47.479616+00:00"
+    },
+    "100869": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T08:49:23.424989+00:00"
     }
   },
   "in_flight": null,
@@ -10370,29 +10384,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100869,
-      "source_message_id": 100869,
-      "source_post_url": "https://t.me/jirum/100869",
-      "original_purchase_url": "https://link.coupang.com/a/jtfiW6rp6G",
-      "title": "[쿠팡] 순성 노바 아이사이즈 주니어 카시트+컵홀더",
-      "source_text": "151,300원 (FM코리아)\n[쿠팡] 순성 노바 아이사이즈 주니어 카시트+컵홀더\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtfiW6rp6G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 151300,
-      "posted_at_utc": "2026-12-14T07:41:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797236419,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9609821677",
-          "item_id": "28690241965",
-          "vendor_item_id": "95631589445"
-        },
-        "run_id": "49242157882"
-      }
-    },
     {
       "id": 100874,
       "source_message_id": 100874,
