@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100741,
-  "pending": [
-    {
-      "id": 100734,
-      "source_post_url": "https://t.me/jirum/100734",
-      "original_purchase_url": "https://link.coupang.com/a/jsLRyEYOWW",
-      "source_text": "765,620원 (FM코리아)\n[쿠팡] 정발 레노버 리전 Y700 5세대 RAM 12GB 화이트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsLRyEYOWW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T00:49:29+00:00",
-      "title": "[쿠팡] 정발 레노버 리전 Y700 5세대 RAM 12GB 화이트",
-      "sale_price_krw": 765620,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/cYgLpHKgz7Z3JU4C5mxm4ojNA3qEp1pgHR4HJD_LyTKguK2N9K5qqhEVMbMIdNpsXh9ldC5n22TDv6loWMFWv57S4FHaYyywKrV1UaWccxxDmOhkesoMHDTigDTJsIriDOjWnu13qnFLbwdwslFGK8tZr3Rj4h-shTb2S8a4ocsDkqSRHP8XQwOBJkhLgbyZUD_1lijmwPF20iAgS70CD2brtA-go_R7ZRWohIX_4fBrDado6Bhb92oYNXPWSYyEEzckXnrP_OQaD6NFIOdISX_ujfrisNlue1vabh1n3RFj5OUaq8gf0dGNY_AVORQz10ogtp0VZ_F5Bq0F-sxqeA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797209794,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9452216782",
-          "item_id": "28120337522",
-          "vendor_item_id": "95076174097"
-        },
-        "run_id": "49187553492"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100734,
-    "status": "CLAIMED",
-    "run_id": "49188327857",
-    "at": "2026-12-14T00:58:10.065147+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7171,6 +7141,16 @@
       "vendor_item_id": "95637272781",
       "at": "2026-12-14T00:57:48.277063+00:00",
       "run_id": "49188240118"
+    },
+    "100734": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%84-%ED%83%AD-Y700-5%EC%84%B8%EB%8C%80-%ED%83%9C%EB%B8%94%EB%A6%BFPC-RAM-12GB-25%ED%95%A0%EC%9D%B8-jbEK4z7d?from=write",
+      "posted_at_utc": "2026-12-14T00:49:29+00:00",
+      "product_id": "9452216782",
+      "item_id": "28120337522",
+      "vendor_item_id": "95076174097",
+      "at": "2026-12-14T00:58:30.010033+00:00",
+      "run_id": "49188327857"
     }
   },
   "skipped_non_coupang": 2998,
