@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100818,
-  "pending": [
-    {
-      "id": 100818,
-      "source_post_url": "https://t.me/jirum/100818",
-      "original_purchase_url": "https://link.coupang.com/a/js1NBnT8tU",
-      "source_text": "11,760원 (FM코리아)\n[쿠팡] 맥널티커피 오르조 제로 보리차 500ml 20페트\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBnT8tU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:32:32+00:00",
-      "title": "[쿠팡] 맥널티커피 오르조 제로 보리차 500ml 20페트",
-      "sale_price_krw": 11760,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/pwQQrud7F8qFlMJuLnK6UYQ-IgAl69bhG4ZQttced-EoN5U8geKqDjXqiO3H1WVk1J3jDl6JVgU0n9BH6B_wIIVc9HgPhi3p_6gp45swJ9NRezNB4XbcyXktUnxpAeLM_i7OA1xTrSid30Nf2aE2WvvOeGQugu9exyhNy4NouNAupSc7YcjPwwq-OqjW52hdooITgBnsF6CFVZfsAd3toiCN8pTOyyxkv3fsnKPjFDuCDbNYvrLr1vRqCHAtMKJbqXZL648U3V8VfnuWIO2gcR1-7jSue2hZA0uN0RFvgjvl_bvKxsn9ERmZjalSAzzB_8THBUfErQIC279mSMxHHg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 100818,
-    "status": "CLAIMED",
-    "run_id": "49213062397",
-    "at": "2026-12-14T04:37:32.212565+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7377,6 +7360,16 @@
       "item_id": "25014823448",
       "vendor_item_id": "95337365395",
       "at": "2026-12-14T04:36:00.128822+00:00",
+      "run_id": "49213062397"
+    },
+    "100818": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%A5%EB%84%90%ED%8B%B0%EC%BB%A4%ED%94%BC-%EC%98%A4%EB%A5%B4%EC%A1%B0-%EC%A0%9C%EB%A1%9C-%EB%B3%B4%EB%A6%AC%EC%B0%A8-20%EA%B0%9C-500ml-dlkK5DwP?from=write",
+      "posted_at_utc": "2026-12-14T04:32:32+00:00",
+      "product_id": "9846584486",
+      "item_id": "29495018438",
+      "vendor_item_id": "96420248107",
+      "at": "2026-12-14T04:37:48.661559+00:00",
       "run_id": "49213062397"
     }
   },
