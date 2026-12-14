@@ -3,6 +3,29 @@
   "last_scanned_id": 100866,
   "pending": [
     {
+      "id": 100857,
+      "source_message_id": 100857,
+      "source_post_url": "https://t.me/jirum/100857",
+      "original_purchase_url": "https://link.coupang.com/a/jtcn3qWx88",
+      "title": "픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개",
+      "source_text": "❤️초대박 6,900원 (41.0% 할인)\n픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개\n📌 가격 현황\n- 정상가: 11,695원\n- 할인: 4,795원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtcn3qWx88\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6900,
+      "posted_at_utc": "2026-12-14T06:59:34+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797232869,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "1320973435",
+          "item_id": "2341872549",
+          "vendor_item_id": "70338452256"
+        },
+        "run_id": "49232755972"
+      }
+    },
+    {
       "id": 100866,
       "source_message_id": 100866,
       "source_post_url": "https://t.me/jirum/100866",
@@ -10308,6 +10331,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-14T07:18:57.969922+00:00"
+    },
+    "100845": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T07:21:22.949348+00:00"
     }
   },
   "in_flight": null,
@@ -10345,28 +10372,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100845,
-      "source_message_id": 100845,
-      "source_post_url": "https://t.me/jirum/100845",
-      "original_purchase_url": "https://link.coupang.com/a/js9xUk8yU8",
-      "title": "쿠크다스 초코케이크 중, 121g, 2개",
-      "source_text": "☆특가 4,060원\n쿠크다스 초코케이크 중, 121g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js9xUk8yU8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4060,
-      "posted_at_utc": "2026-12-14T06:19:49+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797230384,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9678344877",
-          "item_id": "29028879483"
-        },
-        "run_id": "49227861038"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100849,
       "source_message_id": 100849,
@@ -10434,29 +10439,6 @@
         "run_id": "49231471374"
       },
       "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100857,
-      "source_message_id": 100857,
-      "source_post_url": "https://t.me/jirum/100857",
-      "original_purchase_url": "https://link.coupang.com/a/jtcn3qWx88",
-      "title": "픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개",
-      "source_text": "❤️초대박 6,900원 (41.0% 할인)\n픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개\n📌 가격 현황\n- 정상가: 11,695원\n- 할인: 4,795원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtcn3qWx88\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-14T06:59:34+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797232869,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1320973435",
-          "item_id": "2341872549",
-          "vendor_item_id": "70338452256"
-        },
-        "run_id": "49232755972"
-      }
     }
   ],
   "naver_auth_block": {
