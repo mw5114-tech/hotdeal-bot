@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100925,
-  "pending": [
-    {
-      "id": 100920,
-      "source_post_url": "https://t.me/jirum/100920",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvnVbYO",
-      "source_text": "10,520원 (FM코리아)\n[쿠팡] 하리보 스타믹스 젤리, 1kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvnVbYO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T10:05:30+00:00",
-      "title": "[쿠팡] 하리보 스타믹스 젤리, 1kg, 1개",
-      "sale_price_krw": 10520,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Ao-wnm7P3o8fjoWTR_h_qUlmtjudMnmhy0k2uS-MHJ5e1a64zZstR-2EtwcbEqAV_ldatHE_MEu6P0hnOkwimaLwEym8TCcnGAsaYVRT92w-FOMcnMfqniXcT2VHb_ftZV0Yldsa1W_94NQRHkUTD7I9pDbPgiu5QJ219XiSNcRcHaNLtLp30_9VsQPHLFyenG8-PFFj0OovefkbUJqnPAuAtR1diEFcYClj9mHcFRF7W0a4cxyRogbwFP7RJJ9L-rOWp3rik74SyfJQbElY0n_l518y9EkF6UKD_xS4-rBzDyjJQG4JHX7Y9fR17ebv0eY28HsVg_cDat6JkgJlMQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797243269,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6597783961",
-          "item_id": "5070705077",
-          "vendor_item_id": "70874075151"
-        },
-        "run_id": "49261469137"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1334,6 +1309,12 @@
       "source_post_url": "https://t.me/jirum/100914",
       "source_title": "덴마크 두꺼운 2X 모짜렐라치즈 192g 3팩 (총 24장)",
       "at": "2026-12-14T10:07:22.924175+00:00"
+    },
+    "100920": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/100920",
+      "source_title": "[쿠팡] 하리보 스타믹스 젤리, 1kg, 1개",
+      "at": "2026-12-14T10:16:48.643915+00:00"
     }
   },
   "skipped_busan_discount": {
