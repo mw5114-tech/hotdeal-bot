@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100969,
-  "pending": [],
+  "last_scanned_id": 100975,
+  "pending": [
+    {
+      "id": 100974,
+      "source_message_id": 100974,
+      "source_post_url": "https://t.me/jirum/100974",
+      "original_purchase_url": "https://link.coupang.com/a/jtDwUgo5qm",
+      "title": "[쿠팡] 유동 번데기 통조림 130g 6개",
+      "source_text": "5,450원 (FM코리아)\n[쿠팡] 유동 번데기 통조림 130g 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtDwUgo5qm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5450,
+      "posted_at_utc": "2026-12-14T13:20:24+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10443,6 +10454,14 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-14T12:45:24.803318+00:00"
+    },
+    "100953": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T13:21:41.188868+00:00"
+    },
+    "100961": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T13:21:41.188876+00:00"
     }
   },
   "in_flight": null,
@@ -10480,52 +10499,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100953,
-      "source_message_id": 100953,
-      "source_post_url": "https://t.me/jirum/100953",
-      "original_purchase_url": "https://link.coupang.com/a/jtwXeaG0ke",
-      "title": "오리온 찍먹 꼬북칩 바베큐 & 치미추리소스맛, 78g, 1개",
-      "source_text": "1,600원 (아카라이브)\n오리온 찍먹 꼬북칩 바베큐 & 치미추리소스맛, 78g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtwXeaG0ke\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 1600,
-      "posted_at_utc": "2026-12-14T11:48:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797249698,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9832305630",
-          "item_id": "28273107657",
-          "vendor_item_id": "95226198433"
-        },
-        "run_id": "49280413318"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100961,
-      "source_message_id": 100961,
-      "source_post_url": "https://t.me/jirum/100961",
-      "original_purchase_url": "https://link.coupang.com/a/jtyXmxGEwe",
-      "title": "[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개",
-      "source_text": "9,570원 (FM코리아)\n[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtyXmxGEwe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9570,
-      "posted_at_utc": "2026-12-14T12:16:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797251413,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6326075127",
-          "item_id": "19499485100",
-          "vendor_item_id": "80467495357"
-        },
-        "run_id": "49285315813"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100963,
       "source_message_id": 100963,
