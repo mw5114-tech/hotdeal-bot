@@ -3,27 +3,6 @@
   "last_scanned_id": 100795,
   "pending": [
     {
-      "id": 100790,
-      "source_post_url": "https://t.me/jirum/100790",
-      "original_purchase_url": "https://link.coupang.com/a/jsWpbOOYIC",
-      "source_text": "☆특가 38,480원\n스피아노 헤일로 LED 플로어 장스탠드 조명\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsWpbOOYIC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:15:55+00:00",
-      "title": "스피아노 헤일로 LED 플로어 장스탠드 조명",
-      "sale_price_krw": 38480,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797218745,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9430691984",
-          "item_id": "28708841999"
-        },
-        "run_id": "49204281604"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100791,
       "source_post_url": "https://t.me/jirum/100791",
       "original_purchase_url": "https://link.coupang.com/a/jsWuDPU3xs",
@@ -72,12 +51,7 @@
       "sale_price_krw": 12370
     }
   ],
-  "in_flight": {
-    "id": 100790,
-    "status": "CLAIMED",
-    "run_id": "49205376837",
-    "at": "2026-12-14T03:28:28.752817+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7346,6 +7320,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T03:27:47.333557+00:00",
       "run_id": "49205126677"
+    },
+    "100790": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%94%BC%EC%95%84%EB%85%B8-%ED%97%A4%EC%9D%BC%EB%A1%9C-LED-%ED%94%8C%EB%A1%9C%EC%96%B4-%EC%9E%A5%EC%8A%A4%ED%83%A0%EB%93%9C-%EC%A1%B0%EB%AA%85-%ED%99%94%EC%9D%B4%ED%8A%B8-30%ED%95%A0%EC%9D%B8-P2nXvEoP?from=write",
+      "posted_at_utc": "2026-12-14T03:15:55+00:00",
+      "product_id": "9430691984",
+      "item_id": "28708841999",
+      "vendor_item_id": null,
+      "at": "2026-12-14T03:28:57.750516+00:00",
+      "run_id": "49205376837"
     }
   },
   "skipped_non_coupang": 3020,
