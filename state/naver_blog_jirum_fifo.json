@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100925,
-  "pending": [
-    {
-      "id": 100922,
-      "source_message_id": 100922,
-      "source_post_url": "https://t.me/jirum/100922",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvbimWa",
-      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
-      "source_text": "999,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvbimWa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 999000,
-      "posted_at_utc": "2026-12-14T10:06:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797243469,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9867825557",
-          "item_id": "29559339735",
-          "vendor_item_id": "96464510184"
-        },
-        "run_id": "49260986320"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10528,6 +10504,29 @@
           "product_id": "86307",
           "item_id": "39569149",
           "vendor_item_id": "3059539877"
+        },
+        "run_id": "49263406756"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100922,
+      "source_message_id": 100922,
+      "source_post_url": "https://t.me/jirum/100922",
+      "original_purchase_url": "https://link.coupang.com/a/jtpwvbimWa",
+      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
+      "source_text": "999,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvbimWa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 999000,
+      "posted_at_utc": "2026-12-14T10:06:24+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797244055,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9867825557",
+          "item_id": "29559339735",
+          "vendor_item_id": "96464510184"
         },
         "run_id": "49263406756"
       },
