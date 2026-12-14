@@ -1,30 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100814,
-  "pending": [
-    {
-      "id": 100800,
-      "source_message_id": 100800,
-      "source_post_url": "https://t.me/jirum/100800",
-      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
-      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
-      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3520,
-      "posted_at_utc": "2026-12-14T03:34:37+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797221614,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9359979812",
-          "item_id": "29299223998"
-        },
-        "run_id": "49209912280"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10391,6 +10368,28 @@
         },
         "run_id": "49210685141"
       }
+    },
+    {
+      "id": 100800,
+      "source_message_id": 100800,
+      "source_post_url": "https://t.me/jirum/100800",
+      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
+      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
+      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3520,
+      "posted_at_utc": "2026-12-14T03:34:37+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797222022,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9359979812",
+          "item_id": "29299223998"
+        },
+        "run_id": "49210685141"
+      },
+      "photo_prepare_failure_count": 1
     }
   ],
   "naver_auth_block": {
