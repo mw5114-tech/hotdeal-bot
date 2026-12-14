@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100800,
-  "pending": [
-    {
-      "id": 100800,
-      "source_post_url": "https://t.me/jirum/100800",
-      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
-      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:34:37+00:00",
-      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
-      "sale_price_krw": 3520
-    }
-  ],
-  "in_flight": {
-    "id": 100800,
-    "status": "CLAIMED",
-    "run_id": "49206393940",
-    "at": "2026-12-14T03:36:46.975843+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -257,6 +242,17 @@
       "vendor_item_id": "87935313156",
       "at": "2026-12-14T01:56:02.959367+00:00",
       "run_id": "49194865384",
+      "members_only_verified_before_submit": true
+    },
+    "100800": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90%EC%95%84%EB%AF%B8%EC%98%A4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%95%B4%EB%AC%BC%EC%8F%99%EC%8F%99-%EB%91%90%EB%B6%80%EB%B4%89-%EC%86%8C%EC%8B%9C%EC%A7%80-%EA%B0%84%EC%8B%9D-%ED%95%B4%EB%AC%BC%EB%A7%9B-2-75%ED%95%A0%EC%9D%B8-dyJxEE3j?from=write",
+      "posted_at_utc": "2026-12-14T03:34:37+00:00",
+      "product_id": "9359979812",
+      "item_id": "29299223998",
+      "vendor_item_id": null,
+      "at": "2026-12-14T03:37:06.277723+00:00",
+      "run_id": "49206393940",
       "members_only_verified_before_submit": true
     }
   },
