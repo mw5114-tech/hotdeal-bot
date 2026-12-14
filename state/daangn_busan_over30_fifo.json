@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100821,
-  "pending": [
-    {
-      "id": 100821,
-      "source_post_url": "https://t.me/jirum/100821",
-      "original_purchase_url": "https://link.coupang.com/a/js30PSIRjx",
-      "source_text": "997,000원 (딜바다)\n[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/js30PSIRjx\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T05:03:25+00:00",
-      "title": "[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)",
-      "sale_price_krw": 997000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/nt1IZK8Ds2dD7N60CG72ll9h_M8FKPg6MEtrgkHg-oMl9FPSTjwlFelAP5J1AI1yaZal4MUcW3qJbw9Qzsx0RdYlXk2cWq2wcGvBKZg_-gdzrLW8hF7jLLEEUuAHwfTLAsFDk6pk6-HCPZj82v53qkPtw2ooDKN_EdyK2yLrqmcJRytEySWV-Wy06YPlR468GYwWDpImDpb6D2HDJIBOuk1c3FV-2wENyu5SGl9D4VgpByEpHBOgCoozZ3uesTKSVpk0e1QGpjT_3-umSY5FNuQp_TBJIuboAsbMNmHySwP0aUV7pbyaR6zvabV1E0TuML5Xe3PNAsFkAlGRUwoynQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2328,6 +2316,29 @@
           "vendor_item_id": "85130084631"
         },
         "run_id": "49213818803"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100821,
+      "source_post_url": "https://t.me/jirum/100821",
+      "original_purchase_url": "https://link.coupang.com/a/js30PSIRjx",
+      "source_text": "997,000원 (딜바다)\n[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/js30PSIRjx\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T05:03:25+00:00",
+      "title": "[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)",
+      "sale_price_krw": 997000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/nt1IZK8Ds2dD7N60CG72ll9h_M8FKPg6MEtrgkHg-oMl9FPSTjwlFelAP5J1AI1yaZal4MUcW3qJbw9Qzsx0RdYlXk2cWq2wcGvBKZg_-gdzrLW8hF7jLLEEUuAHwfTLAsFDk6pk6-HCPZj82v53qkPtw2ooDKN_EdyK2yLrqmcJRytEySWV-Wy06YPlR468GYwWDpImDpb6D2HDJIBOuk1c3FV-2wENyu5SGl9D4VgpByEpHBOgCoozZ3uesTKSVpk0e1QGpjT_3-umSY5FNuQp_TBJIuboAsbMNmHySwP0aUV7pbyaR6zvabV1E0TuML5Xe3PNAsFkAlGRUwoynQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797225045,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9717979289",
+          "item_id": "29085135508"
+        },
+        "run_id": "49216645932"
       },
       "photo_prepare_failure_count": 1
     }
