@@ -1,7 +1,29 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100942,
+  "last_scanned_id": 100943,
   "pending": [
+    {
+      "id": 100938,
+      "source_message_id": 100938,
+      "source_post_url": "https://t.me/jirum/100938",
+      "original_purchase_url": "https://link.coupang.com/a/jttbOZtYS4",
+      "title": "동원 고추참치 135g 4캔",
+      "source_text": "☆특가 7,640원\n동원 고추참치 135g 4캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jttbOZtYS4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7640,
+      "posted_at_utc": "2026-12-14T10:54:42+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797246715,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "1145100301",
+          "item_id": "23934440864"
+        },
+        "run_id": "49271403003"
+      }
+    },
     {
       "id": 100940,
       "source_message_id": 100940,
@@ -10403,6 +10425,18 @@
     "100914": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T11:03:47.926631+00:00"
+    },
+    "100920": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T11:12:13.586663+00:00"
+    },
+    "100921": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T11:12:13.586671+00:00"
+    },
+    "100922": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T11:12:13.586674+00:00"
     }
   },
   "in_flight": null,
@@ -10440,75 +10474,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100920,
-      "source_message_id": 100920,
-      "source_post_url": "https://t.me/jirum/100920",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvnVbYO",
-      "title": "[쿠팡] 하리보 스타믹스 젤리, 1kg, 1개",
-      "source_text": "10,520원 (FM코리아)\n[쿠팡] 하리보 스타믹스 젤리, 1kg, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvnVbYO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10520,
-      "posted_at_utc": "2026-12-14T10:05:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797243834,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6597783961",
-          "item_id": "5070705077",
-          "vendor_item_id": "70874075151"
-        },
-        "run_id": "49262650448"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100921,
-      "source_message_id": 100921,
-      "source_post_url": "https://t.me/jirum/100921",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvkE8ei",
-      "title": "[쿠팡] 농심 사리곰탕 큰사발면 111g 16개",
-      "source_text": "14,600원 (FM코리아)\n[쿠팡] 농심 사리곰탕 큰사발면 111g 16개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvkE8ei\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14600,
-      "posted_at_utc": "2026-12-14T10:05:35+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797243955,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "86307",
-          "item_id": "39569149",
-          "vendor_item_id": "3059539877"
-        },
-        "run_id": "49263406756"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100922,
-      "source_message_id": 100922,
-      "source_post_url": "https://t.me/jirum/100922",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvbimWa",
-      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
-      "source_text": "999,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvbimWa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 999000,
-      "posted_at_utc": "2026-12-14T10:06:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797244055,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9867825557",
-          "item_id": "29559339735",
-          "vendor_item_id": "96464510184"
-        },
-        "run_id": "49263406756"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100930,
       "source_message_id": 100930,
@@ -10575,28 +10540,6 @@
         "run_id": "49271403003"
       },
       "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100938,
-      "source_message_id": 100938,
-      "source_post_url": "https://t.me/jirum/100938",
-      "original_purchase_url": "https://link.coupang.com/a/jttbOZtYS4",
-      "title": "동원 고추참치 135g 4캔",
-      "source_text": "☆특가 7,640원\n동원 고추참치 135g 4캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jttbOZtYS4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7640,
-      "posted_at_utc": "2026-12-14T10:54:42+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797246715,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1145100301",
-          "item_id": "23934440864"
-        },
-        "run_id": "49271403003"
-      }
     }
   ],
   "naver_auth_block": {
