@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100727,
-  "pending": [
-    {
-      "id": 100726,
-      "source_message_id": 100726,
-      "source_post_url": "https://t.me/jirum/100726",
-      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
-      "title": "코카콜라 제로 무라벨, 370ml, 24개",
-      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14830,
-      "posted_at_utc": "2026-12-14T00:23:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797208204,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6955197525",
-          "item_id": "17771296119",
-          "vendor_item_id": "88377301303"
-        },
-        "run_id": "49184719772"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10058,7 +10034,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100726,
+      "source_message_id": 100726,
+      "source_post_url": "https://t.me/jirum/100726",
+      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
+      "title": "코카콜라 제로 무라벨, 370ml, 24개",
+      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14830,
+      "posted_at_utc": "2026-12-14T00:23:25+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797208588,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6955197525",
+          "item_id": "17771296119",
+          "vendor_item_id": "88377301303"
+        },
+        "run_id": "49185409702"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
