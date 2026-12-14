@@ -10253,6 +10253,10 @@
     "100816": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T05:33:50.009362+00:00"
+    },
+    "100820": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T05:47:09.574488+00:00"
     }
   },
   "in_flight": null,
@@ -10290,28 +10294,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100820,
-      "source_message_id": 100820,
-      "source_post_url": "https://t.me/jirum/100820",
-      "original_purchase_url": "https://link.coupang.com/a/js2AqnfIbs",
-      "title": "에치와이윌 미니10개, 1개입, 80ml",
-      "source_text": "☆특가 8,430원\n에치와이윌 미니10개, 1개입, 80ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/js2AqnfIbs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8430,
-      "posted_at_utc": "2026-12-14T04:42:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797224240,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9414008163",
-          "item_id": "28006565957"
-        },
-        "run_id": "49215080009"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100824,
       "source_message_id": 100824,
