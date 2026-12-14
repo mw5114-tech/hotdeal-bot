@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100844,
-  "pending": [
-    {
-      "id": 100844,
-      "source_post_url": "https://t.me/jirum/100844",
-      "original_purchase_url": "https://link.coupang.com/a/js9tkFEHca",
-      "source_text": "☆특가 16,890원\n세브란스 전용목장 A2 단백우유 125ml 24팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/js9tkFEHca\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T06:18:47+00:00",
-      "title": "세브란스 전용목장 A2 단백우유 125ml 24팩",
-      "sale_price_krw": 16890
-    }
-  ],
-  "in_flight": {
-    "id": 100844,
-    "status": "CLAIMED",
-    "run_id": "49226063765",
-    "at": "2026-12-14T06:20:42.189523+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1175,6 +1160,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T05:52:03.146279+00:00",
       "run_id": "49222314885"
+    },
+    "100844": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%B8%EB%B8%8C%EB%9E%80%EC%8A%A4%EC%97%90%EC%9D%B4%ED%88%AC-%EC%A0%84%EC%9A%A9%EB%AA%A9%EC%9E%A5-%EB%8B%A8%EB%B0%B1%EC%9A%B0%EC%9C%A0-125ml-24%EA%B0%9C-15%ED%95%A0%EC%9D%B8-d9avqbWd?from=write",
+      "posted_at_utc": "2026-12-14T06:18:47+00:00",
+      "product_id": "7660544404",
+      "item_id": "21260255862",
+      "vendor_item_id": null,
+      "at": "2026-12-14T06:21:00.695833+00:00",
+      "run_id": "49226063765"
     }
   },
   "skipped_non_coupang": 3042,
