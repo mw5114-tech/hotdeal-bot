@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100720,
-  "pending": [],
+  "last_scanned_id": 100726,
+  "pending": [
+    {
+      "id": 100726,
+      "source_post_url": "https://t.me/jirum/100726",
+      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
+      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T00:23:25+00:00",
+      "title": "코카콜라 제로 무라벨, 370ml, 24개",
+      "sale_price_krw": 14830,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ITDc1ueLG_0LZxpPy0FgxdOv3bOkBAzRn2xb35UHmnPi487-x61vXvYq-waUiqD2mvnMEZLgnWPVjkQE1BPx_Gp0TH_HH8xv7RY1cixJZLWSYL2p7EvOFv3bAbyQQeyCShBc156BVQ_q3w-ZJWOCjRjENjEgEFKgUdp8K6egu4GubPHs_wbUA_wGbCtLtI1skeqwv_N7LeAJ09z71hTsT7qJmF_JAla53rr9WDms8FOquDnlH5Bgh9ZYlvWi2QLCPEBbQyyNw-IqjaAvj6LngmEitmpCk1g-Mk5wFv-ovKGoJRYEQ32ZpCs6lJ-CZ4Y-NKGKWfTpUH9zKTzUyLxWZA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -234,7 +246,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1907,
+  "skipped_non_coupang": 1912,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -354,6 +366,13 @@
       "source_title": "모윰 손목 치발기 기프트팩 세트, 손목치발기 + 전용케이스",
       "posted_at_utc": "2026-12-13T22:17:48+00:00",
       "at": "2026-12-13T23:21:18.935631+00:00"
+    },
+    "100699": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100699",
+      "source_title": "이클립스 워터멜론향 캔디, 30g, 8개",
+      "posted_at_utc": "2026-12-13T22:43:21+00:00",
+      "at": "2026-12-14T00:23:57.107712+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -1933,28 +1952,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100699,
-      "source_post_url": "https://t.me/jirum/100699",
-      "original_purchase_url": "https://link.coupang.com/a/jsCVwb8AZo",
-      "source_text": "👍대박 8,480원 (33.0% 할인)\n이클립스 워터멜론향 캔디, 30g, 8개\n📌 가격 현황\n- 정상가: 12,657원\n- 할인: 4,177원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsCVwb8AZo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T22:43:21+00:00",
-      "title": "이클립스 워터멜론향 캔디, 30g, 8개",
-      "sale_price_krw": 8480,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797202668,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6594990471",
-          "item_id": "14897421592",
-          "vendor_item_id": "82136179947"
-        },
-        "run_id": "49174983133"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100715,
       "source_post_url": "https://t.me/jirum/100715",
