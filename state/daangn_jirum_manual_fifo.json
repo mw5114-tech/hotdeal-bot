@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100728,
-  "pending": [
-    {
-      "id": 100728,
-      "source_post_url": "https://t.me/jirum/100728",
-      "original_purchase_url": "https://link.coupang.com/a/jsK1V5GTbE",
-      "source_text": "☆특가 17,280원\n세타필 모이스처라이징 로션, 1.25, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsK1V5GTbE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T00:36:45+00:00",
-      "title": "세타필 모이스처라이징 로션, 1.25, 1개",
-      "sale_price_krw": 17280
-    }
-  ],
-  "in_flight": {
-    "id": 100728,
-    "status": "CLAIMED",
-    "run_id": "49186200176",
-    "at": "2026-12-14T00:38:21.348522+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7136,6 +7121,16 @@
       "vendor_item_id": "93494714689",
       "at": "2026-12-13T23:42:36.553953+00:00",
       "run_id": "49180242123"
+    },
+    "100728": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%B8%ED%83%80%ED%95%84-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0%EB%9D%BC%EC%9D%B4%EC%A7%95-%EB%A1%9C%EC%85%98-125L-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-daDKg3xP?from=write",
+      "posted_at_utc": "2026-12-14T00:36:45+00:00",
+      "product_id": "7164345502",
+      "item_id": "17215242941",
+      "vendor_item_id": null,
+      "at": "2026-12-14T00:38:42.255691+00:00",
+      "run_id": "49186200176"
     }
   },
   "skipped_non_coupang": 2992,
