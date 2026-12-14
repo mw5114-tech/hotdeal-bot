@@ -3,17 +3,6 @@
   "last_scanned_id": 100826,
   "pending": [
     {
-      "id": 100821,
-      "source_message_id": 100821,
-      "source_post_url": "https://t.me/jirum/100821",
-      "original_purchase_url": "https://link.coupang.com/a/js30PSIRjx",
-      "title": "[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)",
-      "source_text": "997,000원 (딜바다)\n[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/js30PSIRjx\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 997000,
-      "posted_at_utc": "2026-12-14T05:03:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100824,
       "source_message_id": 100824,
       "source_post_url": "https://t.me/jirum/100824",
@@ -10266,6 +10255,11 @@
     "100812": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T05:27:17.830143+00:00"
+    },
+    "100821": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-14T05:30:28.115120+00:00"
     }
   },
   "in_flight": null,
