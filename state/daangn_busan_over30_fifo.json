@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100812,
+  "last_scanned_id": 100814,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -256,7 +256,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1949,
+  "skipped_non_coupang": 1951,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -390,6 +390,13 @@
       "source_title": "그린핑거 엠보싱 소독티슈 캡형, 1개입, 10개",
       "posted_at_utc": "2026-12-13T23:28:42+00:00",
       "at": "2026-12-14T00:37:18.866812+00:00"
+    },
+    "100789": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100789",
+      "source_title": "맑은물에 특등급 국산콩 콩물, 500ml, 1개",
+      "posted_at_utc": "2026-12-14T03:15:37+00:00",
+      "at": "2026-12-14T04:27:35.490786+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2239,28 +2246,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100789,
-      "source_post_url": "https://t.me/jirum/100789",
-      "original_purchase_url": "https://link.coupang.com/a/jsWnRDlnb2",
-      "source_text": "🔥🔥🔥무지성 2,860원 (54.0% 할인)🔥🔥🔥\n맑은물에 특등급 국산콩 콩물, 500ml, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 6,217원\n- 할인: 3,357원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsWnRDlnb2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:15:37+00:00",
-      "title": "맑은물에 특등급 국산콩 콩물, 500ml, 1개",
-      "sale_price_krw": 2860,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797219160,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1151871351",
-          "item_id": "2126592819",
-          "vendor_item_id": "70125174016"
-        },
-        "run_id": "49205293735"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100798,
       "source_post_url": "https://t.me/jirum/100798",
