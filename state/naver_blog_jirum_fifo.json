@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100814,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100800,
+      "source_message_id": 100800,
+      "source_post_url": "https://t.me/jirum/100800",
+      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
+      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
+      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3520,
+      "posted_at_utc": "2026-12-14T03:34:37+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797221614,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9359979812",
+          "item_id": "29299223998"
+        },
+        "run_id": "49209912280"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10172,6 +10195,10 @@
     "100786": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T04:12:37.990153+00:00"
+    },
+    "100787": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T04:14:26.646313+00:00"
     }
   },
   "in_flight": null,
@@ -10209,28 +10236,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100787,
-      "source_message_id": 100787,
-      "source_post_url": "https://t.me/jirum/100787",
-      "original_purchase_url": "https://link.coupang.com/a/jsWeEiXD3c",
-      "title": "아이깨끗해 핸드워시 순 보송보송 파우더향, 250ml, 6개",
-      "source_text": "☆특가 13,890원 (18.3% 할인)\n아이깨끗해 핸드워시 순 보송보송 파우더향, 250ml, 6개\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 3,110원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsWeEiXD3c\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13890,
-      "posted_at_utc": "2026-12-14T03:13:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797219261,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7677840315",
-          "item_id": "21121972982"
-        },
-        "run_id": "49205200373"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100788,
       "source_message_id": 100788,
@@ -10273,28 +10278,6 @@
           "vendor_item_id": "70125174016"
         },
         "run_id": "49205200373"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100800,
-      "source_message_id": 100800,
-      "source_post_url": "https://t.me/jirum/100800",
-      "original_purchase_url": "https://link.coupang.com/a/jsXJ1xVRF6",
-      "title": "풀무원아미오 해물쏙쏙 두부봉 소시지 204g",
-      "source_text": "☆특가 3,520원\n풀무원아미오 해물쏙쏙 두부봉 소시지 204g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsXJ1xVRF6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3520,
-      "posted_at_utc": "2026-12-14T03:34:37+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797221614,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9359979812",
-          "item_id": "29299223998"
-        },
-        "run_id": "49209912280"
       },
       "photo_prepare_failure_count": 1
     },
