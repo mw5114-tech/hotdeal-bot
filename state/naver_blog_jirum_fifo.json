@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100963,
-  "pending": [
-    {
-      "id": 100963,
-      "source_message_id": 100963,
-      "source_post_url": "https://t.me/jirum/100963",
-      "original_purchase_url": "https://link.coupang.com/a/jtznVvkrW8",
-      "title": "에어팟 프로3",
-      "source_text": "264,350원 (어미새)\n에어팟 프로3 264,350원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtznVvkrW8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 264350,
-      "posted_at_utc": "2026-12-14T12:22:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10525,6 +10514,29 @@
           "vendor_item_id": "80467495357"
         },
         "run_id": "49284235135"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100963,
+      "source_message_id": 100963,
+      "source_post_url": "https://t.me/jirum/100963",
+      "original_purchase_url": "https://link.coupang.com/a/jtznVvkrW8",
+      "title": "에어팟 프로3",
+      "source_text": "264,350원 (어미새)\n에어팟 프로3 264,350원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtznVvkrW8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 264350,
+      "posted_at_utc": "2026-12-14T12:22:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797251359,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9024163013",
+          "item_id": "26462308675",
+          "vendor_item_id": "93437588392"
+        },
+        "run_id": "49285315813"
       },
       "photo_prepare_failure_count": 1
     }
