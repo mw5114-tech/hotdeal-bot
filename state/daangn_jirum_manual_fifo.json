@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100810,
-  "pending": [
-    {
-      "id": 100808,
-      "source_post_url": "https://t.me/jirum/100808",
-      "original_purchase_url": "https://link.coupang.com/a/jsYrjE0Xym",
-      "source_text": "1,468,610원 (FM코리아)\n[쿠팡] Apple 아이폰 17 Pro 자급제\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYrjE0Xym\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:45:24+00:00",
-      "title": "[쿠팡] Apple 아이폰 17 Pro 자급제",
-      "sale_price_krw": 1468610,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Ul0oUnOU_wrlOWUTcGxxWvQ7fpNmONecy8O4ntl_4mCHxhMjb9jt7jYugwUvwHjH4bgq3PKmBK-q-X2xAvEvyr7SMqfMe8zhqaOt6ghNTdPpDKdTsyNr9-DuKYdEOqhaobuCagSZDeGMz4gcvMFIB3R1efOSGU6cLFr9tbd59-zYdXGPymoRBVD39Quz5YfczJGGOPcQ-6I8UncQxS7Zc103DVuzKVQoimJ-GjapBFP-VpgjjKPkJr71lY2jPp6cfM6KshwaCSXZZwFNC5ixBpaDg5lrOhzCcVuh43n9wFPBnR6syQXMmMBAwjVJ3HEgMjyoOWK0iUYF5owdD6XU0A.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797220453,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9024167576",
-          "item_id": "26462330287",
-          "vendor_item_id": "93437609640"
-        },
-        "run_id": "49207670639"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100808,
-    "status": "CLAIMED",
-    "run_id": "49208517586",
-    "at": "2026-12-14T03:54:48.498887+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7351,6 +7321,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T03:37:45.362398+00:00",
       "run_id": "49206393940"
+    },
+    "100808": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Apple-%EC%95%84%EC%9D%B4%ED%8F%B0-17-Pro-%EC%9E%90%EA%B8%89%EC%A0%9C-%EC%8B%A4%EB%B2%84-256GB-15%ED%95%A0%EC%9D%B8-dzrwv8Wd?from=write",
+      "posted_at_utc": "2026-12-14T03:45:24+00:00",
+      "product_id": "9024167576",
+      "item_id": "26462330287",
+      "vendor_item_id": "93437609640",
+      "at": "2026-12-14T03:55:08.534665+00:00",
+      "run_id": "49208517586"
     }
   },
   "skipped_non_coupang": 3027,
