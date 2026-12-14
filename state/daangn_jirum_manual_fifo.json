@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100770,
-  "pending": [
-    {
-      "id": 100770,
-      "source_post_url": "https://t.me/jirum/100770",
-      "original_purchase_url": "https://link.coupang.com/a/jsQYqMmA6m",
-      "source_text": "☆특가 1,312,950원 (13.2% 할인)\nApple 아이폰 Air 자급제, 클라우드 화이트, 512GB\n📌 가격 현황\n- 정상가: 1,512,770원\n- 할인: 199,820원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsQYqMmA6m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T01:59:55+00:00",
-      "title": "Apple 아이폰 Air 자급제, 클라우드 화이트, 512GB",
-      "sale_price_krw": 1312950
-    }
-  ],
-  "in_flight": {
-    "id": 100770,
-    "status": "CLAIMED",
-    "run_id": "49195445628",
-    "at": "2026-12-14T02:02:59.933729+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7236,6 +7221,16 @@
       "vendor_item_id": "92141028091",
       "at": "2026-12-14T02:01:58.662918+00:00",
       "run_id": "49195013501"
+    },
+    "100770": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Apple-%EC%95%84%EC%9D%B4%ED%8F%B0-Air-%EC%9E%90%EA%B8%89%EC%A0%9C-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%ED%99%94%EC%9D%B4%ED%8A%B8-512GB-20%ED%95%A0%EC%9D%B8-dyJxoEYj?from=write",
+      "posted_at_utc": "2026-12-14T01:59:55+00:00",
+      "product_id": "9024167552",
+      "item_id": "26462330171",
+      "vendor_item_id": "93437609616",
+      "at": "2026-12-14T02:03:19.820950+00:00",
+      "run_id": "49195445628"
     }
   },
   "skipped_non_coupang": 3010,
