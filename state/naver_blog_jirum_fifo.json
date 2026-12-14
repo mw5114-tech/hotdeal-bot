@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100728,
-  "pending": [],
+  "last_scanned_id": 100735,
+  "pending": [
+    {
+      "id": 100733,
+      "source_message_id": 100733,
+      "source_post_url": "https://t.me/jirum/100733",
+      "original_purchase_url": "https://link.coupang.com/a/jsLRyIB0Wi",
+      "title": "[쿠팡 해외직구] 시티즌 레그노 RS25-0484H 흰판 시계",
+      "source_text": "141,810원 (FM코리아)\n[쿠팡 해외직구] 시티즌 레그노 RS25-0484H 흰판 시계\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsLRyIB0Wi\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 141810,
+      "posted_at_utc": "2026-12-14T00:49:25+00:00"
+    },
+    {
+      "id": 100734,
+      "source_message_id": 100734,
+      "source_post_url": "https://t.me/jirum/100734",
+      "original_purchase_url": "https://link.coupang.com/a/jsLRyEYOWW",
+      "title": "[쿠팡] 정발 레노버 리전 Y700 5세대 RAM 12GB 화이트",
+      "source_text": "765,620원 (FM코리아)\n[쿠팡] 정발 레노버 리전 Y700 5세대 RAM 12GB 화이트\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsLRyEYOWW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 765620,
+      "posted_at_utc": "2026-12-14T00:49:29+00:00"
+    },
+    {
+      "id": 100735,
+      "source_message_id": 100735,
+      "source_post_url": "https://t.me/jirum/100735",
+      "original_purchase_url": "https://link.coupang.com/a/jsLRyzXzIy",
+      "title": "[쿠팡] 쿡테크 15 파워뱅크 150W 20000mAh",
+      "source_text": "39,900원 (FM코리아)\n[쿠팡] 쿡테크 15 파워뱅크 150W 20000mAh\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsLRyzXzIy\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 39900,
+      "posted_at_utc": "2026-12-14T00:49:33+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10002,6 +10033,10 @@
     "100715": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T00:30:23.518333+00:00"
+    },
+    "100731": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-14T00:49:44.779503+00:00"
     }
   },
   "in_flight": null,
