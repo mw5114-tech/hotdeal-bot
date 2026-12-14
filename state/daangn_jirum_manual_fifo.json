@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100820,
-  "pending": [
-    {
-      "id": 100820,
-      "source_post_url": "https://t.me/jirum/100820",
-      "original_purchase_url": "https://link.coupang.com/a/js2AqnfIbs",
-      "source_text": "☆특가 8,430원\n에치와이윌 미니10개, 1개입, 80ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/js2AqnfIbs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:42:25+00:00",
-      "title": "에치와이윌 미니10개, 1개입, 80ml",
-      "sale_price_krw": 8430,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797223773,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9414008163",
-          "item_id": "28006565957"
-        },
-        "run_id": "49214220491"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8912,6 +8890,12 @@
       "source_post_url": "https://t.me/jirum/100816",
       "source_title": "[쿠팡] 리츠 샌드위치 크래커 치즈 96g 6개",
       "at": "2026-12-14T04:35:02.421659+00:00"
+    },
+    "100820": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/100820",
+      "source_title": "에치와이윌 미니10개, 1개입, 80ml",
+      "at": "2026-12-14T04:51:18.300698+00:00"
     }
   },
   "single_test_repost_20261103": {
