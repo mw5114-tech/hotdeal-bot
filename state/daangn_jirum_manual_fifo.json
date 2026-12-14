@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100826,
+  "last_scanned_id": 100828,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -1142,7 +1142,7 @@
       "run_id": "49214400013"
     }
   },
-  "skipped_non_coupang": 3032,
+  "skipped_non_coupang": 3033,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -1962,6 +1962,12 @@
       "source_post_url": "https://t.me/jirum/100821",
       "source_title": "[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)",
       "at": "2026-12-14T05:06:06.564402+00:00"
+    },
+    "100828": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/100828",
+      "source_title": "￦251,990 (퀘이사존)",
+      "at": "2026-12-14T05:32:24.067926+00:00"
     }
   },
   "single_test_repost_20261103": {
