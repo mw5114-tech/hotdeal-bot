@@ -3,27 +3,6 @@
   "last_scanned_id": 101010,
   "pending": [
     {
-      "id": 101006,
-      "source_post_url": "https://t.me/jirum/101006",
-      "original_purchase_url": "https://link.coupang.com/a/jtK2RHswmG",
-      "source_text": "☆특가 6,900원\n달팽이리빙 퀴진드마망 실리콘 싱크대 물막이 크림화이트  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtK2RHswmG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T15:04:34+00:00",
-      "title": "달팽이리빙 퀴진드마망 실리콘 싱크대 물막이 크림화이트 최저가",
-      "sale_price_krw": 6900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797261173,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6542739738",
-          "item_id": "14573958705"
-        },
-        "run_id": "49317016765"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101009,
       "source_post_url": "https://t.me/jirum/101009",
       "original_purchase_url": "https://link.coupang.com/a/jtLE0hcsp2",
@@ -42,12 +21,7 @@
       "sale_price_krw": 17680
     }
   ],
-  "in_flight": {
-    "id": 101006,
-    "status": "CLAIMED",
-    "run_id": "49318940390",
-    "at": "2026-12-14T15:15:21.550378+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1385,6 +1359,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T15:05:19.599019+00:00",
       "run_id": "49316734014"
+    },
+    "101006": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%AC%ED%8C%BD%EC%9D%B4%EB%A6%AC%EB%B9%99-%ED%80%B4%EC%A7%84%EB%93%9C%EB%A7%88%EB%A7%9D-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%94%BD%ED%81%AC%EB%8C%80-%EB%AC%BC%EB%A7%89%EC%9D%B4-%ED%81%AC%EB%A6%BC%ED%99%94%EC%9D%B4%ED%8A%B8-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-P1X8a5zA?from=write",
+      "posted_at_utc": "2026-12-14T15:04:34+00:00",
+      "product_id": "6542739738",
+      "item_id": "14573958705",
+      "vendor_item_id": null,
+      "at": "2026-12-14T15:15:40.405245+00:00",
+      "run_id": "49318940390"
     }
   },
   "skipped_non_coupang": 3148,
