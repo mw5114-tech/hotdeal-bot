@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100721,
-  "pending": [],
+  "last_scanned_id": 100726,
+  "pending": [
+    {
+      "id": 100726,
+      "source_post_url": "https://t.me/jirum/100726",
+      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
+      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T00:23:25+00:00",
+      "title": "코카콜라 제로 무라벨, 370ml, 24개",
+      "sale_price_krw": 14830,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ITDc1ueLG_0LZxpPy0FgxdOv3bOkBAzRn2xb35UHmnPi487-x61vXvYq-waUiqD2mvnMEZLgnWPVjkQE1BPx_Gp0TH_HH8xv7RY1cixJZLWSYL2p7EvOFv3bAbyQQeyCShBc156BVQ_q3w-ZJWOCjRjENjEgEFKgUdp8K6egu4GubPHs_wbUA_wGbCtLtI1skeqwv_N7LeAJ09z71hTsT7qJmF_JAla53rr9WDms8FOquDnlH5Bgh9ZYlvWi2QLCPEBbQyyNw-IqjaAvj6LngmEitmpCk1g-Mk5wFv-ovKGoJRYEQ32ZpCs6lJ-CZ4Y-NKGKWfTpUH9zKTzUyLxWZA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7123,7 +7135,7 @@
       "run_id": "49180242123"
     }
   },
-  "skipped_non_coupang": 2987,
+  "skipped_non_coupang": 2991,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
