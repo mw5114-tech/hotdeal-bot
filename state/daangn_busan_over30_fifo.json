@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100926,
-  "pending": [],
+  "last_scanned_id": 100930,
+  "pending": [
+    {
+      "id": 100930,
+      "source_post_url": "https://t.me/jirum/100930",
+      "original_purchase_url": "https://link.coupang.com/a/jtsyjOljt6",
+      "source_text": "☆특가 14,850원\n바겐슈타이거 드레인 스텐박스 트레이 3종 세트 소형\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtsyjOljt6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:45:47+00:00",
+      "title": "바겐슈타이거 드레인 스텐박스 트레이 3종 세트 소형",
+      "sale_price_krw": 14850
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +288,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2020,
+  "skipped_non_coupang": 2023,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
