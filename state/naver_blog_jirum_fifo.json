@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100847,
-  "pending": [],
+  "last_scanned_id": 100851,
+  "pending": [
+    {
+      "id": 100849,
+      "source_message_id": 100849,
+      "source_post_url": "https://t.me/jirum/100849",
+      "original_purchase_url": "https://link.coupang.com/a/jtaShoCP2O",
+      "title": "[쿠팡] 불닭 소스 오리지널 200g 1개",
+      "source_text": "2,930원 (FM코리아)\n[쿠팡] 불닭 소스 오리지널 200g 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShoCP2O\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2930,
+      "posted_at_utc": "2026-12-14T06:39:24+00:00"
+    },
+    {
+      "id": 100850,
+      "source_message_id": 100850,
+      "source_post_url": "https://t.me/jirum/100850",
+      "original_purchase_url": "https://link.coupang.com/a/jtaShlfT4u",
+      "title": "[쿠팡] 폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼 150ml 2개",
+      "source_text": "5,960원 (FM코리아)\n[쿠팡] 폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼 150ml 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShlfT4u\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5960,
+      "posted_at_utc": "2026-12-14T06:39:28+00:00"
+    },
+    {
+      "id": 100851,
+      "source_message_id": 100851,
+      "source_post_url": "https://t.me/jirum/100851",
+      "original_purchase_url": "https://link.coupang.com/a/jtaShhHAHs",
+      "title": "[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개",
+      "source_text": "12,680원 (FM코리아)\n[쿠팡] 비플레인 시카테롤 히알루로닉 딥 클렌징폼, 120ml, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtaShhHAHs\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12680,
+      "posted_at_utc": "2026-12-14T06:39:32+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10266,6 +10297,10 @@
     "100825": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T06:27:49.463509+00:00"
+    },
+    "100835": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T06:40:35.553458+00:00"
     }
   },
   "in_flight": null,
@@ -10303,28 +10338,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100835,
-      "source_message_id": 100835,
-      "source_post_url": "https://t.me/jirum/100835",
-      "original_purchase_url": "https://link.coupang.com/a/js6IHAVkfA",
-      "title": "100개입, 1개",
-      "source_text": "☆특가 12,520원\n100개입, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js6IHAVkfA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12520,
-      "posted_at_utc": "2026-12-14T05:40:16+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797228017,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8513487405",
-          "item_id": "24644893329"
-        },
-        "run_id": "49222774281"
-      }
-    },
     {
       "id": 100836,
       "source_message_id": 100836,
