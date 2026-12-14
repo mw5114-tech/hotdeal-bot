@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100870,
+  "last_scanned_id": 100874,
   "pending": [
     {
       "id": 100869,
@@ -12,6 +12,16 @@
       "sale_price_krw": 151300,
       "posted_at_utc": "2026-12-14T07:41:25+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100874,
+      "source_message_id": 100874,
+      "source_post_url": "https://t.me/jirum/100874",
+      "original_purchase_url": "https://link.coupang.com/a/jthb5t0pcy",
+      "title": "바겐슈타이거 톤앤톤 티타늄코팅 궁중팬 딥그린톤, 28cm, 1개",
+      "source_text": "☆특가 12,410원\n바겐슈타이거 톤앤톤 티타늄코팅 궁중팬 딥그린톤, 28cm, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jthb5t0pcy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12410,
+      "posted_at_utc": "2026-12-14T08:06:50+00:00"
     }
   ],
   "published": {
@@ -10329,6 +10339,10 @@
     "100851": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T07:42:37.135699+00:00"
+    },
+    "100857": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T08:07:47.479616+00:00"
     }
   },
   "in_flight": null,
@@ -10365,31 +10379,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 100857,
-      "source_message_id": 100857,
-      "source_post_url": "https://t.me/jirum/100857",
-      "original_purchase_url": "https://link.coupang.com/a/jtcn3qWx88",
-      "title": "픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개",
-      "source_text": "❤️초대박 6,900원 (41.0% 할인)\n픽스올 플렉시 고탄성 방수 강력접착 실리콘 화이트 290ml, 1개\n📌 가격 현황\n- 정상가: 11,695원\n- 할인: 4,795원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtcn3qWx88\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-14T06:59:34+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797233291,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1320973435",
-          "item_id": "2341872549",
-          "vendor_item_id": "70338452256"
-        },
-        "run_id": "49234465969"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
