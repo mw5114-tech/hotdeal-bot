@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100895,
-  "pending": [
-    {
-      "id": 100885,
-      "source_post_url": "https://t.me/jirum/100885",
-      "original_purchase_url": "https://link.coupang.com/a/jtj9H5dkOq",
-      "source_text": "☆특가 4,340원\n비비드키친 저칼로리 토마토케찹320g2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtj9H5dkOq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T08:48:17+00:00",
-      "title": "비비드키친 저칼로리 토마토케찹320g2개",
-      "sale_price_krw": 4340,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797238558,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8413329968",
-          "item_id": "24334672165"
-        },
-        "run_id": "49247786313"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100885,
-    "status": "CLAIMED",
-    "run_id": "49248932960",
-    "at": "2026-12-14T08:56:28.043626+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1207,6 +1180,16 @@
       "vendor_item_id": "86387660989",
       "at": "2026-12-14T06:54:36.753637+00:00",
       "run_id": "49230629216"
+    },
+    "100885": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EB%93%9C%ED%82%A4%EC%B9%9C-%EC%A0%80%EC%B9%BC%EB%A1%9C%EB%A6%AC-%ED%86%A0%EB%A7%88%ED%86%A0%EC%BC%80%EC%B0%B9-320g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-jKavEDBP?from=write",
+      "posted_at_utc": "2026-12-14T08:48:17+00:00",
+      "product_id": "8413329968",
+      "item_id": "24334672165",
+      "vendor_item_id": null,
+      "at": "2026-12-14T08:56:47.646395+00:00",
+      "run_id": "49248932960"
     }
   },
   "skipped_non_coupang": 3080,
