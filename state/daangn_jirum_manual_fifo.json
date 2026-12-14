@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100812,
-  "pending": [],
+  "last_scanned_id": 100814,
+  "pending": [
+    {
+      "id": 100812,
+      "source_post_url": "https://t.me/jirum/100812",
+      "original_purchase_url": "https://link.coupang.com/a/jsZWjc203o",
+      "source_text": "☆특가 6,800원\n주에그 무화과잼, 330g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsZWjc203o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T04:05:23+00:00",
+      "title": "주에그 무화과잼, 330g, 1개",
+      "sale_price_krw": 6800,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797221590,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7405793915",
+          "item_id": "24173209094"
+        },
+        "run_id": "49209912280"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7343,7 +7365,7 @@
       "run_id": "49208652675"
     }
   },
-  "skipped_non_coupang": 3028,
+  "skipped_non_coupang": 3030,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7701,6 +7723,13 @@
       "source_title": "클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개",
       "posted_at_utc": "2026-12-14T01:55:29+00:00",
       "at": "2026-12-14T03:09:34.626320+00:00"
+    },
+    "100786": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100786",
+      "source_title": "풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입",
+      "posted_at_utc": "2026-12-14T03:12:18+00:00",
+      "at": "2026-12-14T04:13:27.719253+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8889,27 +8918,6 @@
   "archived_through_id": 98642,
   "lowchart_deferred": [
     {
-      "id": 100786,
-      "source_post_url": "https://t.me/jirum/100786",
-      "original_purchase_url": "https://link.coupang.com/a/jsV8534rSe",
-      "source_text": "🔥🔥🔥무지성 4,180원 (47.1% 할인)🔥🔥🔥\n풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 7,900원\n- 할인: 3,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsV8534rSe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:12:18+00:00",
-      "title": "풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입",
-      "sale_price_krw": 4180,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797218881,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "280608869",
-          "item_id": "890782153"
-        },
-        "run_id": "49204652450"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100787,
       "source_post_url": "https://t.me/jirum/100787",
       "original_purchase_url": "https://link.coupang.com/a/jsWeEiXD3c",
@@ -8948,27 +8956,6 @@
           "item_id": "26333359143"
         },
         "run_id": "49204856384"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100812,
-      "source_post_url": "https://t.me/jirum/100812",
-      "original_purchase_url": "https://link.coupang.com/a/jsZWjc203o",
-      "source_text": "☆특가 6,800원\n주에그 무화과잼, 330g, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsZWjc203o\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:05:23+00:00",
-      "title": "주에그 무화과잼, 330g, 1개",
-      "sale_price_krw": 6800,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797221590,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7405793915",
-          "item_id": "24173209094"
-        },
-        "run_id": "49209912280"
       },
       "photo_prepare_failure_count": 1
     }
