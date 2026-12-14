@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100926,
-  "pending": [
-    {
-      "id": 100926,
-      "source_message_id": 100926,
-      "source_post_url": "https://t.me/jirum/100926",
-      "original_purchase_url": "https://link.coupang.com/a/jtrrmBSw6m",
-      "title": "크라운 참쌀 누룽지, 216g, 3개",
-      "source_text": "☆특가 7,800원\n크라운 참쌀 누룽지, 216g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtrrmBSw6m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7800,
-      "posted_at_utc": "2026-12-14T10:30:13+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7891,6 +7880,10 @@
     "100918": {
       "url": "https://blog.naver.com/mw5114/224516008513",
       "at": "2026-12-14T10:16:58.351066+00:00"
+    },
+    "100926": {
+      "url": "https://blog.naver.com/mw5114/224516026004",
+      "at": "2026-12-14T10:32:51.513240+00:00"
     }
   },
   "skipped": {
@@ -10376,12 +10369,7 @@
       "at": "2026-12-14T10:22:38.440272+00:00"
     }
   },
-  "in_flight": {
-    "id": 100926,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49265820249",
-    "at": "2026-12-14T10:32:04.418914+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
