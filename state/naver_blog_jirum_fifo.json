@@ -3,17 +3,6 @@
   "last_scanned_id": 100862,
   "pending": [
     {
-      "id": 100856,
-      "source_message_id": 100856,
-      "source_post_url": "https://t.me/jirum/100856",
-      "original_purchase_url": "https://link.coupang.com/a/jtcnoJfefY",
-      "title": "오타후쿠 몬자야끼 새우, 1개, 19g",
-      "source_text": "🔥🔥🔥무지성 1,940원 (66.0% 할인)🔥🔥🔥\n오타후쿠 몬자야끼 새우, 1개, 19g\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,706원\n- 할인: 3,766원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtcnoJfefY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 1940,
-      "posted_at_utc": "2026-12-14T06:59:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100857,
       "source_message_id": 100857,
       "source_post_url": "https://t.me/jirum/100857",
@@ -10310,6 +10299,11 @@
     "100836": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T06:53:41.134301+00:00"
+    },
+    "100856": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-14T07:11:43.386826+00:00"
     }
   },
   "in_flight": null,
