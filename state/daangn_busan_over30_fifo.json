@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100967,
-  "pending": [],
+  "last_scanned_id": 100969,
+  "pending": [
+    {
+      "id": 100968,
+      "source_post_url": "https://t.me/jirum/100968",
+      "original_purchase_url": "https://link.coupang.com/a/jtAJ3OdPTU",
+      "source_text": "9,310원 (뽐뿌)\n남녀 족저근 푹신한 신발깔창, 2개, 블랙 (9,310원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtAJ3OdPTU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T12:41:24+00:00",
+      "title": "남녀 족저근 푹신한 신발깔창, 2개, 블랙 (9,310원/무료)",
+      "sale_price_krw": 9310,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/bQHvz1Q1bNfG9mUAAaPqnAFb64X33jbT_JFJs8m30LvQ7XCEEOuXfi9bdflPL6cjoyRoaDWDpxs8FPEk0MMYsAAQlHL5aMSLhomDqT46qw_3aMDK_Sl7nSOv12pazNhNm4GVI2yRCwc0rLic6GFLdVJz5Z7KjX_oVa6d337wzoX1d-1ytDWPcsQB_P5fzj5zjkPTvOwERntPd1OFLcKS5XkkeF95geIbx-FSrqswA0WPEtfbeKGhBprsStYk3RyMkWNtn7EPgn2cK-mDtMuSd3zj6MH32FRmznV-_dOVm1Lq4HPG3CJdA6-mG9BCkM-5Xt11E6LLkURz3LRXnPTGWw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +290,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2044,
+  "skipped_non_coupang": 2045,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
