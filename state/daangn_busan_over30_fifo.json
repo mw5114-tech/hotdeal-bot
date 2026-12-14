@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100962,
-  "pending": [
-    {
-      "id": 100961,
-      "source_post_url": "https://t.me/jirum/100961",
-      "original_purchase_url": "https://link.coupang.com/a/jtyXmxGEwe",
-      "source_text": "9,570원 (FM코리아)\n[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtyXmxGEwe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T12:16:25+00:00",
-      "title": "[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개",
-      "sale_price_krw": 9570,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IdHKo_hGIC2yQrzAU9sPVnzAbJ1qHJ6h4OR3foT2y3BxNVcAxbWiOWux9vUJegz7LVyNDeO9XAAVNmAoL_gou01zH8wnHb5Z7pmr-p2IFTtNo6EaXtIY_XevL5y0JY5_SwcRKTc3T8ig7RMw8tA476j9xpUuev97VM3nQMbNq8L-DjKm3Tj6SOoG-vPWPAW7EZl4Phnuw597gJzL9gNXtOUtZFwEyTV9v3QN8AsIbCM-Q5COQv-o3gLWLdbmPE8Fd7sBZTrXVVLFKC7gCBzstr9dpLjA_ONXf4jvOrihXiTJGMnQfDn6CdNWSJ3LAfgffw-s9WbSdLja8dWQz1lDUg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2620,6 +2608,31 @@
       "at": "2026-12-14T11:51:06.922472+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 100961,
+      "source_post_url": "https://t.me/jirum/100961",
+      "original_purchase_url": "https://link.coupang.com/a/jtyXmxGEwe",
+      "source_text": "9,570원 (FM코리아)\n[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtyXmxGEwe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T12:16:25+00:00",
+      "title": "[쿠팡] 오리온 달지 않은 케이크 오뜨 쇼콜라 162g 24개",
+      "sale_price_krw": 9570,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/IdHKo_hGIC2yQrzAU9sPVnzAbJ1qHJ6h4OR3foT2y3BxNVcAxbWiOWux9vUJegz7LVyNDeO9XAAVNmAoL_gou01zH8wnHb5Z7pmr-p2IFTtNo6EaXtIY_XevL5y0JY5_SwcRKTc3T8ig7RMw8tA476j9xpUuev97VM3nQMbNq8L-DjKm3Tj6SOoG-vPWPAW7EZl4Phnuw597gJzL9gNXtOUtZFwEyTV9v3QN8AsIbCM-Q5COQv-o3gLWLdbmPE8Fd7sBZTrXVVLFKC7gCBzstr9dpLjA_ONXf4jvOrihXiTJGMnQfDn6CdNWSJ3LAfgffw-s9WbSdLja8dWQz1lDUg.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797251032,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6326075127",
+          "item_id": "19499485100",
+          "vendor_item_id": "80467495357"
+        },
+        "run_id": "49284235135"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
