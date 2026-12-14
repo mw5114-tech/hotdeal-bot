@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100726,
+  "last_scanned_id": 100727,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -7123,7 +7123,7 @@
       "run_id": "49180242123"
     }
   },
-  "skipped_non_coupang": 2991,
+  "skipped_non_coupang": 2992,
   "skipped_expired": {
     "98649": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7453,6 +7453,13 @@
       "source_title": "에스쁘아 더마커버 블레미쉬 밤 SPF50+ PA++++, 40g, 10 애쉬 아이보리",
       "posted_at_utc": "2026-12-13T22:58:14+00:00",
       "at": "2026-12-14T00:09:10.313342+00:00"
+    },
+    "100714": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100714",
+      "source_title": "매일바이오 무가당 저지방 그릭요거트, 400g, 2개",
+      "posted_at_utc": "2026-12-13T23:27:05+00:00",
+      "at": "2026-12-14T00:37:18.501772+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -8519,27 +8526,5 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": [
-    {
-      "id": 100714,
-      "source_post_url": "https://t.me/jirum/100714",
-      "original_purchase_url": "https://link.coupang.com/a/jsF3gx5Pa0",
-      "source_text": "☆특가 5,540원 (20.9% 할인)\n매일바이오 무가당 저지방 그릭요거트, 400g, 2개\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 1,460원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsF3gx5Pa0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-13T23:27:05+00:00",
-      "title": "매일바이오 무가당 저지방 그릭요거트, 400g, 2개",
-      "sale_price_krw": 5540,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797205290,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9414172505",
-          "item_id": "28006566106"
-        },
-        "run_id": "49179604268"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
