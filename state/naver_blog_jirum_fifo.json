@@ -10216,6 +10216,10 @@
     "100800": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T04:36:06.690308+00:00"
+    },
+    "100806": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T04:45:28.871697+00:00"
     }
   },
   "in_flight": null,
@@ -10253,28 +10257,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100806,
-      "source_message_id": 100806,
-      "source_post_url": "https://t.me/jirum/100806",
-      "original_purchase_url": "https://link.coupang.com/a/jsYmUbU72G",
-      "title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
-      "source_text": "14,010원 (FM코리아)\n[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYmUbU72G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14010,
-      "posted_at_utc": "2026-12-14T03:44:28+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797222146,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9219545677",
-          "item_id": "27284933359"
-        },
-        "run_id": "49210925548"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100812,
       "source_message_id": 100812,
