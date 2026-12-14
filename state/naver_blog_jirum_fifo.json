@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101068,
-  "pending": [
-    {
-      "id": 101068,
-      "source_message_id": 101068,
-      "source_post_url": "https://t.me/jirum/101068",
-      "original_purchase_url": "https://link.coupang.com/a/jujiNoU0m4",
-      "title": "스카치브라이트 3M 버블버블 일회용 롤 수세미, 28개입, 2개",
-      "source_text": "☆특가 7,990원\n스카치브라이트 3M 버블버블 일회용 롤 수세미, 28개입, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jujiNoU0m4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7990,
-      "posted_at_utc": "2026-12-14T23:03:56+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7947,6 +7936,10 @@
     "101067": {
       "url": "https://blog.naver.com/mw5114/224516558029",
       "at": "2026-12-14T23:06:23.689601+00:00"
+    },
+    "101068": {
+      "url": "https://blog.naver.com/mw5114/224516558814",
+      "at": "2026-12-14T23:07:28.488609+00:00"
     }
   },
   "skipped": {
@@ -10568,12 +10561,7 @@
       "at": "2026-12-14T22:11:08.443859+00:00"
     }
   },
-  "in_flight": {
-    "id": 101068,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49415497627",
-    "at": "2026-12-14T23:06:40.939311+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
