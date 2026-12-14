@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100742,
-  "pending": [
-    {
-      "id": 100742,
-      "source_post_url": "https://t.me/jirum/100742",
-      "original_purchase_url": "https://link.coupang.com/a/jsM32Fo6NM",
-      "source_text": "☆특가 11,000원\n140g 10개,가격\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsM32Fo6NM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T01:05:12+00:00",
-      "title": "140g 10개,가격",
-      "sale_price_krw": 11000
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8596,5 +8586,27 @@
     }
   },
   "archived_through_id": 98642,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 100742,
+      "source_post_url": "https://t.me/jirum/100742",
+      "original_purchase_url": "https://link.coupang.com/a/jsM32Fo6NM",
+      "source_text": "☆특가 11,000원\n140g 10개,가격\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsM32Fo6NM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T01:05:12+00:00",
+      "title": "140g 10개,가격",
+      "sale_price_krw": 11000,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797210742,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6355242985",
+          "item_id": "29197597045"
+        },
+        "run_id": "49189367471"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
