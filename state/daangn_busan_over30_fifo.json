@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100895,
-  "pending": [],
+  "last_scanned_id": 100897,
+  "pending": [
+    {
+      "id": 100897,
+      "source_post_url": "https://t.me/jirum/100897",
+      "original_purchase_url": "https://link.coupang.com/a/jtmBBF03EW",
+      "source_text": "☆특가 15,600원\n캐나다드라이 진저에일 토닉 250ml 36캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtmBBF03EW\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T09:22:34+00:00",
+      "title": "캐나다드라이 진저에일 토닉 250ml 36캔",
+      "sale_price_krw": 15600
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +288,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2001,
+  "skipped_non_coupang": 2002,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
