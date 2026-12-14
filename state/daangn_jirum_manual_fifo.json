@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100926,
-  "pending": [
-    {
-      "id": 100926,
-      "source_post_url": "https://t.me/jirum/100926",
-      "original_purchase_url": "https://link.coupang.com/a/jtrrmBSw6m",
-      "source_text": "☆특가 7,800원\n크라운 참쌀 누룽지, 216g, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtrrmBSw6m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T10:30:13+00:00",
-      "title": "크라운 참쌀 누룽지, 216g, 3개",
-      "sale_price_krw": 7800
-    }
-  ],
-  "in_flight": {
-    "id": 100926,
-    "status": "CLAIMED",
-    "run_id": "49265820249",
-    "at": "2026-12-14T10:32:03.361157+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1235,6 +1220,16 @@
       "vendor_item_id": "74015594124",
       "at": "2026-12-14T10:05:53.049239+00:00",
       "run_id": "49260986320"
+    },
+    "100926": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4-%EC%B0%B8%EC%8C%80-%EB%88%84%EB%A3%BD%EC%A7%80-216g-3%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pk9KOeqj?from=write",
+      "posted_at_utc": "2026-12-14T10:30:13+00:00",
+      "product_id": "7854293082",
+      "item_id": "21416587076",
+      "vendor_item_id": null,
+      "at": "2026-12-14T10:32:24.369773+00:00",
+      "run_id": "49265820249"
     }
   },
   "skipped_non_coupang": 3099,
