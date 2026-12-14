@@ -1,35 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100820,
-  "pending": [
-    {
-      "id": 100819,
-      "source_post_url": "https://t.me/jirum/100819",
-      "original_purchase_url": "https://link.coupang.com/a/js18cvBbUG",
-      "source_text": "☆특가 2,700원\n유한락스 멀티액션 락스와세제 바닥청소용 1L × 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/js18cvBbUG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:36:03+00:00",
-      "title": "유한락스 멀티액션 락스와세제 바닥청소용 1L × 1개",
-      "sale_price_krw": 2700,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797223468,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9558719532",
-          "item_id": "15608948182"
-        },
-        "run_id": "49213530424"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100819,
-    "status": "CLAIMED",
-    "run_id": "49214400013",
-    "at": "2026-12-14T04:46:22.728811+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -7398,6 +7371,16 @@
       "vendor_item_id": "96420248107",
       "at": "2026-12-14T04:37:48.661559+00:00",
       "run_id": "49213062397"
+    },
+    "100819": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9C%A0%ED%95%9C%EB%9D%BD%EC%8A%A4-%EB%A9%80%ED%8B%B0%EC%95%A1%EC%85%98-%EB%9D%BD%EC%8A%A4%EC%99%80%EC%84%B8%EC%A0%9C-%EB%B0%94%EB%8B%A5%EC%B2%AD%EC%86%8C%EC%9A%A9-1%EA%B0%9C-1L-jbEK1Qad?from=write",
+      "posted_at_utc": "2026-12-14T04:36:03+00:00",
+      "product_id": "9558719532",
+      "item_id": "15608948182",
+      "vendor_item_id": null,
+      "at": "2026-12-14T04:46:38.955898+00:00",
+      "run_id": "49214400013"
     }
   },
   "skipped_non_coupang": 3030,
