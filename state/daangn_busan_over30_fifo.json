@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100922,
-  "pending": [
-    {
-      "id": 100922,
-      "source_post_url": "https://t.me/jirum/100922",
-      "original_purchase_url": "https://link.coupang.com/a/jtpwvbimWa",
-      "source_text": "999,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvbimWa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T10:06:24+00:00",
-      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
-      "sale_price_krw": 999000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Q7SSBmRrv95kfYYxLqa8PcLhSScvTaWKh1-RueIs-ndGBhz6Z-yS-ha0KOxVXZJ7kiivh-srJDOC7Nwn_cv2lVggh2Fl2VYscuxMmbBNbZEJnedKMaKLdqETkSf7mmtpQB48MtKn7rI7PDcxHz_cIPTBDgp7h0jeWr2odgxxF1VC4YWZLz39_Vskv1DF5KpQlqrmRr0w_6LdTJZJBmSoE6S90wuRFIC2nh9-JX4OH_z-yETnVJmiUi53Mv-MykThAlRKNxfsOjGieEDkK81O7fFKeWLRB2XZ97S0cs4AcpxElYYznJh2NVo1EH1GqpAmumeL30g3jmZgzAto8OzBww.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2578,6 +2566,30 @@
           "product_id": "86307",
           "item_id": "39569149",
           "vendor_item_id": "3059539877"
+        },
+        "run_id": "49261469137"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100922,
+      "source_post_url": "https://t.me/jirum/100922",
+      "original_purchase_url": "https://link.coupang.com/a/jtpwvbimWa",
+      "source_text": "999,000원 (FM코리아)\n[쿠팡] HP 옴니북 5 에어 14 노트북\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtpwvbimWa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:06:24+00:00",
+      "title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
+      "sale_price_krw": 999000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Q7SSBmRrv95kfYYxLqa8PcLhSScvTaWKh1-RueIs-ndGBhz6Z-yS-ha0KOxVXZJ7kiivh-srJDOC7Nwn_cv2lVggh2Fl2VYscuxMmbBNbZEJnedKMaKLdqETkSf7mmtpQB48MtKn7rI7PDcxHz_cIPTBDgp7h0jeWr2odgxxF1VC4YWZLz39_Vskv1DF5KpQlqrmRr0w_6LdTJZJBmSoE6S90wuRFIC2nh9-JX4OH_z-yETnVJmiUi53Mv-MykThAlRKNxfsOjGieEDkK81O7fFKeWLRB2XZ97S0cs4AcpxElYYznJh2NVo1EH1GqpAmumeL30g3jmZgzAto8OzBww.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797243388,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9867825557",
+          "item_id": "29559339735",
+          "vendor_item_id": "96464510184"
         },
         "run_id": "49261469137"
       },
