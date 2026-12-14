@@ -1,7 +1,35 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100930,
-  "pending": [],
+  "last_scanned_id": 100934,
+  "pending": [
+    {
+      "id": 100931,
+      "source_post_url": "https://t.me/jirum/100931",
+      "original_purchase_url": "https://link.coupang.com/a/jtsA08jifY",
+      "source_text": "☆특가 7,730원\n멘토스 미니 레인보우 츄잉캔디 1kg\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtsA08jifY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:46:23+00:00",
+      "title": "멘토스 미니 레인보우 츄잉캔디 1kg",
+      "sale_price_krw": 7730
+    },
+    {
+      "id": 100933,
+      "source_post_url": "https://t.me/jirum/100933",
+      "original_purchase_url": "https://link.coupang.com/a/jtswy9eywC",
+      "source_text": "12,050원 (아카라이브)\n다니사 마요라 버터 쿠키, 372g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtswy9eywC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:46:45+00:00",
+      "title": "다니사 마요라 버터 쿠키, 372g, 2개",
+      "sale_price_krw": 12050
+    },
+    {
+      "id": 100934,
+      "source_post_url": "https://t.me/jirum/100934",
+      "original_purchase_url": "https://link.coupang.com/a/jtsG0ygdzw",
+      "source_text": "☆특가 6,980원\n사옹원 부침명장 소고기육전 250g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtsG0ygdzw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T10:47:45+00:00",
+      "title": "사옹원 부침명장 소고기육전 250g",
+      "sale_price_krw": 6980
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1232,7 +1260,7 @@
       "run_id": "49265820249"
     }
   },
-  "skipped_non_coupang": 3102,
+  "skipped_non_coupang": 3103,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
