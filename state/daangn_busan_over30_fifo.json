@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100819,
-  "pending": [
-    {
-      "id": 100817,
-      "source_post_url": "https://t.me/jirum/100817",
-      "original_purchase_url": "https://link.coupang.com/a/js1NBsyAMK",
-      "source_text": "9,700원 (어미새)\n빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml 9,700원\n📦 특가 바로가기\nhttps://link.coupang.com/a/js1NBsyAMK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T04:32:29+00:00",
-      "title": "빌리프 모이스춰라이징 밤 소프트 클라우드 클렌저 150ml",
-      "sale_price_krw": 9700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/rBBW1br09PQsrXcPHnaaCPaYADfz5w4GEW8m7rjN1e9EnMCNP5w2-R7ceZ8ljDDAMCaF-lONG1uMMzZsLie_oIqrycuFHR0kKJXpd8wp8Mc3d_wSWz2_qFlqt-9SuK9MK3wmCCrHhIIdkKn3R11YA9_dp7KG8_OkK9rpxnhYXLD6i3c5_lh1nPoGJde6LK05dAxerS-AtFaeHevfBd_DlWF93tYWGSE3Q2xpZopNI1wxhfjwVK4-d4kug2LF0NoGcg_rp-05DOv_WKEJoYI6HVHXRSyia8mW9rixgnGf_EEt5ZjTNuWgFjYLSM-P9S63rf_I5qtZZxcZXRkP_DH1hA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797223232,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8622271792",
-          "item_id": "25014823448",
-          "vendor_item_id": "95337365395"
-        },
-        "run_id": "49213062397"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 100817,
-    "status": "CLAIMED",
-    "run_id": "49213952339",
-    "at": "2026-12-14T04:41:10.649012+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -283,6 +253,17 @@
       "vendor_item_id": null,
       "at": "2026-12-14T03:37:06.277723+00:00",
       "run_id": "49206393940",
+      "members_only_verified_before_submit": true
+    },
+    "100817": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%8C%EB%A6%AC%ED%94%84-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B6%B0%EB%9D%BC%EC%9D%B4%EC%A7%95-%EB%B0%A4-%EC%86%8C%ED%94%84%ED%8A%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%ED%81%B4%EB%A0%8C%EC%A0%80-1%EA%B0%9C-15-60%ED%95%A0%EC%9D%B8-dzrwGa7d?from=write",
+      "posted_at_utc": "2026-12-14T04:32:29+00:00",
+      "product_id": "8622271792",
+      "item_id": "25014823448",
+      "vendor_item_id": "95337365395",
+      "at": "2026-12-14T04:41:30.964438+00:00",
+      "run_id": "49213952339",
       "members_only_verified_before_submit": true
     }
   },
