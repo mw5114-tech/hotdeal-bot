@@ -3,17 +3,6 @@
   "last_scanned_id": 100967,
   "pending": [
     {
-      "id": 100966,
-      "source_message_id": 100966,
-      "source_post_url": "https://t.me/jirum/100966",
-      "original_purchase_url": "https://link.coupang.com/a/jtz9SVauRw",
-      "title": "밀키스 제로 250ml 30캔",
-      "source_text": "☆특가 14,010원\n밀키스 제로 250ml 30캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtz9SVauRw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14010,
-      "posted_at_utc": "2026-12-14T12:32:13+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100967,
       "source_message_id": 100967,
       "source_post_url": "https://t.me/jirum/100967",
@@ -10565,6 +10554,28 @@
         "run_id": "49286423325"
       },
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100966,
+      "source_message_id": 100966,
+      "source_post_url": "https://t.me/jirum/100966",
+      "original_purchase_url": "https://link.coupang.com/a/jtz9SVauRw",
+      "title": "밀키스 제로 250ml 30캔",
+      "source_text": "☆특가 14,010원\n밀키스 제로 250ml 30캔\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtz9SVauRw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14010,
+      "posted_at_utc": "2026-12-14T12:32:13+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797252188,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7788955361",
+          "item_id": "18079199983"
+        },
+        "run_id": "49287171756"
+      }
     }
   ],
   "naver_auth_block": {
