@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100820,
-  "pending": [],
+  "last_scanned_id": 100821,
+  "pending": [
+    {
+      "id": 100821,
+      "source_post_url": "https://t.me/jirum/100821",
+      "original_purchase_url": "https://link.coupang.com/a/js30PSIRjx",
+      "source_text": "997,000원 (딜바다)\n[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)\n📦 특가 바로가기\nhttps://link.coupang.com/a/js30PSIRjx\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T05:03:25+00:00",
+      "title": "[쿠팡] LG 그램북 14U40V-GR3BK (997,000원/무료)",
+      "sale_price_krw": 997000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/nt1IZK8Ds2dD7N60CG72ll9h_M8FKPg6MEtrgkHg-oMl9FPSTjwlFelAP5J1AI1yaZal4MUcW3qJbw9Qzsx0RdYlXk2cWq2wcGvBKZg_-gdzrLW8hF7jLLEEUuAHwfTLAsFDk6pk6-HCPZj82v53qkPtw2ooDKN_EdyK2yLrqmcJRytEySWV-Wy06YPlR468GYwWDpImDpb6D2HDJIBOuk1c3FV-2wENyu5SGl9D4VgpByEpHBOgCoozZ3uesTKSVpk0e1QGpjT_3-umSY5FNuQp_TBJIuboAsbMNmHySwP0aUV7pbyaR6zvabV1E0TuML5Xe3PNAsFkAlGRUwoynQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -415,6 +427,13 @@
       "source_title": "핫식스 더킹 퍼플 그레이프 355ml 24캔",
       "posted_at_utc": "2026-12-14T03:33:16+00:00",
       "at": "2026-12-14T04:33:24.895288+00:00"
+    },
+    "100806": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/100806",
+      "source_title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
+      "posted_at_utc": "2026-12-14T03:44:28+00:00",
+      "at": "2026-12-14T05:04:19.154207+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2288,29 +2307,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100806,
-      "source_post_url": "https://t.me/jirum/100806",
-      "original_purchase_url": "https://link.coupang.com/a/jsYmUbU72G",
-      "source_text": "14,010원 (FM코리아)\n[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYmUbU72G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T03:44:28+00:00",
-      "title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
-      "sale_price_krw": 14010,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/B_0RNdhuOSKEN6T-FfLJG3sPoH7eXs9YM7d4T9RCJLnks2SQ4GLOS5S4EU5_lJQDpqnHfK4_nYGgwufMDabuutZBMH9pIK6iYu6Z9kMZBsTdGtPVVySy2atCxKnx4wPgGNJZxTpAPqfzZnQyxZ0AXxmUGfOCsIC-Ey0yLitcwtxQr8P9-yw_7bIAxv57ILXu0q34nVAKD2NGCtzQrAnfoLbe19906nn6UcbefO4CG2ZZmRMmaXs8yrvSFmfFM6YSk1BOYc19Tn6LAF6HghvhyLh1p9lrAusNp-Q0TIfvSGh7gemLQK7v1oKbOXQ7w6QlZUrs2F4pLG6c85wP2Efnlw.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797220714,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9219545677",
-          "item_id": "27284933359"
-        },
-        "run_id": "49208302597"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100816,
       "source_post_url": "https://t.me/jirum/100816",
