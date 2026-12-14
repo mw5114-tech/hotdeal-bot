@@ -10558,7 +10558,12 @@
       "at": "2026-12-14T15:21:43.850540+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 101006,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "49319277768",
+    "at": "2026-12-14T15:23:58.685585+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
