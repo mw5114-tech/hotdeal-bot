@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 100814,
-  "pending": [],
+  "pending": [
+    {
+      "id": 100806,
+      "source_message_id": 100806,
+      "source_post_url": "https://t.me/jirum/100806",
+      "original_purchase_url": "https://link.coupang.com/a/jsYmUbU72G",
+      "title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
+      "source_text": "14,010원 (FM코리아)\n[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYmUbU72G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14010,
+      "posted_at_utc": "2026-12-14T03:44:28+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797221697,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9219545677",
+          "item_id": "27284933359"
+        },
+        "run_id": "49209912280"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10176,6 +10199,10 @@
     "100787": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T04:14:26.646313+00:00"
+    },
+    "100788": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T04:15:36.431511+00:00"
     }
   },
   "in_flight": null,
@@ -10214,28 +10241,6 @@
   },
   "lowchart_deferred": [
     {
-      "id": 100788,
-      "source_message_id": 100788,
-      "source_post_url": "https://t.me/jirum/100788",
-      "original_purchase_url": "https://link.coupang.com/a/jsWjlLZv6i",
-      "title": "밀크마일 크리미 래빗 마이크로 젤 롱코트",
-      "source_text": "👍대박 41,270원 (38.4% 할인)\n밀크마일 크리미 래빗 마이크로 젤 롱코트\n📌 가격 현황\n- 정상가: 67,000원\n- 할인: 25,730원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsWjlLZv6i\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 41270,
-      "posted_at_utc": "2026-12-14T03:14:36+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797219324,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8990157421",
-          "item_id": "26333359143"
-        },
-        "run_id": "49205200373"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 100789,
       "source_message_id": 100789,
       "source_post_url": "https://t.me/jirum/100789",
@@ -10255,28 +10260,6 @@
           "vendor_item_id": "70125174016"
         },
         "run_id": "49205200373"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 100806,
-      "source_message_id": 100806,
-      "source_post_url": "https://t.me/jirum/100806",
-      "original_purchase_url": "https://link.coupang.com/a/jsYmUbU72G",
-      "title": "[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개",
-      "source_text": "14,010원 (FM코리아)\n[쿠팡로켓프레시] 오레오 치즈케이크 (냉동), 210g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsYmUbU72G\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14010,
-      "posted_at_utc": "2026-12-14T03:44:28+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797221697,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9219545677",
-          "item_id": "27284933359"
-        },
-        "run_id": "49209912280"
       },
       "photo_prepare_failure_count": 1
     },
