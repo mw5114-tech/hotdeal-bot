@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101010,
+  "last_scanned_id": 101051,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -1362,7 +1362,7 @@
       "run_id": "49318940390"
     }
   },
-  "skipped_non_coupang": 3148,
+  "skipped_non_coupang": 3189,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -1587,6 +1587,13 @@
       "source_title": "[쿠팡] HP 옴니북 5 에어 14 노트북",
       "posted_at_utc": "2026-12-14T10:06:24+00:00",
       "at": "2026-12-14T11:18:00.157193+00:00"
+    },
+    "101005": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101005",
+      "source_title": "농협 포크빌 한돈 뒷다리살 찌개용 500g 2팩 (총 1kg)",
+      "posted_at_utc": "2026-12-14T15:03:59+00:00",
+      "at": "2026-12-14T16:32:43.837764+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2545,27 +2552,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101005,
-      "source_post_url": "https://t.me/jirum/101005",
-      "original_purchase_url": "https://link.coupang.com/a/jtK0iPvHZ6",
-      "source_text": "☆특가 7,800원\n농협 포크빌 한돈 뒷다리살 찌개용 500g 2팩 (총 1kg)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtK0iPvHZ6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T15:03:59+00:00",
-      "title": "농협 포크빌 한돈 뒷다리살 찌개용 500g 2팩 (총 1kg)",
-      "sale_price_krw": 7800,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797261520,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "4602507887",
-          "item_id": "19296338727"
-        },
-        "run_id": "49318470298"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
