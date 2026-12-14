@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 100874,
-  "pending": [],
+  "last_scanned_id": 100884,
+  "pending": [
+    {
+      "id": 100884,
+      "source_post_url": "https://t.me/jirum/100884",
+      "original_purchase_url": "https://link.coupang.com/a/jtjaalMGNo",
+      "source_text": "55,000원 (뽐뿌)\n[쿠팡] 필코코스팜 플라필스 링클프리 프리미엄 앰플 플러스 홈케어 앰플 7ml x 5ea (55,000원/무배)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtjaalMGNo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T08:35:25+00:00",
+      "title": "[쿠팡] 필코코스팜 플라필스 링클프리 프리미엄 앰플 플러스 홈케어 앰플 7ml x 5ea (55,000원/무배)",
+      "sale_price_krw": 55000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/AZdoN14AUMtzRWUAFa1whUw0MBoLMeGMO1JVmTaczx_uTtvSqGzQok_eWhLIG8uAqKSIt6Ox1f1pEaz2rSEj4XQ-VS2va_2FFYRqvfWn49h5oZjvkJASJKzpNjcgwmmqX10itjRUpKbiF_Bx_-yaE5bhIWkUAHipV27TFawqKFV4SqX9Ljt3XFcWBMhNX6bCh2XjzJLG9pMM_GVDaRySCP4R_dUh5CJn4FX1uB7UHw73qmDiNbrLFvwou3RAJt-waxHQ37r1cfoD5oPhTU-aLAsdYyBQXt_tELGmGdLnhVnRVvGjsccJovb9wt2It7381tve2p5i9kZwo873OlhFZQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -278,7 +290,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 1982,
+  "skipped_non_coupang": 1991,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
