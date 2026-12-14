@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101070,
-  "pending": [],
+  "last_scanned_id": 101072,
+  "pending": [
+    {
+      "id": 101071,
+      "source_post_url": "https://t.me/jirum/101071",
+      "original_purchase_url": "https://link.coupang.com/a/juj9zTtCSq",
+      "source_text": "👍대박 6,750원 (32.5% 할인)\n마이비데 클린케어 화장실용 물티슈 휴대형, 10매, 15개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juj9zTtCSq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T23:15:51+00:00",
+      "title": "마이비데 클린케어 화장실용 물티슈 휴대형, 10매, 15개",
+      "sale_price_krw": 6750
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -289,7 +299,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2120,
+  "skipped_non_coupang": 2121,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
