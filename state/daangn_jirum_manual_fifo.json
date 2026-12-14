@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 100988,
-  "pending": [
-    {
-      "id": 100988,
-      "source_post_url": "https://t.me/jirum/100988",
-      "original_purchase_url": "https://link.coupang.com/a/jtIHxPHiPk",
-      "source_text": "☆특가 6,700원\n하리보 웜즈 사우어 젤리 80g 6봉\n📦 특가 바로가기\nhttps://link.coupang.com/a/jtIHxPHiPk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T14:31:46+00:00",
-      "title": "하리보 웜즈 사우어 젤리 80g 6봉",
-      "sale_price_krw": 6700
-    }
-  ],
-  "in_flight": {
-    "id": 100988,
-    "status": "CLAIMED",
-    "run_id": "49310033232",
-    "at": "2026-12-14T14:36:04.070064+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1315,6 +1300,16 @@
       "vendor_item_id": "91773090824",
       "at": "2026-12-14T13:22:55.152989+00:00",
       "run_id": "49295982961"
+    },
+    "100988": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%AC%EB%B3%B4-%EC%9B%9C%EC%A6%88-%EC%82%AC%EC%9A%B0%EC%96%B4-%EC%A0%A4%EB%A6%AC-80g-6%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Pxq5bJKd?from=write",
+      "posted_at_utc": "2026-12-14T14:31:46+00:00",
+      "product_id": "9335298176",
+      "item_id": "20407902950",
+      "vendor_item_id": null,
+      "at": "2026-12-14T14:36:24.511289+00:00",
+      "run_id": "49310033232"
     }
   },
   "skipped_non_coupang": 3136,
