@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 100744,
+  "last_scanned_id": 100752,
   "pending": [
     {
       "id": 100744,
@@ -12,6 +12,26 @@
       "sale_price_krw": 27760,
       "posted_at_utc": "2026-12-14T01:18:47+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 100751,
+      "source_message_id": 100751,
+      "source_post_url": "https://t.me/jirum/100751",
+      "original_purchase_url": "https://link.coupang.com/a/jsOvu08mFU",
+      "title": "[쿠팡와우] 세타필 모이스춰라이징 로션, 1.25L, 1개",
+      "source_text": "17,280원 (FM코리아)\n[쿠팡와우] 세타필 모이스춰라이징 로션, 1.25L, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsOvu08mFU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 17280,
+      "posted_at_utc": "2026-12-14T01:26:25+00:00"
+    },
+    {
+      "id": 100752,
+      "source_message_id": 100752,
+      "source_post_url": "https://t.me/jirum/100752",
+      "original_purchase_url": "https://link.coupang.com/a/jsOvuXl2Si",
+      "title": "[쿠팡와우] 이클립스 워터멜론향 캔디 30g 8개",
+      "source_text": "8,480원 (FM코리아)\n[쿠팡와우] 이클립스 워터멜론향 캔디 30g 8개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsOvuXl2Si\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8480,
+      "posted_at_utc": "2026-12-14T01:26:29+00:00"
     }
   ],
   "published": {
@@ -10041,6 +10061,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-14T00:54:24.411861+00:00"
+    },
+    "100726": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-14T01:27:10.229239+00:00"
     }
   },
   "in_flight": null,
@@ -10078,29 +10102,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 100726,
-      "source_message_id": 100726,
-      "source_post_url": "https://t.me/jirum/100726",
-      "original_purchase_url": "https://link.coupang.com/a/jsJ0hllaai",
-      "title": "코카콜라 제로 무라벨, 370ml, 24개",
-      "source_text": "14,830원 (아카라이브)\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jsJ0hllaai\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14830,
-      "posted_at_utc": "2026-12-14T00:23:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797208588,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6955197525",
-          "item_id": "17771296119",
-          "vendor_item_id": "88377301303"
-        },
-        "run_id": "49185409702"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 100737,
       "source_message_id": 100737,
