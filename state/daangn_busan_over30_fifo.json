@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101060,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101060,
+      "source_post_url": "https://t.me/jirum/101060",
+      "original_purchase_url": "https://link.coupang.com/a/jt1DpQUjx6",
+      "source_text": "☆특가 2,661,300원 (7.9% 할인)\nApple 2025 아이패드 프로 11(M5 모델), 스페이스 블랙, 1TB, 스탠다드 글래스, Wi-Fi\n📌 가격 현황\n- 정상가: 2,888,050원\n- 할인: 226,750원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jt1DpQUjx6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-14T18:56:43+00:00",
+      "title": "Apple 2025 아이패드 프로 11(M5 모델), 스페이스 블랙, 1TB, 스탠다드 글래스, Wi-Fi",
+      "sale_price_krw": 2661300,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797275051,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9128870883",
+          "item_id": "26858996391",
+          "vendor_item_id": "93828702548"
+        },
+        "run_id": "49366533135"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2760,29 +2783,6 @@
       "at": "2026-12-14T15:16:58.216749+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101060,
-      "source_post_url": "https://t.me/jirum/101060",
-      "original_purchase_url": "https://link.coupang.com/a/jt1DpQUjx6",
-      "source_text": "☆특가 2,661,300원 (7.9% 할인)\nApple 2025 아이패드 프로 11(M5 모델), 스페이스 블랙, 1TB, 스탠다드 글래스, Wi-Fi\n📌 가격 현황\n- 정상가: 2,888,050원\n- 할인: 226,750원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jt1DpQUjx6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T18:56:43+00:00",
-      "title": "Apple 2025 아이패드 프로 11(M5 모델), 스페이스 블랙, 1TB, 스탠다드 글래스, Wi-Fi",
-      "sale_price_krw": 2661300,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797275051,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9128870883",
-          "item_id": "26858996391",
-          "vendor_item_id": "93828702548"
-        },
-        "run_id": "49366533135"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
