@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101171,
-  "pending": [],
+  "last_scanned_id": 101184,
+  "pending": [
+    {
+      "id": 101183,
+      "source_post_url": "https://t.me/jirum/101183",
+      "original_purchase_url": "https://link.coupang.com/a/juGdOYAGf6",
+      "source_text": "👍대박 14,610원 (39.0% 할인)\n맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트\n📌 가격 현황\n- 정상가: 23,951원\n- 할인: 9,341원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGdOYAGf6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T04:24:40+00:00",
+      "title": "맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트",
+      "sale_price_krw": 14610
+    },
+    {
+      "id": 101184,
+      "source_post_url": "https://t.me/jirum/101184",
+      "original_purchase_url": "https://link.coupang.com/a/juGfbIOCVU",
+      "source_text": "👍대박 9,800원 (33.0% 할인)\n한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개\n📌 가격 현황\n- 정상가: 14,627원\n- 할인: 4,827원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGfbIOCVU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T04:24:59+00:00",
+      "title": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
+      "sale_price_krw": 9800
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1512,7 +1531,7 @@
       "run_id": "49455056556"
     }
   },
-  "skipped_non_coupang": 3275,
+  "skipped_non_coupang": 3286,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -1744,6 +1763,20 @@
       "source_title": "농협 포크빌 한돈 뒷다리살 찌개용 500g 2팩 (총 1kg)",
       "posted_at_utc": "2026-12-14T15:03:59+00:00",
       "at": "2026-12-14T16:32:43.837764+00:00"
+    },
+    "101153": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101153",
+      "source_title": "순샘 프레시 라임 주방세제, 3L, 1개",
+      "posted_at_utc": "2026-12-15T03:16:27+00:00",
+      "at": "2026-12-15T04:25:19.957084+00:00"
+    },
+    "101158": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101158",
+      "source_title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
+      "posted_at_utc": "2026-12-15T03:22:10+00:00",
+      "at": "2026-12-15T04:25:19.957091+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2804,49 +2837,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101153,
-      "source_post_url": "https://t.me/jirum/101153",
-      "original_purchase_url": "https://link.coupang.com/a/juBlw9uhno",
-      "source_text": "👍대박 4,210원 (33.0% 할인)\n순샘 프레시 라임 주방세제, 3L, 1개\n📌 가격 현황\n- 정상가: 6,284원\n- 할인: 2,074원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBlw9uhno\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T03:16:27+00:00",
-      "title": "순샘 프레시 라임 주방세제, 3L, 1개",
-      "sale_price_krw": 4210,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797305481,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7110549937",
-          "item_id": "17774071051",
-          "vendor_item_id": "3618493232"
-        },
-        "run_id": "49454710710"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101158,
-      "source_post_url": "https://t.me/jirum/101158",
-      "original_purchase_url": "https://link.coupang.com/a/juBKR5ThgO",
-      "source_text": "☆특가 9,990원\n코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBKR5ThgO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T03:22:10+00:00",
-      "title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
-      "sale_price_krw": 9990,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797305773,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7828230571",
-          "item_id": "21283314170"
-        },
-        "run_id": "49455451780"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
