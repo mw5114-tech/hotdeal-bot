@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101283,
-  "pending": [],
+  "last_scanned_id": 101286,
+  "pending": [
+    {
+      "id": 101286,
+      "source_message_id": 101286,
+      "source_post_url": "https://t.me/jirum/101286",
+      "original_purchase_url": "https://link.coupang.com/a/ju0VgkrNIq",
+      "title": "에뛰드 플레이 멀티 아이즈, 이것 웜이에요?, 1개",
+      "source_text": "☆특가 8,940원\n에뛰드 플레이 멀티 아이즈, 이것 웜이에요?, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju0VgkrNIq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8940,
+      "posted_at_utc": "2026-12-15T09:14:21+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10756,6 +10767,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-15T07:55:06.251451+00:00"
+    },
+    "101258": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T09:15:51.281088+00:00"
     }
   },
   "in_flight": null,
@@ -10793,29 +10808,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101258,
-      "source_message_id": 101258,
-      "source_post_url": "https://t.me/jirum/101258",
-      "original_purchase_url": "https://link.coupang.com/a/juVMzrWzYq",
-      "title": "오뚜기 고소한 참기름 500ml",
-      "source_text": "☆특가 10,500원\n오뚜기 고소한 참기름 500ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/juVMzrWzYq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10500,
-      "posted_at_utc": "2026-12-15T08:02:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797325033,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6217105717",
-          "item_id": "18304123214",
-          "vendor_item_id": "3000043355"
-        },
-        "run_id": "49501026127"
-      }
-    },
     {
       "id": 101279,
       "source_message_id": 101279,
