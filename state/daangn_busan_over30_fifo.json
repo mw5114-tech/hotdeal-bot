@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101466,
-  "pending": [],
+  "last_scanned_id": 101468,
+  "pending": [
+    {
+      "id": 101468,
+      "source_post_url": "https://t.me/jirum/101468",
+      "original_purchase_url": "https://link.coupang.com/a/jvW9bQflUy",
+      "source_text": "☆특가 11,100원\n포스트 그래놀라 제로슈거 파로 통보리, 220g, 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvW9bQflUy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T22:49:07+00:00",
+      "title": "포스트 그래놀라 제로슈거 파로 통보리, 220g, 5개",
+      "sale_price_krw": 11100
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -388,7 +398,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2434,
+  "skipped_non_coupang": 2435,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -718,6 +728,20 @@
       "source_title": "리큐 클린파워 액상세제 본품, 4L, 1개",
       "posted_at_utc": "2026-12-15T12:58:42+00:00",
       "at": "2026-12-15T15:04:27.929428+00:00"
+    },
+    "101455": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101455",
+      "source_title": "폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼, 150ml, 2개",
+      "posted_at_utc": "2026-12-15T21:37:17+00:00",
+      "at": "2026-12-15T22:50:02.247026+00:00"
+    },
+    "101460": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101460",
+      "source_title": "설향 딸기 대과, 500g, 2개",
+      "posted_at_utc": "2026-12-15T21:42:24+00:00",
+      "at": "2026-12-15T22:50:02.247035+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3346,51 +3370,6 @@
       "at": "2026-12-15T21:41:40.719925+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101455,
-      "source_post_url": "https://t.me/jirum/101455",
-      "original_purchase_url": "https://link.coupang.com/a/jvR0RMAzGS",
-      "source_text": "❤️초대박 5,790원 (41.2% 할인)\n폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼, 150ml, 2개\n📌 가격 현황\n- 정상가: 9,850원\n- 할인: 4,060원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvR0RMAzGS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T21:37:17+00:00",
-      "title": "폰즈 브라이트 뷰티 클리어 스파 아미노 애시드 클렌징폼, 150ml, 2개",
-      "sale_price_krw": 5790,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797371518,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6713729969",
-          "item_id": "19169726242",
-          "vendor_item_id": "93429123287"
-        },
-        "run_id": "49655111316"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101460,
-      "source_post_url": "https://t.me/jirum/101460",
-      "original_purchase_url": "https://link.coupang.com/a/jvSnAFLiTY",
-      "source_text": "❤️초대박 18,480원 (43.0% 할인)\n설향 딸기 대과, 500g, 2개\n📌 가격 현황\n- 정상가: 32,421원\n- 할인: 13,941원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvSnAFLiTY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T21:42:24+00:00",
-      "title": "설향 딸기 대과, 500g, 2개",
-      "sale_price_krw": 18480,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797371945,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7708594893",
-          "item_id": "20974391461",
-          "vendor_item_id": "88039347874"
-        },
-        "run_id": "49656606886"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
