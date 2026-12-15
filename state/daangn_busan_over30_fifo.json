@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101420,
-  "pending": [
-    {
-      "id": 101417,
-      "source_post_url": "https://t.me/jirum/101417",
-      "original_purchase_url": "https://link.coupang.com/a/jvqPHWilTo",
-      "source_text": "☆특가 6,710원\n나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvqPHWilTo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T15:16:56+00:00",
-      "title": "나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L",
-      "sale_price_krw": 6710,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797348245,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8643260613",
-          "item_id": "25085361154"
-        },
-        "run_id": "49573838289"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1837,6 +1815,12 @@
       "source_post_url": "https://t.me/jirum/101413",
       "source_title": "포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워",
       "at": "2026-12-15T15:08:20.108356+00:00"
+    },
+    "101417": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/101417",
+      "source_title": "나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L",
+      "at": "2026-12-15T15:25:54.468776+00:00"
     }
   },
   "skipped_busan_discount": {
