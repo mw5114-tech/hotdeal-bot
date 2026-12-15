@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101158,
-  "pending": [
-    {
-      "id": 101153,
-      "source_post_url": "https://t.me/jirum/101153",
-      "original_purchase_url": "https://link.coupang.com/a/juBlw9uhno",
-      "source_text": "👍대박 4,210원 (33.0% 할인)\n순샘 프레시 라임 주방세제, 3L, 1개\n📌 가격 현황\n- 정상가: 6,284원\n- 할인: 2,074원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBlw9uhno\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T03:16:27+00:00",
-      "title": "순샘 프레시 라임 주방세제, 3L, 1개",
-      "sale_price_krw": 4210,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797305055,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7110549937",
-          "item_id": "17774071051",
-          "vendor_item_id": "3618493232"
-        },
-        "run_id": "49453795464"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1615,6 +1592,12 @@
       "source_post_url": "https://t.me/jirum/101158",
       "source_title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
       "at": "2026-12-15T03:24:57.443435+00:00"
+    },
+    "101153": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/101153",
+      "source_title": "순샘 프레시 라임 주방세제, 3L, 1개",
+      "at": "2026-12-15T03:26:48.389551+00:00"
     }
   },
   "skipped_busan_discount": {
