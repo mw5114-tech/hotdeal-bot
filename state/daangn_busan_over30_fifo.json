@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101107,
-  "pending": [],
+  "last_scanned_id": 101141,
+  "pending": [
+    {
+      "id": 101141,
+      "source_post_url": "https://t.me/jirum/101141",
+      "original_purchase_url": "https://link.coupang.com/a/juyoEcreo0",
+      "source_text": "☆특가 6,980원 (28.0% 할인)\n오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동)\n📌 가격 현황\n- 정상가: 9,700원\n- 할인: 2,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juyoEcreo0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T02:35:10+00:00",
+      "title": "오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동)",
+      "sale_price_krw": 6980
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -311,7 +321,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2143,
+  "skipped_non_coupang": 2176,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -550,6 +560,20 @@
       "source_title": "청정원 유기농 군밤츄, 80g, 6개",
       "posted_at_utc": "2026-12-14T23:12:13+00:00",
       "at": "2026-12-15T00:33:20.998261+00:00"
+    },
+    "101103": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101103",
+      "source_title": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
+      "posted_at_utc": "2026-12-15T00:45:13+00:00",
+      "at": "2026-12-15T02:35:46.205969+00:00"
+    },
+    "101105": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101105",
+      "source_title": "아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트",
+      "posted_at_utc": "2026-12-15T00:55:14+00:00",
+      "at": "2026-12-15T02:35:46.205979+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2890,50 +2914,6 @@
       "at": "2026-12-15T01:00:17.871636+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101103,
-      "source_post_url": "https://t.me/jirum/101103",
-      "original_purchase_url": "https://link.coupang.com/a/juqxv6Gfe0",
-      "source_text": "👍대박 4,320원 (38.0% 할인)\n고메 딤섬 샤오롱바오 (냉동), 141g, 2개\n📌 가격 현황\n- 정상가: 6,968원\n- 할인: 2,648원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juqxv6Gfe0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:45:13+00:00",
-      "title": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
-      "sale_price_krw": 4320,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797296346,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9086659925",
-          "item_id": "26739719665",
-          "vendor_item_id": "93710984736"
-        },
-        "run_id": "49433147046"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101105,
-      "source_post_url": "https://t.me/jirum/101105",
-      "original_purchase_url": "https://link.coupang.com/a/jurfRfZ8Pk",
-      "source_text": "☆특가 34,280원 (14.3% 할인)\n아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트\n📌 가격 현황\n- 정상가: 40,000원\n- 할인: 5,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jurfRfZ8Pk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:55:14+00:00",
-      "title": "아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트",
-      "sale_price_krw": 34280,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797296968,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9024245365",
-          "item_id": "26462722885"
-        },
-        "run_id": "49434703703"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
