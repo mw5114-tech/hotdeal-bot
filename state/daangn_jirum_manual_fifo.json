@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101355,
-  "pending": [
-    {
-      "id": 101355,
-      "source_post_url": "https://t.me/jirum/101355",
-      "original_purchase_url": "https://link.coupang.com/a/jvcFlvwutw",
-      "source_text": "☆특가 1,151,040원 (16.0% 할인)\nApple 아이폰 17 자급제, 세이지, 256GB\n📌 가격 현황\n- 정상가: 1,370,286원\n- 할인: 219,246원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvcFlvwutw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T11:58:41+00:00",
-      "title": "Apple 아이폰 17 자급제, 세이지, 256GB",
-      "sale_price_krw": 1151040
-    }
-  ],
-  "in_flight": {
-    "id": 101355,
-    "status": "CLAIMED",
-    "run_id": "49534846092",
-    "at": "2026-12-15T12:00:15.605864+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1675,6 +1660,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T10:42:32.437647+00:00",
       "run_id": "49521138453"
+    },
+    "101355": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Apple-%EC%95%84%EC%9D%B4%ED%8F%B0-17-%EC%9E%90%EA%B8%89%EC%A0%9C-%EC%84%B8%EC%9D%B4%EC%A7%80-256GB-15%ED%95%A0%EC%9D%B8-PW75BkxP?from=write",
+      "posted_at_utc": "2026-12-15T11:58:41+00:00",
+      "product_id": "9024167492",
+      "item_id": "26462329864",
+      "vendor_item_id": "93437609244",
+      "at": "2026-12-15T12:00:33.484973+00:00",
+      "run_id": "49534846092"
     }
   },
   "skipped_non_coupang": 3426,
