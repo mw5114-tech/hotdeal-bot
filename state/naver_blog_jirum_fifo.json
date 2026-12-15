@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101159,
-  "pending": [
-    {
-      "id": 101159,
-      "source_message_id": 101159,
-      "source_post_url": "https://t.me/jirum/101159",
-      "original_purchase_url": "https://link.coupang.com/a/juB1h0bDNc",
-      "title": "키친아트 2단 계란찜기 KA-1407",
-      "source_text": "☆특가 7,800원\n키친아트 2단 계란찜기 KA-1407\n📦 특가 바로가기\nhttps://link.coupang.com/a/juB1h0bDNc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7800,
-      "posted_at_utc": "2026-12-15T03:25:52+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7995,6 +7984,10 @@
     "101157": {
       "url": "https://blog.naver.com/mw5114/224516888809",
       "at": "2026-12-15T03:32:27.064987+00:00"
+    },
+    "101159": {
+      "url": "https://blog.naver.com/mw5114/224516891179",
+      "at": "2026-12-15T03:34:25.744982+00:00"
     }
   },
   "skipped": {
@@ -10654,12 +10647,7 @@
       "at": "2026-12-15T03:26:12.517215+00:00"
     }
   },
-  "in_flight": {
-    "id": 101159,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49455019891",
-    "at": "2026-12-15T03:33:40.733892+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
