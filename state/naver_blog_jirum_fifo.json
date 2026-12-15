@@ -10649,6 +10649,10 @@
     "101141": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-15T03:35:51.235783+00:00"
+    },
+    "101142": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T03:37:46.289611+00:00"
     }
   },
   "in_flight": null,
@@ -10686,28 +10690,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101142,
-      "source_message_id": 101142,
-      "source_post_url": "https://t.me/jirum/101142",
-      "original_purchase_url": "https://link.coupang.com/a/juyvacjYT6",
-      "title": "KitKat 산타 초콜릿, 116g, 2개",
-      "source_text": "👍대박 9,600원 (36.0% 할인)\nKitKat 산타 초콜릿, 116g, 2개\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 5,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juyvacjYT6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9600,
-      "posted_at_utc": "2026-12-15T02:36:38+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797303358,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8436908531",
-          "item_id": "24408036365"
-        },
-        "run_id": "49449902594"
-      }
-    },
     {
       "id": 101152,
       "source_message_id": 101152,
