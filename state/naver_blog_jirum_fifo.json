@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101292,
-  "pending": [
-    {
-      "id": 101288,
-      "source_message_id": 101288,
-      "source_post_url": "https://t.me/jirum/101288",
-      "original_purchase_url": "https://link.coupang.com/a/ju075HeeQ0",
-      "title": "그로미미 PPSU 유아용 빨대컵, 200ml, 스윗피치, 1개",
-      "source_text": "☆특가 17,910원\n그로미미 PPSU 유아용 빨대컵, 200ml, 스윗피치, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju075HeeQ0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17910,
-      "posted_at_utc": "2026-12-15T09:17:15+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8051,6 +8040,10 @@
     "101287": {
       "url": "https://blog.naver.com/mw5114/224517394383",
       "at": "2026-12-15T09:18:31.284682+00:00"
+    },
+    "101288": {
+      "url": "https://blog.naver.com/mw5114/224517396646",
+      "at": "2026-12-15T09:19:48.091077+00:00"
     }
   },
   "skipped": {
@@ -10781,12 +10774,7 @@
       "at": "2026-12-15T09:15:51.281088+00:00"
     }
   },
-  "in_flight": {
-    "id": 101288,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49506189060",
-    "at": "2026-12-15T09:18:59.171621+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
