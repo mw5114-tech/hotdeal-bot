@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101387,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101387,
+      "source_post_url": "https://t.me/jirum/101387",
+      "original_purchase_url": "https://link.coupang.com/a/jvkdtmUq6e",
+      "source_text": "☆특가 25,500원 (28.5% 할인)\n에뛰드 하우스 순정 약산성 5.5 진정 토너, 500ml, 2개\n📌 가격 현황\n- 정상가: 35,650원\n- 할인: 10,150원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvkdtmUq6e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T13:44:20+00:00",
+      "title": "에뛰드 하우스 순정 약산성 5.5 진정 토너, 500ml, 2개",
+      "sale_price_krw": 25500,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797342691,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "18359349",
+          "item_id": "13166582271",
+          "vendor_item_id": "86772759383"
+        },
+        "run_id": "49554373689"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3275,28 +3298,6 @@
           "vendor_item_id": "91818048970"
         },
         "run_id": "49551406910"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101387,
-      "source_post_url": "https://t.me/jirum/101387",
-      "original_purchase_url": "https://link.coupang.com/a/jvkdtmUq6e",
-      "source_text": "☆특가 25,500원 (28.5% 할인)\n에뛰드 하우스 순정 약산성 5.5 진정 토너, 500ml, 2개\n📌 가격 현황\n- 정상가: 35,650원\n- 할인: 10,150원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvkdtmUq6e\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T13:44:20+00:00",
-      "title": "에뛰드 하우스 순정 약산성 5.5 진정 토너, 500ml, 2개",
-      "sale_price_krw": 25500,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797342691,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "18359349",
-          "item_id": "13166582271",
-          "vendor_item_id": "86772759383"
-        },
-        "run_id": "49554373689"
       },
       "photo_prepare_failure_count": 1
     }
