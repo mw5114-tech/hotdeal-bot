@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101249,
-  "pending": [
-    {
-      "id": 101249,
-      "source_post_url": "https://t.me/jirum/101249",
-      "original_purchase_url": "https://link.coupang.com/a/juTRS4NJRc",
-      "source_text": "☆특가 19,350원\n멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juTRS4NJRc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T07:35:38+00:00",
-      "title": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
-      "sale_price_krw": 19350
-    }
-  ],
-  "in_flight": {
-    "id": 101249,
-    "status": "CLAIMED",
-    "run_id": "49489433607",
-    "at": "2026-12-15T07:36:39.060392+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1565,6 +1550,16 @@
       "vendor_item_id": "92213341666",
       "at": "2026-12-15T07:19:45.978474+00:00",
       "run_id": "49486820183"
+    },
+    "101249": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%95%EC%8B%9C%EC%B9%B4%EB%82%98-%EB%A7%A4%EC%BD%A4%EB%8B%AC%EC%BD%A4-%EB%8B%AD%EA%B0%95%EC%A0%95-%EB%83%89%EB%8F%99-500g-4%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A6a5q5Lj?from=write",
+      "posted_at_utc": "2026-12-15T07:35:38+00:00",
+      "product_id": "7219577472",
+      "item_id": "19224587524",
+      "vendor_item_id": null,
+      "at": "2026-12-15T07:36:57.891153+00:00",
+      "run_id": "49489433607"
     }
   },
   "skipped_non_coupang": 3340,
