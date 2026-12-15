@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101417,
-  "pending": [],
+  "last_scanned_id": 101420,
+  "pending": [
+    {
+      "id": 101417,
+      "source_post_url": "https://t.me/jirum/101417",
+      "original_purchase_url": "https://link.coupang.com/a/jvqPHWilTo",
+      "source_text": "☆특가 6,710원\n나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvqPHWilTo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T15:16:56+00:00",
+      "title": "나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L",
+      "sale_price_krw": 6710,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797348245,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8643260613",
+          "item_id": "25085361154"
+        },
+        "run_id": "49573838289"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -355,7 +377,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2394,
+  "skipped_non_coupang": 2397,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3283,28 +3305,6 @@
       "at": "2026-12-15T15:06:28.259091+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101417,
-      "source_post_url": "https://t.me/jirum/101417",
-      "original_purchase_url": "https://link.coupang.com/a/jvqPHWilTo",
-      "source_text": "☆특가 6,710원\n나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvqPHWilTo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T15:16:56+00:00",
-      "title": "나드 리프레쉬 퍼퓸드 핸드워시 리필 화이트머스크 1L",
-      "sale_price_krw": 6710,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797348245,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8643260613",
-          "item_id": "25085361154"
-        },
-        "run_id": "49573838289"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
