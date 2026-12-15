@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101159,
-  "pending": [
-    {
-      "id": 101159,
-      "source_post_url": "https://t.me/jirum/101159",
-      "original_purchase_url": "https://link.coupang.com/a/juB1h0bDNc",
-      "source_text": "☆특가 7,800원\n키친아트 2단 계란찜기 KA-1407\n📦 특가 바로가기\nhttps://link.coupang.com/a/juB1h0bDNc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T03:25:52+00:00",
-      "title": "키친아트 2단 계란찜기 KA-1407",
-      "sale_price_krw": 7800
-    }
-  ],
-  "in_flight": {
-    "id": 101159,
-    "status": "CLAIMED",
-    "run_id": "49455056556",
-    "at": "2026-12-15T03:29:16.580445+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1514,6 +1499,16 @@
       "item_id": "23869298530",
       "vendor_item_id": "80519500808",
       "at": "2026-12-15T03:29:05.977331+00:00",
+      "run_id": "49455056556"
+    },
+    "101159": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%82%A4%EC%B9%9C%EC%95%84%ED%8A%B8-2%EB%8B%A8-%EA%B3%84%EB%9E%80%EC%B0%9C%EA%B8%B0-KA-1407-5%ED%95%A0%EC%9D%B8-jbEgvLad?from=write",
+      "posted_at_utc": "2026-12-15T03:25:52+00:00",
+      "product_id": "8304950944",
+      "item_id": "23959288593",
+      "vendor_item_id": null,
+      "at": "2026-12-15T03:29:35.739184+00:00",
       "run_id": "49455056556"
     }
   },
