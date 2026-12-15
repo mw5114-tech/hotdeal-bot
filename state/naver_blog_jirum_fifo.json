@@ -1,7 +1,40 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101212,
-  "pending": [],
+  "last_scanned_id": 101213,
+  "pending": [
+    {
+      "id": 101211,
+      "source_message_id": 101211,
+      "source_post_url": "https://t.me/jirum/101211",
+      "original_purchase_url": "https://link.coupang.com/a/juLF0tn9VI",
+      "title": "장가네제과 수제 화이트 케이크시트 2호 270g",
+      "source_text": "☆특가 6,260원\n장가네제과 수제 화이트 케이크시트 2호 270g\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLF0tn9VI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6260,
+      "posted_at_utc": "2026-12-15T05:41:00+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797313668,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7811979624",
+          "item_id": "22294461305"
+        },
+        "run_id": "49473022293"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101213,
+      "source_message_id": 101213,
+      "source_post_url": "https://t.me/jirum/101213",
+      "original_purchase_url": "https://link.coupang.com/a/juLN3BB21A",
+      "title": "곰곰 설향딸기 중과 500g",
+      "source_text": "☆특가 8,800원\n곰곰 설향딸기 중과 500g\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLN3BB21A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8800,
+      "posted_at_utc": "2026-12-15T05:42:49+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10773,28 +10806,6 @@
           "vendor_item_id": "88384688227"
         },
         "run_id": "49472616278"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101211,
-      "source_message_id": 101211,
-      "source_post_url": "https://t.me/jirum/101211",
-      "original_purchase_url": "https://link.coupang.com/a/juLF0tn9VI",
-      "title": "장가네제과 수제 화이트 케이크시트 2호 270g",
-      "source_text": "☆특가 6,260원\n장가네제과 수제 화이트 케이크시트 2호 270g\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLF0tn9VI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6260,
-      "posted_at_utc": "2026-12-15T05:41:00+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797313668,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7811979624",
-          "item_id": "22294461305"
-        },
-        "run_id": "49473022293"
       },
       "photo_prepare_failure_count": 1
     }
