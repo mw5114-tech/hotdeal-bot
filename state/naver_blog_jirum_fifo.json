@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101189,
-  "pending": [],
+  "last_scanned_id": 101209,
+  "pending": [
+    {
+      "id": 101206,
+      "source_message_id": 101206,
+      "source_post_url": "https://t.me/jirum/101206",
+      "original_purchase_url": "https://link.coupang.com/a/juKZDPoSPI",
+      "title": "담터 제주 액상차 3종 선물세트",
+      "source_text": "☆특가 15,900원\n담터 제주 액상차 3종 선물세트\n📦 특가 바로가기\nhttps://link.coupang.com/a/juKZDPoSPI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15900,
+      "posted_at_utc": "2026-12-15T05:31:26+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10674,6 +10685,22 @@
     "101158": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-15T04:25:24.845773+00:00"
+    },
+    "101171": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T05:32:38.689809+00:00"
+    },
+    "101183": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T05:32:38.689816+00:00"
+    },
+    "101184": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T05:32:38.689820+00:00"
+    },
+    "101185": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T05:32:38.689823+00:00"
     }
   },
   "in_flight": null,
@@ -10710,99 +10737,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101171,
-      "source_message_id": 101171,
-      "source_post_url": "https://t.me/jirum/101171",
-      "original_purchase_url": "https://link.coupang.com/a/juFuclHbDo",
-      "title": "마이리틀타이거 아이스크림 파티 칼라클레이 300g 최저가",
-      "source_text": "☆특가 13,730원\n마이리틀타이거 아이스크림 파티 칼라클레이 300g  최저가\n📦 특가 바로가기\nhttps://link.coupang.com/a/juFuclHbDo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13730,
-      "posted_at_utc": "2026-12-15T04:14:22+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797309510,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "1566946199",
-          "item_id": "2679325570"
-        },
-        "run_id": "49463709432"
-      }
-    },
-    {
-      "id": 101183,
-      "source_message_id": 101183,
-      "source_post_url": "https://t.me/jirum/101183",
-      "original_purchase_url": "https://link.coupang.com/a/juGdOYAGf6",
-      "title": "맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트",
-      "source_text": "👍대박 14,610원 (39.0% 할인)\n맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트\n📌 가격 현황\n- 정상가: 23,951원\n- 할인: 9,341원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGdOYAGf6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14610,
-      "posted_at_utc": "2026-12-15T04:24:40+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797309617,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8853757509",
-          "item_id": "25813425649",
-          "vendor_item_id": "92800530407"
-        },
-        "run_id": "49463709432"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101184,
-      "source_message_id": 101184,
-      "source_post_url": "https://t.me/jirum/101184",
-      "original_purchase_url": "https://link.coupang.com/a/juGfbIOCVU",
-      "title": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
-      "source_text": "👍대박 9,800원 (33.0% 할인)\n한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개\n📌 가격 현황\n- 정상가: 14,627원\n- 할인: 4,827원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGfbIOCVU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9800,
-      "posted_at_utc": "2026-12-15T04:24:59+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797309715,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7612368583",
-          "item_id": "20260901085",
-          "vendor_item_id": "87348420072"
-        },
-        "run_id": "49463709432"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101185,
-      "source_message_id": 101185,
-      "source_post_url": "https://t.me/jirum/101185",
-      "original_purchase_url": "https://link.coupang.com/a/juGgqIXHVc",
-      "title": "삼성전자 갤럭시 핏3, 체리블로썸 핑크, 4cm, 블루투스",
-      "source_text": "❤️초대박 61,520원 (44.0% 할인)\n삼성전자 갤럭시 핏3, 체리블로썸 핑크, 4cm, 블루투스\n📌 가격 현황\n- 정상가: 109,857원\n- 할인: 48,337원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGgqIXHVc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 61520,
-      "posted_at_utc": "2026-12-15T04:25:16+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797309803,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9643230405",
-          "item_id": "26554358621",
-          "vendor_item_id": "93410555852"
-        },
-        "run_id": "49464149631"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
