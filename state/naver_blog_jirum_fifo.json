@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101247,
-  "pending": [],
+  "last_scanned_id": 101249,
+  "pending": [
+    {
+      "id": 101249,
+      "source_message_id": 101249,
+      "source_post_url": "https://t.me/jirum/101249",
+      "original_purchase_url": "https://link.coupang.com/a/juTRS4NJRc",
+      "title": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
+      "source_text": "☆특가 19,350원\n멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juTRS4NJRc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 19350,
+      "posted_at_utc": "2026-12-15T07:35:38+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10719,6 +10730,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-15T07:22:03.587808+00:00"
+    },
+    "101230": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T07:36:13.369176+00:00"
     }
   },
   "in_flight": null,
@@ -10755,30 +10770,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101230,
-      "source_message_id": 101230,
-      "source_post_url": "https://t.me/jirum/101230",
-      "original_purchase_url": "https://link.coupang.com/a/juO9ceQAFM",
-      "title": "엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개",
-      "source_text": "☆특가 9,600원\n엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juO9ceQAFM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9600,
-      "posted_at_utc": "2026-12-15T06:29:34+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797317013,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9254757993",
-          "item_id": "27376547784"
-        },
-        "run_id": "49480790531"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
