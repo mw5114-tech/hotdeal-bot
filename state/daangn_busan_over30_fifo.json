@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101230,
-  "pending": [],
+  "last_scanned_id": 101234,
+  "pending": [
+    {
+      "id": 101230,
+      "source_post_url": "https://t.me/jirum/101230",
+      "original_purchase_url": "https://link.coupang.com/a/juO9ceQAFM",
+      "source_text": "☆특가 9,600원\n엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juO9ceQAFM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T06:29:34+00:00",
+      "title": "엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개",
+      "sale_price_krw": 9600,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797316633,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9254757993",
+          "item_id": "27376547784"
+        },
+        "run_id": "49479850755"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -322,7 +344,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2245,
+  "skipped_non_coupang": 2249,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3032,28 +3054,6 @@
       "at": "2026-12-15T05:43:24.711393+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101230,
-      "source_post_url": "https://t.me/jirum/101230",
-      "original_purchase_url": "https://link.coupang.com/a/juO9ceQAFM",
-      "source_text": "☆특가 9,600원\n엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juO9ceQAFM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T06:29:34+00:00",
-      "title": "엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개",
-      "sale_price_krw": 9600,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797316633,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9254757993",
-          "item_id": "27376547784"
-        },
-        "run_id": "49479850755"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
