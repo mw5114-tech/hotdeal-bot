@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101087,
-  "pending": [],
+  "last_scanned_id": 101096,
+  "pending": [
+    {
+      "id": 101096,
+      "source_post_url": "https://t.me/jirum/101096",
+      "original_purchase_url": "https://link.coupang.com/a/jupCmQ2FVY",
+      "source_text": "❤️초대박 6,540원 (44.0% 할인)\n머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개\n📌 가격 현황\n- 정상가: 11,679원\n- 할인: 5,139원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jupCmQ2FVY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T00:32:19+00:00",
+      "title": "머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개",
+      "sale_price_krw": 6540
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -289,7 +299,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2133,
+  "skipped_non_coupang": 2141,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -521,6 +531,13 @@
       "source_title": "비비고 얇은피 진한 김치만두 1.12kg",
       "posted_at_utc": "2026-12-14T14:31:13+00:00",
       "at": "2026-12-14T16:32:53.387901+00:00"
+    },
+    "101069": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101069",
+      "source_title": "청정원 유기농 군밤츄, 80g, 6개",
+      "posted_at_utc": "2026-12-14T23:12:13+00:00",
+      "at": "2026-12-15T00:33:20.998261+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2825,28 +2842,6 @@
       "at": "2026-12-14T23:55:28.078566+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101069,
-      "source_post_url": "https://t.me/jirum/101069",
-      "original_purchase_url": "https://link.coupang.com/a/jujTsfbvS8",
-      "source_text": "☆특가 19,260원\n청정원 유기농 군밤츄, 80g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jujTsfbvS8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-14T23:12:13+00:00",
-      "title": "청정원 유기농 군밤츄, 80g, 6개",
-      "sale_price_krw": 19260,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797290769,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7510829835",
-          "item_id": "19679442451"
-        },
-        "run_id": "49418178601"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
