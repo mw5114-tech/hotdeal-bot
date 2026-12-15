@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101097,
-  "pending": [
-    {
-      "id": 101097,
-      "source_post_url": "https://t.me/jirum/101097",
-      "original_purchase_url": "https://link.coupang.com/a/jupSkJ0RNs",
-      "source_text": "🔥🔥🔥무지성 5,620원 (55.0% 할인)🔥🔥🔥\n마녀공장 딥 포어 클렌징 소다 폼, 150ml, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 12,489원\n- 할인: 6,869원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jupSkJ0RNs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:35:55+00:00",
-      "title": "마녀공장 딥 포어 클렌징 소다 폼, 150ml, 1개",
-      "sale_price_krw": 5620
-    }
-  ],
-  "in_flight": {
-    "id": 101097,
-    "status": "CLAIMED",
-    "run_id": "49430616108",
-    "at": "2026-12-15T00:37:45.490375+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1435,6 +1420,16 @@
       "vendor_item_id": null,
       "at": "2026-12-14T23:55:51.764008+00:00",
       "run_id": "49423979564"
+    },
+    "101097": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%85%80%EA%B3%B5%EC%9E%A5-%EB%94%A5-%ED%8F%AC%EC%96%B4-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%86%8C%EB%8B%A4%ED%8F%BC-150ml-1%EA%B0%9C-60%ED%95%A0%EC%9D%B8-Pxq5DxQd?from=write",
+      "posted_at_utc": "2026-12-15T00:35:55+00:00",
+      "product_id": "7323228304",
+      "item_id": "21705383987",
+      "vendor_item_id": "3867275835",
+      "at": "2026-12-15T00:38:03.513431+00:00",
+      "run_id": "49430616108"
     }
   },
   "skipped_non_coupang": 3220,
