@@ -3,28 +3,6 @@
   "last_scanned_id": 101362,
   "pending": [
     {
-      "id": 101361,
-      "source_post_url": "https://t.me/jirum/101361",
-      "original_purchase_url": "https://link.coupang.com/a/jvcPA0nvOK",
-      "source_text": "☆특가 627,920원 (17.0% 할인)\n다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어, 492466-01, 세라믹 핑크 + 로즈 골드\n📌 가격 현황\n- 정상가: 756,530원\n- 할인: 128,610원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvcPA0nvOK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T12:01:00+00:00",
-      "title": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어, 492466-01, 세라믹 핑크 + 로즈 골드",
-      "sale_price_krw": 627920,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797336507,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9373762249",
-          "item_id": "28917391760",
-          "vendor_item_id": "95849122856"
-        },
-        "run_id": "49535216596"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101362,
       "source_post_url": "https://t.me/jirum/101362",
       "original_purchase_url": "https://link.coupang.com/a/jvdliXuO4G",
@@ -3223,6 +3201,29 @@
       "at": "2026-12-15T12:00:14.796512+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 101361,
+      "source_post_url": "https://t.me/jirum/101361",
+      "original_purchase_url": "https://link.coupang.com/a/jvcPA0nvOK",
+      "source_text": "☆특가 627,920원 (17.0% 할인)\n다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어, 492466-01, 세라믹 핑크 + 로즈 골드\n📌 가격 현황\n- 정상가: 756,530원\n- 할인: 128,610원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvcPA0nvOK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T12:01:00+00:00",
+      "title": "다이슨 에어랩 코안다2x 멀티 스타일러 앤 드라이어, 492466-01, 세라믹 핑크 + 로즈 골드",
+      "sale_price_krw": 627920,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797336895,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9373762249",
+          "item_id": "28917391760",
+          "vendor_item_id": "95849122856"
+        },
+        "run_id": "49536470632"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
