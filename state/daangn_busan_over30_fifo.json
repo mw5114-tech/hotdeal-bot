@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101258,
-  "pending": [],
+  "last_scanned_id": 101264,
+  "pending": [
+    {
+      "id": 101258,
+      "source_post_url": "https://t.me/jirum/101258",
+      "original_purchase_url": "https://link.coupang.com/a/juVMzrWzYq",
+      "source_text": "☆특가 10,500원\n오뚜기 고소한 참기름 500ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/juVMzrWzYq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T08:02:25+00:00",
+      "title": "오뚜기 고소한 참기름 500ml",
+      "sale_price_krw": 10500,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797322188,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6217105717",
+          "item_id": "18304123214",
+          "vendor_item_id": "3000043355"
+        },
+        "run_id": "49493592633"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -344,7 +367,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2264,
+  "skipped_non_coupang": 2270,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3098,29 +3121,6 @@
       "at": "2026-12-15T08:01:44.764967+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101258,
-      "source_post_url": "https://t.me/jirum/101258",
-      "original_purchase_url": "https://link.coupang.com/a/juVMzrWzYq",
-      "source_text": "☆특가 10,500원\n오뚜기 고소한 참기름 500ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/juVMzrWzYq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T08:02:25+00:00",
-      "title": "오뚜기 고소한 참기름 500ml",
-      "sale_price_krw": 10500,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797322188,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6217105717",
-          "item_id": "18304123214",
-          "vendor_item_id": "3000043355"
-        },
-        "run_id": "49493592633"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
