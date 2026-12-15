@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101468,
-  "pending": [
-    {
-      "id": 101468,
-      "source_message_id": 101468,
-      "source_post_url": "https://t.me/jirum/101468",
-      "original_purchase_url": "https://link.coupang.com/a/jvW9bQflUy",
-      "title": "포스트 그래놀라 제로슈거 파로 통보리, 220g, 5개",
-      "source_text": "☆특가 11,100원\n포스트 그래놀라 제로슈거 파로 통보리, 220g, 5개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvW9bQflUy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11100,
-      "posted_at_utc": "2026-12-15T22:49:07+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8107,6 +8096,10 @@
     "101463": {
       "url": "https://blog.naver.com/mw5114/224518330903",
       "at": "2026-12-15T22:33:17.126482+00:00"
+    },
+    "101468": {
+      "url": "https://blog.naver.com/mw5114/224518352294",
+      "at": "2026-12-15T22:51:01.338872+00:00"
     }
   },
   "skipped": {
@@ -10922,12 +10915,7 @@
       "at": "2026-12-15T22:49:53.325178+00:00"
     }
   },
-  "in_flight": {
-    "id": 101468,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49667324504",
-    "at": "2026-12-15T22:50:13.260482+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
