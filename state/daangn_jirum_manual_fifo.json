@@ -3,15 +3,6 @@
   "last_scanned_id": 101382,
   "pending": [
     {
-      "id": 101369,
-      "source_post_url": "https://t.me/jirum/101369",
-      "original_purchase_url": "https://link.coupang.com/a/jvfqdlwEoe",
-      "source_text": "👍대박 3,000원 (34.8% 할인)\n매일유업 데르뜨 크림치즈 크림도넛 (냉동)\n📌 가격 현황\n- 정상가: 4,600원\n- 할인: 1,600원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvfqdlwEoe\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T12:37:15+00:00",
-      "title": "매일유업 데르뜨 크림치즈 크림도넛 (냉동)",
-      "sale_price_krw": 3000
-    },
-    {
       "id": 101375,
       "source_post_url": "https://t.me/jirum/101375",
       "original_purchase_url": "https://link.coupang.com/a/jvgQ86vxg4",
@@ -48,12 +39,7 @@
       "sale_price_krw": 7890
     }
   ],
-  "in_flight": {
-    "id": 101369,
-    "status": "CLAIMED",
-    "run_id": "49550022467",
-    "at": "2026-12-15T13:22:57.963653+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1751,6 +1737,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T12:24:01.342362+00:00",
       "run_id": "49538941381"
+    },
+    "101369": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%A4%EC%9D%BC%EC%9C%A0%EC%97%85-%EB%8D%B0%EB%A5%B4%EB%9C%A8-%ED%81%AC%EB%A6%BC%EC%B9%98%EC%A6%88-%ED%81%AC%EB%A6%BC%EB%8F%84%EB%84%9B-%EB%83%89%EB%8F%99-95g-1%EA%B0%9C%EC%9E%85-35%ED%95%A0%EC%9D%B8-Arnw4LQA?from=write",
+      "posted_at_utc": "2026-12-15T12:37:15+00:00",
+      "product_id": "7966574464",
+      "item_id": "22048305747",
+      "vendor_item_id": null,
+      "at": "2026-12-15T13:23:22.865349+00:00",
+      "run_id": "49550022467"
     }
   },
   "skipped_non_coupang": 3444,
