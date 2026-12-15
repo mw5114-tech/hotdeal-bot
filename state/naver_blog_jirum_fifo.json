@@ -3,28 +3,6 @@
   "last_scanned_id": 101213,
   "pending": [
     {
-      "id": 101211,
-      "source_message_id": 101211,
-      "source_post_url": "https://t.me/jirum/101211",
-      "original_purchase_url": "https://link.coupang.com/a/juLF0tn9VI",
-      "title": "장가네제과 수제 화이트 케이크시트 2호 270g",
-      "source_text": "☆특가 6,260원\n장가네제과 수제 화이트 케이크시트 2호 270g\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLF0tn9VI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6260,
-      "posted_at_utc": "2026-12-15T05:41:00+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797313668,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7811979624",
-          "item_id": "22294461305"
-        },
-        "run_id": "49473022293"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101213,
       "source_message_id": 101213,
       "source_post_url": "https://t.me/jirum/101213",
@@ -8029,6 +8007,10 @@
     "101212": {
       "url": "https://blog.naver.com/mw5114/224517057181",
       "at": "2026-12-15T05:44:11.560960+00:00"
+    },
+    "101211": {
+      "url": "https://blog.naver.com/mw5114/224517059469",
+      "at": "2026-12-15T05:45:52.799392+00:00"
     }
   },
   "skipped": {
@@ -10729,12 +10711,7 @@
       "at": "2026-12-15T05:32:38.689823+00:00"
     }
   },
-  "in_flight": {
-    "id": 101211,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49473376688",
-    "at": "2026-12-15T05:45:03.801257+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
