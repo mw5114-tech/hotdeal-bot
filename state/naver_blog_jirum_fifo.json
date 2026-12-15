@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101286,
-  "pending": [
-    {
-      "id": 101286,
-      "source_message_id": 101286,
-      "source_post_url": "https://t.me/jirum/101286",
-      "original_purchase_url": "https://link.coupang.com/a/ju0VgkrNIq",
-      "title": "에뛰드 플레이 멀티 아이즈, 이것 웜이에요?, 1개",
-      "source_text": "☆특가 8,940원\n에뛰드 플레이 멀티 아이즈, 이것 웜이에요?, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju0VgkrNIq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8940,
-      "posted_at_utc": "2026-12-15T09:14:21+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8043,6 +8032,10 @@
     "101282": {
       "url": "https://blog.naver.com/mw5114/224517342139",
       "at": "2026-12-15T08:50:13.223852+00:00"
+    },
+    "101286": {
+      "url": "https://blog.naver.com/mw5114/224517391751",
+      "at": "2026-12-15T09:17:06.195775+00:00"
     }
   },
   "skipped": {
@@ -10773,12 +10766,7 @@
       "at": "2026-12-15T09:15:51.281088+00:00"
     }
   },
-  "in_flight": {
-    "id": 101286,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49505723701",
-    "at": "2026-12-15T09:16:15.628367+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
