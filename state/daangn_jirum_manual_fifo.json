@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101158,
-  "pending": [
-    {
-      "id": 101158,
-      "source_post_url": "https://t.me/jirum/101158",
-      "original_purchase_url": "https://link.coupang.com/a/juBKR5ThgO",
-      "source_text": "☆특가 9,990원\n코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBKR5ThgO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T03:22:10+00:00",
-      "title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
-      "sale_price_krw": 9990
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2839,6 +2829,27 @@
           "vendor_item_id": "80519500808"
         },
         "run_id": "49453969794"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101158,
+      "source_post_url": "https://t.me/jirum/101158",
+      "original_purchase_url": "https://link.coupang.com/a/juBKR5ThgO",
+      "source_text": "☆특가 9,990원\n코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBKR5ThgO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T03:22:10+00:00",
+      "title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
+      "sale_price_krw": 9990,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797305395,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7828230571",
+          "item_id": "21283314170"
+        },
+        "run_id": "49454474108"
       },
       "photo_prepare_failure_count": 1
     }
