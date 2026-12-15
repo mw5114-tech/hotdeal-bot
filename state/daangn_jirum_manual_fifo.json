@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101234,
-  "pending": [],
+  "last_scanned_id": 101235,
+  "pending": [
+    {
+      "id": 101235,
+      "source_post_url": "https://t.me/jirum/101235",
+      "original_purchase_url": "https://link.coupang.com/a/juPO9lFtPU",
+      "source_text": "☆특가 14,920원 (25.0% 할인)\n마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩\n📌 가격 현황\n- 정상가: 19,900원\n- 할인: 4,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juPO9lFtPU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T06:39:02+00:00",
+      "title": "마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩",
+      "sale_price_krw": 14920
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1795,6 +1805,13 @@
       "source_title": "삼성전자 갤럭시 핏3, 체리블로썸 핑크, 4cm, 블루투스",
       "posted_at_utc": "2026-12-15T04:25:16+00:00",
       "at": "2026-12-15T05:32:42.048933+00:00"
+    },
+    "101210": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101210",
+      "source_title": "곰곰 피자 미니붕어빵 25g 24개",
+      "posted_at_utc": "2026-12-15T05:37:50+00:00",
+      "at": "2026-12-15T06:39:54.160408+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2885,28 +2902,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101210,
-      "source_post_url": "https://t.me/jirum/101210",
-      "original_purchase_url": "https://link.coupang.com/a/juLrV5Y2UK",
-      "source_text": "☆특가 8,050원\n곰곰 피자 미니붕어빵 25g 24개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLrV5Y2UK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T05:37:50+00:00",
-      "title": "곰곰 피자 미니붕어빵 25g 24개",
-      "sale_price_krw": 8050,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797313909,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7837188693",
-          "item_id": "21325809585",
-          "vendor_item_id": "88384688227"
-        },
-        "run_id": "49473506520"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
