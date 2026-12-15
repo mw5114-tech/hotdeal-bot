@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101362,
-  "pending": [
-    {
-      "id": 101362,
-      "source_message_id": 101362,
-      "source_post_url": "https://t.me/jirum/101362",
-      "original_purchase_url": "https://link.coupang.com/a/jvdliXuO4G",
-      "title": "백설 유용욱셰프 저당 레드페퍼마요 치킨 나초 소스, 250g, 1개",
-      "source_text": "👍대박 3,040원 (36.0% 할인)\n백설 유용욱셰프 저당 레드페퍼마요 치킨 나초 소스, 250g, 1개\n📌 가격 현황\n- 정상가: 4,750원\n- 할인: 1,710원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvdliXuO4G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3040,
-      "posted_at_utc": "2026-12-15T12:08:09+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8063,6 +8052,10 @@
     "101355": {
       "url": "https://blog.naver.com/mw5114/224517573342",
       "at": "2026-12-15T12:02:45.035676+00:00"
+    },
+    "101362": {
+      "url": "https://blog.naver.com/mw5114/224517584769",
+      "at": "2026-12-15T12:10:57.027424+00:00"
     }
   },
   "skipped": {
@@ -10819,12 +10812,7 @@
       "at": "2026-12-15T11:56:42.775398+00:00"
     }
   },
-  "in_flight": {
-    "id": 101362,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49536503727",
-    "at": "2026-12-15T12:10:10.087750+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
