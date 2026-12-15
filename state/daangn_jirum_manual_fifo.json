@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101291,
-  "pending": [
-    {
-      "id": 101288,
-      "source_post_url": "https://t.me/jirum/101288",
-      "original_purchase_url": "https://link.coupang.com/a/ju075HeeQ0",
-      "source_text": "☆특가 17,910원\n그로미미 PPSU 유아용 빨대컵, 200ml, 스윗피치, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju075HeeQ0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T09:17:15+00:00",
-      "title": "그로미미 PPSU 유아용 빨대컵, 200ml, 스윗피치, 1개",
-      "sale_price_krw": 17910
-    }
-  ],
-  "in_flight": {
-    "id": 101288,
-    "status": "CLAIMED",
-    "run_id": "49506189060",
-    "at": "2026-12-15T09:18:57.368284+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1655,6 +1640,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T09:18:00.584528+00:00",
       "run_id": "49505953544"
+    },
+    "101288": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-PPSU-%EC%9C%A0%EC%95%84%EC%9A%A9-%EB%B9%A8%EB%8C%80%EC%BB%B5-200ml-1%EA%B0%9C-%EC%8A%A4%EC%9C%97%ED%94%BC%EC%B9%98-15%ED%95%A0%EC%9D%B8-PMlGZaaA?from=write",
+      "posted_at_utc": "2026-12-15T09:17:15+00:00",
+      "product_id": "8790886536",
+      "item_id": "25289367411",
+      "vendor_item_id": null,
+      "at": "2026-12-15T09:19:16.829611+00:00",
+      "run_id": "49506189060"
     }
   },
   "skipped_non_coupang": 3369,
