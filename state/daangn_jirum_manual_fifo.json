@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101416,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101413,
+      "source_post_url": "https://t.me/jirum/101413",
+      "original_purchase_url": "https://link.coupang.com/a/jvpZj8SiAu",
+      "source_text": "👍대박 7,730원 (39.0% 할인)\n포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워\n📌 가격 현황\n- 정상가: 12,670원\n- 할인: 4,940원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvpZj8SiAu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T15:05:06+00:00",
+      "title": "포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워",
+      "sale_price_krw": 7730,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797347575,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9013109121",
+          "item_id": "24927872030"
+        },
+        "run_id": "49571231469"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3195,27 +3217,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101413,
-      "source_post_url": "https://t.me/jirum/101413",
-      "original_purchase_url": "https://link.coupang.com/a/jvpZj8SiAu",
-      "source_text": "👍대박 7,730원 (39.0% 할인)\n포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워\n📌 가격 현황\n- 정상가: 12,670원\n- 할인: 4,940원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvpZj8SiAu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T15:05:06+00:00",
-      "title": "포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워",
-      "sale_price_krw": 7730,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797347575,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9013109121",
-          "item_id": "24927872030"
-        },
-        "run_id": "49571231469"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
