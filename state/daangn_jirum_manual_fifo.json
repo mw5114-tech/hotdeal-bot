@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101254,
-  "pending": [
-    {
-      "id": 101254,
-      "source_post_url": "https://t.me/jirum/101254",
-      "original_purchase_url": "https://link.coupang.com/a/juUXgDOYi4",
-      "source_text": "☆특가 9,800원\n한끼통살 영양주먹밥 연근버섯보리 100g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juUXgDOYi4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T07:50:50+00:00",
-      "title": "한끼통살 영양주먹밥 연근버섯보리 100g 10개",
-      "sale_price_krw": 9800
-    }
-  ],
-  "in_flight": {
-    "id": 101254,
-    "status": "CLAIMED",
-    "run_id": "49491793600",
-    "at": "2026-12-15T07:52:20.711575+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1585,6 +1570,16 @@
       "vendor_item_id": "86340793086",
       "at": "2026-12-15T07:48:03.103614+00:00",
       "run_id": "49491111504"
+    },
+    "101254": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%9C%EB%81%BC%ED%86%B5%EC%82%B4-%EC%98%81%EC%96%91%EC%A3%BC%EB%A8%B9%EB%B0%A5-%EC%97%B0%EA%B7%BC%EB%B2%84%EC%84%AF%EB%B3%B4%EB%A6%AC%EB%83%89%EB%8F%99-100g-10%EA%B0%9C-35%ED%95%A0%EC%9D%B8-P1X8WzzA?from=write",
+      "posted_at_utc": "2026-12-15T07:50:50+00:00",
+      "product_id": "7612368582",
+      "item_id": "20260900795",
+      "vendor_item_id": null,
+      "at": "2026-12-15T07:52:42.099413+00:00",
+      "run_id": "49491793600"
     }
   },
   "skipped_non_coupang": 3342,
