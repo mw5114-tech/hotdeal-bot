@@ -3,28 +3,6 @@
   "last_scanned_id": 101099,
   "pending": [
     {
-      "id": 101096,
-      "source_post_url": "https://t.me/jirum/101096",
-      "original_purchase_url": "https://link.coupang.com/a/jupCmQ2FVY",
-      "source_text": "❤️초대박 6,540원 (44.0% 할인)\n머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개\n📌 가격 현황\n- 정상가: 11,679원\n- 할인: 5,139원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jupCmQ2FVY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:32:19+00:00",
-      "title": "머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개",
-      "sale_price_krw": 6540,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797295186,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5801172388",
-          "item_id": "9950123002",
-          "vendor_item_id": "77233329138"
-        },
-        "run_id": "49430074517"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101099,
       "source_post_url": "https://t.me/jirum/101099",
       "original_purchase_url": "https://link.coupang.com/a/jup6AQNpRY",
@@ -34,12 +12,7 @@
       "sale_price_krw": 15910
     }
   ],
-  "in_flight": {
-    "id": 101096,
-    "status": "CLAIMED",
-    "run_id": "49431087098",
-    "at": "2026-12-15T00:40:07.978545+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1477,6 +1450,16 @@
       "vendor_item_id": "79445943971",
       "at": "2026-12-15T00:39:15.619345+00:00",
       "run_id": "49430855973"
+    },
+    "101096": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A8%B8%EC%A7%80-%EB%8D%94-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EC%BF%A0%EC%85%98-%EC%BB%A4%EB%B2%84-13g-22N-%EB%B2%A0%EC%9D%B4%EC%A7%80-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-AqqxNXyA?from=write",
+      "posted_at_utc": "2026-12-15T00:32:19+00:00",
+      "product_id": "5801172388",
+      "item_id": "9950123002",
+      "vendor_item_id": "77233329138",
+      "at": "2026-12-15T00:40:25.018028+00:00",
+      "run_id": "49431087098"
     }
   },
   "skipped_non_coupang": 3220,
