@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101165,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101154,
+      "source_message_id": 101154,
+      "source_post_url": "https://t.me/jirum/101154",
+      "original_purchase_url": "https://link.coupang.com/a/juBqU7YNVI",
+      "title": "아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩",
+      "source_text": "☆특가 15,730원\n아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBqU7YNVI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15730,
+      "posted_at_utc": "2026-12-15T03:17:40+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797305738,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7485759715",
+          "item_id": "19564529672"
+        },
+        "run_id": "49455019891"
+      }
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10645,6 +10668,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-15T03:26:12.517215+00:00"
+    },
+    "101141": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T03:35:51.235783+00:00"
     }
   },
   "in_flight": null,
@@ -10682,28 +10709,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101141,
-      "source_message_id": 101141,
-      "source_post_url": "https://t.me/jirum/101141",
-      "original_purchase_url": "https://link.coupang.com/a/juyoEcreo0",
-      "title": "오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동)",
-      "source_text": "☆특가 6,980원 (28.0% 할인)\n오뚜기 꼬리까지 가득찬 피자붕어빵 (냉동)\n📌 가격 현황\n- 정상가: 9,700원\n- 할인: 2,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juyoEcreo0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6980,
-      "posted_at_utc": "2026-12-15T02:35:10+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797302894,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9023658197",
-          "item_id": "26460028694"
-        },
-        "run_id": "49448905453"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 101142,
       "source_message_id": 101142,
@@ -10747,28 +10752,6 @@
         "run_id": "49454224679"
       },
       "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 101154,
-      "source_message_id": 101154,
-      "source_post_url": "https://t.me/jirum/101154",
-      "original_purchase_url": "https://link.coupang.com/a/juBqU7YNVI",
-      "title": "아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩",
-      "source_text": "☆특가 15,730원\n아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBqU7YNVI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15730,
-      "posted_at_utc": "2026-12-15T03:17:40+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797305738,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7485759715",
-          "item_id": "19564529672"
-        },
-        "run_id": "49455019891"
-      }
     },
     {
       "id": 101158,
