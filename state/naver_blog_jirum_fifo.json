@@ -3,17 +3,6 @@
   "last_scanned_id": 101157,
   "pending": [
     {
-      "id": 101153,
-      "source_message_id": 101153,
-      "source_post_url": "https://t.me/jirum/101153",
-      "original_purchase_url": "https://link.coupang.com/a/juBlw9uhno",
-      "title": "순샘 프레시 라임 주방세제, 3L, 1개",
-      "source_text": "👍대박 4,210원 (33.0% 할인)\n순샘 프레시 라임 주방세제, 3L, 1개\n📌 가격 현황\n- 정상가: 6,284원\n- 할인: 2,074원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBlw9uhno\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4210,
-      "posted_at_utc": "2026-12-15T03:16:27+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101154,
       "source_message_id": 101154,
       "source_post_url": "https://t.me/jirum/101154",
@@ -10670,6 +10659,11 @@
     "101106": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-15T02:35:52.332181+00:00"
+    },
+    "101153": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-15T03:26:12.517215+00:00"
     }
   },
   "in_flight": null,
