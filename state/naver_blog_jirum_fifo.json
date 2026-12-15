@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101099,
-  "pending": [
-    {
-      "id": 101099,
-      "source_message_id": 101099,
-      "source_post_url": "https://t.me/jirum/101099",
-      "original_purchase_url": "https://link.coupang.com/a/jup6AQNpRY",
-      "title": "키오스킨 엑소좀 스킨 밸런싱 패드, 70매입, 2개",
-      "source_text": "❤️초대박 15,910원 (43.0% 할인)\n키오스킨 엑소좀 스킨 밸런싱 패드, 70매입, 2개\n📌 가격 현황\n- 정상가: 27,912원\n- 할인: 12,002원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jup6AQNpRY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15910,
-      "posted_at_utc": "2026-12-15T00:39:09+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -7975,6 +7964,10 @@
     "101098": {
       "url": "https://blog.naver.com/mw5114/224516649206",
       "at": "2026-12-15T00:39:52.435481+00:00"
+    },
+    "101099": {
+      "url": "https://blog.naver.com/mw5114/224516650795",
+      "at": "2026-12-15T00:41:07.178230+00:00"
     }
   },
   "skipped": {
@@ -10613,12 +10606,7 @@
       "at": "2026-12-15T00:36:13.015272+00:00"
     }
   },
-  "in_flight": {
-    "id": 101099,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49430855973",
-    "at": "2026-12-15T00:40:19.656489+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
