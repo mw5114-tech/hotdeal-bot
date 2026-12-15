@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101327,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101326,
+      "source_post_url": "https://t.me/jirum/101326",
+      "original_purchase_url": "https://link.coupang.com/a/ju6ozRv0do",
+      "source_text": "☆특가 5,840원\n이니스프리 그린티 세라마이드 미스트 90ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju6ozRv0do\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T10:30:56+00:00",
+      "title": "이니스프리 그린티 세라마이드 미스트 90ml",
+      "sale_price_krw": 5840,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797331126,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9548106477",
+          "item_id": "28486374876",
+          "vendor_item_id": "95436458496"
+        },
+        "run_id": "49519458090"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3160,29 +3183,6 @@
       "at": "2026-12-15T09:18:58.483342+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101326,
-      "source_post_url": "https://t.me/jirum/101326",
-      "original_purchase_url": "https://link.coupang.com/a/ju6ozRv0do",
-      "source_text": "☆특가 5,840원\n이니스프리 그린티 세라마이드 미스트 90ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju6ozRv0do\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T10:30:56+00:00",
-      "title": "이니스프리 그린티 세라마이드 미스트 90ml",
-      "sale_price_krw": 5840,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797331126,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9548106477",
-          "item_id": "28486374876",
-          "vendor_item_id": "95436458496"
-        },
-        "run_id": "49519458090"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
