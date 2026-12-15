@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101235,
-  "pending": [
-    {
-      "id": 101235,
-      "source_post_url": "https://t.me/jirum/101235",
-      "original_purchase_url": "https://link.coupang.com/a/juPO9lFtPU",
-      "source_text": "☆특가 14,920원 (25.0% 할인)\n마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩\n📌 가격 현황\n- 정상가: 19,900원\n- 할인: 4,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juPO9lFtPU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T06:39:02+00:00",
-      "title": "마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩",
-      "sale_price_krw": 14920
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2902,5 +2892,27 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 101235,
+      "source_post_url": "https://t.me/jirum/101235",
+      "original_purchase_url": "https://link.coupang.com/a/juPO9lFtPU",
+      "source_text": "☆특가 14,920원 (25.0% 할인)\n마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩\n📌 가격 현황\n- 정상가: 19,900원\n- 할인: 4,980원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juPO9lFtPU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T06:39:02+00:00",
+      "title": "마인드브릿지 남녀공용 통기성 고밀도 20수 순면 기본 반팔티 티셔츠 3팩",
+      "sale_price_krw": 14920,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797317179,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "4369073195",
+          "item_id": "5147478787"
+        },
+        "run_id": "49481119637"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
