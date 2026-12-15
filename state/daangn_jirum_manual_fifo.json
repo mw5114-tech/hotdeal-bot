@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101287,
-  "pending": [
-    {
-      "id": 101287,
-      "source_post_url": "https://t.me/jirum/101287",
-      "original_purchase_url": "https://link.coupang.com/a/ju01PGfrWK",
-      "source_text": "☆특가 46,150원\n사미헌 한끼 갈비탕 (냉동), 700g, 6팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju01PGfrWK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T09:15:50+00:00",
-      "title": "사미헌 한끼 갈비탕 (냉동), 700g, 6팩",
-      "sale_price_krw": 46150
-    }
-  ],
-  "in_flight": {
-    "id": 101287,
-    "status": "CLAIMED",
-    "run_id": "49505953544",
-    "at": "2026-12-15T09:17:41.044174+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1645,6 +1630,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T09:16:31.930632+00:00",
       "run_id": "49505723701"
+    },
+    "101287": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EB%AF%B8%ED%97%8C-%ED%95%9C%EB%81%BC-%EA%B0%88%EB%B9%84%ED%83%95-%EB%83%89%EB%8F%99-700g-6%ED%8C%A9-15%ED%95%A0%EC%9D%B8-P1X8Ro1A?from=write",
+      "posted_at_utc": "2026-12-15T09:15:50+00:00",
+      "product_id": "6293640082",
+      "item_id": "25945529810",
+      "vendor_item_id": null,
+      "at": "2026-12-15T09:18:00.584528+00:00",
+      "run_id": "49505953544"
     }
   },
   "skipped_non_coupang": 3366,
