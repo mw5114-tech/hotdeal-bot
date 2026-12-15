@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101248,
-  "pending": [],
+  "last_scanned_id": 101249,
+  "pending": [
+    {
+      "id": 101249,
+      "source_post_url": "https://t.me/jirum/101249",
+      "original_purchase_url": "https://link.coupang.com/a/juTRS4NJRc",
+      "source_text": "☆특가 19,350원\n멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juTRS4NJRc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T07:35:38+00:00",
+      "title": "멕시카나 매콤달콤 닭강정 (냉동), 500g, 4개",
+      "sale_price_krw": 19350
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -607,6 +617,13 @@
       "source_title": "삼성전자 갤럭시 핏3, 체리블로썸 핑크, 4cm, 블루투스",
       "posted_at_utc": "2026-12-15T04:25:16+00:00",
       "at": "2026-12-15T05:32:44.573212+00:00"
+    },
+    "101230": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101230",
+      "source_title": "엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개",
+      "posted_at_utc": "2026-12-15T06:29:34+00:00",
+      "at": "2026-12-15T07:36:13.049078+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3044,27 +3061,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101230,
-      "source_post_url": "https://t.me/jirum/101230",
-      "original_purchase_url": "https://link.coupang.com/a/juO9ceQAFM",
-      "source_text": "☆특가 9,600원\n엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juO9ceQAFM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T06:29:34+00:00",
-      "title": "엘반 폰단테 퍼지 초콜릿 크림, 1kg, 💥1개",
-      "sale_price_krw": 9600,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797317015,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9254757993",
-          "item_id": "27376547784"
-        },
-        "run_id": "49480796486"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 101235,
       "source_post_url": "https://t.me/jirum/101235",
