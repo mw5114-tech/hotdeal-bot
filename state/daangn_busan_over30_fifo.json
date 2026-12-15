@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101144,
-  "pending": [],
+  "last_scanned_id": 101152,
+  "pending": [
+    {
+      "id": 101152,
+      "source_post_url": "https://t.me/jirum/101152",
+      "original_purchase_url": "https://link.coupang.com/a/juAXfhC7O0",
+      "source_text": "☆특가 10,340원\n벡셀 아이프라임 알카라인 AA건전지, 40개입, 1개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juAXfhC7O0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T03:10:58+00:00",
+      "title": "벡셀 아이프라임 알카라인 AA건전지, 40개입, 1개",
+      "sale_price_krw": 10340
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -311,7 +321,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2178,
+  "skipped_non_coupang": 2185,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
