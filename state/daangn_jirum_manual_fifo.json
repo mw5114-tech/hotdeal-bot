@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101212,
-  "pending": [
-    {
-      "id": 101212,
-      "source_post_url": "https://t.me/jirum/101212",
-      "original_purchase_url": "https://link.coupang.com/a/juLIj9xy0q",
-      "source_text": "☆특가 10,550원\n장가네제과 딸기 생크림 140g 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juLIj9xy0q\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T05:41:31+00:00",
-      "title": "장가네제과 딸기 생크림 140g 2개",
-      "sale_price_krw": 10550
-    }
-  ],
-  "in_flight": {
-    "id": 101212,
-    "status": "CLAIMED",
-    "run_id": "49473022293",
-    "at": "2026-12-15T05:43:23.932970+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1544,6 +1529,16 @@
       "item_id": "22294461305",
       "vendor_item_id": null,
       "at": "2026-12-15T05:43:15.508603+00:00",
+      "run_id": "49473022293"
+    },
+    "101212": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9E%A5%EA%B0%80%EB%84%A4%EC%A0%9C%EA%B3%BC-%EB%94%B8%EA%B8%B0-%EC%83%9D%ED%81%AC%EB%A6%BC-%EB%83%89%EB%8F%99-140g-2%EA%B0%9C-Pk9zVk6j?from=write",
+      "posted_at_utc": "2026-12-15T05:41:31+00:00",
+      "product_id": "8736803210",
+      "item_id": "25391690053",
+      "vendor_item_id": null,
+      "at": "2026-12-15T05:43:41.536442+00:00",
       "run_id": "49473022293"
     }
   },
