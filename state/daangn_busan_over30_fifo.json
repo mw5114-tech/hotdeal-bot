@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101250,
-  "pending": [
-    {
-      "id": 101250,
-      "source_post_url": "https://t.me/jirum/101250",
-      "original_purchase_url": "https://link.coupang.com/a/juUDSKKNZQ",
-      "source_text": "☆특가 22,120원 (26.4% 할인)\n곰곰 바닐라 롤케익, 430g, 3개\n📌 가격 현황\n- 정상가: 30,050원\n- 할인: 7,930원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juUDSKKNZQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T07:46:28+00:00",
-      "title": "곰곰 바닐라 롤케익, 430g, 3개",
-      "sale_price_krw": 22120
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3071,6 +3061,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-15T07:36:39.368791+00:00"
+    },
+    "101250": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 30,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-15T07:47:41.456070+00:00"
     }
   },
   "lowchart_deferred": [],
