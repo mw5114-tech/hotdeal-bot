@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101264,
-  "pending": [],
+  "last_scanned_id": 101280,
+  "pending": [
+    {
+      "id": 101279,
+      "source_post_url": "https://t.me/jirum/101279",
+      "original_purchase_url": "https://link.coupang.com/a/juYGBVeV5g",
+      "source_text": "☆특가 290,250원 (27.0% 할인)\n쿠쿠 인스퓨어 헤리티지 BLDC 공기청정기 93㎡, AC-28AHNL20FNW, 어스웜화이트\n📌 가격 현황\n- 정상가: 397,603원\n- 할인: 107,353원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juYGBVeV5g\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T08:43:03+00:00",
+      "title": "쿠쿠 인스퓨어 헤리티지 BLDC 공기청정기 93㎡, AC-28AHNL20FNW, 어스웜화이트",
+      "sale_price_krw": 290250
+    },
+    {
+      "id": 101280,
+      "source_post_url": "https://t.me/jirum/101280",
+      "original_purchase_url": "https://link.coupang.com/a/juYG4JzlZs",
+      "source_text": "☆특가 8,880원\n락앤락 스마트킵 프레쉬 플러스 밀폐용기 1L 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juYG4JzlZs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T08:43:10+00:00",
+      "title": "락앤락 스마트킵 프레쉬 플러스 밀폐용기 1L 2개",
+      "sale_price_krw": 8880
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -344,7 +363,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2270,
+  "skipped_non_coupang": 2284,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
