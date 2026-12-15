@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101184,
-  "pending": [
-    {
-      "id": 101184,
-      "source_message_id": 101184,
-      "source_post_url": "https://t.me/jirum/101184",
-      "original_purchase_url": "https://link.coupang.com/a/juGfbIOCVU",
-      "title": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
-      "source_text": "👍대박 9,800원 (33.0% 할인)\n한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개\n📌 가격 현황\n- 정상가: 14,627원\n- 할인: 4,827원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGfbIOCVU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9800,
-      "posted_at_utc": "2026-12-15T04:24:59+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10758,6 +10747,29 @@
           "product_id": "8853757509",
           "item_id": "25813425649",
           "vendor_item_id": "92800530407"
+        },
+        "run_id": "49462877477"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101184,
+      "source_message_id": 101184,
+      "source_post_url": "https://t.me/jirum/101184",
+      "original_purchase_url": "https://link.coupang.com/a/juGfbIOCVU",
+      "title": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
+      "source_text": "👍대박 9,800원 (33.0% 할인)\n한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개\n📌 가격 현황\n- 정상가: 14,627원\n- 할인: 4,827원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGfbIOCVU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9800,
+      "posted_at_utc": "2026-12-15T04:24:59+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797309182,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7612368583",
+          "item_id": "20260901085",
+          "vendor_item_id": "87348420072"
         },
         "run_id": "49462877477"
       },
