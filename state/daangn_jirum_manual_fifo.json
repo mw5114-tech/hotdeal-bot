@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101408,
-  "pending": [
-    {
-      "id": 101408,
-      "source_post_url": "https://t.me/jirum/101408",
-      "original_purchase_url": "https://link.coupang.com/a/jvpSt2MMeG",
-      "source_text": "❤️초대박 3,210원 (40.0% 할인)\n편강율 유아 주방세제 750ml\n📌 가격 현황\n- 정상가: 5,350원\n- 할인: 2,140원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvpSt2MMeG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T15:03:34+00:00",
-      "title": "편강율 유아 주방세제 750ml",
-      "sale_price_krw": 3210
-    }
-  ],
-  "in_flight": {
-    "id": 101408,
-    "status": "CLAIMED",
-    "run_id": "49570938309",
-    "at": "2026-12-15T15:05:00.453548+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1735,6 +1720,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T13:26:57.925409+00:00",
       "run_id": "49550022467"
+    },
+    "101408": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%B8%EA%B0%95%EC%9C%A8-%EC%9C%A0%EC%95%84-%EC%A3%BC%EB%B0%A9%EC%84%B8%EC%A0%9C-750ml-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-A3o9qzqA?from=write",
+      "posted_at_utc": "2026-12-15T15:03:34+00:00",
+      "product_id": "7216555926",
+      "item_id": "18276849904",
+      "vendor_item_id": null,
+      "at": "2026-12-15T15:05:19.245770+00:00",
+      "run_id": "49570938309"
     }
   },
   "skipped_non_coupang": 3468,
