@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101177,
-  "pending": [
-    {
-      "id": 101170,
-      "source_post_url": "https://t.me/jirum/101170",
-      "original_purchase_url": "https://link.coupang.com/a/juFbmgj5WK",
-      "source_text": "☆특가 9,540원\n포카칩 오리온 황치즈, 60g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juFbmgj5WK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T04:10:07+00:00",
-      "title": "포카칩 오리온 황치즈, 60g, 6개",
-      "sale_price_krw": 9540,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797308241,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9702148649",
-          "item_id": "29028525544"
-        },
-        "run_id": "49460913546"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1627,6 +1605,12 @@
       "source_post_url": "https://t.me/jirum/101153",
       "source_title": "순샘 프레시 라임 주방세제, 3L, 1개",
       "at": "2026-12-15T03:26:48.389551+00:00"
+    },
+    "101170": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/101170",
+      "source_title": "포카칩 오리온 황치즈, 60g, 6개",
+      "at": "2026-12-15T04:19:17.512986+00:00"
     }
   },
   "skipped_busan_discount": {
