@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101087,
+  "last_scanned_id": 101096,
   "pending": [
     {
       "id": 101087,
@@ -12,6 +12,16 @@
       "sale_price_krw": 8490,
       "posted_at_utc": "2026-12-15T00:04:56+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101096,
+      "source_message_id": 101096,
+      "source_post_url": "https://t.me/jirum/101096",
+      "original_purchase_url": "https://link.coupang.com/a/jupCmQ2FVY",
+      "title": "머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개",
+      "source_text": "❤️초대박 6,540원 (44.0% 할인)\n머지 더 퍼스트 쿠션 커버 13g, 22N 베이지, 1개\n📌 가격 현황\n- 정상가: 11,679원\n- 할인: 5,139원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jupCmQ2FVY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6540,
+      "posted_at_utc": "2026-12-15T00:32:19+00:00"
     }
   ],
   "published": {
@@ -10587,6 +10597,14 @@
     "101066": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-14T23:54:44.218536+00:00"
+    },
+    "101069": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T00:33:09.255302+00:00"
+    },
+    "101071": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T00:33:09.255307+00:00"
     }
   },
   "in_flight": null,
@@ -10623,52 +10641,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101069,
-      "source_message_id": 101069,
-      "source_post_url": "https://t.me/jirum/101069",
-      "original_purchase_url": "https://link.coupang.com/a/jujTsfbvS8",
-      "title": "청정원 유기농 군밤츄, 80g, 6개",
-      "source_text": "☆특가 19,260원\n청정원 유기농 군밤츄, 80g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jujTsfbvS8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19260,
-      "posted_at_utc": "2026-12-14T23:12:13+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797290982,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7510829835",
-          "item_id": "19679442451"
-        },
-        "run_id": "49418724025"
-      }
-    },
-    {
-      "id": 101071,
-      "source_message_id": 101071,
-      "source_post_url": "https://t.me/jirum/101071",
-      "original_purchase_url": "https://link.coupang.com/a/juj9zTtCSq",
-      "title": "마이비데 클린케어 화장실용 물티슈 휴대형, 10매, 15개",
-      "source_text": "👍대박 6,750원 (32.5% 할인)\n마이비데 클린케어 화장실용 물티슈 휴대형, 10매, 15개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,250원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juj9zTtCSq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6750,
-      "posted_at_utc": "2026-12-14T23:15:51+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797291082,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8989332443",
-          "item_id": "20392933316"
-        },
-        "run_id": "49418724025"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
