@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101366,
-  "pending": [
-    {
-      "id": 101366,
-      "source_post_url": "https://t.me/jirum/101366",
-      "original_purchase_url": "https://link.coupang.com/a/jvemlmjh00",
-      "source_text": "☆특가 19,430원\n하이뮨 프로틴 밸런스 액티브 바나나 250ml 18팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvemlmjh00\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T12:22:23+00:00",
-      "title": "하이뮨 프로틴 밸런스 액티브 바나나 250ml 18팩",
-      "sale_price_krw": 19430
-    }
-  ],
-  "in_flight": {
-    "id": 101366,
-    "status": "CLAIMED",
-    "run_id": "49538941381",
-    "at": "2026-12-15T12:23:43.245873+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1704,6 +1689,16 @@
       "item_id": "26690497124",
       "vendor_item_id": "93678138846",
       "at": "2026-12-15T12:23:39.940508+00:00",
+      "run_id": "49538941381"
+    },
+    "101366": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B4%EB%AE%A8-%ED%94%84%EB%A1%9C%ED%8B%B4-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EC%95%A1%ED%8B%B0%EB%B8%8C-%EB%B0%94%EB%82%98%EB%82%98-250ml-18%EA%B0%9C-25%ED%95%A0%EC%9D%B8-A4nkB19d?from=write",
+      "posted_at_utc": "2026-12-15T12:22:23+00:00",
+      "product_id": "8171614128",
+      "item_id": "23341801098",
+      "vendor_item_id": null,
+      "at": "2026-12-15T12:24:01.342362+00:00",
       "run_id": "49538941381"
     }
   },
