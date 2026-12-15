@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101105,
-  "pending": [
-    {
-      "id": 101105,
-      "source_post_url": "https://t.me/jirum/101105",
-      "original_purchase_url": "https://link.coupang.com/a/jurfRfZ8Pk",
-      "source_text": "☆특가 34,280원 (14.3% 할인)\n아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트\n📌 가격 현황\n- 정상가: 40,000원\n- 할인: 5,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jurfRfZ8Pk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:55:14+00:00",
-      "title": "아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트",
-      "sale_price_krw": 34280
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2739,6 +2729,27 @@
           "item_id": "20092096381"
         },
         "run_id": "49433427554"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101105,
+      "source_post_url": "https://t.me/jirum/101105",
+      "original_purchase_url": "https://link.coupang.com/a/jurfRfZ8Pk",
+      "source_text": "☆특가 34,280원 (14.3% 할인)\n아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트\n📌 가격 현황\n- 정상가: 40,000원\n- 할인: 5,720원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jurfRfZ8Pk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T00:55:14+00:00",
+      "title": "아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트",
+      "sale_price_krw": 34280,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797296575,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9024245365",
+          "item_id": "26462722885"
+        },
+        "run_id": "49433626729"
       },
       "photo_prepare_failure_count": 1
     }
