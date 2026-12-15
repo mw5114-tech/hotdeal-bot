@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101159,
-  "pending": [],
+  "last_scanned_id": 101170,
+  "pending": [
+    {
+      "id": 101170,
+      "source_post_url": "https://t.me/jirum/101170",
+      "original_purchase_url": "https://link.coupang.com/a/juFbmgj5WK",
+      "source_text": "☆특가 9,540원\n포카칩 오리온 황치즈, 60g, 6개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juFbmgj5WK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T04:10:07+00:00",
+      "title": "포카칩 오리온 황치즈, 60g, 6개",
+      "sale_price_krw": 9540
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -311,7 +321,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2186,
+  "skipped_non_coupang": 2196,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -564,6 +574,13 @@
       "source_title": "아띠래빗 유아용 단어 영어 그림 400가지 따라 쓰고 그리는 플래시카드 세트",
       "posted_at_utc": "2026-12-15T00:55:14+00:00",
       "at": "2026-12-15T02:35:46.205979+00:00"
+    },
+    "101142": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101142",
+      "source_title": "KitKat 산타 초콜릿, 116g, 2개",
+      "posted_at_utc": "2026-12-15T02:36:38+00:00",
+      "at": "2026-12-15T04:10:54.728717+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -2947,27 +2964,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101142,
-      "source_post_url": "https://t.me/jirum/101142",
-      "original_purchase_url": "https://link.coupang.com/a/juyvacjYT6",
-      "source_text": "👍대박 9,600원 (36.0% 할인)\nKitKat 산타 초콜릿, 116g, 2개\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 5,400원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juyvacjYT6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T02:36:38+00:00",
-      "title": "KitKat 산타 초콜릿, 116g, 2개",
-      "sale_price_krw": 9600,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797303054,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8436908531",
-          "item_id": "24408036365"
-        },
-        "run_id": "49449270044"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 101154,
       "source_post_url": "https://t.me/jirum/101154",
