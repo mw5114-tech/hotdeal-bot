@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101186,
-  "pending": [
-    {
-      "id": 101186,
-      "source_post_url": "https://t.me/jirum/101186",
-      "original_purchase_url": "https://link.coupang.com/a/juGhDnkrzo",
-      "source_text": "👍대박 4,150원 (36.0% 할인)\n르샤트라1802 섬유유연제 베이비파우더 리필, 1.5L, 1개입, 1개\n📌 가격 현황\n- 정상가: 6,484원\n- 할인: 2,334원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGhDnkrzo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T04:25:32+00:00",
-      "title": "르샤트라1802 섬유유연제 베이비파우더 리필, 1.5L, 1개입, 1개",
-      "sale_price_krw": 4150
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2858,6 +2848,28 @@
           "product_id": "9643230405",
           "item_id": "26554358621",
           "vendor_item_id": "93410555852"
+        },
+        "run_id": "49463049047"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101186,
+      "source_post_url": "https://t.me/jirum/101186",
+      "original_purchase_url": "https://link.coupang.com/a/juGhDnkrzo",
+      "source_text": "👍대박 4,150원 (36.0% 할인)\n르샤트라1802 섬유유연제 베이비파우더 리필, 1.5L, 1개입, 1개\n📌 가격 현황\n- 정상가: 6,484원\n- 할인: 2,334원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGhDnkrzo\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T04:25:32+00:00",
+      "title": "르샤트라1802 섬유유연제 베이비파우더 리필, 1.5L, 1개입, 1개",
+      "sale_price_krw": 4150,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797309373,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8497311998",
+          "item_id": "24594252718",
+          "vendor_item_id": "91605860530"
         },
         "run_id": "49463049047"
       },
