@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101252,
-  "pending": [],
+  "last_scanned_id": 101254,
+  "pending": [
+    {
+      "id": 101254,
+      "source_post_url": "https://t.me/jirum/101254",
+      "original_purchase_url": "https://link.coupang.com/a/juUXgDOYi4",
+      "source_text": "☆특가 9,800원\n한끼통살 영양주먹밥 연근버섯보리 100g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juUXgDOYi4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T07:50:50+00:00",
+      "title": "한끼통살 영양주먹밥 연근버섯보리 100g 10개",
+      "sale_price_krw": 9800
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -333,7 +343,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2262,
+  "skipped_non_coupang": 2263,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
