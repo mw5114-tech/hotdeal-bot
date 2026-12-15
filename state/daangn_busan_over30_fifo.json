@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101346,
-  "pending": [],
+  "last_scanned_id": 101355,
+  "pending": [
+    {
+      "id": 101355,
+      "source_post_url": "https://t.me/jirum/101355",
+      "original_purchase_url": "https://link.coupang.com/a/jvcFlvwutw",
+      "source_text": "☆특가 1,151,040원 (16.0% 할인)\nApple 아이폰 17 자급제, 세이지, 256GB\n📌 가격 현황\n- 정상가: 1,370,286원\n- 할인: 219,246원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvcFlvwutw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T11:58:41+00:00",
+      "title": "Apple 아이폰 17 자급제, 세이지, 256GB",
+      "sale_price_krw": 1151040
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -344,7 +354,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2339,
+  "skipped_non_coupang": 2347,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -646,6 +656,13 @@
       "source_title": "카시오 빈티지 메탈 시계 24,120원 외 몇가지",
       "posted_at_utc": "2026-12-15T09:28:24+00:00",
       "at": "2026-12-15T10:31:57.247996+00:00"
+    },
+    "101326": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101326",
+      "source_title": "이니스프리 그린티 세라마이드 미스트 90ml",
+      "posted_at_utc": "2026-12-15T10:30:56+00:00",
+      "at": "2026-12-15T11:59:32.738773+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3178,29 +3195,6 @@
       "at": "2026-12-15T10:42:11.587871+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101326,
-      "source_post_url": "https://t.me/jirum/101326",
-      "original_purchase_url": "https://link.coupang.com/a/ju6ozRv0do",
-      "source_text": "☆특가 5,840원\n이니스프리 그린티 세라마이드 미스트 90ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju6ozRv0do\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T10:30:56+00:00",
-      "title": "이니스프리 그린티 세라마이드 미스트 90ml",
-      "sale_price_krw": 5840,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797331511,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9548106477",
-          "item_id": "28486374876",
-          "vendor_item_id": "95436458496"
-        },
-        "run_id": "49520746821"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
