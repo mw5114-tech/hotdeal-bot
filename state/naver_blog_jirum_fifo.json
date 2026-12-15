@@ -3,17 +3,6 @@
   "last_scanned_id": 101254,
   "pending": [
     {
-      "id": 101252,
-      "source_message_id": 101252,
-      "source_post_url": "https://t.me/jirum/101252",
-      "original_purchase_url": "https://link.coupang.com/a/juUKGeFEfk",
-      "title": "프로쉬 오렌지 멀티 클리너 500ml",
-      "source_text": "☆특가 5,330원\n프로쉬 오렌지 멀티 클리너 500ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/juUKGeFEfk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5330,
-      "posted_at_utc": "2026-12-15T07:48:00+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 101254,
       "source_message_id": 101254,
       "source_post_url": "https://t.me/jirum/101254",
@@ -10753,6 +10742,11 @@
     "101230": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-15T07:36:13.369176+00:00"
+    },
+    "101252": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-15T07:55:06.251451+00:00"
     }
   },
   "in_flight": null,
