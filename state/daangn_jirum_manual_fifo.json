@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101280,
-  "pending": [
-    {
-      "id": 101280,
-      "source_post_url": "https://t.me/jirum/101280",
-      "original_purchase_url": "https://link.coupang.com/a/juYG4JzlZs",
-      "source_text": "☆특가 8,880원\n락앤락 스마트킵 프레쉬 플러스 밀폐용기 1L 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juYG4JzlZs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T08:43:10+00:00",
-      "title": "락앤락 스마트킵 프레쉬 플러스 밀폐용기 1L 2개",
-      "sale_price_krw": 8880
-    }
-  ],
-  "in_flight": {
-    "id": 101280,
-    "status": "CLAIMED",
-    "run_id": "49500219173",
-    "at": "2026-12-15T08:46:00.190966+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1615,6 +1600,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T08:02:04.624772+00:00",
       "run_id": "49493233821"
+    },
+    "101280": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BD%EC%95%A4%EB%9D%BD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%82%B5-%ED%94%84%EB%A0%88%EC%89%AC-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EB%B0%80%ED%8F%90%EC%9A%A9%EA%B8%B0-2%EA%B0%9C-1L-30%ED%95%A0%EC%9D%B8-d7aO3aaA?from=write",
+      "posted_at_utc": "2026-12-15T08:43:10+00:00",
+      "product_id": "9607427718",
+      "item_id": "28687777028",
+      "vendor_item_id": null,
+      "at": "2026-12-15T08:46:20.677921+00:00",
+      "run_id": "49500219173"
     }
   },
   "skipped_non_coupang": 3363,
