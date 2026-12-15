@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101346,
+  "last_scanned_id": 101347,
   "pending": [
     {
       "id": 101346,
@@ -10805,6 +10805,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-15T10:43:19.563114+00:00"
+    },
+    "101326": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T11:53:22.883350+00:00"
     }
   },
   "in_flight": null,
@@ -10842,29 +10846,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101326,
-      "source_message_id": 101326,
-      "source_post_url": "https://t.me/jirum/101326",
-      "original_purchase_url": "https://link.coupang.com/a/ju6ozRv0do",
-      "title": "이니스프리 그린티 세라마이드 미스트 90ml",
-      "source_text": "☆특가 5,840원\n이니스프리 그린티 세라마이드 미스트 90ml\n📦 특가 바로가기\nhttps://link.coupang.com/a/ju6ozRv0do\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5840,
-      "posted_at_utc": "2026-12-15T10:30:56+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797331514,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9548106477",
-          "item_id": "28486374876",
-          "vendor_item_id": "95436458496"
-        },
-        "run_id": "49520651238"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 101341,
       "source_message_id": 101341,
