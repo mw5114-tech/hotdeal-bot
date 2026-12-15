@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101416,
-  "pending": [
-    {
-      "id": 101416,
-      "source_message_id": 101416,
-      "source_post_url": "https://t.me/jirum/101416",
-      "original_purchase_url": "https://link.coupang.com/a/jvqriRAygm",
-      "title": "락앤락 항균 마블 도마 M 33×23cm",
-      "source_text": "☆특가 7,670원\n락앤락 항균 마블 도마 M 33×23cm\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvqriRAygm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7670,
-      "posted_at_utc": "2026-12-15T15:11:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8087,6 +8076,10 @@
     "101409": {
       "url": "https://blog.naver.com/mw5114/224517886897",
       "at": "2026-12-15T15:07:13.579770+00:00"
+    },
+    "101416": {
+      "url": "https://blog.naver.com/mw5114/224517898626",
+      "at": "2026-12-15T15:15:21.133466+00:00"
     }
   },
   "skipped": {
@@ -10877,12 +10870,7 @@
       "at": "2026-12-15T15:14:15.438531+00:00"
     }
   },
-  "in_flight": {
-    "id": 101416,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49571231469",
-    "at": "2026-12-15T15:14:32.640109+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
