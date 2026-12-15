@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101171,
+  "last_scanned_id": 101184,
   "pending": [
     {
       "id": 101171,
@@ -12,6 +12,26 @@
       "sale_price_krw": 13730,
       "posted_at_utc": "2026-12-15T04:14:22+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101183,
+      "source_message_id": 101183,
+      "source_post_url": "https://t.me/jirum/101183",
+      "original_purchase_url": "https://link.coupang.com/a/juGdOYAGf6",
+      "title": "맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트",
+      "source_text": "👍대박 14,610원 (39.0% 할인)\n맘스보드 한영 NEW 캘린더 세트, 108피스, 1세트\n📌 가격 현황\n- 정상가: 23,951원\n- 할인: 9,341원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGdOYAGf6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14610,
+      "posted_at_utc": "2026-12-15T04:24:40+00:00"
+    },
+    {
+      "id": 101184,
+      "source_message_id": 101184,
+      "source_post_url": "https://t.me/jirum/101184",
+      "original_purchase_url": "https://link.coupang.com/a/juGfbIOCVU",
+      "title": "한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개",
+      "source_text": "👍대박 9,800원 (33.0% 할인)\n한끼통살 영양주먹밥 곤드레현미(냉동), 100g, 10개\n📌 가격 현황\n- 정상가: 14,627원\n- 할인: 4,827원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juGfbIOCVU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9800,
+      "posted_at_utc": "2026-12-15T04:24:59+00:00"
     }
   ],
   "published": {
@@ -10674,6 +10694,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-15T04:18:20.865212+00:00"
+    },
+    "101154": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T04:25:24.845763+00:00"
+    },
+    "101158": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-15T04:25:24.845773+00:00"
     }
   },
   "in_flight": null,
@@ -10710,52 +10738,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101154,
-      "source_message_id": 101154,
-      "source_post_url": "https://t.me/jirum/101154",
-      "original_purchase_url": "https://link.coupang.com/a/juBqU7YNVI",
-      "title": "아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩",
-      "source_text": "☆특가 15,730원\n아몬드브리즈 뉴트리플러스 프로틴 190ml 24팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBqU7YNVI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15730,
-      "posted_at_utc": "2026-12-15T03:17:40+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797306161,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7485759715",
-          "item_id": "19564529672"
-        },
-        "run_id": "49456245232"
-      }
-    },
-    {
-      "id": 101158,
-      "source_message_id": 101158,
-      "source_post_url": "https://t.me/jirum/101158",
-      "original_purchase_url": "https://link.coupang.com/a/juBKR5ThgO",
-      "title": "코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개",
-      "source_text": "☆특가 9,990원\n코멧 사선컷팅 테이프 클리너 리필 16cm×12m 15개\n📦 특가 바로가기\nhttps://link.coupang.com/a/juBKR5ThgO\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9990,
-      "posted_at_utc": "2026-12-15T03:22:10+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797306329,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7828230571",
-          "item_id": "21283314170"
-        },
-        "run_id": "49456614583"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
