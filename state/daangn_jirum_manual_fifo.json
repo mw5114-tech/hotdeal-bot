@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101474,
-  "pending": [
-    {
-      "id": 101474,
-      "source_post_url": "https://t.me/jirum/101474",
-      "original_purchase_url": "https://link.coupang.com/a/jvZiShbccu",
-      "source_text": "☆특가 8,720원 (12.8% 할인)\n미니 크리스피 초코링\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 1,280원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvZiShbccu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T23:19:18+00:00",
-      "title": "미니 크리스피 초코링",
-      "sale_price_krw": 8720
-    }
-  ],
-  "in_flight": {
-    "id": 101474,
-    "status": "CLAIMED",
-    "run_id": "49672600722",
-    "at": "2026-12-15T23:21:44.919241+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1825,6 +1810,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T23:13:38.156800+00:00",
       "run_id": "49671346386"
+    },
+    "101474": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%8B%88-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%BC-%EC%B4%88%EC%BD%94%EB%A7%81-700g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A6a1By4j?from=write",
+      "posted_at_utc": "2026-12-15T23:19:18+00:00",
+      "product_id": "9452817194",
+      "item_id": "23865946985",
+      "vendor_item_id": null,
+      "at": "2026-12-15T23:22:06.073383+00:00",
+      "run_id": "49672600722"
     }
   },
   "skipped_non_coupang": 3517,
