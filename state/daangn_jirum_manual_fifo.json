@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101472,
-  "pending": [
-    {
-      "id": 101472,
-      "source_post_url": "https://t.me/jirum/101472",
-      "original_purchase_url": "https://link.coupang.com/a/jvYJU5W1vg",
-      "source_text": "☆특가 34,900원\n얼라이브 원스데일리 포 맨 멀티비타민, 60정,2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvYJU5W1vg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T23:11:24+00:00",
-      "title": "얼라이브 원스데일리 포 맨 멀티비타민, 60정,2개",
-      "sale_price_krw": 34900
-    }
-  ],
-  "in_flight": {
-    "id": 101472,
-    "status": "CLAIMED",
-    "run_id": "49671346386",
-    "at": "2026-12-15T23:13:18.652980+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1815,6 +1800,16 @@
       "vendor_item_id": null,
       "at": "2026-12-15T22:50:36.200014+00:00",
       "run_id": "49667324504"
+    },
+    "101472": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%96%BC%EB%9D%BC%EC%9D%B4%EB%B8%8C-%EC%9B%90%EC%8A%A4%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%8F%AC-%EB%A7%A8-%EB%A9%80%ED%8B%B0%EB%B9%84%ED%83%80%EB%AF%BC-60%EC%A0%95-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dXn16z7A?from=write",
+      "posted_at_utc": "2026-12-15T23:11:24+00:00",
+      "product_id": "9405085004",
+      "item_id": "27689875298",
+      "vendor_item_id": null,
+      "at": "2026-12-15T23:13:38.156800+00:00",
+      "run_id": "49671346386"
     }
   },
   "skipped_non_coupang": 3517,
