@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101103,
-  "pending": [
-    {
-      "id": 101103,
-      "source_post_url": "https://t.me/jirum/101103",
-      "original_purchase_url": "https://link.coupang.com/a/juqxv6Gfe0",
-      "source_text": "👍대박 4,320원 (38.0% 할인)\n고메 딤섬 샤오롱바오 (냉동), 141g, 2개\n📌 가격 현황\n- 정상가: 6,968원\n- 할인: 2,648원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juqxv6Gfe0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T00:45:13+00:00",
-      "title": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
-      "sale_price_krw": 4320
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2882,6 +2872,29 @@
       "at": "2026-12-15T00:42:58.910132+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 101103,
+      "source_post_url": "https://t.me/jirum/101103",
+      "original_purchase_url": "https://link.coupang.com/a/juqxv6Gfe0",
+      "source_text": "👍대박 4,320원 (38.0% 할인)\n고메 딤섬 샤오롱바오 (냉동), 141g, 2개\n📌 가격 현황\n- 정상가: 6,968원\n- 할인: 2,648원\n📦 특가 바로가기\nhttps://link.coupang.com/a/juqxv6Gfe0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-15T00:45:13+00:00",
+      "title": "고메 딤섬 샤오롱바오 (냉동), 141g, 2개",
+      "sale_price_krw": 4320,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797295962,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9086659925",
+          "item_id": "26739719665",
+          "vendor_item_id": "93710984736"
+        },
+        "run_id": "49432110446"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
