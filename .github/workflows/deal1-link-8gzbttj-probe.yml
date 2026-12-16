@@ -27,7 +27,7 @@ jobs:
           from pathlib import Path
           from gh_only.shortlink_probe import StopRedirect
           source = "https://hotdeal-site.deal1.workers.dev/c/8GzBTtJ"
-          hosts = {"hotdeal-site.deal1.workers.dev", "www.coupang.com", "m.coupang.com", "coupang.com", "link.coupang.com", "coupa.ng"}
+          hosts = {"hotdeal-site.deal1.workers.dev", "www.coupang.com", "m.coupang.com", "coupang.com", "link.coupang.com", "coupa.ng", "influencers.coupang.com"}
           def checked(url):
               p = urlsplit(url)
               return p.scheme == "https" and p.hostname in hosts and not p.username and not p.password and p.port in (None, 443) and not p.fragment
@@ -67,6 +67,8 @@ jobs:
               p = urlsplit(url)
               if p.hostname == "hotdeal-site.deal1.workers.dev" and not re.fullmatch(r"/c/[A-Za-z0-9_-]+", p.path):
                   raise SystemExit("UNEXPECTED_WRAPPER_PATH")
+              if p.hostname == "influencers.coupang.com" and p.path != "/s/besthotdeal":
+                  raise SystemExit("UNEXPECTED_INFLUENCERS_PATH")
               if p.hostname == "link.coupang.com" and not re.fullmatch(r"/a/[A-Za-z0-9_-]+/?", p.path):
                   raise SystemExit("UNEXPECTED_COUPANG_PATH")
               if p.hostname in {"www.coupang.com", "coupang.com", "m.coupang.com"}:
@@ -86,14 +88,18 @@ jobs:
                       continue
                   if code != 200:
                       raise SystemExit("REDIRECT_UNAVAILABLE_HTTP_" + str(code))
-                  if p.hostname != "hotdeal-site.deal1.workers.dev":
+                  if p.hostname not in {"hotdeal-site.deal1.workers.dev", "influencers.coupang.com"}:
                       raise SystemExit("NO_REDIRECT_TARGET")
                   raw = res.read(250001)
                   if len(raw) > 250000:
                       raise SystemExit("WRAPPER_BODY_TOO_LARGE")
-                  page = Targets(); page.feed(raw.decode("utf8", "replace"))
+                  html = raw.decode("utf8", "replace")
+                  if p.hostname == "influencers.coupang.com":
+                      title = re.search(r"<title[^>]*>([^<]{0,160})</title>", html, re.I)
+                      print("INFLUENCERS_PUBLIC_PAGE title=" + (title.group(1).strip() if title else "none") + " bytes=" + str(len(raw)))
+                  page = Targets(); page.feed(html)
                   def valid_link(x):
-                      return checked(x) and urlsplit(x).hostname != "hotdeal-site.deal1.workers.dev"
+                      return checked(x) and urlsplit(x).hostname not in {"hotdeal-site.deal1.workers.dev", "influencers.coupang.com"}
                   candidates = list(dict.fromkeys(x for v in page.refresh for x in [urljoin(url,v)] if valid_link(x)))
                   if not candidates:
                       candidates = list(dict.fromkeys(x for v in page.links for x in [urljoin(url,v)] if valid_link(x) and (identity(x) or urlsplit(x).hostname in {"link.coupang.com","coupa.ng"})))
