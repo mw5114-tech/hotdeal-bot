@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101560,
-  "pending": [],
+  "last_scanned_id": 101742,
+  "pending": [
+    {
+      "id": 101741,
+      "source_post_url": "https://t.me/jirum/101741",
+      "original_purchase_url": "https://link.coupang.com/a/jwLi2S4JtA",
+      "source_text": "☆특가 4,370원 (27.2% 할인)\n포카칩 오리온 황치즈, 60g\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,630원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwLi2S4JtA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T10:31:02+00:00",
+      "title": "포카칩 오리온 황치즈, 60g",
+      "sale_price_krw": 4370
+    },
+    {
+      "id": 101742,
+      "source_post_url": "https://t.me/jirum/101742",
+      "original_purchase_url": "https://link.coupang.com/a/jwLkqnAaHc",
+      "source_text": "☆특가 8,860원\n오리온 오뜨 쇼콜라, 150g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwLkqnAaHc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T10:31:20+00:00",
+      "title": "오리온 오뜨 쇼콜라, 150g, 4개",
+      "sale_price_krw": 8860
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -421,7 +440,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2505,
+  "skipped_non_coupang": 2685,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
