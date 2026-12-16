@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101504,
-  "pending": [
-    {
-      "id": 101504,
-      "source_message_id": 101504,
-      "source_post_url": "https://t.me/jirum/101504",
-      "original_purchase_url": "https://link.coupang.com/a/jv4QiMaudw",
-      "title": "롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개",
-      "source_text": "☆특가 28,440원\n롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv4QiMaudw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 28440,
-      "posted_at_utc": "2026-12-16T00:36:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11025,6 +11014,28 @@
           "item_id": "20559880046"
         },
         "run_id": "49678560272"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101504,
+      "source_message_id": 101504,
+      "source_post_url": "https://t.me/jirum/101504",
+      "original_purchase_url": "https://link.coupang.com/a/jv4QiMaudw",
+      "title": "롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개",
+      "source_text": "☆특가 28,440원\n롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv4QiMaudw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 28440,
+      "posted_at_utc": "2026-12-16T00:36:49+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797381856,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9459524595",
+          "item_id": "12728936979"
+        },
+        "run_id": "49685186129"
       },
       "photo_prepare_failure_count": 1
     }
