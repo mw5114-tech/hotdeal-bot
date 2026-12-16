@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101766,
-  "pending": [
-    {
-      "id": 101766,
-      "source_message_id": 101766,
-      "source_post_url": "https://t.me/jirum/101766",
-      "original_purchase_url": "https://link.coupang.com/a/jwQMyq0CSi",
-      "title": "외갓집 진심 소고기무국 600g 4팩",
-      "source_text": "☆특가 13,930원\n외갓집 진심 소고기무국 600g 4팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwQMyq0CSi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13930,
-      "posted_at_utc": "2026-12-16T11:47:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8147,6 +8136,10 @@
     "101539": {
       "url": "https://blog.naver.com/mw5114/224518597886",
       "at": "2026-12-16T02:14:51.170759+00:00"
+    },
+    "101766": {
+      "url": "https://blog.naver.com/mw5114/224519349348",
+      "at": "2026-12-16T11:49:40.731865+00:00"
     }
   },
   "skipped": {
@@ -11027,12 +11020,7 @@
       "at": "2026-12-16T11:35:01.765178+00:00"
     }
   },
-  "in_flight": {
-    "id": 101766,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49789472325",
-    "at": "2026-12-16T11:48:52.583132+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
