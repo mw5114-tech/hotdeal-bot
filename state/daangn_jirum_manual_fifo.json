@@ -3,15 +3,6 @@
   "last_scanned_id": 101784,
   "pending": [
     {
-      "id": 101783,
-      "source_post_url": "https://t.me/jirum/101783",
-      "original_purchase_url": "https://link.coupang.com/a/jwUVkMEZEa",
-      "source_text": "☆특가 5,990원\n곰곰 쫄깃하고 부드러운 호박 인절미 50g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUVkMEZEa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:45:37+00:00",
-      "title": "곰곰 쫄깃하고 부드러운 호박 인절미 50g 10개",
-      "sale_price_krw": 5990
-    },
-    {
       "id": 101784,
       "source_post_url": "https://t.me/jirum/101784",
       "original_purchase_url": "https://link.coupang.com/a/jwUVMWcK72",
@@ -3600,5 +3591,27 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 101783,
+      "source_post_url": "https://t.me/jirum/101783",
+      "original_purchase_url": "https://link.coupang.com/a/jwUVkMEZEa",
+      "source_text": "☆특가 5,990원\n곰곰 쫄깃하고 부드러운 호박 인절미 50g 10개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUVkMEZEa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T12:45:37+00:00",
+      "title": "곰곰 쫄깃하고 부드러운 호박 인절미 50g 10개",
+      "sale_price_krw": 5990,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797425684,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9021887022",
+          "item_id": "26453694649"
+        },
+        "run_id": "49800022571"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
