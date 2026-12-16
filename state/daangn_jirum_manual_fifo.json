@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101766,
-  "pending": [],
+  "last_scanned_id": 101768,
+  "pending": [
+    {
+      "id": 101768,
+      "source_post_url": "https://t.me/jirum/101768",
+      "original_purchase_url": "https://link.coupang.com/a/jwRceJFOk8",
+      "source_text": "☆특가 3,860원\n푸드팩토리 ONE CUP 샤인머스켓 + 사과\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwRceJFOk8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T11:53:27+00:00",
+      "title": "푸드팩토리 ONE CUP 샤인머스켓 + 사과",
+      "sale_price_krw": 3860
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1902,7 +1912,7 @@
       "run_id": "49789472325"
     }
   },
-  "skipped_non_coupang": 3785,
+  "skipped_non_coupang": 3786,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
