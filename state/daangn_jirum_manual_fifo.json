@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101539,
-  "pending": [
-    {
-      "id": 101539,
-      "source_post_url": "https://t.me/jirum/101539",
-      "original_purchase_url": "https://link.coupang.com/a/jwbGEApT7A",
-      "source_text": "☆특가 6,540원\n크라운 크림블 순크림, 300g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwbGEApT7A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T02:12:35+00:00",
-      "title": "크라운 크림블 순크림, 300g, 2개",
-      "sale_price_krw": 6540
-    }
-  ],
-  "in_flight": {
-    "id": 101539,
-    "status": "CLAIMED",
-    "run_id": "49699576511",
-    "at": "2026-12-16T02:14:01.352252+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1895,6 +1880,16 @@
       "vendor_item_id": null,
       "at": "2026-12-16T01:25:08.777083+00:00",
       "run_id": "49692414116"
+    },
+    "101539": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4-%ED%81%AC%EB%A6%BC%EB%B8%94-%EC%88%9C%ED%81%AC%EB%A6%BC-300g-2%EA%B0%9C-10%ED%95%A0%EC%9D%B8-Aee8rMZA?from=write",
+      "posted_at_utc": "2026-12-16T02:12:35+00:00",
+      "product_id": "9678337194",
+      "item_id": "28945642540",
+      "vendor_item_id": null,
+      "at": "2026-12-16T02:14:21.344329+00:00",
+      "run_id": "49699576511"
     }
   },
   "skipped_non_coupang": 3564,
