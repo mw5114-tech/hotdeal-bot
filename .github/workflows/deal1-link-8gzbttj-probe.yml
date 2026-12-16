@@ -1,4 +1,4 @@
-name: Deal1 | exact option and official API (no publication)
+name: Deal1 | trigger and queue regressions (no publication)
 on:
   push:
     branches: ['diagnostic/deal1-link-8GzBTtJ']
@@ -15,50 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Verify three Telegram messages and issue official links
-        env:
-          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
-          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
-        run: |
-          python - <<'PY'
-          import base64, subprocess, pathlib
-          from gh_only.jirum_manual_queue import older_html, COUPANG_KINDS
-          from gh_only.pipeline import enrich_posts
-          from gh_only.default_deal_automation import resolve_source
-          from gh_only.daangn_draft import normalized_title
-          from gh_only.coupang_partners_api import create_product_deeplink, issued_link_url
-          import gh_only.deal1 as deal1, json
-          original = deal1.match_store
-          def verbose(html,title,sale):
-              parts = [json.loads(x) for x in deal1.PUSH.findall(html)]
-              print("OBS layout",len(html),len(parts),[(q[0],len(q[1]),q[1][:12]) for q in parts if len(q)>1 and "productId" in str(q[1])])
-              return original(html,title,sale)
-          deal1.match_store = verbose
-          expected = {
-              101883: ('8GzBTtJ', '7038219542', '17396807631', '90834969766'),
-              101878: ('GJcv6YE', '7566747125', '24967111280', '91892104543'),
-              101879: ('8CkiZYa', '393797', '419034', '3000329474')}
-          posts = {x['source_message_id']:x for x in enrich_posts(older_html(101884), 40)}
-          pub = pathlib.Path('/tmp/link-receipt.pem')
-          pub.write_text("-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu1LSF85TYGB6LmzVsfoH\nH12Ef9KiWejvFUorp+21Q2C6oPLAYPCGaNRoBVo1Hm0c4hMOCU3/mC9NFHvTvQFc\n4C85L6s0s7rv5aBKm6+FeH/ZWDXZ5gcUatsBirQEs6znHGfCteESdX3Jwr5ePJwp\nV1Tfa3CXapU1ZPAR7PAgzVZsyQY6Nf8ZthFr5ypGcsUgD0QBBSfdJtLlwq7b5Q50\nY33MKWcA2OgZDQWj2lQ7iT7hHu/+7mr9hchq/VPiCygnQWHVKpAa21oWUAERxH0s\nr0pi5EeKurlnqJTQ4azBOhmN6iKx3MT3xK24w0pLK1Artwb06JlxyjuJMOTISZeJ\nxQIDAQAB\n-----END PUBLIC KEY-----\n")
-          ok = set()
-          for mid, (code, p, i, v) in expected.items():
-              deal = posts.get(mid, {})
-              print('CHECK',mid,deal.get('url_kind'),normalized_title(deal.get('source_text','')),deal.get('sale_price_krw'))
-              if deal.get('url_kind') not in COUPANG_KINDS or deal.get('original_purchase_url')!='https://hotdeal-site.deal1.workers.dev/c/'+code:
-                  continue
-              ids = resolve_source(deal)
-              print('LIVE',mid,ids)
-              if ids.get('status')!='EXACT_ITEM_IDENTIFIED' or (ids['product_id'],ids['item_id'],ids['vendor_item_id'])!=(p,i,v):
-                  continue
-              receipt = create_product_deeplink(ids)
-              link = receipt['partners_link']
-              assert issued_link_url(link) and receipt['official_link_issued'] and receipt['subid_requested'] is None
-              assert (receipt['product_id'],receipt['item_id'],receipt['vendor_item_id'])==(p,i,v)
-              encrypted = subprocess.check_output(['openssl','pkeyutl','-encrypt','-pubin','-inkey',str(pub),'-pkeyopt','rsa_padding_mode:oaep'],input=link.encode())
-              print('RESULT',mid,receipt['status'],base64.b64encode(encrypted).decode())
-              ok.add(link)
-          print('CHECK', len(ok), 'distinct verified links no_post=true')
-          assert len(ok)==3
-          PY
+      - name: Test Cloudflare trigger
+        run: node --test group-trigger-worker/index.test.mjs
+      - name: Test Telegram events, SKU selection, deeplink, and publication queues offline
+        run: python -m unittest gh_only.test_deal1 gh_only.test_pipeline gh_only.test_default_deal_automation gh_only.test_coupang_partners_api test_jirum_forward test_jirum_github_dispatch gh_only.test_jirum_manual_queue gh_only.test_naver_blog_jirum gh_only.test_lowchart_product_photo

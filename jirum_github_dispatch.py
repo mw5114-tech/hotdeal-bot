@@ -63,6 +63,9 @@ def coupang_event(post: dict) -> bool:
     for value in candidates:
         if not isinstance(value, str) or len(value) > 2048:
             continue
+        # Wake only for a product path. The runner checks the highlighted SKU.
+        if re.fullmatch(r"https://hotdeal-site\.deal1\.workers\.dev/c/[A-Za-z0-9_-]{5,64}", value):
+            return True
         try:
             parsed = urlsplit(value)
         except ValueError:

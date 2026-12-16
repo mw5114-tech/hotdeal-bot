@@ -22,7 +22,9 @@ const MAX_UPDATE_BYTES = 64 * 1024;
 export function isCoupangUrl(value) {
   if (typeof value !== "string" || value.length > 2048) return false;
   try {
-    const u = new URL(value.replace(/[),.，。\]]+$/u, ""));
+    const clean = value.replace(/[),.，。\]]+$/u, "");
+    if (/^https:\/\/hotdeal-site\.deal1\.workers\.dev\/c\/[A-Za-z0-9_-]{5,64}$/.test(clean)) return true;
+    const u = new URL(clean);
     return u.protocol === "https:" && COUPANG_HOSTS.has(u.hostname) &&
       u.username === "" && u.password === "";
   } catch {
