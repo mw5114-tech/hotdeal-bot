@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101521,
-  "pending": [
-    {
-      "id": 101521,
-      "source_message_id": 101521,
-      "source_post_url": "https://t.me/jirum/101521",
-      "original_purchase_url": "https://link.coupang.com/a/jv8b3ZYuOa",
-      "title": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 3개",
-      "source_text": "☆특가 9,060원\n크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv8b3ZYuOa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9060,
-      "posted_at_utc": "2026-12-16T01:23:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8139,6 +8128,10 @@
     "101511": {
       "url": "https://blog.naver.com/mw5114/224518491425",
       "at": "2026-12-16T01:00:59.061519+00:00"
+    },
+    "101521": {
+      "url": "https://blog.naver.com/mw5114/224518526440",
+      "at": "2026-12-16T01:25:40.296221+00:00"
     }
   },
   "skipped": {
@@ -10987,12 +10980,7 @@
       "at": "2026-12-16T00:55:40.847104+00:00"
     }
   },
-  "in_flight": {
-    "id": 101521,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49692414116",
-    "at": "2026-12-16T01:24:54.117315+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
