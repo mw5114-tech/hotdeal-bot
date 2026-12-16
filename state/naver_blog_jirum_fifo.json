@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101509,
-  "pending": [
-    {
-      "id": 101508,
-      "source_message_id": 101508,
-      "source_post_url": "https://t.me/jirum/101508",
-      "original_purchase_url": "https://link.coupang.com/a/jv5rQzpqYm",
-      "title": "브랜든 이불 압축 파우치 2매 세트, XXL+XXL, 라이트베이지",
-      "source_text": "👍대박 61,200원 (32.0% 할인)\n브랜든 이불 압축 파우치 2매 세트, XXL+XXL, 라이트베이지\n📌 가격 현황\n- 정상가: 90,000원\n- 할인: 28,800원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv5rQzpqYm\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 61200,
-      "posted_at_utc": "2026-12-16T00:45:17+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8131,6 +8120,10 @@
     "101506": {
       "url": "https://blog.naver.com/mw5114/224518468772",
       "at": "2026-12-16T00:44:16.744075+00:00"
+    },
+    "101508": {
+      "url": "https://blog.naver.com/mw5114/224518473906",
+      "at": "2026-12-16T00:48:19.770723+00:00"
     }
   },
   "skipped": {
@@ -10975,12 +10968,7 @@
       "at": "2026-12-16T00:38:24.172137+00:00"
     }
   },
-  "in_flight": {
-    "id": 101508,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49686445368",
-    "at": "2026-12-16T00:47:33.270416+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
