@@ -28,6 +28,13 @@ jobs:
           from gh_only.default_deal_automation import resolve_source
           from gh_only.daangn_draft import normalized_title
           from gh_only.coupang_partners_api import create_product_deeplink, issued_link_url
+          import gh_only.deal1 as deal1, json
+          original = deal1.match_store
+          def verbose(html,title,sale):
+              parts = [json.loads(x) for x in deal1.PUSH.findall(html)]
+              print("OBS layout",len(html),len(parts),[(q[0],len(q[1]),q[1][:12]) for q in parts if len(q)>1 and "productId" in str(q[1])])
+              return original(html,title,sale)
+          deal1.match_store = verbose
           expected = {
               101883: ('8GzBTtJ', '7038219542', '17396807631', '90834969766'),
               101878: ('GJcv6YE', '7566747125', '24967111280', '91892104543'),

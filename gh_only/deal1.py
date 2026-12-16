@@ -34,6 +34,9 @@ def _rows(html: str):
         part = json.loads(raw)
         if (isinstance(part, list) and len(part) == 2 and part[0] == 1
                 and isinstance(part[1], str)):
+            # A length-prefixed text record may end without a newline.
+            if re.match(r"[0-9a-f]+:[\[{]", part[1]):
+                chunks.append("\n")
             chunks.append(part[1])
     for line in "".join(chunks).split("\n"):
         key, _, payload = line.partition(":")
