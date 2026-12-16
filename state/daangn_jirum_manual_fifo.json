@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101776,
-  "pending": [
-    {
-      "id": 101776,
-      "source_post_url": "https://t.me/jirum/101776",
-      "original_purchase_url": "https://link.coupang.com/a/jwT2D2LiUK",
-      "source_text": "☆특가 12,050원\n상하목장 유기농 인증 마이리틀 플레인 요구르트 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwT2D2LiUK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:33:16+00:00",
-      "title": "상하목장 유기농 인증 마이리틀 플레인 요구르트 12개",
-      "sale_price_krw": 12050
-    }
-  ],
-  "in_flight": {
-    "id": 101776,
-    "status": "CLAIMED",
-    "run_id": "49797586086",
-    "at": "2026-12-16T12:35:52.124590+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1965,6 +1950,16 @@
       "vendor_item_id": "81384244544",
       "at": "2026-12-16T12:31:02.572811+00:00",
       "run_id": "49796950116"
+    },
+    "101776": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%83%81%ED%95%98%EB%AA%A9%EC%9E%A5-%EC%9C%A0%EA%B8%B0%EB%86%8D-%EC%9D%B8%EC%A6%9D-%EB%A7%88%EC%9D%B4%EB%A6%AC%ED%8B%80-%ED%94%8C%EB%A0%88%EC%9D%B8-%EC%9A%94%EA%B5%AC%EB%A5%B4%ED%8A%B8-85g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-P5aBQepP?from=write",
+      "posted_at_utc": "2026-12-16T12:33:16+00:00",
+      "product_id": "1758643416",
+      "item_id": "2995160272",
+      "vendor_item_id": null,
+      "at": "2026-12-16T12:36:12.014248+00:00",
+      "run_id": "49797586086"
     }
   },
   "skipped_non_coupang": 3788,
