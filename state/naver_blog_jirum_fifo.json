@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101513,
-  "pending": [
-    {
-      "id": 101510,
-      "source_message_id": 101510,
-      "source_post_url": "https://t.me/jirum/101510",
-      "original_purchase_url": "https://link.coupang.com/a/jv575PROTI",
-      "title": "유한락스 주방청소용, 600ml, 2개",
-      "source_text": "👍대박 5,030원 (31.0% 할인)\n유한락스 주방청소용, 600ml, 2개\n📌 가격 현황\n- 정상가: 7,290원\n- 할인: 2,260원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv575PROTI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5030,
-      "posted_at_utc": "2026-12-16T00:54:49+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797383108,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6899922757",
-          "item_id": "16591672952",
-          "vendor_item_id": "78141609134"
-        },
-        "run_id": "49688187667"
-      }
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11125,6 +11101,29 @@
         "run_id": "49688187667"
       },
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101510,
+      "source_message_id": 101510,
+      "source_post_url": "https://t.me/jirum/101510",
+      "original_purchase_url": "https://link.coupang.com/a/jv575PROTI",
+      "title": "유한락스 주방청소용, 600ml, 2개",
+      "source_text": "👍대박 5,030원 (31.0% 할인)\n유한락스 주방청소용, 600ml, 2개\n📌 가격 현황\n- 정상가: 7,290원\n- 할인: 2,260원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv575PROTI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5030,
+      "posted_at_utc": "2026-12-16T00:54:49+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797383532,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6899922757",
+          "item_id": "16591672952",
+          "vendor_item_id": "78141609134"
+        },
+        "run_id": "49689483421"
+      }
     }
   ],
   "naver_auth_block": {
