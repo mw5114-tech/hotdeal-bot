@@ -39,21 +39,23 @@ jobs:
                       print("OBS TRACK",token,len(track),re.findall(r'[a-zA-Z]{3,30}["=:]+',data)[:20],re.findall(r'(?:productId|itemId|vendorItemId|pageKey)["=: ]+(\d+)',data))
                   except Exception: print('OBS OPAQUE',token,len(track))
                   raw=op.open(u,timeout=15).read(500000).decode()
-                  s=html.unescape(raw).replace('\\"','"')
-                  results=list(re.finditer(r'"productId"\s*:\s*"?(\d+)',s))
-                  print("OBS STORE",token,len(results),[x[1] for x in results][:22])
-                  for j,m in enumerate(results[:25]):
-                      a=s[m.start()-100:m.end()+700]
-                      if j==0 or re.search("마더케이|코카콜라|마테차",a):
-                          print("OBS RECORD",j,re.sub(r'https?[^" ]+','<url>',a)[:780])
-                  print('OBS TITLES',[a[:70] for a in re.findall(r'"(?:productName|name|title)"\s*:\s*"([^"]+)"',s) if re.search('[가-힣]',a)][:30])
-                  break
-          PY
-      - name: Verify public product option titles without publishing
-        run: |
-          python - <<'PY'
-          from gh_only.lowchart_product_photo import lookup_exact_item_photo
-          for p,i,n in [("7566747125","24967111280","코카콜라 제로제로, 350ml, 24개"),("393797","419034","태양의마테차, 500ml, 24개"),("7038219542","17396807631","마더케이 디아 세탁세제 리필 무향, 1.7L, 1개")]:
-              x=lookup_exact_item_photo(dict(status="EXACT_ITEM_IDENTIFIED",product_id=p,item_id=i),n)
-              print('OBS LC',p,i,{k:x.get(k) for k in ('status','http_status','og_title','og_url','image_same_named_option')})
+                  print("OBS PAGE",token,len(raw),raw.count('__NEXT_DATA__'),raw.count('self.__next_f.push'),raw.count('"productId"'))
+                  def visit(x,path=''):
+                      if isinstance(x,list):
+                          for i,y in enumerate(x):visit(y,path+'/'+str(i))
+                      if isinstance(x,dict):
+                          if 'productId' in x and ('/0'==path[-2:] or x.get('isHighlighted')):
+                              print('OBS PICK',token,path,x.get('productId'),x.get('customName'),x.get('isHighlighted'),list(x.keys())[:45])
+                          for k,y in x.items():visit(y,path+'/'+k)
+                  for blob in re.findall(r'<script[^>]*>(.*?)</script>',raw,re.S):
+                      if blob.startswith('{'): 
+                          try: visit(json.loads(blob))
+                          except ValueError: pass
+                      if blob.startswith('self.__next_f.push('):
+                          q=json.loads(blob[19:-1])
+                          if len(q)>1 and isinstance(q[1],str) and 'productId' in q[1]:
+                              print('OBS NEXT',q[1][:22],len(q[1]))
+                              for l in q[1].splitlines():
+                                  try:visit(json.loads(l.split(':',1)[-1]))
+                                  except ValueError: pass
           PY
