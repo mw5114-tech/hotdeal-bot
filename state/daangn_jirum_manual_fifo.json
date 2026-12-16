@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101784,
-  "pending": [
-    {
-      "id": 101784,
-      "source_post_url": "https://t.me/jirum/101784",
-      "original_purchase_url": "https://link.coupang.com/a/jwUVMWcK72",
-      "source_text": "☆특가 5,070원 (28.0% 할인)\n프로쉬 제로 맨손 주방 세제, 500ml, 1개\n📌 가격 현황\n- 정상가: 7,042원\n- 할인: 1,972원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUVMWcK72\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:45:43+00:00",
-      "title": "프로쉬 제로 맨손 주방 세제, 500ml, 1개",
-      "sale_price_krw": 5070
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3608,6 +3598,28 @@
           "url_kind": "coupang_shortlink",
           "product_id": "9021887022",
           "item_id": "26453694649"
+        },
+        "run_id": "49800022571"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 101784,
+      "source_post_url": "https://t.me/jirum/101784",
+      "original_purchase_url": "https://link.coupang.com/a/jwUVMWcK72",
+      "source_text": "☆특가 5,070원 (28.0% 할인)\n프로쉬 제로 맨손 주방 세제, 500ml, 1개\n📌 가격 현황\n- 정상가: 7,042원\n- 할인: 1,972원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUVMWcK72\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T12:45:43+00:00",
+      "title": "프로쉬 제로 맨손 주방 세제, 500ml, 1개",
+      "sale_price_krw": 5070,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797425754,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "8403305258",
+          "item_id": "25438390029",
+          "vendor_item_id": "92431306002"
         },
         "run_id": "49800022571"
       },
