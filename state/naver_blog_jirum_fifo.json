@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101494,
+  "last_scanned_id": 101496,
   "pending": [
     {
       "id": 101494,
@@ -10951,6 +10951,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-16T00:13:51.617069+00:00"
+    },
+    "101473": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-16T00:28:09.196821+00:00"
     }
   },
   "in_flight": null,
@@ -10988,28 +10992,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101473,
-      "source_message_id": 101473,
-      "source_post_url": "https://t.me/jirum/101473",
-      "original_purchase_url": "https://link.coupang.com/a/jvZbLicese",
-      "title": "청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입",
-      "source_text": "☆특가 10,900원 (27.3% 할인)\n청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 4,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvZbLicese\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-15T23:17:41+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797377728,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8487204911",
-          "item_id": "24563157194"
-        },
-        "run_id": "49674123447"
-      }
-    },
     {
       "id": 101485,
       "source_message_id": 101485,
