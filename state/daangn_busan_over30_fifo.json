@@ -3,15 +3,6 @@
   "last_scanned_id": 101742,
   "pending": [
     {
-      "id": 101741,
-      "source_post_url": "https://t.me/jirum/101741",
-      "original_purchase_url": "https://link.coupang.com/a/jwLi2S4JtA",
-      "source_text": "☆특가 4,370원 (27.2% 할인)\n포카칩 오리온 황치즈, 60g\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,630원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwLi2S4JtA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T10:31:02+00:00",
-      "title": "포카칩 오리온 황치즈, 60g",
-      "sale_price_krw": 4370
-    },
-    {
       "id": 101742,
       "source_post_url": "https://t.me/jirum/101742",
       "original_purchase_url": "https://link.coupang.com/a/jwLkqnAaHc",
@@ -3534,6 +3525,28 @@
       "at": "2026-12-16T02:14:00.956211+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 101741,
+      "source_post_url": "https://t.me/jirum/101741",
+      "original_purchase_url": "https://link.coupang.com/a/jwLi2S4JtA",
+      "source_text": "☆특가 4,370원 (27.2% 할인)\n포카칩 오리온 황치즈, 60g\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,630원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwLi2S4JtA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T10:31:02+00:00",
+      "title": "포카칩 오리온 황치즈, 60g",
+      "sale_price_krw": 4370,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797417503,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "9702148649",
+          "item_id": "29028525542"
+        },
+        "run_id": "49775837507"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
