@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101784,
-  "pending": [],
+  "last_scanned_id": 101786,
+  "pending": [
+    {
+      "id": 101781,
+      "source_post_url": "https://t.me/jirum/101781",
+      "original_purchase_url": "https://link.coupang.com/a/jwUQAfg9xA",
+      "source_text": "☆특가 57,800원 (15.0% 할인)\n러쉬 수퍼 밀크 컨디셔닝 헤어 프라이머, 250g, 1개\n📌 가격 현황\n- 정상가: 68,000원\n- 할인: 10,200원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUQAfg9xA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T12:44:33+00:00",
+      "title": "러쉬 수퍼 밀크 컨디셔닝 헤어 프라이머, 250g, 1개",
+      "sale_price_krw": 57800,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797425518,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "5813838333",
+          "item_id": "10012029184",
+          "vendor_item_id": "77295037347"
+        },
+        "run_id": "49799778344"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -432,7 +455,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2712,
+  "skipped_non_coupang": 2714,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3607,28 +3630,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101781,
-      "source_post_url": "https://t.me/jirum/101781",
-      "original_purchase_url": "https://link.coupang.com/a/jwUQAfg9xA",
-      "source_text": "☆특가 57,800원 (15.0% 할인)\n러쉬 수퍼 밀크 컨디셔닝 헤어 프라이머, 250g, 1개\n📌 가격 현황\n- 정상가: 68,000원\n- 할인: 10,200원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUQAfg9xA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:44:33+00:00",
-      "title": "러쉬 수퍼 밀크 컨디셔닝 헤어 프라이머, 250g, 1개",
-      "sale_price_krw": 57800,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797425518,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "5813838333",
-          "item_id": "10012029184",
-          "vendor_item_id": "77295037347"
-        },
-        "run_id": "49799778344"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 101783,
       "source_post_url": "https://t.me/jirum/101783",
