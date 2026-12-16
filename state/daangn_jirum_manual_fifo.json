@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101768,
-  "pending": [
-    {
-      "id": 101768,
-      "source_post_url": "https://t.me/jirum/101768",
-      "original_purchase_url": "https://link.coupang.com/a/jwRceJFOk8",
-      "source_text": "☆특가 3,860원\n푸드팩토리 ONE CUP 샤인머스켓 + 사과\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwRceJFOk8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T11:53:27+00:00",
-      "title": "푸드팩토리 ONE CUP 샤인머스켓 + 사과",
-      "sale_price_krw": 3860
-    }
-  ],
-  "in_flight": {
-    "id": 101768,
-    "status": "CLAIMED",
-    "run_id": "49790422121",
-    "at": "2026-12-16T11:54:39.008324+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1915,6 +1900,16 @@
       "vendor_item_id": null,
       "at": "2026-12-16T11:49:07.184240+00:00",
       "run_id": "49789472325"
+    },
+    "101768": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%91%B8%EB%93%9C%ED%8C%A9%ED%86%A0%EB%A6%AC-ONE-CUP-%EC%83%A4%EC%9D%B8%EB%A8%B8%EC%8A%A4%EC%BC%93-%EC%82%AC%EA%B3%BC-150g-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dE394b0A?from=write",
+      "posted_at_utc": "2026-12-16T11:53:27+00:00",
+      "product_id": "8255572104",
+      "item_id": "23774164205",
+      "vendor_item_id": null,
+      "at": "2026-12-16T11:54:59.189182+00:00",
+      "run_id": "49790422121"
     }
   },
   "skipped_non_coupang": 3786,
