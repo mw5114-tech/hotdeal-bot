@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101539,
-  "pending": [
-    {
-      "id": 101539,
-      "source_message_id": 101539,
-      "source_post_url": "https://t.me/jirum/101539",
-      "original_purchase_url": "https://link.coupang.com/a/jwbGEApT7A",
-      "title": "크라운 크림블 순크림, 300g, 2개",
-      "source_text": "☆특가 6,540원\n크라운 크림블 순크림, 300g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwbGEApT7A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6540,
-      "posted_at_utc": "2026-12-16T02:12:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8143,6 +8132,10 @@
     "101521": {
       "url": "https://blog.naver.com/mw5114/224518526440",
       "at": "2026-12-16T01:25:40.296221+00:00"
+    },
+    "101539": {
+      "url": "https://blog.naver.com/mw5114/224518597886",
+      "at": "2026-12-16T02:14:51.170759+00:00"
     }
   },
   "skipped": {
@@ -11011,12 +11004,7 @@
       "at": "2026-12-16T02:13:37.145035+00:00"
     }
   },
-  "in_flight": {
-    "id": 101539,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49699576511",
-    "at": "2026-12-16T02:14:04.313076+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
