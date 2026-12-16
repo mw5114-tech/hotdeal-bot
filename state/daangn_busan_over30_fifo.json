@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101492,
-  "pending": [],
+  "last_scanned_id": 101494,
+  "pending": [
+    {
+      "id": 101494,
+      "source_post_url": "https://t.me/jirum/101494",
+      "original_purchase_url": "https://link.coupang.com/a/jv2VEpxzoa",
+      "source_text": "☆특가 8,920원\n던킨도너츠 대파크림치즈 팝콘, 15g, 30개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv2VEpxzoa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T00:10:02+00:00",
+      "title": "던킨도너츠 대파크림치즈 팝콘, 15g, 30개",
+      "sale_price_krw": 8920
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -421,7 +431,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2451,
+  "skipped_non_coupang": 2452,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
