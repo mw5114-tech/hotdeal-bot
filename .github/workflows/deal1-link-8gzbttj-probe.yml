@@ -27,7 +27,7 @@ jobs:
           op = build_opener(StopRedirect())
           for token in ('8GzBTtJ','GJcv6YE','8CkiZYa'):
               try:
-                  with op.open(Request("https://hotdeal-site.deal1.workers.dev/c/"+token),timeout=12) as r: print('OBS DIRECT',r.status)
+                  with op.open(Request("https://hotdeal-site.deal1.workers.dev/c/"+token,headers={"User-Agent":"Mozilla/5.0 (compatible; DealLinkDiagnostic/1.0)", "Accept":"text/html"}),timeout=12) as r: print('OBS DIRECT',r.status)
               except HTTPError as e:
                   u=e.headers.get("Location","")
                   if not u.startswith("https://influencers.coupang.com/s/besthotdeal?"):
@@ -47,21 +47,13 @@ jobs:
                       if j==0 or re.search("마더케이|코카콜라|마테차",a):
                           print("OBS RECORD",j,re.sub(r'https?[^" ]+','<url>',a)[:780])
                   print('OBS TITLES',[a[:70] for a in re.findall(r'"(?:productName|name|title)"\s*:\s*"([^"]+)"',s) if re.search('[가-힣]',a)][:30])
-                  if token=='8GzBTtJ': break
-          for x in enrich_posts(fetch_public_html(),40):
-              if 'workers.dev' in x['source_text'] or 'workers.dev' in str(x.get("original_purchase_url")):
-                  print("OBS TG",x['source_message_id'],x.get("original_purchase_url"),x['source_text'][:110].replace('\n','|'))
-          PY
-      - name: Check exact official search candidates
-        env:
-          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
-          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
+                  break
+                    PY
+      - name: Verify public product option titles without publishing
         run: |
           python - <<'PY'
-          from api_radar.collector import SEARCH, get_api, extract_rows
-          from urllib.parse import urlsplit,parse_qs
-          for k in ["마더케이 디아 세탁세제 리필 무향 1.7L 1개","코카콜라 제로제로 350ml 24개","태양의마테차 500ml 24개"]:
-              for x in extract_rows(get_api(SEARCH,{"keyword":k,"limit":10}))[:6]:
-                  u=urlsplit(x.get("productUrl",""))
-                  print("OBS SEARCH",x.get("productName","")[:120],x.get("productPrice"),x.get("productId"),u.hostname,u.path[:30],parse_qs(u.query).get("itemId"),parse_qs(u.query).get("vendorItemId"))
+          from gh_only.lowchart_product_photo import lookup_exact_item_photo
+          for p,i,n in [("7566747125","24967111280","코카콜라 제로제로, 350ml, 24개"),("393797","419034","태양의마테차, 500ml, 24개"),("7038219542","17396807631","마더케이 디아 세탁세제 리필 무향, 1.7L, 1개")]:
+              x=lookup_exact_item_photo(dict(status="EXACT_ITEM_IDENTIFIED",product_id=p,item_id=i),n)
+              print('OBS LC',p,i,{k:x.get(k) for k in ('status','http_status','og_title','og_url','image_same_named_option')})
           PY
