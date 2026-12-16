@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101508,
-  "pending": [],
+  "last_scanned_id": 101509,
+  "pending": [
+    {
+      "id": 101505,
+      "source_post_url": "https://t.me/jirum/101505",
+      "original_purchase_url": "https://link.coupang.com/a/jv4ZZcTm0G",
+      "source_text": "👍대박 7,730원 (32.0% 할인)\n메디힐 당근 수분 진정 패드 250ml, 60매입, 1개\n📌 가격 현황\n- 정상가: 11,368원\n- 할인: 3,638원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv4ZZcTm0G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T00:39:00+00:00",
+      "title": "메디힐 당근 수분 진정 패드 250ml, 60매입, 1개",
+      "sale_price_krw": 7730,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797382040,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "7750283645",
+          "item_id": "20874386482",
+          "vendor_item_id": "87941656353"
+        },
+        "run_id": "49685494943"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -421,7 +444,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2460,
+  "skipped_non_coupang": 2461,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3465,29 +3488,6 @@
       "at": "2026-12-16T00:46:41.001481+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101505,
-      "source_post_url": "https://t.me/jirum/101505",
-      "original_purchase_url": "https://link.coupang.com/a/jv4ZZcTm0G",
-      "source_text": "👍대박 7,730원 (32.0% 할인)\n메디힐 당근 수분 진정 패드 250ml, 60매입, 1개\n📌 가격 현황\n- 정상가: 11,368원\n- 할인: 3,638원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv4ZZcTm0G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T00:39:00+00:00",
-      "title": "메디힐 당근 수분 진정 패드 250ml, 60매입, 1개",
-      "sale_price_krw": 7730,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797382040,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7750283645",
-          "item_id": "20874386482",
-          "vendor_item_id": "87941656353"
-        },
-        "run_id": "49685494943"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
