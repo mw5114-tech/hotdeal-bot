@@ -1,4 +1,4 @@
-name: Deal1 | storefront matching diagnostics (no publication)
+name: Deal1 | exact option and official API (no publication)
 on:
   push:
     branches: ['diagnostic/deal1-link-8GzBTtJ']
@@ -15,47 +15,43 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Public product fields
+
+      - name: Verify three Telegram messages and issue official links
+        env:
+          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
+          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
         run: |
           python - <<'PY'
-          from urllib.request import Request, build_opener
-          from urllib.error import HTTPError
-          from urllib.parse import urlsplit,parse_qs
-          from gh_only.shortlink_probe import StopRedirect
-          from gh_only.pipeline import fetch_public_html,enrich_posts
-          import re,json,base64,html
-          op = build_opener(StopRedirect())
-          for token in ('8GzBTtJ','GJcv6YE','8CkiZYa'):
-              try:
-                  with op.open(Request("https://hotdeal-site.deal1.workers.dev/c/"+token,headers={"User-Agent":"Mozilla/5.0 (compatible; DealLinkDiagnostic/1.0)", "Accept":"text/html"}),timeout=12) as r: print('OBS DIRECT',r.status)
-              except HTTPError as e:
-                  u=e.headers.get("Location","")
-                  if not u.startswith("https://influencers.coupang.com/s/besthotdeal?"):
-                      print("OBS OTHER",e.code,urlsplit(u).hostname)
-                      continue
-                  track=parse_qs(urlsplit(u).query)['track'][0]
-                  try:
-                      data=base64.urlsafe_b64decode(track+'===').decode()
-                      print("OBS TRACK",token,len(track),re.findall(r'[a-zA-Z]{3,30}["=:]+',data)[:20],re.findall(r'(?:productId|itemId|vendorItemId|pageKey)["=: ]+(\d+)',data))
-                  except Exception: print('OBS OPAQUE',token,len(track))
-                  raw=op.open(u,timeout=15).read(500000).decode()
-                  print("OBS PAGE",token,len(raw),raw.count('__NEXT_DATA__'),raw.count('self.__next_f.push'),raw.count('"productId"'))
-                  def visit(x,path=''):
-                      if isinstance(x,list):
-                          for i,y in enumerate(x):visit(y,path+'/'+str(i))
-                      if isinstance(x,dict):
-                          if 'productId' in x and ('/0'==path[-2:] or x.get('isHighlighted')):
-                              print('OBS PICK',token,path,x.get('productId'),x.get('customName'),x.get('isHighlighted'),list(x.keys())[:45])
-                          for k,y in x.items():visit(y,path+'/'+k)
-                  for blob in re.findall(r'<script[^>]*>(.*?)</script>',raw,re.S):
-                      if blob.startswith('{'): 
-                          try: visit(json.loads(blob))
-                          except ValueError: pass
-                      if blob.startswith('self.__next_f.push('):
-                          q=json.loads(blob[19:-1])
-                          if len(q)>1 and isinstance(q[1],str) and 'productId' in q[1]:
-                              print('OBS NEXT',q[1][:22],len(q[1]))
-                              for l in q[1].splitlines():
-                                  try:visit(json.loads(l.split(':',1)[-1]))
-                                  except ValueError: pass
+          import base64, subprocess, pathlib
+          from gh_only.jirum_manual_queue import older_html, COUPANG_KINDS
+          from gh_only.pipeline import enrich_posts
+          from gh_only.default_deal_automation import resolve_source
+          from gh_only.daangn_draft import normalized_title
+          from gh_only.coupang_partners_api import create_product_deeplink, issued_link_url
+          expected = {
+              101883: ('8GzBTtJ', '7038219542', '17396807631', '90834969766'),
+              101878: ('GJcv6YE', '7566747125', '24967111280', '91892104543'),
+              101879: ('8CkiZYa', '393797', '419034', '3000329474')}
+          posts = {x['source_message_id']:x for x in enrich_posts(older_html(101884), 40)}
+          pub = pathlib.Path('/tmp/link-receipt.pem')
+          pub.write_text("-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu1LSF85TYGB6LmzVsfoH\nH12Ef9KiWejvFUorp+21Q2C6oPLAYPCGaNRoBVo1Hm0c4hMOCU3/mC9NFHvTvQFc\n4C85L6s0s7rv5aBKm6+FeH/ZWDXZ5gcUatsBirQEs6znHGfCteESdX3Jwr5ePJwp\nV1Tfa3CXapU1ZPAR7PAgzVZsyQY6Nf8ZthFr5ypGcsUgD0QBBSfdJtLlwq7b5Q50\nY33MKWcA2OgZDQWj2lQ7iT7hHu/+7mr9hchq/VPiCygnQWHVKpAa21oWUAERxH0s\nr0pi5EeKurlnqJTQ4azBOhmN6iKx3MT3xK24w0pLK1Artwb06JlxyjuJMOTISZeJ\nxQIDAQAB\n-----END PUBLIC KEY-----\n")
+          ok = set()
+          for mid, (code, p, i, v) in expected.items():
+              deal = posts.get(mid, {})
+              print('CHECK',mid,deal.get('url_kind'),normalized_title(deal.get('source_text','')),deal.get('sale_price_krw'))
+              if deal.get('url_kind') not in COUPANG_KINDS or deal.get('original_purchase_url')!='https://hotdeal-site.deal1.workers.dev/c/'+code:
+                  continue
+              ids = resolve_source(deal)
+              print('LIVE',mid,ids)
+              if ids.get('status')!='EXACT_ITEM_IDENTIFIED' or (ids['product_id'],ids['item_id'],ids['vendor_item_id'])!=(p,i,v):
+                  continue
+              receipt = create_product_deeplink(ids)
+              link = receipt['partners_link']
+              assert issued_link_url(link) and receipt['official_link_issued'] and receipt['subid_requested'] is None
+              assert (receipt['product_id'],receipt['item_id'],receipt['vendor_item_id'])==(p,i,v)
+              encrypted = subprocess.check_output(['openssl','pkeyutl','-encrypt','-pubin','-inkey',str(pub),'-pkeyopt','rsa_padding_mode:oaep'],input=link.encode())
+              print('RESULT',mid,receipt['status'],base64.b64encode(encrypted).decode())
+              ok.add(link)
+          print('CHECK', len(ok), 'distinct verified links no_post=true')
+          assert len(ok)==3
           PY

@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib import error, request
 from urllib.parse import urlsplit
 
-from gh_only.pipeline import enrich_posts, fetch_public_html, read_public_telegram_html
+from gh_only.pipeline import COUPANG_KINDS, enrich_posts, fetch_public_html, read_public_telegram_html
 from gh_only.daangn_editor_probe import read_one_draft
 from gh_only.official_link_receipts import load_receipt
 
@@ -43,7 +43,6 @@ FIFO_ARCHIVE_TRIGGER_BYTES = 500_000
 FIFO_ARCHIVE_KEEP_SOURCE_IDS = 500
 FIFO_ARCHIVE_KEEP_SECONDS = 48 * 60 * 60
 FIFO_ARCHIVE_PINNED_IDS = frozenset((94737, 94738, 94743, 94744, 94986, 94987, 94988, 94989, 94990))
-COUPANG_KINDS = frozenset(("coupang_shortlink", "coupang_product"))
 DRAFT_DIR = Path("jirum-manual-one-draft")
 # Avoid GitHub 15-minute job cancellation during a live post. A subsequent
 # scheduled run resumes any remaining backlog without ever replaying a post.
