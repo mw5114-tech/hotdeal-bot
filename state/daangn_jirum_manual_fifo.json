@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101495,
+  "last_scanned_id": 101496,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -1842,7 +1842,7 @@
       "run_id": "49674615888"
     }
   },
-  "skipped_non_coupang": 3532,
+  "skipped_non_coupang": 3533,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2130,6 +2130,13 @@
       "source_title": "포트메리온 보타닉가든 스케치북 쿠페 중접시 22.4cm 코튼플라워",
       "posted_at_utc": "2026-12-15T15:05:06+00:00",
       "at": "2026-12-15T19:34:50.695627+00:00"
+    },
+    "101473": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101473",
+      "source_title": "청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입",
+      "posted_at_utc": "2026-12-15T23:17:41+00:00",
+      "at": "2026-12-16T00:28:03.392745+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3352,27 +3359,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101473,
-      "source_post_url": "https://t.me/jirum/101473",
-      "original_purchase_url": "https://link.coupang.com/a/jvZbLicese",
-      "source_text": "☆특가 10,900원 (27.3% 할인)\n청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 4,100원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jvZbLicese\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-15T23:17:41+00:00",
-      "title": "청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입",
-      "sale_price_krw": 10900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797377512,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "8487204911",
-          "item_id": "24563157194"
-        },
-        "run_id": "49673578684"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
