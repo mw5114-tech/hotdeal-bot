@@ -23,7 +23,7 @@ jobs:
           import json, re
           from html.parser import HTMLParser
           from urllib import request, error
-          from urllib.parse import urlsplit, urljoin, parse_qs
+          from urllib.parse import urlsplit, urljoin, parse_qs, urldefrag
           from pathlib import Path
           from gh_only.shortlink_probe import StopRedirect
           source = "https://hotdeal-site.deal1.workers.dev/c/8GzBTtJ"
@@ -80,7 +80,9 @@ jobs:
                   target = res.headers.get("Location")
                   print("HOP " + str(hop) + " HOST=" + p.hostname + " HTTP=" + str(code))
                   if 300 <= code < 400 and target:
-                      url = urljoin(url, target)
+                      url = urldefrag(urljoin(url, target)).url
+                      t = urlsplit(url)
+                      print("REDIRECT_TARGET scheme=" + t.scheme + " host=" + str(t.hostname) + " path=" + t.path[:200] + " query_keys=" + ",".join(sorted(parse_qs(t.query))))
                       continue
                   if code != 200:
                       raise SystemExit("REDIRECT_UNAVAILABLE_HTTP_" + str(code))
