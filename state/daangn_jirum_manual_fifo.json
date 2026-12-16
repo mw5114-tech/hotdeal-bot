@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101782,
-  "pending": [
-    {
-      "id": 101782,
-      "source_post_url": "https://t.me/jirum/101782",
-      "original_purchase_url": "https://link.coupang.com/a/jwUTp7cd9U",
-      "source_text": "❤️초대박 5,940원 (42.0% 할인)\n강아지 치석제거기구 애견 치석제거기구 강아지 나노 일회용 칫솔, 흰색, 2개\n📌 가격 현황\n- 정상가: 10,241원\n- 할인: 4,301원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUTp7cd9U\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:45:11+00:00",
-      "title": "강아지 치석제거기구 애견 치석제거기구 강아지 나노 일회용 칫솔, 흰색, 2개",
-      "sale_price_krw": 5940
-    }
-  ],
-  "in_flight": {
-    "id": 101782,
-    "status": "CLAIMED",
-    "run_id": "49799778344",
-    "at": "2026-12-16T12:48:03.331457+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1975,6 +1960,16 @@
       "vendor_item_id": null,
       "at": "2026-12-16T12:36:12.014248+00:00",
       "run_id": "49797586086"
+    },
+    "101782": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%95%EC%95%84%EC%A7%80-%EC%B9%98%EC%84%9D%EC%A0%9C%EA%B1%B0%EA%B8%B0%EA%B5%AC-%EC%95%A0%EA%B2%AC-%EC%B9%98%EC%84%9D%EC%A0%9C%EA%B1%B0%EA%B8%B0%EA%B5%AC-%EA%B0%95%EC%95%84%EC%A7%80-%EB%82%98%EB%85%B8-%EC%9D%BC%ED%9A%8C%EC%9A%A9-%EC%B9%AB%EC%86%94-40%ED%95%A0%EC%9D%B8-Aqqnx8RA?from=write",
+      "posted_at_utc": "2026-12-16T12:45:11+00:00",
+      "product_id": "9562939276",
+      "item_id": "28538252665",
+      "vendor_item_id": "95483251493",
+      "at": "2026-12-16T12:48:25.142056+00:00",
+      "run_id": "49799778344"
     }
   },
   "skipped_non_coupang": 3791,
