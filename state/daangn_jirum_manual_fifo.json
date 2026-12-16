@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101521,
-  "pending": [
-    {
-      "id": 101521,
-      "source_post_url": "https://t.me/jirum/101521",
-      "original_purchase_url": "https://link.coupang.com/a/jv8b3ZYuOa",
-      "source_text": "☆특가 9,060원\n크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 3개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv8b3ZYuOa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T01:23:42+00:00",
-      "title": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 3개",
-      "sale_price_krw": 9060
-    }
-  ],
-  "in_flight": {
-    "id": 101521,
-    "status": "CLAIMED",
-    "run_id": "49692414116",
-    "at": "2026-12-16T01:24:51.282295+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1885,6 +1870,16 @@
       "vendor_item_id": "91466431181",
       "at": "2026-12-16T00:57:51.304979+00:00",
       "run_id": "49687998459"
+    },
+    "101521": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A6%AC%EC%98%A4-%EB%8D%B4%ED%8B%B0%EB%A9%94%EC%9D%B4%ED%8A%B8-%EC%8B%9C%EC%A6%8C2-%EC%B4%88%EA%B7%B9%EC%84%B8%EB%AA%A8-%EC%B9%AB%EC%86%94-10%EA%B0%9C%EC%9E%85-3%EA%B0%9C-20%ED%95%A0%EC%9D%B8-AO3n3bOA?from=write",
+      "posted_at_utc": "2026-12-16T01:23:42+00:00",
+      "product_id": "295455246",
+      "item_id": "3539683879",
+      "vendor_item_id": null,
+      "at": "2026-12-16T01:25:08.777083+00:00",
+      "run_id": "49692414116"
     }
   },
   "skipped_non_coupang": 3547,
