@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101776,
+  "last_scanned_id": 101777,
   "pending": [
     {
       "id": 101775,
@@ -22,6 +22,16 @@
       "source_text": "☆특가 12,050원\n상하목장 유기농 인증 마이리틀 플레인 요구르트 12개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwT2D2LiUK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 12050,
       "posted_at_utc": "2026-12-16T12:33:16+00:00"
+    },
+    {
+      "id": 101777,
+      "source_message_id": 101777,
+      "source_post_url": "https://t.me/jirum/101777",
+      "original_purchase_url": "https://link.coupang.com/a/jwUeN8qw20",
+      "title": "해태제과 에이스 과자, 364g, 2개",
+      "source_text": "☆특가 5,840원 (12.8% 할인)\n해태제과 에이스 과자, 364g, 2개\n📌 가격 현황\n- 정상가: 6,700원\n- 할인: 860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUeN8qw20\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5840,
+      "posted_at_utc": "2026-12-16T12:36:01+00:00"
     }
   ],
   "published": {
@@ -11060,6 +11070,14 @@
     "101742": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-16T11:35:01.765178+00:00"
+    },
+    "101757": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-16T12:37:11.821833+00:00"
+    },
+    "101758": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-16T12:37:11.821843+00:00"
     }
   },
   "in_flight": null,
@@ -11096,52 +11114,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101757,
-      "source_message_id": 101757,
-      "source_post_url": "https://t.me/jirum/101757",
-      "original_purchase_url": "https://link.coupang.com/a/jwPOYwECyq",
-      "title": "바담바담 길동 쭈꾸미볶음 매운맛 300g",
-      "source_text": "☆특가 6,690원\n바담바담 길동 쭈꾸미볶음 매운맛 300g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwPOYwECyq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6690,
-      "posted_at_utc": "2026-12-16T11:34:13+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797421859,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6773535561",
-          "item_id": "15910417180"
-        },
-        "run_id": "49788801324"
-      }
-    },
-    {
-      "id": 101758,
-      "source_message_id": 101758,
-      "source_post_url": "https://t.me/jirum/101758",
-      "original_purchase_url": "https://link.coupang.com/a/jwPRaqMhSS",
-      "title": "고급진 냉장 양념 돼지갈비 1kg(500g×2팩)",
-      "source_text": "☆특가 12,290원\n고급진 냉장 양념 돼지갈비 1kg(500g×2팩)\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwPRaqMhSS\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12290,
-      "posted_at_utc": "2026-12-16T11:34:42+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797421917,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7320394171",
-          "item_id": "18774042799"
-        },
-        "run_id": "49788801324"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
