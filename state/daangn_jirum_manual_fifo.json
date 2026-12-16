@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101774,
-  "pending": [
-    {
-      "id": 101774,
-      "source_post_url": "https://t.me/jirum/101774",
-      "original_purchase_url": "https://link.coupang.com/a/jwTzk5EBVt",
-      "source_text": "👍대박 9,970원 (39.0% 할인)\n백설 권성준셰프 꽃게 로제 파스타소스, 430g, 3개\n📌 가격 현황\n- 정상가: 16,344원\n- 할인: 6,374원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwTzk5EBVt\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:26:39+00:00",
-      "title": "백설 권성준셰프 꽃게 로제 파스타소스, 430g, 3개",
-      "sale_price_krw": 9970
-    }
-  ],
-  "in_flight": {
-    "id": 101774,
-    "status": "CLAIMED",
-    "run_id": "49796462222",
-    "at": "2026-12-16T12:28:00.597453+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1945,6 +1930,16 @@
       "vendor_item_id": "3253914992",
       "at": "2026-12-16T12:26:56.417822+00:00",
       "run_id": "49796205065"
+    },
+    "101774": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B1%EC%84%A4-%EA%B6%8C%EC%84%B1%EC%A4%80%EC%85%B0%ED%94%84-%EA%BD%83%EA%B2%8C-%EB%A1%9C%EC%A0%9C-%ED%8C%8C%EC%8A%A4%ED%83%80%EC%86%8C%EC%8A%A4-430g-3%EA%B0%9C-40%ED%95%A0%EC%9D%B8-jvOoK8YA?from=write",
+      "posted_at_utc": "2026-12-16T12:26:39+00:00",
+      "product_id": "9730595088",
+      "item_id": "29118419440",
+      "vendor_item_id": "96042865596",
+      "at": "2026-12-16T12:28:19.260596+00:00",
+      "run_id": "49796462222"
     }
   },
   "skipped_non_coupang": 3788,
