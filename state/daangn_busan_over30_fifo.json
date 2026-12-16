@@ -1,7 +1,29 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101777,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101775,
+      "source_post_url": "https://t.me/jirum/101775",
+      "original_purchase_url": "https://link.coupang.com/a/jwTZ6mqEjA",
+      "source_text": "☆특가 5,550원\n닥터유 다이제 초코, 312g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwTZ6mqEjA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T12:32:42+00:00",
+      "title": "닥터유 다이제 초코, 312g, 2개",
+      "sale_price_krw": 5550,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797424799,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6671403125",
+          "item_id": "15655755855"
+        },
+        "run_id": "49797586086"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3594,28 +3616,6 @@
       "at": "2026-12-16T12:35:52.990191+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101775,
-      "source_post_url": "https://t.me/jirum/101775",
-      "original_purchase_url": "https://link.coupang.com/a/jwTZ6mqEjA",
-      "source_text": "☆특가 5,550원\n닥터유 다이제 초코, 312g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwTZ6mqEjA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:32:42+00:00",
-      "title": "닥터유 다이제 초코, 312g, 2개",
-      "sale_price_krw": 5550,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797424799,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6671403125",
-          "item_id": "15655755855"
-        },
-        "run_id": "49797586086"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
