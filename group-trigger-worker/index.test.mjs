@@ -42,6 +42,16 @@ function createEnv() {
   } };
 }
 
+test("only Deal1 product links wake the queue", () => {
+  const url = "https://hotdeal-site.deal1.workers.dev/c/8GzBTtJ";
+  assert.equal(containsCoupang({caption: "📦 특가 바로가기\n" + url}), true);
+  assert.equal(containsCoupang({entities: [{type: "text_link", url}]}), true);
+  for (const bad of [url.replace("/c/8GzBTtJ", "/?from=tg"), url + "?other=1",
+      url.replace(".dev/", ".dev.evil/"), url.replace("https:", "http:")]) {
+    assert.equal(containsCoupang({text: bad}), false);
+  }
+});
+
 test("exact Coupang host is accepted, lookalike or HTTP host is rejected", () => {
   for (const val of [
     "https://link.coupang.com/a/xyz?x=1",

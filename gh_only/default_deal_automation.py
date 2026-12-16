@@ -16,7 +16,7 @@ import re
 from urllib import request, error
 from urllib.parse import parse_qs, urlsplit
 
-from gh_only.pipeline import enrich_posts, fetch_public_html, identify_url
+from gh_only.pipeline import COUPANG_KINDS, enrich_posts, fetch_public_html, identify_url
 from gh_only.daangn_draft import normalized_title
 from gh_only.shortlink_probe import one_hop, StopRedirect
 from gh_only.lowchart_price_reference import fetch_one, build_url
@@ -73,6 +73,19 @@ def resolve_identity(link: str) -> dict:
             and isinstance(i, str) and i.isdigit()):
         return {**identity, "status": "EXACT_ITEM_ID_MISSING"}
     return {**identity, "status": "EXACT_ITEM_IDENTIFIED"}
+
+
+def resolve_source(deal: dict) -> dict:
+    link = deal.get("original_purchase_url") or ""
+    if identify_url(link)["url_kind"] != "deal1_product":
+        return resolve_identity(link)
+    from gh_only.deal1 import resolve_deal1
+    title = normalized_title(deal.get("source_text") or "")
+    result = resolve_deal1(link, title, deal.get("sale_price_krw"))
+    print("DEAL1_MATCH " + json.dumps({
+        "source_id": deal.get("source_message_id"), **result,
+    }, ensure_ascii=False))
+    return result
 
 
 class UnresolvedSourceIdentity(RuntimeError):
@@ -235,7 +248,12 @@ def enrich_deal(deal: dict, output_dir: Path,
     from gh_only.lowchart_deferred import DeferredLowchart, enabled as deferred_enabled, exact_identity
     retry_marker = deal.get("lowchart_retry") if deferred_enabled() else None
     cache_only = bool(retry_marker and retry_marker["phase"] == "cache")
-    identity = exact_identity(retry_marker["identity"]) if retry_marker else resolver(link)
+    if retry_marker:
+        identity = exact_identity(retry_marker["identity"])
+    elif resolver is resolve_identity:
+        identity = resolve_source(deal)
+    else:
+        identity = resolver(link)
     # Only production resolver: injected/offline resolvers remain network-free.
     if (resolver is resolve_identity and identity.get("status") == "EXACT_ITEM_ID_MISSING"):
         from gh_only.lowchart_option_recovery import recover_identity
@@ -928,7 +946,7 @@ def main():
     evidence = enrich_posts(fetch_public_html(), max_posts=args.max_source_posts)
     # Latest viable Coupang post only; explicit one metadata lookup per run.
     eligible = [d for d in reversed(evidence)
-                if d.get("url_kind") in ("coupang_shortlink", "coupang_product")
+                if d.get("url_kind") in COUPANG_KINDS
                 and isinstance(d.get("sale_price_krw"), int)
                 and d["sale_price_krw"] > 0]
     selected = next(

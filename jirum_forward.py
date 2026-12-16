@@ -44,6 +44,9 @@ def valid_product_url(value):
     return value
 
 
+DEAL1_PRODUCT = re.compile(r"https://hotdeal-site\.deal1\.workers\.dev/c/[A-Za-z0-9_-]{5,64}")
+
+
 def coupang_purchase_url(value):
     """Only actual HTTPS Coupang product or affiliate short URLs."""
     value = valid_product_url(value)
@@ -73,6 +76,13 @@ def choose_product_link(text, links):
             options.append(safe)
     visible_urls = [valid_product_url(m.group(0).rstrip(").,，。")) for m in URL_PATTERN.finditer(text)]
     visible_urls = [u for u in visible_urls if u]
+    # Never pair a Deal1 title with another visible/hidden purchase link.
+    # The real-time feed (?from=tg) is not a product.
+    links_seen = set(options + visible_urls)
+    wrapped = {u for u in links_seen if DEAL1_PRODUCT.fullmatch(u)}
+    if wrapped:
+        others = links_seen - wrapped - {"https://hotdeal-site.deal1.workers.dev/?from=tg"}
+        return next(iter(wrapped)) if len(wrapped) == 1 and not others else None
     # The new format includes a second real-time deals URL. Prefer the actual
     # Coupang href, not its wrapped display text, and refuse multiple products.
     coupang = list(dict.fromkeys(u for u in options if coupang_purchase_url(u)))
