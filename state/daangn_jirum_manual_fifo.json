@@ -1,29 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101778,
-  "pending": [
-    {
-      "id": 101777,
-      "source_post_url": "https://t.me/jirum/101777",
-      "original_purchase_url": "https://link.coupang.com/a/jwUeN8qw20",
-      "source_text": "☆특가 5,840원 (12.8% 할인)\n해태제과 에이스 과자, 364g, 2개\n📌 가격 현황\n- 정상가: 6,700원\n- 할인: 860원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwUeN8qw20\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:36:01+00:00",
-      "title": "해태제과 에이스 과자, 364g, 2개",
-      "sale_price_krw": 5840,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797424997,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "9344091449",
-          "item_id": "25322843153"
-        },
-        "run_id": "49798142410"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3517,6 +3495,12 @@
       "source_post_url": "https://t.me/jirum/101775",
       "source_title": "닥터유 다이제 초코, 312g, 2개",
       "at": "2026-12-16T12:35:18.236826+00:00"
+    },
+    "101777": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/101777",
+      "source_title": "해태제과 에이스 과자, 364g, 2개",
+      "at": "2026-12-16T12:45:03.308373+00:00"
     }
   },
   "single_test_repost_20261103": {
