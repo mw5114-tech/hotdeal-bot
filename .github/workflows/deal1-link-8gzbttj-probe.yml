@@ -48,7 +48,7 @@ jobs:
                           print("OBS RECORD",j,re.sub(r'https?[^" ]+','<url>',a)[:780])
                   print('OBS TITLES',[a[:70] for a in re.findall(r'"(?:productName|name|title)"\s*:\s*"([^"]+)"',s) if re.search('[가-힣]',a)][:30])
                   break
-                    PY
+          PY
       - name: Verify public product option titles without publishing
         run: |
           python - <<'PY'
