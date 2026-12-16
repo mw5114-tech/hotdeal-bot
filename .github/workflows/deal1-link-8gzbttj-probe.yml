@@ -1,0 +1,133 @@
+name: Diagnostic | Deal1 link conversion (NO POST)
+on:
+  push:
+    branches: ['diagnostic/deal1-link-8GzBTtJ']
+    paths:
+      - '.github/workflows/deal1-link-8gzbttj-probe.yml'
+permissions:
+  contents: read
+jobs:
+  resolve-and-issue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Resolve public redirect only (no secrets)
+        run: |
+          python - <<'PY'
+          import json, re
+          from html.parser import HTMLParser
+          from urllib import request, error
+          from urllib.parse import urlsplit, urljoin, parse_qs
+          from pathlib import Path
+          from gh_only.shortlink_probe import StopRedirect
+          source = "https://hotdeal-site.deal1.workers.dev/c/8GzBTtJ"
+          hosts = {"hotdeal-site.deal1.workers.dev", "www.coupang.com", "m.coupang.com", "coupang.com", "link.coupang.com", "coupa.ng"}
+          def checked(url):
+              p = urlsplit(url)
+              return p.scheme == "https" and p.hostname in hosts and not p.username and not p.password and p.port in (None, 443) and not p.fragment
+          def identity(url):
+              p = urlsplit(url)
+              q = parse_qs(p.query)
+              match = re.fullmatch(r"/vp/products/(\d+)/?", p.path)
+              pid = match.group(1) if match and p.hostname in {"www.coupang.com", "coupang.com", "m.coupang.com"} else None
+              def get(k):
+                  v = q.get(k, [])
+                  return v[0] if len(v) == 1 and re.fullmatch(r"[1-9][0-9]{4,20}", v[0]) else None
+              if p.hostname == "link.coupang.com" and p.path == "/re/AFFSDP":
+                  pid = get("pageKey")
+              if pid:
+                  return {"status": "EXACT_ITEM_IDENTIFIED" if get("itemId") else "PRODUCT_ONLY", "product_id": pid, "item_id": get("itemId"), "vendor_item_id": get("vendorItemId")}
+          class Targets(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.links = []; self.refresh = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "meta" and a.get("http-equiv", "").lower() == "refresh":
+                      m = re.search(r"url\s*=\s*(.+)", a.get("content", ""), re.I)
+                      if m: self.refresh.append(m.group(1).strip(" \"'"))
+                  if tag == "a" and a.get("href"):
+                      self.links.append(a["href"])
+          opener = request.build_opener(StopRedirect())
+          seen = set(); url = source
+          for hop in range(6):
+              if not checked(url) or url in seen:
+                  raise SystemExit("UNTRUSTED_OR_LOOP_REDIRECT")
+              seen.add(url)
+              found = identity(url)
+              if found:
+                  print("RESOLVED_IDENTITY " + json.dumps(found))
+                  Path("deal1-probe-identity.json").write_text(json.dumps(found))
+                  break
+              p = urlsplit(url)
+              if p.hostname == "hotdeal-site.deal1.workers.dev" and not re.fullmatch(r"/c/[A-Za-z0-9_-]+", p.path):
+                  raise SystemExit("UNEXPECTED_WRAPPER_PATH")
+              if p.hostname == "link.coupang.com" and not re.fullmatch(r"/a/[A-Za-z0-9_-]+/?", p.path):
+                  raise SystemExit("UNEXPECTED_COUPANG_PATH")
+              if p.hostname in {"www.coupang.com", "coupang.com", "m.coupang.com"}:
+                  raise SystemExit("NO_PRODUCT_ID_IN_REDIRECT")
+              try:
+                  res = opener.open(request.Request(url, headers={"User-Agent":"Mozilla/5.0 (compatible; DealLinkDiagnostic/1.0)", "Accept":"text/html"}), timeout=18)
+              except error.HTTPError as exc:
+                  res = exc
+              with res:
+                  code = res.code
+                  target = res.headers.get("Location")
+                  print("HOP " + str(hop) + " HOST=" + p.hostname + " HTTP=" + str(code))
+                  if 300 <= code < 400 and target:
+                      url = urljoin(url, target)
+                      continue
+                  if code != 200:
+                      raise SystemExit("REDIRECT_UNAVAILABLE_HTTP_" + str(code))
+                  if p.hostname != "hotdeal-site.deal1.workers.dev":
+                      raise SystemExit("NO_REDIRECT_TARGET")
+                  raw = res.read(250001)
+                  if len(raw) > 250000:
+                      raise SystemExit("WRAPPER_BODY_TOO_LARGE")
+                  page = Targets(); page.feed(raw.decode("utf8", "replace"))
+                  def valid_link(x):
+                      return checked(x) and urlsplit(x).hostname != "hotdeal-site.deal1.workers.dev"
+                  candidates = list(dict.fromkeys(x for v in page.refresh for x in [urljoin(url,v)] if valid_link(x)))
+                  if not candidates:
+                      candidates = list(dict.fromkeys(x for v in page.links for x in [urljoin(url,v)] if valid_link(x) and (identity(x) or urlsplit(x).hostname in {"link.coupang.com","coupa.ng"})))
+                  print("WRAPPER_LINK_CANDIDATES=" + str(len(candidates)))
+                  if len(candidates) != 1:
+                      raise SystemExit("NO_UNIQUE_PUBLIC_COUPANG_TARGET")
+                  url = candidates[0]
+          else:
+              raise SystemExit("REDIRECT_LIMIT")
+          PY
+      - name: Issue one official Partners link (no subId, no publication)
+        env:
+          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
+          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          from gh_only.direct_product_links import regular_product_url
+          from gh_only.coupang_partners_api import create_product_deeplink, request_deeplink, CoupangPartnersError
+          ids = json.loads(Path("deal1-probe-identity.json").read_text())
+          if ids["status"] == "EXACT_ITEM_IDENTIFIED":
+              canonical = regular_product_url(ids)
+          elif ids["status"] == "PRODUCT_ONLY" and re.fullmatch(r"[1-9][0-9]{4,20}",ids["product_id"]):
+              canonical = "https://www.coupang.com/vp/products/" + ids["product_id"]
+          else:
+              raise SystemExit("UNVERIFIED_IDENTITY")
+          print("CANONICAL_PRODUCT_URL " + canonical)
+          try:
+              if ids["status"] == "EXACT_ITEM_IDENTIFIED":
+                  result = create_product_deeplink(ids, subid=None)
+                  link = result["partners_link"]
+              else:
+                  link = request_deeplink(canonical, subid=None)
+          except CoupangPartnersError as exc:
+              raise SystemExit(str(exc)) from None
+          print("OFFICIAL_OWN_PARTNERS_LINK " + link)
+          print("OFFICIAL_LINK_ISSUED=true NO_SUBID=true NO_EXTERNAL_POST=true")
+          PY
