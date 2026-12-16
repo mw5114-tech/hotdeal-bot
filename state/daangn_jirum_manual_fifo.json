@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101521,
-  "pending": [],
+  "last_scanned_id": 101539,
+  "pending": [
+    {
+      "id": 101539,
+      "source_post_url": "https://t.me/jirum/101539",
+      "original_purchase_url": "https://link.coupang.com/a/jwbGEApT7A",
+      "source_text": "☆특가 6,540원\n크라운 크림블 순크림, 300g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwbGEApT7A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T02:12:35+00:00",
+      "title": "크라운 크림블 순크림, 300g, 2개",
+      "sale_price_krw": 6540
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -1882,7 +1892,7 @@
       "run_id": "49692414116"
     }
   },
-  "skipped_non_coupang": 3547,
+  "skipped_non_coupang": 3564,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2177,6 +2187,13 @@
       "source_title": "청정원 호밍스 대게와 랍스터 볶음밥 (냉동) 6개입",
       "posted_at_utc": "2026-12-15T23:17:41+00:00",
       "at": "2026-12-16T00:28:03.392745+00:00"
+    },
+    "101510": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101510",
+      "source_title": "유한락스 주방청소용, 600ml, 2개",
+      "posted_at_utc": "2026-12-16T00:54:49+00:00",
+      "at": "2026-12-16T02:13:37.448070+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3435,28 +3452,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 101510,
-      "source_post_url": "https://t.me/jirum/101510",
-      "original_purchase_url": "https://link.coupang.com/a/jv575PROTI",
-      "source_text": "👍대박 5,030원 (31.0% 할인)\n유한락스 주방청소용, 600ml, 2개\n📌 가격 현황\n- 정상가: 7,290원\n- 할인: 2,260원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv575PROTI\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T00:54:49+00:00",
-      "title": "유한락스 주방청소용, 600ml, 2개",
-      "sale_price_krw": 5030,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797383297,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6899922757",
-          "item_id": "16591672952",
-          "vendor_item_id": "78141609134"
-        },
-        "run_id": "49688966662"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
