@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101774,
-  "pending": [
-    {
-      "id": 101772,
-      "source_post_url": "https://t.me/jirum/101772",
-      "original_purchase_url": "https://link.coupang.com/a/jwTh8Dbt6G",
-      "source_text": "🔥🔥🔥무지성 9,630원 (48.0% 할인)🔥🔥🔥\n제이숲 프로페셔널 클리닉 아르간 헤어 오일, 100ml, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 18,519원\n- 할인: 8,889원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwTh8Dbt6G\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T12:22:47+00:00",
-      "title": "제이숲 프로페셔널 클리닉 아르간 헤어 오일, 100ml, 1개",
-      "sale_price_krw": 9630,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797424212,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "7080440034",
-          "item_id": "24631773804",
-          "vendor_item_id": "81384244544"
-        },
-        "run_id": "49795735201"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 101772,
-    "status": "CLAIMED",
-    "run_id": "49796950116",
-    "at": "2026-12-16T12:30:41.544071+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1968,6 +1940,16 @@
       "vendor_item_id": "96042865596",
       "at": "2026-12-16T12:28:19.260596+00:00",
       "run_id": "49796462222"
+    },
+    "101772": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%EC%9D%B4%EC%88%B2-%ED%94%84%EB%A1%9C%ED%8E%98%EC%85%94%EB%84%90-%ED%81%B4%EB%A6%AC%EB%8B%89-%EC%95%84%EB%A5%B4%EA%B0%84-%ED%97%A4%EC%96%B4-%EC%98%A4%EC%9D%BC-100ml-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dpYlKKqj?from=write",
+      "posted_at_utc": "2026-12-16T12:22:47+00:00",
+      "product_id": "7080440034",
+      "item_id": "24631773804",
+      "vendor_item_id": "81384244544",
+      "at": "2026-12-16T12:31:02.572811+00:00",
+      "run_id": "49796950116"
     }
   },
   "skipped_non_coupang": 3788,
