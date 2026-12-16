@@ -1,7 +1,30 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 101758,
-  "pending": [],
+  "last_scanned_id": 101759,
+  "pending": [
+    {
+      "id": 101757,
+      "source_message_id": 101757,
+      "source_post_url": "https://t.me/jirum/101757",
+      "original_purchase_url": "https://link.coupang.com/a/jwPOYwECyq",
+      "title": "바담바담 길동 쭈꾸미볶음 매운맛 300g",
+      "source_text": "☆특가 6,690원\n바담바담 길동 쭈꾸미볶음 매운맛 300g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwPOYwECyq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6690,
+      "posted_at_utc": "2026-12-16T11:34:13+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797421468,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "coupang_shortlink",
+          "product_id": "6773535561",
+          "item_id": "15910417180"
+        },
+        "run_id": "49787365123"
+      }
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11051,28 +11074,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 101757,
-      "source_message_id": 101757,
-      "source_post_url": "https://t.me/jirum/101757",
-      "original_purchase_url": "https://link.coupang.com/a/jwPOYwECyq",
-      "title": "바담바담 길동 쭈꾸미볶음 매운맛 300g",
-      "source_text": "☆특가 6,690원\n바담바담 길동 쭈꾸미볶음 매운맛 300g\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwPOYwECyq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6690,
-      "posted_at_utc": "2026-12-16T11:34:13+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797421468,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "coupang_shortlink",
-          "product_id": "6773535561",
-          "item_id": "15910417180"
-        },
-        "run_id": "49787365123"
-      }
-    },
     {
       "id": 101758,
       "source_message_id": 101758,
