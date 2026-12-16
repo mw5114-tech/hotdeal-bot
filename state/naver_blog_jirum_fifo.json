@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101773,
-  "pending": [
-    {
-      "id": 101773,
-      "source_message_id": 101773,
-      "source_post_url": "https://t.me/jirum/101773",
-      "original_purchase_url": "https://link.coupang.com/a/jwTuUdzPe8",
-      "title": "데자와 로얄 밀크티, 500ml, 24개",
-      "source_text": "👍대박 17,100원 (38.0% 할인)\n데자와 로얄 밀크티, 500ml, 24개\n📌 가격 현황\n- 정상가: 27,581원\n- 할인: 10,481원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwTuUdzPe8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17100,
-      "posted_at_utc": "2026-12-16T12:25:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8159,6 +8148,10 @@
     "101769": {
       "url": "https://blog.naver.com/mw5114/224519362226",
       "at": "2026-12-16T12:01:53.497034+00:00"
+    },
+    "101773": {
+      "url": "https://blog.naver.com/mw5114/224519389813",
+      "at": "2026-12-16T12:27:20.818488+00:00"
     }
   },
   "skipped": {
@@ -11039,12 +11032,7 @@
       "at": "2026-12-16T11:35:01.765178+00:00"
     }
   },
-  "in_flight": {
-    "id": 101773,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49796205065",
-    "at": "2026-12-16T12:26:34.010345+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
