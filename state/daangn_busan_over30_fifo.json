@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101758,
-  "pending": [],
+  "last_scanned_id": 101766,
+  "pending": [
+    {
+      "id": 101766,
+      "source_post_url": "https://t.me/jirum/101766",
+      "original_purchase_url": "https://link.coupang.com/a/jwQMyq0CSi",
+      "source_text": "☆특가 13,930원\n외갓집 진심 소고기무국 600g 4팩\n📦 특가 바로가기\nhttps://link.coupang.com/a/jwQMyq0CSi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-16T11:47:39+00:00",
+      "title": "외갓집 진심 소고기무국 600g 4팩",
+      "sale_price_krw": 13930
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -421,7 +431,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2699,
+  "skipped_non_coupang": 2706,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
