@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101506,
-  "pending": [
-    {
-      "id": 101506,
-      "source_post_url": "https://t.me/jirum/101506",
-      "original_purchase_url": "https://link.coupang.com/a/jv5frevmo0",
-      "source_text": "👍대박 6,540원 (35.0% 할인)\n머지 뉴 무드핏 섀도우 팔레트 5.4g, NM1 드라이 소프트닝, 1개\n📌 가격 현황\n- 정상가: 10,062원\n- 할인: 3,522원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jv5frevmo0\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T00:42:29+00:00",
-      "title": "머지 뉴 무드핏 섀도우 팔레트 5.4g, NM1 드라이 소프트닝, 1개",
-      "sale_price_krw": 6540
-    }
-  ],
-  "in_flight": {
-    "id": 101506,
-    "status": "CLAIMED",
-    "run_id": "49686003621",
-    "at": "2026-12-16T00:43:36.712412+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -1855,6 +1840,16 @@
       "vendor_item_id": "84611815237",
       "at": "2026-12-15T23:33:12.488375+00:00",
       "run_id": "49674615888"
+    },
+    "101506": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A8%B8%EC%A7%80-%EB%89%B4-%EB%AC%B4%EB%93%9C%ED%95%8F-%EC%84%80%EB%8F%84%EC%9A%B0-%ED%8C%94%EB%A0%88%ED%8A%B8-54g-NM1-%EB%93%9C%EB%9D%BC%EC%9D%B4-%EC%86%8C%ED%94%84%ED%8A%B8-35%ED%95%A0%EC%9D%B8-PovEVVJA?from=write",
+      "posted_at_utc": "2026-12-16T00:42:29+00:00",
+      "product_id": "7645437138",
+      "item_id": "20327674648",
+      "vendor_item_id": "87412922572",
+      "at": "2026-12-16T00:43:55.964466+00:00",
+      "run_id": "49686003621"
     }
   },
   "skipped_non_coupang": 3538,
