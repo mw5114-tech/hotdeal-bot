@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102258,
-  "pending": [
-    {
-      "id": 102258,
-      "source_message_id": 102258,
-      "source_post_url": "https://t.me/jirum/102258",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kBYrift",
-      "title": "[쿠팡] 롯데제로 연양갱, 50g, 48개",
-      "source_text": "20,450원 (FM코리아)\n[쿠팡] 롯데제로 연양갱, 50g, 48개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kBYrift\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 20450,
-      "posted_at_utc": "2026-12-17T18:11:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8599,6 +8588,10 @@
     "102257": {
       "url": "https://blog.naver.com/mw5114/224521046680",
       "at": "2026-12-17T18:12:42.174353+00:00"
+    },
+    "102258": {
+      "url": "https://blog.naver.com/mw5114/224521047230",
+      "at": "2026-12-17T18:14:07.118843+00:00"
     }
   },
   "skipped": {
@@ -11644,12 +11637,7 @@
       "at": "2026-12-17T16:07:59.109003+00:00"
     }
   },
-  "in_flight": {
-    "id": 102258,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50122877928",
-    "at": "2026-12-17T18:13:18.017090+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
