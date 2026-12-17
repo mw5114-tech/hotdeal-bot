@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102254,
-  "pending": [
-    {
-      "id": 102253,
-      "source_post_url": "https://t.me/jirum/102253",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bdASEkt",
-      "source_text": "7,660원 (어미새)\n제이멜라 인 프랑스 퀸 5 클렌징 오일 500ml 2개 7,660원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bdASEkt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T16:06:29+00:00",
-      "title": "제이멜라 인 프랑스 퀸 5 클렌징 오일 500ml 2개",
-      "sale_price_krw": 7660,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LFSgm2OyyOBh_G6xgY3zzTl6QA8_HLmTiC3oVmbU5ZQjZ7BcxTHAX_CQ-tbv6pc71CAqNi_vJfqQGAbw6w5z4yZiiJn2OipKjLz15wX9Hkck4wZc9Nr8L8yWUL679TZVdX_CWNtD0k8QWB6BR6ArkFzHKQGP4TNMvzy8TAjGQrWLc8HaaS2LP5pA85v06clP4LgmRT6RpBemrmOYXIVWhhNQ9mB8Nzu8byf88LU6GeNov02ZDID-RULWQeLMO26MuODlz1yL2i1_KNaNn4JZAAHjeTPXssMnatRC0paCtMQRaws4K7kTCyRZh4atc1AoCGYqx5DxN45vhx9hW865KQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102253,
-    "status": "CLAIMED",
-    "run_id": "50096521261",
-    "at": "2026-12-17T16:08:24.920461+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3017,6 +3000,16 @@
       "vendor_item_id": "83128565993",
       "at": "2026-12-17T15:47:48.248258+00:00",
       "run_id": "50092724801"
+    },
+    "102253": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%EC%9D%B4%EB%A9%9C%EB%9D%BC-%EC%9D%B8-%ED%94%84%EB%9E%91%EC%8A%A4-%ED%80%B8-5-%ED%81%B4%EB%A0%8C%EC%A7%95-%EC%98%A4%EC%9D%BC-500ml-2%EA%B0%9C-60%ED%95%A0%EC%9D%B8-jbEMMQxd?from=write",
+      "posted_at_utc": "2026-12-17T16:06:29+00:00",
+      "product_id": "6729465164",
+      "item_id": "15675295548",
+      "vendor_item_id": "86287968995",
+      "at": "2026-12-17T16:08:44.372993+00:00",
+      "run_id": "50096521261"
     }
   },
   "skipped_non_coupang": 4131,
