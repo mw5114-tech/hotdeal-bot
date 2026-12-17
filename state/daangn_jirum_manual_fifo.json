@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102220,
-  "pending": [
-    {
-      "id": 102220,
-      "source_post_url": "https://t.me/jirum/102220",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/q2TFYqP",
-      "source_text": "☆특가 8,450원\n랩신 냄새 제거 부스터 무향 캡슐 세제 25개입  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/q2TFYqP\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T15:08:17+00:00",
-      "title": "랩신 냄새 제거 부스터 무향 캡슐 세제 25개입 역대급최저가",
-      "sale_price_krw": 8450
-    }
-  ],
-  "in_flight": {
-    "id": 102220,
-    "status": "CLAIMED",
-    "run_id": "50084603992",
-    "at": "2026-12-17T15:10:25.848674+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2955,6 +2940,16 @@
       "vendor_item_id": "90086359999",
       "at": "2026-12-17T15:09:29.378056+00:00",
       "run_id": "50084323640"
+    },
+    "102220": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9E%A9%EC%8B%A0-%EB%83%84%EC%83%88-%EC%A0%9C%EA%B1%B0-%EB%B6%80%EC%8A%A4%ED%84%B0-%EB%AC%B4%ED%96%A5-%EC%BA%A1%EC%8A%90-%EC%84%B8%EC%A0%9C-25%EA%B0%9C%EC%9E%85-14g-30%ED%95%A0%EC%9D%B8-dGB4V8NP?from=write",
+      "posted_at_utc": "2026-12-17T15:08:17+00:00",
+      "product_id": "8812083389",
+      "item_id": "25671695475",
+      "vendor_item_id": "92661174050",
+      "at": "2026-12-17T15:10:47.758126+00:00",
+      "run_id": "50084603992"
     }
   },
   "skipped_non_coupang": 4107,
