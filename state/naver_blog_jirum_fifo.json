@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102078,
-  "pending": [
-    {
-      "id": 102078,
-      "source_message_id": 102078,
-      "source_post_url": "https://t.me/jirum/102078",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZPGdEPg",
-      "title": "밀키스 탄산음료, 250ml, 30개",
-      "source_text": "13,470원 (아카라이브)\n밀키스 탄산음료, 250ml, 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZPGdEPg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13470,
-      "posted_at_utc": "2026-12-17T07:56:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8415,6 +8404,10 @@
     "102067": {
       "url": "https://blog.naver.com/mw5114/224520441772",
       "at": "2026-12-17T07:40:45.058086+00:00"
+    },
+    "102078": {
+      "url": "https://blog.naver.com/mw5114/224520464951",
+      "at": "2026-12-17T07:58:36.835195+00:00"
     }
   },
   "skipped": {
@@ -11344,12 +11337,7 @@
       "at": "2026-12-17T07:17:28.244950+00:00"
     }
   },
-  "in_flight": {
-    "id": 102078,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50005269634",
-    "at": "2026-12-17T07:57:47.673853+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
