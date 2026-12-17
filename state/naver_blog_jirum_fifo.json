@@ -1,24 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101951,
-  "pending": [
-    {
-      "id": 101944,
-      "source_message_id": 101944,
-      "source_post_url": "https://t.me/jirum/101944",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yrFESyA",
-      "title": "설향 딸기 대과, 500g, 1개",
-      "source_text": "☆특가 7,390원\n설향 딸기 대과, 500g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yrFESyA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7390,
-      "posted_at_utc": "2026-12-17T02:25:52+00:00",
-      "last_editor_access_failure": {
-        "run_id": "49959340929",
-        "http_status": 403,
-        "at": "2026-12-17T02:27:48.582889+00:00",
-        "submit_attempted": false
-      }
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8237,6 +8220,10 @@
     "101941": {
       "url": "https://blog.naver.com/mw5114/224520004961",
       "at": "2026-12-17T02:24:15.071788+00:00"
+    },
+    "101944": {
+      "url": "https://blog.naver.com/mw5114/224520024415",
+      "at": "2026-12-17T02:37:12.925423+00:00"
     }
   },
   "skipped": {
@@ -11158,12 +11145,7 @@
       "at": "2026-12-17T00:53:07.346761+00:00"
     }
   },
-  "in_flight": {
-    "id": 101944,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49960631774",
-    "at": "2026-12-17T02:36:23.905695+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
