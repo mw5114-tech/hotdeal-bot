@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101941,
-  "pending": [
-    {
-      "id": 101941,
-      "source_post_url": "https://t.me/jirum/101941",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HQHoZhk",
-      "source_text": "👍대박 6,400원 (36.0% 할인)\n네이처리퍼블릭 데일리 베이직 4구 팔레트, 06소프트브라운, 1개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,600원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HQHoZhk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T02:21:29+00:00",
-      "title": "네이처리퍼블릭 데일리 베이직 4구 팔레트, 06소프트브라운, 1개",
-      "sale_price_krw": 6400
-    }
-  ],
-  "in_flight": {
-    "id": 101941,
-    "status": "CLAIMED",
-    "run_id": "49958781468",
-    "at": "2026-12-17T02:23:22.607534+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2105,6 +2090,16 @@
       "vendor_item_id": "85129877300",
       "at": "2026-12-17T01:56:01.289856+00:00",
       "run_id": "49954796224"
+    },
+    "101941": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%84%A4%EC%9D%B4%EC%B2%98%EB%A6%AC%ED%8D%BC%EB%B8%94%EB%A6%AD-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B2%A0%EC%9D%B4%EC%A7%81-4%EA%B5%AC-%ED%8C%94%EB%A0%88%ED%8A%B8-06%EC%86%8C%ED%94%84%ED%8A%B8%EB%B8%8C%EB%9D%BC%EC%9A%B4-40%ED%95%A0%EC%9D%B8-PMlXDpOA?from=write",
+      "posted_at_utc": "2026-12-17T02:21:29+00:00",
+      "product_id": "7090600999",
+      "item_id": "18071931401",
+      "vendor_item_id": "93373593275",
+      "at": "2026-12-17T02:23:41.954232+00:00",
+      "run_id": "49958781468"
     }
   },
   "skipped_non_coupang": 3934,
