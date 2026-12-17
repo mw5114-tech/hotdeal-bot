@@ -3,17 +3,6 @@
   "last_scanned_id": 101906,
   "pending": [
     {
-      "id": 101905,
-      "source_message_id": 101905,
-      "source_post_url": "https://t.me/jirum/101905",
-      "original_purchase_url": "https://link.coupang.com/a/jxKzI3xcvQ",
-      "title": "[쿠팡] 캠핑 웨건 70L 접이식 웨건",
-      "source_text": "19,900원 (FM코리아)\n[쿠팡] 캠핑 웨건 70L 접이식 웨건\n📦 특가 바로가기\nhttps://link.coupang.com/a/jxKzI3xcvQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19900,
-      "posted_at_utc": "2026-12-17T00:49:33+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 101906,
       "source_message_id": 101906,
       "source_post_url": "https://t.me/jirum/101906",
@@ -11119,6 +11108,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-17T00:51:23.829728+00:00"
+    },
+    "101905": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-17T00:52:08.046200+00:00"
     }
   },
   "in_flight": null,
