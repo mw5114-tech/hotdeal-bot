@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102285,
-  "pending": [
-    {
-      "id": 102285,
-      "source_message_id": 102285,
-      "source_post_url": "https://t.me/jirum/102285",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZkLyS4z",
-      "title": "쵸코하임, 142g, 3개",
-      "source_text": "5,430원 (어미새)\n쵸코하임, 142g, 3개 5,430원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZkLyS4z\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5430,
-      "posted_at_utc": "2026-12-17T23:44:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8683,6 +8672,10 @@
     "102283": {
       "url": "https://blog.naver.com/mw5114/224521187637",
       "at": "2026-12-17T23:33:04.962633+00:00"
+    },
+    "102285": {
+      "url": "https://blog.naver.com/mw5114/224521200133",
+      "at": "2026-12-17T23:47:02.140161+00:00"
     }
   },
   "skipped": {
@@ -11737,12 +11730,7 @@
       "at": "2026-12-17T23:22:46.716673+00:00"
     }
   },
-  "in_flight": {
-    "id": 102285,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50185958566",
-    "at": "2026-12-17T23:46:13.588636+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
