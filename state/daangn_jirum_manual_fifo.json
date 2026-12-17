@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102266,
-  "pending": [
-    {
-      "id": 102266,
-      "source_post_url": "https://t.me/jirum/102266",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aQ96VV6",
-      "source_text": "🔥🔥🔥무지성 5,960원 (60.0% 할인)🔥🔥🔥\n3CE 바운시 블러 밤 크림 블러셔 4.8g, 스윗 온 유, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 14,900원\n- 할인: 8,940원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aQ96VV6\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T22:24:03+00:00",
-      "title": "3CE 바운시 블러 밤 크림 블러셔 4.8g, 스윗 온 유, 1개",
-      "sale_price_krw": 5960
-    }
-  ],
-  "in_flight": {
-    "id": 102266,
-    "status": "CLAIMED",
-    "run_id": "50172502294",
-    "at": "2026-12-17T22:26:18.617633+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3105,6 +3090,16 @@
       "vendor_item_id": "92732224399",
       "at": "2026-12-17T22:25:49.076787+00:00",
       "run_id": "50172265053"
+    },
+    "102266": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-3CE-%EB%B0%94%EC%9A%B4%EC%8B%9C-%EB%B8%94%EB%9F%AC-%EB%B0%A4-%ED%81%AC%EB%A6%BC-%EB%B8%94%EB%9F%AC%EC%85%94-48g-%EC%8A%A4%EC%9C%97-%EC%98%A8-%EC%9C%A0-60%ED%95%A0%EC%9D%B8-daDN8K7P?from=write",
+      "posted_at_utc": "2026-12-17T22:24:03+00:00",
+      "product_id": "8818880810",
+      "item_id": "26431019000",
+      "vendor_item_id": "94539793403",
+      "at": "2026-12-17T22:26:39.157686+00:00",
+      "run_id": "50172502294"
     }
   },
   "skipped_non_coupang": 4133,
