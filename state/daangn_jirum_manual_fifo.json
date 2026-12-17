@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102178,
+  "last_scanned_id": 102181,
   "pending": [
     {
       "id": 102178,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/iCRtTz-XeR1tw3_ZdgLa3Tph0u2w2i_9lv-6uumJA4yk-GSSXePMJlgnTRMLQp-UNDscbamQVSNBAZeRnm8nw37vYF0P-aProp00qKD8lPPXNjDJa-rxBKRMJsd6JXybQX2ojpu2PHKd04MbjsnUWUyJDXDoXEyUG8xTn1VknDaezMRnejhUkMPmtdua0rRwwjR7A7IHfGdQZVb0wDo9CgnUqWGsc-11qW3hoaiuapWIOR2S0k5yXx2TSmZhF-QqI13Q0cO3Kjmv6g1ZjqRmWFIsek8Y8auhENcFOPgPW37Isg90yeQH80JeS4ZXXEipw6SBUrpAjgdrwbKJXEF5Tg.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 102180,
+      "source_post_url": "https://t.me/jirum/102180",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/joTMBxC",
+      "source_text": "15,330원 (어미새)\n사조 어묵바 11+11 15,330원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/joTMBxC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T13:03:27+00:00",
+      "title": "사조 어묵바 11+11",
+      "sale_price_krw": 15330,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YGA6aEYYDQw1OApRM5AJnb0D06sP6rOv5jSG6mLIif7_cD2_em66029udtLNC_ClgCpQ4TTU1ilyC9bDH5BG1nbkGJJLjB6Vrklb7p4t2VnXHquGjaP-8GcRjcCW8f-YaWw_vHTc5YM1FGRdDl5P_nES90QJjqGqAsOu5xmjcj21uakSHLV5nmzt7dtECphz1OyNlW0JW9FMGr5yzo1P0nqTJFd2K5IpWO4xaMmfb7Ma8ZqeEjIRzlN6gjjEIGw9rE189qw0XxHEEn6kEglA15U2-Z55yIlBXORhyvsgeq2QW50FBE61-8sL3Usm41VHiyz8sKa4hnghv3Iq0Vv6Cg.jpg"
     }
   ],
   "in_flight": null,
@@ -2865,7 +2876,7 @@
       "run_id": "50046402648"
     }
   },
-  "skipped_non_coupang": 4081,
+  "skipped_non_coupang": 4083,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
