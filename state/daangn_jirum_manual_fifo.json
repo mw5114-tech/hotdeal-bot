@@ -3,15 +3,6 @@
   "last_scanned_id": 102237,
   "pending": [
     {
-      "id": 102234,
-      "source_post_url": "https://t.me/jirum/102234",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FMmVJPi",
-      "source_text": "☆특가 14,620원\n펩시 콜라 제로슈가 라임향 355ml 24캔  초특가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FMmVJPi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T15:32:34+00:00",
-      "title": "펩시 콜라 제로슈가 라임향 355ml 24캔 초특가",
-      "sale_price_krw": 14620
-    },
-    {
       "id": 102235,
       "source_post_url": "https://t.me/jirum/102235",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JDtixuX",
@@ -21,12 +12,7 @@
       "sale_price_krw": 12950
     }
   ],
-  "in_flight": {
-    "id": 102234,
-    "status": "CLAIMED",
-    "run_id": "50089789476",
-    "at": "2026-12-17T15:33:54.896244+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2994,6 +2980,16 @@
       "vendor_item_id": "85436993663",
       "at": "2026-12-17T15:31:44.746394+00:00",
       "run_id": "50088972570"
+    },
+    "102234": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8E%A9%EC%8B%9C-%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B0%80-%EB%9D%BC%EC%9E%84%ED%96%A5-355ml-24%EA%B0%9C-10%ED%95%A0%EC%9D%B8-AO3onzbA?from=write",
+      "posted_at_utc": "2026-12-17T15:32:34+00:00",
+      "product_id": "8323333308",
+      "item_id": "23084951781",
+      "vendor_item_id": "86532415890",
+      "at": "2026-12-17T15:34:14.102933+00:00",
+      "run_id": "50089789476"
     }
   },
   "skipped_non_coupang": 4118,
