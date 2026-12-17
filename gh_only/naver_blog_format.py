@@ -165,6 +165,8 @@ def build_blocks(draft: dict, verified: dict, source: dict,
     elif draft.get("caption", {}).get("reference_discount_under_one_pct") is True:
         sale_line += " [비교 기준 대비 1% 미만 저렴]"
     blocks.append(_block(sale_line, label="🔥 오늘 특가", kind="price"))
+    if caption.get("source_price_notice"):
+        blocks.append(_block(caption["source_price_notice"], kind="source_price_notice"))
     blocks.append(_block(
         "※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다.",
         kind="note"

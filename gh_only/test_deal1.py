@@ -3,12 +3,14 @@ import json
 from datetime import datetime, timedelta, timezone
 import unittest
 import os
+import tempfile
+from pathlib import Path
 from io import BytesIO
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 
 from gh_only.deal1 import match_store, resolve_deal1
-from gh_only.default_deal_automation import resolve_source
+from gh_only.default_deal_automation import resolve_source, enrich_deal
 from gh_only.pipeline import COUPANG_KINDS, enrich_posts, identify_url
 from jirum_forward import choose_product_link
 
@@ -74,13 +76,99 @@ class Deal1Tests(unittest.TestCase):
     def test_ambiguous_or_unavailable(self):
         for html in (page(), page(ROW, ROW), page(dict(ROW, isHighlighted=False)),
                      page(dict(ROW, isSoldOut=True)), page(dict(ROW, vendorItemId=None)),
-                     page(dict(ROW, valid=False)), page(dict(ROW, customName="15,900원 " + NAME))):
+                     page(dict(ROW, valid=False)), page(dict(ROW, customName="", title=None))):
             self.assertNotIn("product_id", match_store(html, NAME, 15800))
 
-    def test_different_name_or_option(self):
+    def test_different_name_or_option_is_diagnostic_not_gate(self):
         for title in (NAME.replace("350", "500"), NAME.replace("24개", "12개"),
-                      NAME.replace("제로제로", "제로"), "코카콜라 제로제로"):
-            self.assertNotIn("product_id", match_store(page(ROW), title, 15800))
+                      NAME.replace("제로제로", "제로"), "코카콜라 제로제로", None, ""):
+            got = match_store(page(ROW), title, 15800)
+            self.assertEqual(got["status"], "EXACT_ITEM_IDENTIFIED")
+            self.assertEqual(got["item_id"], "24967111280")
+            self.assertEqual(got["link_product_title"], NAME)
+            self.assertEqual(got["source_price_krw"], 15800)
+            self.assertIn(got["source_title_matches"], (False, None))
+
+    def test_label_price_change_does_not_replace_telegram_price(self):
+        got = match_store(page(dict(ROW, customName="15,900원 " + NAME)), "wrong", 15800)
+        self.assertEqual(got["status"], "EXACT_ITEM_IDENTIFIED")
+        self.assertEqual(got["source_price_krw"], 15800)
+        self.assertEqual(got["store_label_price_krw"], 15900)
+        self.assertFalse(got["label_price_matches"])
+        self.assertFalse(got["price_matches"])
+
+    def test_link_title_fallback_and_price_only_source(self):
+        got = match_store(page(dict(ROW, customName="", title="15,800원 " + NAME)), None, 15800)
+        self.assertEqual(got["link_product_title"], NAME)
+        get = Mock(side_effect=HTTPError(URL, 403, "", {}, BytesIO()))
+        self.assertEqual(resolve_deal1(URL, None, 15800, opener=get)["http"], 403)
+        for sale in (None, 0, -1, True):
+            self.assertEqual(resolve_deal1(URL, NAME, sale, opener=get)["status"],
+                             "DEAL1_INCOMPLETE_SOURCE")
+
+    def test_enrichment_uses_link_ids_and_lowchart_name_not_source_name(self):
+        from gh_only.lowchart_price_reference import build_url, parse_reference
+        link_ids = match_store(page(ROW), "다른 상품 12개", 15800)
+        low_name = "코카콜라 제로제로, 350ml, 24개입"
+        pid, iid = link_ids["product_id"], link_ids["item_id"]
+        low_url = build_url(pid, iid)
+        meta = {"status": "LOWCHART_EXACT_ITEM_IMAGE", "og_title": low_name,
+                "og_url": low_url, "lowchart_title_verified": True,
+                "image_source": "lowchart_exact_item_public_page",
+                "og_image": "https://thumbnail.coupangcdn.com/example.jpg"}
+        hist = f"""<html><head><title>{low_name} - 20,100원 - 로우차트</title></head>
+        <body>product {pid} item {iid} 현재가 20,100원 관측 최저가 14,000원
+        관측 최고가 32,000원 관측 평균가 25,000원 최근 변동일 2026-12-16</body></html>"""
+        history = Mock(side_effect=lambda p, i, tokens, sale:
+                       parse_reference(hist, build_url(p, i), p, i, tokens, sale))
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {
+            "JIRUM_LOWCHART_BUNDLE_ENABLED": "false",
+            "JIRUM_LOWCHART_DEFERRED_ENABLED": "false",
+            "JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED": "false",
+        }), patch("gh_only.default_deal_automation.lookup_exact_item_photo", return_value=meta) as lookup:
+            draft = enrich_deal({
+                "source_message_id": 101878, "original_purchase_url": URL,
+                "source_text": "15,800원\n완전히 다른 상품 12개", "title": "다른 상품 12개",
+                "sale_price_krw": 15800,
+            }, Path(tmp), resolver=lambda _: link_ids,
+               history_fetch=history, photo_downloader=lambda *a: {
+                   "status": "IMAGE_SAVED", "saved_name": "photo.jpg"},
+               owner_tag="AF9668915")
+        lookup.assert_called_once_with(link_ids, NAME)
+        self.assertEqual(history.call_args.args[:2], (pid, iid))
+        self.assertEqual(history.call_args.args[-1], 15800)
+        self.assertEqual(draft["caption"]["sale_price_krw"], 15800)
+        self.assertEqual(draft["caption"]["product_name"], low_name)
+        self.assertEqual(draft["product_name_source"], "lowchart_exact_item_page")
+        self.assertEqual(draft["caption"]["comparison_reference_price_krw"], 25000)
+        self.assertIn("20,100원", draft["caption"]["source_price_notice"])
+        self.assertNotIn("다른 상품", draft["caption"]["caption"])
+        from gh_only.naver_blog_format import build_blocks, plain_body
+        blocks = build_blocks(draft, {"candidate_url": "https://link.coupang.com/a/AbcDEf1234",
+                                     "image": Path("photo.jpg")},
+                              {"source_post_url": "https://t.me/jirum/101878"})
+        self.assertIn(low_name, plain_body(blocks))
+        self.assertIn("15,800원", plain_body(blocks))
+        self.assertIn(draft["caption"]["source_price_notice"], plain_body(blocks))
+
+    def test_deal1_404_never_uses_wrong_telegram_image_or_name(self):
+        link_ids = match_store(page(ROW), "틀린 상품", 15800)
+        missing = {"http_status": 404, "reason": "HTTP_ERROR"}
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {
+            "JIRUM_LOWCHART_BUNDLE_ENABLED": "false",
+            "JIRUM_LOWCHART_DEFERRED_ENABLED": "false",
+            "JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED": "false",
+        }), patch("gh_only.default_deal_automation.lookup_exact_item_photo", return_value=missing), patch(
+            "gh_only.telegram_source_photo.fetch_404_source_photo") as source_photo:
+            draft = enrich_deal({
+                "source_message_id": 101878, "original_purchase_url": URL,
+                "source_text": "15,800원\n틀린 상품", "sale_price_krw": 15800,
+            }, Path(tmp), resolver=lambda _: link_ids,
+               history_fetch=lambda *a: missing, fallcent_high_lookup=lambda *a: {})
+        source_photo.assert_not_called()
+        self.assertFalse(draft["telegram_404_sale_only"])
+        self.assertEqual(draft["caption"]["product_name"], NAME)
+        self.assertNotEqual(draft["photo"]["status"], "IMAGE_SAVED")
 
     def test_403_is_not_an_item(self):
         get = Mock(side_effect=HTTPError(URL, 403, "", {}, BytesIO()))

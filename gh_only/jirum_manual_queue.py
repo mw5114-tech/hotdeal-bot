@@ -1158,6 +1158,13 @@ def validate_draft(folder: Path, expected_id: int) -> dict:
     # NOT acceptable price proof and must never be substituted for one.
     caption = row.get("caption", {})
     basis = caption.get("comparison_reference_source")
+    if row.get("product_identity", {}).get("url_kind") == "deal1_product":
+        notice = caption.get("source_price_notice")
+        if (not isinstance(notice, str) or not notice.startswith("※ 뽐질 표기 특가 기준")
+                or notice not in article["body"]
+                or row.get("product_name_source") not in (
+                    "lowchart_exact_item_page", "deal1_link_selected_title")):
+            raise RuntimeError("DEAL1_LINK_PRODUCT_OR_SOURCE_PRICE_NOTICE_MISSING")
     verify_lowchart_mean_in_article(caption, article["body"])
     lowchart_other_basis = {
         "lowchart_observed_high": ("observed_high_krw", "💸 로우차트 관측 최고가"),

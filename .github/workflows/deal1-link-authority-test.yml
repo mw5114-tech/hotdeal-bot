@@ -1,0 +1,60 @@
+name: Deal1 link authority regression (no posts)
+on:
+  push:
+    branches: [test/deal1-link-authoritative-20261217]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m unittest -v gh_only.test_deal1 gh_only.test_default_deal_automation gh_only.test_default_deal_format gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_naver_blog_jirum gh_only.test_lowchart_deferred gh_only.test_lowchart_product_photo gh_only.test_lowchart_option_recovery gh_only.test_fallcent_similar_current
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Read actual linked item and exact Lowchart page, issue API link without posting
+        env:
+          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
+          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
+        run: |
+          python - <<'PY'
+          import json
+          from gh_only.deal1 import resolve_deal1
+          from gh_only.lowchart_product_photo import lookup_exact_item_photo
+          from gh_only.coupang_partners_api import create_product_deeplink
+          from gh_only.lowchart_price_reference import parse_reference, build_url
+          from gh_only.default_deal_automation import get_title_tokens
+          from gh_only.default_deal_format import validated_history
+          for code, title, sale, expected in (
+              ("qhf57dE", "다향 1등급 훈제 오리 슬라이스, 600g, 2개", 13760, ("8830227246","25565863024","92557070855")),
+              ("WoASAgo", "423.5g, 2개", 7720, ("111269023","19224584604","86341247128")),
+          ):
+              identity = resolve_deal1("https://hotdeal-site.deal1.workers.dev/c/"+code, title, sale)
+              print("LIVE_LINK " + json.dumps(identity, ensure_ascii=False), flush=True)
+              assert identity["status"] == "EXACT_ITEM_IDENTIFIED"
+              assert tuple(identity[k] for k in ("product_id","item_id","vendor_item_id")) == expected
+              assert identity["source_price_krw"] == sale and identity["source_title_matches"] is False
+              p, i, _ = expected
+              og = lookup_exact_item_photo(identity, identity["link_product_title"])
+              print("LIVE_LOWCHART " + json.dumps({"code":code,"http":og.get("http_status"),"status":og.get("status"),"title":og.get("og_title"),"verified":og.get("lowchart_title_verified")}, ensure_ascii=False), flush=True)
+              if og.get("lowchart_title_verified"):
+                  assert og["og_url"] == build_url(p, i)
+                  snap = og.get("_verified_public_item_html")
+                  if snap:
+                      hist = parse_reference(snap, build_url(p,i), p,i,get_title_tokens(og["og_title"]),sale)
+                      print("LIVE_HISTORY " + json.dumps({"code":code,"mean":validated_history(hist,p,i,og["og_title"]),"reason":hist.get("reason")},ensure_ascii=False),flush=True)
+              issued = create_product_deeplink(identity)
+              assert issued["official_link_issued"] and issued["item_id"] == i and issued["product_id"] == p
+              print("LIVE_ISSUED " + code + " product=" + p + " item=" + i + " no_post=true", flush=True)
+          PY
