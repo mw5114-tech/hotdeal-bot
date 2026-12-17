@@ -7,6 +7,10 @@ on:
       - main
     paths:
       - jirum_forward.py
+      - gh_only/deal1.py
+      - gh_only/test_deal1.py
+      - gh_only/pipeline.py
+      - gh_only/default_deal_automation.py
       - test_jirum_forward.py
       - test_telegram_delivery.py
       - test_coupang_manual_links.py
@@ -33,7 +37,7 @@ jobs:
       - name: Run Jirum repost unit tests (no Telegram message sent)
         run: |
           python -m py_compile jirum_forward.py telegram_delivery.py telegram_group_setup.py coupang_manual_links.py coupang_browser_probe.py
-          python -m unittest -v test_jirum_forward.py test_telegram_delivery.py test_coupang_browser_probe.py
+          python -m unittest -v test_jirum_forward.py test_telegram_delivery.py test_coupang_browser_probe.py gh_only.test_deal1
       - name: Verify live public Jirum message text (read only)
         run: |
           python - <<'PY'
