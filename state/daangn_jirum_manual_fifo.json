@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102103,
-  "pending": [
-    {
-      "id": 102103,
-      "source_post_url": "https://t.me/jirum/102103",
-      "original_purchase_url": "https://link.coupang.com/a/jyjoY1Aqce",
-      "source_text": "☆특가 25,190원 (23.9% 할인)\n밀키스, 250ml, 60개\n📌 가격 현황\n- 정상가: 33,100원\n- 할인: 7,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jyjoY1Aqce\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T08:55:46+00:00",
-      "title": "밀키스, 250ml, 60개",
-      "sale_price_krw": 25190
-    }
-  ],
-  "in_flight": {
-    "id": 102103,
-    "status": "CLAIMED",
-    "run_id": "50015016172",
-    "at": "2026-12-17T08:59:32.746640+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2664,6 +2649,16 @@
       "item_id": "530093935",
       "vendor_item_id": "4322718336",
       "at": "2026-12-17T08:58:03.448313+00:00",
+      "run_id": "50015016172"
+    },
+    "102103": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%80%ED%82%A4%EC%8A%A4-250ml-60%EA%B0%9C-30%ED%95%A0%EC%9D%B8-ArnzlDDA?from=write",
+      "posted_at_utc": "2026-12-17T08:55:46+00:00",
+      "product_id": "36550440",
+      "item_id": "19257006897",
+      "vendor_item_id": "84639387495",
+      "at": "2026-12-17T08:59:52.478502+00:00",
       "run_id": "50015016172"
     }
   },
