@@ -18,7 +18,9 @@ from urllib import error, request
 from urllib.parse import parse_qs, urlsplit
 import time
 
-from jirum_forward import PUBLIC_URL, parse_listing
+from jirum_forward import DEAL1_PRODUCT, PUBLIC_URL, parse_listing
+
+COUPANG_KINDS = frozenset(("coupang_shortlink", "coupang_product", "deal1_product"))
 
 PRICE_RE = re.compile(r"(?<!\d)(\d{1,3}(?:,\d{3})+|\d{1,8})\s*원")
 SALE_RE = re.compile(r"(?:판매가|최종가|특가|할인가|할인\s*가격|쿠폰\s*적용가|와우가|대박|무지성)\s*[:：]?\s*(\d[\d,]*)\s*원")
@@ -211,6 +213,8 @@ def identify_url(raw: str | None) -> dict:
             if u.query:
                 return result
             result["url_kind"] = "coupang_shortlink"
+        elif DEAL1_PRODUCT.fullmatch(raw):
+            result["url_kind"] = "deal1_product"
         elif host in ("www.coupang.com", "coupang.com"):
             found = re.fullmatch(r"/vp/products/(\d+)/?", u.path)
             if found:

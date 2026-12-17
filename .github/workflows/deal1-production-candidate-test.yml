@@ -1,0 +1,60 @@
+name: Deal1 production candidate verification (no posting)
+on:
+  push:
+    branches: ['test/deal1-production-rollout-20261217']
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --quiet --disable-pip-version-check -r requirements-live.txt playwright==1.64.1
+      - run: python -m unittest -q gh_only.test_deal1 gh_only.test_pipeline gh_only.test_default_deal_automation gh_only.test_default_deal_format gh_only.test_coupang_partners_api gh_only.test_coupang_no_subid_end_to_end gh_only.test_official_link_integration gh_only.test_direct_product_links gh_only.test_lowchart_product_photo gh_only.test_lowchart_price_reference gh_only.test_lowchart_option_recovery gh_only.test_lowchart_deferred gh_only.test_naver_blog_jirum gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_jirum_manual_publisher gh_only.test_daangn_editor_probe test_jirum_forward test_raw_message test_raw_github_integration test_jirum_github_dispatch test_jirum_live test_telegram_delivery
+  three_deal_live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify public Telegram to exact product and signed own affiliate link without posting
+        env:
+          COUPANG_PARTNERS_ACCESS_KEY: ${{ secrets.COUPANG_PARTNERS_ACCESS_KEY }}
+          COUPANG_PARTNERS_SECRET_KEY: ${{ secrets.COUPANG_PARTNERS_SECRET_KEY }}
+        run: |
+          python - <<'PY'
+          from gh_only.jirum_manual_queue import older_html
+          from gh_only.pipeline import enrich_posts
+          from gh_only.default_deal_automation import resolve_source
+          from gh_only.coupang_partners_api import create_product_deeplink, issued_link_url
+          wanted = {
+            101883: ("7038219542","17396807631","90834969766"),
+            101878: ("7566747125","24967111280","91892104543"),
+            101879: ("393797","419034","3000329474"),
+          }
+          rows = {d["source_message_id"]:d for d in enrich_posts(older_html(101884),40)}
+          ok = 0
+          for mid, expected in wanted.items():
+              deal = rows[mid]
+              assert deal["url_kind"] == "deal1_product"
+              ids = resolve_source(deal)
+              assert ids["status"] == "EXACT_ITEM_IDENTIFIED", (mid, ids)
+              assert tuple(ids[k] for k in ("product_id","item_id","vendor_item_id")) == expected
+              link = create_product_deeplink(ids)
+              assert issued_link_url(link["partners_link"]) and link["subid_requested"] is None
+              assert tuple(link[k] for k in ("product_id","item_id","vendor_item_id")) == expected
+              print("LIVE_ISSUED", mid, ids["source_price_krw"], ids["store_price_krw"], link["status"], "no_post=true")
+              ok += 1
+          assert ok == 3
+          print("LIVE_OK 3/3 no_post=true")
+          PY
