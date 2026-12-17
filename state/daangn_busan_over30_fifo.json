@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102106,
+  "last_scanned_id": 102112,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -476,7 +476,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2960,
+  "skipped_non_coupang": 2965,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2147,6 +2147,12 @@
       "source_post_url": "https://t.me/jirum/102106",
       "source_title": "제니베이커리 버터쿠키 320g / ₩21,300",
       "at": "2026-12-17T09:05:24.863778+00:00"
+    },
+    "102109": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102109",
+      "source_title": "￦49,900 (퀘이사존)",
+      "at": "2026-12-17T09:18:31.209719+00:00"
     }
   },
   "skipped_busan_discount": {
