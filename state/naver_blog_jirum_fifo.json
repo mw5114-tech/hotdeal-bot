@@ -3,17 +3,6 @@
   "last_scanned_id": 102169,
   "pending": [
     {
-      "id": 102167,
-      "source_message_id": 102167,
-      "source_post_url": "https://t.me/jirum/102167",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8YkXXXJ",
-      "title": "[롯데홈쇼핑] 켈빈클라인 3종",
-      "source_text": "27,650원 (FM코리아)\n[롯데홈쇼핑] 켈빈클라인 3종\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8YkXXXJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 27650,
-      "posted_at_utc": "2026-12-17T12:06:27+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 102169,
       "source_message_id": 102169,
       "source_post_url": "https://t.me/jirum/102169",
@@ -11488,6 +11477,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-17T11:54:34.503720+00:00"
+    },
+    "102167": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-17T12:09:12.946944+00:00"
     }
   },
   "in_flight": null,
