@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101957,
-  "pending": [
-    {
-      "id": 101957,
-      "source_message_id": 101957,
-      "source_post_url": "https://t.me/jirum/101957",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cBfGPmi",
-      "title": "케케걸 트윈 크리스피 롤 초코 & 땅콩맛, 12g, 30개",
-      "source_text": "☆특가 5,500원\n케케걸 트윈 크리스피 롤 초코 & 땅콩맛, 12g, 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cBfGPmi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5500,
-      "posted_at_utc": "2026-12-17T02:49:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8243,6 +8232,10 @@
     "101954": {
       "url": "https://blog.naver.com/mw5114/224520037296",
       "at": "2026-12-17T02:46:03.839275+00:00"
+    },
+    "101957": {
+      "url": "https://blog.naver.com/mw5114/224520045302",
+      "at": "2026-12-17T02:51:43.867145+00:00"
     }
   },
   "skipped": {
@@ -11164,12 +11157,7 @@
       "at": "2026-12-17T00:53:07.346761+00:00"
     }
   },
-  "in_flight": {
-    "id": 101957,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49962555170",
-    "at": "2026-12-17T02:50:53.600946+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
