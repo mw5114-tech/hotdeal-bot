@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102074,
-  "pending": [
-    {
-      "id": 102074,
-      "source_message_id": 102074,
-      "source_post_url": "https://t.me/jirum/102074",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RMC2Szb",
-      "title": "[쿠팡] 파이온 게이밍 조립PC 9800X3D RTX5080 32GB 1TB",
-      "source_text": "4,653,100원 (FM코리아)\n[쿠팡] 파이온 게이밍 조립PC 9800X3D RTX5080 32GB 1TB\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RMC2Szb\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4653100,
-      "posted_at_utc": "2026-12-17T07:46:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11378,7 +11367,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 102074,
+      "source_message_id": 102074,
+      "source_post_url": "https://t.me/jirum/102074",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RMC2Szb",
+      "title": "[쿠팡] 파이온 게이밍 조립PC 9800X3D RTX5080 32GB 1TB",
+      "source_text": "4,653,100원 (FM코리아)\n[쿠팡] 파이온 게이밍 조립PC 9800X3D RTX5080 32GB 1TB\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RMC2Szb\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4653100,
+      "posted_at_utc": "2026-12-17T07:46:34+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797494009,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9737173878",
+          "item_id": "29476621006",
+          "vendor_item_id": "96385250056"
+        },
+        "run_id": "50003842440"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
