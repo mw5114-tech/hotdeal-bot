@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102162,
+  "last_scanned_id": 102168,
   "pending": [
     {
       "id": 102160,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/ZCw0bYoCjzZjEfX-Rq24JDw-gnXIpjd23yPk3PFUjM_nKEyvnJdjHEXGM3b1FGPh98Ib32LIhk92E7BRy5FQu2hZ3lcoKgC7oykOASlbvW9PKW2VCg1A0WhVM-ZI0F6SUySINEJxHeU0z7dMPkJ7boPwzXPhpmTqY8iXfK_9dYQnRKbbpjyWJnoOJwIhHZkr95hx9PYuOrMuAE1_9chaeNXb04uA0MWsaYcB653skgE-v0xfAIPk5V3YvrfwoF3xBtwYXFWnAfkJVlAqdV2lmvuPEPfToskLjqOBpBjyOho3twePz_VyMEn9F6AIOeTfZiHFDzmbKsnvB2qNWoUo3g.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 102167,
+      "source_post_url": "https://t.me/jirum/102167",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8YkXXXJ",
+      "source_text": "27,650원 (FM코리아)\n[롯데홈쇼핑] 켈빈클라인 3종\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8YkXXXJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T12:06:27+00:00",
+      "title": "[롯데홈쇼핑] 켈빈클라인 3종",
+      "sale_price_krw": 27650,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/oTcOLI_fBl8bT_Kt_7RzYxPsq4LAa0l1xIm9SYsfmcoKvBcnVYt4va-fqUPN9JJXdrVG8IhyNZUbo2pAq0NxYe3goiRxSTQmdk_XqhrOzNFOKRojgNWdFHEEzvQFctF58qEAcfGGOy8w-UEKlhOg_gogEZ6OAJFXR7we1Rk0MAl90_wNIY2njYilSxQn6NRrHXHrHMMG4ZLTLlGPYnyd6edRY-InlViZWV_vR5Y5Aj1nbBf9wzH458G8ggSnPYeIzBPiuu_mQfEDaCyqC9fzg1rCmXqDyTo9Ct7cW30OkGnGh_pV6tT6V0O2A9xdrN9FCS-Lknv7s6QoFDJ4ann6tg.jpg"
     }
   ],
   "in_flight": null,
@@ -2865,7 +2876,7 @@
       "run_id": "50046402648"
     }
   },
-  "skipped_non_coupang": 4073,
+  "skipped_non_coupang": 4078,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
