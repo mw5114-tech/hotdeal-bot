@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102153,
-  "pending": [
-    {
-      "id": 102153,
-      "source_post_url": "https://t.me/jirum/102153",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/m285DxP",
-      "source_text": "☆특가 3,860원\n스미후루 필리핀산 바나나, 2개, 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/m285DxP\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T11:10:40+00:00",
-      "title": "스미후루 필리핀산 바나나, 2개, 1kg",
-      "sale_price_krw": 3860
-    }
-  ],
-  "in_flight": {
-    "id": 102153,
-    "status": "CLAIMED",
-    "run_id": "50039403023",
-    "at": "2026-12-17T11:12:55.025692+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2834,6 +2819,16 @@
       "item_id": "22848324233",
       "vendor_item_id": "4041749462",
       "at": "2026-12-17T11:12:42.143906+00:00",
+      "run_id": "50039403023"
+    },
+    "102153": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%EB%AF%B8%ED%9B%84%EB%A3%A8-%ED%95%84%EB%A6%AC%ED%95%80%EC%82%B0-%EB%B0%94%EB%82%98%EB%82%98-2%EA%B0%9C-1kg-35%ED%95%A0%EC%9D%B8-PwnyWQvA?from=write",
+      "posted_at_utc": "2026-12-17T11:10:40+00:00",
+      "product_id": "8904299926",
+      "item_id": "26014181438",
+      "vendor_item_id": "92996020948",
+      "at": "2026-12-17T11:13:17.126908+00:00",
       "run_id": "50039403023"
     }
   },
