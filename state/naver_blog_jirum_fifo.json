@@ -3,17 +3,6 @@
   "last_scanned_id": 101910,
   "pending": [
     {
-      "id": 101906,
-      "source_message_id": 101906,
-      "source_post_url": "https://t.me/jirum/101906",
-      "original_purchase_url": "https://link.coupang.com/a/jxKzI031cO",
-      "title": "[쿠팡] 로지텍 GPW5 프로 X2 슈퍼 스트라이크 무선마우스",
-      "source_text": "182,000원 (FM코리아)\n[쿠팡] 로지텍 GPW5 프로 X2 슈퍼 스트라이크 무선마우스\n📦 특가 바로가기\nhttps://link.coupang.com/a/jxKzI031cO\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 182000,
-      "posted_at_utc": "2026-12-17T00:50:25+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 101907,
       "source_message_id": 101907,
       "source_post_url": "https://t.me/jirum/101907",
@@ -11144,6 +11133,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-17T00:52:08.046200+00:00"
+    },
+    "101906": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-17T00:53:07.346761+00:00"
     }
   },
   "in_flight": null,
