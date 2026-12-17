@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102258,
-  "pending": [
-    {
-      "id": 102258,
-      "source_post_url": "https://t.me/jirum/102258",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kBYrift",
-      "source_text": "20,450원 (FM코리아)\n[쿠팡] 롯데제로 연양갱, 50g, 48개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kBYrift\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T18:11:25+00:00",
-      "title": "[쿠팡] 롯데제로 연양갱, 50g, 48개",
-      "sale_price_krw": 20450,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/frPF5UIA4a_IEzqs5sRgbxYsNb2cSdImNQxhmfuuzFiJWCWqyFn5iO-bYdV1VZ6iieVjLYBikyEHqQHitecA0SwVxwFBPUf0SN4Go13ZFGq48gh-mtA5Za4melphtavWgQOEegcQFphbJYZPWYUHx4F-1RLFOV6JMjIVLtVQXmihbjB-INjKn8AZkap6EiFtGOkpWL-sfqaGA9sMcjdZe6UBfHt-W52iSpp4UUc38vtD34j2Dr8h5TZ2hXORL2rbUB9hCy3nxzwRvIgG6CI62nvG3Qy0fVe1Q06HOz2x2K3f0Uan6rVIQFyMVEORB9Ba7BLwNK5O9EEaM2YSPn60Vg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102258,
-    "status": "CLAIMED",
-    "run_id": "50123148262",
-    "at": "2026-12-17T18:13:17.820843+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3047,6 +3030,16 @@
       "vendor_item_id": "3694007267",
       "at": "2026-12-17T18:12:13.391922+00:00",
       "run_id": "50122877928"
+    },
+    "102258": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%A0%9C%EB%A1%9C-%EC%97%B0%EC%96%91%EA%B0%B1-50g-48%EA%B0%9C-30%ED%95%A0%EC%9D%B8-d9akz0od?from=write",
+      "posted_at_utc": "2026-12-17T18:11:25+00:00",
+      "product_id": "8596578866",
+      "item_id": "24954476591",
+      "vendor_item_id": "91960319282",
+      "at": "2026-12-17T18:13:40.436053+00:00",
+      "run_id": "50123148262"
     }
   },
   "skipped_non_coupang": 4132,
