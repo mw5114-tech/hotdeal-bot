@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102186,
+  "last_scanned_id": 102189,
   "pending": [
     {
       "id": 102186,
@@ -487,7 +487,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3006,
+  "skipped_non_coupang": 3008,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2236,6 +2236,12 @@
       "source_post_url": "https://t.me/jirum/102180",
       "source_title": "사조 어묵바 11+11",
       "at": "2026-12-17T13:35:46.086826+00:00"
+    },
+    "102189": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102189",
+      "source_title": "￦5,900 (퀘이사존)",
+      "at": "2026-12-17T13:43:17.063763+00:00"
     }
   },
   "skipped_busan_discount": {
