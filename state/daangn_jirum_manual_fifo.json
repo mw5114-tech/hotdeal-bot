@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102139,
-  "pending": [
-    {
-      "id": 102139,
-      "source_post_url": "https://t.me/jirum/102139",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NBFkbP3",
-      "source_text": "59,310원 (더쿠)\n[쿠팡] 닌자 블라스트 포터블 블렌더 (59,310원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NBFkbP3\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T10:35:25+00:00",
-      "title": "[쿠팡] 닌자 블라스트 포터블 블렌더 (59,310원)",
-      "sale_price_krw": 59310,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/GU4aWY9svaqfYpaG2X3n07ZUHYi7qSea2yIo5GzdzLH2nnXdXXyjCyVeQ8GSG5ATbpTKOE8g5qEBh-W9ZXuXjhol3WRaOHmTny1k0cDps-izWR2CVVI1duVr7HXs7P2cJacKbFbRSy40THzWzO7EglOLaQdw5iUwg96Mx4UkXHfErBJqgvBhU0xLFLa0zEtIiyQSdtzw2jbWCJ_dlmjTiew1aXnwWKQ5zg5Z70O7oI2y5B8TOoj6uqerMx9WRsehR47oarfDNVhkPs2PBzZgeNBuOXGkTwVTItLeu63sObnYjUjGpI-cekN_BrIq679UPGgyJdSvQMl4J4tKQDuctA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102139,
-    "status": "CLAIMED",
-    "run_id": "50033096356",
-    "at": "2026-12-17T10:37:10.621447+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2777,6 +2760,16 @@
       "vendor_item_id": "90973046562",
       "at": "2026-12-17T10:33:59.369078+00:00",
       "run_id": "50032446818"
+    },
+    "102139": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%8C%EC%9E%90-%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8-%ED%8F%AC%ED%84%B0%EB%B8%94-%EB%B8%94%EB%A0%8C%EB%8D%94-BC151KRNV-5%ED%95%A0%EC%9D%B8-jbEMqqnd?from=write",
+      "posted_at_utc": "2026-12-17T10:35:25+00:00",
+      "product_id": "7923483506",
+      "item_id": "21775701089",
+      "vendor_item_id": "89643743211",
+      "at": "2026-12-17T10:37:30.597367+00:00",
+      "run_id": "50033096356"
     }
   },
   "skipped_non_coupang": 4061,
