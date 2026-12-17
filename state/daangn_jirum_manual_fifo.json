@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102285,
-  "pending": [
-    {
-      "id": 102285,
-      "source_post_url": "https://t.me/jirum/102285",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZkLyS4z",
-      "source_text": "5,430원 (어미새)\n쵸코하임, 142g, 3개 5,430원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZkLyS4z\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T23:44:25+00:00",
-      "title": "쵸코하임, 142g, 3개",
-      "sale_price_krw": 5430,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/FixUXk2wfRnz4-L6t455GjmR4ld-ZGTP_2YPws2sc1WiVZyRkNWsWpnz4XBCIWBnx4KD95o0GvPFUWRBr83fiSjUx7WE_lCWC037C5wxhc_fd6pGNt4PPUen5Fr-2JK1ObzIXh36D52LgU2CAeTRqxE_hPX0OBF81Y93Rsa9DOvgkZ8HlUzV4gMYwjSAhIwuG5TEoiyxhzVD6cCYEvl69MKeQLuiHO8FtpKCNOokSAG3ncKxqhP2n6VF66cZS5CMnQhZbLZ9mtRG0Zajii4NFFwsymonrddspmHA32H8dTRxcIDhrInmNX_RmfolgzgwvU6ApGgonNvXxHLfFc361w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102285,
-    "status": "CLAIMED",
-    "run_id": "50185958566",
-    "at": "2026-12-17T23:46:13.790320+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3257,6 +3240,16 @@
       "vendor_item_id": "3000415078",
       "at": "2026-12-17T23:30:46.868916+00:00",
       "run_id": "50183159399"
+    },
+    "102285": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B5%B8%EC%BD%94%ED%95%98%EC%9E%84-284g-6%EA%B0%9C-75%ED%95%A0%EC%9D%B8-ArnzXYQA?from=write",
+      "posted_at_utc": "2026-12-17T23:44:25+00:00",
+      "product_id": "7699389578",
+      "item_id": "18038869020",
+      "vendor_item_id": "85193229571",
+      "at": "2026-12-17T23:46:34.101498+00:00",
+      "run_id": "50185958566"
     }
   },
   "skipped_non_coupang": 4136,
