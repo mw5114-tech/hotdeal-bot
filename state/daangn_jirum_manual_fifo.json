@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101894,
-  "pending": [
-    {
-      "id": 101888,
-      "source_post_url": "https://t.me/jirum/101888",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RCKALf4",
-      "source_text": "☆특가 15,960원 (16.0% 할인)\n그린핑거 유아용품용 데일리 클린티슈 50p, 55g, 50개입, 10개\n📌 가격 현황\n- 정상가: 19,000원\n- 할인: 3,040원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RCKALf4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-16T23:45:41+00:00",
-      "title": "그린핑거 유아용품용 데일리 클린티슈 50p, 55g, 50개입, 10개",
-      "sale_price_krw": 15960
-    }
-  ],
-  "in_flight": {
-    "id": 101888,
-    "status": "CLAIMED",
-    "run_id": "49942400752",
-    "at": "2026-12-17T00:33:44.659775+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2015,6 +2000,16 @@
       "vendor_item_id": null,
       "at": "2026-12-16T13:00:12.700134+00:00",
       "run_id": "49802311893"
+    },
+    "101888": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B7%B8%EB%A6%B0%ED%95%91%EA%B1%B0-%EC%9C%A0%EC%95%84%EC%9A%A9%ED%92%88%EC%9A%A9-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%81%B4%EB%A6%B0%ED%8B%B0%EC%8A%88-50p-55g-50%EA%B0%9C%EC%9E%85-20%ED%95%A0%EC%9D%B8-PwnyMkZA?from=write",
+      "posted_at_utc": "2026-12-16T23:45:41+00:00",
+      "product_id": "9336566878",
+      "item_id": "27686044708",
+      "vendor_item_id": "94647987565",
+      "at": "2026-12-17T00:34:04.150139+00:00",
+      "run_id": "49942400752"
     }
   },
   "skipped_non_coupang": 3900,
