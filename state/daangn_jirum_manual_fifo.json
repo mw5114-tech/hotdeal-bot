@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102081,
-  "pending": [],
+  "last_scanned_id": 102090,
+  "pending": [
+    {
+      "id": 102088,
+      "source_post_url": "https://t.me/jirum/102088",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Pi6fv4X",
+      "source_text": "☆특가 6,490원 (15.7% 할인)\n제티 초콕 초코 스트로우, 3.6g, 20개입, 1개\n📌 가격 현황\n- 정상가: 7,700원\n- 할인: 1,210원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Pi6fv4X\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T08:49:09+00:00",
+      "title": "제티 초콕 초코 스트로우, 3.6g, 20개입, 1개",
+      "sale_price_krw": 6490
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2592,7 +2602,7 @@
       "run_id": "50009828875"
     }
   },
-  "skipped_non_coupang": 4023,
+  "skipped_non_coupang": 4031,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
