@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101932,
-  "pending": [
-    {
-      "id": 101931,
-      "source_post_url": "https://t.me/jirum/101931",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qCHrfiM",
-      "source_text": "769,760원 (FM코리아)\n[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qCHrfiM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T01:29:29+00:00",
-      "title": "[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재",
-      "sale_price_krw": 769760,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/CMQEJ6mmg3cxQ0PrwhbXscCaOohmU96cD6ROBbVrQJPgYKe2IyhR3-t_V-WKLSZm0VFrspun2llSU45eGVECNjBtIoulrk_wXLr34p3qETwGUsia722UHXjCrIsmp0HXIwUCNIhigxl_QzLULTjvuGDi93cKHVSV70Qmmh6e-4VELeIlXHCl619Wnjo7NEes30YRir2UzV9f5Bo82QsDC9r5PB5ymg8ln3dV4CZX42Xqz5QuVakZ-F6cXcRiAOseSwrhRSSnx45A2wltQIUoNioK9Ihg7RD_7tD1tr1OodxzlvTPGHv34juXQW5w2LhVk1anvvF3sW8CaMbk9Iwznw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 101931,
-    "status": "CLAIMED",
-    "run_id": "49951134157",
-    "at": "2026-12-17T01:30:45.827479+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2087,6 +2070,16 @@
       "vendor_item_id": "85270354362",
       "at": "2026-12-17T01:08:26.446360+00:00",
       "run_id": "49947740118"
+    },
+    "101931": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EC%9D%B4%EC%84%9C-2026-%EC%8A%A4%EC%9C%84%ED%94%84%ED%8A%B8-%EC%97%90%EC%96%B4-14-%EC%BD%94%EC%96%B45-%EC%BD%94%EC%96%B4-%EC%8B%9C%EB%A6%AC%EC%A6%883-%EC%84%B8-30%ED%95%A0%EC%9D%B8-PwnyplEA?from=write",
+      "posted_at_utc": "2026-12-17T01:29:29+00:00",
+      "product_id": "9682145902",
+      "item_id": "28952989362",
+      "vendor_item_id": "95883507268",
+      "at": "2026-12-17T01:31:06.616747+00:00",
+      "run_id": "49951134157"
     }
   },
   "skipped_non_coupang": 3927,
