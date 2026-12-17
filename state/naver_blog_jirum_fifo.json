@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102064,
-  "pending": [
-    {
-      "id": 102064,
-      "source_message_id": 102064,
-      "source_post_url": "https://t.me/jirum/102064",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/T8MFzkx",
-      "title": "몽크슈 액상 with 알룰로스, 530g, 1개",
-      "source_text": "👍대박 4,450원 (37.0% 할인)\n몽크슈 액상 with 알룰로스, 530g, 1개\n📌 가격 현황\n- 정상가: 7,063원\n- 할인: 2,613원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/T8MFzkx\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4450,
-      "posted_at_utc": "2026-12-17T07:33:06+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8399,6 +8388,10 @@
     "102063": {
       "url": "https://blog.naver.com/mw5114/224520432747",
       "at": "2026-12-17T07:33:58.885567+00:00"
+    },
+    "102064": {
+      "url": "https://blog.naver.com/mw5114/224520434748",
+      "at": "2026-12-17T07:35:30.752538+00:00"
     }
   },
   "skipped": {
@@ -11328,12 +11321,7 @@
       "at": "2026-12-17T07:17:28.244950+00:00"
     }
   },
-  "in_flight": {
-    "id": 102064,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50001814658",
-    "at": "2026-12-17T07:34:40.273137+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
