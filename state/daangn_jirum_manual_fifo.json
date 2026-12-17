@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102185,
-  "pending": [
-    {
-      "id": 102185,
-      "source_post_url": "https://t.me/jirum/102185",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pFyXy2P",
-      "source_text": "☆특가 7,400원 (29.0% 할인)\n미쟝센 프로틴 테라피 클리닉 20000 단백질 고영양 약산성 헤어트리트먼트 프루티플로럴향, 1L, 1개\n📌 가격 현황\n- 정상가: 10,423원\n- 할인: 3,023원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pFyXy2P\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T13:36:17+00:00",
-      "title": "미쟝센 프로틴 테라피 클리닉 20000 단백질 고영양 약산성 헤어트리트먼트 프루티플로럴향, 1L, 1개",
-      "sale_price_krw": 7400
-    }
-  ],
-  "in_flight": {
-    "id": 102185,
-    "status": "CLAIMED",
-    "run_id": "50065593718",
-    "at": "2026-12-17T13:37:27.790166+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2875,6 +2860,16 @@
       "vendor_item_id": "91879309986",
       "at": "2026-12-17T13:36:21.827996+00:00",
       "run_id": "50065326787"
+    },
+    "102185": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EC%9F%9D%EC%84%BC-%ED%94%84%EB%A1%9C%ED%8B%B4-%ED%85%8C%EB%9D%BC%ED%94%BC-%ED%81%B4%EB%A6%AC%EB%8B%89-20000-%EB%8B%A8%EB%B0%B1%EC%A7%88-%EA%B3%A0%EC%98%81%EC%96%91-%EC%95%BD%EC%82%B0%EC%84%B1-25%ED%95%A0%EC%9D%B8-Arnz8GoA?from=write",
+      "posted_at_utc": "2026-12-17T13:36:17+00:00",
+      "product_id": "9236797229",
+      "item_id": "27309679539",
+      "vendor_item_id": "94276144622",
+      "at": "2026-12-17T13:37:49.778020+00:00",
+      "run_id": "50065593718"
     }
   },
   "skipped_non_coupang": 4085,
