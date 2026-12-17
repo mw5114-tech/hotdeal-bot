@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102118,
-  "pending": [
-    {
-      "id": 102118,
-      "source_post_url": "https://t.me/jirum/102118",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FL4Dmrw",
-      "source_text": "☆특가 9,030원\n카레여왕 구운마늘 앤 양파 진한 맛, 108g, 3개💥가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FL4Dmrw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T09:25:18+00:00",
-      "title": "카레여왕 구운마늘 앤 양파 진한 맛, 108g, 3개💥가격",
-      "sale_price_krw": 9030
-    }
-  ],
-  "in_flight": {
-    "id": 102118,
-    "status": "CLAIMED",
-    "run_id": "50020485876",
-    "at": "2026-12-17T09:28:46.456321+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2705,6 +2690,16 @@
       "vendor_item_id": "96156658088",
       "at": "2026-12-17T09:28:10.223156+00:00",
       "run_id": "50020257863"
+    },
+    "102118": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B9%B4%EB%A0%88%EC%97%AC%EC%99%95-%EA%B5%AC%EC%9A%B4%EB%A7%88%EB%8A%98-%EC%95%A4-%EC%96%91%ED%8C%8C-%EC%A7%84%ED%95%9C-%EB%A7%9B-108g-3%EA%B0%9C-AeenMgvA?from=write",
+      "posted_at_utc": "2026-12-17T09:25:18+00:00",
+      "product_id": "2750384",
+      "item_id": "930506489",
+      "vendor_item_id": "84993761234",
+      "at": "2026-12-17T09:29:05.329370+00:00",
+      "run_id": "50020485876"
     }
   },
   "skipped_non_coupang": 4047,
