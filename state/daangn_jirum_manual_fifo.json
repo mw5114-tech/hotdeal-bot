@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101956,
-  "pending": [
-    {
-      "id": 101954,
-      "source_post_url": "https://t.me/jirum/101954",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyLbNxv",
-      "source_text": "4,970원 (뽐뿌)\n유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyLbNxv\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T02:35:32+00:00",
-      "title": "유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]",
-      "sale_price_krw": 4970,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/GSfDr0oLwjQYekVOhkwIkrUrjLgEl44KgdOju5jmR4EdvfURTXLSKxXLfwRJPilB5LG9dQ9lADHJV8gUUIgwFxuvAHWQe4QqytXIjansvhRhluOlcxhq80wPxGPuvzFoA-QTMb6KxKC9bvPj-7oVwRhQ0W6FMW6LSd0Whe96smdSnrjRDlHJ1aNwGEtkgWJKnmb4xxK4hoFuCcGpCTurrWIECXNfl5iybLheV4dt7kLWY2iBLSBQYO8mWQRTUj5faMapUwhaW0-5cY9ZediOX_ytPSyusfe303EmtQz3twcQ3T6OemKn8Tk0Uzzspg3EPa9DrXLty54iJ6_h0gfiZg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797475355,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8350770336",
-          "item_id": "24125261890",
-          "vendor_item_id": "93614177550"
-        },
-        "run_id": "49960631774"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 101954,
-    "status": "CLAIMED",
-    "run_id": "49961539859",
-    "at": "2026-12-17T02:44:14.935830+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2150,6 +2120,16 @@
       "vendor_item_id": "90398686934",
       "at": "2026-12-17T02:41:50.209642+00:00",
       "run_id": "49961317105"
+    },
+    "101954": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A3%BC%EB%B8%8C%EB%9F%AC%EC%89%AC-4in1-%EB%A9%80%ED%8B%B0-%ED%81%AC%EB%A6%AC%EB%84%88-%EB%B0%A9%EC%B6%A9%EB%A7%9D-%EC%9C%A0%EB%A6%AC%EC%B0%BD-%EC%B2%AD%EC%86%8C-1%EA%B0%9C-%EC%9C%A0%EC%82%AC%EC%83%81%ED%92%88%EA%B0%80-%EB%8C%80%EB%B9%84-jKa12q8P?from=write",
+      "posted_at_utc": "2026-12-17T02:35:32+00:00",
+      "product_id": "8350770336",
+      "item_id": "24125261890",
+      "vendor_item_id": "93614177550",
+      "at": "2026-12-17T02:44:31.228312+00:00",
+      "run_id": "49961539859"
     }
   },
   "skipped_non_coupang": 3946,
