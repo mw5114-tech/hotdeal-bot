@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102015,
-  "pending": [],
+  "last_scanned_id": 102018,
+  "pending": [
+    {
+      "id": 102018,
+      "source_post_url": "https://t.me/jirum/102018",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VgqB37P",
+      "source_text": "☆특가 4,190원\n사옹원 부침명장 계란옷 입은 고기완자 400g  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VgqB37P\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T06:07:09+00:00",
+      "title": "사옹원 부침명장 계란옷 입은 고기완자 400g 역대급최저가",
+      "sale_price_krw": 4190
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2352,7 +2362,7 @@
       "run_id": "49988762075"
     }
   },
-  "skipped_non_coupang": 3981,
+  "skipped_non_coupang": 3983,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
