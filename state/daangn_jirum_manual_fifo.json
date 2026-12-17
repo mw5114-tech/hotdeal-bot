@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102196,
+  "last_scanned_id": 102215,
   "pending": [
     {
       "id": 102196,
@@ -13,6 +13,26 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/Hr99d-BZAB1qhwIWPZLjN-7gxc_-EPxMp1L5xSX3CPzZmidaxhdQcja8uxmhyQr5yP6Zd6i4ZZt0OqcPNIG_jGNfARgm1K_BdseY2CsGOl4JWiakibMK9D3dTOAJGl9nCydWBhcjr-x1aFPtwjk2WfNzsk-MSlpjH2c_Z9N4q79MO6-BqgzZJyJcYPI404JZ9YkCQAuFv9WteZgZyMG9QSzS23msQisSbvPyAQWOadoseHPWkXKcFuq17MuaD2ssm5L0nVnzn7me-9nIzwHJgBwMndo6c9UKfsw1CfWMaaSOVrWFhPVjZJE1LVIfgM7vCGH3zWEh5A_-q5ZFuKGz9Q.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 102214,
+      "source_post_url": "https://t.me/jirum/102214",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/u3Gr3o3",
+      "source_text": "17,790원 (어미새)\ndab 수면 잠옷세트 17,790원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/u3Gr3o3\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T15:03:32+00:00",
+      "title": "dab 수면 잠옷세트",
+      "sale_price_krw": 17790,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/kNGefjHiF0LRNLUch4zIKBIaaWaTuM40PTGeT1sNPy6NsrlNEYJIPDRaKE-T1Uqtg-cS9M5G7XT8nE2VnZDY_rhUDIaWvEK-lWj2DEJiHaYnX0AWmjuO3r4EG7OBpZctVl0wJK32HGON-Z53dRLWHcSeVatAQoqj7XbGzYflS3D0L4d18hXStAiTJjjz9eHAy130z0PGXpNLuYiIwTaeaLQ1GsdqWTcSQjaiJHcBVgnFhv6Rx4QpbhS3T1BD37I_Req1EFh8F63YYqhMHWEcWDluOAacsvYGz645wH71TZUY0vFpMlhnKGsXInjanBRqlKlxwUzAsvWt_BUjm-WpfA.jpg"
+    },
+    {
+      "id": 102215,
+      "source_post_url": "https://t.me/jirum/102215",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GraCgnN",
+      "source_text": "☆특가 9,300원\n엘반 폰단테 퍼지 초콜릿 크림 1kg  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GraCgnN\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T15:03:42+00:00",
+      "title": "엘반 폰단테 퍼지 초콜릿 크림 1kg 역대급최저가",
+      "sale_price_krw": 9300
     }
   ],
   "in_flight": null,
@@ -2905,7 +2925,7 @@
       "run_id": "50067408882"
     }
   },
-  "skipped_non_coupang": 4090,
+  "skipped_non_coupang": 4107,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
