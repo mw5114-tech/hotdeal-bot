@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102008,
-  "pending": [
-    {
-      "id": 102008,
-      "source_post_url": "https://t.me/jirum/102008",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7pPhz6q",
-      "source_text": "7,180원 (FM코리아)\n[쿠팡] 닥터유 다이제 오리지널, 351g, 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7pPhz6q\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T05:40:26+00:00",
-      "title": "[쿠팡] 닥터유 다이제 오리지널, 351g, 4개",
-      "sale_price_krw": 7180,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/crdG37aPwtsO1f-EqUOD0t4I8Bx9F66AO1kSspJjI_mcPHbxBr5mPe-dmR6Sxn_Vv7xES3fmu3gbZf4b5iz-XbpoFhWZQRoROH2SvH6dnpiunocOWV9vYr22_AM_Yg-7BXT46IOpBc_LqaEwJAXDyrUhM4bxGAYT7qLndzwAh1UMK71H_8DFaIVwEIHST-qt7yL4KZnieP4RqyRvh477jUGjSIquwjF0-WNO3-KtnNJ4tMg-bc_o2htsISeuEC9pRGcbpKRxv0Ov7PSANRcrA_DlEKzZsUmp1bfW-X94ufCFlxW4c_zJrRw7H4w6Z8_NgnuYjhiUTwfoSDFQtvyCPg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102008,
-    "status": "CLAIMED",
-    "run_id": "49985625123",
-    "at": "2026-12-17T05:41:32.927056+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2337,6 +2320,16 @@
       "vendor_item_id": "71229559972",
       "at": "2026-12-17T05:32:33.430032+00:00",
       "run_id": "49984260870"
+    },
+    "102008": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A5%ED%84%B0%EC%9C%A0-%EB%8B%A4%EC%9D%B4%EC%A0%9C-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-351g-2%EA%B0%9C-P5awzZXP?from=write",
+      "posted_at_utc": "2026-12-17T05:40:26+00:00",
+      "product_id": "24081123",
+      "item_id": "3790537802",
+      "vendor_item_id": "85129877300",
+      "at": "2026-12-17T05:41:54.027116+00:00",
+      "run_id": "49985625123"
     }
   },
   "skipped_non_coupang": 3977,
