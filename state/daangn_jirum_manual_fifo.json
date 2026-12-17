@@ -3,15 +3,6 @@
   "last_scanned_id": 101981,
   "pending": [
     {
-      "id": 101979,
-      "source_post_url": "https://t.me/jirum/101979",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JNsnWcr",
-      "source_text": "👍대박 6,470원 (32.0% 할인)\n사옹원 부침명장 소고기육전 (냉동), 250g, 1개\n📌 가격 현황\n- 정상가: 9,515원\n- 할인: 3,045원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JNsnWcr\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T04:19:59+00:00",
-      "title": "사옹원 부침명장 소고기육전 (냉동), 250g, 1개",
-      "sale_price_krw": 6470
-    },
-    {
       "id": 101980,
       "source_post_url": "https://t.me/jirum/101980",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JYwdNQn",
@@ -30,12 +21,7 @@
       "sale_price_krw": 49000
     }
   ],
-  "in_flight": {
-    "id": 101979,
-    "status": "CLAIMED",
-    "run_id": "49974897598",
-    "at": "2026-12-17T04:21:00.596058+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2263,6 +2249,16 @@
       "vendor_item_id": "92000780108",
       "at": "2026-12-17T04:08:56.130859+00:00",
       "run_id": "49973124979"
+    },
+    "101979": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%98%B9%EC%9B%90-%EB%B6%80%EC%B9%A8%EB%AA%85%EC%9E%A5-%EC%86%8C%EA%B3%A0%EA%B8%B0%EC%9C%A1%EC%A0%84-%EB%83%89%EB%8F%99-250g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PN27nmvP?from=write",
+      "posted_at_utc": "2026-12-17T04:19:59+00:00",
+      "product_id": "7156374354",
+      "item_id": "18001988702",
+      "vendor_item_id": "85158045736",
+      "at": "2026-12-17T04:21:19.466912+00:00",
+      "run_id": "49974897598"
     }
   },
   "skipped_non_coupang": 3957,
