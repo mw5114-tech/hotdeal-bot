@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102008,
-  "pending": [],
+  "last_scanned_id": 102013,
+  "pending": [
+    {
+      "id": 102013,
+      "source_post_url": "https://t.me/jirum/102013",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gWpCLkC",
+      "source_text": "2,490원 (어미새)\n쿠팡 코멧 스포츠 컴팩트 쉐이커 보틀 2,490원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gWpCLkC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T05:55:24+00:00",
+      "title": "쿠팡 코멧 스포츠 컴팩트 쉐이커 보틀",
+      "sale_price_krw": 2490,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ZGajF0FXI86VBKJFxuPwRYhaG6caFak9m0ENJ_O4va95qwer2woXaCK5U7bzqOAmNAtxzslfPrmrmNeG3cpNXKKXpUkpu0RE-IcLE0dUNqG47WaRuLY-1xa3lwWvNs5lHl5FEOj34KZ2D6Wuyg3bjGPOoo_kLyyySZCb4-9ctpxSrs6u58gq4FH8UCNaRJTbe2t1UhOX6Dcbs1zHoJ8grBy80HHQUi8BJExc2sUF8gn0fgRocppRlCoMjOmQ8N4D60glQFuyVRIQBlKQGTOJoaTd_-FzB-XEmyWepJU-1DgGF6nlS3JDNoJPL2qcoHFnzJOt73RLRfD_B2IDfh8Duw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2332,7 +2344,7 @@
       "run_id": "49985625123"
     }
   },
-  "skipped_non_coupang": 3977,
+  "skipped_non_coupang": 3981,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
