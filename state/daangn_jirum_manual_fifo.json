@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102263,
-  "pending": [
-    {
-      "id": 102263,
-      "source_post_url": "https://t.me/jirum/102263",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CEqCBBe",
-      "source_text": "11,980원 (FM코리아)\n[쿠팡] 스프라이트 제로 사이다, 350ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CEqCBBe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T22:11:30+00:00",
-      "title": "[쿠팡] 스프라이트 제로 사이다, 350ml, 24개",
-      "sale_price_krw": 11980,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/fVcdH953260uSmFcwjp033yZR7bf4c_qaKrFmkDYkNRzO78nyd71zsdykg7hzbHsNSPA0P1QhFEyWQj2tsdKbOn3fT-0BlrHdkKZ9l6yq_UW3lPL-LZLwTGV8aJT4RpoNkFpIDScL0e2zOH4G14P-VLtPTomNpLvqqyruylSv-L-7jX0FPaWiynQnVZhDkslCDNWmRW_d7DK5X5QNbiTIL8hYCJLPnYjZUD8Ys3b1PgJohQxJZFSzE_S99F99F9Cp2Icj8-7tQtphCho83QmDJketZtidm3vxWs84bFzAta4sK_N8501RxioVjoCGwCqog4nJjDHzn742oHURAOwdg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102263,
-    "status": "CLAIMED",
-    "run_id": "50170214928",
-    "at": "2026-12-17T22:13:42.656900+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3086,6 +3069,16 @@
       "item_id": "27239055720",
       "vendor_item_id": "94034890092",
       "at": "2026-12-17T22:13:09.424030+00:00",
+      "run_id": "50170214928"
+    },
+    "102263": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%A0%9C%EB%A1%9C-%EC%82%AC%EC%9D%B4%EB%8B%A4-350ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dYL8ya3P?from=write",
+      "posted_at_utc": "2026-12-17T22:11:30+00:00",
+      "product_id": "9391860017",
+      "item_id": "24339427562",
+      "vendor_item_id": "88377301288",
+      "at": "2026-12-17T22:14:01.020773+00:00",
       "run_id": "50170214928"
     }
   },
