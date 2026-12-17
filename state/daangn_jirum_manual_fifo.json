@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102030,
-  "pending": [
-    {
-      "id": 102030,
-      "source_post_url": "https://t.me/jirum/102030",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4cbkD5m",
-      "source_text": "👍대박 7,980원 (35.0% 할인)\n풀무원 장칼국수 2인분, 439g, 2개\n📌 가격 현황\n- 정상가: 12,277원\n- 할인: 4,297원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4cbkD5m\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:30:27+00:00",
-      "title": "풀무원 장칼국수 2인분, 439g, 2개",
-      "sale_price_krw": 7980
-    }
-  ],
-  "in_flight": {
-    "id": 102030,
-    "status": "CLAIMED",
-    "run_id": "49992676148",
-    "at": "2026-12-17T06:32:09.996370+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2445,6 +2430,16 @@
       "vendor_item_id": "94931255307",
       "at": "2026-12-17T06:24:27.953216+00:00",
       "run_id": "49991500555"
+    },
+    "102030": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%9E%A5%EC%B9%BC%EA%B5%AD%EC%88%98-2%EC%9D%B8%EB%B6%84-439g-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dzrx6qmd?from=write",
+      "posted_at_utc": "2026-12-17T06:30:27+00:00",
+      "product_id": "1354128902",
+      "item_id": "19307838551",
+      "vendor_item_id": "86422158173",
+      "at": "2026-12-17T06:32:31.514072+00:00",
+      "run_id": "49992676148"
     }
   },
   "skipped_non_coupang": 3987,
