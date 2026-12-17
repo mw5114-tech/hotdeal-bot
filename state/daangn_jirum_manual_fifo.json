@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102126,
-  "pending": [
-    {
-      "id": 102126,
-      "source_post_url": "https://t.me/jirum/102126",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UmM58B3",
-      "source_text": "117,210원 (FM코리아)\n[쿠팡] 하이퍼엑스 알로이 라이즈75 기계식 커스텀 한글 자판 게이밍 텐키리스 키보드\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UmM58B3\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T09:58:31+00:00",
-      "title": "[쿠팡] 하이퍼엑스 알로이 라이즈75 기계식 커스텀 한글 자판 게이밍 텐키리스 키보드",
-      "sale_price_krw": 117210,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ButFom-yddDDcxPlpW5_HYBY9094SXSIjeQ8Iolh6WwgkCAu1SOgOlsEhGTox-aN5l42ez-300UtdVzPB10toRPHXIZBlRFl0v4b923RAjBsWoigQtMjuXJ5A1IPEsh5YcQb9jxPozR60hS7qDRLbs6CjZL5Fs4z6CUx3c3hCy0sNL0b4k3wu9etwXmxI1bWdhDn3WpilsqFhKdg9lzBtUmFl1py0D8QrYlFkmLYERXv29nhWvH22C9TeIgV0LqeHyuI_bQ4K7H1DngjFxFyhAsd0M6JND0i8_0Ls61ShzxwuOBBrJdgUKzBM-P-VFzDZtxpExZXY6LgX0juZTHHjA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102126,
-    "status": "CLAIMED",
-    "run_id": "50026348730",
-    "at": "2026-12-17T09:59:58.701693+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2747,6 +2730,16 @@
       "vendor_item_id": "3043533869",
       "at": "2026-12-17T09:50:12.635814+00:00",
       "run_id": "50024383395"
+    },
+    "102126": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%95%8C%EB%A1%9C%EC%9D%B4-%EB%9D%BC%EC%9D%B4%EC%A6%8875-%EA%B8%B0%EA%B3%84%EC%8B%9D-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%9C%EA%B8%80-%EC%9E%90%ED%8C%90-%EA%B2%8C%EC%9D%B4%EB%B0%8D-15%ED%95%A0%EC%9D%B8-A6a8ko4j?from=write",
+      "posted_at_utc": "2026-12-17T09:58:31+00:00",
+      "product_id": "8166479023",
+      "item_id": "23304282068",
+      "vendor_item_id": "90336314428",
+      "at": "2026-12-17T10:00:18.024393+00:00",
+      "run_id": "50026348730"
     }
   },
   "skipped_non_coupang": 4051,
