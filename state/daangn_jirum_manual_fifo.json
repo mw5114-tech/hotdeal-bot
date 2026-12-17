@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101908,
-  "pending": [],
+  "last_scanned_id": 101910,
+  "pending": [
+    {
+      "id": 101909,
+      "source_post_url": "https://t.me/jirum/101909",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JAxqjLL",
+      "source_text": "6,640원 (FM코리아)\n[쿠팡] 포스트 오곡 코코볼 시리얼 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JAxqjLL\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T00:51:25+00:00",
+      "title": "[쿠팡] 포스트 오곡 코코볼 시리얼 1kg",
+      "sale_price_krw": 6640,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/LHNfs6gZgcDFnGd7OdRttXeBBgTFjodIqMKfLxSQEzSEFeE72G--bUMwaDNJxjt3GV30_h-ZewCQYJcWgYVS5Ho2JBsbcvWITrnMG99f8eEibz10bbFWa-LQCeLgGGABzl-IM7Xt8zR-KOI3SPFuU1c3b2sLZEIGK7eqHJxc8HRSxGUe6hgP7ZW4rBZv8yqIPajtcHgCWCS-_UQForSuaEGEjc7JKczLDLV5339uUEe873rRbzatsl-OpHbgpQGFZXcMmfgw0PTZytDiWOyZ37L8HYx_QTik56TJ3UMHelTslu3viOCIB_QJxDckRgjEod_BeSzlTa0yUvq-VF9s2w.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2042,7 +2054,7 @@
       "run_id": "49945280681"
     }
   },
-  "skipped_non_coupang": 3907,
+  "skipped_non_coupang": 3908,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
