@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 102276,
-  "pending": [],
+  "last_scanned_id": 102278,
+  "pending": [
+    {
+      "id": 102277,
+      "source_message_id": 102277,
+      "source_post_url": "https://t.me/jirum/102277",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QjXPcKe",
+      "title": "[쿠팡와우] 지아자 산양유 바디로션 400ml + 바디워시 500ml",
+      "source_text": "9,900원 (FM코리아)\n[쿠팡와우] 지아자 산양유 바디로션 400ml + 바디워시 500ml\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QjXPcKe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9900,
+      "posted_at_utc": "2026-12-17T23:18:24+00:00"
+    },
+    {
+      "id": 102278,
+      "source_message_id": 102278,
+      "source_post_url": "https://t.me/jirum/102278",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BCvUioD",
+      "title": "포카칩 오리온 황치즈, 60g, 3개",
+      "source_text": "☆특가 4,370원 (27.2% 할인)\n포카칩 오리온 황치즈, 60g, 3개\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,630원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BCvUioD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4370,
+      "posted_at_utc": "2026-12-17T23:19:27+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11692,6 +11713,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-17T22:41:00.677040+00:00"
+    },
+    "102264": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-17T23:22:46.716673+00:00"
     }
   },
   "in_flight": null,
@@ -11728,31 +11753,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 102264,
-      "source_message_id": 102264,
-      "source_post_url": "https://t.me/jirum/102264",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vadXYmg",
-      "title": "[일본정품]돈키호테 고마 닌니쿠 후리카케 참깨 마늘 리필용 90g 4900325026876, 90g, 5개",
-      "source_text": "🔥🔥🔥무지성 8,530원 (61.0% 할인)🔥🔥🔥\n[일본정품]돈키호테 고마 닌니쿠 후리카케 참깨 마늘 리필용 90g 4900325026876, 90g, 5개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 21,872원\n- 할인: 13,342원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vadXYmg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8530,
-      "posted_at_utc": "2026-12-17T22:21:38+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797547159,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9429864998",
-          "item_id": "28918608302",
-          "vendor_item_id": "96283927187"
-        },
-        "run_id": "50173799068"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
