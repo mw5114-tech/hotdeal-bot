@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101957,
-  "pending": [
-    {
-      "id": 101957,
-      "source_post_url": "https://t.me/jirum/101957",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cBfGPmi",
-      "source_text": "☆특가 5,500원\n케케걸 트윈 크리스피 롤 초코 & 땅콩맛, 12g, 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cBfGPmi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T02:49:35+00:00",
-      "title": "케케걸 트윈 크리스피 롤 초코 & 땅콩맛, 12g, 30개",
-      "sale_price_krw": 5500
-    }
-  ],
-  "in_flight": {
-    "id": 101957,
-    "status": "CLAIMED",
-    "run_id": "49962555170",
-    "at": "2026-12-17T02:50:55.841178+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2145,6 +2130,16 @@
       "vendor_item_id": "93614177550",
       "at": "2026-12-17T02:44:31.228312+00:00",
       "run_id": "49961539859"
+    },
+    "101957": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BC%80%EC%BC%80%EA%B1%B8-%ED%8A%B8%EC%9C%88-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%BC-%EB%A1%A4-%EC%B4%88%EC%BD%94-%EB%95%85%EC%BD%A9%EB%A7%9B-12g-30%EA%B0%9C-dgxb3aZj?from=write",
+      "posted_at_utc": "2026-12-17T02:49:35+00:00",
+      "product_id": "9126546641",
+      "item_id": "26849816998",
+      "vendor_item_id": "93819646080",
+      "at": "2026-12-17T02:51:15.017510+00:00",
+      "run_id": "49962555170"
     }
   },
   "skipped_non_coupang": 3946,
