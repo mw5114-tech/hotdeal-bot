@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102190,
-  "pending": [
-    {
-      "id": 102190,
-      "source_message_id": 102190,
-      "source_post_url": "https://t.me/jirum/102190",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dQBrzf8",
-      "title": "[쿠팡] 도무스 낭만포트 여행용 전기포트 (9,900원)",
-      "source_text": "9,900원 (더쿠)\n[쿠팡] 도무스 낭만포트 여행용 전기포트 (9,900원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dQBrzf8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-17T13:45:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8539,6 +8528,10 @@
     "102186": {
       "url": "https://blog.naver.com/mw5114/224520839726",
       "at": "2026-12-17T13:39:42.673019+00:00"
+    },
+    "102190": {
+      "url": "https://blog.naver.com/mw5114/224520848440",
+      "at": "2026-12-17T13:47:58.846002+00:00"
     }
   },
   "skipped": {
@@ -11544,12 +11537,7 @@
       "at": "2026-12-17T13:43:16.153329+00:00"
     }
   },
-  "in_flight": {
-    "id": 102190,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50067408882",
-    "at": "2026-12-17T13:47:10.318858+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
