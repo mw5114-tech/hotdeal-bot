@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101985,
-  "pending": [],
+  "last_scanned_id": 101989,
+  "pending": [
+    {
+      "id": 101986,
+      "source_post_url": "https://t.me/jirum/101986",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2nYYaHJ",
+      "source_text": "6,000원 (FM코리아)\n[쿠팡] 매일바이오 무가당 저지방 그릭요거트, 400g, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2nYYaHJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T04:39:25+00:00",
+      "title": "[쿠팡] 매일바이오 무가당 저지방 그릭요거트, 400g, 2개",
+      "sale_price_krw": 6000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Ceh9mHbiaHp-TUtDtebwLRAgvBEQWmu0s6uX9MQjN5NYnsmg18Y8-PE7FGDGnu23WaSpVmvq_asGxOPgHmurYL6NXtBG3G23F5tSK3lcck6cEDnb3FzoQNr3bNtGrTxJE2gzfBKJXm-M2O7kPfyq0tqwbXgKqHP2RXuEImFKFJ_dTV1UORdjKIQlVGj9-HlpF7c6auonapffpoF9brmPUZnmGGamu36-yIsH4V8bpsEHq83lh92gezDK7OB_lGfG7G2bBGMCO9u99QcznnI6Qz9L7Sb64OdqHhbAkstOHWkdrmkLdPzzyvoLgHDl0UvlFKn8Ob9PW6ARPr9X0li8gA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2262,7 +2274,7 @@
       "run_id": "49974897598"
     }
   },
-  "skipped_non_coupang": 3961,
+  "skipped_non_coupang": 3964,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
