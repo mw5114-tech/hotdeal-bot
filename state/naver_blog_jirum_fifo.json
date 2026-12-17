@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102112,
-  "pending": [
-    {
-      "id": 102106,
-      "source_message_id": 102106,
-      "source_post_url": "https://t.me/jirum/102106",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aCDT6Lc",
-      "title": "제니베이커리 버터쿠키 320g / ₩21,300",
-      "source_text": "21,300원 (어미새)\n제니베이커리 버터쿠키 320g / ₩21,300\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aCDT6Lc\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21300,
-      "posted_at_utc": "2026-12-17T09:02:28+00:00",
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11391,6 +11379,11 @@
     "102109": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-17T09:18:31.732890+00:00"
+    },
+    "102106": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-17T09:21:38.904107+00:00"
     }
   },
   "in_flight": null,
