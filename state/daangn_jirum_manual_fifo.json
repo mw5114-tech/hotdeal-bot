@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101977,
-  "pending": [
-    {
-      "id": 101977,
-      "source_post_url": "https://t.me/jirum/101977",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TAhLGUK",
-      "source_text": "☆특가 3,980원\n요플레 플레인 멀티, 85g, 8개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TAhLGUK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T04:06:59+00:00",
-      "title": "요플레 플레인 멀티, 85g, 8개",
-      "sale_price_krw": 3980
-    }
-  ],
-  "in_flight": {
-    "id": 101977,
-    "status": "CLAIMED",
-    "run_id": "49973124979",
-    "at": "2026-12-17T04:08:36.568238+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2235,6 +2220,16 @@
       "vendor_item_id": "95845365544",
       "at": "2026-12-17T03:48:10.289463+00:00",
       "run_id": "49970453462"
+    },
+    "101977": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9A%94%ED%94%8C%EB%A0%88-%ED%94%8C%EB%A0%88%EC%9D%B8-%EB%A9%80%ED%8B%B0-85g-8%EA%B0%9C-25%ED%95%A0%EC%9D%B8-d9akeWnd?from=write",
+      "posted_at_utc": "2026-12-17T04:06:59+00:00",
+      "product_id": "4986663036",
+      "item_id": "24995527037",
+      "vendor_item_id": "92000780108",
+      "at": "2026-12-17T04:08:56.130859+00:00",
+      "run_id": "49973124979"
     }
   },
   "skipped_non_coupang": 3956,
