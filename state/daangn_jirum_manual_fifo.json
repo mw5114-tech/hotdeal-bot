@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102232,
-  "pending": [
-    {
-      "id": 102232,
-      "source_post_url": "https://t.me/jirum/102232",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JEjb3RX",
-      "source_text": "☆특가 14,060원\n바겐슈타이거 더 바움 스텐 돔스티머 찜기+뚜껑 세트 28cm  초특가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JEjb3RX\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T15:29:03+00:00",
-      "title": "바겐슈타이거 더 바움 스텐 돔스티머 찜기+뚜껑 세트 28cm 초특가",
-      "sale_price_krw": 14060
-    }
-  ],
-  "in_flight": {
-    "id": 102232,
-    "status": "CLAIMED",
-    "run_id": "50088972570",
-    "at": "2026-12-17T15:31:24.240291+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2975,6 +2960,16 @@
       "vendor_item_id": "90541431838",
       "at": "2026-12-17T15:30:39.974439+00:00",
       "run_id": "50088699792"
+    },
+    "102232": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EA%B2%90%EC%8A%88%ED%83%80%EC%9D%B4%EA%B1%B0-%EB%8D%94-%EB%B0%94%EC%9B%80-%EC%8A%A4%ED%85%90-%EB%8F%94%EC%8A%A4%ED%8B%B0%EB%A8%B8-%EC%B0%9C%EA%B8%B0-%EB%9A%9C%EA%BB%91-%EC%84%B8%ED%8A%B8-28-25%ED%95%A0%EC%9D%B8-d9akop9d?from=write",
+      "posted_at_utc": "2026-12-17T15:29:03+00:00",
+      "product_id": "7219514456",
+      "item_id": "18291283793",
+      "vendor_item_id": "85436993663",
+      "at": "2026-12-17T15:31:44.746394+00:00",
+      "run_id": "50088972570"
     }
   },
   "skipped_non_coupang": 4115,
