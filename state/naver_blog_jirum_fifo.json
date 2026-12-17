@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101915,
-  "pending": [
-    {
-      "id": 101909,
-      "source_message_id": 101909,
-      "source_post_url": "https://t.me/jirum/101909",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JAxqjLL",
-      "title": "[쿠팡] 포스트 오곡 코코볼 시리얼 1kg",
-      "source_text": "6,640원 (FM코리아)\n[쿠팡] 포스트 오곡 코코볼 시리얼 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JAxqjLL\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6640,
-      "posted_at_utc": "2026-12-17T00:51:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797469281,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7839277281",
-          "item_id": "20635853301",
-          "vendor_item_id": "3000245578"
-        },
-        "run_id": "49945280681"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8224,6 +8200,10 @@
     "101914": {
       "url": "https://blog.naver.com/mw5114/224519884081",
       "at": "2026-12-17T01:02:08.795857+00:00"
+    },
+    "101909": {
+      "url": "https://blog.naver.com/mw5114/224519885747",
+      "at": "2026-12-17T01:03:23.916763+00:00"
     }
   },
   "skipped": {
@@ -11145,12 +11125,7 @@
       "at": "2026-12-17T00:53:07.346761+00:00"
     }
   },
-  "in_flight": {
-    "id": 101909,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49946709323",
-    "at": "2026-12-17T01:02:35.192742+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
