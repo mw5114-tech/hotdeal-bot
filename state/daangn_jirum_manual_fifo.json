@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102043,
-  "pending": [
-    {
-      "id": 102041,
-      "source_post_url": "https://t.me/jirum/102041",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GZAJPkN",
-      "source_text": "19,900원 (FM코리아)\n[쿠팡] 쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GZAJPkN\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:41:49+00:00",
-      "title": "[쿠팡] 쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버",
-      "sale_price_krw": 19900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/F05AdZjwp5Gcy0FamoDRj7qoQPV1pjr8Kbsq7u4tMnB0tIA3LXNXNoSxkln28ugXMeexzWAZkyYuIXx7hl2E1AKDfMUKElw2mMAgRGuCQUJQO4n1pW2Yts1g2CRjnb0kEmdqu9HUvg8lTeuA1Mmi3sPxwwjKOYTGpoie8E5cilpCNZDmBH0BLyuhAPC0hJqGS9G6dGlVapdnV12FA9_TyxD1rXIfMeX1O1o7u-7_Xw7kyS3I7nNEOgHeLfhTADR4MzZvA3frOk3UAzZLi9p_2MWMNh-D16uEj9QwpgdIRisx3OPEtY1-gUfNipRsLj6MEr23A3rVf_x48-vC443A0w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102041,
-    "status": "CLAIMED",
-    "run_id": "49994244593",
-    "at": "2026-12-17T06:42:49.419452+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2457,6 +2440,16 @@
       "vendor_item_id": "86422158173",
       "at": "2026-12-17T06:32:31.514072+00:00",
       "run_id": "49992676148"
+    },
+    "102041": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%89%AC%ED%81%AC-%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C5-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EB%A9%B4%EB%8F%84%EA%B8%B0-%ED%95%B8%EB%93%A4-%EB%82%A0-13p-%EC%BB%A4%EB%B2%84-25%ED%95%A0%EC%9D%B8-PBznEORP?from=write",
+      "posted_at_utc": "2026-12-17T06:41:49+00:00",
+      "product_id": "8912292867",
+      "item_id": "22433153912",
+      "vendor_item_id": "89477776218",
+      "at": "2026-12-17T06:43:11.400077+00:00",
+      "run_id": "49994244593"
     }
   },
   "skipped_non_coupang": 3999,
