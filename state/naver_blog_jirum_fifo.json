@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102254,
-  "pending": [
-    {
-      "id": 102253,
-      "source_message_id": 102253,
-      "source_post_url": "https://t.me/jirum/102253",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bdASEkt",
-      "title": "제이멜라 인 프랑스 퀸 5 클렌징 오일 500ml 2개",
-      "source_text": "7,660원 (어미새)\n제이멜라 인 프랑스 퀸 5 클렌징 오일 500ml 2개 7,660원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bdASEkt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7660,
-      "posted_at_utc": "2026-12-17T16:06:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8587,6 +8576,10 @@
     "102242": {
       "url": "https://blog.naver.com/mw5114/224520966883",
       "at": "2026-12-17T15:48:18.165918+00:00"
+    },
+    "102253": {
+      "url": "https://blog.naver.com/mw5114/224520982607",
+      "at": "2026-12-17T16:09:19.675488+00:00"
     }
   },
   "skipped": {
@@ -11632,12 +11625,7 @@
       "at": "2026-12-17T16:07:59.109003+00:00"
     }
   },
-  "in_flight": {
-    "id": 102253,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50096521261",
-    "at": "2026-12-17T16:08:27.782107+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
