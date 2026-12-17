@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102190,
-  "pending": [],
+  "last_scanned_id": 102192,
+  "pending": [
+    {
+      "id": 102192,
+      "source_post_url": "https://t.me/jirum/102192",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ykVot85",
+      "source_text": "20,400원~ (FM코리아)\n[롯데온] 투게더/요맘때컵/호두마루컵 3+2개 골라담기\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ykVot85\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T14:05:26+00:00",
+      "title": "20,400원~ (FM코리아)",
+      "sale_price_krw": 20400,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/UvyHeDFOIxZF3-IlouSccypzfu94bX8h23XossTed1FmG7lihmezfMcPgtA-Asz1e0UA_xJiOFXSX7TFgKZryRVUr2n_FFYzsA0AzKNDG_xUxwkHONwtum7pCqU0xBjTm3iw8LtLfaSih2MJvu9XFbe0g8ZPGwd30Y8w6kcIPDSFWTOmQFNkIkMnzvtA3vX6uRSHIBoT2REgbHpDq0FmYhyt3s0x2PkSkEi_Dpi7FtzND8BO6LNd7cxRfNdzxOBFP0UkUmrBoNzj0EsX0TMwRBDaKua20GeCvtjKZTS2hZHPCoS0lYd8tZwoWmARlzuyTD4L-1MAKNn-BDpcrfsogQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2892,7 +2904,7 @@
       "run_id": "50067408882"
     }
   },
-  "skipped_non_coupang": 4087,
+  "skipped_non_coupang": 4088,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
