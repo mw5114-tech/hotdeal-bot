@@ -3,15 +3,6 @@
   "last_scanned_id": 102023,
   "pending": [
     {
-      "id": 102022,
-      "source_post_url": "https://t.me/jirum/102022",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cbsZr5b",
-      "source_text": "☆특가 12,990원\n피죤 레귤러 섬유유연제 핑크로즈 리필 2.1L 6개  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cbsZr5b\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:10:32+00:00",
-      "title": "피죤 레귤러 섬유유연제 핑크로즈 리필 2.1L 6개 역대급최저가",
-      "sale_price_krw": 12990
-    },
-    {
       "id": 102023,
       "source_post_url": "https://t.me/jirum/102023",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wCxi2Hp",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9800
     }
   ],
-  "in_flight": {
-    "id": 102022,
-    "status": "CLAIMED",
-    "run_id": "49989819255",
-    "at": "2026-12-17T06:12:44.699815+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2414,6 +2400,16 @@
       "vendor_item_id": "86397459417",
       "at": "2026-12-17T06:12:14.414211+00:00",
       "run_id": "49989627527"
+    },
+    "102022": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A3%A4-%EB%A0%88%EA%B7%A4%EB%9F%AC-%EC%84%AC%EC%9C%A0%EC%9C%A0%EC%97%B0%EC%A0%9C-%ED%95%91%ED%81%AC%EB%A1%9C%EC%A6%88-%EB%A6%AC%ED%95%84-21L-6%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dJ3B5WWj?from=write",
+      "posted_at_utc": "2026-12-17T06:10:32+00:00",
+      "product_id": "7510800081",
+      "item_id": "19679342174",
+      "vendor_item_id": "86784750239",
+      "at": "2026-12-17T06:13:02.406538+00:00",
+      "run_id": "49989819255"
     }
   },
   "skipped_non_coupang": 3983,
