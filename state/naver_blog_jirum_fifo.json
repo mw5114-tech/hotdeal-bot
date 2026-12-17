@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101956,
-  "pending": [],
+  "pending": [
+    {
+      "id": 101954,
+      "source_message_id": 101954,
+      "source_post_url": "https://t.me/jirum/101954",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyLbNxv",
+      "title": "유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]",
+      "source_text": "4,970원 (뽐뿌)\n유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyLbNxv\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4970,
+      "posted_at_utc": "2026-12-17T02:35:32+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797475397,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8350770336",
+          "item_id": "24125261890",
+          "vendor_item_id": "93614177550"
+        },
+        "run_id": "49960631774"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11183,31 +11207,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101954,
-      "source_message_id": 101954,
-      "source_post_url": "https://t.me/jirum/101954",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyLbNxv",
-      "title": "유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]",
-      "source_text": "4,970원 (뽐뿌)\n유리창닦이 창문닦이 3IN1 유리창 청소도구, 1개, 블루 [4970원/무료]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyLbNxv\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4970,
-      "posted_at_utc": "2026-12-17T02:35:32+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797475397,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8350770336",
-          "item_id": "24125261890",
-          "vendor_item_id": "93614177550"
-        },
-        "run_id": "49960631774"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
