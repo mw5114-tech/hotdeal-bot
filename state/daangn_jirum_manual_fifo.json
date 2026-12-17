@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101917,
-  "pending": [],
+  "last_scanned_id": 101932,
+  "pending": [
+    {
+      "id": 101931,
+      "source_post_url": "https://t.me/jirum/101931",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qCHrfiM",
+      "source_text": "769,760원 (FM코리아)\n[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qCHrfiM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T01:29:29+00:00",
+      "title": "[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재",
+      "sale_price_krw": 769760,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/CMQEJ6mmg3cxQ0PrwhbXscCaOohmU96cD6ROBbVrQJPgYKe2IyhR3-t_V-WKLSZm0VFrspun2llSU45eGVECNjBtIoulrk_wXLr34p3qETwGUsia722UHXjCrIsmp0HXIwUCNIhigxl_QzLULTjvuGDi93cKHVSV70Qmmh6e-4VELeIlXHCl619Wnjo7NEes30YRir2UzV9f5Bo82QsDC9r5PB5ymg8ln3dV4CZX42Xqz5QuVakZ-F6cXcRiAOseSwrhRSSnx45A2wltQIUoNioK9Ihg7RD_7tD1tr1OodxzlvTPGHv34juXQW5w2LhVk1anvvF3sW8CaMbk9Iwznw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2072,7 +2084,7 @@
       "run_id": "49947740118"
     }
   },
-  "skipped_non_coupang": 3913,
+  "skipped_non_coupang": 3927,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
