@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102244,
-  "pending": [
-    {
-      "id": 102242,
-      "source_post_url": "https://t.me/jirum/102242",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gApoRBq",
-      "source_text": "12,630원 (아카라이브)\n해찬들 100% 국산 고추장, 1kg, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gApoRBq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T15:46:26+00:00",
-      "title": "해찬들 100% 국산 고추장, 1kg, 1개",
-      "sale_price_krw": 12630,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/kshfNzBsMisqY7h-MEz6J6GFswOQbOpG1opVOkAB5I5X_P3Hbb-dPmWwi-FEPS1HzkWAFEoFk2-IShG023uTahJ1k0LhnCnDmlvC6W8YXFjkUy9CsfbsoGqgHjgiTVmV3Tpzse9Wb2QfjS2TmP4UAQ7s2o6qmsQUimbV3rTbWrASmTQSk5F2LIRk-HKBQXXBPkVoguMuhfqcmhauuXzfvFEWth3yOH0NLm4lbyatxrP6Tx5RO9EuzV_RToqQpmhI6kVaMbrwR2noxzYdoPXeuvhd1PaTuorBALirYncbUda1VqUi9xgfCycZx2sU2qB_9GboTr_SLWercHnJsH4E9Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102242,
-    "status": "CLAIMED",
-    "run_id": "50092724801",
-    "at": "2026-12-17T15:47:30.454820+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3007,6 +2990,16 @@
       "vendor_item_id": "3007562655",
       "at": "2026-12-17T15:35:11.275569+00:00",
       "run_id": "50089789476"
+    },
+    "102242": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%EC%B0%AC%EB%93%A4-100-%EA%B5%AD%EC%82%B0-%EA%B3%A0%EC%B6%94%EC%9E%A5-1kg-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dyJZZ9Kj?from=write",
+      "posted_at_utc": "2026-12-17T15:46:26+00:00",
+      "product_id": "8180240525",
+      "item_id": "15921256466",
+      "vendor_item_id": "83128565993",
+      "at": "2026-12-17T15:47:48.248258+00:00",
+      "run_id": "50092724801"
     }
   },
   "skipped_non_coupang": 4124,
