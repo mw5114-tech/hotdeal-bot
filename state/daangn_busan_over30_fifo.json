@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102140,
-  "pending": [],
+  "last_scanned_id": 102143,
+  "pending": [
+    {
+      "id": 102143,
+      "source_post_url": "https://t.me/jirum/102143",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/usb9mwn",
+      "source_text": "17,100원 (뽐뿌)\n[쿠팡]국내산 고소한 손질 참가자미 대 4미 (17,100원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/usb9mwn\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T10:53:34+00:00",
+      "title": "[쿠팡]국내산 고소한 손질 참가자미 대 4미 (17,100원/무료)",
+      "sale_price_krw": 17100,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/EbCeiRl7PEQym24FcnJoO87aK02kJbiM6RyDQvb8z4cbUR_499s2XbXtSnRlx8tR_bLj25Vf8ghCqPjky2iKe6VQ2j2lemmh7Vikcv5Z3_q0MGIyT1QmTdG2_6RyyYuPBdErP-ZvZbIMvAAyELS0-l7cD9ZMaSwhoQ51q_RBnuG-e1IBby1Y1FknyiTyx0Z8iNxkOdRe9DJsUEBlquLIjkXz-dn2XU13N2f8UGEbrJH8xPsDDGyTxYtvvJoMnl4ljODMhAIWawjChgFBsWGOwv5vCAk0nf3CCPIUwKnSPaQZf3nRpGpHHx3k4PYLgC7ipvalWxnf8Od5pjDqDkoA3w.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -476,7 +488,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2982,
+  "skipped_non_coupang": 2984,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
