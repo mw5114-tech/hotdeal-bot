@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101910,
-  "pending": [
-    {
-      "id": 101909,
-      "source_post_url": "https://t.me/jirum/101909",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JAxqjLL",
-      "source_text": "6,640원 (FM코리아)\n[쿠팡] 포스트 오곡 코코볼 시리얼 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JAxqjLL\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T00:51:25+00:00",
-      "title": "[쿠팡] 포스트 오곡 코코볼 시리얼 1kg",
-      "sale_price_krw": 6640,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LHNfs6gZgcDFnGd7OdRttXeBBgTFjodIqMKfLxSQEzSEFeE72G--bUMwaDNJxjt3GV30_h-ZewCQYJcWgYVS5Ho2JBsbcvWITrnMG99f8eEibz10bbFWa-LQCeLgGGABzl-IM7Xt8zR-KOI3SPFuU1c3b2sLZEIGK7eqHJxc8HRSxGUe6hgP7ZW4rBZv8yqIPajtcHgCWCS-_UQForSuaEGEjc7JKczLDLV5339uUEe873rRbzatsl-OpHbgpQGFZXcMmfgw0PTZytDiWOyZ37L8HYx_QTik56TJ3UMHelTslu3viOCIB_QJxDckRgjEod_BeSzlTa0yUvq-VF9s2w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 101909,
-    "status": "CLAIMED",
-    "run_id": "49945480481",
-    "at": "2026-12-17T00:55:06.921113+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2057,6 +2040,16 @@
       "vendor_item_id": "95630242341",
       "at": "2026-12-17T00:54:18.371224+00:00",
       "run_id": "49945280681"
+    },
+    "101909": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EC%98%A4%EA%B3%A1-%EC%BD%94%EC%BD%94%EB%B3%BC-%EC%8B%9C%EB%A6%AC%EC%96%BC-1kg-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-d9ak39nd?from=write",
+      "posted_at_utc": "2026-12-17T00:51:25+00:00",
+      "product_id": "7839277281",
+      "item_id": "20635853301",
+      "vendor_item_id": "3000245578",
+      "at": "2026-12-17T00:55:26.429114+00:00",
+      "run_id": "49945480481"
     }
   },
   "skipped_non_coupang": 3908,
