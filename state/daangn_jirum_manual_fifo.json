@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102261,
-  "pending": [
-    {
-      "id": 102261,
-      "source_post_url": "https://t.me/jirum/102261",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cwMBQx9",
-      "source_text": "👍대박 8,900원 (35.0% 할인)\n입큰 오리지널 퍼퓸 파우더 팩트 20g, 21호누드베이지, 1개\n📌 가격 현황\n- 정상가: 13,692원\n- 할인: 4,792원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cwMBQx9\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T21:45:34+00:00",
-      "title": "입큰 오리지널 퍼퓸 파우더 팩트 20g, 21호누드베이지, 1개",
-      "sale_price_krw": 8900
-    }
-  ],
-  "in_flight": {
-    "id": 102261,
-    "status": "CLAIMED",
-    "run_id": "50165277721",
-    "at": "2026-12-17T21:47:22.818189+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3065,6 +3050,16 @@
       "vendor_item_id": "4119019290",
       "at": "2026-12-17T21:36:23.023652+00:00",
       "run_id": "50163196071"
+    },
+    "102261": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9E%85%ED%81%B0-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%ED%8D%BC%ED%93%B8-%ED%8C%8C%EC%9A%B0%EB%8D%94-%ED%8C%A9%ED%8A%B8-20g-21%ED%98%B8%EB%88%84%EB%93%9C%EB%B2%A0%EC%9D%B4%EC%A7%80-1-35%ED%95%A0%EC%9D%B8-dzrxmXWd?from=write",
+      "posted_at_utc": "2026-12-17T21:45:34+00:00",
+      "product_id": "193511",
+      "item_id": "354992",
+      "vendor_item_id": "3000261603",
+      "at": "2026-12-17T21:47:45.193895+00:00",
+      "run_id": "50165277721"
     }
   },
   "skipped_non_coupang": 4133,
