@@ -1,3 +1,5 @@
 2026-12-07 owner-authorized Naver-only FIFO recovery. Quarantine only the prior completed writer's uncertain source; retain freshness and duplicate guards. No Daangn trigger.
 
 2026-12-10: owner confirmed refreshed Naver session; run standard fresh FIFO to verify writing. Respect quota, authentication and dedup guards. No test spam or Daangn dispatch.
+
+2026-12-17 owner-authorized exact Deal1 fresh publication test: source 101888. Previously scanned before Deal1 support; one verified unposted item restored to each normal FIFO without moving the watermark. Keep all freshness, deduplication, exact option and official link gates.
