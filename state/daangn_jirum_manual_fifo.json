@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102090,
-  "pending": [],
+  "last_scanned_id": 102092,
+  "pending": [
+    {
+      "id": 102091,
+      "source_post_url": "https://t.me/jirum/102091",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LprMPLE",
+      "source_text": "4,900원 (뽐뿌)\n발뒤꿈치 보습양말(면+보습겔패드) (4900/무배)\n📦 특가 바로가기\n1) 쿠팡 https://hotdeal-site.deal1.workers.dev/c/LprMPLE\n2) 쿠팡 https://hotdeal-site.deal1.workers.dev/c/LprMPLE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T08:50:26+00:00",
+      "title": "발뒤꿈치 보습양말(면+보습겔패드) (4900/무배)",
+      "sale_price_krw": 4900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YC3MJvbyv5cJbsSAoBLIl9BhtNj3A0wRg68OKy39GZLjfIo8pYjF2aPjVzM9sp2IAYWIvufyvDX6HyONI3WIekmVpVLGD5tQ20JSJnCvhJFAO9J5L1DnoC_k4DlZYhWK22V_hp2Hyi7pP0QbmJ_BOchR8psDpDjiW7OpRjF7gtyIf0gQeGN-PL0HWmgXZC75QoowoD3D0YSCL7AfbvJK0UPG-j38pmt4kwnd3YZaa0BP9D0qcayokYNIE8sTaxu3rgvfEt7hQ-OW16rqMC-mXJi0dU3N6IoOu3M05hyzAVOP3Q3Xb_QfEWnDcriVjucuNr_pVtqUm3GbOEF7wkudOQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2602,7 +2614,7 @@
       "run_id": "50014057896"
     }
   },
-  "skipped_non_coupang": 4031,
+  "skipped_non_coupang": 4032,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
