@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102024,
-  "pending": [
-    {
-      "id": 102024,
-      "source_message_id": 102024,
-      "source_post_url": "https://t.me/jirum/102024",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UbKvnJQ",
-      "title": "만토바 230도 오일 스프레이,200ml, 💥2개.가격",
-      "source_text": "☆특가 14,980원\n만토바 230도 오일 스프레이,200ml, 💥2개.가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UbKvnJQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14980,
-      "posted_at_utc": "2026-12-17T06:19:52+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8355,6 +8344,10 @@
     "102023": {
       "url": "https://blog.naver.com/mw5114/224520322140",
       "at": "2026-12-17T06:16:08.778048+00:00"
+    },
+    "102024": {
+      "url": "https://blog.naver.com/mw5114/224520331409",
+      "at": "2026-12-17T06:22:32.810761+00:00"
     }
   },
   "skipped": {
@@ -11280,12 +11273,7 @@
       "at": "2026-12-17T03:36:14.962831+00:00"
     }
   },
-  "in_flight": {
-    "id": 102024,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49991211196",
-    "at": "2026-12-17T06:21:43.218735+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
