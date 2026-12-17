@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: |
-          python -m unittest -v gh_only.test_deal1 gh_only.test_default_deal_automation gh_only.test_default_deal_format gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_naver_blog_jirum gh_only.test_lowchart_deferred gh_only.test_lowchart_product_photo gh_only.test_lowchart_option_recovery gh_only.test_fallcent_similar_current
+          python -m unittest -v gh_only.test_deal1 gh_only.test_default_deal_automation gh_only.test_default_deal_format gh_only.test_naver_blog_format gh_only.test_jirum_manual_queue gh_only.test_naver_blog_jirum gh_only.test_lowchart_deferred gh_only.test_lowchart_product_photo gh_only.test_lowchart_price_reference gh_only.test_lowchart_option_recovery gh_only.test_fallcent_similar_current
   live:
     runs-on: ubuntu-latest
     timeout-minutes: 5

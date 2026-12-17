@@ -55,6 +55,18 @@ class ReferenceTests(unittest.TestCase):
         self.assertIn("💸 쿠팡 평소 판매가 : 약 15,460원", preview["caption"])
         self.assertIn("🔥 핫딜 특가 : 11,350원 (약 25% 할인", preview["caption"])
 
+    def test_modern_lowchart_title_and_price_summary_keep_exact_item(self):
+        html = NEW_BODY.replace(" - 15,300원 - 로우차트 - 쿠팡 가격 변동 추적",
+                                " 쿠팡 가격 추이 · 15,300원 | 로우차트")
+        result = parse_reference(html, NEW_URL, NEW_PID, NEW_IID,
+                                 ("토종마을", "300g", "1개"), 11350)
+        self.assertEqual(validated_history(result, NEW_PID, NEW_IID, NEW_NAME), 15460)
+        wrong = html.replace(NEW_NAME + "의 쿠팡 현재가는",
+                             "토종마을 국산 황기 절단, 300g, 10개의 쿠팡 현재가는")
+        result = parse_reference(wrong, NEW_URL, NEW_PID, NEW_IID,
+                                 ("토종마을", "300g", "1개"), 11350)
+        self.assertFalse(result["usable_historical_reference"])
+
     def test_current_average_exact_item_title_must_match_not_other_sku(self):
         # Product IDs are in the current item's page, but the narrative
         # belongs to a different package. Do NOT borrow its mean.

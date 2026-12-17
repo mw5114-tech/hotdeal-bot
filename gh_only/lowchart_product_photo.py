@@ -18,7 +18,7 @@ from urllib import request, error
 from urllib.parse import urlsplit
 
 from gh_only.default_deal_format import normalized_product_name, same_named_option
-from gh_only.lowchart_price_reference import build_url
+from gh_only.lowchart_price_reference import build_url, TITLE_PRICE_SUFFIX
 from gh_only.shortlink_probe import StopRedirect
 
 MAX_HTML_BYTES = 1_800_000
