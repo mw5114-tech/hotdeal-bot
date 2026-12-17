@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102117,
-  "pending": [
-    {
-      "id": 102117,
-      "source_post_url": "https://t.me/jirum/102117",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LaLsDUE",
-      "source_text": "8,470원 (루리웹)\n[쿠팡] 고래밥 핫 매콤양념맛, 56g, 10개 (8470원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LaLsDUE\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T09:24:30+00:00",
-      "title": "[쿠팡] 고래밥 핫 매콤양념맛, 56g, 10개 (8470원/무료)",
-      "sale_price_krw": 8470,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/fbp4zUS3F_ndfhFltzhJYE3i2w10OOgwMGKlb4kVbKRFlbE3-gTAgw-rAZZJSeoMQ7vVUxtw9xxo0F14XgwfEpK3sFoYMhldvtWPjp_w4RiU8pHOgpQiCUumsFFia2PZdZG5lx1owg6dCrMl0fDyiPWk22v-WFv1_JEgHzS8vsS-PgNiy_-UEbiN80ci8Ch9EesFriywgCyPhNEsx85pF19PKF2zthsnvnkc5V_YyYZu6CGq7XPDqrQ2uoxf-TMbmds86duJKznCW_QJfwbMWJtlnYlwiwFmEhbk__PUvZ5FzczT_R6dJKPJeeWiezjP2atmCsjM7yXTgD1ccoNTFQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102117,
-    "status": "CLAIMED",
-    "run_id": "50020257863",
-    "at": "2026-12-17T09:27:50.079076+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2696,6 +2679,16 @@
       "item_id": "15608948182",
       "vendor_item_id": "89113659720",
       "at": "2026-12-17T09:27:35.263928+00:00",
+      "run_id": "50020257863"
+    },
+    "102117": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%A0%EB%9E%98%EB%B0%A5-%ED%95%AB-%EB%A7%A4%EC%BD%A4%EC%96%91%EB%85%90%EB%A7%9B-56g-10%EA%B0%9C-5%ED%95%A0%EC%9D%B8-PovYx0JA?from=write",
+      "posted_at_utc": "2026-12-17T09:24:30+00:00",
+      "product_id": "9151761505",
+      "item_id": "29238016352",
+      "vendor_item_id": "96156658088",
+      "at": "2026-12-17T09:28:10.223156+00:00",
       "run_id": "50020257863"
     }
   },
