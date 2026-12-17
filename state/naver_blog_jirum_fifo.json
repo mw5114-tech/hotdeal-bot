@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102103,
-  "pending": [
-    {
-      "id": 102103,
-      "source_message_id": 102103,
-      "source_post_url": "https://t.me/jirum/102103",
-      "original_purchase_url": "https://link.coupang.com/a/jyjoY1Aqce",
-      "title": "밀키스, 250ml, 60개",
-      "source_text": "☆특가 25,190원 (23.9% 할인)\n밀키스, 250ml, 60개\n📌 가격 현황\n- 정상가: 33,100원\n- 할인: 7,910원\n📦 특가 바로가기\nhttps://link.coupang.com/a/jyjoY1Aqce\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 25190,
-      "posted_at_utc": "2026-12-17T08:55:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8451,6 +8440,10 @@
     "102101": {
       "url": "https://blog.naver.com/mw5114/224520540733",
       "at": "2026-12-17T09:00:04.773093+00:00"
+    },
+    "102103": {
+      "url": "https://blog.naver.com/mw5114/224520544082",
+      "at": "2026-12-17T09:02:49.855396+00:00"
     }
   },
   "skipped": {
@@ -11384,12 +11377,7 @@
       "at": "2026-12-17T08:50:21.290463+00:00"
     }
   },
-  "in_flight": {
-    "id": 102103,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50015236063",
-    "at": "2026-12-17T09:02:01.802686+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
