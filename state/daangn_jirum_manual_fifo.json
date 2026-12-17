@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102140,
-  "pending": [
-    {
-      "id": 102140,
-      "source_post_url": "https://t.me/jirum/102140",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pPHASVz",
-      "source_text": "☆특가 12,730원\n랩신 토탈 포밍 핸드워시 파우더리 허브향, 500ml, 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pPHASVz\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T10:49:02+00:00",
-      "title": "랩신 토탈 포밍 핸드워시 파우더리 허브향, 500ml, 4개",
-      "sale_price_krw": 12730
-    }
-  ],
-  "in_flight": {
-    "id": 102140,
-    "status": "CLAIMED",
-    "run_id": "50035458276",
-    "at": "2026-12-17T10:50:33.568759+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2785,6 +2770,16 @@
       "vendor_item_id": "89643743211",
       "at": "2026-12-17T10:37:30.597367+00:00",
       "run_id": "50033096356"
+    },
+    "102140": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9E%A9%EC%8B%A0-%ED%86%A0%ED%83%88-%ED%8F%AC%EB%B0%8D-%ED%95%B8%EB%93%9C%EC%9B%8C%EC%8B%9C-%ED%8C%8C%EC%9A%B0%EB%8D%94%EB%A6%AC-%ED%97%88%EB%B8%8C%ED%96%A5-500ml-4%EA%B0%9C-25%ED%95%A0%EC%9D%B8-d9akqLOd?from=write",
+      "posted_at_utc": "2026-12-17T10:49:02+00:00",
+      "product_id": "9352898493",
+      "item_id": "20797141050",
+      "vendor_item_id": "85193003619",
+      "at": "2026-12-17T10:50:54.770278+00:00",
+      "run_id": "50035458276"
     }
   },
   "skipped_non_coupang": 4061,
