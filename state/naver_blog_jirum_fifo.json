@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101972,
-  "pending": [
-    {
-      "id": 101972,
-      "source_message_id": 101972,
-      "source_post_url": "https://t.me/jirum/101972",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QH5LV5H",
-      "title": "[쿠팡] 포스트 콘푸라이트 시리얼, 1.1kg, 1개",
-      "source_text": "6,060원 (FM코리아)\n[쿠팡] 포스트 콘푸라이트 시리얼, 1.1kg, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QH5LV5H\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6060,
-      "posted_at_utc": "2026-12-17T03:41:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8271,6 +8260,10 @@
     "101971": {
       "url": "https://blog.naver.com/mw5114/224520107553",
       "at": "2026-12-17T03:41:41.901125+00:00"
+    },
+    "101972": {
+      "url": "https://blog.naver.com/mw5114/224520110193",
+      "at": "2026-12-17T03:43:56.788021+00:00"
     }
   },
   "skipped": {
@@ -11196,12 +11189,7 @@
       "at": "2026-12-17T03:36:14.962831+00:00"
     }
   },
-  "in_flight": {
-    "id": 101972,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49969789698",
-    "at": "2026-12-17T03:43:07.796294+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
