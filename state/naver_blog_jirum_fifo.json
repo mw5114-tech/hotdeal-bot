@@ -3,17 +3,6 @@
   "last_scanned_id": 102178,
   "pending": [
     {
-      "id": 102175,
-      "source_message_id": 102175,
-      "source_post_url": "https://t.me/jirum/102175",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cA7NdNj",
-      "title": "코카콜라 제로 350ml 24입+스프라이트 제로 350ml 캔 24입",
-      "source_text": "27,900원 (아카라이브)\n코카콜라 제로 350ml 24입+스프라이트 제로 350ml 캔 24입\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cA7NdNj\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 27900,
-      "posted_at_utc": "2026-12-17T12:37:26+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 102177,
       "source_message_id": 102177,
       "source_post_url": "https://t.me/jirum/102177",
@@ -11527,6 +11516,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-17T12:42:22.945858+00:00"
+    },
+    "102175": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-17T12:52:46.378263+00:00"
     }
   },
   "in_flight": null,
