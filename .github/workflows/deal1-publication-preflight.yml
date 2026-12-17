@@ -22,12 +22,20 @@ jobs:
           from gh_only.pipeline import fetch_public_html,enrich_posts,COUPANG_KINDS
           from gh_only.daangn_draft import normalized_title
           from gh_only.default_deal_automation import resolve_source
+          import gh_only.deal1 as deal1
+          original = deal1.match_store
+          def inspect(html,title,sale):
+              for r in deal1._rows(html):
+                  print("STORE_ITEM", json.dumps({k:r.get(k) for k in ("customName","title","productId","itemId","vendorItemId","isHighlighted","valid","isSoldOut","salesPrice")},ensure_ascii=False))
+              return original(html,title,sale)
+          deal1.match_store=inspect
           d = enrich_posts(fetch_public_html(),40)
           print("NOW",datetime.now(timezone.utc).isoformat())
           for row in d[-12:]:
               print("SOURCE",json.dumps(dict(id=row['source_message_id'], title=normalized_title(row['source_text']), kind=row['url_kind'],sale=row['sale_price_krw'],time=row.get('posted_at_utc')),ensure_ascii=False))
           for row in reversed(d):
               if row.get('url_kind') in COUPANG_KINDS and type(row.get('sale_price_krw')) is int:
+                  print("SOURCE_TEXT",json.dumps(row["source_text"],ensure_ascii=False))
                   ids=resolve_source(row)
                   print("TARGET",json.dumps(dict(id=row['source_message_id'], title=normalized_title(row['source_text']), kind=row['url_kind'],sale=row['sale_price_krw'],time=row.get('posted_at_utc'),ids=ids),ensure_ascii=False))
                   break
