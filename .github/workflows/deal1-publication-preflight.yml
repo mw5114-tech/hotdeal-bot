@@ -38,5 +38,6 @@ jobs:
                   print("SOURCE_TEXT",json.dumps(row["source_text"],ensure_ascii=False))
                   ids=resolve_source(row)
                   print("TARGET",json.dumps(dict(id=row['source_message_id'], title=normalized_title(row['source_text']), kind=row['url_kind'],sale=row['sale_price_krw'],time=row.get('posted_at_utc'),ids=ids),ensure_ascii=False))
-                  break
+                  if ids.get("status") == "EXACT_ITEM_IDENTIFIED":
+                      break
           PY
