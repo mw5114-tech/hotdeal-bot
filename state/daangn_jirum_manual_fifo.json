@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102018,
-  "pending": [
-    {
-      "id": 102018,
-      "source_post_url": "https://t.me/jirum/102018",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VgqB37P",
-      "source_text": "☆특가 4,190원\n사옹원 부침명장 계란옷 입은 고기완자 400g  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VgqB37P\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:07:09+00:00",
-      "title": "사옹원 부침명장 계란옷 입은 고기완자 400g 역대급최저가",
-      "sale_price_krw": 4190
-    }
-  ],
-  "in_flight": {
-    "id": 102018,
-    "status": "CLAIMED",
-    "run_id": "49989330673",
-    "at": "2026-12-17T06:08:57.576126+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2365,6 +2350,16 @@
       "vendor_item_id": "89643743211",
       "at": "2026-12-17T06:04:49.683882+00:00",
       "run_id": "49988762075"
+    },
+    "102018": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%98%B9%EC%9B%90-%EB%B6%80%EC%B9%A8%EB%AA%85%EC%9E%A5-%EA%B3%84%EB%9E%80%EC%98%B7-%EC%9E%85%EC%9D%80-%EA%B3%A0%EA%B8%B0%EC%99%84%EC%9E%90-%EB%83%89%EB%8F%99-400g-1-25%ED%95%A0%EC%9D%B8-jbEMnYQd?from=write",
+      "posted_at_utc": "2026-12-17T06:07:09+00:00",
+      "product_id": "7153498430",
+      "item_id": "17989370429",
+      "vendor_item_id": "85145990358",
+      "at": "2026-12-17T06:09:17.469980+00:00",
+      "run_id": "49989330673"
     }
   },
   "skipped_non_coupang": 3983,
