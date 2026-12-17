@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102221,
-  "pending": [],
+  "last_scanned_id": 102227,
+  "pending": [
+    {
+      "id": 102226,
+      "source_post_url": "https://t.me/jirum/102226",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VMEW3NB",
+      "source_text": "22,840원 (뽐뿌)\n[옥션]슈퍼 비타민C 3000 100포 x 3박스 (22,840원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VMEW3NB\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T15:27:36+00:00",
+      "title": "[옥션]슈퍼 비타민C 3000 100포 x 3박스 (22,840원/무료)",
+      "sale_price_krw": 22840,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Md7uuVIxO72N66RpmOk3E1M92lqi4JJPbbhDwIiWGpTi78mGiBMzCjnGBsTm_b8zw6hhiJ0uHWl62n6F8MLnzoFPGfjdtoR56fwnn1GMRYTovg6E1OqkrCzLDptxQWzyAe0mss33JfJJtHj6NTfV-daOYkO3QHOM0337FDB7scGMzhTH1c9O3bKvcIBqg3yB6wyl_fQm2ta-wyHd2ydF8Rmlr0yug4qzUMiWQ3xRDOsVID5b8t6sUC41D9X2ggLQZDEwSuddzwNw0pSjSTCsVbLcJd6sr_LCGmLeRoZc0qz8PAhAcPM2oBiLLxoharHW1Rg1a1tJRWHTZ6GzmCsiGA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -476,7 +488,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3029,
+  "skipped_non_coupang": 3034,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
