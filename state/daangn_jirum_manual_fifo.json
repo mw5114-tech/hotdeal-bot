@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102237,
-  "pending": [],
+  "last_scanned_id": 102244,
+  "pending": [
+    {
+      "id": 102242,
+      "source_post_url": "https://t.me/jirum/102242",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gApoRBq",
+      "source_text": "12,630원 (아카라이브)\n해찬들 100% 국산 고추장, 1kg, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gApoRBq\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T15:46:26+00:00",
+      "title": "해찬들 100% 국산 고추장, 1kg, 1개",
+      "sale_price_krw": 12630,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/kshfNzBsMisqY7h-MEz6J6GFswOQbOpG1opVOkAB5I5X_P3Hbb-dPmWwi-FEPS1HzkWAFEoFk2-IShG023uTahJ1k0LhnCnDmlvC6W8YXFjkUy9CsfbsoGqgHjgiTVmV3Tpzse9Wb2QfjS2TmP4UAQ7s2o6qmsQUimbV3rTbWrASmTQSk5F2LIRk-HKBQXXBPkVoguMuhfqcmhauuXzfvFEWth3yOH0NLm4lbyatxrP6Tx5RO9EuzV_RToqQpmhI6kVaMbrwR2noxzYdoPXeuvhd1PaTuorBALirYncbUda1VqUi9xgfCycZx2sU2qB_9GboTr_SLWercHnJsH4E9Q.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2992,7 +3004,7 @@
       "run_id": "50089789476"
     }
   },
-  "skipped_non_coupang": 4118,
+  "skipped_non_coupang": 4124,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
