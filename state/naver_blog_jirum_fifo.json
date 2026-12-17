@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102283,
-  "pending": [
-    {
-      "id": 102283,
-      "source_message_id": 102283,
-      "source_post_url": "https://t.me/jirum/102283",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MDjrxZL",
-      "title": "파워에이드 마운틴 블라스트, 600ml, 20개",
-      "source_text": "17,300원 (아카라이브)\n파워에이드 마운틴 블라스트, 600ml, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MDjrxZL\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17300,
-      "posted_at_utc": "2026-12-17T23:27:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8679,6 +8668,10 @@
     "102282": {
       "url": "https://blog.naver.com/mw5114/224521186666",
       "at": "2026-12-17T23:31:59.618546+00:00"
+    },
+    "102283": {
+      "url": "https://blog.naver.com/mw5114/224521187637",
+      "at": "2026-12-17T23:33:04.962633+00:00"
     }
   },
   "skipped": {
@@ -11733,12 +11726,7 @@
       "at": "2026-12-17T23:22:46.716673+00:00"
     }
   },
-  "in_flight": {
-    "id": 102283,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50183159399",
-    "at": "2026-12-17T23:32:15.770356+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
