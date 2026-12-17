@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 102174,
+  "last_scanned_id": 102175,
   "pending": [
     {
       "id": 102174,
@@ -12,6 +12,16 @@
       "sale_price_krw": 29000,
       "posted_at_utc": "2026-12-17T12:34:45+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 102175,
+      "source_message_id": 102175,
+      "source_post_url": "https://t.me/jirum/102175",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cA7NdNj",
+      "title": "코카콜라 제로 350ml 24입+스프라이트 제로 350ml 캔 24입",
+      "source_text": "27,900원 (아카라이브)\n코카콜라 제로 350ml 24입+스프라이트 제로 350ml 캔 24입\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cA7NdNj\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 27900,
+      "posted_at_utc": "2026-12-17T12:37:26+00:00"
     }
   ],
   "published": {
@@ -11498,6 +11508,10 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-17T12:35:50.060663+00:00"
+    },
+    "102157": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-17T12:39:11.668848+00:00"
     }
   },
   "in_flight": null,
@@ -11534,31 +11548,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 102157,
-      "source_message_id": 102157,
-      "source_post_url": "https://t.me/jirum/102157",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tfhENmq",
-      "title": "삼육두유 칼슘 넣은 검은콩 두유 190ml 40개 역대급최저가",
-      "source_text": "☆특가 16,290원\n삼육두유 칼슘 넣은 검은콩 두유 190ml 40개  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tfhENmq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16290,
-      "posted_at_utc": "2026-12-17T11:35:35+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797508959,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9776980244",
-          "item_id": "29205715059",
-          "vendor_item_id": "88538245518"
-        },
-        "run_id": "50047000085"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
