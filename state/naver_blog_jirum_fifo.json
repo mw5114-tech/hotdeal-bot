@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102217,
-  "pending": [
-    {
-      "id": 102217,
-      "source_message_id": 102217,
-      "source_post_url": "https://t.me/jirum/102217",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HzMPb2Y",
-      "title": "홋카이도 저지 밀크 푸딩 110g 3개 역대급최저가",
-      "source_text": "☆특가 8,870원\n홋카이도 저지 밀크 푸딩 110g 3개  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HzMPb2Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8870,
-      "posted_at_utc": "2026-12-17T15:05:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8551,6 +8540,10 @@
     "102216": {
       "url": "https://blog.naver.com/mw5114/224520929359",
       "at": "2026-12-17T15:07:15.685815+00:00"
+    },
+    "102217": {
+      "url": "https://blog.naver.com/mw5114/224520930651",
+      "at": "2026-12-17T15:08:33.307037+00:00"
     }
   },
   "skipped": {
@@ -11576,12 +11569,7 @@
       "at": "2026-12-17T15:04:54.771909+00:00"
     }
   },
-  "in_flight": {
-    "id": 102217,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50083458172",
-    "at": "2026-12-17T15:07:41.673350+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
