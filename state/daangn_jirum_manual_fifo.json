@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102065,
-  "pending": [
-    {
-      "id": 102065,
-      "source_post_url": "https://t.me/jirum/102065",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JbsNvQD",
-      "source_text": "👍대박 14,980원 (37.0% 할인)\n사푸토 스트링 치즈 라이트, 23.5g, 2개, 24개입\n📌 가격 현황\n- 정상가: 23,778원\n- 할인: 8,798원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JbsNvQD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T07:34:39+00:00",
-      "title": "사푸토 스트링 치즈 라이트, 23.5g, 2개, 24개입",
-      "sale_price_krw": 14980
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4197,5 +4187,28 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 102065,
+      "source_post_url": "https://t.me/jirum/102065",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JbsNvQD",
+      "source_text": "👍대박 14,980원 (37.0% 할인)\n사푸토 스트링 치즈 라이트, 23.5g, 2개, 24개입\n📌 가격 현황\n- 정상가: 23,778원\n- 할인: 8,798원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JbsNvQD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T07:34:39+00:00",
+      "title": "사푸토 스트링 치즈 라이트, 23.5g, 2개, 24개입",
+      "sale_price_krw": 14980,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797493347,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8734690236",
+          "item_id": "26146477042",
+          "vendor_item_id": "93126521033"
+        },
+        "run_id": "50002123607"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
