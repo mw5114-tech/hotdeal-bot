@@ -7,6 +7,8 @@ T="삼양 까르보불닭소스, 2개, 200g"
 class RecoveryTests(unittest.TestCase):
     def test_title_order_and_mismatch(self):
         self.assertTrue(exact_title(T,"삼양 까르보불닭소스, 200g, 2개 - 6,880원 - 로우차트 - 쿠팡 가격 변동 추적"))
+        self.assertTrue(exact_title(T,"삼양 까르보불닭소스, 200g, 2개 쿠팡 가격 추이 · 6,880원 | 로우차트"))
+        self.assertFalse(exact_title(T,"삼양 까르보불닭소스, 200g, 6개 쿠팡 가격 추이 · 6,880원 | 로우차트"))
         self.assertFalse(exact_title(T,"삼양 까르보불닭소스, 200g, 6개"))
         self.assertFalse(exact_title(T,"삼양 불닭소스, 200g, 2개"))
         self.assertFalse(exact_title("상품명","상품명"))

@@ -24,7 +24,7 @@ import re
 import time
 from urllib import error, request
 
-from gh_only.lowchart_price_reference import build_url
+from gh_only.lowchart_price_reference import build_url, TITLE_PRICE_SUFFIX
 from gh_only.lowchart_product_photo import is_coupang_cdn_url
 from gh_only.lowchart_shared_reference import (
     CACHE_BRANCH, REPOSITORY, create_record, verified_history,
@@ -86,7 +86,11 @@ def _canonical_title(page_title: str | None) -> str | None:
     """Lowchart HTML <title> appends current price and site label."""
     if not isinstance(page_title, str):
         return None
-    return re.split(r"\s+-\s+", page_title.strip(), maxsplit=1)[0].strip()
+    full = page_title.strip()
+    title = TITLE_PRICE_SUFFIX.split(full, maxsplit=1)[0].strip()
+    if title == full:
+        title = re.split(r"\s+-\s+", full, maxsplit=1)[0].strip()
+    return title
 
 
 def _photo_quality(data: bytes, extension: str) -> bool:

@@ -1,0 +1,55 @@
+name: Legacy Coupang links and cache title regression (read only)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/legacy-link-readonly-check.yml'
+      - 'gh_only/lowchart_option_recovery.py'
+      - 'gh_only/test_lowchart_option_recovery.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check --quiet Pillow==11.3.0
+      - run: python -m unittest -v gh_only.test_lowchart_shared_bundle gh_only.test_lowchart_option_recovery gh_only.test_shortlink_probe
+  legacy-readonly:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Inspect three historical source links without posting or issuing affiliate links
+        run: |
+          python - <<'PY'
+          import json
+          from gh_only.pipeline import read_public_telegram_html, enrich_posts, identify_url
+          from gh_only.default_deal_automation import resolve_identity
+          ids = {101904, 101905, 101906}
+          html = read_public_telegram_html(
+              "https://t.me/s/jirum?before=101911",
+              redirect_error="TELEGRAM_REDIRECT",
+              too_large_error="TELEGRAM_TOO_LARGE")
+          rows = {r["source_message_id"]: r for r in enrich_posts(html, max_posts=100)}
+          for sid in sorted(ids):
+              row = rows.get(sid)
+              if not row:
+                  print("LEGACY_LINK_CHECK " + json.dumps({"source_id":sid,"status":"SOURCE_NOT_VISIBLE"}))
+                  continue
+              link = row["original_purchase_url"]
+              kind = identify_url(link)["url_kind"]
+              result = resolve_identity(link) if kind in ("coupang_shortlink", "coupang_product") else {"status":"NOT_LEGACY_LINK"}
+              print("LEGACY_LINK_CHECK " + json.dumps({
+                  "source_id":sid,"title":row["title"],"sale_price_krw":row["sale_price_krw"],
+                  "url_kind":kind,"identity":result,"posts_published":0
+              }, ensure_ascii=False))
+          PY

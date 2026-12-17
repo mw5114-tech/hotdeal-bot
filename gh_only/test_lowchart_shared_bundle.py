@@ -102,6 +102,45 @@ class LowchartVerifiedBundleTests(unittest.TestCase):
                      "source_url": build_url(PID, IID)},
                     Path(dest), SOURCE_ID))
 
+    def test_new_lowchart_title_format_shares_verified_photo_and_chart(self):
+        # Production source #101909 uses the newer "쿠팡 가격 추이 · ... | 로우차트"
+        # title suffix. Both cache write and cache read must normalize it.
+        history = exact_history()
+        history["page_title"] = TITLE + " 쿠팡 가격 추이 · 31,340원 | 로우차트"
+        data, manifests = {}, {}
+        def writer(content, token):
+            key = sha1(b"blob %d\0" % len(content) + content).hexdigest()
+            data[key] = bytes(content)
+            return key
+        def store_manifest(sid, manifest, token):
+            manifests[sid] = copy.deepcopy(manifest)
+            return True
+        with TemporaryDirectory() as td, TemporaryDirectory() as dest:
+            folder = Path(td)
+            photo, chart = folder / "photo.jpg", folder / "chart.png"
+            photo.write_bytes(photo_bytes())
+            chart.write_bytes(chart_bytes())
+            self.assertTrue(publish_bundle(
+                SOURCE_ID, IDENTITY, history, TITLE, CDN,
+                photo, chart, token="fake", blob_writer=writer,
+                manifest_writer=store_manifest))
+            manifest = manifests[SOURCE_ID]
+            self.assertTrue(_manifest_valid(manifest, SOURCE_ID, PID, IID))
+            self.assertFalse(_manifest_valid({**manifest, "title": TITLE + " 다른 옵션"},
+                                             SOURCE_ID, PID, IID))
+            self.assertFalse(publish_bundle(
+                SOURCE_ID, IDENTITY, history, TITLE + " 다른 옵션", CDN,
+                photo, chart, token="fake", blob_writer=writer,
+                manifest_writer=store_manifest))
+            recovered = recover_bundle(
+                SOURCE_ID, IDENTITY, Path(dest), token="fake", wait=False,
+                require_chart=True, reader=lambda sid, token: manifests.get(sid),
+                blob_reader=lambda meta, token: data.get(meta["git_blob_sha"]))
+            self.assertIsNotNone(recovered)
+            self.assertEqual(recovered["title"], TITLE)
+            self.assertEqual(recovered["photo_path"].read_bytes(), photo.read_bytes())
+            self.assertEqual(recovered["chart_path"].read_bytes(), chart.read_bytes())
+
     def test_ready_cache_miss_does_not_sleep(self):
         calls = []
         with TemporaryDirectory() as td:

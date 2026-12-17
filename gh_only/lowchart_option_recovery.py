@@ -6,6 +6,7 @@ import unicodedata
 from urllib import request, error
 from urllib.parse import urlencode, urlsplit, urljoin
 from gh_only.pipeline import identify_url
+from gh_only.lowchart_price_reference import TITLE_PRICE_SUFFIX
 from gh_only.shortlink_probe import StopRedirect
 
 ID = re.compile(r"[1-9]\d{4,20}\Z")
@@ -34,7 +35,7 @@ def title_key(title):
     title = clean_query_title(title)
     if not title:
         return None
-    title = re.sub(r"\s+[-–]\s+[\d,]+\s*원\s+[-–]\s+로우차트.*$", "", title)
+    title = TITLE_PRICE_SUFFIX.split(title, maxsplit=1)[0].strip()
     title = re.sub(r"\s+-\s+[^|]*\|\s*쿠팡\s*$", "", title)
     title = re.sub(r"\s+[\d,]+\s*원\s*$", "", title)
     specs = tuple(sorted(re.sub(r"\s+", "", x) for x in SPEC.findall(title)))
