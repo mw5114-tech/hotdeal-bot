@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101938,
-  "pending": [],
+  "last_scanned_id": 101941,
+  "pending": [
+    {
+      "id": 101941,
+      "source_post_url": "https://t.me/jirum/101941",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HQHoZhk",
+      "source_text": "👍대박 6,400원 (36.0% 할인)\n네이처리퍼블릭 데일리 베이직 4구 팔레트, 06소프트브라운, 1개\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 3,600원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HQHoZhk\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T02:21:29+00:00",
+      "title": "네이처리퍼블릭 데일리 베이직 4구 팔레트, 06소프트브라운, 1개",
+      "sale_price_krw": 6400
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -432,7 +442,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 2853,
+  "skipped_non_coupang": 2855,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -804,6 +814,13 @@
       "source_title": "오리온 오뜨 쇼콜라, 150g, 4개",
       "posted_at_utc": "2026-12-16T10:31:20+00:00",
       "at": "2026-12-16T11:35:01.914594+00:00"
+    },
+    "101914": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/101914",
+      "source_title": "메종블랑 사쉐방향제 소프트코튼 10g 8개",
+      "posted_at_utc": "2026-12-17T01:00:26+00:00",
+      "at": "2026-12-17T02:23:00.099813+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -3696,31 +3713,6 @@
       "at": "2026-12-17T01:55:45.175431+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 101914,
-      "source_post_url": "https://t.me/jirum/101914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3sEQpr4",
-      "source_text": "4,980원 (아카라이브)\n메종블랑 사쉐방향제 소프트코튼 10g 8개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3sEQpr4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T01:00:26+00:00",
-      "title": "메종블랑 사쉐방향제 소프트코튼 10g 8개",
-      "sale_price_krw": 4980,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/h74RJhq72oMOhwWo4ozdjo8iDCD0tET9bPVN2CnojYu6hhypv6GFAgSWsU9TwcUTkpDVUxmkcgNJr8P5feEe6UHa8jBrx5N5x4vMasSu-i090BeVyFIGxwexGX0OJNmmNsEG0t3lLDfjSrDgk4cajuCWL3FfN9xgWNe3gBH9Ke-z8F14PEFCPjAON9blg6zDYFWQR8rj8zkSZICgO6meBY2B9LI--tOXJHPWXM3YHMVnnnRwU3sFxvYLfgJEtpFCNPI8KO0_tZ_iFzSEUJPdN7H1I-xMRyj2WU6s7QjhJKas1XohEGEH4suatf-p1W6NtpxrWN0Rw2125t88JEWAHQ.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797470028,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9685028667",
-          "item_id": "28963088762",
-          "vendor_item_id": "95893134411"
-        },
-        "run_id": "49947740118"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
