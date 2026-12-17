@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102263,
-  "pending": [
-    {
-      "id": 102263,
-      "source_message_id": 102263,
-      "source_post_url": "https://t.me/jirum/102263",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CEqCBBe",
-      "title": "[쿠팡] 스프라이트 제로 사이다, 350ml, 24개",
-      "source_text": "11,980원 (FM코리아)\n[쿠팡] 스프라이트 제로 사이다, 350ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CEqCBBe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11980,
-      "posted_at_utc": "2026-12-17T22:11:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8615,6 +8604,10 @@
     "102262": {
       "url": "https://blog.naver.com/mw5114/224521132009",
       "at": "2026-12-17T22:13:48.791481+00:00"
+    },
+    "102263": {
+      "url": "https://blog.naver.com/mw5114/224521132607",
+      "at": "2026-12-17T22:14:55.989647+00:00"
     }
   },
   "skipped": {
@@ -11660,12 +11653,7 @@
       "at": "2026-12-17T16:07:59.109003+00:00"
     }
   },
-  "in_flight": {
-    "id": 102263,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50170214928",
-    "at": "2026-12-17T22:14:06.130867+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
