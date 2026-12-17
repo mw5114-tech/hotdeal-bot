@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102283,
-  "pending": [
-    {
-      "id": 102283,
-      "source_post_url": "https://t.me/jirum/102283",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MDjrxZL",
-      "source_text": "17,300원 (아카라이브)\n파워에이드 마운틴 블라스트, 600ml, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MDjrxZL\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T23:27:31+00:00",
-      "title": "파워에이드 마운틴 블라스트, 600ml, 20개",
-      "sale_price_krw": 17300,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/E1yqK0xGqDf9Y_7BdKG2MhHzqL3bx6WTgEPV_D3nH_8GYfFMFpHpVXpUOej9ctD0GF5jEWLyYitLzgKLTYyiTWdvwF76KIXETfGyTOKyt5MhISucH7vbZQ623l3IHP3yIklHtOnRcaBrn6RluICtUMQ0wEhjUaO0ic2tVDiQjQGGWJLhNFDaBVRKufCn4JyY62unW1MgDcaFIZtS54T1d7GVZOTySKRH-L_JCO3v0W0PRWu0zCEJ5MlvHEZ4fEVcCcC_H7GrgUH0PIPNWrA1v1iynPJxN41q1asvZTVy1fYNVGhArNViR9aTL4pWr0SZr2l6tROTZWIx5MD_sdUVag.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102283,
-    "status": "CLAIMED",
-    "run_id": "50183159399",
-    "at": "2026-12-17T23:30:27.666777+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3246,6 +3229,16 @@
       "item_id": "18171465973",
       "vendor_item_id": "85320817060",
       "at": "2026-12-17T23:30:14.652900+00:00",
+      "run_id": "50183159399"
+    },
+    "102283": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%8C%EC%9B%8C%EC%97%90%EC%9D%B4%EB%93%9C-%EB%A7%88%EC%9A%B4%ED%8B%B4-%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8-600ml-20%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Arnz1beA?from=write",
+      "posted_at_utc": "2026-12-17T23:27:31+00:00",
+      "product_id": "8157286425",
+      "item_id": "20072566228",
+      "vendor_item_id": "3000415078",
+      "at": "2026-12-17T23:30:46.868916+00:00",
       "run_id": "50183159399"
     }
   },
