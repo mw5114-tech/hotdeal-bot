@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102119,
-  "pending": [
-    {
-      "id": 102119,
-      "source_message_id": 102119,
-      "source_post_url": "https://t.me/jirum/102119",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tNeNQoP",
-      "title": "G7 3 in 1 커피믹스, 16g, 100개입, 1개",
-      "source_text": "☆특가 18,980원 (29.6% 할인)\nG7 3 in 1 커피믹스, 16g, 100개입, 1개\n📌 가격 현황\n- 정상가: 26,960원\n- 할인: 7,980원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tNeNQoP\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18980,
-      "posted_at_utc": "2026-12-17T09:36:49+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797500641,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9279699461",
-          "item_id": "28087796243",
-          "vendor_item_id": "3000047728"
-        },
-        "run_id": "50022421250"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8480,6 +8456,10 @@
     "102118": {
       "url": "https://blog.naver.com/mw5114/224520575307",
       "at": "2026-12-17T09:30:29.367503+00:00"
+    },
+    "102119": {
+      "url": "https://blog.naver.com/mw5114/224520591510",
+      "at": "2026-12-17T09:45:56.797199+00:00"
     }
   },
   "skipped": {
@@ -11422,12 +11402,7 @@
       "at": "2026-12-17T09:21:38.904107+00:00"
     }
   },
-  "in_flight": {
-    "id": 102119,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50023597074",
-    "at": "2026-12-17T09:45:07.854486+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
