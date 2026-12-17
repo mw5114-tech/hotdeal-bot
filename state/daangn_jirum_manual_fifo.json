@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102186,
-  "pending": [
-    {
-      "id": 102186,
-      "source_post_url": "https://t.me/jirum/102186",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sRrGgTd",
-      "source_text": "👍대박 9,060원 (35.0% 할인)\n하림 무항생제 인증 마늘 듬뿍 닭볶음탕 밀키트, 1.085kg, 1개\n📌 가격 현황\n- 정상가: 13,938원\n- 할인: 4,878원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sRrGgTd\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T13:37:19+00:00",
-      "title": "하림 무항생제 인증 마늘 듬뿍 닭볶음탕 밀키트, 1.085kg, 1개",
-      "sale_price_krw": 9060
-    }
-  ],
-  "in_flight": {
-    "id": 102186,
-    "status": "CLAIMED",
-    "run_id": "50065848696",
-    "at": "2026-12-17T13:38:53.422123+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2885,6 +2870,16 @@
       "vendor_item_id": "94276144622",
       "at": "2026-12-17T13:37:49.778020+00:00",
       "run_id": "50065593718"
+    },
+    "102186": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EB%A7%88%EB%8A%98-%EB%93%AC%EB%BF%8D-%EB%8B%AD%EB%B3%B6%EC%9D%8C%ED%83%95-%EB%B0%80%ED%82%A4%ED%8A%B8-1085kg-35%ED%95%A0%EC%9D%B8-jKa1XrLP?from=write",
+      "posted_at_utc": "2026-12-17T13:37:19+00:00",
+      "product_id": "7813910002",
+      "item_id": "21203708072",
+      "vendor_item_id": "88264961190",
+      "at": "2026-12-17T13:39:13.756798+00:00",
+      "run_id": "50065848696"
     }
   },
   "skipped_non_coupang": 4085,
