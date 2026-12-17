@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102184,
-  "pending": [
-    {
-      "id": 102184,
-      "source_post_url": "https://t.me/jirum/102184",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YvxCaXr",
-      "source_text": "☆특가 9,000원 (26.2% 할인)\n떡미당 제로당 현미 쑥 인절미 (냉동), 60g, 10개입, 1개\n📌 가격 현황\n- 정상가: 12,200원\n- 할인: 3,200원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YvxCaXr\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T13:34:57+00:00",
-      "title": "떡미당 제로당 현미 쑥 인절미 (냉동), 60g, 10개입, 1개",
-      "sale_price_krw": 9000
-    }
-  ],
-  "in_flight": {
-    "id": 102184,
-    "status": "CLAIMED",
-    "run_id": "50065326787",
-    "at": "2026-12-17T13:36:03.008559+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2865,6 +2850,16 @@
       "vendor_item_id": "86340480151",
       "at": "2026-12-17T11:53:16.890788+00:00",
       "run_id": "50046402648"
+    },
+    "102184": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%96%A1%EB%AF%B8%EB%8B%B9-%EC%A0%9C%EB%A1%9C%EB%8B%B9-%ED%98%84%EB%AF%B8-%EC%91%A5-%EC%9D%B8%EC%A0%88%EB%AF%B8-%EB%83%89%EB%8F%99-60g-1%EA%B0%9C-10-30%ED%95%A0%EC%9D%B8-Pwny58mA?from=write",
+      "posted_at_utc": "2026-12-17T13:34:57+00:00",
+      "product_id": "8581095798",
+      "item_id": "24872395187",
+      "vendor_item_id": "91879309986",
+      "at": "2026-12-17T13:36:21.827996+00:00",
+      "run_id": "50065326787"
     }
   },
   "skipped_non_coupang": 4085,
