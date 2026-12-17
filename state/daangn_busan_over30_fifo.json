@@ -3,15 +3,6 @@
   "last_scanned_id": 102007,
   "pending": [
     {
-      "id": 102006,
-      "source_post_url": "https://t.me/jirum/102006",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/V4BgGYf",
-      "source_text": "☆특가 640원\n해쉬브라운 패티 (냉동), 1.28kg, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/V4BgGYf\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T05:30:26+00:00",
-      "title": "해쉬브라운 패티 (냉동), 1.28kg, 1개",
-      "sale_price_krw": 640
-    },
-    {
       "id": 102007,
       "source_post_url": "https://t.me/jirum/102007",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TaUtMGv",
@@ -21,12 +12,7 @@
       "sale_price_krw": 11600
     }
   ],
-  "in_flight": {
-    "id": 102006,
-    "status": "CLAIMED",
-    "run_id": "49984260870",
-    "at": "2026-12-17T05:31:20.371800+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -464,6 +450,17 @@
       "vendor_item_id": "86387960461",
       "at": "2026-12-17T03:30:06.259086+00:00",
       "run_id": "49968003532",
+      "members_only_verified_before_submit": true
+    },
+    "102006": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B0%B8%EB%A6%AC-%EC%9B%B0%ED%94%84%EB%A6%AC%EC%B8%A0-%ED%95%B4%EC%89%AC%EB%B8%8C%EB%9D%BC%EC%9A%B4-%ED%8C%A8%ED%8B%B0-%EB%83%89%EB%8F%99-128kg-90%ED%95%A0%EC%9D%B8-dlk6Em1P?from=write",
+      "posted_at_utc": "2026-12-17T05:30:26+00:00",
+      "product_id": "9222921941",
+      "item_id": "27255845614",
+      "vendor_item_id": "94222700889",
+      "at": "2026-12-17T05:31:40.064082+00:00",
+      "run_id": "49984260870",
       "members_only_verified_before_submit": true
     }
   },
