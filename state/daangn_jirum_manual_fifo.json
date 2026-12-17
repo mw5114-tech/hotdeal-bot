@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102143,
-  "pending": [],
+  "last_scanned_id": 102149,
+  "pending": [
+    {
+      "id": 102149,
+      "source_post_url": "https://t.me/jirum/102149",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/D5FNP2H",
+      "source_text": "👍대박 7,340원 (31.0% 할인)\n하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 2팩\n📌 가격 현황\n- 정상가: 10,638원\n- 할인: 3,298원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/D5FNP2H\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T11:06:59+00:00",
+      "title": "하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 2팩",
+      "sale_price_krw": 7340
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2782,7 +2792,7 @@
       "run_id": "50035458276"
     }
   },
-  "skipped_non_coupang": 4063,
+  "skipped_non_coupang": 4068,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
