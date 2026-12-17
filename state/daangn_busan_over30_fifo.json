@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102081,
-  "pending": [
-    {
-      "id": 102081,
-      "source_post_url": "https://t.me/jirum/102081",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QmmQiAv",
-      "source_text": "☆특가 15,900원\n일리 볼드 로스트 스틱 원두 커피 레귤러 1.6g*70개입*1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QmmQiAv\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T08:23:41+00:00",
-      "title": "일리 볼드 로스트 스틱 원두 커피 레귤러 1.6g*70개입*1개",
-      "sale_price_krw": 15900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4037,6 +4027,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-17T07:57:49.241878+00:00"
+    },
+    "102081": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 35,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-17T08:25:35.086847+00:00"
     }
   },
   "lowchart_deferred": [],
