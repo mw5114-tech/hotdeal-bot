@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102059,
-  "pending": [
-    {
-      "id": 102059,
-      "source_post_url": "https://t.me/jirum/102059",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xhSBjsS",
-      "source_text": "3,650원 (아카라이브)\n마가렛트 구운모카, 352g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xhSBjsS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T07:27:24+00:00",
-      "title": "마가렛트 구운모카, 352g, 1개",
-      "sale_price_krw": 3650,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/CGPPKEmSYvYP-Ni_eyyjFxUcKl4F_1K190hN5tjkb5NSZWmwT-ED_R8ptAr4V0Lm2PSAbng13g8N1k5YQq9bM4HW4EQwaJHlEdlQ9u5Ujm-2bQGZjhC8GpeEUT7aFn8CW1yiydFp1PMiQhbSfWuT_CPTqR_Dug3ypG6GGq9XZUT5PEabniZUXmKZVxrHX6e_XFRRoRinnIhZ6QwHA_o610yt2UuCfuB77akMFP432Zht6WBXiWTW1Ui2OEutR6AwE1m7gEfoVa-7yMYg9LeuLbmio15J_DjzhJNgAG8AZbTQ0JigTLvkMEThH_H0mKZuYuFVNZTlbQtAU2S49dEiHA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102059,
-    "status": "CLAIMED",
-    "run_id": "50000850358",
-    "at": "2026-12-17T07:30:07.604767+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2516,6 +2499,16 @@
       "item_id": "27923648097",
       "vendor_item_id": "94882157160",
       "at": "2026-12-17T07:30:02.911651+00:00",
+      "run_id": "50000850358"
+    },
+    "102059": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EA%B0%80%EB%A0%9B%ED%8A%B8-%EA%B5%AC%EC%9A%B4%EB%AA%A8%EC%B9%B4-352g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-d9akJ7Yd?from=write",
+      "posted_at_utc": "2026-12-17T07:27:24+00:00",
+      "product_id": "6120280122",
+      "item_id": "14297169584",
+      "vendor_item_id": "80675931734",
+      "at": "2026-12-17T07:30:26.407398+00:00",
       "run_id": "50000850358"
     }
   },
