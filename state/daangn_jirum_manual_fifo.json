@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102063,
-  "pending": [
-    {
-      "id": 102063,
-      "source_post_url": "https://t.me/jirum/102063",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DBVCM4Y",
-      "source_text": "👍대박 22,620원 (38.0% 할인)\n하우쎈스 트리 풀세트, 와인, 1.4m\n📌 가격 현황\n- 정상가: 36,484원\n- 할인: 13,864원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DBVCM4Y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T07:31:24+00:00",
-      "title": "하우쎈스 트리 풀세트, 와인, 1.4m",
-      "sale_price_krw": 22620
-    }
-  ],
-  "in_flight": {
-    "id": 102063,
-    "status": "CLAIMED",
-    "run_id": "50001594171",
-    "at": "2026-12-17T07:33:07.528384+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2535,6 +2520,16 @@
       "vendor_item_id": "77044648585",
       "at": "2026-12-17T07:31:11.315358+00:00",
       "run_id": "50001040263"
+    },
+    "102063": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9A%B0%EC%8E%88%EC%8A%A4-%ED%8A%B8%EB%A6%AC-%ED%92%80%EC%84%B8%ED%8A%B8-%EC%99%80%EC%9D%B8-14m-35%ED%95%A0%EC%9D%B8-AO3oG0gA?from=write",
+      "posted_at_utc": "2026-12-17T07:31:24+00:00",
+      "product_id": "6761140003",
+      "item_id": "401569940",
+      "vendor_item_id": "3978534376",
+      "at": "2026-12-17T07:33:26.304927+00:00",
+      "run_id": "50001594171"
     }
   },
   "skipped_non_coupang": 4011,
