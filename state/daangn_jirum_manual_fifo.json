@@ -1,7 +1,26 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 101967,
-  "pending": [],
+  "last_scanned_id": 101971,
+  "pending": [
+    {
+      "id": 101970,
+      "source_post_url": "https://t.me/jirum/101970",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Geoe3Xu",
+      "source_text": "☆특가 8,250원\n쿤달 시그니처 퍼퓸 비누 화이트머스크향 100g 10개입  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Geoe3Xu\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T03:38:11+00:00",
+      "title": "쿤달 시그니처 퍼퓸 비누 화이트머스크향 100g 10개입 역대급최저가",
+      "sale_price_krw": 8250
+    },
+    {
+      "id": 101971,
+      "source_post_url": "https://t.me/jirum/101971",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZJfVK2V",
+      "source_text": "☆특가 9,980원\n곰곰 페퍼로니 냉동 1kg  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZJfVK2V\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T03:38:32+00:00",
+      "title": "곰곰 페퍼로니 냉동 1kg 역대급최저가",
+      "sale_price_krw": 9980
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2182,7 +2201,7 @@
       "run_id": "49968003532"
     }
   },
-  "skipped_non_coupang": 3951,
+  "skipped_non_coupang": 3953,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
