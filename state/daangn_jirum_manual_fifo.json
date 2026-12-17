@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102265,
-  "pending": [
-    {
-      "id": 102265,
-      "source_post_url": "https://t.me/jirum/102265",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/f2pK8eb",
-      "source_text": "🔥🔥🔥무지성 4,880원 (51.0% 할인)🔥🔥🔥\n해피홈 파워캡슐 듀얼케어 실내건조 캡슐세제, 30개입, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 9,959원\n- 할인: 5,079원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/f2pK8eb\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T22:22:53+00:00",
-      "title": "해피홈 파워캡슐 듀얼케어 실내건조 캡슐세제, 30개입, 1개",
-      "sale_price_krw": 4880
-    }
-  ],
-  "in_flight": {
-    "id": 102265,
-    "status": "CLAIMED",
-    "run_id": "50172265053",
-    "at": "2026-12-17T22:25:31.434422+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3095,6 +3080,16 @@
       "vendor_item_id": "88377301288",
       "at": "2026-12-17T22:14:01.020773+00:00",
       "run_id": "50170214928"
+    },
+    "102265": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%94%BC%ED%99%88-%ED%8C%8C%EC%9B%8C%EC%BA%A1%EC%8A%90-%EB%93%80%EC%96%BC%EC%BC%80%EC%96%B4-%EC%8B%A4%EB%82%B4%EA%B1%B4%EC%A1%B0-%EC%BA%A1%EC%8A%90%EC%84%B8%EC%A0%9C-1%EA%B0%9C-30%EA%B0%9C%EC%9E%85-55%ED%95%A0%EC%9D%B8-PMlX3zaA?from=write",
+      "posted_at_utc": "2026-12-17T22:22:53+00:00",
+      "product_id": "8834369516",
+      "item_id": "25743820904",
+      "vendor_item_id": "92732224399",
+      "at": "2026-12-17T22:25:49.076787+00:00",
+      "run_id": "50172265053"
     }
   },
   "skipped_non_coupang": 4133,
