@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 101932,
-  "pending": [
-    {
-      "id": 101931,
-      "source_message_id": 101931,
-      "source_post_url": "https://t.me/jirum/101931",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qCHrfiM",
-      "title": "[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재",
-      "source_text": "769,760원 (FM코리아)\n[쿠팡] 에이서 노트북 스위프트에어 14인치 코어5 윈도우탑재\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qCHrfiM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 769760,
-      "posted_at_utc": "2026-12-17T01:29:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8219,6 +8208,10 @@
     "101916": {
       "url": "https://blog.naver.com/mw5114/224519893484",
       "at": "2026-12-17T01:08:52.982842+00:00"
+    },
+    "101931": {
+      "url": "https://blog.naver.com/mw5114/224519926463",
+      "at": "2026-12-17T01:31:40.605421+00:00"
     }
   },
   "skipped": {
@@ -11140,12 +11133,7 @@
       "at": "2026-12-17T00:53:07.346761+00:00"
     }
   },
-  "in_flight": {
-    "id": 101931,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49951134157",
-    "at": "2026-12-17T01:30:48.363064+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
