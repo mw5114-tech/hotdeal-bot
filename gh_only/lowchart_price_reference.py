@@ -41,7 +41,10 @@ CURRENT_VISIBLE_NO_AVERAGE = re.compile(
     r"로우차트가\s+관측한\s+역대\s+최저가는\s*([\d,]+)\s*원,?\s*"
     r"최고가는\s*([\d,]+)\s*원입니다\.?"
 )
-TITLE_PRICE_SUFFIX = re.compile(r"\s+[-–]\s+[\d,]+\s*원\s+[-–]\s+로우차트\b")
+TITLE_PRICE_SUFFIX = re.compile(
+    r"\s+[-–]\s+[\d,]+\s*원\s+[-–]\s+로우차트\b"
+    r"|\s+쿠팡\s+가격\s+추이\s*[·ㆍ]\s*[\d,]+\s*원\s*\|\s*로우차트\b"
+)
 MAX_BODY = 1_800_000
 TARGET = ("6221369038", "12453073752", "오뚜기", "핫케이크", "1kg", "1개", 3180)
 

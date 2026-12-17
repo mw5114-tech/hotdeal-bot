@@ -151,7 +151,14 @@ def eligible_draft(row):
         and row.get("image_http_status") == 200
         and row.get("representative_naver_api_image") is True
         and row.get("image_match_basis") == BASIS
-        and row.get("product_name_source") == "telegram_product_title"
+        and (
+            row.get("product_name_source") == "telegram_product_title"
+            or (row.get("product_name_source") == "deal1_link_selected_title"
+                and row.get("product_identity", {}).get("url_kind") == "deal1_product"
+                and row.get("product_identity", {}).get("match_basis") ==
+                    "SINGLE_HIGHLIGHT_LINK_SELECTED_SKU"
+                and query == row.get("product_identity", {}).get("link_product_title"))
+        )
         and photo.get("image_source") == SOURCE
         and photo.get("status") == "IMAGE_SAVED"
         and matching_title(row.get("naver_api_query_title"), row.get("image_provider_title"))

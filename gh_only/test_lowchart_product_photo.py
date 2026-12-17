@@ -48,6 +48,13 @@ class LowchartProductPhotoTests(unittest.TestCase):
         self.assertEqual(actual["og_title"], NAME)
         self.assertTrue(actual["lowchart_title_verified"])
 
+    def test_modern_lowchart_seo_title_is_not_the_product_name(self):
+        html = BASE_HTML.replace(" - 39,150원 - 로우차트", " 쿠팡 가격 추이 · 39,150원 | 로우차트")
+        result = parse_item_photo(html, ITEM, "잘못된 출처 상품명")
+        self.assertEqual(result["status"], "LOWCHART_EXACT_ITEM_IMAGE")
+        self.assertEqual(result["og_title"], NAME)
+        self.assertEqual(result["og_image"], URL)
+
     def test_reject_mismatched_item_id_even_with_matching_photo(self):
         self.assertEqual(parse_item_photo(BASE_HTML.replace(IID, "99999999999"), ITEM, NAME)
                          ["status"], "LOWCHART_ITEM_IDS_MISSING")

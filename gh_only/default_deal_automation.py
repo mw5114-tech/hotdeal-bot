@@ -258,6 +258,12 @@ def enrich_deal(deal: dict, output_dir: Path,
     if (resolver is resolve_identity and identity.get("status") == "EXACT_ITEM_ID_MISSING"):
         from gh_only.lowchart_option_recovery import recover_identity
         identity = recover_identity(identity, link, fallback_title)
+    link_authoritative = identify_url(link).get("url_kind") == "deal1_product"
+    if link_authoritative:
+        # On a deferred retry the marker contains the already-resolved IDs.
+        # A verified Lowchart/cache name can recover the title; never use the
+        # Telegram title or attachment, even when the storefront is unavailable.
+        fallback_title = identity.get("link_product_title") or None
     p, i = identity.get("product_id"), identity.get("item_id")
     # Explicit injectable overrides retain existing read-only regression
     # contracts; production never calls the login-based Kakao debugger.
@@ -381,6 +387,8 @@ def enrich_deal(deal: dict, output_dir: Path,
         else (re.split(r"\s+[-–]\s+", og_title, maxsplit=1)[0]
               if matching and og_title else fallback_title)
     )
+    if link_authoritative and lowchart_title_verified:
+        fallback_title = title
     history = {"reason": "LINK_OR_OG_NOT_VERIFIED", "usable_historical_reference": False}
     average = None
     # Independent price query: photo failure cannot suppress an otherwise
@@ -605,9 +613,11 @@ def enrich_deal(deal: dict, output_dir: Path,
     # image or Fallcent representative photo into the publisher.
     # Photo order: verified Lowchart original -> verified sibling.
     # Search results are representative images, not exact item/option proof.
+    if link_authoritative and lowchart_title_verified:
+        fallback_title = title
     source_photo_verified = False
     telegram_404_sale_only = bool(
-        using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
+        not link_authoritative and using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
         and og.get("http_status") == 404 and history.get("http_status") == 404
         and comparison_price is None and photo.get("status") != "IMAGE_SAVED"
         and type(sale) is int and sale > 0
@@ -627,7 +637,7 @@ def enrich_deal(deal: dict, output_dir: Path,
             title = source_media["source_title"]
             source_photo_verified = True
             print("TELEGRAM_404_SALE_ONLY_READY source_id=" + str(source_id))
-    if (using_public_lowchart and not bundle_enabled and not telegram_404_sale_only
+    if (not link_authoritative and using_public_lowchart and not bundle_enabled and not telegram_404_sale_only
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and photo.get("status") != "IMAGE_SAVED"):
         from gh_only.fallcent_search_photo import fetch_fallcent_product_photo
@@ -665,7 +675,7 @@ def enrich_deal(deal: dict, output_dir: Path,
             title = fallback_title or title
         else:
             photo = {"status": "PHOTO_EVIDENCE_UNAVAILABLE", "saved_name": None}
-    if (bundle_enabled and lowchart_unlisted
+    if (bundle_enabled and lowchart_unlisted and fallback_title
             and photo.get("status") != "IMAGE_SAVED"
             and os.getenv("JIRUM_NAVER_API_UNLISTED_FALLBACK") == "true"):
         from gh_only.naver_api_image_photo import fetch_matched_photo
@@ -705,7 +715,7 @@ def enrich_deal(deal: dict, output_dir: Path,
         "status": "NOT_ATTEMPTED", "observed_current_krw": None,
     }
     similar_query_title = fallback_title or title
-    if (using_public_lowchart and not telegram_404_sale_only and comparison_price is None
+    if (similar_query_title and using_public_lowchart and not telegram_404_sale_only and comparison_price is None
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and type(sale) is int and 0 < sale <= 100_000_000
             and os.getenv("JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED") == "true"):
@@ -730,7 +740,7 @@ def enrich_deal(deal: dict, output_dir: Path,
     # If the similar-current listing fails, keep the existing strict
     # exact-item Fallcent evidence path as an additional fallback.
     # A representative photo alone is never historical price proof.
-    if (using_public_lowchart and not telegram_404_sale_only and comparison_price is None
+    if (similar_query_title and using_public_lowchart and not telegram_404_sale_only and comparison_price is None
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"
             and type(sale) is int and 0 < sale <= 100_000_000):
         try:
@@ -807,6 +817,15 @@ def enrich_deal(deal: dict, output_dir: Path,
     if telegram_404_sale_only and source_photo_verified:
         caption["caption"] = (f"[핫딜] {caption['product_name']}\n\n"
                               f"🔥 핫딜 특가 : {sale:,}원")
+    if link_authoritative:
+        # Preserve the source deal price even when the live store shows a
+        # different amount; explicitly distinguish advertised and actual price.
+        notice = "※ 뽐질 표기 특가 기준이며 실제 구매가·쿠폰 조건은 상세페이지에서 확인해 주세요."
+        store_price = identity.get("store_price_krw")
+        if type(store_price) is int and store_price != sale:
+            notice += f" (링크 조회 당시 쿠팡 표시가 {store_price:,}원)"
+        caption["source_price_notice"] = notice
+        caption["caption"] += "\n\n" + notice
     # Log ONLY public source-price decisions, never link secrets or cookies.
     # An operator can now tell "no price on site" apart from "photo failed"
     # and "exact-item/title verification rejected the price".
@@ -858,6 +877,8 @@ def enrich_deal(deal: dict, output_dir: Path,
         "lowchart_product_title": og_title.strip() if lowchart_title_verified else None,
         "product_name_source": (
             "lowchart_exact_item_page" if lowchart_title_verified
+            else "deal1_link_selected_title" if (
+                link_authoritative and isinstance(identity.get("link_product_title"), str))
             else "telegram_product_title" if (
                 source_photo_verified or representative_naver_api_image or representative_naver_image or representative_fallcent_image)
             else "unverified_fallback"

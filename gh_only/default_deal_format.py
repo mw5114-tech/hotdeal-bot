@@ -9,7 +9,7 @@ from decimal import Decimal, ROUND_HALF_UP
 import re
 import unicodedata
 
-from gh_only.lowchart_price_reference import build_url
+from gh_only.lowchart_price_reference import build_url, TITLE_PRICE_SUFFIX
 
 DEFAULT_PERCENT_STEP = 5
 MAX_DISPLAY_DISCOUNT = 95
@@ -37,7 +37,7 @@ def normalized_product_name(title: str | None) -> str:
     """Normalize common title punctuation and whitespace for cross-source identity."""
     if not title or not isinstance(title, str):
         return ""
-    raw = title.split(" | 쿠팡")[0].split(" - 로우차트")[0]
+    raw = TITLE_PRICE_SUFFIX.split(title, maxsplit=1)[0].split(" | 쿠팡")[0].split(" - 로우차트")[0]
     # Remove source metadata after a separated " - " delimiter.
     raw = re.split(r"\s+[-–]\s+", raw, maxsplit=1)[0]
     return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", raw).casefold())
@@ -52,7 +52,7 @@ SPEC_TOKEN = re.compile(
 
 def _option_specs(title: str) -> tuple[str, ...]:
     """Extract sizes/counts from the original product-name portion only."""
-    product = re.split(r"\s+[-–]\s+", title, maxsplit=1)[0]
+    product = re.split(r"\s+[-–]\s+", TITLE_PRICE_SUFFIX.split(title, maxsplit=1)[0], maxsplit=1)[0]
     return tuple(re.sub(r"\s+", "", token).lower()
                  for token in SPEC_TOKEN.findall(product))
 

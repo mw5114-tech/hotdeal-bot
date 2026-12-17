@@ -18,7 +18,7 @@ from urllib import request, error
 from urllib.parse import urlsplit
 
 from gh_only.default_deal_format import normalized_product_name, same_named_option
-from gh_only.lowchart_price_reference import build_url
+from gh_only.lowchart_price_reference import build_url, TITLE_PRICE_SUFFIX
 from gh_only.shortlink_probe import StopRedirect
 
 MAX_HTML_BYTES = 1_800_000
@@ -81,7 +81,9 @@ def parse_item_photo(html: str, identity: dict, telegram_title: str) -> dict:
     parser.feed(html)
     page_title = "".join(parser.title_parts).strip()
     # Lowchart's title is '<exact item title> - <price> - 로우차트 ...'.
-    item_title = re.split(r"\s+-\s+", page_title, maxsplit=1)[0].strip()
+    item_title = TITLE_PRICE_SUFFIX.split(page_title, maxsplit=1)[0].strip()
+    if item_title == page_title:
+        item_title = re.split(r"\s+-\s+", page_title, maxsplit=1)[0].strip()
     out["og_title"] = item_title
     source = normalized_product_name(telegram_title)
     observed = normalized_product_name(item_title)
