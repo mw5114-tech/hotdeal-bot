@@ -334,6 +334,7 @@ PERMANENT_LOWCHART_ISSUES = frozenset((
     "LOWCHART_TELEGRAM_TITLE_MISMATCH",
     "LOWCHART_ITEM_IDS_MISSING",
     "SOURCE_EXACT_ITEM_UNRESOLVED",
+    "SOURCE_NON_COUPANG_DESTINATION",
     "LOWCHART_PRODUCT_IMAGE_AMBIGUOUS",
     "LOWCHART_PRODUCT_IMAGE_NOT_FOUND",
     "LOWCHART_ITEM_PAGE_NOT_FOUND",
@@ -444,9 +445,13 @@ def archive_unverifiable(store, source_id: int, reason: str, *, sleeper=None) ->
         "status": reason, "source_post_url": row["source_post_url"],
         "source_title": row.get("title", "")[:180], "at": now_utc()
     }
+    if reason == "SOURCE_NON_COUPANG_DESTINATION":
+        receipt["attempts"] = row.get("identity_prepare_failure_count", 0) + 1
     state.setdefault("skipped_unverifiable", {})[key] = receipt
     message = ("state: archive unverifiable source price without posting"
                if reason == "PRICE_NOT_FOUND"
+               else "state: permanently exclude non-Coupang source without posting"
+               if reason == "SOURCE_NON_COUPANG_DESTINATION"
                else "state: archive unverifiable Lowchart photo without posting")
     store.write(state, sha, message)
     return await_unverifiable_checkpoint(store, source_id, receipt, sleeper=sleeper)
@@ -565,6 +570,7 @@ def validate_state(s: dict) -> None:
                      "LOWCHART_TELEGRAM_TITLE_MISMATCH",
                      "LOWCHART_ITEM_IDS_MISSING",
                      "SOURCE_EXACT_ITEM_UNRESOLVED",
+                     "SOURCE_NON_COUPANG_DESTINATION",
                      "LOWCHART_PRODUCT_IMAGE_AMBIGUOUS",
                      "LOWCHART_PRODUCT_IMAGE_NOT_FOUND",
                      "LOWCHART_ITEM_PAGE_NOT_FOUND",
@@ -1358,7 +1364,7 @@ def build_next(s: dict) -> dict:
         session_secret=os.getenv("KAKAO_DEV_STORAGE_STATE_JSON", ""),
         owner_tag=os.getenv("COUPANG_PARTNER_LPTAG", ""))
     if candidate.get("product_identity", {}).get("status") != "EXACT_ITEM_IDENTIFIED":
-        raise UnresolvedSourceIdentity(row["id"])
+        raise UnresolvedSourceIdentity(row["id"], candidate.get("product_identity"))
     if muse_postedit_mode():
         from gh_only.direct_product_links import regular_product_url
         direct = regular_product_url(candidate.get("product_identity", {}))
@@ -1838,7 +1844,7 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 count = head.get("identity_prepare_failure_count", 0)
                 if type(count) is not int or count not in (0, 1):
                     raise RuntimeError("DAANGN_IDENTITY_RETRY_COUNTER_INVALID")
-                if count == 0:
+                if count == 0 and exc.reason != "SOURCE_NON_COUPANG_DESTINATION":
                     head["identity_prepare_failure_count"] = 1
                     store.write(latest, sha, "state: defer unresolved Daangn source identity once")
                     print("DAANGN_SOURCE_IDENTITY_DEFERRED source_id=" + str(source_id))
@@ -1856,10 +1862,13 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                     print("DAANGN_IDENTITY_RETRY_WITH_BACKLOG source_id=" + str(source_id))
                     continue
                 verified_checkpoint_state = archive_unverifiable(
-                    store, source_id, "SOURCE_EXACT_ITEM_UNRESOLVED")
+                    store, source_id, exc.reason)
                 image_skip_receipts[source_id] = verified_checkpoint_state["skipped_unverifiable"][str(source_id)]
                 image_skipped += 1
-                print("DAANGN_SOURCE_IDENTITY_SKIPPED source_id=" + str(source_id))
+                label = ("DAANGN_SOURCE_NON_COUPANG_SKIPPED"
+                         if exc.reason == "SOURCE_NON_COUPANG_DESTINATION"
+                         else "DAANGN_SOURCE_IDENTITY_SKIPPED")
+                print(label + " source_id=" + str(source_id))
                 continue
             # A login-expired Kakao session cannot supply a verified product
             # image. Publishing must not claim/post anything; checkpoint once,

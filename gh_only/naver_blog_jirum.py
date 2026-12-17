@@ -526,7 +526,7 @@ def make_article(source: dict, output: Path, *, tag: str,
     output.mkdir(parents=True, exist_ok=True)
     draft = enrich_deal(source, output, owner_tag=tag)
     if draft.get("product_identity", {}).get("status") != "EXACT_ITEM_IDENTIFIED":
-        raise UnresolvedSourceIdentity(source["source_message_id"])
+        raise UnresolvedSourceIdentity(source["source_message_id"], draft.get("product_identity"))
     # Validate photo, identity, title, source timestamp, and price before
     # consuming a rate-limited API request. This first draft is NEVER posted.
     def save_draft():
@@ -893,8 +893,11 @@ def checkpoint_pre_submit_photo_unavailable(store: Store, source_id: int) -> str
     raise RuntimeError("NAVER_PRE_SUBMIT_PHOTO_409_EXHAUSTED")
 
 
-def checkpoint_pre_submit_identity_unavailable(store: Store, source_id: int) -> str:
-    """Retry a fresh unresolved option once on another run, never after submit."""
+def checkpoint_pre_submit_identity_unavailable(
+        store: Store, source_id: int, *, reason: str = "SOURCE_EXACT_ITEM_UNRESOLVED") -> str:
+    """Archive confirmed external redirects immediately; retry other identities once."""
+    if reason not in ("SOURCE_EXACT_ITEM_UNRESOLVED", "SOURCE_NON_COUPANG_DESTINATION"):
+        raise ValueError("NAVER_IDENTITY_REASON_INVALID")
     for attempt in range(5):
         state, sha = store.read()
         key = str(source_id)
@@ -906,16 +909,17 @@ def checkpoint_pre_submit_identity_unavailable(store: Store, source_id: int) -> 
         count = row.get("identity_prepare_failure_count", 0)
         if type(count) is not int or count not in (0, 1):
             raise RuntimeError("NAVER_IDENTITY_RETRY_COUNTER_INVALID")
-        if count == 0:
+        if count == 0 and reason != "SOURCE_NON_COUPANG_DESTINATION":
             row["identity_prepare_failure_count"] = 1
             status = "DEFERRED"
         else:
             state["pending"].pop(0)
             state["skipped"][key] = {
-                "reason": "SOURCE_EXACT_ITEM_UNRESOLVED", "attempts": 2,
+                "reason": reason, "attempts": count + 1,
                 "at": now_utc(),
             }
-            status = "SKIPPED_UNVERIFIABLE"
+            status = ("SKIPPED_NON_COUPANG" if reason == "SOURCE_NON_COUPANG_DESTINATION"
+                      else "SKIPPED_UNVERIFIABLE")
         try:
             store.write(state, sha, "state: Naver pre-submit identity " + status)
         except NaverStateConflict:
@@ -1156,7 +1160,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         except UnresolvedSourceIdentity as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_IDENTITY_SOURCE_CHANGED")
-            status = checkpoint_pre_submit_identity_unavailable(store, oldest_id)
+            status = checkpoint_pre_submit_identity_unavailable(store, oldest_id, reason=exc.reason)
             if status == "DEFERRED":
                 if max_posts == 1 or len(state["pending"]) < 2:
                     break

@@ -1606,6 +1606,59 @@ class ManualQueueTests(unittest.TestCase):
 
 
 class NewDaangnSourceIdentityTests(unittest.TestCase):
+    def test_non_coupang_source_skips_first_attempt_and_drains_next(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        store = FakeStore(initial)
+        calls = []
+        def build(current):
+            sid = current["pending"][0]["id"]
+            calls.append(sid)
+            if sid == 94744:
+                raise UnresolvedSourceIdentity(sid, {
+                    "status": "DEAL1_UNEXPECTED_DESTINATION", "terminal_non_coupang": True})
+            return {"source_id": sid}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "identity-skip",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false",
+                                     "DAANGN_BUSAN_CAFE_MODE": "false",
+                                     "JIRUM_IMAGE_SOURCE": "lowchart"}), \
+             patch("gh_only.jirum_manual_queue.build_next", side_effect=build), \
+             patch("gh_only.jirum_manual_publisher.publish_one", return_value={
+                 "status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                 "post_url": "https://cafe.daangn.com/posts/94745",
+                 "submit_attempted": True}) as publish:
+            with patch("gh_only.jirum_manual_queue.time.sleep"):
+                self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+            publish.assert_called_once()
+        self.assertEqual(calls, [94744, 94745])
+        self.assertEqual(store.value["skipped_unverifiable"]["94744"]["status"],
+                         "SOURCE_NON_COUPANG_DESTINATION")
+        self.assertEqual(store.value["skipped_unverifiable"]["94744"]["attempts"], 1)
+        self.assertNotIn("94744", store.value["published"])
+        self.assertIn("94745", store.value["published"])
+        self.assertEqual(store.value["pending"], [])
+        self.assertIsNone(store.value["in_flight"])
+
+    def test_busan_mode_non_coupang_never_claims_or_retries(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "identity-skip",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false",
+                                     "DAANGN_BUSAN_CAFE_MODE": "true",
+                                     "JIRUM_IMAGE_SOURCE": "lowchart"}):
+            initial, _, _ = ingest(baseline(), [deal(94744)])
+            store = FakeStore(initial)
+            with patch("gh_only.jirum_manual_queue.build_next", side_effect=UnresolvedSourceIdentity(
+                    94744, {"status": "DEAL1_UNEXPECTED_DESTINATION", "terminal_non_coupang": True})) as build, \
+                 patch("gh_only.jirum_manual_publisher.publish_one") as publish:
+                self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+                build.assert_called_once()
+                publish.assert_not_called()
+            self.assertEqual(store.value["skipped_unverifiable"]["94744"]["status"],
+                             "SOURCE_NON_COUPANG_DESTINATION")
+            self.assertEqual(store.value["skipped_unverifiable"]["94744"]["attempts"], 1)
+            self.assertEqual(store.value["pending"], [])
+            self.assertIsNone(store.value["in_flight"])
+
     def test_unresolved_source_retries_then_drains_next_item(self):
         from gh_only.default_deal_automation import UnresolvedSourceIdentity
         initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])

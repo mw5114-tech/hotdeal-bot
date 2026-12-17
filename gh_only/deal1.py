@@ -114,6 +114,18 @@ def resolve_deal1(link: str, title: str | None, sale: int | None, *, opener=None
                 return {"status": "DEAL1_REDIRECT_FAILED", "http": response.status}
             target = response.headers.get("Location", "")
         u = urlsplit(target)
+        # A well-formed redirect to an external host cannot be handled by
+        # the Coupang storefront resolver. Do not visit that destination.
+        host = (u.hostname or "").lower().rstrip(".")
+        if (len(target) <= 2048 and u.scheme in ("http", "https")
+                and not u.username and not u.password
+                and u.port in (None, 80, 443)
+                and re.fullmatch(r"[a-z0-9-]+(?:\.[a-z0-9-]+)+", host)
+                and host != "hotdeal-site.deal1.workers.dev"
+                and not any(host == domain or host.endswith("." + domain)
+                            for domain in ("coupang.com", "coupa.ng"))):
+            return {"status": "DEAL1_UNEXPECTED_DESTINATION",
+                    "terminal_non_coupang": True, "destination_host": host}
         if (len(target) > 2048 or u.scheme != "https" or u.netloc != "influencers.coupang.com"
                 or u.path != "/s/besthotdeal" or u.fragment
                 or len(parse_qs(u.query).get("track", [])) != 1):

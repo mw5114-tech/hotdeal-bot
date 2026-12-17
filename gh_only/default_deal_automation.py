@@ -90,9 +90,14 @@ def resolve_source(deal: dict) -> dict:
 
 class UnresolvedSourceIdentity(RuntimeError):
     """A source-specific failure before any affiliate issue or publish claim."""
-    def __init__(self, source_id: int):
+    def __init__(self, source_id: int, identity: dict | None = None):
         self.source_id = source_id
-        super().__init__("SOURCE_EXACT_ITEM_UNRESOLVED")
+        self.reason = ("SOURCE_NON_COUPANG_DESTINATION"
+                       if isinstance(identity, dict)
+                       and identity.get("status") == "DEAL1_UNEXPECTED_DESTINATION"
+                       and identity.get("terminal_non_coupang") is True
+                       else "SOURCE_EXACT_ITEM_UNRESOLVED")
+        super().__init__(self.reason)
 
 
 

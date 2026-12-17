@@ -1,0 +1,41 @@
+name: Tests | Deal1 non-Coupang skip (read only)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'gh_only/deal1.py'
+      - 'gh_only/default_deal_automation.py'
+      - 'gh_only/naver_blog_jirum.py'
+      - 'gh_only/jirum_manual_queue.py'
+      - 'gh_only/test_deal1.py'
+      - 'gh_only/test_naver_blog_jirum.py'
+      - 'gh_only/test_jirum_manual_queue.py'
+      - '.github/workflows/deal1-non-coupang-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+      - run: python -m unittest -v gh_only.test_deal1 gh_only.test_naver_blog_jirum gh_only.test_jirum_manual_queue
+      - name: Check reported source redirect without visiting external store or posting
+        run: |
+          python - <<'PY'
+          import json
+          from gh_only.deal1 import resolve_deal1
+          from gh_only.default_deal_automation import UnresolvedSourceIdentity
+          identity = resolve_deal1("https://hotdeal-site.deal1.workers.dev/c/cRUgqDc", "참맛나 참기름 350ml x 2병", 12990)
+          print("LIVE_DEAL1_102248", json.dumps(identity, ensure_ascii=False))
+          if identity.get("status") != "EXACT_ITEM_IDENTIFIED":
+              print("LIVE_POLICY", UnresolvedSourceIdentity(102248, identity).reason)
+          print("NO_EXTERNAL_POST")
+          PY

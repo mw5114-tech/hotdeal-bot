@@ -73,6 +73,57 @@ class Deal1Tests(unittest.TestCase):
                          "DEAL1_UNEXPECTED_DESTINATION")
         get.assert_called_once()
 
+    def test_external_merchant_redirect_is_terminal_and_never_followed(self):
+        for target, host in (
+            ("https://itempage3.auction.co.kr/DetailView.aspx?itemno=123", "itempage3.auction.co.kr"),
+            ("https://toss.shopping/m/abc", "toss.shopping"),
+            ("https://influencers.coupang.com.evil/s/besthotdeal?track=x", "influencers.coupang.com.evil"),
+        ):
+            with self.subTest(target=target):
+                get = Mock(side_effect=redirect(target))
+                result = resolve_deal1(URL, NAME, 15800, opener=get)
+                self.assertEqual(result["status"], "DEAL1_UNEXPECTED_DESTINATION")
+                self.assertIs(result["terminal_non_coupang"], True)
+                self.assertEqual(result["destination_host"], host)
+                get.assert_called_once()
+
+    def test_uncertain_redirect_or_http_failure_stays_retryable(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        for target in ("", "/c/Another", BASE + "/c/Another",
+                       "https://influencers.coupang.com/s/besthotdeal",
+                       "https://www.coupang.com/vp/products/123",
+                       "https://link.coupa.ng/a/abc",
+                       "https://user@other.com/path",
+                       "https://other.com:bad/path"):
+            with self.subTest(target=target):
+                get = Mock(side_effect=redirect(target))
+                identity = resolve_deal1(URL, NAME, 15800, opener=get)
+                self.assertNotIn("terminal_non_coupang", identity)
+                self.assertEqual(UnresolvedSourceIdentity(101878, identity).reason,
+                                 "SOURCE_EXACT_ITEM_UNRESOLVED")
+                get.assert_called_once()
+        get = Mock(side_effect=HTTPError(URL, 403, "", {}, BytesIO()))
+        self.assertNotIn("terminal_non_coupang", resolve_deal1(URL, NAME, 15800, opener=get))
+
+    def test_external_merchant_enrichment_does_not_query_lowchart(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        get = Mock(side_effect=redirect("https://itempage3.auction.co.kr/DetailView.aspx?itemno=123"))
+        history = Mock()
+        with tempfile.TemporaryDirectory() as tmp, patch(
+                "gh_only.deal1.request.build_opener") as opener, patch(
+                "gh_only.default_deal_automation.lookup_exact_item_photo") as photo:
+            opener.return_value.open = get
+            draft = enrich_deal({
+                "source_message_id": 102248, "original_purchase_url": URL,
+                "source_text": "12,990원\n[옥션]참맛나 참기름",
+                "title": "[옥션]참맛나 참기름", "sale_price_krw": 12990,
+            }, Path(tmp), history_fetch=history)
+        get.assert_called_once()
+        photo.assert_not_called()
+        history.assert_not_called()
+        self.assertEqual(UnresolvedSourceIdentity(102248, draft["product_identity"]).reason,
+                         "SOURCE_NON_COUPANG_DESTINATION")
+
     def test_ambiguous_or_unavailable(self):
         for html in (page(), page(ROW, ROW), page(dict(ROW, isHighlighted=False)),
                      page(dict(ROW, isSoldOut=True)), page(dict(ROW, vendorItemId=None)),

@@ -1157,6 +1157,35 @@ class NewNaverSourceIdentityTests(unittest.TestCase):
         self.assertIn("95497",store.current["published"])
         self.assertEqual(store.current["pending"],[])
 
+    def test_non_coupang_source_skips_first_attempt_and_drains_next(self):
+        from gh_only.default_deal_automation import UnresolvedSourceIdentity
+        s = state()
+        ingest(s, [deal(95496), deal(95497)])
+        store = ConflictStore(initial=s, conflicts=0)
+        calls = []
+        def publish(current, *, with_receipt=False):
+            snapshot, _ = current.read()
+            mid = snapshot["pending"][0]["id"]
+            calls.append(mid)
+            if mid == 95496:
+                raise UnresolvedSourceIdentity(mid, {
+                    "status": "DEAL1_UNEXPECTED_DESTINATION", "terminal_non_coupang": True})
+            url = "https://blog.naver.com/mw5114/224472901234"
+            claim_before_publish(current, mid)
+            checkpoint_published(current, mid, url)
+            return {"source_id": mid, "url": url}
+        with patch("gh_only.naver_blog_jirum.publish_one", side_effect=publish), patch(
+                "gh_only.naver_blog_jirum.time.sleep") as sleep:
+            self.assertEqual(publish_batch(store), 0)
+            sleep.assert_not_called()
+        self.assertEqual(calls, [95496, 95497])
+        self.assertEqual(store.current["skipped"]["95496"]["reason"], "SOURCE_NON_COUPANG_DESTINATION")
+        self.assertEqual(store.current["skipped"]["95496"]["attempts"], 1)
+        self.assertNotIn("95496", store.current["published"])
+        self.assertIn("95497", store.current["published"])
+        self.assertEqual(store.current["pending"], [])
+        self.assertIsNone(store.current["in_flight"])
+
     def test_unresolved_source_deferred_then_skipped_without_claim(self):
         from gh_only.default_deal_automation import UnresolvedSourceIdentity
         s = state()
