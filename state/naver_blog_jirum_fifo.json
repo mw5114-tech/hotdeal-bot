@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102051,
-  "pending": [
-    {
-      "id": 102050,
-      "source_message_id": 102050,
-      "source_post_url": "https://t.me/jirum/102050",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eN3K6Jx",
-      "title": "오리온 크리스마스 파티팩 과자세트 6종 역대급최저가 갱신",
-      "source_text": "☆특가 17,510원\n오리온 크리스마스 파티팩 과자세트 6종  역대급최저가 갱신\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eN3K6Jx\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17510,
-      "posted_at_utc": "2026-12-17T07:16:41+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8379,6 +8368,10 @@
     "102049": {
       "url": "https://blog.naver.com/mw5114/224520412342",
       "at": "2026-12-17T07:19:02.865366+00:00"
+    },
+    "102050": {
+      "url": "https://blog.naver.com/mw5114/224520413899",
+      "at": "2026-12-17T07:20:09.504831+00:00"
     }
   },
   "skipped": {
@@ -11308,12 +11301,7 @@
       "at": "2026-12-17T07:17:28.244950+00:00"
     }
   },
-  "in_flight": {
-    "id": 102050,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "49999346678",
-    "at": "2026-12-17T07:19:19.240197+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
