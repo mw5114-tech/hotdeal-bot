@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102153,
-  "pending": [
-    {
-      "id": 102153,
-      "source_message_id": 102153,
-      "source_post_url": "https://t.me/jirum/102153",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/m285DxP",
-      "title": "스미후루 필리핀산 바나나, 2개, 1kg",
-      "source_text": "☆특가 3,860원\n스미후루 필리핀산 바나나, 2개, 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/m285DxP\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3860,
-      "posted_at_utc": "2026-12-17T11:10:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8515,6 +8504,10 @@
     "102152": {
       "url": "https://blog.naver.com/mw5114/224520680964",
       "at": "2026-12-17T11:15:30.312768+00:00"
+    },
+    "102153": {
+      "url": "https://blog.naver.com/mw5114/224520682404",
+      "at": "2026-12-17T11:16:50.148821+00:00"
     }
   },
   "skipped": {
@@ -11462,12 +11455,7 @@
       "at": "2026-12-17T11:11:16.390618+00:00"
     }
   },
-  "in_flight": {
-    "id": 102153,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50039403023",
-    "at": "2026-12-17T11:16:00.308577+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
