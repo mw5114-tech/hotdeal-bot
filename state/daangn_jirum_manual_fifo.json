@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102045,
-  "pending": [
-    {
-      "id": 102045,
-      "source_post_url": "https://t.me/jirum/102045",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qPyb7Rp",
-      "source_text": "40,820원 (어미새)\n조공용) 250사이즈  크록스 스텀프 라인드 쇼티 부츠 40820원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qPyb7Rp\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:43:25+00:00",
-      "title": "조공용) 250사이즈 크록스 스텀프 라인드 쇼티 부츠",
-      "sale_price_krw": 40820,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tbyQNqMWSJFlL9DxhYr2JwjzJB9r9LCAsE-uauDlj_jPsy3c22D_Rrpn1DUZdu8ADR9W-3hG7BFrdS7jzl1EIr584g0x2yz2bJibqpVQ_shyrDSPyusYB84cFy-X2R_hdFSBHlhSYiaxvKZq9Crygh5C2OEr41imqFpXpAwXGW091EmSr5lsX_GbsjbMag9LZtrof7VL9yNrLIcTpV7n-3V1jrYGi-zFHXtnssnSlN0DLZ_sCI3Ol6VOh-bFnX7JnvwNoI47Nbf0bJMrwXt7DlzdOx4MgbeuvDTovPbLLgrcfoVOsuGDFOUwbWSi57JIq5objWxG7knxVs0X5R9N8w.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797490225,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8373755693",
-          "item_id": "24197643034",
-          "vendor_item_id": "91613485774"
-        },
-        "run_id": "49994459977"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102045,
-    "status": "CLAIMED",
-    "run_id": "49995407894",
-    "at": "2026-12-17T06:52:14.701621+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2480,6 +2450,16 @@
       "vendor_item_id": "89477776218",
       "at": "2026-12-17T06:43:11.400077+00:00",
       "run_id": "49994244593"
+    },
+    "102045": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A1%9D%EC%8A%A4-%EC%97%AC%EC%84%B1%EC%9A%A9-%EC%8A%A4%ED%85%80%ED%94%84-%EB%9D%BC%EC%9D%B8%EB%93%9C-%EC%87%BC%ED%8B%B0-%EB%B6%80%EC%B8%A0-210673-060-ArnzQ8aA?from=write",
+      "posted_at_utc": "2026-12-17T06:43:25+00:00",
+      "product_id": "8373755693",
+      "item_id": "24197643034",
+      "vendor_item_id": "91613485774",
+      "at": "2026-12-17T06:52:30.874256+00:00",
+      "run_id": "49995407894"
     }
   },
   "skipped_non_coupang": 4000,
