@@ -22,18 +22,25 @@ jobs:
       - run: python -m unittest -v gh_only.test_lowchart_shared_bundle gh_only.test_lowchart_option_recovery gh_only.test_shortlink_probe
   legacy-readonly:
     runs-on: ubuntu-24.04
-    timeout-minutes: 4
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Inspect three historical source links without posting or issuing affiliate links
+      - name: Install public Lowchart search browser
+        run: |
+          pip install --disable-pip-version-check --quiet playwright==1.64.1
+          python -m playwright install --only-shell chromium
+      - name: Inspect and recover three historical source links without posting or issuing affiliate links
         run: |
           python - <<'PY'
           import json
           from gh_only.pipeline import read_public_telegram_html, enrich_posts, identify_url
-          from gh_only.default_deal_automation import resolve_identity
+          from gh_only.default_deal_automation import resolve_identity, get_title_tokens
+          from gh_only.lowchart_option_recovery import recover_identity
+          from gh_only.lowchart_price_reference import fetch_one
+          from gh_only.daangn_draft import normalized_title
           ids = {101904, 101905, 101906}
           html = read_public_telegram_html(
               "https://t.me/s/jirum?before=101911",
@@ -48,8 +55,18 @@ jobs:
               link = row["original_purchase_url"]
               kind = identify_url(link)["url_kind"]
               result = resolve_identity(link) if kind in ("coupang_shortlink", "coupang_product") else {"status":"NOT_LEGACY_LINK"}
+              title = normalized_title(row["source_text"]) or row["title"]
+              after = recover_identity(result,link,title)
               print("LEGACY_LINK_CHECK " + json.dumps({
-                  "source_id":sid,"title":row["title"],"sale_price_krw":row["sale_price_krw"],
-                  "url_kind":kind,"identity":result,"posts_published":0
+                  "source_id":sid,"title":title,"sale_price_krw":row["sale_price_krw"],
+                  "url_kind":kind,"before":result,"after":after,"posts_published":0
               }, ensure_ascii=False))
+              if after.get("status") == "EXACT_ITEM_IDENTIFIED":
+                  h = fetch_one(after["product_id"],after["item_id"],get_title_tokens(title),row["sale_price_krw"])
+                  print("LEGACY_LOWCHART_CHECK " + json.dumps({
+                      "source_id":sid, "http_status":h.get("http_status"),
+                      "reason":h.get("reason"),"observed_average_krw":h.get("observed_average_krw"),
+                      "price_history_verified":h.get("usable_historical_reference")
+                  },ensure_ascii=False))
+          print("NO_EXTERNAL_POST")
           PY
