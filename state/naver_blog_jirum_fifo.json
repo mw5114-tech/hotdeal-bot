@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102261,
-  "pending": [
-    {
-      "id": 102261,
-      "source_message_id": 102261,
-      "source_post_url": "https://t.me/jirum/102261",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cwMBQx9",
-      "title": "입큰 오리지널 퍼퓸 파우더 팩트 20g, 21호누드베이지, 1개",
-      "source_text": "👍대박 8,900원 (35.0% 할인)\n입큰 오리지널 퍼퓸 파우더 팩트 20g, 21호누드베이지, 1개\n📌 가격 현황\n- 정상가: 13,692원\n- 할인: 4,792원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cwMBQx9\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-17T21:45:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8607,6 +8596,10 @@
     "102260": {
       "url": "https://blog.naver.com/mw5114/224521114592",
       "at": "2026-12-17T21:36:56.414196+00:00"
+    },
+    "102261": {
+      "url": "https://blog.naver.com/mw5114/224521119443",
+      "at": "2026-12-17T21:48:13.152169+00:00"
     }
   },
   "skipped": {
@@ -11652,12 +11645,7 @@
       "at": "2026-12-17T16:07:59.109003+00:00"
     }
   },
-  "in_flight": {
-    "id": 102261,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50165277721",
-    "at": "2026-12-17T21:47:23.709487+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
