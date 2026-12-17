@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102005,
-  "pending": [
-    {
-      "id": 102005,
-      "source_post_url": "https://t.me/jirum/102005",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/URFUfRb",
-      "source_text": "☆특가 14,750원\n주부구단 목우촌 살코기햄, 840g, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/URFUfRb\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T05:18:41+00:00",
-      "title": "주부구단 목우촌 살코기햄, 840g, 2개",
-      "sale_price_krw": 14750,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797485148,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5926216250",
-          "item_id": "19225410362",
-          "vendor_item_id": "86342058811"
-        },
-        "run_id": "49982691894"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102005,
-    "status": "CLAIMED",
-    "run_id": "49983591880",
-    "at": "2026-12-17T05:26:18.117650+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2318,6 +2290,16 @@
       "vendor_item_id": "3011689295",
       "at": "2026-12-17T04:54:35.934844+00:00",
       "run_id": "49979191688"
+    },
+    "102005": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A3%BC%EB%B6%80%EA%B5%AC%EB%8B%A8-%EB%AA%A9%EC%9A%B0%EC%B4%8C-%EC%82%B4%EC%BD%94%EA%B8%B0%ED%96%84-840g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dpYXOG5j?from=write",
+      "posted_at_utc": "2026-12-17T05:18:41+00:00",
+      "product_id": "5926216250",
+      "item_id": "19225410362",
+      "vendor_item_id": "86342058811",
+      "at": "2026-12-17T05:26:37.600122+00:00",
+      "run_id": "49983591880"
     }
   },
   "skipped_non_coupang": 3977,
