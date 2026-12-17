@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 101915,
-  "pending": [
-    {
-      "id": 101914,
-      "source_post_url": "https://t.me/jirum/101914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3sEQpr4",
-      "source_text": "4,980원 (아카라이브)\n메종블랑 사쉐방향제 소프트코튼 10g 8개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3sEQpr4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T01:00:26+00:00",
-      "title": "메종블랑 사쉐방향제 소프트코튼 10g 8개",
-      "sale_price_krw": 4980,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/h74RJhq72oMOhwWo4ozdjo8iDCD0tET9bPVN2CnojYu6hhypv6GFAgSWsU9TwcUTkpDVUxmkcgNJr8P5feEe6UHa8jBrx5N5x4vMasSu-i090BeVyFIGxwexGX0OJNmmNsEG0t3lLDfjSrDgk4cajuCWL3FfN9xgWNe3gBH9Ke-z8F14PEFCPjAON9blg6zDYFWQR8rj8zkSZICgO6meBY2B9LI--tOXJHPWXM3YHMVnnnRwU3sFxvYLfgJEtpFCNPI8KO0_tZ_iFzSEUJPdN7H1I-xMRyj2WU6s7QjhJKas1XohEGEH4suatf-p1W6NtpxrWN0Rw2125t88JEWAHQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3690,6 +3678,31 @@
       "at": "2026-12-17T00:54:50.498712+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 101914,
+      "source_post_url": "https://t.me/jirum/101914",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3sEQpr4",
+      "source_text": "4,980원 (아카라이브)\n메종블랑 사쉐방향제 소프트코튼 10g 8개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3sEQpr4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-17T01:00:26+00:00",
+      "title": "메종블랑 사쉐방향제 소프트코튼 10g 8개",
+      "sale_price_krw": 4980,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/h74RJhq72oMOhwWo4ozdjo8iDCD0tET9bPVN2CnojYu6hhypv6GFAgSWsU9TwcUTkpDVUxmkcgNJr8P5feEe6UHa8jBrx5N5x4vMasSu-i090BeVyFIGxwexGX0OJNmmNsEG0t3lLDfjSrDgk4cajuCWL3FfN9xgWNe3gBH9Ke-z8F14PEFCPjAON9blg6zDYFWQR8rj8zkSZICgO6meBY2B9LI--tOXJHPWXM3YHMVnnnRwU3sFxvYLfgJEtpFCNPI8KO0_tZ_iFzSEUJPdN7H1I-xMRyj2WU6s7QjhJKas1XohEGEH4suatf-p1W6NtpxrWN0Rw2125t88JEWAHQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797469654,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9685028667",
+          "item_id": "28963088762",
+          "vendor_item_id": "95893134411"
+        },
+        "run_id": "49946709323"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
