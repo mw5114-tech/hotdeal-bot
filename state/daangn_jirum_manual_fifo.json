@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102149,
-  "pending": [
-    {
-      "id": 102149,
-      "source_post_url": "https://t.me/jirum/102149",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/D5FNP2H",
-      "source_text": "👍대박 7,340원 (31.0% 할인)\n하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 2팩\n📌 가격 현황\n- 정상가: 10,638원\n- 할인: 3,298원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/D5FNP2H\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T11:06:59+00:00",
-      "title": "하림 자연실록 무항생제 인증 닭가슴살 (냉장), 400g, 2팩",
-      "sale_price_krw": 7340
-    }
-  ],
-  "in_flight": {
-    "id": 102149,
-    "status": "CLAIMED",
-    "run_id": "50038694325",
-    "at": "2026-12-17T11:08:52.316491+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2795,6 +2780,16 @@
       "vendor_item_id": "85193003619",
       "at": "2026-12-17T10:50:54.770278+00:00",
       "run_id": "50035458276"
+    },
+    "102149": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EC%9E%90%EC%97%B0%EC%8B%A4%EB%A1%9D-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4-%EB%83%89%EC%9E%A5-400g-2-35%ED%95%A0%EC%9D%B8-j8a9qvqA?from=write",
+      "posted_at_utc": "2026-12-17T11:06:59+00:00",
+      "product_id": "162464612",
+      "item_id": "2742822116",
+      "vendor_item_id": "70732857872",
+      "at": "2026-12-17T11:09:10.976693+00:00",
+      "run_id": "50038694325"
     }
   },
   "skipped_non_coupang": 4068,
