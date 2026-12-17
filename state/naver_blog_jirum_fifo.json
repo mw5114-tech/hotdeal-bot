@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102121,
-  "pending": [
-    {
-      "id": 102121,
-      "source_message_id": 102121,
-      "source_post_url": "https://t.me/jirum/102121",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xdxYpkQ",
-      "title": "멘토스 미니 레인보우 츄잉캔디, 1kg, 1개",
-      "source_text": "☆특가 6,970원 (29.0% 할인)\n멘토스 미니 레인보우 츄잉캔디, 1kg, 1개\n📌 가격 현황\n- 정상가: 9,817원\n- 할인: 2,847원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xdxYpkQ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6970,
-      "posted_at_utc": "2026-12-17T09:48:02+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8475,6 +8464,10 @@
     "102120": {
       "url": "https://blog.naver.com/mw5114/224520595564",
       "at": "2026-12-17T09:49:44.972179+00:00"
+    },
+    "102121": {
+      "url": "https://blog.naver.com/mw5114/224520596743",
+      "at": "2026-12-17T09:50:55.704130+00:00"
     }
   },
   "skipped": {
@@ -11417,12 +11410,7 @@
       "at": "2026-12-17T09:21:38.904107+00:00"
     }
   },
-  "in_flight": {
-    "id": 102121,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50024383395",
-    "at": "2026-12-17T09:50:05.308155+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
