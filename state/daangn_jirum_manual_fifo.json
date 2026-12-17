@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102169,
+  "last_scanned_id": 102172,
   "pending": [
     {
       "id": 102169,
@@ -13,6 +13,17 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/CZwTNyricKVoTuvSQJFFQsnAOTUJPXapTcfmlAJHsVBm1N84XQYsvQb9PeP8_UI9uBjouOmUWeZ0IwbbjVD1l4OYfz-ZyfbYGxhcnNZgYoVQfSfZSMEgRsJ7i7UnZqI1tXqjmv9p798yYd2VMdaTUBYjcabZOGhKDCiyLSd5gNejQx-dxvSyjD7_34vFU8zqP2nBq3D-a2DB9ay0-kqDKU_vltOBe77EkOvEjVAem_TSWdQ1u0NB9u8pTRFUT-wYL7jFZrPWXla-pRcHre9aBBm8S2vU14r0R-jYdM2aplnIh8xq2sTGxp3fxYzZJG0dLgGxfBYmeiJjqTCzlSHjQg.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 102172,
+      "source_post_url": "https://t.me/jirum/102172",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fbs9YCe",
+      "source_text": "14,940원 (뽐뿌)\n[11번가]제성상회 참기름 350ml 3병 (14,940원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fbs9YCe\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-17T12:22:32+00:00",
+      "title": "[11번가]제성상회 참기름 350ml 3병 (14,940원/무료)",
+      "sale_price_krw": 14940,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/n0-17u6WBj6pu8Y0BhSDGdi-uTzdl132hQ-oyicZTOJKpqGxKUOGzOrIus-CiTqvER8B-YKHLp8jPcVo9TO-IwgTI03GM1TsuMi8ilprmxsOM4lPJaCLnPumH2hqBccVeShAqQ02Z3V-qN-3qU7iBiHvipwmKSbKhw2NZFVbdXBUyMBW_PgO6E0IHstZQIQG3wGLSzd0vcwP2xwl7lQndxgUSdiS_WC_j8gUiJdyisO9Ktj-RcWrxzhdYoU-Y4-Tq9HeTon3jKumSyXrlLJtBMoqvNxaUoNHPlas3IVjSyCxY1Hk_Rp1cqxwfRZEEu8BbVu_Vs5kPPr35p0t2H95FQ.jpg"
     }
   ],
   "in_flight": null,
@@ -2865,7 +2876,7 @@
       "run_id": "50046402648"
     }
   },
-  "skipped_non_coupang": 4078,
+  "skipped_non_coupang": 4080,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
