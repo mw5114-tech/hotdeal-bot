@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102028,
-  "pending": [
-    {
-      "id": 102027,
-      "source_post_url": "https://t.me/jirum/102027",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qQfyNyo",
-      "source_text": "10,550원 (더쿠)\n[쿠팡] 매일바이오 무가당 저지방 그릭요거트, 400g, 4개 (10,550원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qQfyNyo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:22:30+00:00",
-      "title": "[쿠팡] 매일바이오 무가당 저지방 그릭요거트, 400g, 4개 (10,550원)",
-      "sale_price_krw": 10550,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Lj9qnTx_GM8b_-dqIbCVUHjCa624JJVyBppWqGdhL5Ws2kJD73fETrWUZXLbvbVXZKDBoqP0GiWpohfxwRBdQ_7HOSdIamFR78osjt3lq7sg9xGZ_uR8iedYRudIKOLDrfVHfxOxR_B1KsAh9aAkaTfhuc-WYuGIdW7N0xO7H_ZaczHsPkJG03TLzJNat_hHr4s5wp6SyIVs72CSgvhgMQFqqpK_HvF0HVpUddcUIuN0q0CWpYpTn9hLhA03vlgx73m8snQWC9lrrKXanTtWnWkGKxnb1wjWAPrDYnX20wDmjMJJUATHcybNAZATkyMTgTTK0Ym_lh9fqfL4a_0ADw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102027,
-    "status": "CLAIMED",
-    "run_id": "49991500555",
-    "at": "2026-12-17T06:24:10.043231+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2437,6 +2420,16 @@
       "vendor_item_id": "86717796477",
       "at": "2026-12-17T06:22:03.641430+00:00",
       "run_id": "49991211196"
+    },
+    "102027": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%A4%EC%9D%BC%EB%B0%94%EC%9D%B4%EC%98%A4-%EB%AC%B4%EA%B0%80%EB%8B%B9-%EC%A0%80%EC%A7%80%EB%B0%A9-%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8-400g-1%EA%B0%9C-dE3r89GA?from=write",
+      "posted_at_utc": "2026-12-17T06:22:30+00:00",
+      "product_id": "9414172505",
+      "item_id": "27973368791",
+      "vendor_item_id": "94931255307",
+      "at": "2026-12-17T06:24:27.953216+00:00",
+      "run_id": "49991500555"
     }
   },
   "skipped_non_coupang": 3986,
