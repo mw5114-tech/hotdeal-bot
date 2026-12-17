@@ -3,15 +3,6 @@
   "last_scanned_id": 102021,
   "pending": [
     {
-      "id": 102020,
-      "source_post_url": "https://t.me/jirum/102020",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7BmKh3s",
-      "source_text": "☆특가 3,520원\n하인즈 50% 지방을 줄인 마요네즈, 285ml, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7BmKh3s\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-17T06:09:32+00:00",
-      "title": "하인즈 50% 지방을 줄인 마요네즈, 285ml, 1개",
-      "sale_price_krw": 3520
-    },
-    {
       "id": 102021,
       "source_post_url": "https://t.me/jirum/102021",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/M2bJejR",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7980
     }
   ],
-  "in_flight": {
-    "id": 102020,
-    "status": "CLAIMED",
-    "run_id": "49989627527",
-    "at": "2026-12-17T06:11:29.881799+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2393,6 +2379,16 @@
       "item_id": "28155221542",
       "vendor_item_id": "95110437321",
       "at": "2026-12-17T06:10:56.576887+00:00",
+      "run_id": "49989627527"
+    },
+    "102020": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B8%EC%A6%88-50-%EC%A7%80%EB%B0%A9%EC%9D%84-%EC%A4%84%EC%9D%B8-%EB%A7%88%EC%9A%94%EB%84%A4%EC%A6%88-285ml-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PVpZy8Mj?from=write",
+      "posted_at_utc": "2026-12-17T06:09:32+00:00",
+      "product_id": "7868313052",
+      "item_id": "21487733894",
+      "vendor_item_id": "88541808251",
+      "at": "2026-12-17T06:11:52.444494+00:00",
       "run_id": "49989627527"
     }
   },
