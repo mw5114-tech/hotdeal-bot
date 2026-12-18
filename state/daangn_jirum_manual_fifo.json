@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102421,
-  "pending": [
-    {
-      "id": 102421,
-      "source_post_url": "https://t.me/jirum/102421",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WKFKE4K",
-      "source_text": "3,560원 (어미새)\n포카칩 어니언맛 4개 3560원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WKFKE4K\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T06:35:25+00:00",
-      "title": "포카칩 어니언맛 4개",
-      "sale_price_krw": 3560,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tAxKUijNzUx-GJjfF6w9Odpktz4IoBL95aZAS7uJCpaFHRYCXLP0exj0Ra5lvK2O-zB9au-o3_fXSZ2iD7jnFBWoKLZqu8TbY-S3qfeiKiYFKaib_pEtphs1UBzyVIUHCSkaaLR56AjAombBd0Ntq-GOtQnhA5RwYF7miC7GlOT7sPwu_JT_Dge3GglVr7L3ksJKJPCLsgRrO4rz_9mgRWcpq1PNTd1sMYTA1003hW_wPahg_jzVGEXmmB2nII4PGxsD6l2l2BoMrjsxwHzTJ49OBdylUQ3pOyEmolD2tsxieQgMNl1Xy-356En5qR1DfJD_mIN5kqhhpOXZ_vjfIw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102421,
-    "status": "CLAIMED",
-    "run_id": "50241290773",
-    "at": "2026-12-18T06:36:55.260515+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3757,6 +3740,16 @@
       "vendor_item_id": "85425799046",
       "at": "2026-12-18T06:26:52.455867+00:00",
       "run_id": "50239935969"
+    },
+    "102421": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%96%B4%EB%8B%88%EC%96%B8%EB%A7%9B-66g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dgxwY5pj?from=write",
+      "posted_at_utc": "2026-12-18T06:35:25+00:00",
+      "product_id": "948565",
+      "item_id": "20947130911",
+      "vendor_item_id": "3007881304",
+      "at": "2026-12-18T06:37:12.441089+00:00",
+      "run_id": "50241290773"
     }
   },
   "skipped_non_coupang": 4206,
