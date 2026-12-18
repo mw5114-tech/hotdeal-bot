@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102333,
-  "pending": [
-    {
-      "id": 102333,
-      "source_post_url": "https://t.me/jirum/102333",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ecPGcDP",
-      "source_text": "☆특가 6,480원\n아이시스 화이트캡 무라벨, 500ml*40개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ecPGcDP\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T02:06:08+00:00",
-      "title": "아이시스 화이트캡 무라벨, 500ml*40개",
-      "sale_price_krw": 6480
-    }
-  ],
-  "in_flight": {
-    "id": 102333,
-    "status": "CLAIMED",
-    "run_id": "50206684139",
-    "at": "2026-12-18T02:07:48.334712+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3385,6 +3370,16 @@
       "vendor_item_id": "3046762279",
       "at": "2026-12-18T02:05:35.172678+00:00",
       "run_id": "50206378661"
+    },
+    "102333": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9D%B4%EC%8B%9C%EC%8A%A4-%ED%99%94%EC%9D%B4%ED%8A%B8%EC%BA%A1-%EB%AC%B4%EB%9D%BC%EB%B2%A8-40%EA%B0%9C-500ml-40%ED%95%A0%EC%9D%B8-dGBkEw3P?from=write",
+      "posted_at_utc": "2026-12-18T02:06:08+00:00",
+      "product_id": "9741150627",
+      "item_id": "29400519123",
+      "vendor_item_id": "91213590376",
+      "at": "2026-12-18T02:08:08.821452+00:00",
+      "run_id": "50206684139"
     }
   },
   "skipped_non_coupang": 4165,
