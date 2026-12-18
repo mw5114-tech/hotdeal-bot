@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102337,
-  "pending": [],
+  "last_scanned_id": 102341,
+  "pending": [
+    {
+      "id": 102339,
+      "source_post_url": "https://t.me/jirum/102339",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8JufaPw",
+      "source_text": "☆특가 9,450원\n양키캔들 라지자 캔들, 클린코튼, 623g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8JufaPw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T02:28:25+00:00",
+      "title": "양키캔들 라지자 캔들, 클린코튼, 623g, 1개",
+      "sale_price_krw": 9450
+    },
+    {
+      "id": 102340,
+      "source_post_url": "https://t.me/jirum/102340",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/F4zngjz",
+      "source_text": "138,000원 (뽐뿌)\n[11번가]프롬비 스마트히트 부분가열 올스텐 가열식가습기 5L (138,000원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/F4zngjz\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T02:28:29+00:00",
+      "title": "[11번가]프롬비 스마트히트 부분가열 올스텐 가열식가습기 5L (138,000원/무료)",
+      "sale_price_krw": 138000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QejKb1DVVhb6JJYSZsqWRytHY0-5BHUJ5JLfNhPKjRepkjPum7i161clSZeKRn9R2_ElLTSMxqf_fVSPuFWYXhUyNnAmV7ZuNOdSzlOvA1jlzs1sGeE0Nn_fAaplvO39zZgYU6FI75axCdRUAqEi_9kM0-eVpV1qiRUzTbjpiUznARgu9iEXi8NXqx3dtjnWASPdIk3xbfPQbfEeqMFYeaduwJWmt9jl4txZr1fIeCKIEV34EPX3GXN4pp8EVwRq_7KGSx7X75NeFp0FsJKhuYweDvaXsYHUYQnPjvVCgE4AzCT84HFCV9a_iW_RXmorZfH_p0lhbwHCQRWUoBB5Lw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -564,7 +585,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3090,
+  "skipped_non_coupang": 3092,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
