@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102607,
-  "pending": [
-    {
-      "id": 102607,
-      "source_message_id": 102607,
-      "source_post_url": "https://t.me/jirum/102607",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4uNKebS",
-      "title": "빼빼로 아몬드, 37g, 3개",
-      "source_text": "3,960원 (어미새)\n빼빼로 아몬드, 37g, 3개 3,960원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4uNKebS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3960,
-      "posted_at_utc": "2026-12-18T15:46:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8951,6 +8940,10 @@
     "102597": {
       "url": "https://blog.naver.com/mw5114/224522267968",
       "at": "2026-12-18T15:50:00.592614+00:00"
+    },
+    "102607": {
+      "url": "https://blog.naver.com/mw5114/224522268897",
+      "at": "2026-12-18T15:51:32.025531+00:00"
     }
   },
   "skipped": {
@@ -12412,12 +12405,7 @@
       "at": "2026-12-18T15:50:38.936805+00:00"
     }
   },
-  "in_flight": {
-    "id": 102607,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50330427440",
-    "at": "2026-12-18T15:50:44.487948+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
