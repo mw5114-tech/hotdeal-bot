@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102343,
-  "pending": [
-    {
-      "id": 102343,
-      "source_post_url": "https://t.me/jirum/102343",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PJ4RTyf",
-      "source_text": "☆특가 14,100원\n삼양라면 오리지널 컵 65g, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PJ4RTyf\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T02:32:35+00:00",
-      "title": "삼양라면 오리지널 컵 65g, 24개",
-      "sale_price_krw": 14100
-    }
-  ],
-  "in_flight": {
-    "id": 102343,
-    "status": "CLAIMED",
-    "run_id": "50210328550",
-    "at": "2026-12-18T02:34:02.158321+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3405,6 +3390,16 @@
       "vendor_item_id": "73360594875",
       "at": "2026-12-18T02:30:29.366498+00:00",
       "run_id": "50209825549"
+    },
+    "102343": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91%EB%9D%BC%EB%A9%B4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%BB%B5-65g-24%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PMlMxQaA?from=write",
+      "posted_at_utc": "2026-12-18T02:32:35+00:00",
+      "product_id": "8167992982",
+      "item_id": "20474568737",
+      "vendor_item_id": "84994381787",
+      "at": "2026-12-18T02:34:24.328411+00:00",
+      "run_id": "50210328550"
     }
   },
   "skipped_non_coupang": 4172,
