@@ -16,7 +16,6 @@ on:
       - '.github/workflows/today-issue-naver.yml'
       - 'gh_only/today_issue_mirror.py'
       - 'test_today_issue_mirror.py'
-      - 'manual/today-issue-live-test-20261218-0940-retry3.txt'
 
 permissions:
   contents: read
@@ -24,9 +23,7 @@ permissions:
 jobs:
   validate:
     # Code pushes only run synthetic tests: no site access, secrets or posting.
-    if: >-
-      github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-      github.event.head_commit.message != 'test: mirror latest today issue once 20261218-0940-retry3'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 7
     steps:
@@ -68,35 +65,3 @@ jobs:
           python -m playwright install --with-deps --only-shell chromium
       - name: Mirror new public issues only
         run: python -m gh_only.today_issue_mirror "$ISSUE_MODE"
-
-
-  live-test-latest:
-    # A one-off owner-authorized live test. Generic code pushes cannot post.
-    if: >-
-      github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-      github.run_attempt == 1 &&
-      github.event.head_commit.message == 'test: mirror latest today issue once 20261218-0940-retry3'
-    runs-on: ubuntu-24.04
-    timeout-minutes: 12
-    permissions:
-      contents: write
-    concurrency:
-      group: naver-blog-jirum-state-and-publisher
-      cancel-in-progress: false
-    env:
-      GH_STATE_TOKEN: ${{ github.token }}
-      NAVER_BLOG_STORAGE_STATE_JSON: ${{ secrets.NAVER_BLOG_STORAGE_STATE_JSON }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - run: |
-          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
-          python -m playwright install --with-deps --only-shell chromium
-      - name: Validate synthetic tests before live test
-        run: python -m unittest -v test_today_issue_mirror.py
-      - name: Publish only the latest issue once
-        run: python -m gh_only.today_issue_mirror latest-test
