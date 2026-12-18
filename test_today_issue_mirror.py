@@ -2,6 +2,9 @@
 import os
 import shutil
 import unittest
+from unittest.mock import patch
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from gh_only import today_issue_mirror as m
 
@@ -19,6 +22,42 @@ class LogicTests(unittest.TestCase):
         self.assertEqual(m.pending_rows(rows,"Efgh5678"),[])
         with self.assertRaisesRegex(RuntimeError,"NO_BACKFILL"):
             m.pending_rows(rows,"Gone1234")
+
+    def test_latest_test_one_shot_guard(self):
+        import json
+        with TemporaryDirectory() as directory:
+            event = Path(directory) / "event.json"
+            marker = Path(directory) / "marker.txt"
+            event.write_text(json.dumps({"head_commit":{"message":m.TEST_MESSAGE,"id":"fixed-sha"}}))
+            marker.write_text(m.TEST_MESSAGE)
+            env={"GITHUB_ACTIONS":"true","GITHUB_EVENT_NAME":"push",
+                 "GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1",
+                 "GITHUB_EVENT_PATH":str(event),"GITHUB_SHA":"fixed-sha"}
+            with patch.dict(os.environ,env,clear=True),patch.object(m,"TEST_MARKER",str(marker)):
+                self.assertTrue(m.authorized_latest_test())
+                with patch.dict(os.environ,{"GITHUB_RUN_ATTEMPT":"2"}):
+                    self.assertFalse(m.authorized_latest_test())
+                marker.write_text("other")
+                self.assertFalse(m.authorized_latest_test())
+
+    def test_test_receipt_preserves_watermark_and_normal_skip(self):
+        class MemoryStore(m.Store):
+            def __init__(self):
+                self.data={"schema":1,"head":"Abcd1234","inflight":None,"receipts":[]}
+            def read(self):
+                import copy
+                return copy.deepcopy(self.data),"sha"
+            def write(self,state,sha,message):
+                m.validate_state(state)
+                self.data=state
+        store=MemoryStore()
+        store.claim("Efgh5678","Abcd1234")
+        store.finish_latest_test("Efgh5678","Abcd1234","https://blog.naver.com/mw5114/123456789")
+        self.assertEqual(store.data["head"],"Abcd1234")
+        self.assertTrue(m.published_receipt(store.data,"Efgh5678"))
+        store.advance("Efgh5678","Abcd1234",already_published=True)
+        self.assertEqual(store.data["head"],"Efgh5678")
+        self.assertEqual(len(store.data["receipts"]),1)
 
     def test_url_allowlists(self):
         for url in ("https://evil.example/f97o44/posts/name-Abcd1234",
