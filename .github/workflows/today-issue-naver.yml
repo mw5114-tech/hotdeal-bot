@@ -16,7 +16,7 @@ on:
       - '.github/workflows/today-issue-naver.yml'
       - 'gh_only/today_issue_mirror.py'
       - 'test_today_issue_mirror.py'
-      - 'manual/today-issue-live-test-20261218-0940-retry1.txt'
+      - 'manual/today-issue-live-test-20261218-0940-retry2.txt'
 
 permissions:
   contents: read
@@ -26,7 +26,7 @@ jobs:
     # Code pushes only run synthetic tests: no site access, secrets or posting.
     if: >-
       github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-      github.event.head_commit.message != 'test: mirror latest today issue once 20261218-0940-retry1'
+      github.event.head_commit.message != 'test: mirror latest today issue once 20261218-0940-retry2'
     runs-on: ubuntu-24.04
     timeout-minutes: 7
     steps:
@@ -75,7 +75,7 @@ jobs:
     if: >-
       github.event_name == 'push' && github.ref == 'refs/heads/main' &&
       github.run_attempt == 1 &&
-      github.event.head_commit.message == 'test: mirror latest today issue once 20261218-0940-retry1'
+      github.event.head_commit.message == 'test: mirror latest today issue once 20261218-0940-retry2'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     permissions:
