@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102505,
-  "pending": [
-    {
-      "id": 102505,
-      "source_post_url": "https://t.me/jirum/102505",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TsAzizF",
-      "source_text": "7,310원 (FM코리아)\n[쿠팡] 백설 저당 매실청, 645g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TsAzizF\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T10:39:36+00:00",
-      "title": "[쿠팡] 백설 저당 매실청, 645g, 1개",
-      "sale_price_krw": 7310,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/L7rAnO5U2AYf3r8g6JsixqMFOkjQo8vZp2tGXyLapja8Fs6Db1l2ewTJnVTuEuaXnRH0NXV54XbeAD-CcELscHsJtSAGn88M5e2oyiCZgQh2TtLRaxxkyPnB0xIfdFkFtNQj_cWyVri3By6VAYtsGg9_ShpD1LL56rbweliMmN8UKhSZWXt-ZRFuw92h6Wm9Cm3-jrXD1gpNYvYJk2sU9jcnUBB95_UkkNNQAlBXSX88Dslm_KLspE0ffY08gn5VFZYqN0RIYz6piSeQzyWArWvhrBK4WOYJ4T2vjxUnBsc-1eFqt9wQ5hrh9CQoYF_27lnhcXDQVXXvQcCq0mGy7Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102505,
-    "status": "CLAIMED",
-    "run_id": "50278184095",
-    "at": "2026-12-18T10:41:26.965813+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3957,6 +3940,16 @@
       "vendor_item_id": "87403314768",
       "at": "2026-12-18T09:55:10.090825+00:00",
       "run_id": "50270544280"
+    },
+    "102505": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B1%EC%84%A4-%EC%A0%80%EB%8B%B9-%EB%A7%A4%EC%8B%A4%EC%B2%AD-645g-1%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dDW8KKVP?from=write",
+      "posted_at_utc": "2026-12-18T10:39:36+00:00",
+      "product_id": "9546616746",
+      "item_id": "28481209737",
+      "vendor_item_id": "95431344368",
+      "at": "2026-12-18T10:41:46.241887+00:00",
+      "run_id": "50278184095"
     }
   },
   "skipped_non_coupang": 4252,
