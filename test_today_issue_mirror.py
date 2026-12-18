@@ -5,10 +5,98 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from datetime import datetime, timezone
 
 from gh_only import today_issue_mirror as m
 
+class MemoryIssueStore(m.Store):
+    def __init__(self, receipts=None):
+        self.data={"schema":1,"head":"Head1234","inflight":None,"receipts":receipts or []}
+    def read(self):
+        import copy
+        return copy.deepcopy(self.data),"sha"
+    def write(self,state,sha,message):
+        m.validate_state(state)
+        self.data=state
+
+
 class LogicTests(unittest.TestCase):
+    def test_kst_publication_freshness(self):
+        now=datetime(2026,12,18,9,30,tzinfo=timezone.utc)
+        self.assertEqual(m.publication_day_verdict({"exact":["2026-12-18T01:00:00+09:00"]},now),"today")
+        self.assertEqual(m.publication_day_verdict({"exact":["2026-12-17T23:59:59+09:00"]},now),"older")
+        self.assertEqual(m.publication_day_verdict({"labels":["사직동","인증 31회","11분 전"]},now),"today")
+        self.assertEqual(m.publication_day_verdict({"labels":["1일 전"]},now),"older")
+        self.assertEqual(m.publication_day_verdict({"labels":["2026.12.17."]},now),"older")
+        self.assertEqual(m.publication_day_verdict({"labels":["작성자"]},now),"unknown")
+        after_midnight=datetime(2026,12,18,15,0,20,tzinfo=timezone.utc)
+        self.assertEqual(m.publication_day_verdict({"labels":["방금 전"]},after_midnight),"unknown")
+        self.assertEqual(m.publication_day_verdict({"exact":["2026-12-18T14:59:59Z"]},after_midnight),"older")
+        self.assertEqual(m.publication_day_verdict({"exact":["2026-12-18T15:00:10Z"]},after_midnight),"today")
+        self.assertEqual(m.publication_day_verdict({"labels":["10초 전"]},after_midnight),"today")
+        self.assertEqual(m.publication_day_verdict({"labels":["1분 전"]},after_midnight),"older")
+
+    def test_latest_window_discards_older_and_respects_remaining_slot(self):
+        queue=[{"id":i} for i in ["OldA1234","OldB1234","NewA1234","NewB1234"]]
+        store=MemoryIssueStore()
+        discarded,selected=m.split_latest(queue,store.data,2)
+        self.assertEqual([r["id"] for r in discarded],["OldA1234","OldB1234"])
+        self.assertEqual([r["id"] for r in selected],["NewA1234","NewB1234"])
+        discarded,selected=m.split_latest(queue,store.data,1)
+        self.assertEqual([r["id"] for r in selected],["NewB1234"])
+
+    def test_full_quota_discards_every_pending_without_editor(self):
+        queue=[{"id":"NewA1234"},{"id":"NewB1234"}]
+        store=MemoryIssueStore()
+        with patch.object(m,"remaining_quota_slots",return_value=0), \
+             patch.object(m,"read_article") as read,patch.object(m,"publish_article") as publish:
+            m.run_newest_issues(store,None,None,queue,store.data)
+        read.assert_not_called()
+        publish.assert_not_called()
+        self.assertEqual(store.data["head"],"NewB1234")
+        self.assertEqual([r["status"] for r in store.data["receipts"]],
+                         ["SKIPPED_DAILY_QUOTA","SKIPPED_DAILY_QUOTA"])
+        self.assertIsNone(store.data["inflight"])
+
+    def test_normal_run_only_latest_two_and_never_restore_old_prefix(self):
+        store=MemoryIssueStore()
+        queue=[{"id":i} for i in ["OldA1234","OldB1234","NewA1234","NewB1234"]]
+        def simulate_publish(browser,article,claim,**kw):
+            claim()
+            return "https://blog.naver.com/mw5114/123456789"
+        with patch.object(m,"remaining_quota_slots",return_value=3), \
+             patch.object(m,"read_article",return_value={"title":"test"}) as read, \
+             patch.object(m,"download_images"), \
+             patch.object(m,"publish_article",side_effect=simulate_publish) as publish:
+            m.run_newest_issues(store,None,None,queue,store.data)
+        self.assertEqual(publish.call_count,2)
+        self.assertEqual([c.args[1]["id"] for c in read.call_args_list],["NewA1234","NewB1234"])
+        self.assertEqual(store.data["head"],"NewB1234")
+        self.assertEqual([r["status"] for r in store.data["receipts"]],
+                         ["SKIPPED_NOT_LATEST","SKIPPED_NOT_LATEST","PUBLISHED","PUBLISHED"])
+
+    def test_prior_day_and_unconfirmed_date_are_dropped_without_publication(self):
+        store=MemoryIssueStore()
+        queue=[{"id":"NewA1234"},{"id":"NewB1234"}]
+        with patch.object(m,"remaining_quota_slots",return_value=2), \
+             patch.object(m,"read_article",side_effect=[m.IssueDiscard("SKIPPED_OLD_KST_DAY"),
+                    m.IssueDiscard("SKIPPED_UNVERIFIED_PUBLICATION_TIME")]), \
+             patch.object(m,"publish_article") as publish:
+            m.run_newest_issues(store,None,None,queue,store.data)
+        publish.assert_not_called()
+        self.assertEqual(store.data["head"],"NewB1234")
+        self.assertEqual([r["status"] for r in store.data["receipts"]],
+                         ["SKIPPED_OLD_KST_DAY","SKIPPED_UNVERIFIED_PUBLICATION_TIME"])
+
+    def test_discard_does_not_clear_uncertain_publication_or_receipt(self):
+        receipt={"id":"NewA1234","status":"PUBLISHED","url":"https://blog.naver.com/mw5114/123456789"}
+        store=MemoryIssueStore([receipt])
+        store.discard_rows([{"id":"NewA1234"},{"id":"NewB1234"}],"Head1234","SKIPPED_DAILY_QUOTA")
+        self.assertEqual(store.data["receipts"][0],receipt)
+        store.claim("NewC1234","NewB1234")
+        with self.assertRaisesRegex(RuntimeError,"CLAIMED"):
+            store.discard_rows([{"id":"NewC1234"}],"NewB1234","SKIPPED_DAILY_QUOTA")
+
     def test_board_filters_and_oldest_first(self):
         rows = m.board_rows([
             {"href":"/f97o44/posts/old-pinned-Abcd1234","text":"오늘의 이슈\n·\n고정됨\n고정글"},
@@ -136,6 +224,18 @@ class BrowserFixtureTests(unittest.TestCase):
         self.assertEqual([b["kind"] for b in article["blocks"]],["text","image","text"])
         self.assertEqual(article["blocks"][0]["text"],"첫 문단 강조")
         self.assertTrue(article["blocks"][0]["runs"][1]["bold"])
+
+    def test_publication_timestamp_dom_scope(self):
+        self.page.set_content("""
+        <meta property="article:published_time" content="2026-12-18T09:01:00+09:00">
+        <main><div><div><span>부산정보통</span><span>11분 전</span></div>
+        <div><h1>테스트</h1><div class="article-body">본문</div></div>
+        <div><time datetime="2025-01-01">댓글 날짜</time></div>
+        </div></main>""")
+        proof=self.page.evaluate(m.PUBLICATION_TIME_JS)
+        self.assertEqual(proof["exact"],["2026-12-18T09:01:00+09:00"])
+        self.assertIn("11분 전",proof["labels"])
+        self.assertNotIn("댓글 날짜",proof["labels"])
 
     def test_publish_category_and_public_gate(self):
         self.page.set_content("""
