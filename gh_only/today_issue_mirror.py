@@ -32,6 +32,8 @@ MAX_POSTS = 3
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
+TEST_MARKER = "manual/today-issue-live-test-20261218-0940.txt"
+TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940"
 ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
 
 
@@ -142,11 +144,20 @@ class Store:
                              "claimed_at": datetime.now(timezone.utc).isoformat()}
         self.write(state, sha, "state: claim today issue before final publish")
 
-    def advance(self, ident, previous_head, *, url=None, skipped=False):
+    def advance(self, ident, previous_head, *, url=None, skipped=False, already_published=False):
         state, sha = self.read()
         if state["head"] != previous_head:
             raise RuntimeError("ISSUE_STATE_HEAD_CHANGED")
         flight = state.get("inflight")
+        if already_published:
+            if flight is not None or not any(
+                r.get("id") == ident and r.get("status") == "PUBLISHED"
+                for r in state["receipts"]
+            ):
+                raise RuntimeError("ISSUE_EXISTING_RECEIPT_NOT_VERIFIED")
+            state["head"] = ident
+            self.write(state, sha, "state: advance over previously mirrored issue")
+            return
         if skipped:
             if flight is not None:
                 raise RuntimeError("ISSUE_CANNOT_SKIP_CLAIMED_POST")
@@ -160,6 +171,22 @@ class Store:
              **({"url": url} if url else {})}
         ])[-200:]
         self.write(state, sha, "state: checkpoint today issue")
+
+    def finish_latest_test(self, ident, previous_head, url):
+        """Do not move the FIFO watermark past older pending issues."""
+        state, sha = self.read()
+        flight = state.get("inflight")
+        if (state["head"] != previous_head or not flight or flight["id"] != ident
+                or not re.fullmatch(r"https://blog\.naver\.com/mw5114/\d{8,18}", url or "")):
+            raise RuntimeError("ISSUE_LIVE_TEST_RECEIPT_INVALID")
+        if any(r.get("id") == ident and r.get("status") == "PUBLISHED"
+               for r in state["receipts"]):
+            raise RuntimeError("ISSUE_LIVE_TEST_ALREADY_PUBLISHED")
+        state["inflight"] = None
+        state["receipts"] = (state["receipts"] + [
+            {"id": ident, "status": "PUBLISHED", "url": url, "latest_test": True}
+        ])[-200:]
+        self.write(state, sha, "state: verified latest issue test receipt")
 
 
 BOARD_JS = """() => Array.from(document.querySelectorAll(
@@ -223,11 +250,23 @@ ARTICLE_JS = r"""() => {
 }"""
 
 
-def fetch_board(page, head):
+def open_board(page):
     res = page.goto(BOARD_URL, wait_until="domcontentloaded", timeout=35000)
     if not res or res.status != 200 or unquote(urlsplit(page.url).path) != BOARD_PATH:
         raise RuntimeError("ISSUE_BOARD_ACCESS_FAILED")
     page.locator("a.block.group[href^='/f97o44/posts/']").first.wait_for(timeout=15000)
+
+
+def latest_row(page):
+    open_board(page)
+    rows = board_rows(page.evaluate(BOARD_JS))
+    if not rows:
+        raise RuntimeError("ISSUE_NO_NONPINNED_POSTS")
+    return rows[0]
+
+
+def fetch_board(page, head):
+    open_board(page)
     for page_index in range(MAX_PAGES + 1):
         rows = board_rows(page.evaluate(BOARD_JS))
         if head in {r["id"] for r in rows}:
@@ -609,6 +648,28 @@ def publish_article(browser, article, claim):
         context.close()
 
 
+def authorized_latest_test():
+    """Permit exactly the owner-requested one-off marker; no ordinary push."""
+    if (os.getenv("GITHUB_ACTIONS") != "true"
+            or os.getenv("GITHUB_EVENT_NAME") != "push"
+            or os.getenv("GITHUB_REF") != "refs/heads/main"
+            or os.getenv("GITHUB_RUN_ATTEMPT") != "1"):
+        return False
+    try:
+        event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+        commit = event["head_commit"]
+        return (commit.get("message") == TEST_MESSAGE
+                and commit.get("id") == os.getenv("GITHUB_SHA")
+                and Path(TEST_MARKER).read_text().strip() == TEST_MESSAGE)
+    except (KeyError, OSError, ValueError, TypeError):
+        return False
+
+
+def published_receipt(state, ident):
+    return next((r for r in state["receipts"]
+                 if r.get("id") == ident and r.get("status") == "PUBLISHED"), None)
+
+
 def run(mode):
     from playwright.sync_api import sync_playwright
     store=Store()
@@ -616,6 +677,8 @@ def run(mode):
     head=state["head"]
     if state.get("inflight"):
         raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    if mode=="latest-test" and not authorized_latest_test():
+        raise RuntimeError("ISSUE_LIVE_TEST_MARKER_NOT_AUTHORIZED")
     if mode=="publish" and (
         os.getenv("GITHUB_ACTIONS")!="true" or os.getenv("GITHUB_EVENT_NAME")!="workflow_dispatch"
         or os.getenv("GITHUB_REF")!="refs/heads/main" or os.getenv("GITHUB_RUN_ATTEMPT")!="1"
@@ -626,12 +689,36 @@ def run(mode):
         try:
             source=browser.new_context(locale="ko-KR")
             page=source.new_page()
+            if mode=="latest-test":
+                row=latest_row(page)
+                print("ISSUE_LIVE_TEST_LATEST_ID="+row["id"])
+                receipt=published_receipt(state,row["id"])
+                if receipt:
+                    print("ISSUE_LIVE_TEST_ALREADY_PUBLISHED "+receipt["url"])
+                    return
+                article=read_article(page,row)
+                if article is None:
+                    raise RuntimeError("ISSUE_LATEST_AUTHOR_NOT_OWNER")
+                print("ISSUE_LIVE_TEST_SOURCE_VERIFIED photos="+str(
+                    sum(b["kind"]=="image" for b in article["blocks"])))
+                with tempfile.TemporaryDirectory(prefix="today-issue-test-") as directory:
+                    download_images(article,directory)
+                    url=publish_article(browser,article,
+                        lambda: store.claim(row["id"],head))
+                    store.finish_latest_test(row["id"],head,url)
+                print("ISSUE_LIVE_TEST_PUBLISHED "+url)
+                return
             queue=fetch_board(page,head)
             print(f"ISSUE_PENDING={len(queue)}")
             if mode=="check":
                 print("ISSUE_CHECK_ONLY_NO_NAVER_NO_STATE_WRITE")
                 return
             for row in queue[:MAX_POSTS]:
+                if published_receipt(state,row["id"]):
+                    store.advance(row["id"],head,already_published=True)
+                    head=row["id"]
+                    print("ISSUE_SKIPPED_PREVIOUSLY_PUBLISHED")
+                    continue
                 article=read_article(page,row)
                 if article is None:
                     store.advance(row["id"],head,skipped=True)
@@ -652,7 +739,7 @@ def run(mode):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("mode",choices=["check","publish"])
+    parser.add_argument("mode",choices=["check","publish","latest-test"])
     args=parser.parse_args()
     try:
         run(args.mode)
