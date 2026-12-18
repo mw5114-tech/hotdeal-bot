@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102569,
-  "pending": [
-    {
-      "id": 102569,
-      "source_post_url": "https://t.me/jirum/102569",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W2YWJhF",
-      "source_text": "❤️초대박 99,900원 (44.0% 할인)\n로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상\n📌 가격 현황\n- 정상가: 178,393원\n- 할인: 78,493원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W2YWJhF\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T13:49:24+00:00",
-      "title": "로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상",
-      "sale_price_krw": 99900
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5616,6 +5606,29 @@
       "at": "2026-12-18T13:29:36.697597+00:00"
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 102569,
+      "source_post_url": "https://t.me/jirum/102569",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W2YWJhF",
+      "source_text": "❤️초대박 99,900원 (44.0% 할인)\n로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상\n📌 가격 현황\n- 정상가: 178,393원\n- 할인: 78,493원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W2YWJhF\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T13:49:24+00:00",
+      "title": "로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상",
+      "sale_price_krw": 99900,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797602229,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7598149343",
+          "item_id": "18215277296",
+          "vendor_item_id": "85363182106"
+        },
+        "run_id": "50308836682"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "archived_through_id": 99989
 }
