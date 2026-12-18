@@ -14,7 +14,7 @@ import json
 import os
 import re
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 from urllib import request
 from urllib.parse import unquote, urljoin, urlsplit
@@ -28,7 +28,9 @@ AUTHOR = "부산정보통"
 CATEGORY = "오늘의 이슈"
 STATE_PATH = "state/today_issue_naver_mirror.json"
 IMAGE_HOST = "img.kr.gcp-karroter.net"
-MAX_POSTS = 3
+MAX_POSTS = 2
+KST = timezone(timedelta(hours=9))
+DISCARD_STATUSES = {"SKIPPED_DAILY_QUOTA", "SKIPPED_NOT_LATEST", "SKIPPED_OLD_KST_DAY", "SKIPPED_UNVERIFIED_PUBLICATION_TIME"}
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
@@ -171,6 +173,33 @@ class Store:
              **({"url": url} if url else {})}
         ])[-200:]
         self.write(state, sha, "state: checkpoint today issue")
+
+    def discard_rows(self, rows, previous_head, status):
+        """Advance the source watermark; never delete original café posts.
+
+        Only unclaimed rows may be skipped. Preserve prior publication receipts,
+        including the one-off test, rather than replacing them with skip marks.
+        """
+        if not rows:
+            return previous_head
+        if status not in DISCARD_STATUSES:
+            raise RuntimeError("ISSUE_DISCARD_STATUS_INVALID")
+        ids = [r["id"] for r in rows]
+        if (len(set(ids)) != len(ids) or previous_head in ids
+                or any(not ID_RE.fullmatch(i) for i in ids)):
+            raise RuntimeError("ISSUE_DISCARD_ROWS_INVALID")
+        state, sha = self.read()
+        if state["head"] != previous_head or state.get("inflight"):
+            raise RuntimeError("ISSUE_DISCARD_STATE_CHANGED_OR_CLAIMED")
+        known = {r.get("id") for r in state["receipts"]}
+        for ident in ids:
+            if ident not in known:
+                state["receipts"].append({"id": ident, "status": status})
+        state["receipts"] = state["receipts"][-200:]
+        state["head"] = ids[-1]
+        self.write(state, sha, "state: discard today issue queue " + status + " [skip ci]")
+        print("ISSUE_DISCARDED count="+str(len(ids))+" reason="+status)
+        return ids[-1]
 
     def finish_latest_test(self, ident, previous_head, url):
         """Do not move the FIFO watermark past older pending issues."""
@@ -332,7 +361,125 @@ def validate_article(article):
     return article
 
 
-def read_article(page, row):
+PUBLICATION_TIME_JS = r"""() => {
+    const h=document.querySelector('main h1');
+    const header=h?.parentElement?.parentElement?.firstElementChild;
+    if (!header) return {exact:[],labels:[]};
+    const exact=[...header.querySelectorAll('time[datetime]')].map(e=>e.getAttribute('datetime'));
+    for(const e of document.querySelectorAll('meta[property="article:published_time"],meta[name="article:published_time"],meta[itemprop="datePublished"]')) {
+      if(e.content)exact.push(e.content);
+    }
+    // Only publication timestamps on article-like structured data belonging to
+    // this detail page, never dateModified or a related article timestamp.
+    function collect(node) {
+      if(Array.isArray(node)){for(const n of node)collect(n);return;}
+      if(!node||typeof node!=='object')return;
+      const types=[node['@type']].flat();
+      if(types.some(t=>['Article','NewsArticle','BlogPosting','DiscussionForumPosting','SocialMediaPosting'].includes(t))
+         && typeof node.datePublished==='string'){
+        const u=node.url || (typeof node.mainEntityOfPage==='string'?node.mainEntityOfPage:node.mainEntityOfPage?.['@id']);
+        if(!u || (typeof u==='string' && decodeURI(new URL(u,location.href).pathname)===decodeURI(location.pathname)))
+          exact.push(node.datePublished);
+      }
+      if(node['@graph'])collect(node['@graph']);
+    }
+    for(const script of document.querySelectorAll('script[type="application/ld+json"]')){
+      try{collect(JSON.parse(script.textContent));}catch(_){}
+    }
+    const labels=[...header.querySelectorAll('span, time')].filter(e=>e.children.length===0&&e.getClientRects().length)
+       .map(e=>e.innerText.trim()).filter(Boolean);
+    return {exact:[...new Set(exact.filter(Boolean))],labels:[...new Set(labels)]};
+}"""
+
+
+def kst_day(now=None):
+    return (now or datetime.now(timezone.utc)).astimezone(KST).date().isoformat()
+
+
+def publication_day_verdict(proof, now=None):
+    """Return today/older/unknown from an article publication timestamp.
+
+    Absolute ISO timestamps take priority. A rounded relative label is only
+    accepted when its entire possible age interval falls inside today's KST
+    date. Around midnight uncertain labels fail closed instead of replaying
+    yesterday's content.
+    """
+    now = now or datetime.now(timezone.utc)
+    today = now.astimezone(KST).date()
+    exact_days = set()
+    for value in proof.get("exact", []):
+        if not isinstance(value, str):
+            continue
+        try:
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}",value):
+                d=date.fromisoformat(value)
+            else:
+                dt=datetime.fromisoformat(value.replace("Z","+00:00"))
+                if dt.tzinfo is None or dt>now+timedelta(minutes=5):
+                    continue
+                d=dt.astimezone(KST).date()
+            exact_days.add(d)
+        except (ValueError, TypeError, OverflowError):
+            continue
+    if exact_days:
+        if len(exact_days)!=1:
+            return "unknown"
+        d=next(iter(exact_days))
+        return "today" if d==today else ("older" if d<today else "unknown")
+
+    verdicts=set()
+    for value in proof.get("labels", []):
+        if not isinstance(value,str):
+            continue
+        label="".join(value.split())
+        if label in ("어제","그저께") or re.fullmatch(r"\d+(일|주|개월|년)전",label):
+            verdicts.add("older")
+            continue
+        match=re.fullmatch(r"(\d{4})년?(?:[-./])?(\d{1,2})월?(?:[-./])?(\d{1,2})일?\.?",label)
+        if match and any(c in label for c in "년월일-./"):
+            try:
+                d=date(*map(int,match.groups()))
+                verdicts.add("today" if d==today else ("older" if d<today else "unknown"))
+            except ValueError:
+                pass
+            continue
+        if label in ("오늘","오늘작성"):
+            verdicts.add("today")
+            continue
+        unit=re.fullmatch(r"(\d+)(초|분|시간)전",label)
+        if label in ("방금전","방금"):
+            low,high=0,60
+        elif unit:
+            n=int(unit.group(1))
+            if n>100000:
+                continue
+            seconds={"초":1,"분":60,"시간":3600}[unit.group(2)]
+            low,high=n*seconds,(n+1)*seconds
+        else:
+            continue
+        earliest=(now-timedelta(seconds=high)).astimezone(KST).date()
+        latest=(now-timedelta(seconds=low)).astimezone(KST).date()
+        verdicts.add("today" if earliest==today and latest==today
+                     else ("older" if latest<today else "unknown"))
+    return next(iter(verdicts)) if len(verdicts)==1 else "unknown"
+
+
+class IssueDiscard(RuntimeError):
+    def __init__(self,status):
+        self.status=status
+        super().__init__(status)
+
+
+class IssueDayChanged(RuntimeError):
+    pass
+
+
+def source_time_verdict(page):
+    proof=page.evaluate(PUBLICATION_TIME_JS)
+    return publication_day_verdict(proof)
+
+
+def read_article(page, row, *, expected_day=None):
     res = page.goto(row["url"], wait_until="domcontentloaded", timeout=35000)
     if not res or res.status != 200 or post_id(page.url) != row["id"]:
         raise RuntimeError("ISSUE_POST_ACCESS_FAILED")
@@ -343,6 +490,20 @@ def read_article(page, row):
     # evidence after a short hydration wait.
     if row.get("board") != BOARD_PATH:
         raise RuntimeError("ISSUE_LISTING_BOARD_NOT_VERIFIED")
+    if expected_day is not None:
+        if expected_day != kst_day():
+            raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
+        verdict=source_time_verdict(page)
+        if verdict=="unknown":
+            # Detail metadata/labels can mount just after the article body.
+            page.wait_for_timeout(1000)
+            verdict=source_time_verdict(page)
+        print("ISSUE_SOURCE_PUBLICATION_DAY="+verdict)
+        if expected_day != kst_day():
+            raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
+        if verdict!="today":
+            raise IssueDiscard("SKIPPED_OLD_KST_DAY" if verdict=="older"
+                               else "SKIPPED_UNVERIFIED_PUBLICATION_TIME")
     try:
         page.wait_for_function(
             """() => [...document.querySelectorAll('[aria-label="Breadcrumb" i] a')]
@@ -683,7 +844,7 @@ def dismiss_known_draft_popup(page):
     raise RuntimeError("ISSUE_NAVER_DRAFT_ALERT_NOT_DISMISSED")
 
 
-def publish_article(browser, article, claim):
+def publish_article(browser, article, claim, *, expected_day=None):
     from gh_only import naver_daily_quota as quota
     from gh_only.naver_blog_deal_publisher import (
         open_editor_before_submit, section_empty, apply_verified_title, _exact_editor_title,
@@ -692,6 +853,8 @@ def publish_article(browser, article, claim):
         safely_parse_state, get_editor_frame, wait_for_publication_receipt,
         _post_receipts_in_open_pages, _publish_diagnostics, NaverPublicationUncertain,
     )
+    if expected_day is not None and expected_day != kst_day():
+        raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
     if not quota.can_publish():
         raise quota.NaverDailyQuotaReached()
     context=browser.new_context(
@@ -757,7 +920,11 @@ def publish_article(browser, article, claim):
         if exact_category_button(frame).inner_text().strip()!=CATEGORY:
             raise RuntimeError("ISSUE_NAVER_CATEGORY_CHANGED")
         previous_numbers=_post_receipts_in_open_pages(page)
+        if expected_day is not None and expected_day != kst_day():
+            raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
         quota.reserve()
+        if expected_day is not None and expected_day != kst_day():
+            raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
         claim()  # Persist a claim BEFORE the only final publish click.
         try:
             confirms[0].click(timeout=7000)
@@ -796,6 +963,94 @@ def published_receipt(state, ident):
                  if r.get("id") == ident and r.get("status") == "PUBLISHED"), None)
 
 
+def remaining_quota_slots(quota, expected_day):
+    """Read the existing shared ledger, without changing hotdeal behavior."""
+    if expected_day!=kst_day():
+        raise IssueDayChanged("ISSUE_KST_DAY_CHANGED_NO_PUBLISH")
+    if not quota.enabled():
+        raise RuntimeError("ISSUE_QUOTA_LEDGER_REQUIRED")
+    row,_=quota._read()
+    normalized_ledger=quota.normalized(row,expected_day)
+    if normalized_ledger["blocked"]:
+        return 0
+    return max(0,quota.DAILY_LIMIT-normalized_ledger["used"])
+
+
+def split_latest(queue,state,limit):
+    """Choose at most the newest limit unseen IDs; discard the older prefix."""
+    if not 0<=limit<=MAX_POSTS:
+        raise ValueError("ISSUE_LATEST_LIMIT_INVALID")
+    known={r.get("id") for r in state["receipts"]}
+    unseen=[i for i,row in enumerate(queue) if row["id"] not in known]
+    if not unseen or limit==0:
+        return queue,[]
+    first=unseen[max(0,len(unseen)-limit)]
+    return queue[:first],queue[first:]
+
+
+def run_newest_issues(store,browser,page,queue,state):
+    from gh_only import naver_daily_quota as quota
+    head=state["head"]
+    if not queue:
+        print("ISSUE_RUN_COMPLETE_NO_NEW_POST")
+        return
+    day=kst_day()
+    try:
+        slots=remaining_quota_slots(quota,day)
+        if slots==0:
+            store.discard_rows(queue,head,"SKIPPED_DAILY_QUOTA")
+            print("ISSUE_DAILY_QUOTA_REACHED_DISCARDED_NO_RETRY")
+            return
+        discarded,selected=split_latest(queue,state,min(MAX_POSTS,slots))
+        head=store.discard_rows(discarded,head,"SKIPPED_NOT_LATEST")
+        for index,row in enumerate(selected):
+            if remaining_quota_slots(quota,day)==0:
+                store.discard_rows(selected[index:],head,"SKIPPED_DAILY_QUOTA")
+                print("ISSUE_DAILY_QUOTA_REACHED_DISCARDED_NO_RETRY")
+                return
+            known=next((r for r in state["receipts"] if r.get("id")==row["id"]),None)
+            if known is not None:
+                if known.get("status")=="PUBLISHED":
+                    store.advance(row["id"],head,already_published=True)
+                    head=row["id"]
+                    print("ISSUE_SKIPPED_PREVIOUSLY_PUBLISHED")
+                else:
+                    head=store.discard_rows([row],head,"SKIPPED_NOT_LATEST")
+                continue
+            try:
+                article=read_article(page,row,expected_day=day)
+            except IssueDiscard as exc:
+                head=store.discard_rows([row],head,exc.status)
+                continue
+            if article is None:
+                store.advance(row["id"],head,skipped=True)
+                head=row["id"]
+                print("ISSUE_SKIPPED_OTHER_AUTHOR")
+                continue
+            try:
+                with tempfile.TemporaryDirectory(prefix="today-issue-") as directory:
+                    download_images(article,directory)
+                    url=publish_article(browser,article,
+                        lambda: store.claim(row["id"],head),expected_day=day)
+                    store.advance(row["id"],head,url=url)
+                    head=row["id"]
+                    print("ISSUE_PUBLISHED "+url)
+            except quota.NaverDailyQuotaReached:
+                # A pre-submit quota refusal is a normal stop and discards
+                # remaining candidates. NEVER clear an uncertain final click.
+                latest,_=store.read()
+                if latest.get("inflight"):
+                    raise
+                store.discard_rows(selected[index:],head,"SKIPPED_DAILY_QUOTA")
+                print("ISSUE_DAILY_QUOTA_REACHED_DISCARDED_NO_RETRY")
+                return
+        print("ISSUE_RUN_COMPLETE")
+    except IssueDayChanged:
+        # Do not publish or discard a snapshot using the wrong day's cutoff.
+        # The next dispatch selects from that day's newest posts.
+        print("ISSUE_KST_DAY_CHANGED_STOP_NO_PUBLISH")
+
+
 def run(mode):
     from playwright.sync_api import sync_playwright
     store=Store()
@@ -813,7 +1068,7 @@ def run(mode):
     with sync_playwright() as playwright:
         browser=playwright.chromium.launch(headless=True)
         try:
-            source=browser.new_context(locale="ko-KR")
+            source=browser.new_context(locale="ko-KR", timezone_id="Asia/Seoul")
             page=source.new_page()
             if mode=="latest-test":
                 row=latest_row(page)
@@ -839,26 +1094,7 @@ def run(mode):
             if mode=="check":
                 print("ISSUE_CHECK_ONLY_NO_NAVER_NO_STATE_WRITE")
                 return
-            for row in queue[:MAX_POSTS]:
-                if published_receipt(state,row["id"]):
-                    store.advance(row["id"],head,already_published=True)
-                    head=row["id"]
-                    print("ISSUE_SKIPPED_PREVIOUSLY_PUBLISHED")
-                    continue
-                article=read_article(page,row)
-                if article is None:
-                    store.advance(row["id"],head,skipped=True)
-                    head=row["id"]
-                    print("ISSUE_SKIPPED_OTHER_AUTHOR")
-                    continue
-                with tempfile.TemporaryDirectory(prefix="today-issue-") as directory:
-                    download_images(article,directory)
-                    url=publish_article(browser,article,
-                        lambda: store.claim(row["id"],head))
-                    store.advance(row["id"],head,url=url)
-                    head=row["id"]
-                    print("ISSUE_PUBLISHED "+url)
-            print("ISSUE_RUN_COMPLETE")
+            run_newest_issues(store,browser,page,queue,state)
         finally:
             browser.close()
 
