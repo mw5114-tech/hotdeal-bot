@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102428,
-  "pending": [
-    {
-      "id": 102428,
-      "source_post_url": "https://t.me/jirum/102428",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HWWGiKG",
-      "source_text": "3,560원 (FM코리아)\n[쿠팡] 오리온 포카칩 어니언맛, 66g 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HWWGiKG\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T06:43:24+00:00",
-      "title": "[쿠팡] 오리온 포카칩 어니언맛, 66g 4개",
-      "sale_price_krw": 3560,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/sK88o-GuyBLMA87_1GMSgU7ChoHD3UPztC61ewpVuVlNjEBI8yvUZ4rCE8PrNvdCFModq2gLoCVelhB-Z9a89AQJSA053LM0dfzA_pPvCE0eEq-WR_llSWoKlREx-OOYgNjf0B4Hopd_LC6OE5m-VJNvJFs07Dk-dQOaRAqI6g34jktFPSasx5YDeXSizynpYEaV0ud0rGISjRBk8kcHyGnHG3SANkvVg7aQ7pW-xm0AqR2xGNbS03p9tw3URoho2CYYK3kkAWC3J6no6VJ1AeL6qxLEP6Dl-XOJ6kvP-EusIqgHmLG9tTp3LCUJiWvZOeGKf8WY1J2ztVrNvw1ALg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102428,
-    "status": "CLAIMED",
-    "run_id": "50242404116",
-    "at": "2026-12-18T06:44:59.427567+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3797,6 +3780,16 @@
       "vendor_item_id": "91934256852",
       "at": "2026-12-18T06:44:33.474334+00:00",
       "run_id": "50242223248"
+    },
+    "102428": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%96%B4%EB%8B%88%EC%96%B8%EB%A7%9B-66g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-P2n3baWP?from=write",
+      "posted_at_utc": "2026-12-18T06:43:24+00:00",
+      "product_id": "948565",
+      "item_id": "20947130911",
+      "vendor_item_id": "3007881304",
+      "at": "2026-12-18T06:45:19.902690+00:00",
+      "run_id": "50242404116"
     }
   },
   "skipped_non_coupang": 4209,
