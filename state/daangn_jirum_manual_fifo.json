@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102473,
-  "pending": [
-    {
-      "id": 102473,
-      "source_post_url": "https://t.me/jirum/102473",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gipjkjZ",
-      "source_text": "3,450원 (아카라이브)\n마가렛트 롯데제과 오리지널, 352g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gipjkjZ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T09:20:25+00:00",
-      "title": "마가렛트 롯데제과 오리지널, 352g, 1개",
-      "sale_price_krw": 3450,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Jekb6_vKxf7Faw0NquR89L7HcX6BeRZRlJjRB5DROiCt0BSzU4jKXnH_3xo2NLjozXTYF2o-D7rAzJHaHlXjq0uZLKjP7-oxi7w-f_Q3hGQ9--UOQaTZkVIMzv6BXqeHAimfxdoaqXOzHtp3pr6puJkt4af3LZlQ0-Alezk_27FEFSamcABmJeRXwL8nmNKJK4mZlBKiiB60Pcn1iETubTyaprYNcBzWcYSX671jpE2NgH5k16u9MujGZwS67Npeo1seE2THmBkNmngwgKw0Z9XG9x6xuwZT0kKaVGiQdN31fcTL_wu1T_t6erWRZeGSAOllNRX9E11iydMqkXVfLQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102473,
-    "status": "CLAIMED",
-    "run_id": "50265303803",
-    "at": "2026-12-18T09:21:51.483516+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3897,6 +3880,16 @@
       "vendor_item_id": "93126521033",
       "at": "2026-12-18T08:56:02.519844+00:00",
       "run_id": "50261052690"
+    },
+    "102473": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EA%B0%80%EB%A0%9B%ED%8A%B8-%EB%A1%AF%EB%8D%B0%EC%A0%9C%EA%B3%BC-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-352g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dzr34NWd?from=write",
+      "posted_at_utc": "2026-12-18T09:20:25+00:00",
+      "product_id": "7649884594",
+      "item_id": "3172564635",
+      "vendor_item_id": "81906249475",
+      "at": "2026-12-18T09:22:12.965937+00:00",
+      "run_id": "50265303803"
     }
   },
   "skipped_non_coupang": 4235,
