@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102384,
-  "pending": [
-    {
-      "id": 102383,
-      "source_message_id": 102383,
-      "source_post_url": "https://t.me/jirum/102383",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ihPtRXD",
-      "title": "삭피엔스 여성용 논슬립 보온 수면양말 6켤레",
-      "source_text": "☆특가 6,000원\n삭피엔스 여성용 논슬립 보온 수면양말 6켤레\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ihPtRXD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6000,
-      "posted_at_utc": "2026-12-18T03:53:10+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797566438,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9055185272",
-          "item_id": "26580095860",
-          "vendor_item_id": "93553520110"
-        },
-        "run_id": "50220413324"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11984,6 +11960,29 @@
           "vendor_item_id": "95158589900"
         },
         "run_id": "50217242420"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 102383,
+      "source_message_id": 102383,
+      "source_post_url": "https://t.me/jirum/102383",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ihPtRXD",
+      "title": "삭피엔스 여성용 논슬립 보온 수면양말 6켤레",
+      "source_text": "☆특가 6,000원\n삭피엔스 여성용 논슬립 보온 수면양말 6켤레\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ihPtRXD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6000,
+      "posted_at_utc": "2026-12-18T03:53:10+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797566820,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9055185272",
+          "item_id": "26580095860",
+          "vendor_item_id": "93553520110"
+        },
+        "run_id": "50221396786"
       },
       "photo_prepare_failure_count": 1
     }
