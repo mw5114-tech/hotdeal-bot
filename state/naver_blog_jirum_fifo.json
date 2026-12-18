@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102395,
-  "pending": [
-    {
-      "id": 102395,
-      "source_message_id": 102395,
-      "source_post_url": "https://t.me/jirum/102395",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/B8x6WTi",
-      "title": "리챔 더블라이트, 300g, 15개",
-      "source_text": "☆특가 39,260원 (23.0% 할인)\n리챔 더블라이트, 300g, 15개\n📌 가격 현황\n- 정상가: 50,987원\n- 할인: 11,727원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/B8x6WTi\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 39260,
-      "posted_at_utc": "2026-12-18T04:50:56+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8835,6 +8824,10 @@
     "102394": {
       "url": "https://blog.naver.com/mw5114/224521587725",
       "at": "2026-12-18T04:51:46.068969+00:00"
+    },
+    "102395": {
+      "url": "https://blog.naver.com/mw5114/224521589400",
+      "at": "2026-12-18T04:53:03.776850+00:00"
     }
   },
   "skipped": {
@@ -11936,12 +11929,7 @@
       "at": "2026-12-18T04:43:37.350116+00:00"
     }
   },
-  "in_flight": {
-    "id": 102395,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50227654098",
-    "at": "2026-12-18T04:52:14.664307+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
