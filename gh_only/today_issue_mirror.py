@@ -32,8 +32,8 @@ MAX_POSTS = 3
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
-TEST_MARKER = "manual/today-issue-live-test-20261218-0940.txt"
-TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940"
+TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry1.txt"
+TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry1"
 ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
 
 
@@ -200,16 +200,19 @@ ARTICLE_JS = r"""() => {
     if (titles.length !== 1) throw Error('ISSUE_TITLE_NOT_UNIQUE');
     const h = titles[0];
     const header = h.parentElement?.parentElement?.firstElementChild;
-    const authors = header?.querySelectorAll('span.t4-bold.text-fg-neutral.truncate') || [];
+    const authors = [...(header?.querySelectorAll('span.text-fg-neutral.truncate') || [])]
+       .filter(e => e.getClientRects().length && e.innerText.trim());
     if (authors.length !== 1) throw Error('ISSUE_AUTHOR_NOT_VERIFIED');
     const author = authors[0].innerText.trim();
-    const crumbs = [...document.querySelectorAll('[aria-label="Breadcrumb"] a')];
+    const crumbs = [...document.querySelectorAll('[aria-label="Breadcrumb" i] a')];
     const board = crumbs.some(a => a.innerText.trim() === '오늘의 이슈' &&
-        decodeURI(a.getAttribute('href') || '') === '/f97o44/boards/오늘의-이슈-yPwmz22j');
+        decodeURI(new URL(a.getAttribute('href'), 'https://cafe.daangn.com').pathname) === '/f97o44/boards/오늘의-이슈-yPwmz22j');
     if (!board) throw Error('ISSUE_BOARD_NOT_VERIFIED');
     if (author !== '부산정보통') return {title:h.innerText,author,blocks:[]};
-    const bodies = [...h.parentElement.children].filter(x => x.querySelector('.article-body'));
-    if (bodies.length !== 1) throw Error('ISSUE_BODY_NOT_UNIQUE');
+    const bodies = [...new Set([...document.querySelectorAll('main .article-body')]
+      .filter(e => e.getClientRects().length).map(e => e.parentElement))];
+    if (bodies.length !== 1 || !h.parentElement.parentElement.contains(bodies[0]))
+        throw Error('ISSUE_BODY_NOT_UNIQUE');
     const blocks = [];
     function walk(node, style, runs) {
         if (node.nodeType === 3) {
@@ -242,6 +245,9 @@ ARTICLE_JS = r"""() => {
             const imgs = child.querySelectorAll('img.media-display-element[alt^="Post image "]');
             if (imgs.length !== 1) throw Error('ISSUE_UNSUPPORTED_MEDIA');
             blocks.push({kind:'image',url:imgs[0].getAttribute('src')});
+        } else if (!child.innerText?.trim() && !child.querySelector('img,video,iframe,button,a') &&
+                   child.getAttribute('aria-hidden') === 'true') {
+            continue;
         } else {
             throw Error('ISSUE_UNKNOWN_BODY_BLOCK');
         }
@@ -324,9 +330,33 @@ def read_article(page, row):
     res = page.goto(row["url"], wait_until="domcontentloaded", timeout=35000)
     if not res or res.status != 200 or post_id(page.url) != row["id"]:
         raise RuntimeError("ISSUE_POST_ACCESS_FAILED")
-    page.locator("main h1").wait_for(timeout=15000)
+    page.locator("main h1").first.wait_for(timeout=15000)
     page.locator("main .article-body").first.wait_for(timeout=15000)
-    article = page.evaluate(ARTICLE_JS)
+    try:
+        article = page.evaluate(ARTICLE_JS)
+    except Exception as exc:
+        code = re.search(r"\bISSUE_[A-Z_]+\b", str(exc))
+        print("ISSUE_SOURCE_PARSE_CODE="+(code.group(0) if code else type(exc).__name__))
+        # Read only structural DOM metadata; no text, photo URL or account data.
+        try:
+            diag=page.evaluate(r"""() => {
+              const h=document.querySelector('main h1');
+              const header=h?.parentElement?.parentElement?.firstElementChild;
+              const bodies=[...new Set([...document.querySelectorAll('main .article-body')].map(e=>e.parentElement))];
+              const meta=e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className.slice(0,160):'',
+                 child_tags:[...e.querySelectorAll('*')].map(x=>x.tagName).filter((v,i,a)=>a.indexOf(v)===i),
+                 image_count:e.querySelectorAll('img').length});
+              return {titles:document.querySelectorAll('main h1').length,
+                author_candidates:header?.querySelectorAll('span.text-fg-neutral.truncate').length||0,
+                header_shape:header?[...header.children].map(meta):[],
+                breadcrumbs:document.querySelectorAll('[aria-label="Breadcrumb" i] a').length,
+                body_count:bodies.length,
+                body_children:bodies.slice(0,2).map(b=>[...b.children].slice(0,24).map(meta))};
+            }""")
+            print("ISSUE_SOURCE_DOM_DIAGNOSTIC "+json.dumps(diag,ensure_ascii=True))
+        except Exception:
+            print("ISSUE_SOURCE_DOM_DIAGNOSTIC_UNAVAILABLE")
+        raise RuntimeError(code.group(0) if code else "ISSUE_SOURCE_DOM_EVALUATION_FAILED") from None
     if article["author"] != AUTHOR:
         return None
     return validate_article(article)
@@ -747,7 +777,9 @@ def main():
         # Playwright tracebacks may contain article text, page URLs or session
         # details. Emit only known error codes/classifications, not raw data.
         message=str(exc)
-        code=message if re.fullmatch(r"[A-Z][A-Z0-9_]{5,100}",message) else type(exc).__name__
+        matched=re.search(r"\b(?:ISSUE|NAVER)_[A-Z0-9_]{4,100}\b",message)
+        code=matched.group(0) if matched else (message if re.fullmatch(
+            r"[A-Z][A-Z0-9_]{5,100}",message) else type(exc).__name__)
         print("::error::TODAY_ISSUE_STOPPED "+code)
         raise SystemExit(1) from None
 
