@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102294,
-  "pending": [
-    {
-      "id": 102294,
-      "source_post_url": "https://t.me/jirum/102294",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KFS2Q2a",
-      "source_text": "9,900원 (어미새)\n지아자 산양유 바디로션 400ml + 산양유 바디워시 500ml, 1개, 900ml 9,900원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KFS2Q2a\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T00:17:29+00:00",
-      "title": "지아자 산양유 바디로션 400ml + 산양유 바디워시 500ml, 1개, 900ml",
-      "sale_price_krw": 9900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iQFda1OzFs8mt4jMGuI_ushhS7Ggac8c8AYcYci8bXf-mp61JryQqXOE5pKaDcsQAQABw4ZpJK2FvVjF1jMd7gFaisbsEeR5y135Sm9s9QIPTesAcChSXFAVnuI1sWXjqe0jFZEyyO9ALp3ejZ8vYLkhu6es9-AmbPfGEkRUUOZZYRKC2V4WbQ8GFX_Ty4iVyRy9-bp2-7cnsciaEqnzvehjGV2vTye90B6pW4zAcUpexXCrJSU9X60v0q6onIn-FbudKx7BgCO2H_XaRdSyrOl1dPvWfe_MI_gfDRnp6OJPm35EzILvFlTR3m1rxWT20soa8eszgUVRGaED3K3aKQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102294,
-    "status": "CLAIMED",
-    "run_id": "50191035197",
-    "at": "2026-12-18T00:19:05.275912+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3297,6 +3280,16 @@
       "vendor_item_id": "91036149906",
       "at": "2026-12-18T00:17:19.619983+00:00",
       "run_id": "50190728999"
+    },
+    "102294": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A7%80%EC%95%84%EC%9E%90-%EC%82%B0%EC%96%91%EC%9C%A0-%EB%B0%94%EB%94%94%EB%A1%9C%EC%85%98-400ml-%EC%82%B0%EC%96%91%EC%9C%A0-%EB%B0%94%EB%94%94%EC%9B%8C%EC%8B%9C-500m-30%ED%95%A0%EC%9D%B8-Pnn1lbVP?from=write",
+      "posted_at_utc": "2026-12-18T00:17:29+00:00",
+      "product_id": "8285626761",
+      "item_id": "23891679719",
+      "vendor_item_id": "90914364573",
+      "at": "2026-12-18T00:19:25.490367+00:00",
+      "run_id": "50191035197"
     }
   },
   "skipped_non_coupang": 4141,
