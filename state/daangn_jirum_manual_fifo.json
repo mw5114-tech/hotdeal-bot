@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102408,
-  "pending": [
-    {
-      "id": 102408,
-      "source_post_url": "https://t.me/jirum/102408",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RrxNjNw",
-      "source_text": "☆특가 6,470원\n아로무드 모던 감성 수정구슬 무드등 + 선물상자\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RrxNjNw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T05:36:35+00:00",
-      "title": "아로무드 모던 감성 수정구슬 무드등 + 선물상자",
-      "sale_price_krw": 6470
-    }
-  ],
-  "in_flight": {
-    "id": 102408,
-    "status": "CLAIMED",
-    "run_id": "50233686502",
-    "at": "2026-12-18T05:38:32.013747+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3685,6 +3670,16 @@
       "vendor_item_id": "86387960461",
       "at": "2026-12-18T05:35:31.869002+00:00",
       "run_id": "50233263690"
+    },
+    "102408": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%A1%9C%EB%AC%B4%EB%93%9C-%EB%AA%A8%EB%8D%98-%EA%B0%90%EC%84%B1-%EC%88%98%EC%A0%95%EA%B5%AC%EC%8A%AC-%EB%AC%B4%EB%93%9C%EB%93%B1-%EC%84%A0%EB%AC%BC%EC%83%81%EC%9E%90-%EC%88%9C%EB%A1%9D-5%ED%95%A0%EC%9D%B8-dGBkJyvP?from=write",
+      "posted_at_utc": "2026-12-18T05:36:35+00:00",
+      "product_id": "8321198616",
+      "item_id": "18036728706",
+      "vendor_item_id": "85191157422",
+      "at": "2026-12-18T05:38:55.358629+00:00",
+      "run_id": "50233686502"
     }
   },
   "skipped_non_coupang": 4202,
