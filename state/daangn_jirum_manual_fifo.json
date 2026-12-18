@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102574,
-  "pending": [
-    {
-      "id": 102574,
-      "source_post_url": "https://t.me/jirum/102574",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zKX9uvT",
-      "source_text": "20,610원 (뽐뿌)\n[11번가]26년 국산 햇 고춧가루 고운가루 1kg (20,610원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zKX9uvT\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T14:40:31+00:00",
-      "title": "[11번가]26년 국산 햇 고춧가루 고운가루 1kg (20,610원/무료)",
-      "sale_price_krw": 20610,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/lP_Q6rTgrnznQYlQZdn61Xd_c1Mym9SOygUBkitvqRxDLbSMMnmJMwlOGo0xK_KkRPeK3IjsQLQN2fGDLb92k1eFIVrFEue3TtPqRI-PuxE5sqeE4qGg-15c0D50ifK5S_28izVvUDk0enDh0Uk-5gr5C_BtLjW_UJ_DYJN3fpHMzQsVJII8dJGsm5D3LXv7nIBsSz2mFSvrENmuwx3zfMFUncGzrHZ5OtoMnO0Wmyt4TTSn8MjNwOFBF4v8iI9Q_zNlieyMz2e6UQuViqmpPyyteEIWzeqWZmQVpw5wknBJAUWJ9Sc-OridG1dqSDsmk6_LfYPG2hZ3Y0zk8p_oxQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6311,6 +6299,13 @@
       "source_post_url": "https://t.me/jirum/102573",
       "source_title": "[GS샵]포레스트 모먼트 숲이 지나간 자리 고체탈취제 300g 2개 (12,900원/무료)",
       "at": "2026-12-18T14:41:13.784996+00:00",
+      "attempts": 1
+    },
+    "102574": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102574",
+      "source_title": "[11번가]26년 국산 햇 고춧가루 고운가루 1kg (20,610원/무료)",
+      "at": "2026-12-18T14:41:17.439205+00:00",
       "attempts": 1
     }
   },
