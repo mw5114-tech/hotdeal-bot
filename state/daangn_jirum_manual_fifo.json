@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102609,
-  "pending": [
-    {
-      "id": 102609,
-      "source_post_url": "https://t.me/jirum/102609",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YQPgvkV",
-      "source_text": "☆특가 7,630원\n롯데 빼빼로 화이트쿠키 132g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YQPgvkV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T15:59:50+00:00",
-      "title": "롯데 빼빼로 화이트쿠키 132g 2개",
-      "sale_price_krw": 7630
-    }
-  ],
-  "in_flight": {
-    "id": 102609,
-    "status": "CLAIMED",
-    "run_id": "50332878346",
-    "at": "2026-12-18T16:01:11.216830+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4315,6 +4300,16 @@
       "vendor_item_id": "85464802780",
       "at": "2026-12-18T15:54:29.642435+00:00",
       "run_id": "50331569684"
+    },
+    "102609": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%BC%EB%B9%BC%EB%A1%9C-%ED%99%94%EC%9D%B4%ED%8A%B8%EC%BF%A0%ED%82%A4-132g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-A4nBO9yd?from=write",
+      "posted_at_utc": "2026-12-18T15:59:50+00:00",
+      "product_id": "7623487361",
+      "item_id": "20216986550",
+      "vendor_item_id": "86554416939",
+      "at": "2026-12-18T16:01:31.599654+00:00",
+      "run_id": "50332878346"
     }
   },
   "skipped_non_coupang": 4295,
