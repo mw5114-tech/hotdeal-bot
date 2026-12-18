@@ -12,7 +12,12 @@
       "sale_price_krw": 7220
     }
   ],
-  "in_flight": null,
+  "in_flight": {
+    "id": 102361,
+    "status": "CLAIMED",
+    "run_id": "50216907530",
+    "at": "2026-12-18T03:27:46.332152+00:00"
+  },
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
