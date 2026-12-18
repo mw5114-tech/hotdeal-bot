@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102411,
-  "pending": [
-    {
-      "id": 102411,
-      "source_message_id": 102411,
-      "source_post_url": "https://t.me/jirum/102411",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SfNQ2Xo",
-      "title": "뿌셔뿌셔 양념치킨맛, 90g, 24개",
-      "source_text": "15,900원 (아카라이브)\n뿌셔뿌셔 양념치킨맛, 90g, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SfNQ2Xo\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15900,
-      "posted_at_utc": "2026-12-18T06:03:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8859,6 +8848,10 @@
     "102408": {
       "url": "https://blog.naver.com/mw5114/224521650775",
       "at": "2026-12-18T05:39:22.180794+00:00"
+    },
+    "102411": {
+      "url": "https://blog.naver.com/mw5114/224521687798",
+      "at": "2026-12-18T06:05:45.030970+00:00"
     }
   },
   "skipped": {
@@ -11978,12 +11971,7 @@
       "at": "2026-12-18T05:34:47.558578+00:00"
     }
   },
-  "in_flight": {
-    "id": 102411,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50236966807",
-    "at": "2026-12-18T06:04:54.894299+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
