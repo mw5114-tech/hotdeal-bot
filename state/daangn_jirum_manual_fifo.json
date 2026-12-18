@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102532,
-  "pending": [
-    {
-      "id": 102532,
-      "source_post_url": "https://t.me/jirum/102532",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3DWZbun",
-      "source_text": "☆특가 9,810원\n마니커에프앤지 미니돈까스 400g 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3DWZbun\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T11:34:09+00:00",
-      "title": "마니커에프앤지 미니돈까스 400g 3개",
-      "sale_price_krw": 9810,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797594089,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8131279789",
-          "item_id": "23091960737",
-          "vendor_item_id": "90125381359"
-        },
-        "run_id": "50286869995"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102532,
-    "status": "CLAIMED",
-    "run_id": "50287926234",
-    "at": "2026-12-18T11:42:03.047494+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4108,6 +4080,16 @@
       "vendor_item_id": "3059539877",
       "at": "2026-12-18T11:29:53.383974+00:00",
       "run_id": "50285956400"
+    },
+    "102532": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8B%88%EC%BB%A4%EC%97%90%ED%94%84%EC%95%A4%EC%A7%80-%EB%AF%B8%EB%8B%88%EB%8F%88%EA%B9%8C%EC%8A%A4-%EB%83%89%EB%8F%99-400g-3%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jbEyOGxd?from=write",
+      "posted_at_utc": "2026-12-18T11:34:09+00:00",
+      "product_id": "8131279789",
+      "item_id": "23091960737",
+      "vendor_item_id": "90125381359",
+      "at": "2026-12-18T11:42:21.552111+00:00",
+      "run_id": "50287926234"
     }
   },
   "skipped_non_coupang": 4257,
