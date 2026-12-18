@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102367,
-  "pending": [
-    {
-      "id": 102367,
-      "source_post_url": "https://t.me/jirum/102367",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JEjp7ob",
-      "source_text": "❤️초대박 9,370원 (40.0% 할인)\n삼립 매콤 김치호빵, 95g, 3개입, 2개\n📌 가격 현황\n- 정상가: 15,617원\n- 할인: 6,247원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JEjp7ob\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:31:28+00:00",
-      "title": "삼립 매콤 김치호빵, 95g, 3개입, 2개",
-      "sale_price_krw": 9370
-    }
-  ],
-  "in_flight": {
-    "id": 102367,
-    "status": "CLAIMED",
-    "run_id": "50217862205",
-    "at": "2026-12-18T03:33:26.791833+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3504,6 +3489,16 @@
       "item_id": "20686500605",
       "vendor_item_id": "93073631559",
       "at": "2026-12-18T03:33:22.810175+00:00",
+      "run_id": "50217862205"
+    },
+    "102367": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-%EB%A7%A4%EC%BD%A4-%EA%B9%80%EC%B9%98%ED%98%B8%EB%B9%B5-95g-3%EA%B0%9C%EC%9E%85-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dXnBovGA?from=write",
+      "posted_at_utc": "2026-12-18T03:31:28+00:00",
+      "product_id": "7677578501",
+      "item_id": "20535767110",
+      "vendor_item_id": "87612571439",
+      "at": "2026-12-18T03:33:44.187473+00:00",
       "run_id": "50217862205"
     }
   },
