@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102634,
-  "pending": [
-    {
-      "id": 102634,
-      "source_post_url": "https://t.me/jirum/102634",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RbvvV7K",
-      "source_text": "7,750원 (어미새)\n오레오 치즈케이크 (냉동) 210g 7,750원 (신한)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RbvvV7K\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T23:46:24+00:00",
-      "title": "오레오 치즈케이크 (냉동) 210g 7,750원 (신한)",
-      "sale_price_krw": 7750,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/VP8GO2ZOXw8HQFVzli6toOL4pgvveXoslxznQxC0HExtWWPOG2n9j_6P6sweaZpFj8X43UYiIMWMuKiJwVPvG_o7i7s46yBZLw4hkyMhTtVZfKlOSXEZCbFdghHdY_59L8NVi-1XCx3_9dQc_Evz6o0nCA-u3BZe7np3JmB_buPloQoEEE88m3ISiqqYnQWTtUo829arOv8CcGVFpYw_x0ixZeQVotDsX59VOhliMtIFmexGEhNH35-MY80tujjvK1wfuupUQXY55y8H_5EuupDIQys1o98D_6oG-2j6g6wIdfVq5tkfJc3C9VICb6irHF1hsHQkbojLaSGEVkf64g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102634,
-    "status": "CLAIMED",
-    "run_id": "50413061077",
-    "at": "2026-12-18T23:48:06.767882+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4407,6 +4390,16 @@
       "vendor_item_id": "84216260720",
       "at": "2026-12-18T23:41:40.758315+00:00",
       "run_id": "50412125558"
+    },
+    "102634": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A0%88%EC%98%A4-%EC%B9%98%EC%A6%88%EC%BC%80%EC%9D%B4%ED%81%AC-%EB%83%89%EB%8F%99-210g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dlkV6nqP?from=write",
+      "posted_at_utc": "2026-12-18T23:46:24+00:00",
+      "product_id": "9219545677",
+      "item_id": "27242841271",
+      "vendor_item_id": "94209790803",
+      "at": "2026-12-18T23:48:26.301975+00:00",
+      "run_id": "50413061077"
     }
   },
   "skipped_non_coupang": 4305,
