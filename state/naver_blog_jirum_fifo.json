@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102363,
-  "pending": [
-    {
-      "id": 102361,
-      "source_message_id": 102361,
-      "source_post_url": "https://t.me/jirum/102361",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/y2ohLds",
-      "title": "심플로트 101해쉬브라운 (냉동), 638g, 2개",
-      "source_text": "❤️초대박 7,220원 (42.0% 할인)\n심플로트 101해쉬브라운 (냉동), 638g, 2개\n📌 가격 현황\n- 정상가: 12,448원\n- 할인: 5,228원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/y2ohLds\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7220,
-      "posted_at_utc": "2026-12-18T03:24:53+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797564727,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8065193457",
-          "item_id": "22681645922",
-          "vendor_item_id": "89717718227"
-        },
-        "run_id": "50217078607"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8780,6 +8756,10 @@
     "102362": {
       "url": "https://blog.naver.com/mw5114/224521486146",
       "at": "2026-12-18T03:29:17.629489+00:00"
+    },
+    "102361": {
+      "url": "https://blog.naver.com/mw5114/224521489700",
+      "at": "2026-12-18T03:32:14.513800+00:00"
     }
   },
   "skipped": {
@@ -11872,12 +11852,7 @@
       "at": "2026-12-18T03:05:58.282260+00:00"
     }
   },
-  "in_flight": {
-    "id": 102361,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50217242420",
-    "at": "2026-12-18T03:31:23.954610+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
