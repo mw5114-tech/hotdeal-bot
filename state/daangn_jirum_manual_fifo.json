@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102506,
-  "pending": [
-    {
-      "id": 102506,
-      "source_post_url": "https://t.me/jirum/102506",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/a2YTWiX",
-      "source_text": "10,900원 (어미새)\n커피빈 자일리톨 무설탕 커피 캔디 사탕 32g 5개 10,900원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/a2YTWiX\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T10:41:26+00:00",
-      "title": "커피빈 자일리톨 무설탕 커피 캔디 사탕 32g 5개",
-      "sale_price_krw": 10900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/gkxOTF0MVZkSOLel_I1nSgAHJWkeEernRIzeWDQvfkdYWj5zjpf0CEISt-moEsj4Np90Jl-3GxK0kX4QTwM1mADHR2j0gWu3SI5hWmTUU0bW84XFWFepJT6WK-2vcsZG8ceI6TyO5qIvpiJZ3Oq3w6xdYFA5tCndqHHN8BqD44HxEA4i4eGWRZ976J6gH783YBm2Tl4AMVaJlMHt7adf2B-3zi8XJ6NqG1tH-7NRG-u7mI9YUTPenG9PncBG-AGzeD9ATRoc1i_YmdCbo9qRqMeaBNo8d52urHCVQne8WKEYFCAUbVT8ZT_-_inDTggh7rPGfmtfxJOi7Rg6LDXnnQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102506,
-    "status": "CLAIMED",
-    "run_id": "50278503406",
-    "at": "2026-12-18T10:43:19.958764+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3967,6 +3950,16 @@
       "vendor_item_id": "95431344368",
       "at": "2026-12-18T10:41:46.241887+00:00",
       "run_id": "50278184095"
+    },
+    "102506": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BB%A4%ED%94%BC%EB%B9%88-%EC%9E%90%EC%9D%BC%EB%A6%AC%ED%86%A8-%EB%AC%B4%EC%84%A4%ED%83%95-%EC%BB%A4%ED%94%BC-%EC%BA%94%EB%94%94-%EC%82%AC%ED%83%95-5%EA%B0%9C-32g-25%ED%95%A0%EC%9D%B8-dgxwLQ8j?from=write",
+      "posted_at_utc": "2026-12-18T10:41:26+00:00",
+      "product_id": "9674484170",
+      "item_id": "28973399999",
+      "vendor_item_id": "95903073984",
+      "at": "2026-12-18T10:43:38.570636+00:00",
+      "run_id": "50278503406"
     }
   },
   "skipped_non_coupang": 4252,
