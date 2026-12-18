@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102332,
-  "pending": [
-    {
-      "id": 102332,
-      "source_message_id": 102332,
-      "source_post_url": "https://t.me/jirum/102332",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5ykECLJ",
-      "title": "트윅스 미니스 픽앤믹스, 600g, 1개",
-      "source_text": "☆특가 9,630원\n트윅스 미니스 픽앤믹스, 600g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5ykECLJ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9630,
-      "posted_at_utc": "2026-12-18T02:03:54+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8731,6 +8720,10 @@
     "102330": {
       "url": "https://blog.naver.com/mw5114/224521367026",
       "at": "2026-12-18T02:01:06.044624+00:00"
+    },
+    "102332": {
+      "url": "https://blog.naver.com/mw5114/224521374406",
+      "at": "2026-12-18T02:06:08.224873+00:00"
     }
   },
   "skipped": {
@@ -11813,12 +11806,7 @@
       "at": "2026-12-18T02:01:20.312653+00:00"
     }
   },
-  "in_flight": {
-    "id": 102332,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50206378661",
-    "at": "2026-12-18T02:05:18.537384+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
