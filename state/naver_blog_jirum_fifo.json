@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102615,
-  "pending": [
-    {
-      "id": 102615,
-      "source_message_id": 102615,
-      "source_post_url": "https://t.me/jirum/102615",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dT4iwW7",
-      "title": "[롯데온] 질레트 프로쉴드 면도날 28입 + 미니젤 칠면도기 다이소상품권 증정",
-      "source_text": "74,970원 (FM코리아)\n[롯데온] 질레트 프로쉴드 면도날 28입 + 미니젤 칠면도기 다이소상품권 증정\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dT4iwW7\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 74970,
-      "posted_at_utc": "2026-12-18T16:19:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12430,6 +12419,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-18T15:50:38.936805+00:00"
+    },
+    "102615": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-18T16:20:47.685085+00:00"
     }
   },
   "in_flight": null,
