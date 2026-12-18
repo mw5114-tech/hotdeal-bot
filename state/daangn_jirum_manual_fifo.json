@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102490,
-  "pending": [
-    {
-      "id": 102490,
-      "source_post_url": "https://t.me/jirum/102490",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gs5XUEW",
-      "source_text": "21,720원 (뽐뿌)\n[옥션]가정용 한라봉 4.5kg 중과 (21,720원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gs5XUEW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T09:53:25+00:00",
-      "title": "[옥션]가정용 한라봉 4.5kg 중과 (21,720원/무료)",
-      "sale_price_krw": 21720,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/liOP3lktJnUot5YvYDaI-6RLajR67g7CEddsC91APDRZVazS-1jUUq1EWrqbYnNMGLcCpYAbsK4O2szTgaNvk_LvXu2dkXPn-6pZSrz9lZ2Agr7GPbEjZ40zW9MW8otKpbZACR8jp97lSwQuPRWcv8d3cxo1RobYxxwo8_ROMCqetOVW0rsNZs-h2Uqa7-Jw4JeyRTTKu7mRlcK1k4CqeC8hAq7R7FLg5LgTWWk_5iVB3wXHJNYg5prYovzQXmtC-RnQUKNe0iuVpod3tAOI6FSCgSbotijci3CedjWRfH3e0ZSYAtSmE_oUek63x2F3WxpHuHsQYwh9k6Mh5R7S7Q.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5879,6 +5867,13 @@
       "source_post_url": "https://t.me/jirum/102481",
       "source_title": "[롯데온] 리스테린 쿨민트 750ml 4개 + 100ml 2개+펌프 증정",
       "at": "2026-12-18T09:32:20.749932+00:00",
+      "attempts": 1
+    },
+    "102490": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102490",
+      "source_title": "[옥션]가정용 한라봉 4.5kg 중과 (21,720원/무료)",
+      "at": "2026-12-18T09:55:12.779542+00:00",
       "attempts": 1
     }
   },
