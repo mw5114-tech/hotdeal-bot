@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102380,
-  "pending": [
-    {
-      "id": 102376,
-      "source_post_url": "https://t.me/jirum/102376",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dCR7Byt",
-      "source_text": "10,760원 (어미새)\nAHC 마스터즈 에어리치 선스틱 SPF50+ 2개 10,760원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dCR7Byt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:42:28+00:00",
-      "title": "AHC 마스터즈 에어리치 선스틱 SPF50+ 2개",
-      "sale_price_krw": 10760,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/g31P1MakTkDbRSsch26ZcHYyms7-KJkyxAWiTT0rQtSsEN-dqT5XblWpLheWi3IIukmaMnDltyN3JMIrsGwn6BdobB3v4piVVi_I10IxhD_iIS0uNsjjbucQv3zfkZXLf9knDx6cxL-Ye8QUavmGmm-6QNhFoYlDHru15U3U8LB6Xo7WQl8z-RuhqlgCOe5LKtqcgxFRvuzDhhuLc4OBwU21jk2vrEyXVzFqpWNYhKfLeNivXliDvOehE8wIeX-vjlKt-uVikC6AGu2qin0LwDr_W0gWUy1iSuSXZGpHFrqReiE2tn-78LTciJKl40IQcXoKGUw1n39613aGesKv2g.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797565786,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7088737172",
-          "item_id": "17657649305",
-          "vendor_item_id": "84823167589"
-        },
-        "run_id": "50219262982"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102376,
-    "status": "CLAIMED",
-    "run_id": "50220083896",
-    "at": "2026-12-18T03:50:24.039228+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3580,6 +3550,16 @@
       "vendor_item_id": "70444385812",
       "at": "2026-12-18T03:39:47.033762+00:00",
       "run_id": "50218630919"
+    },
+    "102376": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-AHC-%EB%A7%88%EC%8A%A4%ED%84%B0%EC%A6%88-%EC%97%90%EC%96%B4%EB%A6%AC%EC%B9%98-%EC%84%A0%EC%8A%A4%ED%8B%B1-SPF50-PA-1-10%ED%95%A0%EC%9D%B8-AL1Ny4BP?from=write",
+      "posted_at_utc": "2026-12-18T03:42:28+00:00",
+      "product_id": "7088737172",
+      "item_id": "17657649305",
+      "vendor_item_id": "84823167589",
+      "at": "2026-12-18T03:50:46.685749+00:00",
+      "run_id": "50220083896"
     }
   },
   "skipped_non_coupang": 4190,
