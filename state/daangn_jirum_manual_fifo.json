@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102576,
-  "pending": [
-    {
-      "id": 102576,
-      "source_post_url": "https://t.me/jirum/102576",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/K7pJ6iH",
-      "source_text": "212,360원 (아카라이브)\n필립스 27M2N3500PF QHD IPS 모니터\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/K7pJ6iH\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T14:41:48+00:00",
-      "title": "필립스 27M2N3500PF QHD IPS 모니터",
-      "sale_price_krw": 212360,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DJb55xxohf-o3v39yG-U9pA06z2RtcDXds09dcyqR-WSB4RgQrHJAWQTb7evSLTpdicFpCr-JKtKQJ2_C17Eo35PSACWyYTS0_JM0qUqJ7MQEFM221GMDDkkhnoAAhQ94rVS2XwU0bMU3pz2MLrF9eFQkiUmotJW0mtxdtOz5G-X2ZSeUe0BvPvGNUyvN8yBfyWXhJuc9y20igPa6bfvhUAbYVe5jdFUOZrACaiwQEYlBJUAB59gj1y0-DMMS33V-vcs7jTzHlKd8oeZkY1xX1YH8HMAuMjGx7FlXbDLvz__GIiyUxzL4cPe_T7FtFXAt0eDxwwzH2CETW7Fy0p2xg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102576,
-    "status": "CLAIMED",
-    "run_id": "50318128595",
-    "at": "2026-12-18T14:43:15.059713+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4256,6 +4239,16 @@
       "item_id": "29053906190",
       "vendor_item_id": "95980546078",
       "at": "2026-12-18T14:42:57.854562+00:00",
+      "run_id": "50318128595"
+    },
+    "102576": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%84%EB%A6%BD%EC%8A%A4-QHD-%EC%97%90%EB%B8%8C%EB%8B%88%EC%95%84-260-FAST-IPS-%ED%94%84%EB%A6%AC%EC%8B%B1%ED%81%AC-AI-15%ED%95%A0%EC%9D%B8-AO3lw3kA?from=write",
+      "posted_at_utc": "2026-12-18T14:41:48+00:00",
+      "product_id": "9454829518",
+      "item_id": "28130315683",
+      "vendor_item_id": "95085964159",
+      "at": "2026-12-18T14:43:36.037991+00:00",
       "run_id": "50318128595"
     }
   },
