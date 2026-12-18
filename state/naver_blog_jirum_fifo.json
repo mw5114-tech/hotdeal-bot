@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102407,
-  "pending": [
-    {
-      "id": 102407,
-      "source_message_id": 102407,
-      "source_post_url": "https://t.me/jirum/102407",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yGs52mw",
-      "title": "[쿠팡] 연세우유 전용목장 흰우유 900ml 2개",
-      "source_text": "2,200원 (FM코리아)\n[쿠팡] 연세우유 전용목장 흰우유 900ml 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yGs52mw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2200,
-      "posted_at_utc": "2026-12-18T05:33:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8851,6 +8840,10 @@
     "102404": {
       "url": "https://blog.naver.com/mw5114/224521640672",
       "at": "2026-12-18T05:31:50.521427+00:00"
+    },
+    "102407": {
+      "url": "https://blog.naver.com/mw5114/224521645947",
+      "at": "2026-12-18T05:35:51.430958+00:00"
     }
   },
   "skipped": {
@@ -11970,12 +11963,7 @@
       "at": "2026-12-18T05:34:47.558578+00:00"
     }
   },
-  "in_flight": {
-    "id": 102407,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50233263690",
-    "at": "2026-12-18T05:35:01.873200+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
