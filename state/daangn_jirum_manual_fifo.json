@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102363,
-  "pending": [
-    {
-      "id": 102362,
-      "source_post_url": "https://t.me/jirum/102362",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GUtRMSK",
-      "source_text": "❤️초대박 8,410원 (42.0% 할인)\n템테이션 고양이 스낵, 풍부한 해산물맛, 160g, 3개\n📌 가격 현황\n- 정상가: 14,500원\n- 할인: 6,090원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GUtRMSK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:26:14+00:00",
-      "title": "템테이션 고양이 스낵, 풍부한 해산물맛, 160g, 3개",
-      "sale_price_krw": 8410
-    }
-  ],
-  "in_flight": {
-    "id": 102362,
-    "status": "CLAIMED",
-    "run_id": "50217242420",
-    "at": "2026-12-18T03:28:43.595923+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3465,6 +3450,16 @@
       "vendor_item_id": "89717718227",
       "at": "2026-12-18T03:28:07.342173+00:00",
       "run_id": "50216907530"
+    },
+    "102362": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%85%9C%ED%85%8C%EC%9D%B4%EC%85%98-%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%8A%A4%EB%82%B5-%ED%92%8D%EB%B6%80%ED%95%9C-%ED%95%B4%EC%82%B0%EB%AC%BC%EB%A7%9B-160g-3%EA%B0%9C-40%ED%95%A0%EC%9D%B8-P2n3BOYP?from=write",
+      "posted_at_utc": "2026-12-18T03:26:14+00:00",
+      "product_id": "6810269534",
+      "item_id": "24536219597",
+      "vendor_item_id": "70453444822",
+      "at": "2026-12-18T03:29:07.919463+00:00",
+      "run_id": "50217242420"
     }
   },
   "skipped_non_coupang": 4183,
