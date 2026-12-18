@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102477,
-  "pending": [],
+  "last_scanned_id": 102479,
+  "pending": [
+    {
+      "id": 102478,
+      "source_post_url": "https://t.me/jirum/102478",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/x7prGcC",
+      "source_text": "18,930원 (뽐뿌)\n[롯데온]리스테린 750ml 4개 + 쿨민트250ml 증정 (18,930원 / 무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/x7prGcC\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T09:25:25+00:00",
+      "title": "[롯데온]리스테린 750ml 4개 + 쿨민트250ml 증정 (18,930원 / 무료)",
+      "sale_price_krw": 18930,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/X74QZ_CVpsvobZREBoBC2avliOLeaT0z28DeR8yb2VBIHVHzneGAb66pOPcvk3_9IpCkB8ejT6D-ghyhLy5Uud8-QDTXTKxZonTjOzOoKa-vdnUMvXKY473f7a94oh31xILGBPkh7QI2dk1ndoasuCYwLfFlxbQ5md0T3boWozpEWAenq6kifxAno5WpXpFLLAFKXWJ0tXMbfaNF81Td3whdyWNx7Mu4ZG3PyZFCJsBuekxt8u7pLvAUkN8AFYiAtw1DU3kBZmYgifrsD7T7tLyT1_NRv3SENHOJa6sTcc1vQORkDyfKz_ZGxnHfM2GSOoXqaEO8TxbdM9bZ--MUCA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3902,7 +3914,7 @@
       "run_id": "50265708541"
     }
   },
-  "skipped_non_coupang": 4236,
+  "skipped_non_coupang": 4237,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
