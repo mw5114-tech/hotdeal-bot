@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102404,
-  "pending": [
-    {
-      "id": 102404,
-      "source_post_url": "https://t.me/jirum/102404",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TyQpWHA",
-      "source_text": "☆특가 16,960원\n풀무원 하루 요거트 설탕 무첨가 플레인 16개입 1.28kg, 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TyQpWHA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T05:29:40+00:00",
-      "title": "풀무원 하루 요거트 설탕 무첨가 플레인 16개입 1.28kg, 4개",
-      "sale_price_krw": 16960
-    }
-  ],
-  "in_flight": {
-    "id": 102404,
-    "status": "CLAIMED",
-    "run_id": "50232746315",
-    "at": "2026-12-18T05:31:02.133054+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3665,6 +3650,16 @@
       "vendor_item_id": "93487502231",
       "at": "2026-12-18T05:20:20.601725+00:00",
       "run_id": "50231341573"
+    },
+    "102404": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%ED%95%98%EB%A3%A8-%EC%9A%94%EA%B1%B0%ED%8A%B8-%EC%84%A4%ED%83%95-%EB%AC%B4%EC%B2%A8%EA%B0%80-%ED%94%8C%EB%A0%88%EC%9D%B8-16%EA%B0%9C%EC%9E%85-128kg-50%ED%95%A0%EC%9D%B8-A0ngBGwd?from=write",
+      "posted_at_utc": "2026-12-18T05:29:40+00:00",
+      "product_id": "8567300930",
+      "item_id": "24928052397",
+      "vendor_item_id": "91934256852",
+      "at": "2026-12-18T05:31:24.835210+00:00",
+      "run_id": "50232746315"
     }
   },
   "skipped_non_coupang": 4202,
