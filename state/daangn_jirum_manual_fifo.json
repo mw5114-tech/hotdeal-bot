@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102411,
+  "last_scanned_id": 102413,
   "pending": [
     {
       "id": 102411,
@@ -12,6 +12,15 @@
       "sale_price_krw": 15900,
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/KBeh8dfC0JM_F1gLALNJfZ1dbVlfRNJxO96ojA9IFu9DodxBK27UjPHHhhgyW4jHQB2ncO3QFQnxlR2mZFMeNkyxahrZ-8fqZUcv6eZZDC8GiZnp8-APNFDdpi7EmmtuR-CrHWZNQqUlFSXgd1G5Q4HEMEsxX8YdmEchI4uFu4Waq91i-qqFjDXLgEqA-13Rmwi2EHIc5LSQD__f8WXaZ_yElLwjsoUyvRBhcd3eKtbGdpMXIlsfptJZi_P9DemNDiZ9dt0veFCXwXY6vOcAc8eKGw2DBwgyWdAjxFgj0_g2-xnUDvWjxyfSEixH7C1l1iKe5ga5vZwWt4F-SFwWXw.jpg"
+    },
+    {
+      "id": 102412,
+      "source_post_url": "https://t.me/jirum/102412",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mReej5A",
+      "source_text": "☆특가 6,370원\n꾸버가 철판떼기 낙지볶음 300g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mReej5A\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T06:04:25+00:00",
+      "title": "꾸버가 철판떼기 낙지볶음 300g",
+      "sale_price_krw": 6370
     }
   ],
   "in_flight": null,
@@ -3694,7 +3703,7 @@
       "run_id": "50233686502"
     }
   },
-  "skipped_non_coupang": 4204,
+  "skipped_non_coupang": 4205,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
