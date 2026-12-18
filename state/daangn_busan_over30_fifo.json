@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102477,
-  "pending": [
-    {
-      "id": 102477,
-      "source_post_url": "https://t.me/jirum/102477",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/K2AgaF9",
-      "source_text": "1,159,000원 (뽐뿌)\n[11번가]삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB 실버 (1,159,000원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/K2AgaF9\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T09:24:35+00:00",
-      "title": "[11번가]삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB 실버 (1,159,000원/무료)",
-      "sale_price_krw": 1159000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LiR7_CF2sq2qn11Pyk2xudo2mRx7fmIpMhILVQOm-YqR5SEmFUhBBgkEnYRjlv8GpJrsqrORSJXEO0-HspIfv0FcNg0nOHLLe9nh3URPF5XFS0AZqLMA1w0B_Dm4N5ircbF4_wkIBEfO5MdqGJwV1nfcl9SgFlzi4oxwcV_XjaCF_B61vUJ92STivmE0XnQDIJQvR3igHEVZliz67YpoQOZB0rAppyJLLRBEFxGA7odfbM_gc7qc0nw7jH-6BOHH5YmOQ7kZON_jYhLL2p_oP3wdF0btGDtR7J9HrwmE_dhR0odCIw3vCA60KK6VDkrpBUDmz1Fzqieb-vbFVYO98A.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2711,6 +2699,13 @@
       "source_post_url": "https://t.me/jirum/102476",
       "source_title": "[11번가]무스텔라 이드라베베 바디로션 500ml 3개 (59,500원/무료)",
       "at": "2026-12-18T09:25:25.004493+00:00",
+      "attempts": 1
+    },
+    "102477": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102477",
+      "source_title": "[11번가]삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB 실버 (1,159,000원/무료)",
+      "at": "2026-12-18T09:25:28.354401+00:00",
       "attempts": 1
     }
   },
