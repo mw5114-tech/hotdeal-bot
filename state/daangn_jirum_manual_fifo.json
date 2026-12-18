@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102537,
-  "pending": [],
+  "last_scanned_id": 102539,
+  "pending": [
+    {
+      "id": 102539,
+      "source_post_url": "https://t.me/jirum/102539",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CrBt5YL",
+      "source_text": "☆특가 2,420원\n도브 센스티브 뷰티바 클렌징 비누 90g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CrBt5YL\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T12:09:02+00:00",
+      "title": "도브 센스티브 뷰티바 클렌징 비누 90g 2개",
+      "sale_price_krw": 2420
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4112,7 +4122,7 @@
       "run_id": "50290234279"
     }
   },
-  "skipped_non_coupang": 4259,
+  "skipped_non_coupang": 4260,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
