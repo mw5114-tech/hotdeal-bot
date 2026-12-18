@@ -1,7 +1,39 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102512,
-  "pending": [],
+  "last_scanned_id": 102516,
+  "pending": [
+    {
+      "id": 102513,
+      "source_post_url": "https://t.me/jirum/102513",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/72SbJti",
+      "source_text": "126,180원 (뽐뿌)\n[롯데온]NEPA 26FW 남녀공용 에센셜 헤비 롱다운 (126,180원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/72SbJti\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T11:17:27+00:00",
+      "title": "[롯데온]NEPA 26FW 남녀공용 에센셜 헤비 롱다운 (126,180원/무료)",
+      "sale_price_krw": 126180,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ZubiO-nzUBny4cyYbwVgEmMzDLlyRUi0WOjFFZ3zjpykL2xI3HPFOmBs60-X4Xpp0ze5NOLetUjOZz-E1vYD2K30nBPbJaIC5olF512_cNeKYsemfSKQrhUeFkHFlhO3up_QxA46-mF997bhkfxXWVHdB5Jj4UZdAyW2cRWqEdyvABrUfWfgCzhS4P05Nd-TpmtVLWm20jOI-W0hZvxsmiviVdFxSeUb6vurz1hkxh_J_X8czWg7iKRgjFMz04iUFjA1sG0H9tdvC3P0YLoyiRxhdN6LLZNfaRWB3mz31Kjs6aIG1hN12O7CzYKRm_qFptS_SzXFr2JnSXwcxTRYXQ.jpg"
+    },
+    {
+      "id": 102515,
+      "source_post_url": "https://t.me/jirum/102515",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cRM9Vb9",
+      "source_text": "10,900원 (뽐뿌)\n[GS샵]지담채 통참깨 100% 저온압착 참기름 350ml 2병 (10,900원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cRM9Vb9\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T11:17:35+00:00",
+      "title": "[GS샵]지담채 통참깨 100% 저온압착 참기름 350ml 2병 (10,900원/무료)",
+      "sale_price_krw": 10900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dD4jXOViWaQfwTALXuoz56yeNNS8BhB_C8NnUW4ZiKJ30KaPSmRmzmeLYvwxELBhoc2qEmWJ2xSd-D4_VTHqvsF3BJNLGCF7FKP5cWFA0XWcdY9QkhqgqJjcu6Bajr0_7bH1eJpknTlmPKdJUTXON4pQYhIwaCWSah-T3-3PD4zJYJWaL68G7TvxNRgaDWqNJjl91-KsxlQJmTozsfpfumgfx-L9sY2dLWDyAyZmY-lY4R9NtiYlD9HQZNuDYiaTJ0n3OzahRp99WMqi0mQ_R5YoT9QvMyfwJnAqVzHZM70lrTkEcPvPybZFtUWoC5JoYWwBr4pdhciaJK79M_kEfA.jpg"
+    },
+    {
+      "id": 102516,
+      "source_post_url": "https://t.me/jirum/102516",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cbicz3t",
+      "source_text": "☆특가 10,810원 (25.7% 할인)\n카레여왕 망고 앤 바나나 달콤한맛, 108g, 5개\n📌 가격 현황\n- 정상가: 14,550원\n- 할인: 3,740원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cbicz3t\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T11:17:42+00:00",
+      "title": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 5개",
+      "sale_price_krw": 10810
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3972,7 +4004,7 @@
       "run_id": "50279794444"
     }
   },
-  "skipped_non_coupang": 4254,
+  "skipped_non_coupang": 4255,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
