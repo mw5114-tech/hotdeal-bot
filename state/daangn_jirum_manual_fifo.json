@@ -3,28 +3,6 @@
   "last_scanned_id": 102608,
   "pending": [
     {
-      "id": 102592,
-      "source_post_url": "https://t.me/jirum/102592",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8WU3uV5",
-      "source_text": "☆특가 3,990원\n풀무원 얼큰 순두부찌개 키트 2인분 600g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8WU3uV5\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T15:14:32+00:00",
-      "title": "풀무원 얼큰 순두부찌개 키트 2인분 600g",
-      "sale_price_krw": 3990,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797609101,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6532199671",
-          "item_id": "14512578731",
-          "vendor_item_id": "81755486631"
-        },
-        "run_id": "50329399449"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 102608,
       "source_post_url": "https://t.me/jirum/102608",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ez3ZCoy",
@@ -36,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/Tkwnr_VF1h-o-DUY20zBICTRwD0kwsXh64unoD4uvRWXdIon-07kloLNdTzH-nPQKUBW_GUYLVrIfWmgJ3ufGqvfvfJhAmxfZHA-ykyWUiBM3GZOhsgNYTLGLvzDYJwhIaBXxs8KUahIGT5o19M2HhTeEserBx48hZWPbN43Yxa__y0iyuQH6pkrtz5Gi4t4Vj8wPYlenoqGPQdIktuo2f7wcUjKUBH430jIH2W6fuaPNoS2sf9Z__gbHZNUox8CCbmQ7niRZ8fNUKTJgeCn22rGhfTLOhH8plOA8Wqy_fsruJJCyFlS30cdi3feZRfvPXoM0ffxEz2CvG6DQjJuww.jpg"
     }
   ],
-  "in_flight": {
-    "id": 102592,
-    "status": "CLAIMED",
-    "run_id": "50331569684",
-    "at": "2026-12-18T15:53:45.636670+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4319,6 +4292,16 @@
       "vendor_item_id": "86411502814",
       "at": "2026-12-18T15:49:30.213145+00:00",
       "run_id": "50330647312"
+    },
+    "102592": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%96%BC%ED%81%B0-%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C-%ED%82%B7-2%EC%9D%B8%EB%B6%84-1%EA%B0%9C-600g-d9azlzYd?from=write",
+      "posted_at_utc": "2026-12-18T15:14:32+00:00",
+      "product_id": "6532199671",
+      "item_id": "14512578731",
+      "vendor_item_id": "81755486631",
+      "at": "2026-12-18T15:54:06.137488+00:00",
+      "run_id": "50331569684"
     }
   },
   "skipped_non_coupang": 4295,
