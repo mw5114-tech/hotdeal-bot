@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102397,
-  "pending": [],
+  "last_scanned_id": 102399,
+  "pending": [
+    {
+      "id": 102399,
+      "source_post_url": "https://t.me/jirum/102399",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EZEWwFF",
+      "source_text": "25,020원 (더쿠)\n[롯데온] 정통 독일식 프랑크 닭가슴살 오리지널 소시지 120g 15팩 (25,020원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EZEWwFF\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T05:09:31+00:00",
+      "title": "[롯데온] 정통 독일식 프랑크 닭가슴살 오리지널 소시지 120g 15팩 (25,020원)",
+      "sale_price_krw": 25020,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/nuTVZDeTJOQZGvD7Q89kpMmoJ7LTDv1uxLgqKN2H9Hf1xK000lDtkynyFHbWDKyNZiLpmz73Vq9syejRyitD5fCcUn9MtBhVeP_KC2C8WT1_zZV1g67RRmlymgKh4yNHu0GODKEcYKigiVaaM8xy4BdmaZNUDUNyxDhvrP0veJ6GOIvp275Z8A2om78kr0scaC8Maky1dmiw2YT1fwhr0TGl6xq8wsh6tJ_eRVEf-RBtCd34dZfhqAhHATODlBKaMOVA6NvvFn1_jJwZyIuSSbweC0ux9xl9slEYW8boWruW0OYnL51ilF_DaEeN0NMrkjbfAUVY1XloMxjUUmlJDw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3642,7 +3654,7 @@
       "run_id": "50229894695"
     }
   },
-  "skipped_non_coupang": 4198,
+  "skipped_non_coupang": 4199,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
