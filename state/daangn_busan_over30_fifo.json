@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102323,
+  "last_scanned_id": 102328,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -564,7 +564,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3081,
+  "skipped_non_coupang": 3085,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2406,6 +2406,12 @@
       "source_title": "금천미트 대패삼겹살 2kg",
       "at": "2026-12-18T01:22:55.844079+00:00",
       "attempts": 1
+    },
+    "102327": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102327",
+      "source_title": "[하이마트몰]로이체 쫀득무드등 RML-160 (9,900원 / 3,000원)",
+      "at": "2026-12-18T01:58:43.912206+00:00"
     }
   },
   "skipped_busan_discount": {
