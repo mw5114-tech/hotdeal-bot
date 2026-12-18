@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102465,
-  "pending": [
-    {
-      "id": 102463,
-      "source_post_url": "https://t.me/jirum/102463",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HtfqqUz",
-      "source_text": "☆특가 14,980원\n사푸토 스트링치즈 라이트 24개입, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HtfqqUz\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T08:46:55+00:00",
-      "title": "사푸토 스트링치즈 라이트 24개입, 2개",
-      "sale_price_krw": 14980,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797584069,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8734690236",
-          "item_id": "26146477042",
-          "vendor_item_id": "93126521033"
-        },
-        "run_id": "50260030576"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102463,
-    "status": "CLAIMED",
-    "run_id": "50261052690",
-    "at": "2026-12-18T08:55:43.055937+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3898,6 +3870,16 @@
       "vendor_item_id": "85068703542",
       "at": "2026-12-18T08:55:11.846692+00:00",
       "run_id": "50260950335"
+    },
+    "102463": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%ED%91%B8%ED%86%A0-%EC%8A%A4%ED%8A%B8%EB%A7%81-%EC%B9%98%EC%A6%88-%EB%9D%BC%EC%9D%B4%ED%8A%B8-235g-2%EA%B0%9C-24%EA%B0%9C%EC%9E%85-30%ED%95%A0%EC%9D%B8-d7aXweqA?from=write",
+      "posted_at_utc": "2026-12-18T08:46:55+00:00",
+      "product_id": "8734690236",
+      "item_id": "26146477042",
+      "vendor_item_id": "93126521033",
+      "at": "2026-12-18T08:56:02.519844+00:00",
+      "run_id": "50261052690"
     }
   },
   "skipped_non_coupang": 4229,
