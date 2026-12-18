@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102297,
-  "pending": [
-    {
-      "id": 102297,
-      "source_post_url": "https://t.me/jirum/102297",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BUXYP42",
-      "source_text": "👍대박 6,440원 (33.0% 할인)\n데니그리스 유기농 사과 식초, 1L, 1개\n📌 가격 현황\n- 정상가: 9,612원\n- 할인: 3,172원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BUXYP42\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T00:21:27+00:00",
-      "title": "데니그리스 유기농 사과 식초, 1L, 1개",
-      "sale_price_krw": 6440
-    }
-  ],
-  "in_flight": {
-    "id": 102297,
-    "status": "CLAIMED",
-    "run_id": "50191646295",
-    "at": "2026-12-18T00:22:37.299242+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3305,6 +3290,16 @@
       "vendor_item_id": "90914364573",
       "at": "2026-12-18T00:19:25.490367+00:00",
       "run_id": "50191035197"
+    },
+    "102297": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EB%8B%88%EA%B7%B8%EB%A6%AC%EC%8A%A4-%EC%9C%A0%EA%B8%B0%EB%86%8D-%EC%82%AC%EA%B3%BC-%EC%8B%9D%EC%B4%88-1L-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PVpZJbOj?from=write",
+      "posted_at_utc": "2026-12-18T00:21:27+00:00",
+      "product_id": "7992079901",
+      "item_id": "11652049882",
+      "vendor_item_id": "78926482958",
+      "at": "2026-12-18T00:22:58.878875+00:00",
+      "run_id": "50191646295"
     }
   },
   "skipped_non_coupang": 4143,
