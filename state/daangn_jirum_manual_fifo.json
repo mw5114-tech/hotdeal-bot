@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102416,
-  "pending": [
-    {
-      "id": 102416,
-      "source_post_url": "https://t.me/jirum/102416",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aREzfrb",
-      "source_text": "☆특가 6,900원\n곰곰 한돈 등뼈 (냉동), 1개, 2kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aREzfrb\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T06:20:56+00:00",
-      "title": "곰곰 한돈 등뼈 (냉동), 1개, 2kg",
-      "sale_price_krw": 6900
-    }
-  ],
-  "in_flight": {
-    "id": 102416,
-    "status": "CLAIMED",
-    "run_id": "50239390718",
-    "at": "2026-12-18T06:22:33.128638+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3735,6 +3720,16 @@
       "vendor_item_id": "87295732984",
       "at": "2026-12-18T06:09:40.301021+00:00",
       "run_id": "50237632376"
+    },
+    "102416": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B3%B0%EA%B3%B0-%ED%95%9C%EB%8F%88-%EB%93%B1%EB%BC%88-%EB%83%89%EB%8F%99-1%EA%B0%9C-2kg-30%ED%95%A0%EC%9D%B8-PN2EnErP?from=write",
+      "posted_at_utc": "2026-12-18T06:20:56+00:00",
+      "product_id": "7030556771",
+      "item_id": "17349094916",
+      "vendor_item_id": "84519463769",
+      "at": "2026-12-18T06:22:51.645911+00:00",
+      "run_id": "50239390718"
     }
   },
   "skipped_non_coupang": 4205,
