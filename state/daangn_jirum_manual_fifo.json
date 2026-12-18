@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102607,
-  "pending": [
-    {
-      "id": 102587,
-      "source_post_url": "https://t.me/jirum/102587",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8WZ5JLV",
-      "source_text": "☆특가 5,560원\n빙그레 엔초 디카페인 커피 85ml 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8WZ5JLV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T15:03:54+00:00",
-      "title": "빙그레 엔초 디카페인 커피 85ml 5개",
-      "sale_price_krw": 5560,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797608947,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8863240921",
-          "item_id": "25847360516",
-          "vendor_item_id": "92833867795"
-        },
-        "run_id": "50329399449"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6543,6 +6520,28 @@
           "vendor_item_id": "81755486631"
         },
         "run_id": "50329399449"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 102587,
+      "source_post_url": "https://t.me/jirum/102587",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8WZ5JLV",
+      "source_text": "☆특가 5,560원\n빙그레 엔초 디카페인 커피 85ml 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8WZ5JLV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T15:03:54+00:00",
+      "title": "빙그레 엔초 디카페인 커피 85ml 5개",
+      "sale_price_krw": 5560,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797609353,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8863240921",
+          "item_id": "25847360516",
+          "vendor_item_id": "92833867795"
+        },
+        "run_id": "50330798670"
       },
       "photo_prepare_failure_count": 1
     }
