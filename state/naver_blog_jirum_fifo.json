@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 102623,
-  "pending": [],
+  "last_scanned_id": 102625,
+  "pending": [
+    {
+      "id": 102624,
+      "source_message_id": 102624,
+      "source_post_url": "https://t.me/jirum/102624",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wxmL8Ri",
+      "title": "[쿠팡] 카리노재팬 소스야끼소바 생면 2인분 320g, 2개",
+      "source_text": "3,670원 (FM코리아)\n[쿠팡] 카리노재팬 소스야끼소바 생면 2인분 320g, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wxmL8Ri\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3670,
+      "posted_at_utc": "2026-12-18T22:36:25+00:00"
+    },
+    {
+      "id": 102625,
+      "source_message_id": 102625,
+      "source_post_url": "https://t.me/jirum/102625",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/V59ERJ6",
+      "title": "[쿠팡] 센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개",
+      "source_text": "11,360원 (FM코리아)\n[쿠팡] 센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/V59ERJ6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11360,
+      "posted_at_utc": "2026-12-18T22:36:29+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12428,6 +12449,22 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-18T16:20:47.685085+00:00"
+    },
+    "102618": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-18T22:37:30.090531+00:00"
+    },
+    "102619": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-18T22:37:30.090542+00:00"
+    },
+    "102620": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-18T22:37:30.090548+00:00"
+    },
+    "102621": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-18T22:37:30.090552+00:00"
     }
   },
   "in_flight": null,
@@ -12464,100 +12501,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 102618,
-      "source_message_id": 102618,
-      "source_post_url": "https://t.me/jirum/102618",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uMsEYST",
-      "title": "부르본 랑그레이스 초콜릿크림 맛 11개입, 100g, 3개",
-      "source_text": "8,160원 (아카라이브)\n부르본 랑그레이스 초콜릿크림 맛 11개입, 100g, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uMsEYST\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8160,
-      "posted_at_utc": "2026-12-18T20:44:27+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797627526,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8628836843",
-          "item_id": "25382393437",
-          "vendor_item_id": "92376375219"
-        },
-        "run_id": "50385933030"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 102619,
-      "source_message_id": 102619,
-      "source_post_url": "https://t.me/jirum/102619",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HnFGqsD",
-      "title": "Gin no Shio Baked Goods 자색고구마 파이 26g × 10개",
-      "source_text": "4,230원 (아카라이브)\nGin no Shio Baked Goods 자색고구마 파이 26g × 10개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HnFGqsD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4230,
-      "posted_at_utc": "2026-12-18T20:44:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797627627,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9734567376",
-          "item_id": "29131934630",
-          "vendor_item_id": "96055918564"
-        },
-        "run_id": "50385933030"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 102620,
-      "source_message_id": 102620,
-      "source_post_url": "https://t.me/jirum/102620",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qkMZjvb",
-      "title": "카메다 마가리 센베이 감칠맛 간장, 12개",
-      "source_text": "14,120원 (아카라이브)\n카메다 마가리 센베이 감칠맛 간장, 12개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qkMZjvb\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14120,
-      "posted_at_utc": "2026-12-18T21:10:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797629460,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8244680206",
-          "item_id": "28861195063",
-          "vendor_item_id": "91146851025"
-        },
-        "run_id": "50391390211"
-      }
-    },
-    {
-      "id": 102621,
-      "source_message_id": 102621,
-      "source_post_url": "https://t.me/jirum/102621",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QXgnwbs",
-      "title": "이와츠카 콩가루 전병 19개입, 3개",
-      "source_text": "7,790원 (아카라이브)\n이와츠카 콩가루 전병 19개입, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QXgnwbs\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7790,
-      "posted_at_utc": "2026-12-18T21:10:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797629565,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9412356872",
-          "item_id": "21777172780",
-          "vendor_item_id": "92335587648"
-        },
-        "run_id": "50391390211"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
