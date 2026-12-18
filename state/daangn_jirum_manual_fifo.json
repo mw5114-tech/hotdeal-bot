@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102566,
-  "pending": [
-    {
-      "id": 102564,
-      "source_post_url": "https://t.me/jirum/102564",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8VC7MFD",
-      "source_text": "￦5,900원 (퀘이사존)\n[쿠팡] 1+1 오토바이 장갑 겨울용 방한 기모\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8VC7MFD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T13:26:25+00:00",
-      "title": "￦5,900원 (퀘이사존)",
-      "sale_price_krw": 5900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EsPoO37qe8J6RngrnKgGWFylcphUo4absd62Le4Pt9rNF-pBFJ27B5uW95eOnTVBsVopLZKrg5ZbTbztcfl0tGxdx6OEPSBbV3xSnUlv8UvQrh4Uh8g0_JTsgd8G1aTkf5RYy5Vr4hjKN65STp7C8vIylJUPnX3taH2WB4ZQryPQtjVlWp_Tter-9_u-jZmFKwRGzaWFpTfT1ELC7winnXkTd6Bq5fyGpCVKfDMeWTO97_8JOy_DVDgm0boV2NlfTlIhFFY4HWZTcU9oKibFrXJx2BMAyu1ybJmyFsVxgcJIfshAJnDpZVjvijy2e9voJoSqxiy9o4_lAYLsPVyx_g.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6326,5 +6314,30 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 102564,
+      "source_post_url": "https://t.me/jirum/102564",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8VC7MFD",
+      "source_text": "￦5,900원 (퀘이사존)\n[쿠팡] 1+1 오토바이 장갑 겨울용 방한 기모\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8VC7MFD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T13:26:25+00:00",
+      "title": "￦5,900원 (퀘이사존)",
+      "sale_price_krw": 5900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/EsPoO37qe8J6RngrnKgGWFylcphUo4absd62Le4Pt9rNF-pBFJ27B5uW95eOnTVBsVopLZKrg5ZbTbztcfl0tGxdx6OEPSBbV3xSnUlv8UvQrh4Uh8g0_JTsgd8G1aTkf5RYy5Vr4hjKN65STp7C8vIylJUPnX3taH2WB4ZQryPQtjVlWp_Tter-9_u-jZmFKwRGzaWFpTfT1ELC7winnXkTd6Bq5fyGpCVKfDMeWTO97_8JOy_DVDgm0boV2NlfTlIhFFY4HWZTcU9oKibFrXJx2BMAyu1ybJmyFsVxgcJIfshAJnDpZVjvijy2e9voJoSqxiy9o4_lAYLsPVyx_g.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797600845,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9798232762",
+          "item_id": "29339103701",
+          "vendor_item_id": "96252623151"
+        },
+        "run_id": "50304934140"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
