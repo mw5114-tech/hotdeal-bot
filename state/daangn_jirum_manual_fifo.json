@@ -3,17 +3,6 @@
   "last_scanned_id": 102321,
   "pending": [
     {
-      "id": 102316,
-      "source_post_url": "https://t.me/jirum/102316",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CETFXus",
-      "source_text": "6,580원 (FM코리아)\n[쿠팡] 햇반 스팸 김치 볶음밥 440g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CETFXus\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T01:22:25+00:00",
-      "title": "[쿠팡] 햇반 스팸 김치 볶음밥 440g 2개",
-      "sale_price_krw": 6580,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/gDk5_Cd_cPxGekSmgWK7Khmt0ukjsRvNwHKgO7oDgR9CWjeyMV3cigm73TgaR5_qByhGc7XnfQqyp57zRkZ7DxxMWCCfzKS0cPazlmtO8YkJFO--aZ3fv0syhOdDVnfjgVZt5f_lF7yPo6j8ScQudyROUCimWO9gbfLbNLjbC8xHmXevItAX2enLQrr-STQyF26ZO7EFQtcdZl4b4yivQgZPo9LyZoJZypvYzbqJEtdH_pZiH86JojiCePInNWwriOi3og2lGHyhbkCHWsHd0atXV0MJQ83zUUoOd0Ug_HyCipbeoEct2UvHIqzw6jLEM5oMa-eZrcUO_4kcWb156w.jpg"
-    },
-    {
       "id": 102321,
       "source_post_url": "https://t.me/jirum/102321",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9geXhjY",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/OnaE95ODzM9JbtAJ2ckdYpv7jNzpktZR1u9lNgJ9OSAgsYTpVeI9OrUIP6vPi0u3nowYMh7-8rw5bsNhsZWy9fu6GlzyF2EtRI7LaOSC56Gmd0-_YK71YY6qyTe5KLS-75gLb3DkyrXzGVCiE_whHb9hsHyDosA8BImlrBzZk1i5dnpx92bIlPjAuH3co9NFE6PT7OBWp1N_JUj2WI2NUPKIJ-DQMq8nxCDZ6Cn7bSjuqk_khK_n7Cf2MyvQS_Z0dR99HOFVH5xEoZigLC0DE7UVbt5fZfkbfZ2o6JJS3AncsnPl-LDtj9uBA3sZRNTp4qWcusFc4DbQIiTKZWsX1g.jpg"
     }
   ],
-  "in_flight": {
-    "id": 102316,
-    "status": "CLAIMED",
-    "run_id": "50200743649",
-    "at": "2026-12-18T01:24:14.232431+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3358,6 +3342,16 @@
       "vendor_item_id": "86387421547",
       "at": "2026-12-18T01:17:03.450307+00:00",
       "run_id": "50199683996"
+    },
+    "102316": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%96%87%EB%B0%98-%EC%8A%A4%ED%8C%B8-%EA%B9%80%EC%B9%98-%EB%B3%B6%EC%9D%8C%EB%B0%A5-2%EC%9D%B8%EB%B6%84-%EB%83%89%EB%8F%99-440g-2%EA%B0%9C-2%ED%95%A0%EC%9D%B8-PVp3Kvpj?from=write",
+      "posted_at_utc": "2026-12-18T01:22:25+00:00",
+      "product_id": "158010865",
+      "item_id": "23883949867",
+      "vendor_item_id": "90906792889",
+      "at": "2026-12-18T01:24:33.251623+00:00",
+      "run_id": "50200743649"
     }
   },
   "skipped_non_coupang": 4158,
