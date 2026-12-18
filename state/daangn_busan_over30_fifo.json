@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102453,
+  "last_scanned_id": 102459,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -718,7 +718,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3143,
+  "skipped_non_coupang": 3148,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2680,6 +2680,12 @@
       "source_title": "[롯데온]신세계푸드 올반 오리 고추장불고기 2kg (임박특가) (16,480원/무료)",
       "at": "2026-12-18T08:27:58.340304+00:00",
       "attempts": 1
+    },
+    "102458": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102458",
+      "source_title": "(어미새)",
+      "at": "2026-12-18T08:29:38.698891+00:00"
     }
   },
   "skipped_busan_discount": {
