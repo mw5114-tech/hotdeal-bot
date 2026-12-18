@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102429,
-  "pending": [
-    {
-      "id": 102429,
-      "source_post_url": "https://t.me/jirum/102429",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RbQdb6c",
-      "source_text": "29,670원 (뽐뿌)\n[롯데온]하루견과 블렌드 하루견과 요거트 30봉+30봉 외 (29,670원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RbQdb6c\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T07:00:26+00:00",
-      "title": "[롯데온]하루견과 블렌드 하루견과 요거트 30봉+30봉 외 (29,670원/무료)",
-      "sale_price_krw": 29670,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TD-dZl3FHa66DLp7IpI_vDBHgHxadDRgKmSoWUDZGfufbPN30_n3ipM6xI-ar9_RqOX35irgdYkAVsnRp0X3eXAlDKKdJb4rp7-5Ln761YS73EB8f04Se9rD9_zvzj0vFv-RbzAQJhtwhZ3_gQ_vQZYe9TbPIId4sjpJMbtd3oUvGQkiSukYBkGNFqmz3zzPnWSuymKf8FFjcuc5fIHmeiAOgWZDsKYJdAe8bs9lF6ePHCYGO67uWv22-XNouRVEx9vFa8JKbTl6NpupCz5Ni-Z_sV_J64N0vvunpYV37jWFCqnA01Hf67eQo4W1YOcigt7wT2h-eD2DYX0Alll8Aw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2628,6 +2616,13 @@
       "source_post_url": "https://t.me/jirum/102419",
       "source_title": "[11번가]1++등급 냉장 갈비살 400g (46,900원/무료)",
       "at": "2026-12-18T06:34:44.580880+00:00",
+      "attempts": 1
+    },
+    "102429": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102429",
+      "source_title": "[롯데온]하루견과 블렌드 하루견과 요거트 30봉+30봉 외 (29,670원/무료)",
+      "at": "2026-12-18T07:01:34.240704+00:00",
       "attempts": 1
     }
   },
