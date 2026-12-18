@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102570,
-  "pending": [],
+  "last_scanned_id": 102572,
+  "pending": [
+    {
+      "id": 102572,
+      "source_post_url": "https://t.me/jirum/102572",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RitSEFb",
+      "source_text": "👍대박 16,390원 (36.0% 할인)\n비비고 썰은 배추김치, 400g, 4개\n📌 가격 현황\n- 정상가: 25,609원\n- 할인: 9,219원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RitSEFb\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T14:37:13+00:00",
+      "title": "비비고 썰은 배추김치, 400g, 4개",
+      "sale_price_krw": 16390
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4232,7 +4242,7 @@
       "run_id": "50309961574"
     }
   },
-  "skipped_non_coupang": 4275,
+  "skipped_non_coupang": 4276,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
