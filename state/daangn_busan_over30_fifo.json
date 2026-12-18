@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102555,
-  "pending": [
-    {
-      "id": 102554,
-      "source_post_url": "https://t.me/jirum/102554",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4kNhciD",
-      "source_text": "9,300원 (뽐뿌)\n[11번가]광천김 달인 재래 전장김 20g 10봉 (9,300원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4kNhciD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T12:32:30+00:00",
-      "title": "[11번가]광천김 달인 재래 전장김 20g 10봉 (9,300원/무료)",
-      "sale_price_krw": 9300,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/D_-njB7udlfyKDCIgh_8J7e1N8hE3tdNGbEWXPm0bGzir3sf2sN1Pk8r23WydBZlXREt6ZpjarKZLb4duiCHTOk61bdZtuj5ei42FdrGZlR035rkzBWNA-NwL6vN5WJWIRA3aN54m5sh8c9NVgvUpzXZwltIPCO4z33Ac-i-XTOUQz4BVsJJKyfTsXdPhFtXnNqMECj9_O-2i1k3Cem1Rh92f46WmwPPD-K7xJ0zVu9KFV4HOwYTHlFlcViRFhHBgSViDoWv3DqN5U_HDoQ7MrsPcf9KERgNJGdERCYiY87qT5b1hLRp_4JWFundLmK4PeMMqNulCFHkcQ-WzsqlsA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2881,6 +2869,13 @@
       "source_post_url": "https://t.me/jirum/102553",
       "source_title": "[롯데온]필라델피아 플레인 치즈케이크 28oz (19,530원/무료)",
       "at": "2026-12-18T12:33:23.026459+00:00",
+      "attempts": 1
+    },
+    "102554": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102554",
+      "source_title": "[11번가]광천김 달인 재래 전장김 20g 10봉 (9,300원/무료)",
+      "at": "2026-12-18T12:33:26.529639+00:00",
       "attempts": 1
     }
   },
