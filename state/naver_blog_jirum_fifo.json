@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102360,
-  "pending": [
-    {
-      "id": 102360,
-      "source_message_id": 102360,
-      "source_post_url": "https://t.me/jirum/102360",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/75i4swB",
-      "title": "네이처리퍼블릭 허니 멜팅 립, 06 고소한코코넛, 1개",
-      "source_text": "🔥🔥🔥무지성 4,900원 (59.0% 할인)🔥🔥🔥\n네이처리퍼블릭 허니 멜팅 립, 06 고소한코코넛, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 11,951원\n- 할인: 7,051원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/75i4swB\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4900,
-      "posted_at_utc": "2026-12-18T03:23:48+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11908,6 +11897,29 @@
           "product_id": "9474807927",
           "item_id": "28204447134",
           "vendor_item_id": "95158589900"
+        },
+        "run_id": "50216723603"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 102360,
+      "source_message_id": 102360,
+      "source_post_url": "https://t.me/jirum/102360",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/75i4swB",
+      "title": "네이처리퍼블릭 허니 멜팅 립, 06 고소한코코넛, 1개",
+      "source_text": "🔥🔥🔥무지성 4,900원 (59.0% 할인)🔥🔥🔥\n네이처리퍼블릭 허니 멜팅 립, 06 고소한코코넛, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 11,951원\n- 할인: 7,051원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/75i4swB\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4900,
+      "posted_at_utc": "2026-12-18T03:23:48+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797564608,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7230521636",
+          "item_id": "20686500605",
+          "vendor_item_id": "93073631559"
         },
         "run_id": "50216723603"
       },
