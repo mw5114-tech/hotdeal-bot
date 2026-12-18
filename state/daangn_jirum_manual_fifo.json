@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102487,
-  "pending": [
-    {
-      "id": 102487,
-      "source_post_url": "https://t.me/jirum/102487",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bR2mKWY",
-      "source_text": "☆특가 9,810원 (24.5% 할인)\n퍼기 유아용 이유식 실리콘 토핑 스파츌라, 토프브라운, 2개\n📌 가격 현황\n- 정상가: 13,000원\n- 할인: 3,190원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bR2mKWY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T09:48:42+00:00",
-      "title": "퍼기 유아용 이유식 실리콘 토핑 스파츌라, 토프브라운, 2개",
-      "sale_price_krw": 9810
-    }
-  ],
-  "in_flight": {
-    "id": 102487,
-    "status": "CLAIMED",
-    "run_id": "50269843978",
-    "at": "2026-12-18T09:50:05.404413+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3935,6 +3920,16 @@
       "vendor_item_id": null,
       "at": "2026-12-18T09:47:49.244315+00:00",
       "run_id": "50269422543"
+    },
+    "102487": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8D%BC%EA%B8%B0-%EC%9C%A0%EC%95%84%EC%9A%A9-%EC%9D%B4%EC%9C%A0%EC%8B%9D-%EC%8B%A4%EB%A6%AC%EC%BD%98-%ED%86%A0%ED%95%91-%EC%8A%A4%ED%8C%8C%EC%B8%8C%EB%9D%BC-%EB%8B%A8%ED%92%88-2%EA%B0%9C-%ED%86%A0%ED%94%84-30%ED%95%A0%EC%9D%B8-P2n3g43P?from=write",
+      "posted_at_utc": "2026-12-18T09:48:42+00:00",
+      "product_id": "9542723062",
+      "item_id": "29198337673",
+      "vendor_item_id": "96118828277",
+      "at": "2026-12-18T09:50:24.116565+00:00",
+      "run_id": "50269843978"
     }
   },
   "skipped_non_coupang": 4241,
