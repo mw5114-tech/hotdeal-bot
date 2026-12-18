@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102311,
-  "pending": [
-    {
-      "id": 102311,
-      "source_post_url": "https://t.me/jirum/102311",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ry7WsxY",
-      "source_text": "☆특가 14,110원\n닥터지 브라이트닝 필링 젤 120g + 60g x 2p 기획세트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ry7WsxY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T01:10:49+00:00",
-      "title": "닥터지 브라이트닝 필링 젤 120g + 60g x 2p 기획세트",
-      "sale_price_krw": 14110
-    }
-  ],
-  "in_flight": {
-    "id": 102311,
-    "status": "CLAIMED",
-    "run_id": "50198984021",
-    "at": "2026-12-18T01:12:09.176783+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3325,6 +3310,16 @@
       "vendor_item_id": "96005839410",
       "at": "2026-12-18T00:27:57.160221+00:00",
       "run_id": "50192408815"
+    },
+    "102311": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A5%ED%84%B0%EC%A7%80-%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8B%9D-%ED%95%84%EB%A7%81-%EC%A0%A4-120g-60g-x-2p-%EA%B8%B0%ED%9A%8D%EC%84%B8-35%ED%95%A0%EC%9D%B8-P2n3YbWP?from=write",
+      "posted_at_utc": "2026-12-18T01:10:49+00:00",
+      "product_id": "4881873573",
+      "item_id": "6357408891",
+      "vendor_item_id": "73652687657",
+      "at": "2026-12-18T01:12:30.742013+00:00",
+      "run_id": "50198984021"
     }
   },
   "skipped_non_coupang": 4152,
