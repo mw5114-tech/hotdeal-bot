@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102445,
-  "pending": [],
+  "last_scanned_id": 102453,
+  "pending": [
+    {
+      "id": 102451,
+      "source_post_url": "https://t.me/jirum/102451",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RDrMBXU",
+      "source_text": "16,480원 (뽐뿌)\n[롯데온]신세계푸드 올반 오리 고추장불고기 2kg (임박특가) (16,480원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RDrMBXU\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T08:26:25+00:00",
+      "title": "[롯데온]신세계푸드 올반 오리 고추장불고기 2kg (임박특가) (16,480원/무료)",
+      "sale_price_krw": 16480,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Q9VSX7TQB8gJAQsoK1vFARMcSfr9zYyWc36ENWygAXj4w7HItCBE9lxy7ROoeisnUmVbCZH8QwO9icJ_1v_mkyUbA_B9SjxKrNXL9iDymDFMnspNNh5iSLqG09WL2C1WdKdByDwRUv0XZ6EunoYZRCJRn9lGUm_2CLy1JT0HsGVeJINC2Q2EV8Qt6xKs10JIBK5lJj2DkibWgdJvGO_cJ4yRdHR0sc-QENe4HxSFjTyjgpV1itSJld38B-Z_cyx3d9NZdhxcSUpdXO52A8SFTIy6WFL7vcxIpmjjIB18AJDRMqryosT7dCddSFFQt9esbvodQj1qYPw_i3mvZpyT2g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -718,7 +730,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3136,
+  "skipped_non_coupang": 3143,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
