@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102394,
-  "pending": [
-    {
-      "id": 102394,
-      "source_post_url": "https://t.me/jirum/102394",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5wiVZUR",
-      "source_text": "👍대박 3,560원 (38.0% 할인)\n오리온 포카칩 어니언맛, 66g, 4개\n📌 가격 현황\n- 정상가: 5,742원\n- 할인: 2,182원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5wiVZUR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T04:49:19+00:00",
-      "title": "오리온 포카칩 어니언맛, 66g, 4개",
-      "sale_price_krw": 3560
-    }
-  ],
-  "in_flight": {
-    "id": 102394,
-    "status": "CLAIMED",
-    "run_id": "50227654098",
-    "at": "2026-12-18T04:51:04.535317+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3625,6 +3610,16 @@
       "vendor_item_id": "82733666000",
       "at": "2026-12-18T04:45:40.013707+00:00",
       "run_id": "50226785864"
+    },
+    "102394": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%96%B4%EB%8B%88%EC%96%B8%EB%A7%9B-66g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-A6aYXYOj?from=write",
+      "posted_at_utc": "2026-12-18T04:49:19+00:00",
+      "product_id": "948565",
+      "item_id": "20947130911",
+      "vendor_item_id": "3007881304",
+      "at": "2026-12-18T04:51:22.966737+00:00",
+      "run_id": "50227654098"
     }
   },
   "skipped_non_coupang": 4197,
