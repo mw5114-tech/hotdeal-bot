@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "head": "dJ3Oa4Kj",
+  "head": "daDJq1xP",
   "inflight": null,
   "receipts": [
     {
@@ -41,6 +41,10 @@
     },
     {
       "id": "dJ3Oa4Kj",
+      "status": "SKIPPED_DAILY_QUOTA"
+    },
+    {
+      "id": "daDJq1xP",
       "status": "SKIPPED_DAILY_QUOTA"
     }
   ]
