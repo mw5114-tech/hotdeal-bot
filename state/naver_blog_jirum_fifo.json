@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 102384,
-  "pending": [],
+  "last_scanned_id": 102393,
+  "pending": [
+    {
+      "id": 102391,
+      "source_message_id": 102391,
+      "source_post_url": "https://t.me/jirum/102391",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LW5bki5",
+      "title": "[쿠팡] 암바사 제로 by 환타, 345ml, 24개",
+      "source_text": "11,910원 (FM코리아)\n[쿠팡] 암바사 제로 by 환타, 345ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LW5bki5\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11910,
+      "posted_at_utc": "2026-12-18T04:42:29+00:00"
+    },
+    {
+      "id": 102392,
+      "source_message_id": 102392,
+      "source_post_url": "https://t.me/jirum/102392",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Z5sbFJa",
+      "title": "[쿠팡] 몬스터에너지 울트라 시트라 355ml 24개",
+      "source_text": "27,900원 (FM코리아)\n[쿠팡] 몬스터에너지 울트라 시트라 355ml 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Z5sbFJa\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 27900,
+      "posted_at_utc": "2026-12-18T04:42:33+00:00"
+    },
+    {
+      "id": 102393,
+      "source_message_id": 102393,
+      "source_post_url": "https://t.me/jirum/102393",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tsYb7TS",
+      "title": "[쿠팡] HyperX 클라우드 알파 무선 헤드셋",
+      "source_text": "149,150원 (FM코리아)\n[쿠팡] HyperX 클라우드 알파 무선 헤드셋\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tsYb7TS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 149150,
+      "posted_at_utc": "2026-12-18T04:43:26+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -11903,6 +11934,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-18T03:44:37.059692+00:00"
+    },
+    "102359": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-18T04:43:37.350116+00:00"
     }
   },
   "in_flight": null,
@@ -11940,29 +11975,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 102359,
-      "source_message_id": 102359,
-      "source_post_url": "https://t.me/jirum/102359",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uTDwnvJ",
-      "title": "자유 스윗 피쵸크림, 260g, 1개",
-      "source_text": "🔥🔥🔥무지성 2,640원 (69.0% 할인)🔥🔥🔥\n자유 스윗 피쵸크림, 260g, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 8,516원\n- 할인: 5,876원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uTDwnvJ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2640,
-      "posted_at_utc": "2026-12-18T03:22:36+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797564970,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9474807927",
-          "item_id": "28204447134",
-          "vendor_item_id": "95158589900"
-        },
-        "run_id": "50217242420"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 102383,
       "source_message_id": 102383,
