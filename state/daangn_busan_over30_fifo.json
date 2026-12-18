@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102506,
-  "pending": [],
+  "last_scanned_id": 102509,
+  "pending": [
+    {
+      "id": 102508,
+      "source_post_url": "https://t.me/jirum/102508",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/r8quENh",
+      "source_text": "30,500원 (딜바다)\n[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/r8quENh\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T10:49:31+00:00",
+      "title": "[쿠팡] 동호식품 명태 배추김치 2kg (30,500원/무배)",
+      "sale_price_krw": 30500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/LiH-BxDcMC9wEt76HojD_z-TK4TLlH-yWReQfxbPJ1l74O4bMbkawfUnQHlfk2cJEsCMMnPS2e6RP84c88j9b92o1auiDqZgRL8p_8Zuv05JJU-kWSHr0WAWmLyfoJz7I6IK8uhuusDJXgNRtxBgmngNhAnq7z-OeGw6-eX9AYUFOJ0VJOUOdz63fXXYgvNI2nrqe0WJfB33s0PZKeDX6SvuopNejBClGzp3JIl0i6izmm7RhNSxySutNqh5Jkt9GvEjLpK8vnGwujPjlLKm4dRruZCUU5snDK9nTNNnZ9TdrwXEJsDvUFHdQJkX85hYtNwOgPJdKaXu8YrKwzOgFw.jpg"
+    },
+    {
+      "id": 102509,
+      "source_post_url": "https://t.me/jirum/102509",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/i4igKdM",
+      "source_text": "10,920원 (FM코리아)\n[쿠팡] 오리온 도도한 나쵸 치즈맛 92g 12개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/i4igKdM\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T10:49:35+00:00",
+      "title": "[쿠팡] 오리온 도도한 나쵸 치즈맛 92g 12개",
+      "sale_price_krw": 10920,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/pkcleRB1GkXZ5SVSV3VBUTiH_Mp_4RqvrqiaRpekHmdgXcPbfggAN-z_pd9SScZ1BDRSVlZaolczVN8wKr2UCtS6qbv3OridfySQU87BKBAWY_obXarycp4qKS2hh_88eJmTdxK_X414rrFVHayuTQ-SUl20g84vP77USkc0Und5rfZksGLvske9vVQlNONLi24KJcywiplxH6e1FugiW2VjgxgQKc75baZOpTjB5gyNxK2Y7z5MOG_g-XE0IS5Mxa4j_nGl37bY828-XCkQLy4-pw_UDZrvtDE_8YTaVwyDwhJTB_vJF7ojv9FzboLumSgGxCM0mTZcNI7XNiskBA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -718,7 +741,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3173,
+  "skipped_non_coupang": 3174,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
