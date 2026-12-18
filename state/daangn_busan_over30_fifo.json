@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102343,
-  "pending": [
-    {
-      "id": 102343,
-      "source_post_url": "https://t.me/jirum/102343",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PJ4RTyf",
-      "source_text": "☆특가 14,100원\n삼양라면 오리지널 컵 65g, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PJ4RTyf\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T02:32:35+00:00",
-      "title": "삼양라면 오리지널 컵 65g, 24개",
-      "sale_price_krw": 14100
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4765,6 +4755,12 @@
       "display_pct": 40,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-18T02:07:55.330710+00:00"
+    },
+    "102343": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-18T02:34:01.670934+00:00"
     }
   },
   "lowchart_deferred": [],
