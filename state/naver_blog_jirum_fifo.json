@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102433,
-  "pending": [
-    {
-      "id": 102433,
-      "source_message_id": 102433,
-      "source_post_url": "https://t.me/jirum/102433",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pyK9kua",
-      "title": "풀무원아미오 강아지 시원하개 기능성 사료, 장건강/유산균, 1.5kg 1개",
-      "source_text": "☆특가 7,090원\n풀무원아미오 강아지 시원하개 기능성 사료, 장건강/유산균, 1.5kg 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pyK9kua\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7090,
-      "posted_at_utc": "2026-12-18T07:13:56+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8915,6 +8904,10 @@
     "102432": {
       "url": "https://blog.naver.com/mw5114/224521782535",
       "at": "2026-12-18T07:14:37.509209+00:00"
+    },
+    "102433": {
+      "url": "https://blog.naver.com/mw5114/224521784550",
+      "at": "2026-12-18T07:16:10.344399+00:00"
     }
   },
   "skipped": {
@@ -12048,12 +12041,7 @@
       "at": "2026-12-18T07:01:36.470278+00:00"
     }
   },
-  "in_flight": {
-    "id": 102433,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50246443112",
-    "at": "2026-12-18T07:15:20.257387+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
