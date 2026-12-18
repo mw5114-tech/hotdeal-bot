@@ -3,17 +3,6 @@
   "last_scanned_id": 102351,
   "pending": [
     {
-      "id": 102350,
-      "source_post_url": "https://t.me/jirum/102350",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/U5TbTum",
-      "source_text": "14,100원 (FM코리아)\n[쿠팡] 삼양라면 오리지널 컵 65g 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/U5TbTum\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:04:33+00:00",
-      "title": "[쿠팡] 삼양라면 오리지널 컵 65g 24개",
-      "sale_price_krw": 14100,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/biDReHO_KWDTFVyDajttBS5M7yVJC73nQSL-Qw4cTiNzS4fGYinHYSWeIackS2BWr-YWAMg392xm0Zqjmq1L-A_cU9mhSwB9J9f9v4tCMFxVlRrKfwDkYR7d8ijfx59pG4U1Kx8gXfXp0aOiDBphZH-QzhF-sHn5JNdjDWAGDCSEjxN0v5sE3Jep6_Yeon4P0pzee3uHodEYxsfotpncqiNZmszJ9hw1LvvsAut2BQIFD2ocOPzj4VyFRt7VRxq7miW44nxjugBcKjT-xzVCTi7L8aQ_VmkJnjiUfanPzCqLanXQsR9MWGD_0mCgJhoLD2L7gl9yyfIyKrBRwo5aaA.jpg"
-    },
-    {
       "id": 102351,
       "source_post_url": "https://t.me/jirum/102351",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HqPHwHj",
@@ -25,12 +14,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/Cto6gtnlQwXv9007Jtkb21cYqI6BQeJR5fkEsBoVyEb3g4fHjxvVPMpKyXhqedtoDNl4IZDJJwOrKPyXEIjzCOzrRcC24fUqqhiCYY7RYkqKDTk3c5sIEkJpH1p6esV7vq9288h6KDM4J5ckaVvzIZE6M-PZTkhG4YetwH_T0TedP02IWd5Tso2Pmw_O8vUxa7WOFvdbRQ7O-hh5rIiQJ-IK1LnDQeedv5j39wxtOMCepTkDnUUhtKh45IL_4pIrGO0spF_a7W0F9mv_5uKBKW-ny0Oq5SJJzds4zxzeRU1X6i7xKi9_Yqn0tS_3BY-5jpQVYdfEpCIF_RzunXi_2w.jpg"
     }
   ],
-  "in_flight": {
-    "id": 102350,
-    "status": "CLAIMED",
-    "run_id": "50214359421",
-    "at": "2026-12-18T03:06:12.217670+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3438,6 +3422,16 @@
       "vendor_item_id": "91302657962",
       "at": "2026-12-18T02:49:43.790276+00:00",
       "run_id": "50212307582"
+    },
+    "102350": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91%EB%9D%BC%EB%A9%B4-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%BB%B5-65g-24%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AL1N2r5P?from=write",
+      "posted_at_utc": "2026-12-18T03:04:33+00:00",
+      "product_id": "8167992982",
+      "item_id": "20474568737",
+      "vendor_item_id": "84994381787",
+      "at": "2026-12-18T03:06:32.576865+00:00",
+      "run_id": "50214359421"
     }
   },
   "skipped_non_coupang": 4176,
