@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102393,
-  "pending": [
-    {
-      "id": 102393,
-      "source_message_id": 102393,
-      "source_post_url": "https://t.me/jirum/102393",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tsYb7TS",
-      "title": "[쿠팡] HyperX 클라우드 알파 무선 헤드셋",
-      "source_text": "149,150원 (FM코리아)\n[쿠팡] HyperX 클라우드 알파 무선 헤드셋\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tsYb7TS\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 149150,
-      "posted_at_utc": "2026-12-18T04:43:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8827,6 +8816,10 @@
     "102392": {
       "url": "https://blog.naver.com/mw5114/224521580269",
       "at": "2026-12-18T04:45:52.939412+00:00"
+    },
+    "102393": {
+      "url": "https://blog.naver.com/mw5114/224521581690",
+      "at": "2026-12-18T04:47:00.521812+00:00"
     }
   },
   "skipped": {
@@ -11928,12 +11921,7 @@
       "at": "2026-12-18T04:43:37.350116+00:00"
     }
   },
-  "in_flight": {
-    "id": 102393,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50226785864",
-    "at": "2026-12-18T04:46:10.235501+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
