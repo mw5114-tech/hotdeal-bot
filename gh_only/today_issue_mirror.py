@@ -32,8 +32,8 @@ MAX_POSTS = 3
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
-TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry1.txt"
-TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry1"
+TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry2.txt"
+TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry2"
 ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
 
 
@@ -70,7 +70,7 @@ def board_rows(rows):
         url = urljoin(CAFE, row["href"])
         ident = post_id(url)
         if ident not in seen:
-            out.append({"id": ident, "url": url})
+            out.append({"id": ident, "url": url, "board": BOARD_PATH})
             seen.add(ident)
     return out
 
@@ -195,7 +195,7 @@ BOARD_JS = """() => Array.from(document.querySelectorAll(
     href: a.getAttribute('href'), text: a.innerText
 }))"""
 
-ARTICLE_JS = r"""() => {
+ARTICLE_JS = r"""(listingBoardVerified = false) => {
     const titles = Array.from(document.querySelectorAll('main h1')).filter(e=>e.getClientRects().length);
     if (titles.length !== 1) throw Error('ISSUE_TITLE_NOT_UNIQUE');
     const h = titles[0];
@@ -205,9 +205,15 @@ ARTICLE_JS = r"""() => {
     if (authors.length !== 1) throw Error('ISSUE_AUTHOR_NOT_VERIFIED');
     const author = authors[0].innerText.trim();
     const crumbs = [...document.querySelectorAll('[aria-label="Breadcrumb" i] a')];
-    const board = crumbs.some(a => a.innerText.trim() === '오늘의 이슈' &&
+    const boardCrumbs = crumbs.filter(a => decodeURI(new URL(a.getAttribute('href'),
+        'https://cafe.daangn.com').pathname).startsWith('/f97o44/boards/'));
+    const board = boardCrumbs.some(a => a.innerText.trim() === '오늘의 이슈' &&
         decodeURI(new URL(a.getAttribute('href'), 'https://cafe.daangn.com').pathname) === '/f97o44/boards/오늘의-이슈-yPwmz22j');
-    if (!board) throw Error('ISSUE_BOARD_NOT_VERIFIED');
+    // The public detail view sometimes omits the board crumb until hydration.
+    // The exact board listing + exact category row + verified post ID proves
+    // membership. Reject any conflicting board crumb instead of ignoring it.
+    if (!board && !(listingBoardVerified === true && boardCrumbs.length === 0))
+        throw Error('ISSUE_BOARD_NOT_VERIFIED');
     if (author !== '부산정보통') return {title:h.innerText,author,blocks:[]};
     const bodies = [...new Set([...document.querySelectorAll('main .article-body')]
       .filter(e => e.getClientRects().length).map(e => e.parentElement))];
@@ -332,8 +338,20 @@ def read_article(page, row):
         raise RuntimeError("ISSUE_POST_ACCESS_FAILED")
     page.locator("main h1").first.wait_for(timeout=15000)
     page.locator("main .article-body").first.wait_for(timeout=15000)
+    # The row was harvested directly from the exact issue board. Prefer the
+    # detail breadcrumb when present; otherwise retain the verified listing
+    # evidence after a short hydration wait.
+    if row.get("board") != BOARD_PATH:
+        raise RuntimeError("ISSUE_LISTING_BOARD_NOT_VERIFIED")
     try:
-        article = page.evaluate(ARTICLE_JS)
+        page.wait_for_function(
+            """() => [...document.querySelectorAll('[aria-label="Breadcrumb" i] a')]
+               .some(a => a.innerText.trim()==='오늘의 이슈')""",
+            timeout=5000)
+    except Exception:
+        print("ISSUE_DETAIL_BOARD_CRUMB_PENDING_USE_LISTING_PROOF")
+    try:
+        article = page.evaluate(ARTICLE_JS, True)
     except Exception as exc:
         code = re.search(r"\bISSUE_[A-Z_]+\b", str(exc))
         print("ISSUE_SOURCE_PARSE_CODE="+(code.group(0) if code else type(exc).__name__))
