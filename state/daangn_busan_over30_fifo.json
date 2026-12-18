@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102417,
-  "pending": [],
+  "last_scanned_id": 102420,
+  "pending": [
+    {
+      "id": 102419,
+      "source_post_url": "https://t.me/jirum/102419",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BNLWP6Z",
+      "source_text": "46,900원 (뽐뿌)\n[11번가]1++등급 냉장 갈비살 400g (46,900원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BNLWP6Z\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T06:33:27+00:00",
+      "title": "[11번가]1++등급 냉장 갈비살 400g (46,900원/무료)",
+      "sale_price_krw": 46900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/k-kbfaIRO4YqI2CYNZ49ojwrIpFHvdxLSdIACyQFtemgLXs1sZLsTMn8sU8RWZvc_JiBJV3HTZwxv8bRejU7aPTSLt-2NAHzl8mcarfcxoGIV-DJ8Q842WAen-JLI93qPV29MPMggk-GS4bq46QsERnT8BmV9sPNcZDq_vAUpqFai-WcatcZevXFW2e0hdrgSL9s9e_Cmq-TD0NUfxLm0h0lKtpEJuqIPX9nBSXcR7zNxb_qFAxld4sbWVD1rEJOBrTguuwVQdntryVDzA_u5p4kYCUi8sV_k7jeFAVAN5ZPGFrQ36yBs_6dasK7dUnGmgHexlO4ZglS9GeaFZoU7g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -685,7 +697,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3126,
+  "skipped_non_coupang": 3127,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2593,6 +2605,12 @@
       "source_title": "",
       "at": "2026-12-18T05:35:09.078962+00:00",
       "attempts": 1
+    },
+    "102420": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102420",
+      "source_title": "￦83,000 (퀘이사존)",
+      "at": "2026-12-18T06:34:36.672110+00:00"
     }
   },
   "skipped_busan_discount": {
