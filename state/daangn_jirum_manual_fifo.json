@@ -3,15 +3,6 @@
   "last_scanned_id": 102372,
   "pending": [
     {
-      "id": 102371,
-      "source_post_url": "https://t.me/jirum/102371",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/nWBY6KA",
-      "source_text": "☆특가 13,020원\n환타 제로 포도향 350ml 24캔  역대급최저가\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/nWBY6KA\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:37:20+00:00",
-      "title": "환타 제로 포도향 350ml 24캔 역대급최저가",
-      "sale_price_krw": 13020
-    },
-    {
       "id": 102372,
       "source_post_url": "https://t.me/jirum/102372",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yUhHWmf",
@@ -21,12 +12,7 @@
       "sale_price_krw": 7670
     }
   ],
-  "in_flight": {
-    "id": 102371,
-    "status": "CLAIMED",
-    "run_id": "50218630919",
-    "at": "2026-12-18T03:39:03.271842+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3554,6 +3540,16 @@
       "vendor_item_id": "92923552125",
       "at": "2026-12-18T03:38:29.248457+00:00",
       "run_id": "50218303975"
+    },
+    "102371": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%EC%A0%9C%EB%A1%9C-%ED%8F%AC%EB%8F%84%ED%96%A5-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-350ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-PN2EqpoP?from=write",
+      "posted_at_utc": "2026-12-18T03:37:20+00:00",
+      "product_id": "8152058248",
+      "item_id": "24240532000",
+      "vendor_item_id": "88378289080",
+      "at": "2026-12-18T03:39:22.603477+00:00",
+      "run_id": "50218630919"
     }
   },
   "skipped_non_coupang": 4184,
