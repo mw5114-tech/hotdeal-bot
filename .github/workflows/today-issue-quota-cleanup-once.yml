@@ -1,0 +1,77 @@
+name: Today issue | 한도 도달 미발행 정리 (1회, 게시 금지)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/today-issue-quota-cleanup-once.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    if: >-
+      github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+      github.run_attempt == 1 &&
+      github.event.head_commit.message == 'maintenance: discard today issue backlog at quota 20261218'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    concurrency:
+      group: naver-blog-jirum-state-and-publisher
+      cancel-in-progress: false
+    env:
+      GH_STATE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --with-deps --only-shell chromium
+      - name: Validate current code
+        run: python -m unittest -v test_today_issue_mirror.py
+      - name: Confirm latest issue time and drop only quota-blocked issue rows
+        run: |
+          python - <<'PY'
+          from gh_only import today_issue_mirror as m
+          from gh_only import naver_daily_quota as quota
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import urlsplit
+          store=m.Store()
+          state,_=store.read()
+          if state.get("inflight"):
+              raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              try:
+                  source=browser.new_context(locale="ko-KR", timezone_id="Asia/Seoul")
+                  page=source.new_page()
+                  queue=m.fetch_board(page,state["head"])
+                  print("ISSUE_CLEANUP_PENDING="+str(len(queue)))
+                  row=queue[-1] if queue else m.latest_row(page)
+                  response=page.goto(row["url"],wait_until="domcontentloaded",timeout=35000)
+                  if response and response.status==200 and m.post_id(page.url)==row["id"]:
+                      page.locator("main h1").first.wait_for(timeout=15000)
+                      page.locator("main .article-body").first.wait_for(timeout=15000)
+                      page.wait_for_timeout(1000)
+                      proof=page.evaluate(m.PUBLICATION_TIME_JS)
+                      print("ISSUE_PROBE_EXACT_TIMESTAMP_COUNT="+str(len(proof["exact"])))
+                      print("ISSUE_PROBE_DAY_VERDICT="+m.publication_day_verdict(proof))
+                  day=m.kst_day()
+                  slots=m.remaining_quota_slots(quota,day)
+                  print("ISSUE_CLEANUP_REMAINING_QUOTA="+str(slots))
+                  if slots==0 and queue:
+                      store.discard_rows(queue,state["head"],"SKIPPED_DAILY_QUOTA")
+                      print("ISSUE_CLEANUP_DROPPED="+str(len(queue)))
+                  else:
+                      print("ISSUE_CLEANUP_NO_STATE_WRITE")
+                  print("ISSUE_CLEANUP_NO_NAVER_NO_PUBLISH")
+              finally:
+                  browser.close()
+          PY
