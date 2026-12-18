@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102397,
-  "pending": [
-    {
-      "id": 102397,
-      "source_message_id": 102397,
-      "source_post_url": "https://t.me/jirum/102397",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UoptiFN",
-      "title": "아카페라 빙그레 사이즈업 벤티 헤이즐넛아메리카노, 600ml, 24개",
-      "source_text": "☆특가 20,060원\n아카페라 빙그레 사이즈업 벤티 헤이즐넛아메리카노, 600ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UoptiFN\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 20060,
-      "posted_at_utc": "2026-12-18T05:07:48+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8839,6 +8828,10 @@
     "102395": {
       "url": "https://blog.naver.com/mw5114/224521589400",
       "at": "2026-12-18T04:53:03.776850+00:00"
+    },
+    "102397": {
+      "url": "https://blog.naver.com/mw5114/224521611612",
+      "at": "2026-12-18T05:09:59.960449+00:00"
     }
   },
   "skipped": {
@@ -11944,12 +11937,7 @@
       "at": "2026-12-18T04:53:24.458326+00:00"
     }
   },
-  "in_flight": {
-    "id": 102397,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50229894695",
-    "at": "2026-12-18T05:09:08.904469+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
