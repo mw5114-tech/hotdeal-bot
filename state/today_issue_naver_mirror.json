@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "head": "jbEMp9Zd",
-  "inflight": {
-    "id": "daDNO89P",
-    "previous_head": "jbEMp9Zd",
-    "run_id": "50197081672",
-    "claimed_at": "2026-12-18T00:59:43.991343+00:00"
-  },
+  "head": "daDNO89P",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224521273342",
       "latest_test": true
+    },
+    {
+      "id": "daDNO89P",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224521281255"
     }
   ]
 }
