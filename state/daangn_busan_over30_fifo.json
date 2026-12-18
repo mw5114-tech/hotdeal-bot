@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102352,
-  "pending": [
-    {
-      "id": 102352,
-      "source_post_url": "https://t.me/jirum/102352",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mmLzGkU",
-      "source_text": "👍대박 10,360원 (35.2% 할인)\n바프 군옥수수맛 아몬드, 120g, 5개\n📌 가격 현황\n- 정상가: 16,000원\n- 할인: 5,640원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mmLzGkU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:08:08+00:00",
-      "title": "바프 군옥수수맛 아몬드, 120g, 5개",
-      "sale_price_krw": 10360
-    }
-  ],
-  "in_flight": {
-    "id": 102352,
-    "status": "CLAIMED",
-    "run_id": "50214887580",
-    "at": "2026-12-18T03:09:30.838126+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -587,6 +572,17 @@
       "vendor_item_id": "73360594875",
       "at": "2026-12-18T02:30:31.317089+00:00",
       "run_id": "50209825549",
+      "members_only_verified_before_submit": true
+    },
+    "102352": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/f97o44/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%ED%94%84-%EA%B5%B0%EC%98%A5%EC%88%98%EC%88%98%EB%A7%9B-%EC%95%84%EB%AA%AC%EB%93%9C-190g-5%EA%B0%9C-45%ED%95%A0%EC%9D%B8-PnnORZWP?from=write",
+      "posted_at_utc": "2026-12-18T03:08:08+00:00",
+      "product_id": "6875502272",
+      "item_id": "18656055833",
+      "vendor_item_id": "85350402575",
+      "at": "2026-12-18T03:09:49.447173+00:00",
+      "run_id": "50214887580",
       "members_only_verified_before_submit": true
     }
   },
