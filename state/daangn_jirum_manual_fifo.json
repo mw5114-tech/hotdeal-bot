@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102312,
-  "pending": [],
+  "last_scanned_id": 102315,
+  "pending": [
+    {
+      "id": 102315,
+      "source_post_url": "https://t.me/jirum/102315",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5YWz9ry",
+      "source_text": "14,880원 (어미새)\n금천미트 대패삼겹살 2kg 14,880원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5YWz9ry\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T01:21:34+00:00",
+      "title": "금천미트 대패삼겹살 2kg",
+      "sale_price_krw": 14880,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/CEihdUFfjDk_PwzkGPnm56T7wjEpacCQBld93p0Ee8UV8klxZh8ywyx2BlA2_p3PrKPHP1UEX003wC_LL1rOZ9Al2Rrcbuw7kNPemSu5rdgpd_QQ4JRYq5to9EkaxTzF9MEASe4WUicn2vC9PBtazGMgSMl4gBlBGNH3WYMUCpzEhANFLv4OlgiR34gfCR5aY4Df2W0WNF2nLOoSFUk3v9oH7GlcIuPlAHY6s9QXWnQITLrapi5zfxPErqpeQYooPm4bKe2HWCiIOSwW4OMkuXdaBonmsI4eSeY-iiBdDn7z8YJvLuWziH7pzM3CCCeOOg9smhEhlgtulr2ZBXTH0g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3332,7 +3344,7 @@
       "run_id": "50199683996"
     }
   },
-  "skipped_non_coupang": 4152,
+  "skipped_non_coupang": 4154,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
