@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102401,
-  "pending": [
-    {
-      "id": 102401,
-      "source_message_id": 102401,
-      "source_post_url": "https://t.me/jirum/102401",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/p5VEbCs",
-      "title": "450g, 3개💥가격",
-      "source_text": "☆특가 14,500원\n450g, 3개💥가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/p5VEbCs\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14500,
-      "posted_at_utc": "2026-12-18T05:18:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8843,6 +8832,10 @@
     "102397": {
       "url": "https://blog.naver.com/mw5114/224521611612",
       "at": "2026-12-18T05:09:59.960449+00:00"
+    },
+    "102401": {
+      "url": "https://blog.naver.com/mw5114/224521625705",
+      "at": "2026-12-18T05:20:46.203931+00:00"
     }
   },
   "skipped": {
@@ -11953,12 +11946,7 @@
       "at": "2026-12-18T05:10:55.896791+00:00"
     }
   },
-  "in_flight": {
-    "id": 102401,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50231341573",
-    "at": "2026-12-18T05:19:57.451410+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
