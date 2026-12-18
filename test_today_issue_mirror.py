@@ -88,6 +88,62 @@ class LogicTests(unittest.TestCase):
         self.assertEqual([r["status"] for r in store.data["receipts"]],
                          ["SKIPPED_OLD_KST_DAY","SKIPPED_UNVERIFIED_PUBLICATION_TIME"])
 
+    def test_body_limits_classify_exact_reason_and_keep_inclusive_boundaries(self):
+        def text_block(n):
+            return {"kind":"text","text":"x"*n,"runs":[{"text":"x"*n}]}
+        img={"kind":"image","url":"https://img.kr.gcp-karroter.net/community/community/x.webp"}
+        for blocks,status in (
+            ([img],"SKIPPED_BODY_EMPTY"),
+            ([text_block(15001)],"SKIPPED_BODY_TOO_LONG"),
+            ([text_block(1)]+[img]*13,"SKIPPED_TOO_MANY_IMAGES"),
+        ):
+            with self.subTest(status=status):
+                with self.assertRaises(m.IssueDiscard) as caught:
+                    m.validate_article({"title":"test","blocks":blocks})
+                self.assertEqual(caught.exception.status,status)
+        article={"title":"test","blocks":[text_block(15000)]+[img]*12}
+        self.assertIs(m.validate_article(article),article)
+
+    def test_body_limit_discards_only_invalid_row_without_retry(self):
+        invalid={"title":"test","blocks":[{"kind":"text","text":"x"*15001,
+                                          "runs":[{"text":"x"*15001}]}]}
+        valid={"title":"test","blocks":[{"kind":"text","text":"ok","runs":[{"text":"ok"}]}]}
+        queue=[{"id":"NewA1234"},{"id":"NewB1234"}]
+        for invalid_index in (0,1):
+            with self.subTest(invalid_index=invalid_index):
+                store=MemoryIssueStore()
+                invalid_id=queue[invalid_index]["id"]
+                def read_source(page,row,**kw):
+                    return m.validate_article(invalid if row["id"]==invalid_id else valid)
+                def simulate_publish(browser,article,claim,**kw):
+                    claim()
+                    return "https://blog.naver.com/mw5114/123456789"
+                with patch.object(m,"remaining_quota_slots",return_value=2), \
+                     patch.object(m,"read_article",side_effect=read_source) as read, \
+                     patch.object(m,"download_images") as download, \
+                     patch.object(m,"publish_article",side_effect=simulate_publish) as publish:
+                    m.run_newest_issues(store,None,None,queue,store.data)
+                self.assertEqual(read.call_count,2)
+                self.assertEqual(download.call_count,1)
+                self.assertEqual(publish.call_count,1)
+                self.assertEqual(store.data["head"],"NewB1234")
+                self.assertIsNone(store.data["inflight"])
+                self.assertEqual({r["id"]:r["status"] for r in store.data["receipts"]},
+                                 {r["id"]:("SKIPPED_BODY_TOO_LONG" if r["id"]==invalid_id
+                                           else "PUBLISHED") for r in queue})
+                self.assertEqual(m.pending_rows(list(reversed(queue)),store.data["head"]),[])
+
+    def test_non_limit_source_error_is_still_a_failure(self):
+        store=MemoryIssueStore()
+        with patch.object(m,"remaining_quota_slots",return_value=2), \
+             patch.object(m,"read_article",side_effect=RuntimeError("ISSUE_SOURCE_TEXT_MISMATCH")), \
+             patch.object(m,"publish_article") as publish:
+            with self.assertRaisesRegex(RuntimeError,"ISSUE_SOURCE_TEXT_MISMATCH"):
+                m.run_newest_issues(store,None,None,[{"id":"NewA1234"}],store.data)
+        publish.assert_not_called()
+        self.assertEqual(store.data["head"],"Head1234")
+        self.assertEqual(store.data["receipts"],[])
+
     def test_discard_does_not_clear_uncertain_publication_or_receipt(self):
         receipt={"id":"NewA1234","status":"PUBLISHED","url":"https://blog.naver.com/mw5114/123456789"}
         store=MemoryIssueStore([receipt])

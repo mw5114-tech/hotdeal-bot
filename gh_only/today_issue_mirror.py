@@ -30,7 +30,11 @@ STATE_PATH = "state/today_issue_naver_mirror.json"
 IMAGE_HOST = "img.kr.gcp-karroter.net"
 MAX_POSTS = 2
 KST = timezone(timedelta(hours=9))
-DISCARD_STATUSES = {"SKIPPED_DAILY_QUOTA", "SKIPPED_NOT_LATEST", "SKIPPED_OLD_KST_DAY", "SKIPPED_UNVERIFIED_PUBLICATION_TIME"}
+DISCARD_STATUSES = {
+    "SKIPPED_DAILY_QUOTA", "SKIPPED_NOT_LATEST", "SKIPPED_OLD_KST_DAY",
+    "SKIPPED_UNVERIFIED_PUBLICATION_TIME", "SKIPPED_BODY_EMPTY",
+    "SKIPPED_BODY_TOO_LONG", "SKIPPED_TOO_MANY_IMAGES",
+}
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
@@ -356,8 +360,14 @@ def validate_article(article):
             total += len(block["text"])
         else:
             raise RuntimeError("ISSUE_UNKNOWN_BLOCK")
-    if total == 0 or total > 15000 or images > MAX_IMAGES:
-        raise RuntimeError("ISSUE_BODY_LIMIT")
+    # Deterministic source size limits are permanent skips, not publish failures.
+    # Only these verified limits are skippable; malformed source/layout still fails closed.
+    if total == 0:
+        raise IssueDiscard("SKIPPED_BODY_EMPTY")
+    if total > 15000:
+        raise IssueDiscard("SKIPPED_BODY_TOO_LONG")
+    if images > MAX_IMAGES:
+        raise IssueDiscard("SKIPPED_TOO_MANY_IMAGES")
     return article
 
 
