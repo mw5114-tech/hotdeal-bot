@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102496,
-  "pending": [],
+  "last_scanned_id": 102500,
+  "pending": [
+    {
+      "id": 102499,
+      "source_post_url": "https://t.me/jirum/102499",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/g2oZYtW",
+      "source_text": "121,460원 (뽐뿌)\n[옥션]내셔널지오그래픽 튜브 덕다운 남성점퍼 (121,460원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/g2oZYtW\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T10:23:31+00:00",
+      "title": "[옥션]내셔널지오그래픽 튜브 덕다운 남성점퍼 (121,460원/무료)",
+      "sale_price_krw": 121460,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/br9IxQf2hIBFhviC-GsID5eOmRbnMyyaf3x72exAdL9i4HN8pp6EJz-WvEwMX_KK1Onwm4jYc4T7ctdu9lw5xKg_i4dxwdF8Luy1SdPqaUmc0a9x00pDfKd9-8B1eNDGffBrR9yuuPZPJ-UR6qR5jj-JwHBe2GqFiU-emc2-uFeZlJi61behIOQAMiTxU5376RfT2TolS3l1wFTj7ZUEaQZWTclWSh8AdJHe5zTfSa-jKw8RAhpnQlVnae2Z9X6-z8-K6Yu3lKeREO_H7JEWG6u0uD0MdpD45RRb0RrUXICbsV4eRpgQ1Gt4kcBOq1iBIeNSE6bFXKTccI6KW2YVBg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3942,7 +3954,7 @@
       "run_id": "50270544280"
     }
   },
-  "skipped_non_coupang": 4247,
+  "skipped_non_coupang": 4250,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
