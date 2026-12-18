@@ -1,0 +1,669 @@
+"""Public 부산 알뜰지도 오늘의 이슈 -> owner Naver Blog, manual dispatch only.
+
+Do not import hotdeal formatting or modify its state. Source reads run in an
+anonymous browser; the Naver session is used only in its own editor context.
+No source article, image, session, or raw page is stored in GitHub or logs.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import hashlib
+import html
+import json
+import os
+import re
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib import request
+from urllib.parse import unquote, urljoin, urlsplit
+
+REPO = "mw5114-tech/hotdeal-bot"
+CAFE = "https://cafe.daangn.com"
+BOARD_PATH = "/f97o44/boards/오늘의-이슈-yPwmz22j"
+BOARD_URL = CAFE + BOARD_PATH
+POST_PREFIX = "/f97o44/posts/"
+AUTHOR = "부산정보통"
+CATEGORY = "오늘의 이슈"
+STATE_PATH = "state/today_issue_naver_mirror.json"
+IMAGE_HOST = "img.kr.gcp-karroter.net"
+MAX_POSTS = 3
+MAX_IMAGE_SIZE = 2_500_000
+MAX_IMAGES = 12
+MAX_PAGES = 5
+ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
+
+
+def post_id(url: str) -> str:
+    p = urlsplit(urljoin(CAFE, url))
+    if (p.scheme != "https" or p.netloc != "cafe.daangn.com"
+            or p.query or p.fragment):
+        raise ValueError("ISSUE_SOURCE_URL_NOT_ALLOWED")
+    path = unquote(p.path)
+    if not path.startswith(POST_PREFIX) or "/" in path[len(POST_PREFIX):]:
+        raise ValueError("ISSUE_SOURCE_PATH_NOT_ALLOWED")
+    ident = path.rsplit("-", 1)[-1]
+    if not ID_RE.fullmatch(ident):
+        raise ValueError("ISSUE_SOURCE_ID_INVALID")
+    return ident
+
+
+def image_url(url: str) -> str:
+    p = urlsplit(url)
+    if (p.scheme != "https" or p.netloc != IMAGE_HOST
+            or not p.path.startswith("/community/community/")
+            or p.fragment or not re.search(r"\.(webp|png|jpe?g)$", p.path, re.I)):
+        raise ValueError("ISSUE_IMAGE_SOURCE_NOT_ALLOWED")
+    return url
+
+
+def board_rows(rows):
+    """Accept only visible issue rows, never notices, pinned or other boards."""
+    out, seen = [], set()
+    for row in rows:
+        lines = [x.strip() for x in row["text"].splitlines() if x.strip()]
+        if not lines or lines[0] != CATEGORY or "고정됨" in lines[1:3]:
+            continue
+        url = urljoin(CAFE, row["href"])
+        ident = post_id(url)
+        if ident not in seen:
+            out.append({"id": ident, "url": url})
+            seen.add(ident)
+    return out
+
+
+def pending_rows(rows, head):
+    """The list is newest-first. Never backfill blindly if the anchor vanished."""
+    if not ID_RE.fullmatch(head):
+        raise RuntimeError("ISSUE_WATERMARK_INVALID")
+    ids = [row["id"] for row in rows]
+    if head not in ids:
+        raise RuntimeError("ISSUE_WATERMARK_NOT_VISIBLE_NO_BACKFILL")
+    return list(reversed(rows[:ids.index(head)]))
+
+
+def validate_state(state):
+    if (not isinstance(state, dict) or state.get("schema") != 1
+            or not isinstance(state.get("head"), str)
+            or not ID_RE.fullmatch(state["head"])
+            or not isinstance(state.get("receipts"), list)):
+        raise RuntimeError("ISSUE_STATE_INVALID")
+    inflight = state.get("inflight")
+    if inflight is not None and (
+        not isinstance(inflight, dict) or not ID_RE.fullmatch(str(inflight.get("id", "")))
+        or inflight.get("previous_head") != state["head"]
+    ):
+        raise RuntimeError("ISSUE_CLAIM_INVALID")
+
+
+class Store:
+    def __init__(self):
+        self.token = os.getenv("GH_STATE_TOKEN", "")
+        if os.getenv("GITHUB_REPOSITORY") != REPO or not self.token:
+            raise RuntimeError("ISSUE_STATE_AUTH_REQUIRED")
+
+    def api(self, method, payload=None):
+        req = request.Request(
+            f"https://api.github.com/repos/{REPO}/contents/{STATE_PATH}",
+            method=method, data=None if payload is None else json.dumps(payload).encode(),
+            headers={"Authorization": "Bearer " + self.token,
+                     "Accept": "application/vnd.github+json",
+                     "X-GitHub-Api-Version": "2022-11-28",
+                     "Content-Type": "application/json", "Cache-Control": "no-cache",
+                     "User-Agent": "TodayIssueMirror/1.0"},
+        )
+        with request.urlopen(req, timeout=20) as res:
+            return json.load(res)
+
+    def read(self):
+        obj = self.api("GET")
+        state = json.loads(base64.b64decode(obj["content"]))
+        validate_state(state)
+        return state, obj["sha"]
+
+    def write(self, state, sha, message):
+        validate_state(state)
+        result = self.api("PUT", {
+            "message": message, "sha": sha, "branch": "main",
+            "content": base64.b64encode((json.dumps(state, ensure_ascii=False, indent=2)
+                                         + "\n").encode()).decode(),
+        })
+        # A durable claim must be acknowledged before the final click.
+        if not isinstance(result.get("content", {}).get("sha"), str):
+            raise RuntimeError("ISSUE_STATE_WRITE_UNCONFIRMED")
+
+    def claim(self, ident, previous_head):
+        state, sha = self.read()
+        if state.get("inflight") or state["head"] != previous_head:
+            raise RuntimeError("ISSUE_SOURCE_ALREADY_CLAIMED_OR_STATE_CHANGED")
+        state["inflight"] = {"id": ident, "previous_head": previous_head,
+                             "run_id": os.getenv("GITHUB_RUN_ID", ""),
+                             "claimed_at": datetime.now(timezone.utc).isoformat()}
+        self.write(state, sha, "state: claim today issue before final publish")
+
+    def advance(self, ident, previous_head, *, url=None, skipped=False):
+        state, sha = self.read()
+        if state["head"] != previous_head:
+            raise RuntimeError("ISSUE_STATE_HEAD_CHANGED")
+        flight = state.get("inflight")
+        if skipped:
+            if flight is not None:
+                raise RuntimeError("ISSUE_CANNOT_SKIP_CLAIMED_POST")
+        elif not flight or flight["id"] != ident or not re.fullmatch(
+                r"https://blog\.naver\.com/mw5114/\d{8,18}", url or ""):
+            raise RuntimeError("ISSUE_PUBLISH_RECEIPT_INVALID")
+        state["head"] = ident
+        state["inflight"] = None
+        state["receipts"] = (state["receipts"] + [
+            {"id": ident, "status": "SKIPPED_OTHER_AUTHOR" if skipped else "PUBLISHED",
+             **({"url": url} if url else {})}
+        ])[-200:]
+        self.write(state, sha, "state: checkpoint today issue")
+
+
+BOARD_JS = """() => Array.from(document.querySelectorAll(
+    'a.block.group[href^="/f97o44/posts/"]'
+)).filter(a => a.getClientRects().length).map(a => ({
+    href: a.getAttribute('href'), text: a.innerText
+}))"""
+
+ARTICLE_JS = r"""() => {
+    const titles = Array.from(document.querySelectorAll('main h1')).filter(e=>e.getClientRects().length);
+    if (titles.length !== 1) throw Error('ISSUE_TITLE_NOT_UNIQUE');
+    const h = titles[0];
+    const header = h.parentElement?.parentElement?.firstElementChild;
+    const authors = header?.querySelectorAll('span.t4-bold.text-fg-neutral.truncate') || [];
+    if (authors.length !== 1) throw Error('ISSUE_AUTHOR_NOT_VERIFIED');
+    const author = authors[0].innerText.trim();
+    const crumbs = [...document.querySelectorAll('[aria-label="Breadcrumb"] a')];
+    const board = crumbs.some(a => a.innerText.trim() === '오늘의 이슈' &&
+        decodeURI(a.getAttribute('href') || '') === '/f97o44/boards/오늘의-이슈-yPwmz22j');
+    if (!board) throw Error('ISSUE_BOARD_NOT_VERIFIED');
+    if (author !== '부산정보통') return {title:h.innerText,author,blocks:[]};
+    const bodies = [...h.parentElement.children].filter(x => x.querySelector('.article-body'));
+    if (bodies.length !== 1) throw Error('ISSUE_BODY_NOT_UNIQUE');
+    const blocks = [];
+    function walk(node, style, runs) {
+        if (node.nodeType === 3) {
+            if (node.nodeValue) runs.push({...style, text:node.nodeValue});
+            return;
+        }
+        if (node.nodeType !== 1) return;
+        const tag = node.tagName.toLowerCase();
+        if (tag === 'br') {runs.push({...style,text:'\n'}); return;}
+        if (!['div','span','p','strong','b','em','i','u','s','del','a'].includes(tag))
+            throw Error('ISSUE_UNSUPPORTED_TEXT_MARKUP');
+        const next = {...style};
+        if (['strong','b'].includes(tag)) next.bold = true;
+        if (['em','i'].includes(tag)) next.italic = true;
+        if (tag === 'u') next.underline = true;
+        if (['s','del'].includes(tag)) next.strike = true;
+        if (tag === 'a') {
+            if (!/^https?:\/\//i.test(node.href || '')) throw Error('ISSUE_LINK_NOT_HTTP');
+            next.href=node.href;
+        }
+        for (const child of node.childNodes) walk(child,next,runs);
+    }
+    for (const child of bodies[0].children) {
+        if (child.matches('.article-body')) {
+            const runs=[];
+            walk(child,{},runs);
+            const text = child.innerText;
+            blocks.push({kind:'text',text,runs});
+        } else if (child.matches('button.media-display-container')) {
+            const imgs = child.querySelectorAll('img.media-display-element[alt^="Post image "]');
+            if (imgs.length !== 1) throw Error('ISSUE_UNSUPPORTED_MEDIA');
+            blocks.push({kind:'image',url:imgs[0].getAttribute('src')});
+        } else {
+            throw Error('ISSUE_UNKNOWN_BODY_BLOCK');
+        }
+    }
+    return {title:h.innerText,author,blocks};
+}"""
+
+
+def fetch_board(page, head):
+    res = page.goto(BOARD_URL, wait_until="domcontentloaded", timeout=35000)
+    if not res or res.status != 200 or unquote(urlsplit(page.url).path) != BOARD_PATH:
+        raise RuntimeError("ISSUE_BOARD_ACCESS_FAILED")
+    page.locator("a.block.group[href^='/f97o44/posts/']").first.wait_for(timeout=15000)
+    for page_index in range(MAX_PAGES + 1):
+        rows = board_rows(page.evaluate(BOARD_JS))
+        if head in {r["id"] for r in rows}:
+            return pending_rows(rows, head)
+        if page_index == MAX_PAGES:
+            break
+        # The board's visible list owns its load-more button. Do not click
+        # unrelated notices, gallery or sidebar "더보기" buttons.
+        list_heading = page.get_by_role("heading", name=re.compile(r"^오늘의 이슈\s+\d+$"))
+        if list_heading.count() != 1:
+            break
+        container = list_heading.locator("xpath=..")
+        more = container.get_by_role("button", name="더보기", exact=True)
+        if more.count() != 1 or not more.is_visible():
+            break
+        n = page.locator("a.block.group[href^='/f97o44/posts/']").count()
+        more.click(timeout=7000)
+        try:
+            page.wait_for_function(
+                "(n) => document.querySelectorAll('a.block.group[href^=\"/f97o44/posts/\"]').length > n",
+                arg=n, timeout=10000)
+        except Exception:
+            break
+    raise RuntimeError("ISSUE_WATERMARK_NOT_VISIBLE_NO_BACKFILL")
+
+
+def validate_article(article):
+    if (not isinstance(article.get("title"), str) or not article["title"].strip()
+            or len(article["title"].encode("utf-16-le")) // 2 > 88):
+        raise RuntimeError("ISSUE_TITLE_UNSAFE_OR_TOO_LONG")
+    blocks = article.get("blocks")
+    if not isinstance(blocks, list) or not 1 <= len(blocks) <= 100:
+        raise RuntimeError("ISSUE_BODY_EMPTY_OR_TOO_LARGE")
+    images = 0
+    total = 0
+    for block in blocks:
+        if block.get("kind") == "image":
+            image_url(block["url"])
+            images += 1
+        elif block.get("kind") == "text":
+            runs = block["runs"]
+            if not isinstance(runs, list) or any(not isinstance(r.get("text"), str) for r in runs):
+                raise RuntimeError("ISSUE_TEXT_RUNS_INVALID")
+            if normalized("".join(r["text"] for r in runs)) != normalized(block["text"]):
+                raise RuntimeError("ISSUE_SOURCE_TEXT_MISMATCH")
+            total += len(block["text"])
+        else:
+            raise RuntimeError("ISSUE_UNKNOWN_BLOCK")
+    if total == 0 or total > 15000 or images > MAX_IMAGES:
+        raise RuntimeError("ISSUE_BODY_LIMIT")
+    return article
+
+
+def read_article(page, row):
+    res = page.goto(row["url"], wait_until="domcontentloaded", timeout=35000)
+    if not res or res.status != 200 or post_id(page.url) != row["id"]:
+        raise RuntimeError("ISSUE_POST_ACCESS_FAILED")
+    page.locator("main h1").wait_for(timeout=15000)
+    page.locator("main .article-body").first.wait_for(timeout=15000)
+    article = page.evaluate(ARTICLE_JS)
+    if article["author"] != AUTHOR:
+        return None
+    return validate_article(article)
+
+
+class NoRedirect(request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise RuntimeError("ISSUE_IMAGE_REDIRECT_BLOCKED")
+
+
+def download_images(article, directory):
+    from PIL import Image
+    opener = request.build_opener(NoRedirect())
+    for index, block in enumerate(article["blocks"]):
+        if block["kind"] != "image":
+            continue
+        url = image_url(block["url"])
+        with opener.open(request.Request(url, headers={
+            "User-Agent":"TodayIssueMirror/1.0", "Referer": CAFE + "/",
+        }), timeout=20) as res:
+            if res.status != 200 or not res.headers.get("Content-Type","").startswith("image/"):
+                raise RuntimeError("ISSUE_IMAGE_RESPONSE_INVALID")
+            data = res.read(MAX_IMAGE_SIZE + 1)
+        if not 0 < len(data) <= MAX_IMAGE_SIZE:
+            raise RuntimeError("ISSUE_IMAGE_SIZE_UNSUPPORTED")
+        suffix = Path(urlsplit(url).path).suffix.lower()
+        path = Path(directory) / f"image-{index:03d}{suffix}"
+        path.write_bytes(data)
+        with Image.open(path) as img:
+            if img.format not in {"WEBP","PNG","JPEG"} or getattr(img,"n_frames",1) != 1:
+                raise RuntimeError("ISSUE_IMAGE_FORMAT_UNSUPPORTED")
+            img.verify()
+        block["file"] = path
+        block["sha256"] = hashlib.sha256(data).hexdigest()
+
+
+def normalized(value):
+    # SmartEditor may use nonbreaking/zero-width spaces and empty spacer lines.
+    return "\n".join(line.strip() for line in
+        str(value).replace("\r\n","\n").replace("\xa0"," ").replace("\u200b","").split("\n")
+        if line.strip())
+
+
+def rich_html(block):
+    result = []
+    for run in block["runs"]:
+        t = html.escape(run["text"]).replace("\n","<br>")
+        for attr, tag in (("bold","strong"),("italic","em"),("underline","u"),("strike","s")):
+            if run.get(attr):
+                t = f"<{tag}>{t}</{tag}>"
+        if run.get("href"):
+            href = urlsplit(run["href"])
+            if href.scheme not in {"http","https"} or not href.netloc:
+                raise RuntimeError("ISSUE_LINK_INVALID")
+            t = '<a href="' + html.escape(run["href"], quote=True) + '">' + t + "</a>"
+        result.append(t)
+    return "<p>" + "".join(result) + "</p>"
+
+
+def groups(blocks):
+    result = []
+    for block in blocks:
+        if block["kind"] == "image":
+            result.append({"kind":"image","block":block})
+        elif result and result[-1]["kind"] == "text":
+            result[-1]["blocks"].append(block)
+        else:
+            result.append({"kind":"text","blocks":[block]})
+    return result
+
+
+def expected_layout(article):
+    out = []
+    for g in groups(article["blocks"]):
+        if g["kind"] == "image":
+            out.append(("image", ""))
+        else:
+            value = normalized("\n".join(b["text"] for b in g["blocks"]))
+            if value:
+                out.append(("text", value))
+    return out
+
+
+EDITOR_JS = r"""() => {
+ const out=[];
+ for(const e of document.querySelectorAll('.se-component')) {
+   if(e.classList.contains('se-documentTitle') || e.querySelector('.se-section-documentTitle')) continue;
+   if(e.classList.contains('se-image') || e.querySelector('.se-section-image')) {
+      out.push({kind:'image',text:''});continue;
+   }
+   if(e.classList.contains('se-text') || e.querySelector('.se-section-text')) {
+      const paras=[...e.querySelectorAll('.se-text-paragraph')];
+      const text=paras.map(p=>p.innerText).join('\n');
+      const links=[...e.querySelectorAll('a[href]')].map(a=>a.href);
+      const bold=[...e.querySelectorAll('strong,b,span')].filter(x=>{
+        const w=getComputedStyle(x).fontWeight;return w==='bold'||parseInt(w,10)>=600;
+      }).map(x=>x.innerText);
+      out.push({kind:'text',text,links,bold});continue;
+   }
+   if(e.innerText.trim() || e.querySelector('img,video,iframe'))
+      out.push({kind:'unsupported',text:''});
+ }
+ return out;
+}"""
+
+
+def verify_layout(article, observed):
+    actual, links, bold = [], [], []
+    for row in observed:
+        kind = row["kind"]
+        if kind == "image":
+            actual.append(("image",""))
+        elif kind == "text":
+            text = normalized(row["text"])
+            links.extend(row.get("links",[]))
+            bold.extend(row.get("bold",[]))
+            if not text:
+                continue
+            if actual and actual[-1][0] == "text":
+                actual[-1] = ("text", actual[-1][1]+"\n"+text)
+            else:
+                actual.append(("text",text))
+        else:
+            raise RuntimeError("ISSUE_EDITOR_UNKNOWN_COMPONENT")
+    if actual != expected_layout(article):
+        raise RuntimeError("ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
+    wanted_links = {r["href"] for b in article["blocks"] if b["kind"]=="text"
+                    for r in b["runs"] if r.get("href")}
+    if not wanted_links.issubset(set(links)):
+        raise RuntimeError("ISSUE_EDITOR_LINK_MISMATCH")
+    wanted_bold = [normalized(r["text"]) for b in article["blocks"] if b["kind"]=="text"
+                   for r in b["runs"] if r.get("bold") and normalized(r["text"])]
+    if any(not any(part in normalized(s) for s in bold) for part in wanted_bold):
+        raise RuntimeError("ISSUE_EDITOR_BOLD_MISMATCH")
+
+
+def paste_text_group(page, frame, blocks):
+    markup = "".join(rich_html(b) for b in blocks)
+    plain = "\n".join(b["text"] for b in blocks)
+    # Clipboard exists solely inside the ephemeral Actions Chromium session.
+    # Only sanitized source text/formatting is pasted; no arbitrary HTML.
+    frame.evaluate("""async ({markup,plain}) => {
+        await navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([markup],{type:'text/html'}),
+          'text/plain':new Blob([plain],{type:'text/plain'})
+        })]);
+    }""", {"markup": markup, "plain": plain})
+    page.keyboard.press("ControlOrMeta+V")
+    page.wait_for_timeout(1000)
+
+
+def render_article(page, frame, body, article):
+    from gh_only.naver_blog_deal_publisher import upload_image, _focus_text_after_last_image
+    body.click(timeout=8000)
+    previous = None
+    for g in groups(article["blocks"]):
+        if g["kind"] == "text":
+            if previous == "image":
+                _focus_text_after_last_image(page, frame)
+            paste_text_group(page, frame, g["blocks"])
+        else:
+            if previous == "text":
+                page.keyboard.press("End")
+                page.keyboard.press("Enter")
+                page.wait_for_timeout(350)
+            elif previous == "image":
+                _focus_text_after_last_image(page, frame)
+            upload_image(page, frame, g["block"]["file"])
+        previous = g["kind"]
+    page.wait_for_timeout(600)
+    verify_layout(article, frame.evaluate(EDITOR_JS))
+    print("ISSUE_EDITOR_EXACT_TEXT_IMAGE_ORDER_AND_BOLD_VERIFIED")
+
+
+def visible(locator):
+    return [locator.nth(i) for i in range(min(locator.count(), 100))
+            if locator.nth(i).is_visible()]
+
+
+def exact_category_button(frame):
+    # Locate one visible category label and its smallest surrounding row
+    # containing one selector button; never target an unrelated popup button.
+    labels = visible(frame.get_by_text("카테고리", exact=True))
+    if len(labels) != 1:
+        raise RuntimeError("ISSUE_NAVER_CATEGORY_LABEL_NOT_UNIQUE")
+    item = labels[0]
+    for level in range(1, 5):
+        row = item.locator("xpath=" + "/".join([".."] * level))
+        buttons = visible(row.locator("button,[role=combobox]"))
+        if len(buttons) == 1:
+            return buttons[0]
+        if len(buttons) > 1:
+            break
+    raise RuntimeError("ISSUE_NAVER_CATEGORY_CONTROL_NOT_UNIQUE")
+
+
+def pick_exact_category(frame, page):
+    selector = exact_category_button(frame)
+    if selector.inner_text().strip() != CATEGORY:
+        selector.click(timeout=6000)
+        page.wait_for_timeout(400)
+        options = visible(frame.get_by_text(CATEGORY, exact=True))
+        if len(options) != 1:
+            raise RuntimeError("ISSUE_NAVER_CATEGORY_OPTION_NOT_UNIQUE")
+        options[0].click(timeout=6000)
+        page.wait_for_timeout(400)
+    if exact_category_button(frame).inner_text().strip() != CATEGORY:
+        raise RuntimeError("ISSUE_NAVER_CATEGORY_NOT_SELECTED")
+    print("ISSUE_NAVER_CATEGORY_VERIFIED")
+
+
+def require_public_visibility(frame):
+    # Naver's native publish modal exposes a public visibility radio. Never
+    # silently publish a source into an unexpected private/neighbors-only mode.
+    radios = visible(frame.get_by_role("radio", name=re.compile(r"^전체\s*공개$")))
+    if len(radios) == 1:
+        if not radios[0].is_checked():
+            radios[0].check(timeout=6000)
+        if not radios[0].is_checked():
+            raise RuntimeError("ISSUE_NAVER_PUBLIC_VISIBILITY_NOT_SELECTED")
+        return
+    # SmartEditor builds native labels around visually hidden radio inputs
+    # in some versions. Only click a verified label tied to an actual radio.
+    labels = visible(frame.locator("label").filter(
+        has_text=re.compile(r"^전체\s*공개$")))
+    if len(labels) != 1:
+        raise RuntimeError("ISSUE_NAVER_PUBLIC_OPTION_NOT_VERIFIED")
+    label = labels[0]
+    proof = """e => { const r=e.control;return !!(r&&r.type==='radio'&&r.checked); }"""
+    if not label.evaluate("e => !!(e.control && e.control.type==='radio')"):
+        raise RuntimeError("ISSUE_NAVER_PUBLIC_RADIO_NOT_VERIFIED")
+    if not label.evaluate(proof):
+        label.click(timeout=6000)
+    if not label.evaluate(proof):
+        raise RuntimeError("ISSUE_NAVER_PUBLIC_VISIBILITY_NOT_SELECTED")
+
+
+def dismiss_known_draft_popup(page):
+    for _ in range(7):
+        popups=[p for fr in page.frames for p in visible(
+            fr.locator(".se-popup.se-popup-alert-confirm:visible"))]
+        if not popups:
+            page.wait_for_timeout(600)
+            if not any(fr.locator(".se-popup.se-popup-alert-confirm:visible").count()
+                       for fr in page.frames):
+                return
+            continue
+        for popup in popups:
+            cancel=visible(popup.locator("button.se-popup-button-cancel:visible"))
+            if len(cancel)!=1:
+                raise RuntimeError("ISSUE_NAVER_UNKNOWN_ALERT")
+            cancel[0].click(timeout=3500)
+        page.wait_for_timeout(450)
+    raise RuntimeError("ISSUE_NAVER_DRAFT_ALERT_NOT_DISMISSED")
+
+
+def publish_article(browser, article, claim):
+    from gh_only import naver_daily_quota as quota
+    from gh_only.naver_blog_deal_publisher import (
+        open_editor_before_submit, section_empty, apply_verified_title, _exact_editor_title,
+    )
+    from naver_blog_one_shot import (
+        safely_parse_state, get_editor_frame, wait_for_publication_receipt,
+        _post_receipts_in_open_pages, _publish_diagnostics, NaverPublicationUncertain,
+    )
+    if not quota.can_publish():
+        raise quota.NaverDailyQuotaReached()
+    context=browser.new_context(
+        storage_state=safely_parse_state(os.environ.get("NAVER_BLOG_STORAGE_STATE_JSON","")),
+        locale="ko-KR")
+    try:
+        context.grant_permissions(["clipboard-read","clipboard-write"],origin="https://blog.naver.com")
+        page=context.new_page()
+        open_editor_before_submit(page)
+        dismiss_known_draft_popup(page)
+        frame,title,body=get_editor_frame(page)
+        if not section_empty(frame,"title") or not section_empty(frame,"body"):
+            raise RuntimeError("ISSUE_NAVER_EDITOR_NOT_EMPTY")
+        apply_verified_title(page,frame,title,article["title"])
+        render_article(page,frame,body,article)
+        if not _exact_editor_title(frame,article["title"]):
+            raise RuntimeError("ISSUE_NAVER_TITLE_MISMATCH")
+        buttons=visible(frame.get_by_role("button",name="발행",exact=True))
+        if len(buttons)!=1:
+            raise RuntimeError("ISSUE_NAVER_PUBLISH_BUTTON_NOT_UNIQUE")
+        buttons[0].click(timeout=7000)
+        page.wait_for_timeout(1000)
+        confirms=[b for b in visible(frame.get_by_role("button",name="발행",exact=True))
+                  if any(c.startswith("confirm_btn__") for c in
+                         (b.get_attribute("class") or "").split())]
+        if len(confirms)!=1:
+            if "DAILY_QUOTA" in _publish_diagnostics(page,[]):
+                quota.block_today()
+                raise quota.NaverDailyQuotaReached()
+            raise RuntimeError("ISSUE_NAVER_CONFIRM_BUTTON_NOT_UNIQUE")
+        pick_exact_category(frame,page)
+        require_public_visibility(frame)
+        # Last verification after all editor and modal interactions.
+        if not _exact_editor_title(frame,article["title"]):
+            raise RuntimeError("ISSUE_NAVER_TITLE_CHANGED")
+        verify_layout(article,frame.evaluate(EDITOR_JS))
+        if exact_category_button(frame).inner_text().strip()!=CATEGORY:
+            raise RuntimeError("ISSUE_NAVER_CATEGORY_CHANGED")
+        previous_numbers=_post_receipts_in_open_pages(page)
+        quota.reserve()
+        claim()  # Persist a claim BEFORE the only final publish click.
+        try:
+            confirms[0].click(timeout=7000)
+        except Exception:
+            print("ISSUE_FINAL_CLICK_UNCERTAIN_VERIFY_ONLY")
+        try:
+            number=wait_for_publication_receipt(page,previous_numbers=previous_numbers)
+        except NaverPublicationUncertain:
+            if "DAILY_QUOTA" in _publish_diagnostics(page,[]):
+                quota.block_today()
+            raise
+        return f"https://blog.naver.com/mw5114/{number}"
+    finally:
+        context.close()
+
+
+def run(mode):
+    from playwright.sync_api import sync_playwright
+    store=Store()
+    state,_=store.read()
+    head=state["head"]
+    if state.get("inflight"):
+        raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    if mode=="publish" and (
+        os.getenv("GITHUB_ACTIONS")!="true" or os.getenv("GITHUB_EVENT_NAME")!="workflow_dispatch"
+        or os.getenv("GITHUB_REF")!="refs/heads/main" or os.getenv("GITHUB_RUN_ATTEMPT")!="1"
+    ):
+        raise RuntimeError("ISSUE_PUBLISH_ONLY_EXPLICIT_MAIN_DISPATCH")
+    with sync_playwright() as playwright:
+        browser=playwright.chromium.launch(headless=True)
+        try:
+            source=browser.new_context(locale="ko-KR")
+            page=source.new_page()
+            queue=fetch_board(page,head)
+            print(f"ISSUE_PENDING={len(queue)}")
+            if mode=="check":
+                print("ISSUE_CHECK_ONLY_NO_NAVER_NO_STATE_WRITE")
+                return
+            for row in queue[:MAX_POSTS]:
+                article=read_article(page,row)
+                if article is None:
+                    store.advance(row["id"],head,skipped=True)
+                    head=row["id"]
+                    print("ISSUE_SKIPPED_OTHER_AUTHOR")
+                    continue
+                with tempfile.TemporaryDirectory(prefix="today-issue-") as directory:
+                    download_images(article,directory)
+                    url=publish_article(browser,article,
+                        lambda: store.claim(row["id"],head))
+                    store.advance(row["id"],head,url=url)
+                    head=row["id"]
+                    print("ISSUE_PUBLISHED "+url)
+            print("ISSUE_RUN_COMPLETE")
+        finally:
+            browser.close()
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("mode",choices=["check","publish"])
+    args=parser.parse_args()
+    try:
+        run(args.mode)
+    except Exception as exc:
+        # Playwright tracebacks may contain article text, page URLs or session
+        # details. Emit only known error codes/classifications, not raw data.
+        message=str(exc)
+        code=message if re.fullmatch(r"[A-Z][A-Z0-9_]{5,100}",message) else type(exc).__name__
+        print("::error::TODAY_ISSUE_STOPPED "+code)
+        raise SystemExit(1) from None
+
+
+if __name__=="__main__":
+    main()
