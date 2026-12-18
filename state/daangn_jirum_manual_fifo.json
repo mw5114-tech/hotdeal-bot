@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102298,
-  "pending": [],
+  "last_scanned_id": 102301,
+  "pending": [
+    {
+      "id": 102299,
+      "source_post_url": "https://t.me/jirum/102299",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6pbF6A5",
+      "source_text": "86,900원 (뽐뿌)\n[하프클럽]백화점판 폴로랄프로렌 포니자수 클래식 리버시블(양면) 울 머플러 (86,900원/유배)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6pbF6A5\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T00:29:26+00:00",
+      "title": "[하프클럽]백화점판 폴로랄프로렌 포니자수 클래식 리버시블(양면) 울 머플러 (86,900원/유배)",
+      "sale_price_krw": 86900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/njIWePQl5mQ4Gkmw3gTAqOVdUWyzFXAXQH-N_bGW21bCjm_J3vG3EuAF2J9AGH7HP6LfvLX40HKQDC1j6ARsyB_nzdE37OeGN8-R7YHdibVKm_MyEgYDK5DsoCeypx1n6seipD_cpZT3SifQv0KC5WRfmdo92hjOTZq_Gz62fyN5JuZp2RmEHx-8myyjma8Q2uSk1UwQUHuB9WOzn97iCyYRe5ZdcUgGYlJoRTxNRMpJkB_qfrNpdR_x6YEYMv3LP2dcdJtuvRYoOvCheXGYON_QwV9LY0UysK7mauLJM3mbE2z1ZhX3mauUNe3qrfzH5sh_87hGjYQzIh5CNmUtSA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3312,7 +3324,7 @@
       "run_id": "50192408815"
     }
   },
-  "skipped_non_coupang": 4143,
+  "skipped_non_coupang": 4145,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
