@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102530,
-  "pending": [
-    {
-      "id": 102530,
-      "source_post_url": "https://t.me/jirum/102530",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zTvXcH8",
-      "source_text": "47,175원 (FM코리아)\n[ssg] 몬스터 에너지 울트라 355ml 24캔+망고로코 355ml 24캔\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zTvXcH8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T11:27:30+00:00",
-      "title": "[ssg] 몬스터 에너지 울트라 355ml 24캔+망고로코 355ml 24캔",
-      "sale_price_krw": 47175,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ERkPDqupI9uHk66r-wGmj6pTDs5YGd4FlDaF4kWmqwssQnxWworc_O9gNjqt_mNPlucQuTTWHL316IuxjrwbtLAMIXon3gS7lEfFyEISmnopW9vj97TVrXT9MCLEo7sGVzn3qgYokMg_Q-ctGaytX3f3gw7_eHfyB9LaesUUfvQC-5A0etBIJ26k8DimYgXeFFHrZsdO_77uPhIxXNznMxVvUq2k8hIJwswcfyPV7NyxUAZLlQMycs_ZKV1sABsBf7RBmDx2Q8C9h7HIzPE4AsqjSwcH-GSkQuv6Gjz1chEM6hVzWjnRr3yEzTTBcHTWG_HwkxD-Uq3D-wftsZzsGw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6093,6 +6081,13 @@
       "source_post_url": "https://t.me/jirum/102521",
       "source_title": "[롯데온]맨잇슈트 사계절 정장+타이 (46,500원/무료)",
       "at": "2026-12-18T11:27:11.067540+00:00",
+      "attempts": 1
+    },
+    "102530": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102530",
+      "source_title": "[ssg] 몬스터 에너지 울트라 355ml 24캔+망고로코 355ml 24캔",
+      "at": "2026-12-18T11:29:55.848300+00:00",
       "attempts": 1
     }
   },
