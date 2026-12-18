@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102379,
-  "pending": [],
+  "last_scanned_id": 102380,
+  "pending": [
+    {
+      "id": 102376,
+      "source_post_url": "https://t.me/jirum/102376",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dCR7Byt",
+      "source_text": "10,760원 (어미새)\nAHC 마스터즈 에어리치 선스틱 SPF50+ 2개 10,760원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dCR7Byt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T03:42:28+00:00",
+      "title": "AHC 마스터즈 에어리치 선스틱 SPF50+ 2개",
+      "sale_price_krw": 10760,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/g31P1MakTkDbRSsch26ZcHYyms7-KJkyxAWiTT0rQtSsEN-dqT5XblWpLheWi3IIukmaMnDltyN3JMIrsGwn6BdobB3v4piVVi_I10IxhD_iIS0uNsjjbucQv3zfkZXLf9knDx6cxL-Ye8QUavmGmm-6QNhFoYlDHru15U3U8LB6Xo7WQl8z-RuhqlgCOe5LKtqcgxFRvuzDhhuLc4OBwU21jk2vrEyXVzFqpWNYhKfLeNivXliDvOehE8wIeX-vjlKt-uVikC6AGu2qin0LwDr_W0gWUy1iSuSXZGpHFrqReiE2tn-78LTciJKl40IQcXoKGUw1n39613aGesKv2g.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797565793,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7088737172",
+          "item_id": "17657649305",
+          "vendor_item_id": "84823167589"
+        },
+        "run_id": "50219262982"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -641,7 +666,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3110,
+  "skipped_non_coupang": 3111,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4903,31 +4928,6 @@
       "at": "2026-12-18T03:39:02.043400+00:00"
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 102376,
-      "source_post_url": "https://t.me/jirum/102376",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dCR7Byt",
-      "source_text": "10,760원 (어미새)\nAHC 마스터즈 에어리치 선스틱 SPF50+ 2개 10,760원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dCR7Byt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T03:42:28+00:00",
-      "title": "AHC 마스터즈 에어리치 선스틱 SPF50+ 2개",
-      "sale_price_krw": 10760,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/g31P1MakTkDbRSsch26ZcHYyms7-KJkyxAWiTT0rQtSsEN-dqT5XblWpLheWi3IIukmaMnDltyN3JMIrsGwn6BdobB3v4piVVi_I10IxhD_iIS0uNsjjbucQv3zfkZXLf9knDx6cxL-Ye8QUavmGmm-6QNhFoYlDHru15U3U8LB6Xo7WQl8z-RuhqlgCOe5LKtqcgxFRvuzDhhuLc4OBwU21jk2vrEyXVzFqpWNYhKfLeNivXliDvOehE8wIeX-vjlKt-uVikC6AGu2qin0LwDr_W0gWUy1iSuSXZGpHFrqReiE2tn-78LTciJKl40IQcXoKGUw1n39613aGesKv2g.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797565793,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7088737172",
-          "item_id": "17657649305",
-          "vendor_item_id": "84823167589"
-        },
-        "run_id": "50219262982"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "archived_through_id": 99989
 }
