@@ -1165,12 +1165,16 @@ def validate_draft(folder: Path, expected_id: int) -> dict:
     caption = row.get("caption", {})
     basis = caption.get("comparison_reference_source")
     if row.get("product_identity", {}).get("url_kind") == "deal1_product":
-        notice = caption.get("source_price_notice")
-        if (not isinstance(notice, str) or not notice.startswith("※ 뽐질 표기 특가 기준")
-                or notice not in article["body"]
-                or row.get("product_name_source") not in (
-                    "lowchart_exact_item_page", "deal1_link_selected_title")):
-            raise RuntimeError("DEAL1_LINK_PRODUCT_OR_SOURCE_PRICE_NOTICE_MISSING")
+        # Product identity remains mandatory, but the retired generic notice
+        # is no longer a publication precondition.
+        if row.get("product_name_source") not in (
+                "lowchart_exact_item_page", "deal1_link_selected_title"):
+            raise RuntimeError("DEAL1_LINK_PRODUCT_NAME_UNVERIFIED")
+        from gh_only.default_deal_format import deal1_price_difference_notice
+        notice = deal1_price_difference_notice(
+            row["product_identity"], caption.get("sale_price_krw"))
+        if notice and notice not in article["body"]:
+            raise RuntimeError("DEAL1_OBSERVED_PRICE_DIFFERENCE_MISSING")
     verify_lowchart_mean_in_article(caption, article["body"])
     lowchart_other_basis = {
         "lowchart_observed_high": ("observed_high_krw", "💸 로우차트 관측 최고가"),

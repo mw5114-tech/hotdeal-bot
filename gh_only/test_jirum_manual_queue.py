@@ -1449,6 +1449,10 @@ class ManualQueueTests(unittest.TestCase):
                     "product_id":"9217210892","item_id":"27232840915",
                 },
             })
+            # The genuine Deal1 pre-submit validator must pass without any
+            # source-price boilerplate; exact link product checks still apply.
+            row["product_identity"]["url_kind"] = "deal1_product"
+            row["product_identity"]["store_price_krw"] = 12050
             row["caption"]["sale_price_krw"] = 12050
             row["caption"]["product_name"] = "휘카레 셰프 오리지널 소스 순한맛"
             (folder / "drafts.json").write_text(

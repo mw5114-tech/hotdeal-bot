@@ -110,6 +110,29 @@ class DaangnEditorOfflineTests(unittest.TestCase):
         self.assertEqual(result["image"].name, "jirum_94717_kakao_og.jpg")
         self.assertTrue(result["unissued_affsdp_candidate"])
 
+    def test_legacy_deal1_source_notice_is_not_in_final_body(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            report = self._make_draft(folder)
+            row = report["drafts"][0]
+            caption = row["caption"]
+            caption["sale_price_krw"] = 12050
+            legacy = "※ 뽐질 표기 특가 기준이며 실제 구매가·쿠폰 조건은 상세페이지에서 확인해 주세요."
+            caption["source_price_notice"] = legacy
+            caption["caption"] = caption["caption"].replace(
+                "\n\n🛒", "\n\n" + legacy + "\n\n🛒", 1)
+            for store_price in (12050, None, 20100):
+                with self.subTest(store_price=store_price):
+                    row["product_identity"] = {"url_kind": "deal1_product",
+                        "status": "EXACT_ITEM_IDENTIFIED", "store_price_krw": store_price}
+                    (folder / "drafts.json").write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
+                    body = read_one_draft(folder)["body"]
+                    self.assertNotIn("뽐질", body)
+                    self.assertIn("12,050원", body)
+                    self.assertIn(DISCLOSURE, body)
+                    self.assertEqual("링크 조회 당시 쿠팡 표시가 20,100원" in body,
+                                     store_price == 20100)
+
     def test_compact_link_spacing_preserves_full_affiliate_url(self):
         # Price -> link -> stock notice are adjacent lines (no empty p nodes).
         with tempfile.TemporaryDirectory() as temp:

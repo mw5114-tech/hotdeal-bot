@@ -120,6 +120,19 @@ def validated_lowchart_observation(history: dict | None, product_id: str,
     return price if type(price) is int and 100 <= price <= 100_000_000 else None
 
 
+def deal1_price_difference_notice(identity: dict, sale: int | None) -> str | None:
+    """Only disclose a concrete storefront price difference, not source boilerplate."""
+    if (identity.get("url_kind") != "deal1_product"
+            or identity.get("status") != "EXACT_ITEM_IDENTIFIED"):
+        return None
+    store_price = identity.get("store_price_krw")
+    if (type(sale) is int and 0 < sale <= 100_000_000
+            and type(store_price) is int and 0 < store_price <= 100_000_000
+            and store_price != sale):
+        return f"※ 링크 조회 당시 쿠팡 표시가 {store_price:,}원 (쿠폰·실제 구매가 확인)"
+    return None
+
+
 def create_default_preview(sale: int | None, title: str | None,
                            average: int | None, source_id: int | None = None,
                            *, reference_source: str = "lowchart_public_history") -> dict:

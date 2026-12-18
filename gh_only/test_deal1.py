@@ -192,7 +192,12 @@ class Deal1Tests(unittest.TestCase):
         self.assertEqual(draft["caption"]["product_name"], low_name)
         self.assertEqual(draft["product_name_source"], "lowchart_exact_item_page")
         self.assertEqual(draft["caption"]["comparison_reference_price_krw"], 25000)
-        self.assertIn("20,100원", draft["caption"]["source_price_notice"])
+        from gh_only.default_deal_format import deal1_price_difference_notice
+        notice = deal1_price_difference_notice(link_ids, 15800)
+        self.assertIn("20,100원", notice)
+        self.assertIn(notice, draft["caption"]["caption"])
+        self.assertNotIn("뽐질", draft["caption"]["caption"])
+        self.assertNotIn("source_price_notice", draft["caption"])
         self.assertNotIn("다른 상품", draft["caption"]["caption"])
         from gh_only.naver_blog_format import build_blocks, plain_body
         blocks = build_blocks(draft, {"candidate_url": "https://link.coupang.com/a/AbcDEf1234",
@@ -200,7 +205,8 @@ class Deal1Tests(unittest.TestCase):
                               {"source_post_url": "https://t.me/jirum/101878"})
         self.assertIn(low_name, plain_body(blocks))
         self.assertIn("15,800원", plain_body(blocks))
-        self.assertIn(draft["caption"]["source_price_notice"], plain_body(blocks))
+        self.assertIn(notice, plain_body(blocks))
+        self.assertNotIn("뽐질", plain_body(blocks))
 
     def test_deal1_404_never_uses_wrong_telegram_image_or_name(self):
         link_ids = match_store(page(ROW), "틀린 상품", 15800)

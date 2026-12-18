@@ -89,6 +89,23 @@ class FormattingTests(unittest.TestCase):
         self.assertEqual(kinds.count("note"), 1)
         self.assertEqual(kinds.count("discount"), 0)
 
+    def test_deal1_legacy_source_notice_removed_with_or_without_price_difference(self):
+        draft, verified, source = row()
+        draft["caption"]["source_price_notice"] = (
+            "※ 뽐질 표기 특가 기준이며 실제 구매가·쿠폰 조건은 상세페이지에서 확인해 주세요.")
+        for store_price in (14530, None, 20100):
+            with self.subTest(store_price=store_price):
+                draft["product_identity"] = {"url_kind": "deal1_product",
+                    "status": "EXACT_ITEM_IDENTIFIED", "store_price_krw": store_price}
+                blocks = build_blocks(draft, verified, source)
+                body = plain_body(blocks)
+                self.assertNotIn("뽐질", body)
+                self.assertIn("14,530원", body)
+                self.assertIn(DISCLOSURE, body)
+                self.assertEqual("링크 조회 당시 쿠팡 표시가 20,100원" in body,
+                                 store_price == 20100)
+                validate_price_presentation(blocks, draft)
+
     def test_missing_comparison_never_invents_discount_badge(self):
         blocks, _ = self.format(None, reference=None, discount=65)
         sale = next(x["text"] for x in blocks if x.get("kind") == "price")

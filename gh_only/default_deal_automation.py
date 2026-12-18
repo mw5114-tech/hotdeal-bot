@@ -22,7 +22,7 @@ from gh_only.shortlink_probe import one_hop, StopRedirect
 from gh_only.lowchart_price_reference import fetch_one, build_url
 from gh_only.default_deal_format import (
     create_default_preview, validated_history,
-    validated_lowchart_observation, normalized_product_name,
+    validated_lowchart_observation, normalized_product_name, deal1_price_difference_notice,
 )
 from gh_only.affsdp_candidate import compose_affsdp_candidate
 from gh_only.lowchart_product_photo import (
@@ -822,14 +822,10 @@ def enrich_deal(deal: dict, output_dir: Path,
     if telegram_404_sale_only and source_photo_verified:
         caption["caption"] = (f"[핫딜] {caption['product_name']}\n\n"
                               f"🔥 핫딜 특가 : {sale:,}원")
-    if link_authoritative:
-        # Preserve the source deal price even when the live store shows a
-        # different amount; explicitly distinguish advertised and actual price.
-        notice = "※ 뽐질 표기 특가 기준이며 실제 구매가·쿠폰 조건은 상세페이지에서 확인해 주세요."
-        store_price = identity.get("store_price_krw")
-        if type(store_price) is int and store_price != sale:
-            notice += f" (링크 조회 당시 쿠팡 표시가 {store_price:,}원)"
-        caption["source_price_notice"] = notice
+    # Omit the routine source-specific notice. Keep only a measured price
+    # difference so a displayed price is not confused with the advertised deal.
+    notice = deal1_price_difference_notice(identity, sale)
+    if notice:
         caption["caption"] += "\n\n" + notice
     # Log ONLY public source-price decisions, never link secrets or cookies.
     # An operator can now tell "no price on site" apart from "photo failed"

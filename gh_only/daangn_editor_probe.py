@@ -134,6 +134,20 @@ def read_one_draft(folder: Path) -> dict:
     if not isinstance(caption, dict):
         raise ValueError("DRAFT_CAPTION_MISSING")
     body = caption.get("caption")
+    # Pending/replayed older drafts may still carry the retired boilerplate.
+    # Replace only that exact standalone paragraph; retain the distinct
+    # observed price difference when supported by the original identity data.
+    if isinstance(body, str):
+        from gh_only.default_deal_format import deal1_price_difference_notice
+        legacy_notice = "※ 뽐질 표기 특가 기준이며 실제 구매가·쿠폰 조건은 상세페이지에서 확인해 주세요."
+        difference_notice = deal1_price_difference_notice(
+            row.get("product_identity") or {}, caption.get("sale_price_krw"))
+        parts = body.split("\n\n")
+        if any(part.startswith(legacy_notice) for part in parts):
+            body = "\n\n".join(
+                part if not part.startswith(legacy_notice) else difference_notice
+                for part in parts
+                if not part.startswith(legacy_notice) or difference_notice)
     url = row.get("composed_affiliate_url")
     if (not isinstance(body, str) or not (12 <= len(body) <= MAX_DRAFT_LEN)
             or not isinstance(url, str) or body.count(url) != 1
