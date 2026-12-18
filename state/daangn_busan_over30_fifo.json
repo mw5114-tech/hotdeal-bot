@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102639,
-  "pending": [
-    {
-      "id": 102639,
-      "source_post_url": "https://t.me/jirum/102639",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QrtLBBc",
-      "source_text": "☆특가 9,660원\n곡물그대로21 크리스피롤, 900g, 1개💥가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QrtLBBc\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T23:57:59+00:00",
-      "title": "곡물그대로21 크리스피롤, 900g, 1개💥가격",
-      "sale_price_krw": 9660
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5856,6 +5846,12 @@
       "display_pct": 25,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-18T23:56:14.331462+00:00"
+    },
+    "102639": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 30,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-18T23:59:09.952976+00:00"
     }
   },
   "lowchart_deferred": [],
