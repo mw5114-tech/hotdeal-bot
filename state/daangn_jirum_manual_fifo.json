@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102331,
-  "pending": [
-    {
-      "id": 102331,
-      "source_post_url": "https://t.me/jirum/102331",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/oYB2Wd7",
-      "source_text": "9,700원 (FM코리아)\n[옥션] 부산 명물 꼬치어묵 30개(10개+장국 3세트)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/oYB2Wd7\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-18T01:58:44+00:00",
-      "title": "[옥션] 부산 명물 꼬치어묵 30개(10개+장국 3세트)",
-      "sale_price_krw": 9700
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5136,6 +5126,13 @@
       "source_post_url": "https://t.me/jirum/102327",
       "source_title": "[하이마트몰]로이체 쫀득무드등 RML-160 (9,900원 / 3,000원)",
       "at": "2026-12-18T01:58:41.220163+00:00"
+    },
+    "102331": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102331",
+      "source_title": "[옥션] 부산 명물 꼬치어묵 30개(10개+장국 3세트)",
+      "at": "2026-12-18T02:00:36.694942+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
