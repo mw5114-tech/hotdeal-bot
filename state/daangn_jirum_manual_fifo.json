@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102377,
-  "pending": [],
+  "last_scanned_id": 102379,
+  "pending": [
+    {
+      "id": 102379,
+      "source_post_url": "https://t.me/jirum/102379",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ESupgxn",
+      "source_text": "168,500원 (FM코리아)\n[롯데온] 애플 에어팟 5세대 ANC 해외직구\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ESupgxn\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T03:43:29+00:00",
+      "title": "[롯데온] 애플 에어팟 5세대 ANC 해외직구",
+      "sale_price_krw": 168500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/o4GjlvaN6ViiZGC4Zfy0u-6cfks2d7eCy676ddWYiqevFQj5FsDtn-yy_2VovtT3iwzmTzCixbcM8nbYGLE-0Gw7awm4tLWKQ6qAeZO5hT6ojnnE7eiyNnNyYuE9M4LWslDDwXh5vV7pUhtmq480NyK6gnwsDVDtRGwLlJr90CXaWf8AbK_oJskLZdFK7zBrJlqcXb7uSfvuoBd_I4vhD2i84PNBe-pCz_iLjUjzeS6UCYkm4yNSgwnpow8q_-h5ZY9cREsh3Hr2xpekRG7XbrwAzNC8gfBJQbTx4Xa7cUA88rEwOjMpjT0n6Dj6qd6I0efLgYS_Xcwpxc3fQZeyug.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3552,7 +3564,7 @@
       "run_id": "50218630919"
     }
   },
-  "skipped_non_coupang": 4188,
+  "skipped_non_coupang": 4189,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
