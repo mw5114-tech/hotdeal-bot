@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102437,
+  "last_scanned_id": 102441,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -707,7 +707,7 @@
       "members_only_verified_before_submit": true
     }
   },
-  "skipped_non_coupang": 3132,
+  "skipped_non_coupang": 3135,
   "skipped_expired": {
     "100188": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2649,6 +2649,12 @@
       "source_title": "[NS몰]어육80% 꼬치어묵 10개입 3봉 총 30개입 + 소스동봉 (9,900원/무료)",
       "at": "2026-12-18T07:35:45.132683+00:00",
       "attempts": 1
+    },
+    "102441": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102441",
+      "source_title": "칼하트윕 몬타나 블레이져 L사이즈 46,650원 / XL",
+      "at": "2026-12-18T07:44:39.674582+00:00"
     }
   },
   "skipped_busan_discount": {
