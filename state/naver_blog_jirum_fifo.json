@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102380,
-  "pending": [
-    {
-      "id": 102376,
-      "source_message_id": 102376,
-      "source_post_url": "https://t.me/jirum/102376",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dCR7Byt",
-      "title": "AHC 마스터즈 에어리치 선스틱 SPF50+ 2개",
-      "source_text": "10,760원 (어미새)\nAHC 마스터즈 에어리치 선스틱 SPF50+ 2개 10,760원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dCR7Byt\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10760,
-      "posted_at_utc": "2026-12-18T03:42:28+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797565768,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7088737172",
-          "item_id": "17657649305",
-          "vendor_item_id": "84823167589"
-        },
-        "run_id": "50219262982"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8820,6 +8796,10 @@
     "102372": {
       "url": "https://blog.naver.com/mw5114/224521501706",
       "at": "2026-12-18T03:42:28.923247+00:00"
+    },
+    "102376": {
+      "url": "https://blog.naver.com/mw5114/224521511862",
+      "at": "2026-12-18T03:51:14.015416+00:00"
     }
   },
   "skipped": {
@@ -11917,12 +11897,7 @@
       "at": "2026-12-18T03:44:37.059692+00:00"
     }
   },
-  "in_flight": {
-    "id": 102376,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50220044297",
-    "at": "2026-12-18T03:50:24.186813+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
