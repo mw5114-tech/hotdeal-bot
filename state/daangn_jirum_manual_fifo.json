@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102302,
+  "last_scanned_id": 102309,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -3312,7 +3312,7 @@
       "run_id": "50192408815"
     }
   },
-  "skipped_non_coupang": 4145,
+  "skipped_non_coupang": 4151,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5057,6 +5057,12 @@
       "source_title": "[11번가]하누소 갈비탕 700g 5팩 + 고기소스 (33,570원 / 무배)",
       "at": "2026-12-18T00:31:45.203102+00:00",
       "attempts": 1
+    },
+    "102309": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/102309",
+      "source_title": "(뽐뿌)",
+      "at": "2026-12-18T00:59:36.060791+00:00"
     }
   },
   "single_test_repost_20261103": {
