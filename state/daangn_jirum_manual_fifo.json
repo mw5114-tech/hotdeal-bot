@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102567,
-  "pending": [
-    {
-      "id": 102564,
-      "source_post_url": "https://t.me/jirum/102564",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8VC7MFD",
-      "source_text": "￦5,900원 (퀘이사존)\n[쿠팡] 1+1 오토바이 장갑 겨울용 방한 기모\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8VC7MFD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T13:26:25+00:00",
-      "title": "￦5,900원 (퀘이사존)",
-      "sale_price_krw": 5900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EsPoO37qe8J6RngrnKgGWFylcphUo4absd62Le4Pt9rNF-pBFJ27B5uW95eOnTVBsVopLZKrg5ZbTbztcfl0tGxdx6OEPSBbV3xSnUlv8UvQrh4Uh8g0_JTsgd8G1aTkf5RYy5Vr4hjKN65STp7C8vIylJUPnX3taH2WB4ZQryPQtjVlWp_Tter-9_u-jZmFKwRGzaWFpTfT1ELC7winnXkTd6Bq5fyGpCVKfDMeWTO97_8JOy_DVDgm0boV2NlfTlIhFFY4HWZTcU9oKibFrXJx2BMAyu1ybJmyFsVxgcJIfshAJnDpZVjvijy2e9voJoSqxiy9o4_lAYLsPVyx_g.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797600845,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9798232762",
-          "item_id": "29339103701",
-          "vendor_item_id": "96252623151"
-        },
-        "run_id": "50304934140"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102564,
-    "status": "CLAIMED",
-    "run_id": "50306073887",
-    "at": "2026-12-18T13:35:54.905186+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4230,6 +4200,16 @@
       "vendor_item_id": "93126521033",
       "at": "2026-12-18T12:29:32.433066+00:00",
       "run_id": "50295088257"
+    },
+    "102564": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A1%B0%EB%A5%B4%EB%B0%98-%EC%98%A4%ED%86%A0%EB%B0%94%EC%9D%B4-%EC%9E%A5%EA%B0%91-%EA%B2%A8%EC%9A%B8%EC%9A%A9-%EB%B0%A9%ED%95%9C-%EA%B8%B0%EB%AA%A8-d9azw8ed?from=write",
+      "posted_at_utc": "2026-12-18T13:26:25+00:00",
+      "product_id": "9798232762",
+      "item_id": "29339103701",
+      "vendor_item_id": "96252623151",
+      "at": "2026-12-18T13:36:12.403720+00:00",
+      "run_id": "50306073887"
     }
   },
   "skipped_non_coupang": 4274,
