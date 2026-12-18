@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102540,
-  "pending": [],
+  "last_scanned_id": 102543,
+  "pending": [
+    {
+      "id": 102541,
+      "source_post_url": "https://t.me/jirum/102541",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ddx3qBF",
+      "source_text": "13,670원 (어미새)\n구운 계란 60구 13,670원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ddx3qBF\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-18T12:20:26+00:00",
+      "title": "구운 계란 60구",
+      "sale_price_krw": 13670,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/b7ed-cXKRyfcFxcZg1UQfefdDq4MYlPDstA7YTlR4S_3L_-Ph1_EPjCRCYNhz4NbNRTMoK85rz-aRHmj6D9DF6fO8AKYz87BLF7IsRpT36pFC6RiSgzKUusDEfIvdpFPPd7k14i2QpN4h6zVHjnTxAwWKsk8owFDRE7uVFT7UkUlJyXL3DdYfBZYk8glYkNqZqzjVMOGf5eco0HKpiKcljb7lDdkRZOjJpY1urR3lus4BbtDboLlM1V4Jea3qXtEM5MNgpTb7PjMjnHqvpAH-fwpvoZQ-L1c9-Qnp8PMe0K1bCLB2pJ2fje-VbHWfK_c0-csmU4NhThbJg1Fyr7Lsw.jpg"
+    },
+    {
+      "id": 102542,
+      "source_post_url": "https://t.me/jirum/102542",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pGzS5KY",
+      "source_text": "☆특가 10,140원\n강훈목장 수제요거트 플레인 1L 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pGzS5KY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T12:20:30+00:00",
+      "title": "강훈목장 수제요거트 플레인 1L 2개",
+      "sale_price_krw": 10140
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4132,7 +4153,7 @@
       "run_id": "50293963982"
     }
   },
-  "skipped_non_coupang": 4260,
+  "skipped_non_coupang": 4261,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
