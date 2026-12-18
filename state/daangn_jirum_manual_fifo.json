@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102609,
-  "pending": [],
+  "last_scanned_id": 102613,
+  "pending": [
+    {
+      "id": 102610,
+      "source_post_url": "https://t.me/jirum/102610",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NsMZVu2",
+      "source_text": "☆특가 9,580원\n오레오 치즈케이크 210g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NsMZVu2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-18T16:02:50+00:00",
+      "title": "오레오 치즈케이크 210g",
+      "sale_price_krw": 9580
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4312,7 +4322,7 @@
       "run_id": "50332878346"
     }
   },
-  "skipped_non_coupang": 4295,
+  "skipped_non_coupang": 4298,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4628,6 +4638,13 @@
       "source_title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이",
       "posted_at_utc": "2026-12-18T07:57:43+00:00",
       "at": "2026-12-18T09:21:09.508169+00:00"
+    },
+    "102587": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/102587",
+      "source_title": "빙그레 엔초 디카페인 커피 85ml 5개",
+      "posted_at_utc": "2026-12-18T15:03:54+00:00",
+      "at": "2026-12-18T16:03:59.937799+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -6487,28 +6504,6 @@
   },
   "archived_through_id": 100289,
   "lowchart_deferred": [
-    {
-      "id": 102587,
-      "source_post_url": "https://t.me/jirum/102587",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8WZ5JLV",
-      "source_text": "☆특가 5,560원\n빙그레 엔초 디카페인 커피 85ml 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8WZ5JLV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T15:03:54+00:00",
-      "title": "빙그레 엔초 디카페인 커피 85ml 5개",
-      "sale_price_krw": 5560,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797609353,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8863240921",
-          "item_id": "25847360516",
-          "vendor_item_id": "92833867795"
-        },
-        "run_id": "50330798670"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 102589,
       "source_post_url": "https://t.me/jirum/102589",
