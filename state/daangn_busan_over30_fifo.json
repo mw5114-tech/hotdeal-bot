@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102465,
-  "pending": [
-    {
-      "id": 102463,
-      "source_post_url": "https://t.me/jirum/102463",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HtfqqUz",
-      "source_text": "☆특가 14,980원\n사푸토 스트링치즈 라이트 24개입, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HtfqqUz\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T08:46:55+00:00",
-      "title": "사푸토 스트링치즈 라이트 24개입, 2개",
-      "sale_price_krw": 14980,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797584071,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8734690236",
-          "item_id": "26146477042",
-          "vendor_item_id": "93126521033"
-        },
-        "run_id": "50260030576"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5243,6 +5220,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-18T08:54:48.054390+00:00"
+    },
+    "102463": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 30,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-18T08:55:28.333280+00:00"
     }
   },
   "lowchart_deferred": [],
