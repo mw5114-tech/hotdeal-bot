@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102382,
-  "pending": [
-    {
-      "id": 102382,
-      "source_message_id": 102382,
-      "source_post_url": "https://t.me/jirum/102382",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Fh8u8sa",
-      "title": "암바사 제로 by 환타 345ml 24캔",
-      "source_text": "☆특가 11,920원\n암바사 제로 by 환타 345ml 24캔\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Fh8u8sa\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11920,
-      "posted_at_utc": "2026-12-18T03:51:16+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8815,6 +8804,10 @@
     "102381": {
       "url": "https://blog.naver.com/mw5114/224521513837",
       "at": "2026-12-18T03:52:57.379624+00:00"
+    },
+    "102382": {
+      "url": "https://blog.naver.com/mw5114/224521515618",
+      "at": "2026-12-18T03:54:30.903776+00:00"
     }
   },
   "skipped": {
@@ -11912,12 +11905,7 @@
       "at": "2026-12-18T03:44:37.059692+00:00"
     }
   },
-  "in_flight": {
-    "id": 102382,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50220413324",
-    "at": "2026-12-18T03:53:41.324731+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
