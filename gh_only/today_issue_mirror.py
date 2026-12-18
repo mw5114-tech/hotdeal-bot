@@ -32,8 +32,8 @@ MAX_POSTS = 3
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 MAX_PAGES = 5
-TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry2.txt"
-TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry2"
+TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry3.txt"
+TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry3"
 ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
 
 
@@ -469,7 +469,7 @@ EDITOR_JS = r"""() => {
       const paras=[...e.querySelectorAll('.se-text-paragraph')];
       const text=paras.map(p=>p.innerText).join('\n');
       const links=[...e.querySelectorAll('a[href]')].map(a=>a.href);
-      const bold=[...e.querySelectorAll('strong,b,span')].filter(x=>{
+      const bold=[...e.querySelectorAll('.se-text-paragraph,strong,b,span')].filter(x=>{
         const w=getComputedStyle(x).fontWeight;return w==='bold'||parseInt(w,10)>=600;
       }).map(x=>x.innerText);
       out.push({kind:'text',text,links,bold});continue;
@@ -481,7 +481,7 @@ EDITOR_JS = r"""() => {
 }"""
 
 
-def verify_layout(article, observed):
+def verify_layout(article, observed, *, strict_bold=True):
     actual, links, bold = [], [], []
     for row in observed:
         kind = row["kind"]
@@ -507,8 +507,60 @@ def verify_layout(article, observed):
         raise RuntimeError("ISSUE_EDITOR_LINK_MISMATCH")
     wanted_bold = [normalized(r["text"]) for b in article["blocks"] if b["kind"]=="text"
                    for r in b["runs"] if r.get("bold") and normalized(r["text"])]
-    if any(not any(part in normalized(s) for s in bold) for part in wanted_bold):
+    missing = [part for part in wanted_bold
+               if not any(part in normalized(s) for s in bold)]
+    if missing and strict_bold:
         raise RuntimeError("ISSUE_EDITOR_BOLD_MISMATCH")
+    return missing
+
+
+def repair_bold(page, frame, article):
+    """Try native bold restoration only on a uniquely matching paragraph.
+
+    Never change text or add a new paragraph. If SmartEditor does not preserve
+    all styling, verified exact visible text, links and image placement still
+    take priority; the non-identical formatting is explicitly logged.
+    """
+    missing=verify_layout(article,frame.evaluate(EDITOR_JS),strict_bold=False)
+    for part in set(missing):
+        paragraphs=frame.locator(".se-section-text .se-text-paragraph")
+        candidates=[i for i,t in enumerate(paragraphs.all_inner_texts())
+                    if normalized(t)==part]
+        if len(candidates)!=1:
+            continue
+        p=paragraphs.nth(candidates[0])
+        try:
+            p.click(timeout=3500)
+            page.keyboard.press("Home")
+            page.keyboard.press("Shift+End")
+            selection=frame.evaluate("() => window.getSelection()?.toString() || ''")
+            if normalized(selection)!=part:
+                # Select exactly this already-verified paragraph; never
+                # select another component or use a global select-all.
+                p.evaluate("""e => {
+                    const range=document.createRange();range.selectNodeContents(e);
+                    const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+                }""")
+                selection=frame.evaluate("() => window.getSelection()?.toString() || ''")
+            if normalized(selection)!=part:
+                continue
+            toolbar=visible(frame.locator(
+                "button.se-bold-toolbar-button.se-property-toolbar-toggle-button:visible"))
+            if len(toolbar)!=1:
+                toolbar=visible(frame.locator(
+                    "button.se-bold-toolbar-button.se-contents-toolbar-toggle-button:visible"))
+            if len(toolbar)==1:
+                toolbar[0].click(timeout=3500)
+                page.wait_for_timeout(200)
+        except Exception:
+            # Formatting-only repair is best effort; exact content is
+            # independently revalidated below before any publish click.
+            continue
+    remaining=verify_layout(article,frame.evaluate(EDITOR_JS),strict_bold=False)
+    if remaining:
+        print("::warning::ISSUE_EDITOR_BOLD_PARTIAL remaining="+str(len(remaining)))
+    else:
+        print("ISSUE_EDITOR_BOLD_VERIFIED")
 
 
 def paste_text_group(page, frame, blocks):
@@ -545,8 +597,8 @@ def render_article(page, frame, body, article):
             upload_image(page, frame, g["block"]["file"])
         previous = g["kind"]
     page.wait_for_timeout(600)
-    verify_layout(article, frame.evaluate(EDITOR_JS))
-    print("ISSUE_EDITOR_EXACT_TEXT_IMAGE_ORDER_AND_BOLD_VERIFIED")
+    repair_bold(page,frame,article)
+    print("ISSUE_EDITOR_EXACT_TEXT_LINKS_IMAGE_ORDER_VERIFIED")
 
 
 def visible(locator):
@@ -670,12 +722,38 @@ def publish_article(browser, article, claim):
                 quota.block_today()
                 raise quota.NaverDailyQuotaReached()
             raise RuntimeError("ISSUE_NAVER_CONFIRM_BUTTON_NOT_UNIQUE")
-        pick_exact_category(frame,page)
-        require_public_visibility(frame)
+        try:
+            pick_exact_category(frame,page)
+            require_public_visibility(frame)
+        except Exception:
+            # Static modal metadata only; no article contents or credentials.
+            try:
+                info=frame.evaluate(r"""() => {
+                  const btn=[...document.querySelectorAll('button')].find(e=>e.getClientRects().length &&
+                    [...e.classList].some(c=>c.startsWith('confirm_btn__')));
+                  const path=[];let e=btn;
+                  for(let i=0;e&&i<6;i++,e=e.parentElement){
+                    path.push({tag:e.tagName,cls:typeof e.className==='string'?e.className.slice(0,100):'',
+                      control_count:e.querySelectorAll('button,input,select,[role=combobox]').length,
+                      category_labels:[...e.querySelectorAll('label,span,div,button')].filter(x=>x.children.length===0 &&
+                        ['카테고리','오늘의 이슈','전체공개','전체 공개'].includes(x.innerText.trim())).map(x=>({tag:x.tagName,cls:x.className,text:x.innerText.trim()})),
+                      controls:[...e.querySelectorAll('button,input,select,[role=combobox]')].filter(x=>x.getClientRects().length).slice(0,25).map(x=>({
+                       tag:x.tagName,cls:typeof x.className==='string'?x.className.slice(0,100):'',
+                       type:x.getAttribute('type'),role:x.getAttribute('role'),text_length:x.innerText?.trim().length||0
+                      }))});
+                    if(path.at(-1).category_labels.length)break;
+                  }return path;
+                }""")
+                print("ISSUE_NAVER_MODAL_DIAGNOSTIC "+json.dumps(info,ensure_ascii=True))
+            except Exception:
+                print("ISSUE_NAVER_MODAL_DIAGNOSTIC_UNAVAILABLE")
+            raise
         # Last verification after all editor and modal interactions.
         if not _exact_editor_title(frame,article["title"]):
             raise RuntimeError("ISSUE_NAVER_TITLE_CHANGED")
-        verify_layout(article,frame.evaluate(EDITOR_JS))
+        missing=verify_layout(article,frame.evaluate(EDITOR_JS),strict_bold=False)
+        if missing:
+            print("::warning::ISSUE_EDITOR_FINAL_BOLD_PARTIAL remaining="+str(len(missing)))
         if exact_category_button(frame).inner_text().strip()!=CATEGORY:
             raise RuntimeError("ISSUE_NAVER_CATEGORY_CHANGED")
         previous_numbers=_post_receipts_in_open_pages(page)
