@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102351,
-  "pending": [
-    {
-      "id": 102351,
-      "source_message_id": 102351,
-      "source_post_url": "https://t.me/jirum/102351",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HqPHwHj",
-      "title": "[쿠팡] 보스 울트라 오픈 이어버드 2세대 BOSE ULTRA OPEN EARBUDS 2Gen",
-      "source_text": "341,000원 (FM코리아)\n[쿠팡] 보스 울트라 오픈 이어버드 2세대 BOSE ULTRA OPEN EARBUDS 2Gen\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HqPHwHj\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 341000,
-      "posted_at_utc": "2026-12-18T03:05:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8755,6 +8744,10 @@
     "102350": {
       "url": "https://blog.naver.com/mw5114/224521458966",
       "at": "2026-12-18T03:07:00.295151+00:00"
+    },
+    "102351": {
+      "url": "https://blog.naver.com/mw5114/224521460362",
+      "at": "2026-12-18T03:08:05.887643+00:00"
     }
   },
   "skipped": {
@@ -11847,12 +11840,7 @@
       "at": "2026-12-18T03:05:58.282260+00:00"
     }
   },
-  "in_flight": {
-    "id": 102351,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50214359421",
-    "at": "2026-12-18T03:07:14.923661+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
