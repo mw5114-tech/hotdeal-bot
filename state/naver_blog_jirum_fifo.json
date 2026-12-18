@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102633,
-  "pending": [
-    {
-      "id": 102633,
-      "source_message_id": 102633,
-      "source_post_url": "https://t.me/jirum/102633",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6HYiuoD",
-      "title": "[쿠팡와우] 나랑드사이다 제로 그린애플, 245ml, 30개",
-      "source_text": "10,580원 (FM코리아)\n[쿠팡와우] 나랑드사이다 제로 그린애플, 245ml, 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6HYiuoD\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10580,
-      "posted_at_utc": "2026-12-18T23:39:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8995,6 +8984,10 @@
     "102632": {
       "url": "https://blog.naver.com/mw5114/224522457099",
       "at": "2026-12-18T23:38:45.847623+00:00"
+    },
+    "102633": {
+      "url": "https://blog.naver.com/mw5114/224522459229",
+      "at": "2026-12-18T23:42:07.766768+00:00"
     }
   },
   "skipped": {
@@ -12477,12 +12470,7 @@
       "at": "2026-12-18T22:37:30.090552+00:00"
     }
   },
-  "in_flight": {
-    "id": 102633,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50412125558",
-    "at": "2026-12-18T23:41:19.479085+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
