@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102445,
-  "pending": [
-    {
-      "id": 102445,
-      "source_message_id": 102445,
-      "source_post_url": "https://t.me/jirum/102445",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aLcKbgX",
-      "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이",
-      "source_text": "☆특가 105,400원\n바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aLcKbgX\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 105400,
-      "posted_at_utc": "2026-12-18T07:57:43+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8923,6 +8912,10 @@
     "102443": {
       "url": "https://blog.naver.com/mw5114/224521833412",
       "at": "2026-12-18T07:53:14.983723+00:00"
+    },
+    "102445": {
+      "url": "https://blog.naver.com/mw5114/224521842640",
+      "at": "2026-12-18T08:00:13.633772+00:00"
     }
   },
   "skipped": {
@@ -12075,12 +12068,7 @@
       "at": "2026-12-18T07:49:50.104871+00:00"
     }
   },
-  "in_flight": {
-    "id": 102445,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50252566819",
-    "at": "2026-12-18T07:59:23.650432+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
