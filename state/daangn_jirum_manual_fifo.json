@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102346,
-  "pending": [
-    {
-      "id": 102346,
-      "source_post_url": "https://t.me/jirum/102346",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/87oaWF5",
-      "source_text": "☆특가 7,700원\n55매.1개.가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/87oaWF5\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T02:48:27+00:00",
-      "title": "55매.1개.가격",
-      "sale_price_krw": 7700
-    }
-  ],
-  "in_flight": {
-    "id": 102346,
-    "status": "CLAIMED",
-    "run_id": "50212307582",
-    "at": "2026-12-18T02:49:24.816727+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3415,6 +3400,16 @@
       "vendor_item_id": "84994381787",
       "at": "2026-12-18T02:34:24.328411+00:00",
       "run_id": "50210328550"
+    },
+    "102346": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%EB%8D%B1%EC%8A%A4-%EB%A7%A5%EC%8A%A4-%ED%94%8C%EB%9F%AC%EC%8A%A4-%ED%8C%A8%EB%93%9C-180g-55%EB%A7%A4%EC%9E%85-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dpYNJlqj?from=write",
+      "posted_at_utc": "2026-12-18T02:48:27+00:00",
+      "product_id": "8401632433",
+      "item_id": "24286407595",
+      "vendor_item_id": "91302657962",
+      "at": "2026-12-18T02:49:43.790276+00:00",
+      "run_id": "50212307582"
     }
   },
   "skipped_non_coupang": 4174,
