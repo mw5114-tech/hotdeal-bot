@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102291,
-  "pending": [
-    {
-      "id": 102291,
-      "source_post_url": "https://t.me/jirum/102291",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6pmoyWR",
-      "source_text": "☆특가 7,990원 (20.1% 할인)\n엠보그 버거용 슬라이스 치즈\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 2,010원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6pmoyWR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T00:10:57+00:00",
-      "title": "엠보그 버거용 슬라이스 치즈",
-      "sale_price_krw": 7990
-    }
-  ],
-  "in_flight": {
-    "id": 102291,
-    "status": "CLAIMED",
-    "run_id": "50190015550",
-    "at": "2026-12-18T00:12:23.375059+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3275,6 +3260,16 @@
       "vendor_item_id": "3000993391",
       "at": "2026-12-17T23:50:37.271537+00:00",
       "run_id": "50186664415"
+    },
+    "102291": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%A0%EB%B3%B4%EA%B7%B8-%EB%B2%84%EA%B1%B0%EC%9A%A9-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4-%EC%B9%98%EC%A6%88-800g-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PW7oyNmP?from=write",
+      "posted_at_utc": "2026-12-18T00:10:57+00:00",
+      "product_id": "6701873925",
+      "item_id": "24534325876",
+      "vendor_item_id": "91546918803",
+      "at": "2026-12-18T00:12:42.700650+00:00",
+      "run_id": "50190015550"
     }
   },
   "skipped_non_coupang": 4140,
