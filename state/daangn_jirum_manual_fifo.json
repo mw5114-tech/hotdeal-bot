@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102570,
-  "pending": [
-    {
-      "id": 102569,
-      "source_post_url": "https://t.me/jirum/102569",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W2YWJhF",
-      "source_text": "❤️초대박 99,900원 (44.0% 할인)\n로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상\n📌 가격 현황\n- 정상가: 178,393원\n- 할인: 78,493원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W2YWJhF\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T13:49:24+00:00",
-      "title": "로지텍 PRO X 게이밍 유선헤드셋, A00102, 혼합색상",
-      "sale_price_krw": 99900,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797602227,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7598149343",
-          "item_id": "18215277296",
-          "vendor_item_id": "85363182106"
-        },
-        "run_id": "50308836682"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102569,
-    "status": "CLAIMED",
-    "run_id": "50309961574",
-    "at": "2026-12-18T13:57:45.032947+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4248,6 +4220,16 @@
       "vendor_item_id": "95183736316",
       "at": "2026-12-18T13:53:20.856453+00:00",
       "run_id": "50309054969"
+    },
+    "102569": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%9C%EC%A7%80%ED%85%8D-PRO-X-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%9C%A0%EC%84%A0%ED%97%A4%EB%93%9C%EC%85%8B-A00102-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-35%ED%95%A0%EC%9D%B8-PMlMkvOA?from=write",
+      "posted_at_utc": "2026-12-18T13:49:24+00:00",
+      "product_id": "7598149343",
+      "item_id": "18215277296",
+      "vendor_item_id": "85363182106",
+      "at": "2026-12-18T13:58:02.771797+00:00",
+      "run_id": "50309961574"
     }
   },
   "skipped_non_coupang": 4275,
