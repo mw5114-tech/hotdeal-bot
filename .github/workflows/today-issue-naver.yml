@@ -1,0 +1,67 @@
+name: NAVER BLOG | 오늘의 이슈 (당근 복제 전용)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'publish = 신규 이슈 복제 발행 / check = 읽기 전용 목록 확인'
+        type: choice
+        default: publish
+        options:
+          - publish
+          - check
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/today-issue-naver.yml'
+      - 'gh_only/today_issue_mirror.py'
+      - 'test_today_issue_mirror.py'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # Code pushes only run synthetic tests: no site access, secrets or posting.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --with-deps --only-shell chromium
+      - run: python -m unittest -v test_today_issue_mirror.py
+
+  mirror-issues:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    # Same Naver publishing lock and daily quota as the existing hotdeal writer.
+    concurrency:
+      group: naver-blog-jirum-state-and-publisher
+      cancel-in-progress: false
+    env:
+      GH_STATE_TOKEN: ${{ github.token }}
+      NAVER_BLOG_STORAGE_STATE_JSON: ${{ inputs.mode == 'publish' && secrets.NAVER_BLOG_STORAGE_STATE_JSON || '' }}
+      ISSUE_MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --with-deps --only-shell chromium
+      - name: Mirror new public issues only
+        run: python -m gh_only.today_issue_mirror "$ISSUE_MODE"
