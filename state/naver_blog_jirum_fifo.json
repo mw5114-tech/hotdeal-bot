@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102346,
-  "pending": [
-    {
-      "id": 102346,
-      "source_message_id": 102346,
-      "source_post_url": "https://t.me/jirum/102346",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/87oaWF5",
-      "title": "55매.1개.가격",
-      "source_text": "☆특가 7,700원\n55매.1개.가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/87oaWF5\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7700,
-      "posted_at_utc": "2026-12-18T02:48:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -8747,6 +8736,10 @@
     "102343": {
       "url": "https://blog.naver.com/mw5114/224521415631",
       "at": "2026-12-18T02:34:55.621685+00:00"
+    },
+    "102346": {
+      "url": "https://blog.naver.com/mw5114/224521436627",
+      "at": "2026-12-18T02:50:08.809853+00:00"
     }
   },
   "skipped": {
@@ -11834,12 +11827,7 @@
       "at": "2026-12-18T02:31:15.362018+00:00"
     }
   },
-  "in_flight": {
-    "id": 102346,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50212307582",
-    "at": "2026-12-18T02:49:18.974262+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
