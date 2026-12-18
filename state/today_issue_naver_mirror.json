@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "PwnyBqmA",
-  "inflight": null,
+  "inflight": {
+    "id": "AROby3oP",
+    "previous_head": "PwnyBqmA",
+    "run_id": "50215803421",
+    "claimed_at": "2026-12-18T03:16:58.588963+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
