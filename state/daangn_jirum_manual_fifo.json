@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102517,
-  "pending": [
-    {
-      "id": 102517,
-      "source_post_url": "https://t.me/jirum/102517",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/unUbGb5",
-      "source_text": "👍대박 4,000원 (31.0% 할인)\n쫄병스낵 안성탕면맛, 77g, 6개\n📌 가격 현황\n- 정상가: 5,797원\n- 할인: 1,797원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/unUbGb5\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-18T11:20:13+00:00",
-      "title": "쫄병스낵 안성탕면맛, 77g, 6개",
-      "sale_price_krw": 4000
-    }
-  ],
-  "in_flight": {
-    "id": 102517,
-    "status": "CLAIMED",
-    "run_id": "50284634476",
-    "at": "2026-12-18T11:21:36.369243+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3995,6 +3980,16 @@
       "vendor_item_id": "85068267841",
       "at": "2026-12-18T11:19:52.857586+00:00",
       "run_id": "50284292080"
+    },
+    "102517": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%AB%84%EB%B3%91%EC%8A%A4%EB%82%B5-%EC%95%88%EC%84%B1%ED%83%95%EB%A9%B4%EB%A7%9B-77g-6%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PVp3QRMj?from=write",
+      "posted_at_utc": "2026-12-18T11:20:13+00:00",
+      "product_id": "9192493405",
+      "item_id": "13092363294",
+      "vendor_item_id": "85464802780",
+      "at": "2026-12-18T11:21:54.843593+00:00",
+      "run_id": "50284634476"
     }
   },
   "skipped_non_coupang": 4255,
