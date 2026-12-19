@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102765,
-  "pending": [
-    {
-      "id": 102765,
-      "source_post_url": "https://t.me/jirum/102765",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AXyXz6y",
-      "source_text": "☆특가 3,450원\n바른어묵 85% 갈치사각 어묵 180g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AXyXz6y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:30:56+00:00",
-      "title": "바른어묵 85% 갈치사각 어묵 180g 2개",
-      "sale_price_krw": 3450
-    }
-  ],
-  "in_flight": {
-    "id": 102765,
-    "status": "CLAIMED",
-    "run_id": "50465595274",
-    "at": "2026-12-19T08:31:41.068617+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4854,6 +4839,16 @@
       "item_id": "29172449650",
       "vendor_item_id": "95595141684",
       "at": "2026-12-19T08:31:37.136470+00:00",
+      "run_id": "50465595274"
+    },
+    "102765": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%94%EB%A5%B8%EC%96%B4%EB%AC%B5-85-%EA%B0%88%EC%B9%98%EC%82%AC%EA%B0%81-%EC%96%B4%EB%AC%B5-180g-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PW7kW1qP?from=write",
+      "posted_at_utc": "2026-12-19T08:30:56+00:00",
+      "product_id": "8090746895",
+      "item_id": "22849178869",
+      "vendor_item_id": "89883858931",
+      "at": "2026-12-19T08:31:59.957754+00:00",
       "run_id": "50465595274"
     }
   },
