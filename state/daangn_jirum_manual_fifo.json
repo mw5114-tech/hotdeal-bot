@@ -3,28 +3,6 @@
   "last_scanned_id": 102852,
   "pending": [
     {
-      "id": 102851,
-      "source_post_url": "https://t.me/jirum/102851",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mdAtvqR",
-      "source_text": "🔥🔥🔥무지성 8,100원 (47.0% 할인)🔥🔥🔥\n쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,283원\n- 할인: 7,183원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mdAtvqR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T14:32:09+00:00",
-      "title": "쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입",
-      "sale_price_krw": 8100,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797691237,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6541382838",
-          "item_id": "14566030507",
-          "vendor_item_id": "81808271469"
-        },
-        "run_id": "50499454273"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 102852,
       "source_post_url": "https://t.me/jirum/102852",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wTZ8QSm",
@@ -34,12 +12,7 @@
       "sale_price_krw": 59310
     }
   ],
-  "in_flight": {
-    "id": 102851,
-    "status": "CLAIMED",
-    "run_id": "50500184707",
-    "at": "2026-12-19T14:41:11.929974+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5147,6 +5120,16 @@
       "vendor_item_id": "92601382017",
       "at": "2026-12-19T14:40:17.399948+00:00",
       "run_id": "50500065994"
+    },
+    "102851": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BF%A4%EB%8B%AC-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%ED%8D%BC%ED%93%B8-%EC%95%A4-%EB%AA%A8%EC%9D%B4%EC%8A%A4%EC%B2%98%EB%9D%BC%EC%9D%B4%EC%A7%95-%EB%B9%84%EB%88%84-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%A8%B8%EC%8A%A4%ED%81%AC%ED%96%A5-1-30%ED%95%A0%EC%9D%B8-AROxRQQP?from=write",
+      "posted_at_utc": "2026-12-19T14:32:09+00:00",
+      "product_id": "6541382838",
+      "item_id": "14566030507",
+      "vendor_item_id": "81808271469",
+      "at": "2026-12-19T14:41:31.875428+00:00",
+      "run_id": "50500184707"
     }
   },
   "skipped_non_coupang": 4418,
