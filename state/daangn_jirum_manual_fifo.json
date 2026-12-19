@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102707,
-  "pending": [
-    {
-      "id": 102707,
-      "source_post_url": "https://t.me/jirum/102707",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wHzGPec",
-      "source_text": "☆특가 6,500원\n키토라푸드 글루텐프리 솔티드 카라멜 치즈케이크 130g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wHzGPec\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T03:49:34+00:00",
-      "title": "키토라푸드 글루텐프리 솔티드 카라멜 치즈케이크 130g",
-      "sale_price_krw": 6500
-    }
-  ],
-  "in_flight": {
-    "id": 102707,
-    "status": "CLAIMED",
-    "run_id": "50439787842",
-    "at": "2026-12-19T03:51:21.340248+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4654,6 +4639,16 @@
       "item_id": "28078613618",
       "vendor_item_id": "95035106901",
       "at": "2026-12-19T03:50:31.195325+00:00",
+      "run_id": "50439787842"
+    },
+    "102707": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%82%A4%ED%86%A0%EB%9D%BC%ED%91%B8%EB%93%9C-%EA%B8%80%EB%A3%A8%ED%85%90%ED%94%84%EB%A6%AC-%EC%86%94%ED%8B%B0%EB%93%9C-%EC%B9%B4%EB%9D%BC%EB%A9%9C-%EC%B9%98%EC%A6%88-%EC%BC%80%EC%9D%B4%ED%81%AC-%EB%83%89%EB%8F%99-13-2%ED%95%A0%EC%9D%B8-j8aMWkQA?from=write",
+      "posted_at_utc": "2026-12-19T03:49:34+00:00",
+      "product_id": "7104049234",
+      "item_id": "17740928645",
+      "vendor_item_id": "84905561773",
+      "at": "2026-12-19T03:51:39.380700+00:00",
       "run_id": "50439787842"
     }
   },
