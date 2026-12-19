@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102687,
-  "pending": [
-    {
-      "id": 102687,
-      "source_post_url": "https://t.me/jirum/102687",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xSP4yPw",
-      "source_text": "👍대박 17,510원 (32.7% 할인)\n롯데 칠성사이다, 250ml, 30개\n📌 가격 현황\n- 정상가: 26,000원\n- 할인: 8,490원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xSP4yPw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T03:04:29+00:00",
-      "title": "롯데 칠성사이다, 250ml, 30개",
-      "sale_price_krw": 17510
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6859,5 +6849,28 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 102687,
+      "source_post_url": "https://t.me/jirum/102687",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xSP4yPw",
+      "source_text": "👍대박 17,510원 (32.7% 할인)\n롯데 칠성사이다, 250ml, 30개\n📌 가격 현황\n- 정상가: 26,000원\n- 할인: 8,490원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xSP4yPw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T03:04:29+00:00",
+      "title": "롯데 칠성사이다, 250ml, 30개",
+      "sale_price_krw": 17510,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797649934,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8712796546",
+          "item_id": "19934932883",
+          "vendor_item_id": "94286091746"
+        },
+        "run_id": "50435496121"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
