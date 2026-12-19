@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102646,
-  "pending": [
-    {
-      "id": 102646,
-      "source_post_url": "https://t.me/jirum/102646",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/A7XpQAD",
-      "source_text": "☆특가 6,900원 (23.3% 할인)\n뽀로로 종치기 순발력 게임\n📌 가격 현황\n- 정상가: 9,000원\n- 할인: 2,100원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/A7XpQAD\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T00:30:13+00:00",
-      "title": "뽀로로 종치기 순발력 게임",
-      "sale_price_krw": 6900
-    }
-  ],
-  "in_flight": {
-    "id": 102646,
-    "status": "CLAIMED",
-    "run_id": "50418581347",
-    "at": "2026-12-19T00:31:39.016398+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4465,6 +4450,16 @@
       "vendor_item_id": "85321260141",
       "at": "2026-12-19T00:11:50.809288+00:00",
       "run_id": "50416108767"
+    },
+    "102646": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%BD%80%EB%A1%9C%EB%A1%9C-%EC%A2%85%EC%B9%98%EA%B8%B0-%EC%88%9C%EB%B0%9C%EB%A0%A5-%EA%B2%8C%EC%9E%84-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dQzLLZQj?from=write",
+      "posted_at_utc": "2026-12-19T00:30:13+00:00",
+      "product_id": "392221",
+      "item_id": "1010750",
+      "vendor_item_id": "3000925191",
+      "at": "2026-12-19T00:31:58.478254+00:00",
+      "run_id": "50418581347"
     }
   },
   "skipped_non_coupang": 4309,
