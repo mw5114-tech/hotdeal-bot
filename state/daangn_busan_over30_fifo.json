@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102765,
-  "pending": [
-    {
-      "id": 102765,
-      "source_post_url": "https://t.me/jirum/102765",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AXyXz6y",
-      "source_text": "☆특가 3,450원\n바른어묵 85% 갈치사각 어묵 180g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AXyXz6y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:30:56+00:00",
-      "title": "바른어묵 85% 갈치사각 어묵 180g 2개",
-      "sale_price_krw": 3450
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6271,6 +6261,12 @@
       "display_pct": 30,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-19T08:31:19.035667+00:00"
+    },
+    "102765": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 25,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-19T08:31:30.046250+00:00"
     }
   },
   "lowchart_deferred": [],
