@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102768,
-  "pending": [
-    {
-      "id": 102768,
-      "source_post_url": "https://t.me/jirum/102768",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hV84zeY",
-      "source_text": "☆특가 9,400원\n오레오 화이트 샌드위치 쿠키 600g 2개(총 24봉)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hV84zeY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:34:52+00:00",
-      "title": "오레오 화이트 샌드위치 쿠키 600g 2개(총 24봉)",
-      "sale_price_krw": 9400
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6289,6 +6279,12 @@
       "display_pct": 10,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-19T08:33:19.387300+00:00"
+    },
+    "102768": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 20,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-19T08:36:10.305633+00:00"
     }
   },
   "lowchart_deferred": [],
