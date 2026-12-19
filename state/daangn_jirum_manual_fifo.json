@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102701,
-  "pending": [
-    {
-      "id": 102701,
-      "source_post_url": "https://t.me/jirum/102701",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xBkLLVZ",
-      "source_text": "☆특가 11,810원\n팽현숙 최양락의 맛있는 옛날 총각김치 1.5kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xBkLLVZ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T03:33:21+00:00",
-      "title": "팽현숙 최양락의 맛있는 옛날 총각김치 1.5kg",
-      "sale_price_krw": 11810
-    }
-  ],
-  "in_flight": {
-    "id": 102701,
-    "status": "CLAIMED",
-    "run_id": "50438317638",
-    "at": "2026-12-19T03:35:28.611359+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4634,6 +4619,16 @@
       "item_id": "12421402574",
       "vendor_item_id": "79690730801",
       "at": "2026-12-19T03:34:55.447301+00:00",
+      "run_id": "50438317638"
+    },
+    "102701": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8C%BD%ED%98%84%EC%88%99-%EC%B5%9C%EC%96%91%EB%9D%BD%EC%9D%98-%EB%A7%9B%EC%9E%88%EB%8A%94-%EC%98%9B%EB%82%A0-%EC%B4%9D%EA%B0%81%EA%B9%80%EC%B9%98-15kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-jbEb9nxd?from=write",
+      "posted_at_utc": "2026-12-19T03:33:21+00:00",
+      "product_id": "6734024470",
+      "item_id": "15699303312",
+      "vendor_item_id": "82913880066",
+      "at": "2026-12-19T03:35:49.956933+00:00",
       "run_id": "50438317638"
     }
   },
