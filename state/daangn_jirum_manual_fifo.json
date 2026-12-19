@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102825,
-  "pending": [],
+  "last_scanned_id": 102827,
+  "pending": [
+    {
+      "id": 102827,
+      "source_post_url": "https://t.me/jirum/102827",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hcCmkW8",
+      "source_text": "￦13,670 (퀘이사존)\n[11번가] HACCP 구운란 대란 구운 계란 60구 (13,670원 / 무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hcCmkW8\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-19T12:10:25+00:00",
+      "title": "￦13,670 (퀘이사존)",
+      "sale_price_krw": 13670,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/lKGgEIvCrcda3BlXLhL9UXpNKwzettWEBTQXMyIezJl8ni3CsGsy7c30ZCPtY2x8M3mpDlZD0h3rn_7i2AfYk04PE6VG-0UUE_agbl_-uq-1zZBQ4InX4nRa4Z7MmjXgshqgdSh9NUfjyMGMwkarjQIH9qR2CXn7iM7JYopTviJF-8dPPfLy-qrnjPSKOEtli3T5TLvx4OUOuseBuWVLpxjmu-azxXd4xz9HkHoO1lQaMys2PShqV76d04omdTEevEuP8tLS-VTDPj4Tb2KsF0cUs1dP3sy8PRhKuKIlLCsP_rcefmtga7kl02CSJ7bdZpOS6NGW4RQlGrb7cbGxjQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5062,7 +5074,7 @@
       "run_id": "50484431538"
     }
   },
-  "skipped_non_coupang": 4404,
+  "skipped_non_coupang": 4405,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
