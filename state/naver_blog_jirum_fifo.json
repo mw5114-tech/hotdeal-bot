@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102832,
-  "pending": [
-    {
-      "id": 102832,
-      "source_message_id": 102832,
-      "source_post_url": "https://t.me/jirum/102832",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KEtSSYm",
-      "title": "[롯데온] GAP 엘리오 패딩 슬리퍼",
-      "source_text": "27,540원 (FM코리아)\n[롯데온] GAP 엘리오 패딩 슬리퍼\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KEtSSYm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 27540,
-      "posted_at_utc": "2026-12-19T12:35:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12879,6 +12868,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-19T12:11:52.113618+00:00"
+    },
+    "102832": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-19T12:38:20.496120+00:00"
     }
   },
   "in_flight": null,
