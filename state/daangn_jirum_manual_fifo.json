@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102684,
-  "pending": [
-    {
-      "id": 102683,
-      "source_post_url": "https://t.me/jirum/102683",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aScbfNR",
-      "source_text": "👍대박 8,800원 (39.0% 할인)\n아껴줄게 강아지 우유 치실껌 SS 32p, 혼합맛(딸기/바나나/사과/블루베리/우유), 192g, 1개\n📌 가격 현황\n- 정상가: 14,426원\n- 할인: 5,626원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aScbfNR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T02:36:06+00:00",
-      "title": "아껴줄게 강아지 우유 치실껌 SS 32p, 혼합맛(딸기/바나나/사과/블루베리/우유), 192g, 1개",
-      "sale_price_krw": 8800
-    }
-  ],
-  "in_flight": {
-    "id": 102683,
-    "status": "CLAIMED",
-    "run_id": "50432642481",
-    "at": "2026-12-19T02:37:51.499059+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4565,6 +4550,16 @@
       "vendor_item_id": "91213590376",
       "at": "2026-12-19T02:30:42.218620+00:00",
       "run_id": "50431898980"
+    },
+    "102683": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EA%BB%B4%EC%A4%84%EA%B2%8C-%EA%B0%95%EC%95%84%EC%A7%80-%EC%9A%B0%EC%9C%A0-%EC%B9%98%EC%8B%A4%EA%BB%8C-SS-32p-%ED%98%BC%ED%95%A9%EB%A7%9B%EB%94%B8%EA%B8%B0%EB%B0%94%EB%82%98%EB%82%98-40%ED%95%A0%EC%9D%B8-dGBkb2RP?from=write",
+      "posted_at_utc": "2026-12-19T02:36:06+00:00",
+      "product_id": "6056824569",
+      "item_id": "20659954867",
+      "vendor_item_id": "87732741371",
+      "at": "2026-12-19T02:38:12.460988+00:00",
+      "run_id": "50432642481"
     }
   },
   "skipped_non_coupang": 4332,
