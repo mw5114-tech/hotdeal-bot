@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102718,
-  "pending": [
-    {
-      "id": 102718,
-      "source_post_url": "https://t.me/jirum/102718",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fwZYgLU",
-      "source_text": "☆특가 22,700원\n천일식품 간편한 체다치즈 오믈렛 70g 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fwZYgLU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T05:15:29+00:00",
-      "title": "천일식품 간편한 체다치즈 오믈렛 70g 20개",
-      "sale_price_krw": 22700
-    }
-  ],
-  "in_flight": {
-    "id": 102718,
-    "status": "CLAIMED",
-    "run_id": "50447896174",
-    "at": "2026-12-19T05:16:47.590019+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4715,6 +4700,16 @@
       "vendor_item_id": "86350003219",
       "at": "2026-12-19T04:59:08.846421+00:00",
       "run_id": "50446117865"
+    },
+    "102718": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%9C%EC%9D%BC%EC%8B%9D%ED%92%88-%EA%B0%84%ED%8E%B8%ED%95%9C-%EC%B2%B4%EB%8B%A4%EC%B9%98%EC%A6%88-%EC%98%A4%EB%AF%88%EB%A0%9B-%EB%83%89%EB%8F%99-70g-20%EA%B0%9C%EC%9E%85-15%ED%95%A0%EC%9D%B8-P2nkWNRP?from=write",
+      "posted_at_utc": "2026-12-19T05:15:29+00:00",
+      "product_id": "326164759",
+      "item_id": "1043997353",
+      "vendor_item_id": "5504750054",
+      "at": "2026-12-19T05:17:05.800980+00:00",
+      "run_id": "50447896174"
     }
   },
   "skipped_non_coupang": 4345,
