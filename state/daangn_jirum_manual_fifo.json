@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102810,
-  "pending": [
-    {
-      "id": 102810,
-      "source_post_url": "https://t.me/jirum/102810",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zc5h7zR",
-      "source_text": "👍대박 8,700원 (39.0% 할인)\n제트스트림 유성볼펜 SXN-150C-05 0.5mm, 그린, 10개\n📌 가격 현황\n- 정상가: 14,262원\n- 할인: 5,562원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zc5h7zR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T10:35:56+00:00",
-      "title": "제트스트림 유성볼펜 SXN-150C-05 0.5mm, 그린, 10개",
-      "sale_price_krw": 8700
-    }
-  ],
-  "in_flight": {
-    "id": 102810,
-    "status": "CLAIMED",
-    "run_id": "50477077170",
-    "at": "2026-12-19T10:37:25.855137+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4985,6 +4970,16 @@
       "vendor_item_id": "86342058811",
       "at": "2026-12-19T10:32:57.962768+00:00",
       "run_id": "50476621146"
+    },
+    "102810": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A0%9C%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EC%9C%A0%EC%84%B1%EB%B3%BC%ED%8E%9C-SXN-150C-05-05mm-%EA%B7%B8%EB%A6%B0-10%ED%95%A0%EC%9D%B8-d9aEJ46d?from=write",
+      "posted_at_utc": "2026-12-19T10:35:56+00:00",
+      "product_id": "22559961",
+      "item_id": "20321800809",
+      "vendor_item_id": "3205138104",
+      "at": "2026-12-19T10:37:45.028757+00:00",
+      "run_id": "50477077170"
     }
   },
   "skipped_non_coupang": 4397,
