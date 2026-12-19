@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102698,
-  "pending": [
-    {
-      "id": 102698,
-      "source_post_url": "https://t.me/jirum/102698",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZJMTJx2",
-      "source_text": "☆특가 17,900원\n에라토 크림모노 4인 그릇 홈세트 24P\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZJMTJx2\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T03:26:19+00:00",
-      "title": "에라토 크림모노 4인 그릇 홈세트 24P",
-      "sale_price_krw": 17900
-    }
-  ],
-  "in_flight": {
-    "id": 102698,
-    "status": "CLAIMED",
-    "run_id": "50437609587",
-    "at": "2026-12-19T03:28:03.659795+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4604,6 +4589,16 @@
       "item_id": "24975508339",
       "vendor_item_id": "91981025576",
       "at": "2026-12-19T03:27:56.068901+00:00",
+      "run_id": "50437609587"
+    },
+    "102698": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%90%EB%9D%BC%ED%86%A0-%ED%81%AC%EB%A6%BC%EB%AA%A8%EB%85%B8-4%EC%9D%B8-%EA%B7%B8%EB%A6%87-%ED%99%88%EC%84%B8%ED%8A%B8-24p-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%8B%9D%EA%B8%B0-8%EC%A2%85-35%ED%95%A0%EC%9D%B8-daDL67QP?from=write",
+      "posted_at_utc": "2026-12-19T03:26:19+00:00",
+      "product_id": "216738074",
+      "item_id": "666516469",
+      "vendor_item_id": "4722854495",
+      "at": "2026-12-19T03:28:23.229577+00:00",
       "run_id": "50437609587"
     }
   },
