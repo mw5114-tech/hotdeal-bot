@@ -1,12 +1,7 @@
 {
   "schema": 1,
-  "head": "AeeZEp1A",
-  "inflight": {
-    "id": "AO3lJ4DA",
-    "previous_head": "AeeZEp1A",
-    "run_id": "50431554540",
-    "claimed_at": "2026-12-19T02:26:48.201040+00:00"
-  },
+  "head": "AO3lJ4DA",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
@@ -96,6 +91,11 @@
     {
       "id": "AeeZEp1A",
       "status": "SKIPPED_NOT_LATEST"
+    },
+    {
+      "id": "AO3lJ4DA",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224522616292"
     }
   ]
 }
