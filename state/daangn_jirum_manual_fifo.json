@@ -3,15 +3,6 @@
   "last_scanned_id": 102876,
   "pending": [
     {
-      "id": 102874,
-      "source_post_url": "https://t.me/jirum/102874",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MUe33sV",
-      "source_text": "☆특가 3,560원\n포카칩 어니언맛 66g 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MUe33sV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T15:17:55+00:00",
-      "title": "포카칩 어니언맛 66g 4개",
-      "sale_price_krw": 3560
-    },
-    {
       "id": 102876,
       "source_post_url": "https://t.me/jirum/102876",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JJXAKSg",
@@ -21,12 +12,7 @@
       "sale_price_krw": 8460
     }
   ],
-  "in_flight": {
-    "id": 102874,
-    "status": "CLAIMED",
-    "run_id": "50504180919",
-    "at": "2026-12-19T15:21:01.211221+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5204,6 +5190,16 @@
       "vendor_item_id": "96030873051",
       "at": "2026-12-19T15:20:26.763049+00:00",
       "run_id": "50503906550"
+    },
+    "102874": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%96%B4%EB%8B%88%EC%96%B8%EB%A7%9B-66g-4%EA%B0%9C-30%ED%95%A0%EC%9D%B8-daDLZQWP?from=write",
+      "posted_at_utc": "2026-12-19T15:17:55+00:00",
+      "product_id": "948565",
+      "item_id": "20947130911",
+      "vendor_item_id": "3007881304",
+      "at": "2026-12-19T15:21:20.060843+00:00",
+      "run_id": "50504180919"
     }
   },
   "skipped_non_coupang": 4434,
