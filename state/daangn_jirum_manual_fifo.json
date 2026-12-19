@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102785,
-  "pending": [],
+  "last_scanned_id": 102789,
+  "pending": [
+    {
+      "id": 102788,
+      "source_post_url": "https://t.me/jirum/102788",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CLTjgNQ",
+      "source_text": "19,750원 (FM코리아)\n[롯데온] 비와이씨 보디히트 클래식 상하의 내의 세트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CLTjgNQ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-19T09:27:30+00:00",
+      "title": "[롯데온] 비와이씨 보디히트 클래식 상하의 내의 세트",
+      "sale_price_krw": 19750,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dtpI_YlXjX4gmTmpPq_Xvcen2WiN7DuzBZjvYs4kX2waLQJWrL-8UUk2O_9W0_Kdt0zqnNzpyUW0Q4PgIf8WZhXgL6fTKoFtDt9hHAZCxq9NitFcMseTcCtLC-5HDP1yAKQ_8LNYHtdsKM-PR8CvPeGcO4uISaMyS6iU7TMdN4zYmhqsGtI9h65xxcZjOeaReeY8Isw5_w6nE8XdPc4zKBIIZSHjK8iC2-QlUV_HYGW0F9bEnaFeHtOkx3ZW0j4eppxdldPQ4YWn-NbhwhfwcAXMINPW2F6fLehuLzrxgpUBHqg2W0OOIZ2iYXAPlNhlbRx-lhtRu7NuL2js6QkEWA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4942,7 +4954,7 @@
       "run_id": "50468698605"
     }
   },
-  "skipped_non_coupang": 4379,
+  "skipped_non_coupang": 4382,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
