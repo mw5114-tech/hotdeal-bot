@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102768,
-  "pending": [
-    {
-      "id": 102768,
-      "source_post_url": "https://t.me/jirum/102768",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hV84zeY",
-      "source_text": "☆특가 9,400원\n오레오 화이트 샌드위치 쿠키 600g 2개(총 24봉)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hV84zeY\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:34:52+00:00",
-      "title": "오레오 화이트 샌드위치 쿠키 600g 2개(총 24봉)",
-      "sale_price_krw": 9400
-    }
-  ],
-  "in_flight": {
-    "id": 102768,
-    "status": "CLAIMED",
-    "run_id": "50466010972",
-    "at": "2026-12-19T08:36:10.342611+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4885,6 +4870,16 @@
       "vendor_item_id": "82988737280",
       "at": "2026-12-19T08:33:22.658351+00:00",
       "run_id": "50465670799"
+    },
+    "102768": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8F%99%EC%84%9C-%EC%98%A4%EB%A0%88%EC%98%A4-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98-%EC%BF%A0%ED%82%A4-300g-4%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dpYGgVWj?from=write",
+      "posted_at_utc": "2026-12-19T08:34:52+00:00",
+      "product_id": "8402456448",
+      "item_id": "16284969136",
+      "vendor_item_id": "85129876614",
+      "at": "2026-12-19T08:36:28.926540+00:00",
+      "run_id": "50466010972"
     }
   },
   "skipped_non_coupang": 4369,
