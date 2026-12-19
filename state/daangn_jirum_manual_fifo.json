@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102815,
-  "pending": [
-    {
-      "id": 102815,
-      "source_post_url": "https://t.me/jirum/102815",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WbgWvXT",
-      "source_text": "☆특가 10,490원\n다담 된장찌개양념 840g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WbgWvXT\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T10:53:45+00:00",
-      "title": "다담 된장찌개양념 840g 2개",
-      "sale_price_krw": 10490
-    }
-  ],
-  "in_flight": {
-    "id": 102815,
-    "status": "CLAIMED",
-    "run_id": "50478692012",
-    "at": "2026-12-19T10:55:30.453524+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5025,6 +5010,16 @@
       "vendor_item_id": "95979454424",
       "at": "2026-12-19T10:52:09.726240+00:00",
       "run_id": "50478371248"
+    },
+    "102815": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A4%EB%8B%B4-%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C%EC%96%91%EB%85%90-840g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dpYG3z5j?from=write",
+      "posted_at_utc": "2026-12-19T10:53:45+00:00",
+      "product_id": "8316114927",
+      "item_id": "24216755416",
+      "vendor_item_id": "91234085718",
+      "at": "2026-12-19T10:55:50.812020+00:00",
+      "run_id": "50478692012"
     }
   },
   "skipped_non_coupang": 4398,
