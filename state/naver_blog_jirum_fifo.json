@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102732,
-  "pending": [
-    {
-      "id": 102732,
-      "source_message_id": 102732,
-      "source_post_url": "https://t.me/jirum/102732",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bmqB3GJ",
-      "title": "[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)",
-      "source_text": "25,130원 (뽐뿌)\n[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bmqB3GJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 25130,
-      "posted_at_utc": "2026-12-19T06:14:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12692,6 +12681,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-19T06:15:58.721647+00:00"
+    },
+    "102732": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-19T06:16:04.691046+00:00"
     }
   },
   "in_flight": null,
