@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102896,
-  "pending": [
-    {
-      "id": 102896,
-      "source_message_id": 102896,
-      "source_post_url": "https://t.me/jirum/102896",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4o7JFpn",
-      "title": "믈레코비타 3.5% 멸균우유, 1L, 12개",
-      "source_text": "15,120원 (아카라이브)\n믈레코비타 3.5% 멸균우유, 1L, 12개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4o7JFpn\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15120,
-      "posted_at_utc": "2026-12-19T16:43:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9327,6 +9316,10 @@
     "102894": {
       "url": "https://blog.naver.com/mw5114/224523383598",
       "at": "2026-12-19T16:26:46.633867+00:00"
+    },
+    "102896": {
+      "url": "https://blog.naver.com/mw5114/224523394024",
+      "at": "2026-12-19T16:45:22.566128+00:00"
     }
   },
   "skipped": {
@@ -12986,12 +12979,7 @@
       "at": "2026-12-19T16:06:06.465967+00:00"
     }
   },
-  "in_flight": {
-    "id": 102896,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50512755724",
-    "at": "2026-12-19T16:44:33.555936+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
