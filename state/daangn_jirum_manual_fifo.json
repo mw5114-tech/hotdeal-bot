@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102846,
-  "pending": [
-    {
-      "id": 102846,
-      "source_post_url": "https://t.me/jirum/102846",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CKJmZdZ",
-      "source_text": "30,170원 (어미새)\n11번가 매종미네드 코티드 ma-1 30170원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CKJmZdZ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T13:47:25+00:00",
-      "title": "11번가 매종미네드 코티드 ma-1",
-      "sale_price_krw": 30170,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DhyX4tn4GSJDkkmrWZ5PBc2JnbTkrt40_VBliCcER12akX2UdNDwJzKaeNKdzrEnwIcxWwCIwEPMuW1Hn_BrrInLxb2w_NIdAU_93zq-CYUDaxwCBCPOvHD5lRyEnDOWq3T6otu0jF9q55UJ8j6bEmydQH1ix4j_IXHSiithfnNCb_aEPFlFW9QEwzUQWc32nC_KatL2WdlO93mFDGXuuAnZFHm_WEfZP3ukGY9GAqD3Huxb3MmJwGHdeQNsapjyyOluQXYbiAT4ZoBlxFnelyl8RA8bAXN4vJNYGZT3mLbWBOD05sfLCEa83i9cq3HgME6POphe4VwGVZdFU2H9jw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7492,6 +7480,13 @@
       "source_post_url": "https://t.me/jirum/102844",
       "source_title": "",
       "at": "2026-12-19T13:41:12.006188+00:00",
+      "attempts": 1
+    },
+    "102846": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102846",
+      "source_title": "11번가 매종미네드 코티드 ma-1",
+      "at": "2026-12-19T13:48:34.009981+00:00",
       "attempts": 1
     }
   },
