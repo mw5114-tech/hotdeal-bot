@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102868,
-  "pending": [
-    {
-      "id": 102868,
-      "source_message_id": 102868,
-      "source_post_url": "https://t.me/jirum/102868",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eTsoYVJ",
-      "title": "오뚜기 진라면 매운맛 120g 20개",
-      "source_text": "☆특가 12,450원\n오뚜기 진라면 매운맛 120g 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eTsoYVJ\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12450,
-      "posted_at_utc": "2026-12-19T15:13:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9287,6 +9276,10 @@
     "102852": {
       "url": "https://blog.naver.com/mw5114/224523335255",
       "at": "2026-12-19T15:17:51.233922+00:00"
+    },
+    "102868": {
+      "url": "https://blog.naver.com/mw5114/224523336129",
+      "at": "2026-12-19T15:18:54.084641+00:00"
     }
   },
   "skipped": {
@@ -12931,12 +12924,7 @@
       "at": "2026-12-19T15:14:36.992207+00:00"
     }
   },
-  "in_flight": {
-    "id": 102868,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50503564721",
-    "at": "2026-12-19T15:18:06.500096+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
