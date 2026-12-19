@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "PovpBQVA",
-  "inflight": null,
+  "inflight": {
+    "id": "A4nBbmGd",
+    "previous_head": "PovpBQVA",
+    "run_id": "50436543579",
+    "claimed_at": "2026-12-19T03:17:34.203850+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
