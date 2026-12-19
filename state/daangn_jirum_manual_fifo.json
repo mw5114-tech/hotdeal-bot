@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102892,
-  "pending": [
-    {
-      "id": 102892,
-      "source_post_url": "https://t.me/jirum/102892",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rCm3MWR",
-      "source_text": "8,460원 (더쿠)\n[쿠팡] 덴마크 하이 그릭요거트, 1개입, 400g, 5개 (8,460원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rCm3MWR\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T15:50:35+00:00",
-      "title": "[쿠팡] 덴마크 하이 그릭요거트, 1개입, 400g, 5개 (8,460원)",
-      "sale_price_krw": 8460,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/r9a-WNIJa4GU9sA39SKRm4AumWCT28SQlD9JBiUndoeE-vmy9XC2GZbuuEnX7-daYwwg4SA53_glqqzjBbGTTec9376kGeYrEGtypHPY9UAAUe-AM94BqgT_2YVHH-KVI3RrVHsBnCBk_DJq_ZpEh2xl-ZolvzynJn7LsRPPoL2hI5HeQIyV7tmJ1RA7HOaDa7K6Cj07bzOEs6UTMDkNsqngzgWeyWprS4kZcyYGEUjik1Qrcg1hR8Wn9ViHwUpT8CUhAvI8fH4fzgqJBU18BKEz1CWPR3ppG66ohl4b3dcPSRkWZ8ahqkZ0Lmj_JFgl-XhWGcqEAGhcd0IvywQDQg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102892,
-    "status": "CLAIMED",
-    "run_id": "50507352275",
-    "at": "2026-12-19T15:52:29.648629+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5227,6 +5210,16 @@
       "vendor_item_id": "74001428814",
       "at": "2026-12-19T15:29:54.545839+00:00",
       "run_id": "50505062222"
+    },
+    "102892": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B4%EB%A7%88%ED%81%AC-%ED%95%98%EC%9D%B4-%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8-5%EA%B0%9C-1%EA%B0%9C%EC%9E%85-400g-50%ED%95%A0%EC%9D%B8-dlk7GOeP?from=write",
+      "posted_at_utc": "2026-12-19T15:50:35+00:00",
+      "product_id": "8564152398",
+      "item_id": "24810245592",
+      "vendor_item_id": "91817799899",
+      "at": "2026-12-19T15:52:48.344979+00:00",
+      "run_id": "50507352275"
     }
   },
   "skipped_non_coupang": 4447,
