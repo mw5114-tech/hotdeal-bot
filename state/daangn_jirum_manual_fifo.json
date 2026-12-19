@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102770,
-  "pending": [
-    {
-      "id": 102770,
-      "source_post_url": "https://t.me/jirum/102770",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LParXwR",
-      "source_text": "👍대박 39,990원 (34.0% 할인)\n나이키 남성용 레볼루션 8 이지온 런닝화 HQ2414, 앤트러사이트 + 블랙 + 앤트러사이트, 250\n📌 가격 현황\n- 정상가: 60,591원\n- 할인: 20,601원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LParXwR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:38:11+00:00",
-      "title": "나이키 남성용 레볼루션 8 이지온 런닝화 HQ2414, 앤트러사이트 + 블랙 + 앤트러사이트, 250",
-      "sale_price_krw": 39990
-    }
-  ],
-  "in_flight": {
-    "id": 102770,
-    "status": "CLAIMED",
-    "run_id": "50466310800",
-    "at": "2026-12-19T08:38:58.927219+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4905,6 +4890,16 @@
       "vendor_item_id": "95774549308",
       "at": "2026-12-19T08:37:44.498031+00:00",
       "run_id": "50466132515"
+    },
+    "102770": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%98%EC%9D%B4%ED%82%A4-%EB%82%A8%EC%84%B1%EC%9A%A9-%EB%A0%88%EB%B3%BC%EB%A3%A8%EC%85%98-8-%EC%9D%B4%EC%A7%80%EC%98%A8-%EB%9F%B0%EB%8B%9D%ED%99%94-HQ2414-30%ED%95%A0%EC%9D%B8-PVp9WvOj?from=write",
+      "posted_at_utc": "2026-12-19T08:38:11+00:00",
+      "product_id": "8866896818",
+      "item_id": "26634254902",
+      "vendor_item_id": "94489254818",
+      "at": "2026-12-19T08:39:16.497085+00:00",
+      "run_id": "50466310800"
     }
   },
   "skipped_non_coupang": 4369,
