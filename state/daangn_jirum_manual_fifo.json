@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102812,
-  "pending": [],
+  "last_scanned_id": 102814,
+  "pending": [
+    {
+      "id": 102814,
+      "source_post_url": "https://t.me/jirum/102814",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jAn5TvU",
+      "source_text": "☆특가 4,420원\n문교 욕실크레용 8색  품절임박\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jAn5TvU\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T10:50:36+00:00",
+      "title": "문교 욕실크레용 8색 품절임박",
+      "sale_price_krw": 4420
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5002,7 +5012,7 @@
       "run_id": "50478126461"
     }
   },
-  "skipped_non_coupang": 4397,
+  "skipped_non_coupang": 4398,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
