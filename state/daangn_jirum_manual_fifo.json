@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102873,
-  "pending": [
-    {
-      "id": 102873,
-      "source_post_url": "https://t.me/jirum/102873",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5ZTX3wG",
-      "source_text": "☆특가 6,510원\n엠앤엠즈 크런치 쿠키 120g 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5ZTX3wG\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T15:17:33+00:00",
-      "title": "엠앤엠즈 크런치 쿠키 120g 3개",
-      "sale_price_krw": 6510
-    }
-  ],
-  "in_flight": {
-    "id": 102873,
-    "status": "CLAIMED",
-    "run_id": "50503906550",
-    "at": "2026-12-19T15:20:07.474871+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5184,6 +5169,16 @@
       "item_id": "24618264564",
       "vendor_item_id": "91629420858",
       "at": "2026-12-19T15:19:55.987907+00:00",
+      "run_id": "50503906550"
+    },
+    "102873": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%A0%EC%95%A4%EC%97%A0%EC%A6%88-%ED%81%AC%EB%9F%B0%EC%B9%98-%EC%BF%A0%ED%82%A4-120g-3%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dJ3R8l7j?from=write",
+      "posted_at_utc": "2026-12-19T15:17:33+00:00",
+      "product_id": "9724660379",
+      "item_id": "29105960832",
+      "vendor_item_id": "96030873051",
+      "at": "2026-12-19T15:20:26.763049+00:00",
       "run_id": "50503906550"
     }
   },
