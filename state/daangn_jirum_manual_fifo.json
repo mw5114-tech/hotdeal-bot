@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102877,
-  "pending": [
-    {
-      "id": 102877,
-      "source_post_url": "https://t.me/jirum/102877",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UQjsCqC",
-      "source_text": "☆특가 14,500원\n하베브릭스 아기토끼 핸드폰 멜로디완구\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UQjsCqC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T15:21:40+00:00",
-      "title": "하베브릭스 아기토끼 핸드폰 멜로디완구",
-      "sale_price_krw": 14500,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797694154,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5010913531",
-          "item_id": "6707859023",
-          "vendor_item_id": "74001428814"
-        },
-        "run_id": "50504401814"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 102877,
-    "status": "CLAIMED",
-    "run_id": "50505062222",
-    "at": "2026-12-19T15:29:34.959296+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5228,6 +5200,16 @@
       "vendor_item_id": "91817799899",
       "at": "2026-12-19T15:22:15.399843+00:00",
       "run_id": "50504180919"
+    },
+    "102877": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%B2%A0%EB%B8%8C%EB%A6%AD%EC%8A%A4-%EC%95%84%EA%B8%B0%ED%86%A0%EB%81%BC-%ED%95%B8%EB%93%9C%ED%8F%B0-%EB%A9%9C%EB%A1%9C%EB%94%94%EC%99%84%EA%B5%AC-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PmvzMQxd?from=write",
+      "posted_at_utc": "2026-12-19T15:21:40+00:00",
+      "product_id": "5010913531",
+      "item_id": "6707859023",
+      "vendor_item_id": "74001428814",
+      "at": "2026-12-19T15:29:54.545839+00:00",
+      "run_id": "50505062222"
     }
   },
   "skipped_non_coupang": 4434,
