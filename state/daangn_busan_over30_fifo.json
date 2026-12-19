@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102781,
-  "pending": [
-    {
-      "id": 102781,
-      "source_post_url": "https://t.me/jirum/102781",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7YbmMFM",
-      "source_text": "☆특가 8,480원\n오뚜기 서울식 차돌대파육개장, 500g, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7YbmMFM\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T09:04:40+00:00",
-      "title": "오뚜기 서울식 차돌대파육개장, 500g, 2개",
-      "sale_price_krw": 8480
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6325,6 +6315,12 @@
       "display_pct": 15,
       "reference_source": "lowchart_public_history",
       "at": "2026-12-19T09:00:22.914138+00:00"
+    },
+    "102781": {
+      "status": "NOT_VERIFIED_AT_LEAST_45",
+      "display_pct": 5,
+      "reference_source": "lowchart_public_history",
+      "at": "2026-12-19T09:06:04.592963+00:00"
     }
   },
   "lowchart_deferred": [],
