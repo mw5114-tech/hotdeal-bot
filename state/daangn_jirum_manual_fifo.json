@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102911,
-  "pending": [
-    {
-      "id": 102911,
-      "source_post_url": "https://t.me/jirum/102911",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eDhdWn5",
-      "source_text": "☆특가 10,530원 (21.0% 할인)\n미닛메이드 자몽에이드 탄산, 355ml, 24개\n📌 가격 현황\n- 정상가: 13,329원\n- 할인: 2,799원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eDhdWn5\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T23:39:42+00:00",
-      "title": "미닛메이드 자몽에이드 탄산, 355ml, 24개",
-      "sale_price_krw": 10530
-    }
-  ],
-  "in_flight": {
-    "id": 102911,
-    "status": "CLAIMED",
-    "run_id": "50554900481",
-    "at": "2026-12-19T23:41:40.780468+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5324,6 +5309,16 @@
       "item_id": "25368561952",
       "vendor_item_id": "92362745533",
       "at": "2026-12-19T23:41:27.753032+00:00",
+      "run_id": "50554900481"
+    },
+    "102911": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%8B%9B%EB%A9%94%EC%9D%B4%EB%93%9C-%EC%9E%90%EB%AA%BD%EC%97%90%EC%9D%B4%EB%93%9C-%ED%83%84%EC%82%B0-355ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-jKaGv68P?from=write",
+      "posted_at_utc": "2026-12-19T23:39:42+00:00",
+      "product_id": "8151576802",
+      "item_id": "20940676225",
+      "vendor_item_id": "88468632155",
+      "at": "2026-12-19T23:42:00.348299+00:00",
       "run_id": "50554900481"
     }
   },
