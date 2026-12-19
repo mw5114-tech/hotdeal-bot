@@ -1,12 +1,7 @@
 {
   "schema": 1,
-  "head": "PmvzLn3d",
-  "inflight": {
-    "id": "ArnykYoA",
-    "previous_head": "PmvzLn3d",
-    "run_id": "50479732325",
-    "claimed_at": "2026-12-19T11:06:52.138415+00:00"
-  },
+  "head": "ArnykYoA",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
@@ -126,6 +121,11 @@
       "id": "PmvzLn3d",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224523044570"
+    },
+    {
+      "id": "ArnykYoA",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224523095534"
     }
   ]
 }
