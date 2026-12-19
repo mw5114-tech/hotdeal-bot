@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102732,
-  "pending": [
-    {
-      "id": 102732,
-      "source_post_url": "https://t.me/jirum/102732",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bmqB3GJ",
-      "source_text": "25,130원 (뽐뿌)\n[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bmqB3GJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T06:14:30+00:00",
-      "title": "[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)",
-      "sale_price_krw": 25130,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/pspaqJr7tkKwpj3QOc-wfW7qyhAwarb2R5bB7dzP8vlSH48KUXC2Nc5OUM2QTBBc_C5JxThNNHEdBeSL-aXtulrUhwJv5GKAbc7lTY6HoANWEMHelEnkQrSOb3jCCcflZD3SYS0VEWaUh1gZuDfm4_Nm8-6l0bE2iQiqfoyG2X9qjbuI_nlIfCYsIX1GoHjm4CHV3meCNhYSGXcUWwgMmC5ITDOh0uvPtLLkF6ZlHr3UJoPQHVevuZfSw9XYe3zicJBiXOt87I4Esd45GvAxgXnHTiYxiyBLEOgGtn9QJaas1ZKJgbgib_lF_HW_rV9gb0fjZQKUoe-vqmrIWNbjPw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7038,6 +7026,13 @@
       "source_post_url": "https://t.me/jirum/102731",
       "source_title": "[롯데온]당일수확 GAP 논산 설향딸기(14,180/무료)",
       "at": "2026-12-19T06:15:57.545745+00:00",
+      "attempts": 1
+    },
+    "102732": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102732",
+      "source_title": "[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)",
+      "at": "2026-12-19T06:15:59.699132+00:00",
       "attempts": 1
     }
   },
