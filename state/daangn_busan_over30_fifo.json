@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102738,
-  "pending": [
-    {
-      "id": 102737,
-      "source_post_url": "https://t.me/jirum/102737",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HrZGhdg",
-      "source_text": "11,890원 (어미새)\n칠갑농산 고기/김치/군만두 1.3kg 2개 11,890원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HrZGhdg\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T06:29:34+00:00",
-      "title": "칠갑농산 고기/김치/군만두 1.3kg 2개",
-      "sale_price_krw": 11890,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/awx_t2NxIH5X1kUt-lan-vPrp8-sc8NguuP2sogMyE8oDlvXA3RtirolkuKOLkaVhJarTPuaRFjibFWrAXuLfrjDdOpYGoEd_BRnZVt0xMpsYFJVDyDJql1hiEgXYVu4gAOQUVORiQC1aYZXo4bqkifVtvP_Oc9H_QlmA61rs4VziJ98zx1bPjH-h9PaS_Li6RUWGE4abDFJzBSGP59FROblVm4p_L9q9gJxDjrD-J_XCFnzxTVWI33966IVdOdVBLaqMxE7c0dnT-Jc90ZITGppR8acVZlD82pOeayzPV4PwMLbWOae1_ZLmX_q8r2uS_DHFI2XvefMwhwFrMfE-Q.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3123,6 +3111,13 @@
       "source_post_url": "https://t.me/jirum/102732",
       "source_title": "[옥션]하스카프베리 분말 100g x 3통 (25,130/무료배송)",
       "at": "2026-12-19T06:15:55.870366+00:00",
+      "attempts": 1
+    },
+    "102737": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102737",
+      "source_title": "칠갑농산 고기/김치/군만두 1.3kg 2개",
+      "at": "2026-12-19T06:31:08.779146+00:00",
       "attempts": 1
     }
   },
