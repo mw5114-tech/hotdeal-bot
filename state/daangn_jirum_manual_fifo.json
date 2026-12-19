@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102889,
-  "pending": [],
+  "last_scanned_id": 102892,
+  "pending": [
+    {
+      "id": 102892,
+      "source_post_url": "https://t.me/jirum/102892",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rCm3MWR",
+      "source_text": "8,460원 (더쿠)\n[쿠팡] 덴마크 하이 그릭요거트, 1개입, 400g, 5개 (8,460원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rCm3MWR\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T15:50:35+00:00",
+      "title": "[쿠팡] 덴마크 하이 그릭요거트, 1개입, 400g, 5개 (8,460원)",
+      "sale_price_krw": 8460,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/r9a-WNIJa4GU9sA39SKRm4AumWCT28SQlD9JBiUndoeE-vmy9XC2GZbuuEnX7-daYwwg4SA53_glqqzjBbGTTec9376kGeYrEGtypHPY9UAAUe-AM94BqgT_2YVHH-KVI3RrVHsBnCBk_DJq_ZpEh2xl-ZolvzynJn7LsRPPoL2hI5HeQIyV7tmJ1RA7HOaDa7K6Cj07bzOEs6UTMDkNsqngzgWeyWprS4kZcyYGEUjik1Qrcg1hR8Wn9ViHwUpT8CUhAvI8fH4fzgqJBU18BKEz1CWPR3ppG66ohl4b3dcPSRkWZ8ahqkZ0Lmj_JFgl-XhWGcqEAGhcd0IvywQDQg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5212,7 +5224,7 @@
       "run_id": "50505062222"
     }
   },
-  "skipped_non_coupang": 4445,
+  "skipped_non_coupang": 4447,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
