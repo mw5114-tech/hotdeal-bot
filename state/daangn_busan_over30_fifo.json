@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102685,
-  "pending": [
-    {
-      "id": 102685,
-      "source_post_url": "https://t.me/jirum/102685",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3pymbL4",
-      "source_text": "128,480원 (뽐뿌)\n[롯데온]지이크 FW 프리미엄이태리원단 네이비 까노니코&마르조또 2종택1 (128,480원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3pymbL4\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T02:37:25+00:00",
-      "title": "[롯데온]지이크 FW 프리미엄이태리원단 네이비 까노니코&마르조또 2종택1 (128,480원/무료)",
-      "sale_price_krw": 128480,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/gSBt5Kfp5VQ01hTCaYUE8nouoeBx0FEPGJVsDWVh1nUB-6em8oZcemcG3X_V9Hrz3EhPkZWwzGuVuA6T2-4ZtMrPkG74BunU-1hvyQrosWyGBUEg6A2dhw07ARkYWgL3lzFKxeNG3OFwFxoIf4kLUvckHZwsMu5Pb7OPM7oFBtnImtPS0zvYOCGKl9rMFgHd2BaRbk-Jzb0mfkOf8wed4gHAKifOpn_f3GJe0wVlfJRL6nrt-vhDeRULS-XuN6P2ZeLoxj42Jjhny-xCDEkpvAPtH7Z5XGs9mYOe_hWeII1zq2MiPfZVVgCoGSDqgvBA0-q_sEdAM60cHQWQWhcMyA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3046,6 +3034,13 @@
       "source_post_url": "https://t.me/jirum/102682",
       "source_title": "[W컨셉] 마롭 2112 세미 와이드 팬츠 (25,900원)",
       "at": "2026-12-19T02:31:03.671700+00:00",
+      "attempts": 1
+    },
+    "102685": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102685",
+      "source_title": "[롯데온]지이크 FW 프리미엄이태리원단 네이비 까노니코&마르조또 2종택1 (128,480원/무료)",
+      "at": "2026-12-19T02:38:48.709312+00:00",
       "attempts": 1
     }
   },
