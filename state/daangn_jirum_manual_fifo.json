@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102720,
-  "pending": [
-    {
-      "id": 102720,
-      "source_post_url": "https://t.me/jirum/102720",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XDJsUwR",
-      "source_text": "☆특가 95,330원\n타요 컨트롤 주차타워 디럭스 플레이 완구세트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XDJsUwR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T05:18:05+00:00",
-      "title": "타요 컨트롤 주차타워 디럭스 플레이 완구세트",
-      "sale_price_krw": 95330
-    }
-  ],
-  "in_flight": {
-    "id": 102720,
-    "status": "CLAIMED",
-    "run_id": "50448132341",
-    "at": "2026-12-19T05:19:15.330105+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4735,6 +4720,16 @@
       "vendor_item_id": "92460088641",
       "at": "2026-12-19T05:18:19.400719+00:00",
       "run_id": "50448013496"
+    },
+    "102720": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%83%80%EC%9A%94-%EC%BB%A8%ED%8A%B8%EB%A1%A4-%EC%A3%BC%EC%B0%A8%ED%83%80%EC%9B%8C-%EB%94%94%EB%9F%AD%EC%8A%A4-%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%99%84%EA%B5%AC%EC%84%B8%ED%8A%B8-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EC%84%B8%ED%8A%B8-5%ED%95%A0%EC%9D%B8-dlk7XOzP?from=write",
+      "posted_at_utc": "2026-12-19T05:18:05+00:00",
+      "product_id": "7830721502",
+      "item_id": "21296742078",
+      "vendor_item_id": "88356491989",
+      "at": "2026-12-19T05:19:33.947647+00:00",
+      "run_id": "50448132341"
     }
   },
   "skipped_non_coupang": 4345,
