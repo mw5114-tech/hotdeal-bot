@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102841,
-  "pending": [
-    {
-      "id": 102841,
-      "source_post_url": "https://t.me/jirum/102841",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7TJf8tx",
-      "source_text": "☆특가 20,160원\n비폴렌 리뉴 앰풀러,40ml, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7TJf8tx\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T12:57:05+00:00",
-      "title": "비폴렌 리뉴 앰풀러,40ml, 2개",
-      "sale_price_krw": 20160
-    }
-  ],
-  "in_flight": {
-    "id": 102841,
-    "status": "CLAIMED",
-    "run_id": "50490150016",
-    "at": "2026-12-19T12:58:35.977233+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5105,6 +5090,16 @@
       "vendor_item_id": "85322099545",
       "at": "2026-12-19T12:48:47.069282+00:00",
       "run_id": "50489227942"
+    },
+    "102841": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EC%83%A4-%EB%B9%84%ED%8F%B4%EB%A0%8C-%EB%A6%AC%EB%89%B4-%EC%95%B0%ED%92%80%EB%9F%AC-40ml-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dE3Yxn9A?from=write",
+      "posted_at_utc": "2026-12-19T12:57:05+00:00",
+      "product_id": "92233812",
+      "item_id": "3794286407",
+      "vendor_item_id": "86285373610",
+      "at": "2026-12-19T12:58:54.194704+00:00",
+      "run_id": "50490150016"
     }
   },
   "skipped_non_coupang": 4412,
