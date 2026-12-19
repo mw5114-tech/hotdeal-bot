@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102807,
-  "pending": [
-    {
-      "id": 102806,
-      "source_message_id": 102806,
-      "source_post_url": "https://t.me/jirum/102806",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uSihSKm",
-      "title": "[11번가]빙그레 바나나딸기맛우유 미니 48개 골라담기 (27,590원/무배)",
-      "source_text": "27,590원 (뽐뿌)\n[11번가]빙그레 바나나딸기맛우유 미니 48개 골라담기 (27,590원/무배)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uSihSKm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 27590,
-      "posted_at_utc": "2026-12-19T10:28:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12829,6 +12818,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-19T10:29:17.595519+00:00"
+    },
+    "102806": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-19T10:29:21.879870+00:00"
     }
   },
   "in_flight": null,
