@@ -3,15 +3,6 @@
   "last_scanned_id": 102851,
   "pending": [
     {
-      "id": 102850,
-      "source_post_url": "https://t.me/jirum/102850",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yoexkMy",
-      "source_text": "☆특가 7,350원 (29.0% 할인)\n하림 구워먹는 닭, 930g, 1개\n📌 가격 현황\n- 정상가: 10,352원\n- 할인: 3,002원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yoexkMy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T14:32:00+00:00",
-      "title": "하림 구워먹는 닭, 930g, 1개",
-      "sale_price_krw": 7350
-    },
-    {
       "id": 102851,
       "source_post_url": "https://t.me/jirum/102851",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mdAtvqR",
@@ -7571,5 +7562,28 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 102850,
+      "source_post_url": "https://t.me/jirum/102850",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yoexkMy",
+      "source_text": "☆특가 7,350원 (29.0% 할인)\n하림 구워먹는 닭, 930g, 1개\n📌 가격 현황\n- 정상가: 10,352원\n- 할인: 3,002원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yoexkMy\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T14:32:00+00:00",
+      "title": "하림 구워먹는 닭, 930g, 1개",
+      "sale_price_krw": 7350,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797691167,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8796914882",
+          "item_id": "25610871484",
+          "vendor_item_id": "92601382017"
+        },
+        "run_id": "50499454273"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
