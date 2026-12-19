@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102660,
-  "pending": [],
+  "last_scanned_id": 102663,
+  "pending": [
+    {
+      "id": 102662,
+      "source_post_url": "https://t.me/jirum/102662",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FdSQRTK",
+      "source_text": "15,430원 (뽐뿌)\n[롯데온]매일 피크닉 사과/청포도 24개+24개 골라담기 (15430원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FdSQRTK\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-19T01:25:28+00:00",
+      "title": "[롯데온]매일 피크닉 사과/청포도 24개+24개 골라담기 (15430원/무료)",
+      "sale_price_krw": 15430,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/AMmrBgS2siy2yUmvN21HbpcYPcuOm1M_pnV83CdcnFWalGOeMaB2LD6fuwHRGGa4kGRbYAckdHv2_rC6Cj6QX3TThp1Tk9FgIGgRdFLKcXqxp6QiPKvdBEg9ta5au-dGnIMZRg8_zCWyxyZt4V3AJotTrRW81Lq-jkJeFXxswWfDr_sCqFtJ9TPK9tpzEF3z1wfM11mS0WJ0mkZPwfweWu6aVFZUY7BjkPDExrrPVN8NMqjLY6Y-x31WY2p16oKlciKjhzXzwtXNHWv79_f9NxdthT8UJpdN1rTvjkU8m-wiR1fyn_kTopREldfSSp2IQ8N0sj6PaWgT0ANo4_WGcA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4482,7 +4494,7 @@
       "run_id": "50424836426"
     }
   },
-  "skipped_non_coupang": 4320,
+  "skipped_non_coupang": 4322,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
