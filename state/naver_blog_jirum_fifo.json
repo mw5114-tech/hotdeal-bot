@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102714,
-  "pending": [
-    {
-      "id": 102714,
-      "source_message_id": 102714,
-      "source_post_url": "https://t.me/jirum/102714",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KAaipDw",
-      "title": "르까프 남 여 플리스 반집업 티셔츠, 플리스 자켓",
-      "source_text": "8,990원 (어미새)\n르까프 남 여 플리스 반집업 티셔츠, 플리스 자켓 8,990원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KAaipDw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 8990,
-      "posted_at_utc": "2026-12-19T04:45:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12654,6 +12643,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-19T03:43:04.220658+00:00"
+    },
+    "102714": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-19T04:46:38.214805+00:00"
     }
   },
   "in_flight": null,
