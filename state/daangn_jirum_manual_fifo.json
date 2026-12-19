@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102669,
-  "pending": [
-    {
-      "id": 102669,
-      "source_post_url": "https://t.me/jirum/102669",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Q55Wmtq",
-      "source_text": "☆특가 29,900원 (21.3% 할인)\n타요 어드벤트 캘린더\n📌 가격 현황\n- 정상가: 38,000원\n- 할인: 8,100원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Q55Wmtq\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T01:42:06+00:00",
-      "title": "타요 어드벤트 캘린더",
-      "sale_price_krw": 29900
-    }
-  ],
-  "in_flight": {
-    "id": 102669,
-    "status": "CLAIMED",
-    "run_id": "50426992188",
-    "at": "2026-12-19T01:43:29.120186+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4515,6 +4500,16 @@
       "vendor_item_id": "88331734618",
       "at": "2026-12-19T01:41:36.817327+00:00",
       "run_id": "50426757023"
+    },
+    "102669": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%83%80%EC%9A%94-%EC%96%B4%EB%93%9C%EB%B2%A4%ED%8A%B8-%EC%BA%98%EB%A6%B0%EB%8D%94-%EB%B8%94%EB%A3%A8-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-j8a7NXQA?from=write",
+      "posted_at_utc": "2026-12-19T01:42:06+00:00",
+      "product_id": "9813298013",
+      "item_id": "29389522630",
+      "vendor_item_id": "96300880690",
+      "at": "2026-12-19T01:43:47.756190+00:00",
+      "run_id": "50426992188"
     }
   },
   "skipped_non_coupang": 4324,
