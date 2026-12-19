@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102682,
-  "pending": [
-    {
-      "id": 102682,
-      "source_post_url": "https://t.me/jirum/102682",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AgDLf4j",
-      "source_text": "25,900원 (더쿠)\n[W컨셉] 마롭 2112 세미 와이드 팬츠 (25,900원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AgDLf4j\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T02:29:25+00:00",
-      "title": "[W컨셉] 마롭 2112 세미 와이드 팬츠 (25,900원)",
-      "sale_price_krw": 25900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tiL-xbAnXeefhGxEDgyeFffjb6nTfdQLQVYd5yRg-tkNWNyd2aWxUNSG7uZCnHhUyRV3b8jCbMKB6A0RMZamWPS6ys5B0qTHCCf_j2e_QrsC2-BUIU6JtSl0dqlpOdtVBccPQxUeB4iYYN-1Et2bjwBA66Ny43CSoA6BgEYWdo3MC5v3ZuizKBmUBl9JdBNatl4KPACTo7BZQBrByzuqmKyQWvhnu8FAWIQoCY-x9KgvlDHncPJTdlMpIjSeQaIIx6WBpXLjZ4iukb_tN2ilDdR7w4uhOqZp4kTpPcfWy60s_mciyq0oJ3osRADztklqrdw6MTWmzPfliYfdZXWyuQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6772,6 +6760,13 @@
       "source_post_url": "https://t.me/jirum/102672",
       "source_title": "[롯데온]던킨 커피캡슐 100개 (28,950원/무료)",
       "at": "2026-12-19T02:02:40.335340+00:00",
+      "attempts": 1
+    },
+    "102682": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102682",
+      "source_title": "[W컨셉] 마롭 2112 세미 와이드 팬츠 (25,900원)",
+      "at": "2026-12-19T02:36:15.817279+00:00",
       "attempts": 1
     }
   },
