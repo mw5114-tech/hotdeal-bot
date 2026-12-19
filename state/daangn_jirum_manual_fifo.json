@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102719,
-  "pending": [
-    {
-      "id": 102719,
-      "source_post_url": "https://t.me/jirum/102719",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DzvR5rd",
-      "source_text": "☆특가 23,660원\n서울우유 강릉커피 듀얼브루 아인슈페너 250ml 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DzvR5rd\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T05:16:18+00:00",
-      "title": "서울우유 강릉커피 듀얼브루 아인슈페너 250ml 20개",
-      "sale_price_krw": 23660
-    }
-  ],
-  "in_flight": {
-    "id": 102719,
-    "status": "CLAIMED",
-    "run_id": "50448013496",
-    "at": "2026-12-19T05:17:59.481910+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4725,6 +4710,16 @@
       "vendor_item_id": "5504750054",
       "at": "2026-12-19T05:17:05.800980+00:00",
       "run_id": "50447896174"
+    },
+    "102719": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B0%95%EB%A6%89%EC%BB%A4%ED%94%BC-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-%EB%93%80%EC%96%BC%EB%B8%8C%EB%A3%A8-%EC%95%84%EC%9D%B8%EC%8A%88%ED%8E%98%EB%84%88-20%EA%B0%9C-250ml-10%ED%95%A0%EC%9D%B8-PBz611RP?from=write",
+      "posted_at_utc": "2026-12-19T05:16:18+00:00",
+      "product_id": "8746624836",
+      "item_id": "25467571390",
+      "vendor_item_id": "92460088641",
+      "at": "2026-12-19T05:18:19.400719+00:00",
+      "run_id": "50448013496"
     }
   },
   "skipped_non_coupang": 4345,
