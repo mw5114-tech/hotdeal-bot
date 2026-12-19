@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102712,
-  "pending": [
-    {
-      "id": 102712,
-      "source_post_url": "https://t.me/jirum/102712",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YP36Byw",
-      "source_text": "18,550원 (FM코리아)\n[쿠팡] 비비고 도톰 동그랑땡 (냉동), 795g, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YP36Byw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T04:12:33+00:00",
-      "title": "[쿠팡] 비비고 도톰 동그랑땡 (냉동), 795g, 3개",
-      "sale_price_krw": 18550,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/AKLUAyW3UpA2wYKmG911G-dZb8u-UBRg5UFsuFbhuhvkuZ6tBm8iKfAHh7WbkpwGWtBz0UwlvRTT3zGIv5IUZidMeQAAh1Ff83UjXzNnHGkyWuYX3tmIkXpcco3MZzLmlc-Ow_lLMR684U0MWnZ6heRUO1HFmFZXDg82xL9wvr_EBbK99Z0Pws2tm8kWCdXPK3hLBt9hi2rXL_uSNdAdR9HaZk2kILRoVGXhWNVbxNfy9jQ1lZdBULRVmaiNZ1Ma05G-oYmQ15p9I4L2mZpqDp2nqclLHQrm2IKn057t_tH1QsVm-9EXjcja3uTONmvn8uhNsrLkL81roEvnxxhPZQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102712,
-    "status": "CLAIMED",
-    "run_id": "50441968340",
-    "at": "2026-12-19T04:13:46.867980+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4687,6 +4670,16 @@
       "vendor_item_id": "96334997798",
       "at": "2026-12-19T04:04:25.835434+00:00",
       "run_id": "50441074404"
+    },
+    "102712": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EB%8F%84%ED%86%B0-%EB%8F%99%EA%B7%B8%EB%9E%91%EB%95%A1-%EB%83%89%EB%8F%99-795g-3%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dpYGBxej?from=write",
+      "posted_at_utc": "2026-12-19T04:12:33+00:00",
+      "product_id": "8275202951",
+      "item_id": "23883949993",
+      "vendor_item_id": "90906793054",
+      "at": "2026-12-19T04:14:05.449175+00:00",
+      "run_id": "50441968340"
     }
   },
   "skipped_non_coupang": 4343,
