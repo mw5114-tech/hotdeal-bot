@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102643,
-  "pending": [
-    {
-      "id": 102643,
-      "source_post_url": "https://t.me/jirum/102643",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/avU3g4T",
-      "source_text": "10,580원 (아카라이브)\n나랑드사이다 제로 그린애플, 245ml, 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/avU3g4T\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T00:06:30+00:00",
-      "title": "나랑드사이다 제로 그린애플, 245ml, 30개",
-      "sale_price_krw": 10580,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/oJfp6HpFHvB-gvdd1lWMG3gEnJvcSTkXFJouE3-blZ3aP3_7NYjxHAwy6po4e7W2xEXzdXvjBGIGP-mruGx7awYJp8L2m8upytQ_fotVIonfp3HrT-5FvjUnySE9S4yVUo-22tGXBZbZrGPmeiwTWkk4oJpCP6DoByluiJJ5Cn5PPXknu8MBMkjgxSZVrSjqiWkVPzIstBidgCm8bh5NCcH3MQuGDZ8QnjZ77cMAwSszLZ4me8PCIQfwuX8dUDQBIUIbf6H3xx7bZyT2RL8FAcNrIk-myrYCw-v6TJ1qq5g03oTDNMu-EhjQ4rM3P2NFJGVUupGX3uC1fqMw5Q3HEA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102643,
-    "status": "CLAIMED",
-    "run_id": "50415646346",
-    "at": "2026-12-19T00:09:54.494704+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4447,6 +4430,16 @@
       "vendor_item_id": "5577130094",
       "at": "2026-12-18T23:59:31.214442+00:00",
       "run_id": "50414465373"
+    },
+    "102643": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%98%EB%9E%91%EB%93%9C%EC%82%AC%EC%9D%B4%EB%8B%A4-%EC%A0%9C%EB%A1%9C-%EA%B7%B8%EB%A6%B0%EC%95%A0%ED%94%8C-245ml-30%EA%B0%9C-15%ED%95%A0%EC%9D%B8-PVp33KQj?from=write",
+      "posted_at_utc": "2026-12-19T00:06:30+00:00",
+      "product_id": "7460519780",
+      "item_id": "19328871278",
+      "vendor_item_id": "84216260720",
+      "at": "2026-12-19T00:10:14.358650+00:00",
+      "run_id": "50415646346"
     }
   },
   "skipped_non_coupang": 4307,
