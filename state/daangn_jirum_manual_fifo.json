@@ -3,15 +3,6 @@
   "last_scanned_id": 102756,
   "pending": [
     {
-      "id": 102750,
-      "source_post_url": "https://t.me/jirum/102750",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gaEUo4F",
-      "source_text": "☆특가 9,970원\n필라델피아 크림치즈16,67g6개입.4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gaEUo4F\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T07:34:16+00:00",
-      "title": "필라델피아 크림치즈16,67g6개입.4개",
-      "sale_price_krw": 9970
-    },
-    {
       "id": 102753,
       "source_post_url": "https://t.me/jirum/102753",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Q28DxUV",
@@ -39,12 +30,7 @@
       "sale_price_krw": 39800
     }
   ],
-  "in_flight": {
-    "id": 102750,
-    "status": "CLAIMED",
-    "run_id": "50464718349",
-    "at": "2026-12-19T08:21:39.668031+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4832,6 +4818,16 @@
       "vendor_item_id": "89717718227",
       "at": "2026-12-19T07:22:18.005182+00:00",
       "run_id": "50459266523"
+    },
+    "102750": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84-%ED%81%AC%EB%A6%BC%EC%B9%98%EC%A6%88-1667g-6%EA%B0%9C%EC%9E%85-4%EA%B0%9C-35%ED%95%A0%EC%9D%B8-AROxVy3P?from=write",
+      "posted_at_utc": "2026-12-19T07:34:16+00:00",
+      "product_id": "7319954910",
+      "item_id": "7803505057",
+      "vendor_item_id": "75093491794",
+      "at": "2026-12-19T08:21:59.447486+00:00",
+      "run_id": "50464718349"
     }
   },
   "skipped_non_coupang": 4364,
