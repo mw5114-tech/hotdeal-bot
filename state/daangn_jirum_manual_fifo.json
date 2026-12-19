@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102823,
-  "pending": [
-    {
-      "id": 102822,
-      "source_post_url": "https://t.me/jirum/102822",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NfALE43",
-      "source_text": "18,850원 (FM코리아)\n[쿠팡] bang 에너지 체리 바닐라 드링크, 355ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NfALE43\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T11:34:25+00:00",
-      "title": "[쿠팡] bang 에너지 체리 바닐라 드링크, 355ml, 24개",
-      "sale_price_krw": 18850,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/niXZ8zGT6wnt6qqpARf3NTEWrIjqgDTvdGVf71duFEDziVxPCFjtFUivo4U13dVvUgF-CZMnQ-3tPAiXll70WAZ8UqE1P_RmljfEJzFmlr8-qla_RItGjDSGiBmf526qs2s1_GYnuafN-DSRr7IdJzqmbxb7GlbnH5xsW7AShcDDxbUqoPpahuv_HUfwyGOhlnxhp9SnCE6hR_VEEuQYt2ybo5DfYaKWWmU0k0ec4DcrxZ5191Ch73Zh_4r1sdvpok72dR1rzhvq-8cVLCAKkUnzhwSPpHJ8Db3ItmfBrozSvuqFbqav7m4NUILlO4iBwB1Eijh_V43qVKyOos374Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102822,
-    "status": "CLAIMED",
-    "run_id": "50482444437",
-    "at": "2026-12-19T11:35:47.441884+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5057,6 +5040,16 @@
       "vendor_item_id": "95593699309",
       "at": "2026-12-19T11:29:06.129657+00:00",
       "run_id": "50481788556"
+    },
+    "102822": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-bang-%EC%97%90%EB%84%88%EC%A7%80-%EC%B2%B4%EB%A6%AC-%EB%B0%94%EB%8B%90%EB%9D%BC-%EB%93%9C%EB%A7%81%ED%81%AC-24%EA%B0%9C-355ml-30%ED%95%A0%EC%9D%B8-d9aEnRxd?from=write",
+      "posted_at_utc": "2026-12-19T11:34:25+00:00",
+      "product_id": "9749347620",
+      "item_id": "29191536628",
+      "vendor_item_id": "96034896116",
+      "at": "2026-12-19T11:36:06.127528+00:00",
+      "run_id": "50482444437"
     }
   },
   "skipped_non_coupang": 4403,
