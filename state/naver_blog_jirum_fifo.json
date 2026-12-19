@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102769,
-  "pending": [
-    {
-      "id": 102769,
-      "source_message_id": 102769,
-      "source_post_url": "https://t.me/jirum/102769",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eW2Dnat",
-      "title": "크리넥스 100% 순면 저자극 더마 페이스타올 70매 2개",
-      "source_text": "☆특가 6,900원\n크리넥스 100% 순면 저자극 더마 페이스타올 70매 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eW2Dnat\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-19T08:35:45+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9195,6 +9184,10 @@
     "102768": {
       "url": "https://blog.naver.com/mw5114/224522966737",
       "at": "2026-12-19T08:37:00.599240+00:00"
+    },
+    "102769": {
+      "url": "https://blog.naver.com/mw5114/224522967906",
+      "at": "2026-12-19T08:38:16.218116+00:00"
     }
   },
   "skipped": {
@@ -12784,12 +12777,7 @@
       "at": "2026-12-19T08:27:27.526587+00:00"
     }
   },
-  "in_flight": {
-    "id": 102769,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50465792695",
-    "at": "2026-12-19T08:37:28.064194+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
