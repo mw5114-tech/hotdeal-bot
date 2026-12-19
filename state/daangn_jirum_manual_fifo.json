@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102708,
-  "pending": [
-    {
-      "id": 102708,
-      "source_post_url": "https://t.me/jirum/102708",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yGs52mw",
-      "source_text": "🔥🔥🔥무지성 1,110원 (56.0% 할인)🔥🔥🔥\n연세우유 전용목장 흰우유, 900ml, 1개\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 2,523원\n- 할인: 1,413원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yGs52mw\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T04:00:54+00:00",
-      "title": "연세우유 전용목장 흰우유, 900ml, 1개",
-      "sale_price_krw": 1110
-    }
-  ],
-  "in_flight": {
-    "id": 102708,
-    "status": "CLAIMED",
-    "run_id": "50440886132",
-    "at": "2026-12-19T04:02:30.284740+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4665,6 +4650,16 @@
       "vendor_item_id": "84905561773",
       "at": "2026-12-19T03:51:39.380700+00:00",
       "run_id": "50439787842"
+    },
+    "102708": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%97%B0%EC%84%B8%EC%9A%B0%EC%9C%A0-%EC%A0%84%EC%9A%A9%EB%AA%A9%EC%9E%A5-%ED%9D%B0%EC%9A%B0%EC%9C%A0-900ml-2%EA%B0%9C-80%ED%95%A0%EC%9D%B8-PVp9zmMj?from=write",
+      "posted_at_utc": "2026-12-19T04:00:54+00:00",
+      "product_id": "222511802",
+      "item_id": "19272804074",
+      "vendor_item_id": "86387960461",
+      "at": "2026-12-19T04:02:52.241197+00:00",
+      "run_id": "50440886132"
     }
   },
   "skipped_non_coupang": 4341,
