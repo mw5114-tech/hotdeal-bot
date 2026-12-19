@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102827,
-  "pending": [],
+  "last_scanned_id": 102832,
+  "pending": [
+    {
+      "id": 102831,
+      "source_post_url": "https://t.me/jirum/102831",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/D4GQeUV",
+      "source_text": "12,080원 (FM코리아)\n[쿠팡] 농심 자갈치 141g 8개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/D4GQeUV\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T12:35:25+00:00",
+      "title": "[쿠팡] 농심 자갈치 141g 8개",
+      "sale_price_krw": 12080,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/vix2JbyJ19MA9Xy5DQnaMi0GcGlT_a0ghNU6LeWM68afcCIRNBrc6U2mpNkRzi9KtD0pEcg7qF21ddyO1UWG5iZaUrQQ2BLfRtwqjFjV0_eONByHigXvxtSt89g4JAwG_qysaxHJc9Mm43UOSbRbXIMN3k4WMsQFzm57g-_Gf1G_WsJGJqCQDtMnFLaq_A549hA71i919w1uf8nokO2Q5jLPb1qd2LamLuzuBgoRUulwKDdVE7m__c5k7a4fz_Q_JhpDQglLn42p6dooMsgY057oxpvMs0Zm4eTcgVZOEtqlR5Ir-eQIUDKaOtvMrfQmEOEV3jwONZG9HcXN--LxXw.jpg"
+    },
+    {
+      "id": 102832,
+      "source_post_url": "https://t.me/jirum/102832",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KEtSSYm",
+      "source_text": "27,540원 (FM코리아)\n[롯데온] GAP 엘리오 패딩 슬리퍼\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KEtSSYm\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-19T12:35:29+00:00",
+      "title": "[롯데온] GAP 엘리오 패딩 슬리퍼",
+      "sale_price_krw": 27540,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Dt3VV8lmU6Nuwcs6LFxuCs6OeEwTGF1--NkQ9WcBlD6dSQwUXxRnOVOoq6PVNLFXOvmp8y9qEguUihUJtFmmS4HrCsRPhENXB75-rWT1ZiHO5RnLrGP5gBbjlByFA5kzFKzOW0kIIlFJxngyBLasPPib7X8N4V3mxbItzuXgPjy6jRcuS10Ka--kuKqyVMLQnS3WuXBV9UntT814h0L-aD1wstbWIEXmulqg3AxPWJQ8cId1j2lBUG1Jf7zfoH4RPmf4Y0ZT4QRhF7njElbmxnlJ-w0jRjqbm7aCzFfp1WHsHS0EN4ZwRRDgNW-vdScnrPDYmzO5ZhzUaUfpzj4vdQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5062,7 +5085,7 @@
       "run_id": "50484431538"
     }
   },
-  "skipped_non_coupang": 4405,
+  "skipped_non_coupang": 4408,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
