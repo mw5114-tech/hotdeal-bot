@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "ArnykYoA",
-  "inflight": null,
+  "inflight": {
+    "id": "dlk751eP",
+    "previous_head": "ArnykYoA",
+    "run_id": "50488126735",
+    "claimed_at": "2026-12-19T12:36:57.981111+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
