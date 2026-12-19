@@ -3,15 +3,6 @@
   "last_scanned_id": 102756,
   "pending": [
     {
-      "id": 102753,
-      "source_post_url": "https://t.me/jirum/102753",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Q28DxUV",
-      "source_text": "☆특가 17,760원\n다향 바베큐 통삼겹 450g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Q28DxUV\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T07:43:58+00:00",
-      "title": "다향 바베큐 통삼겹 450g 2개",
-      "sale_price_krw": 17760
-    },
-    {
       "id": 102755,
       "source_post_url": "https://t.me/jirum/102755",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cifDTLY",
@@ -30,12 +21,7 @@
       "sale_price_krw": 39800
     }
   ],
-  "in_flight": {
-    "id": 102753,
-    "status": "CLAIMED",
-    "run_id": "50464718349",
-    "at": "2026-12-19T08:22:03.566979+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4832,6 +4818,16 @@
       "item_id": "7803505057",
       "vendor_item_id": "75093491794",
       "at": "2026-12-19T08:21:59.447486+00:00",
+      "run_id": "50464718349"
+    },
+    "102753": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8B%A4%ED%96%A5-%EB%B0%94%EB%B2%A0%ED%81%90-%ED%86%B5%EC%82%BC%EA%B2%B9-450g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-j8aMboQA?from=write",
+      "posted_at_utc": "2026-12-19T07:43:58+00:00",
+      "product_id": "7007253927",
+      "item_id": "19225639632",
+      "vendor_item_id": "86342280666",
+      "at": "2026-12-19T08:22:23.206930+00:00",
       "run_id": "50464718349"
     }
   },
