@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102811,
-  "pending": [
-    {
-      "id": 102811,
-      "source_post_url": "https://t.me/jirum/102811",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ikzzTLK",
-      "source_text": "☆특가 17,570원\n스탠리 어드벤쳐 스태킹 진공 파인트, 해머톤그린, 473ml, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ikzzTLK\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T10:45:59+00:00",
-      "title": "스탠리 어드벤쳐 스태킹 진공 파인트, 해머톤그린, 473ml, 1개",
-      "sale_price_krw": 17570
-    }
-  ],
-  "in_flight": {
-    "id": 102811,
-    "status": "CLAIMED",
-    "run_id": "50478008724",
-    "at": "2026-12-19T10:47:57.723723+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4995,6 +4980,16 @@
       "vendor_item_id": "3205138104",
       "at": "2026-12-19T10:37:45.028757+00:00",
       "run_id": "50477077170"
+    },
+    "102811": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%83%A0%EB%A6%AC-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B3%90-%EC%8A%A4%ED%83%9C%ED%82%B9-%EC%A7%84%EA%B3%B5-%ED%8C%8C%EC%9D%B8%ED%8A%B8-%ED%95%B4%EB%A8%B8%ED%86%A4%EA%B7%B8%EB%A6%B0-473ml-30%ED%95%A0%EC%9D%B8-dyJ8zk7j?from=write",
+      "posted_at_utc": "2026-12-19T10:45:59+00:00",
+      "product_id": "7289754064",
+      "item_id": "3106758724",
+      "vendor_item_id": "94965592551",
+      "at": "2026-12-19T10:48:18.558113+00:00",
+      "run_id": "50478008724"
     }
   },
   "skipped_non_coupang": 4397,
