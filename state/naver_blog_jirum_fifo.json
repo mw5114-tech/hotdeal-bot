@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102780,
-  "pending": [
-    {
-      "id": 102780,
-      "source_message_id": 102780,
-      "source_post_url": "https://t.me/jirum/102780",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JzdqPNE",
-      "title": "후루룩 쌀국수 닭곰탕, 73g, 6개",
-      "source_text": "☆특가 6,470원\n후루룩 쌀국수 닭곰탕, 73g, 6개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JzdqPNE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6470,
-      "posted_at_utc": "2026-12-19T08:58:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9211,6 +9200,10 @@
     "102779": {
       "url": "https://blog.naver.com/mw5114/224522982775",
       "at": "2026-12-19T08:54:41.161836+00:00"
+    },
+    "102780": {
+      "url": "https://blog.naver.com/mw5114/224522988571",
+      "at": "2026-12-19T09:01:06.845823+00:00"
     }
   },
   "skipped": {
@@ -12800,12 +12793,7 @@
       "at": "2026-12-19T08:27:27.526587+00:00"
     }
   },
-  "in_flight": {
-    "id": 102780,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50468118968",
-    "at": "2026-12-19T09:00:21.192488+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
