@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102742,
-  "pending": [
-    {
-      "id": 102742,
-      "source_message_id": 102742,
-      "source_post_url": "https://t.me/jirum/102742",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Rkz3XTX",
-      "title": "동원 훈제연어 오리지널 (냉동), 180g, 1개",
-      "source_text": "☆특가 7,830원\n동원 훈제연어 오리지널 (냉동), 180g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Rkz3XTX\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7830,
-      "posted_at_utc": "2026-12-19T07:04:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9151,6 +9140,10 @@
     "102741": {
       "url": "https://blog.naver.com/mw5114/224522867941",
       "at": "2026-12-19T06:48:59.473554+00:00"
+    },
+    "102742": {
+      "url": "https://blog.naver.com/mw5114/224522885024",
+      "at": "2026-12-19T07:07:28.434125+00:00"
     }
   },
   "skipped": {
@@ -12725,12 +12718,7 @@
       "at": "2026-12-19T06:43:01.777591+00:00"
     }
   },
-  "in_flight": {
-    "id": 102742,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50457878760",
-    "at": "2026-12-19T07:06:42.986983+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
