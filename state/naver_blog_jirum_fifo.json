@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102712,
-  "pending": [
-    {
-      "id": 102712,
-      "source_message_id": 102712,
-      "source_post_url": "https://t.me/jirum/102712",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YP36Byw",
-      "title": "[쿠팡] 비비고 도톰 동그랑땡 (냉동), 795g, 3개",
-      "source_text": "18,550원 (FM코리아)\n[쿠팡] 비비고 도톰 동그랑땡 (냉동), 795g, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YP36Byw\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18550,
-      "posted_at_utc": "2026-12-19T04:12:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9111,6 +9100,10 @@
     "102709": {
       "url": "https://blog.naver.com/mw5114/224522714215",
       "at": "2026-12-19T04:04:57.719127+00:00"
+    },
+    "102712": {
+      "url": "https://blog.naver.com/mw5114/224522722965",
+      "at": "2026-12-19T04:14:32.596075+00:00"
     }
   },
   "skipped": {
@@ -12652,12 +12645,7 @@
       "at": "2026-12-19T03:43:04.220658+00:00"
     }
   },
-  "in_flight": {
-    "id": 102712,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50441968340",
-    "at": "2026-12-19T04:13:43.838640+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
