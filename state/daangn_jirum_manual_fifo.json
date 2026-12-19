@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102780,
-  "pending": [
-    {
-      "id": 102780,
-      "source_post_url": "https://t.me/jirum/102780",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JzdqPNE",
-      "source_text": "☆특가 6,470원\n후루룩 쌀국수 닭곰탕, 73g, 6개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JzdqPNE\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:58:31+00:00",
-      "title": "후루룩 쌀국수 닭곰탕, 73g, 6개",
-      "sale_price_krw": 6470
-    }
-  ],
-  "in_flight": {
-    "id": 102780,
-    "status": "CLAIMED",
-    "run_id": "50468118968",
-    "at": "2026-12-19T09:00:19.946933+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4935,6 +4920,16 @@
       "vendor_item_id": "93789070157",
       "at": "2026-12-19T08:54:27.714095+00:00",
       "run_id": "50467614121"
+    },
+    "102780": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%9B%84%EB%A3%A8%EB%A3%A9-%EC%8C%80%EA%B5%AD%EC%88%98-%EB%8B%AD%EA%B3%B0%ED%83%95-73g-6%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dJ3R6mXj?from=write",
+      "posted_at_utc": "2026-12-19T08:58:31+00:00",
+      "product_id": "7856293104",
+      "item_id": "14464926138",
+      "vendor_item_id": "91207508510",
+      "at": "2026-12-19T09:00:40.674196+00:00",
+      "run_id": "50468118968"
     }
   },
   "skipped_non_coupang": 4376,
