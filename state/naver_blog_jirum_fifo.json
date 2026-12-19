@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102660,
-  "pending": [
-    {
-      "id": 102660,
-      "source_message_id": 102660,
-      "source_post_url": "https://t.me/jirum/102660",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/J3WWer6",
-      "title": "동서 오레오 화이트 샌드위치 쿠키, 300g, 4개",
-      "source_text": "9,400원 (아카라이브)\n동서 오레오 화이트 샌드위치 쿠키, 300g, 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/J3WWer6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9400,
-      "posted_at_utc": "2026-12-19T01:22:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9031,6 +9020,10 @@
     "102650": {
       "url": "https://blog.naver.com/mw5114/224522528145",
       "at": "2026-12-19T01:02:34.983977+00:00"
+    },
+    "102660": {
+      "url": "https://blog.naver.com/mw5114/224522550707",
+      "at": "2026-12-19T01:24:37.938002+00:00"
     }
   },
   "skipped": {
@@ -12527,12 +12520,7 @@
       "at": "2026-12-19T01:01:10.384015+00:00"
     }
   },
-  "in_flight": {
-    "id": 102660,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50424836426",
-    "at": "2026-12-19T01:23:51.938276+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
