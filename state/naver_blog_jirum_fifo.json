@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102726,
-  "pending": [
-    {
-      "id": 102724,
-      "source_message_id": 102724,
-      "source_post_url": "https://t.me/jirum/102724",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Jmyf5T6",
-      "title": "[쿠팡 해외직구] 시티즌 BM7620-83A 백판 시계 팔각베젤",
-      "source_text": "159,990원 (FM코리아)\n[쿠팡 해외직구] 시티즌 BM7620-83A 백판 시계 팔각베젤\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Jmyf5T6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 159990,
-      "posted_at_utc": "2026-12-19T05:23:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797658578,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8146357506",
-          "item_id": "23163567023",
-          "vendor_item_id": "95637273875"
-        },
-        "run_id": "50448668067"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -12759,6 +12735,29 @@
         },
         "run_id": "50449565022"
       }
+    },
+    {
+      "id": 102724,
+      "source_message_id": 102724,
+      "source_post_url": "https://t.me/jirum/102724",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Jmyf5T6",
+      "title": "[쿠팡 해외직구] 시티즌 BM7620-83A 백판 시계 팔각베젤",
+      "source_text": "159,990원 (FM코리아)\n[쿠팡 해외직구] 시티즌 BM7620-83A 백판 시계 팔각베젤\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Jmyf5T6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 159990,
+      "posted_at_utc": "2026-12-19T05:23:25+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797658976,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8146357506",
+          "item_id": "23163567023",
+          "vendor_item_id": "95637273875"
+        },
+        "run_id": "50449565022"
+      },
+      "photo_prepare_failure_count": 1
     }
   ],
   "naver_auth_block": {
