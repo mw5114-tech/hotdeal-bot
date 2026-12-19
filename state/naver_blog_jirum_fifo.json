@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102650,
-  "pending": [
-    {
-      "id": 102650,
-      "source_message_id": 102650,
-      "source_post_url": "https://t.me/jirum/102650",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QkXw95P",
-      "title": "잘풀리는집 맥스 소프트 3겹 롤화장지, 30m, 30롤, 2개",
-      "source_text": "☆특가 22,860원\n잘풀리는집 맥스 소프트 3겹 롤화장지, 30m, 30롤, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QkXw95P\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22860,
-      "posted_at_utc": "2026-12-19T01:00:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9027,6 +9016,10 @@
     "102646": {
       "url": "https://blog.naver.com/mw5114/224522499683",
       "at": "2026-12-19T00:32:22.880186+00:00"
+    },
+    "102650": {
+      "url": "https://blog.naver.com/mw5114/224522528145",
+      "at": "2026-12-19T01:02:34.983977+00:00"
     }
   },
   "skipped": {
@@ -12523,12 +12516,7 @@
       "at": "2026-12-19T01:01:10.384015+00:00"
     }
   },
-  "in_flight": {
-    "id": 102650,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50422237865",
-    "at": "2026-12-19T01:01:45.886035+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
