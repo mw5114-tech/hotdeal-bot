@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102650,
-  "pending": [
-    {
-      "id": 102650,
-      "source_post_url": "https://t.me/jirum/102650",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QkXw95P",
-      "source_text": "☆특가 22,860원\n잘풀리는집 맥스 소프트 3겹 롤화장지, 30m, 30롤, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QkXw95P\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T01:00:27+00:00",
-      "title": "잘풀리는집 맥스 소프트 3겹 롤화장지, 30m, 30롤, 2개",
-      "sale_price_krw": 22860
-    }
-  ],
-  "in_flight": {
-    "id": 102650,
-    "status": "CLAIMED",
-    "run_id": "50422237865",
-    "at": "2026-12-19T01:01:44.958384+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4475,6 +4460,16 @@
       "vendor_item_id": "3000925191",
       "at": "2026-12-19T00:31:58.478254+00:00",
       "run_id": "50418581347"
+    },
+    "102650": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9E%98%ED%92%80%EB%A6%AC%EB%8A%94%EC%A7%91-%EB%A7%A5%EC%8A%A4-%EC%86%8C%ED%94%84%ED%8A%B8-3%EA%B2%B9-%EB%A1%A4%ED%99%94%EC%9E%A5%EC%A7%80-30m-30%EB%A1%A4-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dE3mEp0A?from=write",
+      "posted_at_utc": "2026-12-19T01:00:27+00:00",
+      "product_id": "7217195982",
+      "item_id": "18625696617",
+      "vendor_item_id": "85761079289",
+      "at": "2026-12-19T01:02:03.785553+00:00",
+      "run_id": "50422237865"
     }
   },
   "skipped_non_coupang": 4311,
