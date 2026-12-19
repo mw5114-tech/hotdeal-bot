@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "dlk751eP",
-  "inflight": null,
+  "inflight": {
+    "id": "PovRZOZA",
+    "previous_head": "dlk751eP",
+    "run_id": "50551641179",
+    "claimed_at": "2026-12-19T23:07:01.593262+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
