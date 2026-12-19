@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102667,
-  "pending": [
-    {
-      "id": 102667,
-      "source_post_url": "https://t.me/jirum/102667",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/doeHDKX",
-      "source_text": "카드22,320원 (FM코리아)\n[롯데온] 포카칩 오리지널 66g 10개 + 무뚝뚝감자칩 통후추소금 60g 10개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/doeHDKX\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T01:38:34+00:00",
-      "title": "카드22,320원 (FM코리아)",
-      "sale_price_krw": 22320,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LNuQQDZbE71FVkBeMwKmgzfp5nxQu_lD3VfZpj35KBaIaMUmLn3ZjoPcWHaWt82s1WzOCR4uzaw0peh-BelciZIQbd4nhjcjSG6qtkzAR3pa9-a9z0ALX3FlCpPz5APp1qV3F1kGM4-cw-zcZzYwzVypHB7yTTND0tFsa81KtJ0N3E0ZbJ7oSJ7bVt-UTpXUZxccppFQxwoQkyzoqzRxHImGKzGNnKPNMVgcQ2MluVtaV2Y71-I84fqKi3KNKhSrFCM43L2kgzdB_ONcmhjUxjVq9zuvF7FRmX1F3BfUIGYv2QPAtPIEzeFpaORV4AFaIwEHLpvdHGlqfh7uEQ0aTg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6698,6 +6686,13 @@
       "source_post_url": "https://t.me/jirum/102662",
       "source_title": "[롯데온]매일 피크닉 사과/청포도 24개+24개 골라담기 (15430원/무료)",
       "at": "2026-12-19T01:26:20.663783+00:00",
+      "attempts": 1
+    },
+    "102667": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102667",
+      "source_title": "카드22,320원 (FM코리아)",
+      "at": "2026-12-19T01:39:57.599935+00:00",
       "attempts": 1
     }
   },
