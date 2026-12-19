@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102812,
-  "pending": [
-    {
-      "id": 102812,
-      "source_message_id": 102812,
-      "source_post_url": "https://t.me/jirum/102812",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AJjU2FJ",
-      "title": "쿠팡) 신선한 대란",
-      "source_text": "5,980원 (아카라이브)\n쿠팡) 신선한 대란\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AJjU2FJ\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5980,
-      "posted_at_utc": "2026-12-19T10:47:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9239,6 +9228,10 @@
     "102811": {
       "url": "https://blog.naver.com/mw5114/224523080416",
       "at": "2026-12-19T10:49:35.831364+00:00"
+    },
+    "102812": {
+      "url": "https://blog.naver.com/mw5114/224523081264",
+      "at": "2026-12-19T10:50:36.515946+00:00"
     }
   },
   "skipped": {
@@ -12848,12 +12841,7 @@
       "at": "2026-12-19T10:29:21.879870+00:00"
     }
   },
-  "in_flight": {
-    "id": 102812,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50478126461",
-    "at": "2026-12-19T10:49:52.131198+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
