@@ -3,15 +3,6 @@
   "last_scanned_id": 102767,
   "pending": [
     {
-      "id": 102766,
-      "source_post_url": "https://t.me/jirum/102766",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/36DAMK8",
-      "source_text": "☆특가 9,400원\n한끼통살 후식주먹밥 참기름김치치즈맛 100g 10개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/36DAMK8\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T08:31:30+00:00",
-      "title": "한끼통살 후식주먹밥 참기름김치치즈맛 100g 10개",
-      "sale_price_krw": 9400
-    },
-    {
       "id": 102767,
       "source_post_url": "https://t.me/jirum/102767",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/R6iif2E",
@@ -21,12 +12,7 @@
       "sale_price_krw": 10930
     }
   ],
-  "in_flight": {
-    "id": 102766,
-    "status": "CLAIMED",
-    "run_id": "50465670799",
-    "at": "2026-12-19T08:32:35.267906+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4874,6 +4860,16 @@
       "vendor_item_id": "89883858931",
       "at": "2026-12-19T08:31:59.957754+00:00",
       "run_id": "50465595274"
+    },
+    "102766": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%9C%EB%81%BC%ED%86%B5%EC%82%B4-%ED%9B%84%EC%8B%9D%EC%A3%BC%EB%A8%B9%EB%B0%A5-%EC%B0%B8%EA%B8%B0%EB%A6%84%EA%B9%80%EC%B9%98%EC%B9%98%EC%A6%88%EB%A7%9B-%EB%83%89%EB%8F%99-100g-10-40%ED%95%A0%EC%9D%B8-j8aMb5aA?from=write",
+      "posted_at_utc": "2026-12-19T08:31:30+00:00",
+      "product_id": "7848978753",
+      "item_id": "21389288431",
+      "vendor_item_id": "88446040758",
+      "at": "2026-12-19T08:32:54.236885+00:00",
+      "run_id": "50465670799"
     }
   },
   "skipped_non_coupang": 4369,
