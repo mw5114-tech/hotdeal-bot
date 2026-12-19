@@ -1,12 +1,7 @@
 {
   "schema": 1,
-  "head": "PovRZOZA",
-  "inflight": {
-    "id": "Pk9XKDxj",
-    "previous_head": "PovRZOZA",
-    "run_id": "50555498753",
-    "claimed_at": "2026-12-19T23:47:28.827884+00:00"
-  },
+  "head": "Pk9XKDxj",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
@@ -141,6 +136,11 @@
       "id": "PovRZOZA",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224523539228"
+    },
+    {
+      "id": "Pk9XKDxj",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224523564172"
     }
   ]
 }
