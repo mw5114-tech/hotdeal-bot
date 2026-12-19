@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102877,
-  "pending": [
-    {
-      "id": 102877,
-      "source_message_id": 102877,
-      "source_post_url": "https://t.me/jirum/102877",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UQjsCqC",
-      "title": "하베브릭스 아기토끼 핸드폰 멜로디완구",
-      "source_text": "☆특가 14,500원\n하베브릭스 아기토끼 핸드폰 멜로디완구\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UQjsCqC\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14500,
-      "posted_at_utc": "2026-12-19T15:21:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9315,6 +9304,10 @@
     "102876": {
       "url": "https://blog.naver.com/mw5114/224523342118",
       "at": "2026-12-19T15:26:07.080126+00:00"
+    },
+    "102877": {
+      "url": "https://blog.naver.com/mw5114/224523343132",
+      "at": "2026-12-19T15:27:26.157264+00:00"
     }
   },
   "skipped": {
@@ -12964,12 +12957,7 @@
       "at": "2026-12-19T15:20:15.441343+00:00"
     }
   },
-  "in_flight": {
-    "id": 102877,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50504180919",
-    "at": "2026-12-19T15:26:36.763483+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
