@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 102716,
-  "pending": [
-    {
-      "id": 102716,
-      "source_message_id": 102716,
-      "source_post_url": "https://t.me/jirum/102716",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uzWMvMB",
-      "title": "베베쿡 바르게 만든 꼬마함박 350g 4개",
-      "source_text": "☆특가 20,890원\n베베쿡 바르게 만든 꼬마함박 350g 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uzWMvMB\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 20890,
-      "posted_at_utc": "2026-12-19T04:57:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9119,6 +9108,10 @@
     "102715": {
       "url": "https://blog.naver.com/mw5114/224522762707",
       "at": "2026-12-19T04:53:57.302274+00:00"
+    },
+    "102716": {
+      "url": "https://blog.naver.com/mw5114/224522768051",
+      "at": "2026-12-19T04:59:44.046398+00:00"
     }
   },
   "skipped": {
@@ -12665,12 +12658,7 @@
       "at": "2026-12-19T04:46:38.214805+00:00"
     }
   },
-  "in_flight": {
-    "id": 102716,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50446117865",
-    "at": "2026-12-19T04:58:54.027604+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
