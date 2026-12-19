@@ -1,4 +1,4 @@
-name: Tests | Busan 45% members-only routing and editor guards
+name: Tests | Busan pause isolation and editor guards
 on:
   push:
     branches: [main]
@@ -33,15 +33,20 @@ jobs:
           busan=(w/"daangn-cafe-busan-over30.yml").read_text()
           naver=(w/"naver-blog-auto-main.yml").read_text()
           cafe=(w/"daangn-cafe-restored.yml").read_text()
-          for marker in ("https://cafe.daangn.com/f97o44", "DAANGN_BUSAN_CAFE_MODE: 'true'", "DAANGN_CAFE_PUBLISH_ENABLED: 'true'", "DAANGN_PUBLISH_PAUSED: 'false'", "JIRUM_REQUIRE_FRESH_POST: 'true'", "group: daangn-busan-over30-fifo", "cron: '4,19,34,49 * * * *'"):
-              assert marker in busan, marker
+          assert "DAANGN_BUSAN_PAUSED_NO_SCAN_NO_POST" in busan
+          assert "workflow_call:" in busan and "workflow_dispatch:" in busan
+          assert "permissions: {}" in busan
+          for forbidden in ("  schedule:", "  push:", "cron:", "secrets.", "uses:", "contents: write", "actions: write", "python -m", "gh workflow run", "DAANGN_CAFE_PUBLISH_ENABLED: 'true'", "DAANGN_PUBLISH_PAUSED: 'false'"):
+              assert forbidden not in busan, forbidden
+          assert busan.count("        run:") == 1
+          assert "run: echo 'DAANGN_BUSAN_PAUSED_NO_SCAN_NO_POST'" in busan
           assert "uses: ./.github/workflows/daangn-cafe-busan-over30.yml" in naver
           assert "uses: ./.github/workflows/daangn-cafe-restored.yml" in naver
           assert "NAVER_BLOG_PUBLISH_ENABLED: 'true'" in naver
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in cafe
           assert "DAANGN_BUSAN_CAFE_MODE:" not in cafe
           assert "https://cafe.daangn.com/kupang-teuggaye" in cafe
-          assert "45%+ members only" in busan
+          assert "PAUSED - NO POST" in busan
           from gh_only.jirum_manual_queue import busan_discount_eligible
           def deal(pct, sale):
               return {"title": f"상품 [{pct}%할인]", "busan_price_evidence": {"display_pct": pct, "sale": sale, "reference": 10000, "reference_source": "lowchart_public_history"}}
@@ -52,5 +57,5 @@ jobs:
           assert not busan_discount_eligible(deal(30, 7250))
           pub=Path("gh_only/jirum_manual_publisher.py").read_text()
           assert pub.index('result["busan_members_only_verified_before_submit"] = verify_busan_members_only(page)') < pub.index('submit.click(timeout=10000)')
-          print("BUSAN_45_MEMBERS_ONLY_ROUTING_OK")
+          print("BUSAN_PAUSED_OTHER_CHANNELS_ACTIVE_GUARDS_OK")
           PY

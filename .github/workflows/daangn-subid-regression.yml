@@ -108,14 +108,17 @@ jobs:
           assert 'SECONDARY_STATE_PATH' not in queue_code
           assert "state/daangn_jirum_manual_fifo.json" in queue_code
           busan = (workflow_dir / 'daangn-cafe-busan-over30.yml').read_text()
-          # Owner resumed Busan with mandatory members-only visibility.
+          # Keep the shared caller compatible, but only Busan is paused.
           assert 'daangn-busan-over30:' in main
           assert 'uses: ./.github/workflows/daangn-cafe-busan-over30.yml' in main
-          assert "DAANGN_BUSAN_CAFE_MODE: 'true'" in busan
-          assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in busan
-          assert 'https://cafe.daangn.com/f97o44' in busan
-          assert "cron: '4,19,34,49 * * * *'" in busan
-          assert 'python -m gh_only.jirum_manual_queue drain' in busan
+          assert "DAANGN_BUSAN_PAUSED_NO_SCAN_NO_POST" in busan
+          assert "workflow_call:" in busan and "workflow_dispatch:" in busan
+          assert "permissions: {}" in busan
+          assert "  schedule:" not in busan and "  push:" not in busan
+          assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" not in busan
+          assert "python -m gh_only.jirum_manual_queue drain" not in busan
+          assert "secrets." not in busan and "gh workflow run" not in busan
+          assert busan.count("        run:") == 1
           assert 'verify_busan_members_only(page)' in publisher_code
           assert 'DAANGN_BUSAN_CAFE_MODE:' not in restored
           assert 'group: daangn-restored-fifo' in restored
