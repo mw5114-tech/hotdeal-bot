@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102705,
-  "pending": [
-    {
-      "id": 102705,
-      "source_post_url": "https://t.me/jirum/102705",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cTiuJim",
-      "source_text": "192,470원 (뽐뿌)\n[롯데온]아이더 남녀 라트 데크니컬 푸퍼 구스다운 (192,470원/무료)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cTiuJim\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-19T03:41:31+00:00",
-      "title": "[롯데온]아이더 남녀 라트 데크니컬 푸퍼 구스다운 (192,470원/무료)",
-      "sale_price_krw": 192470,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jInUiejYjvShqu5-HE8AiCLvfO-hVzfXTnEklqHM7ThgGlggFuRu7h7F7-B5CcAyrPPenKyzkb9KzoHrKwM3fNN2guc-jxvERP5AMn7-LUDq9OQo7crxrLnRMmLPO0cw80J6QYdDccYsbndZe75y_0zzI8xWQdDDkUCcX2AxDEDMZoFux7S0FSMMCkU-XQdnrntS8OMhZDtLvskTkQvqODRekMR_BZvL2KJO6ENWdjK-SnRr9hS73xxJ1sWl0zFBMPgh1t_7fDI6ytVd_r0pvYWFVbUyMBAOK9_TvALO8NNsY3JGdn_FPYvtLu6OP3fzysE2tuihDb9zlJIduJxc-Q.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3072,6 +3060,13 @@
       "source_post_url": "https://t.me/jirum/102704",
       "source_title": "[11번가]흑닭 크레아틴 모노하이드레이트 420g (4개월분) (12,900원/무료)",
       "at": "2026-12-19T03:42:54.074325+00:00",
+      "attempts": 1
+    },
+    "102705": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102705",
+      "source_title": "[롯데온]아이더 남녀 라트 데크니컬 푸퍼 구스다운 (192,470원/무료)",
+      "at": "2026-12-19T03:42:56.191803+00:00",
       "attempts": 1
     }
   },
