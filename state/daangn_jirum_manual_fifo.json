@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102894,
-  "pending": [
-    {
-      "id": 102894,
-      "source_post_url": "https://t.me/jirum/102894",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hBnkvJP",
-      "source_text": "9,740원 (더쿠)\n[쿠팡] 삼양 볶음 간짬뽕, 15개 (9,740원)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hBnkvJP\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T16:24:25+00:00",
-      "title": "[쿠팡] 삼양 볶음 간짬뽕, 15개 (9,740원)",
-      "sale_price_krw": 9740,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/gRSQI79oHpoKvWGD6NRUhtR5HGr9-4OcdNHYzkZFyqSWaNw5SGZ2ksnIMaq7pFhXxTtL9INeuW7oRBUfhwFpGFXKM-DpFDVBI9Kr4K-hMCMCf3Rxc_LTWzeX2NHDwhq6P0ERdF5DlLcq6dZa5hYUj4xzfJjFFl7KedwY-qw0RMpy59EhgcETkLVpIWzEiCTt3icRjxqbi9H79mCWrnk-5oBof8d_bXhjP5PU6hwbdlk15HQB4LiD_l9SGPZRfeU-pYIqezKW5bbtIbYSohX4OSC_5I9QM2wG3d3VOeBTjjHUTN9NZU4ZedztMlk9BhxvrMBSlLmzSNhm73M0Qql06w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102894,
-    "status": "CLAIMED",
-    "run_id": "50510794768",
-    "at": "2026-12-19T16:26:02.779941+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5237,6 +5220,16 @@
       "vendor_item_id": "91817799899",
       "at": "2026-12-19T15:52:48.344979+00:00",
       "run_id": "50507352275"
+    },
+    "102894": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91-%EB%B3%B6%EC%9D%8C-%EA%B0%84%EC%A7%AC%EB%BD%95-15%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dlk7G86P?from=write",
+      "posted_at_utc": "2026-12-19T16:24:25+00:00",
+      "product_id": "70412464",
+      "item_id": "17905959692",
+      "vendor_item_id": "4322565470",
+      "at": "2026-12-19T16:26:23.145831+00:00",
+      "run_id": "50510794768"
     }
   },
   "skipped_non_coupang": 4447,
