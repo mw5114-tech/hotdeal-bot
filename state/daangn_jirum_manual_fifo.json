@@ -1,17 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102851,
-  "pending": [
-    {
-      "id": 102851,
-      "source_post_url": "https://t.me/jirum/102851",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mdAtvqR",
-      "source_text": "🔥🔥🔥무지성 8,100원 (47.0% 할인)🔥🔥🔥\n쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,283원\n- 할인: 7,183원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mdAtvqR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-19T14:32:09+00:00",
-      "title": "쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입",
-      "sale_price_krw": 8100
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7580,6 +7570,28 @@
           "product_id": "8796914882",
           "item_id": "25610871484",
           "vendor_item_id": "92601382017"
+        },
+        "run_id": "50499454273"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 102851,
+      "source_post_url": "https://t.me/jirum/102851",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mdAtvqR",
+      "source_text": "🔥🔥🔥무지성 8,100원 (47.0% 할인)🔥🔥🔥\n쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 15,283원\n- 할인: 7,183원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mdAtvqR\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-19T14:32:09+00:00",
+      "title": "쿤달 시그니처 퍼퓸 앤 모이스처라이징 비누 화이트머스크향, 100g, 10개입",
+      "sale_price_krw": 8100,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797691237,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6541382838",
+          "item_id": "14566030507",
+          "vendor_item_id": "81808271469"
         },
         "run_id": "50499454273"
       },
