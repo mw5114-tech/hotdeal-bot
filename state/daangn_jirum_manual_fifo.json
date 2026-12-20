@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103084,
+  "last_scanned_id": 103087,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -5862,7 +5862,7 @@
       "run_id": "50603544420"
     }
   },
-  "skipped_non_coupang": 4526,
+  "skipped_non_coupang": 4528,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8594,6 +8594,12 @@
       "source_title": "12,025원 ☆특가",
       "at": "2026-12-20T08:48:28.371080+00:00",
       "attempts": 1
+    },
+    "103086": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103086",
+      "source_title": "BHC치킨+콜라1.25L",
+      "at": "2026-12-20T08:53:00.375414+00:00"
     }
   },
   "single_test_repost_20261103": {
