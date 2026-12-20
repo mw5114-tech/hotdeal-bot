@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102988,
-  "pending": [
-    {
-      "id": 102987,
-      "source_post_url": "https://t.me/jirum/102987",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9BdTsYy",
-      "source_text": "☆특가 [쿠팡] 10,550원 (15.0% 할인)\n이클립스 캔디 포도향, 8개, 34g\n📌 가격 현황\n- 정상가: 12,412원\n- 할인: 1,862원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9BdTsYy\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T02:50:45+00:00",
-      "title": "이클립스 캔디 포도향, 8개, 34g",
-      "sale_price_krw": 10550
-    }
-  ],
-  "in_flight": {
-    "id": 102987,
-    "status": "CLAIMED",
-    "run_id": "50572544632",
-    "at": "2026-12-20T02:52:26.186923+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5545,6 +5530,16 @@
       "vendor_item_id": "86896533166",
       "at": "2026-12-20T02:50:34.963169+00:00",
       "run_id": "50572369379"
+    },
+    "102987": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%ED%81%B4%EB%A6%BD%EC%8A%A4-%EC%BA%94%EB%94%94-%ED%8F%AC%EB%8F%84%ED%96%A5-8%EA%B0%9C-34g-10%ED%95%A0%EC%9D%B8-PVp90xbj?from=write",
+      "posted_at_utc": "2026-12-20T02:50:45+00:00",
+      "product_id": "9289819939",
+      "item_id": "27534129683",
+      "vendor_item_id": "94489709070",
+      "at": "2026-12-20T02:52:41.628624+00:00",
+      "run_id": "50572544632"
     }
   },
   "skipped_non_coupang": 4490,
