@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103121,
-  "pending": [
-    {
-      "id": 103121,
-      "source_post_url": "https://t.me/jirum/103121",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RVK4d3M",
-      "source_text": "9,830원 ☆특가\n롯데 쉐푸드 떡갈비 265g 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RVK4d3M\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T10:28:13+00:00",
-      "title": "9,830원 ☆특가",
-      "sale_price_krw": 9830
-    }
-  ],
-  "in_flight": {
-    "id": 103121,
-    "status": "CLAIMED",
-    "run_id": "50613503857",
-    "at": "2026-12-20T10:29:43.014102+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5965,6 +5950,16 @@
       "vendor_item_id": "86288053092",
       "at": "2026-12-20T10:20:53.307114+00:00",
       "run_id": "50612590877"
+    },
+    "103121": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%A0%84%ED%86%B5%EB%96%A1%EA%B0%88%EB%B9%84%EB%83%89%EB%8F%99-324g-4%EA%B0%9C-35%ED%95%A0%EC%9D%B8-jKagO48P?from=write",
+      "posted_at_utc": "2026-12-20T10:28:13+00:00",
+      "product_id": "1322498361",
+      "item_id": "19307826881",
+      "vendor_item_id": "86422146830",
+      "at": "2026-12-20T10:30:02.789776+00:00",
+      "run_id": "50613503857"
     }
   },
   "skipped_non_coupang": 4541,
