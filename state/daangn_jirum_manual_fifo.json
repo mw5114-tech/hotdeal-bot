@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103228,
-  "pending": [
-    {
-      "id": 103228,
-      "source_post_url": "https://t.me/jirum/103228",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uuXYsGV",
-      "source_text": "6,570원 ☆특가\n사조 살코기참치 안심따개 135g 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uuXYsGV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T15:50:16+00:00",
-      "title": "6,570원 ☆특가",
-      "sale_price_krw": 6570
-    }
-  ],
-  "in_flight": {
-    "id": 103228,
-    "status": "CLAIMED",
-    "run_id": "50646309681",
-    "at": "2026-12-20T15:52:57.803330+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6194,6 +6179,16 @@
       "item_id": "23305320647",
       "vendor_item_id": "93895291745",
       "at": "2026-12-20T15:52:25.971512+00:00",
+      "run_id": "50646309681"
+    },
+    "103228": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%AC%EC%A1%B0%EC%B0%B8%EC%B9%98-%EC%82%B4%EC%BD%94%EA%B8%B0-%EC%95%88%EC%8B%AC%EB%94%B0%EA%B0%9C-135g-4%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dzrobEld?from=write",
+      "posted_at_utc": "2026-12-20T15:50:16+00:00",
+      "product_id": "6858666780",
+      "item_id": "23139790444",
+      "vendor_item_id": "77066380654",
+      "at": "2026-12-20T15:53:15.114766+00:00",
       "run_id": "50646309681"
     }
   },
