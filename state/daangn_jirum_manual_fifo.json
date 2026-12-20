@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103181,
-  "pending": [],
+  "pending": [
+    {
+      "id": 103179,
+      "source_post_url": "https://t.me/jirum/103179",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XZwvgVB",
+      "source_text": "6,900원 ☆특가\n레이즈 더블 크런치 엑스트라 핫페퍼 감자칩, 60g, 6개\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 9,452원\n- 할인: 2,552원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XZwvgVB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T13:26:15+00:00",
+      "title": "6,900원 ☆특가",
+      "sale_price_krw": 6900,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797773601,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9430255073",
+          "item_id": "28037449666",
+          "vendor_item_id": "94994443806"
+        },
+        "run_id": "50631120276"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9064,28 +9087,6 @@
   },
   "archived_through_id": 100289,
   "lowchart_deferred": [
-    {
-      "id": 103179,
-      "source_post_url": "https://t.me/jirum/103179",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XZwvgVB",
-      "source_text": "6,900원 ☆특가\n레이즈 더블 크런치 엑스트라 핫페퍼 감자칩, 60g, 6개\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 9,452원\n- 할인: 2,552원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XZwvgVB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T13:26:15+00:00",
-      "title": "6,900원 ☆특가",
-      "sale_price_krw": 6900,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797773601,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9430255073",
-          "item_id": "28037449666",
-          "vendor_item_id": "94994443806"
-        },
-        "run_id": "50631120276"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 103180,
       "source_post_url": "https://t.me/jirum/103180",
