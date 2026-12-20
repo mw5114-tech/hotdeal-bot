@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103218,
-  "pending": [],
+  "last_scanned_id": 103221,
+  "pending": [
+    {
+      "id": 103220,
+      "source_post_url": "https://t.me/jirum/103220",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pC8TMMD",
+      "source_text": "19,860원 ☆특가\n센소다인 오리지날 플러스 6개+딥클린 칫솔 1개+컴케어 미니 14g 치약\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pC8TMMD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-20T15:34:31+00:00",
+      "title": "19,860원 ☆특가",
+      "sale_price_krw": 19860,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ltnvA14eqqIRUdx3TKWbqDMXQpUi1EO2V5EU7dLQwt6m3bnTzrMGPbCFGTq_lNkjX9o2nlBgL5wsJpIAXr5SMeuQ_VufPl3RqCIkB2-qPhd8H__J2Y_1PiHHg5EUPpuwgg1MDHYnr3mq6i6kHOKxdny9Szd6l2_jPjeFoyEpLcoNBaMQ_Xg1dZ85zqbfu0frMXCNUf4WUFGihhfhk_aeSAHuPQtoS1a_K0eDniwP1P137hvfuN5WBANOECHMWLERS7m3eKxVGPmRyqs3QNbwNLAdQ9oV_t91UFm3h_m_sSuKvTrrCZAJWVENGxfJ7ieoTIDgF76Aev2q6_NGqRNSvw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6162,7 +6174,7 @@
       "run_id": "50644461177"
     }
   },
-  "skipped_non_coupang": 4600,
+  "skipped_non_coupang": 4601,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -9099,6 +9111,12 @@
       "source_post_url": "https://t.me/jirum/103217",
       "source_title": "과탄산소다 5kg / 베이킹소다 3kg+3kg",
       "at": "2026-12-20T15:34:44.791986+00:00"
+    },
+    "103219": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103219",
+      "source_title": "17,210원 ☆특가",
+      "at": "2026-12-20T15:35:58.130968+00:00"
     }
   },
   "single_test_repost_20261103": {
