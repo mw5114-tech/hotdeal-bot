@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103103,
-  "pending": [
-    {
-      "id": 103103,
-      "source_post_url": "https://t.me/jirum/103103",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LS32RQT",
-      "source_text": "10,420원 ☆특가\n300ml, 8개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LS32RQT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T09:30:04+00:00",
-      "title": "10,420원 ☆특가",
-      "sale_price_krw": 10420
-    }
-  ],
-  "in_flight": {
-    "id": 103103,
-    "status": "CLAIMED",
-    "run_id": "50607833166",
-    "at": "2026-12-20T09:31:07.396012+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5905,6 +5890,16 @@
       "vendor_item_id": "88468632155",
       "at": "2026-12-20T09:28:13.525607+00:00",
       "run_id": "50607551523"
+    },
+    "103103": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%A4%EC%9D%BC%EC%9C%A0%EC%97%85-%EC%BB%A4%ED%94%BC%EC%86%8D%EC%97%90-%EB%AA%A8%EC%B9%B4%EC%B9%98%EB%85%B8-300ml-8%EA%B0%9C-A4nWLp5d?from=write",
+      "posted_at_utc": "2026-12-20T09:30:04+00:00",
+      "product_id": "7813970485",
+      "item_id": "21203933491",
+      "vendor_item_id": "88265181734",
+      "at": "2026-12-20T09:31:29.771873+00:00",
+      "run_id": "50607833166"
     }
   },
   "skipped_non_coupang": 4536,
