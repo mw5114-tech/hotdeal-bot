@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103096,
-  "pending": [],
+  "last_scanned_id": 103099,
+  "pending": [
+    {
+      "id": 103099,
+      "source_post_url": "https://t.me/jirum/103099",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/a8X5rfG",
+      "source_text": "17,990원 ☆특가\n국내산 동해안 반건조 손질 물가자미 5미\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/a8X5rfG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-20T09:20:30+00:00",
+      "title": "17,990원 ☆특가",
+      "sale_price_krw": 17990,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ECFXPLLy_8h-hWy7qqcUOFHniQHTx0ZPaocBhOcLV_CNJOaZyMk3E_seRYzkTLSOHKXUlH-fzrfocL3tx0OUIYFWuI44JvD567y_C5C7nHqSjPFUXbTpxu-xUy3hp63gA4-VDW1MDzFfn6mpBaASgamzbzo-MJZF6gqnqwkFkE_Bl4ee3VKk86sSFP5JIa2nEOxR_qdQqwIFijDH_M_CyLukoChMH6raCy1hsREypDkmq9j9dEjHWvahHNp1iltmMIia0GNt6ETQ-lVIxeBJNJf6i7hPzmOvmNiME_1UwDcyGVb3LJoCj4_h5YgSNX9lt6Ry5skldt5PTeJBm1Ewrg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5882,7 +5894,7 @@
       "run_id": "50606621958"
     }
   },
-  "skipped_non_coupang": 4532,
+  "skipped_non_coupang": 4534,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
