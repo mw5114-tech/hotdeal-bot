@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103010,
-  "pending": [
-    {
-      "id": 103010,
-      "source_message_id": 103010,
-      "source_post_url": "https://t.me/jirum/103010",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XtRKsMx",
-      "title": "주부구단 육즙팡팡 비엔나 소시지, 172g, 2개",
-      "source_text": "주부구단 육즙팡팡 비엔나 소시지, 172g, 2개\n☆특가 [쿠팡] 5,980원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XtRKsMx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5980,
-      "posted_at_utc": "2026-12-20T04:09:58+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9495,6 +9484,10 @@
     "103007": {
       "url": "https://blog.naver.com/mw5114/224523764074",
       "at": "2026-12-20T03:41:31.633248+00:00"
+    },
+    "103010": {
+      "url": "https://blog.naver.com/mw5114/224523790022",
+      "at": "2026-12-20T04:12:08.038718+00:00"
     }
   },
   "skipped": {
@@ -13267,12 +13260,7 @@
       "at": "2026-12-20T03:15:29.063884+00:00"
     }
   },
-  "in_flight": {
-    "id": 103010,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50579349727",
-    "at": "2026-12-20T04:11:22.219911+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
