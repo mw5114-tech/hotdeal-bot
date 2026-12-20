@@ -3,15 +3,6 @@
   "last_scanned_id": 103238,
   "pending": [
     {
-      "id": 103237,
-      "source_post_url": "https://t.me/jirum/103237",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GSeQEFb",
-      "source_text": "5,250원 ☆특가\n남양 과수원 복숭아 190ml 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GSeQEFb\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T16:01:59+00:00",
-      "title": "5,250원 ☆특가",
-      "sale_price_krw": 5250
-    },
-    {
       "id": 103238,
       "source_post_url": "https://t.me/jirum/103238",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZqquU78",
@@ -21,12 +12,7 @@
       "sale_price_krw": 5250
     }
   ],
-  "in_flight": {
-    "id": 103237,
-    "status": "CLAIMED",
-    "run_id": "50647609758",
-    "at": "2026-12-20T16:03:08.552857+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6274,6 +6260,16 @@
       "vendor_item_id": "92083885381",
       "at": "2026-12-20T15:58:54.293685+00:00",
       "run_id": "50647052449"
+    },
+    "103237": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%82%A8%EC%96%91%EA%B3%BC%EC%88%98%EC%9B%90-%EB%B3%B5%EC%88%AD%EC%95%84-190ml-24%EA%B0%9C-25%ED%95%A0%EC%9D%B8-P2nJRbRP?from=write",
+      "posted_at_utc": "2026-12-20T16:01:59+00:00",
+      "product_id": "130298915",
+      "item_id": "383477899",
+      "vendor_item_id": "3931043627",
+      "at": "2026-12-20T16:03:28.387952+00:00",
+      "run_id": "50647609758"
     }
   },
   "skipped_non_coupang": 4605,
