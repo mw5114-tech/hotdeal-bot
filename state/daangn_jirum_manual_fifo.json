@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103102,
-  "pending": [
-    {
-      "id": 103102,
-      "source_post_url": "https://t.me/jirum/103102",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7Ck3T3G",
-      "source_text": "10,530원 ☆특가\n미닛메이드 자몽에이드 탄산 355ml 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7Ck3T3G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T09:26:30+00:00",
-      "title": "10,530원 ☆특가",
-      "sale_price_krw": 10530,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RvAg6bR10VCp9W9FHJqPYbH6XrsUkUv329ThYbjrY_LmSBDSpkA3EZOmT1N5rkrVQjEbUvjkSIcKIGj3wz-emQTj-O0CryzI3M0JI46-ZYBAPGfTHW6OweUSGADRJK_z3tGkBd2_hmTcG07ekQmZqtE26iLkQrj-hz7-JO1XgIhtNnAUGDtYf2CZBPYKOPBPmHWSXyLMrCFVPnBI8_ik71PiapVvENg0FzTMY5scRirAZ3GgmDlVe0LUkRgazH_CgbfPFPVZUswuSetsuGkEmkEESDMihBV8hsEBkUPtvVRVNslP585AR6cuwKc_9keR0bNhNZvlkEHGyD1_YRKSWA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103102,
-    "status": "CLAIMED",
-    "run_id": "50607551523",
-    "at": "2026-12-20T09:27:51.119417+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5897,6 +5880,16 @@
       "vendor_item_id": "86410637112",
       "at": "2026-12-20T09:18:40.807758+00:00",
       "run_id": "50606621958"
+    },
+    "103102": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AF%B8%EB%8B%9B%EB%A9%94%EC%9D%B4%EB%93%9C-%EC%9E%90%EB%AA%BD%EC%97%90%EC%9D%B4%EB%93%9C-%ED%83%84%EC%82%B0-355ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dpYrOOXj?from=write",
+      "posted_at_utc": "2026-12-20T09:26:30+00:00",
+      "product_id": "8151576802",
+      "item_id": "20940676225",
+      "vendor_item_id": "88468632155",
+      "at": "2026-12-20T09:28:13.525607+00:00",
+      "run_id": "50607551523"
     }
   },
   "skipped_non_coupang": 4536,
