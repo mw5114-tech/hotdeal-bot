@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103050,
-  "pending": [],
+  "last_scanned_id": 103053,
+  "pending": [
+    {
+      "id": 103053,
+      "source_post_url": "https://t.me/jirum/103053",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5PPPDY5",
+      "source_text": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 6개\n☆특가 [쿠팡] 12,960원 (24.8% 할인)\n📌 가격 현황\n- 정상가: 17,240원\n- 할인: 4,280원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5PPPDY5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T07:01:18+00:00",
+      "title": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 6개",
+      "sale_price_krw": 12960
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5752,7 +5762,7 @@
       "run_id": "50590752378"
     }
   },
-  "skipped_non_coupang": 4512,
+  "skipped_non_coupang": 4514,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
