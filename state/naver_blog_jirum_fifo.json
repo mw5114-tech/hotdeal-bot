@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103267,
-  "pending": [
-    {
-      "id": 103267,
-      "source_message_id": 103267,
-      "source_post_url": "https://t.me/jirum/103267",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hktrYhn",
-      "title": "8,400원 ☆특가",
-      "source_text": "8,400원 ☆특가\n오뚜기 흰밥, 210g, 12개\n[쿠팡] (25.0% 할인)\n📌 가격 현황\n- 정상가: 11,200원\n- 할인: 2,800원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hktrYhn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8400,
-      "posted_at_utc": "2026-12-20T22:04:10+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9763,6 +9752,10 @@
     "103266": {
       "url": "https://blog.naver.com/mw5114/224524550189",
       "at": "2026-12-20T21:53:37.468266+00:00"
+    },
+    "103267": {
+      "url": "https://blog.naver.com/mw5114/224524555978",
+      "at": "2026-12-20T22:06:40.701104+00:00"
     }
   },
   "skipped": {
@@ -13857,12 +13850,7 @@
       "at": "2026-12-20T17:41:08.729588+00:00"
     }
   },
-  "in_flight": {
-    "id": 103267,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50686077009",
-    "at": "2026-12-20T22:05:52.507807+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
