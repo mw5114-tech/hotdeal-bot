@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103138,
-  "pending": [
-    {
-      "id": 103138,
-      "source_post_url": "https://t.me/jirum/103138",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KSfjSMc",
-      "source_text": "6,990원 ☆특가\n노지 시금치 1kg\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KSfjSMc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T11:19:26+00:00",
-      "title": "6,990원 ☆특가",
-      "sale_price_krw": 6990,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/McK4Byv0v4ZR9TwkbY9XtfqMFQtaT87exideLQWplYpziTpSUQ-5CvPdHpnX-isdSFaoA41k4DXbzdK1hNgNm1vBFHT8-iis0iRpmeW3AxX_8ROm1gFQ_v0dXU1YAaedEs3xM2nBWGxGNTULSGPdR6bXxDma1c5YNIRSWNN8bOfZnikx_UcOKSW7jjwGGnEIySzFuLcpwjlbhfwmLC-bPbNWO1oqznDgbZcRpN-cQ0XGXRVGUmZK7V53Cwny5UKdpkJmUauaYPDr0yyOQxHoMtbXSj3eMJpCMoZ9NSjR1yuUy2CGwFIMyBinhMWKDKnRl-8hHb9cTOPf-KnTnetedQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8857,6 +8845,13 @@
       "source_post_url": "https://t.me/jirum/103136",
       "source_title": "12,260원 ☆특가",
       "at": "2026-12-20T11:19:45.427177+00:00",
+      "attempts": 1
+    },
+    "103138": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103138",
+      "source_title": "6,990원 ☆특가",
+      "at": "2026-12-20T11:19:48.200251+00:00",
       "attempts": 1
     }
   },
