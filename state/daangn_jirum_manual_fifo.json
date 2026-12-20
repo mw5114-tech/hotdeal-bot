@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103010,
-  "pending": [
-    {
-      "id": 103010,
-      "source_post_url": "https://t.me/jirum/103010",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XtRKsMx",
-      "source_text": "주부구단 육즙팡팡 비엔나 소시지, 172g, 2개\n☆특가 [쿠팡] 5,980원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XtRKsMx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T04:09:58+00:00",
-      "title": "주부구단 육즙팡팡 비엔나 소시지, 172g, 2개",
-      "sale_price_krw": 5980
-    }
-  ],
-  "in_flight": {
-    "id": 103010,
-    "status": "CLAIMED",
-    "run_id": "50579349727",
-    "at": "2026-12-20T04:11:22.840045+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5655,6 +5640,16 @@
       "vendor_item_id": "92276894392",
       "at": "2026-12-20T03:41:04.637348+00:00",
       "run_id": "50576751048"
+    },
+    "103010": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A3%BC%EB%B6%80%EA%B5%AC%EB%8B%A8-%EC%9C%A1%EC%A6%99%ED%8C%A1%ED%8C%A1-%EB%B9%84%EC%97%94%EB%82%98-%EC%86%8C%EC%8B%9C%EC%A7%80-172g-2%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jKaG4nGP?from=write",
+      "posted_at_utc": "2026-12-20T04:09:58+00:00",
+      "product_id": "9544648731",
+      "item_id": "28481396094",
+      "vendor_item_id": "95431525990",
+      "at": "2026-12-20T04:11:43.534689+00:00",
+      "run_id": "50579349727"
     }
   },
   "skipped_non_coupang": 4497,
