@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103244,
-  "pending": [
-    {
-      "id": 103244,
-      "source_post_url": "https://t.me/jirum/103244",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3ZQEdTp",
-      "source_text": "7,030원 ☆특가\n면사랑 베이컨크림 스파게티 330g 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3ZQEdTp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T16:11:57+00:00",
-      "title": "7,030원 ☆특가",
-      "sale_price_krw": 7030
-    }
-  ],
-  "in_flight": {
-    "id": 103244,
-    "status": "CLAIMED",
-    "run_id": "50648720512",
-    "at": "2026-12-20T16:14:20.289802+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6304,6 +6289,16 @@
       "item_id": "28228666685",
       "vendor_item_id": "95182470220",
       "at": "2026-12-20T16:13:47.548648+00:00",
+      "run_id": "50648720512"
+    },
+    "103244": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%B4%EC%82%AC%EB%9E%91-%EB%B2%A0%EC%9D%B4%EC%BB%A8%ED%81%AC%EB%A6%BC-%EC%8A%A4%ED%8C%8C%EA%B2%8C%ED%8B%B0-1%EC%9D%B8%EB%B6%84-%EB%83%89%EB%8F%99-330g-3%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PBzpRkkP?from=write",
+      "posted_at_utc": "2026-12-20T16:11:57+00:00",
+      "product_id": "7802318075",
+      "item_id": "21215109978",
+      "vendor_item_id": "88276186035",
+      "at": "2026-12-20T16:14:41.125317+00:00",
       "run_id": "50648720512"
     }
   },
