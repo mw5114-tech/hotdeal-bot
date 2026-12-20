@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103061,
-  "pending": [
-    {
-      "id": 103061,
-      "source_post_url": "https://t.me/jirum/103061",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MehTJjQ",
-      "source_text": "와룡식품 초벌막창 400g+소스 80g 3팩\n☆특가 [FM코리아/롯데온] 26,540원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MehTJjQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T07:33:26+00:00",
-      "title": "와룡식품 초벌막창 400g+소스 80g 3팩",
-      "sale_price_krw": 26540,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/GD8whi47vJ5JdpxGfotV4zhcrzArdPaWHVDRMxDP7Q_DuYm0U32HJZwOubGdwlSM6r-E68v00txC0-rI0RDBN_amtpKKFtjrRUReiZWuTmcyUhjQZqLZp32TTGbJUSE8l0Y3r9qz4smM_e2W1Jadxa1e2demkfw5wN89Jjv40s_dB-G14BBuUOFtzca2znYKJBVT5x1fU8tvdnAN3dqPAvPxTYHj_Qxl2FryTi7kbd4uSvNgBD2I-qnAaA-tWJHt7XK9LsysRQtQD7-RvdGApI6Gd0VVFSwy1o8qtnXD8-EiNz9Xd--IYrMxo6Y3Co9nuN6fqOVyNeOVyMJ26g05XQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8484,6 +8472,13 @@
       "source_post_url": "https://t.me/jirum/103058",
       "source_title": "쟌슨빌 부대찌개 500g 3팩+김치볶음밥1팩 +라면사리1봉",
       "at": "2026-12-20T07:27:29.519000+00:00",
+      "attempts": 1
+    },
+    "103061": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103061",
+      "source_title": "와룡식품 초벌막창 400g+소스 80g 3팩",
+      "at": "2026-12-20T07:34:06.811635+00:00",
       "attempts": 1
     }
   },
