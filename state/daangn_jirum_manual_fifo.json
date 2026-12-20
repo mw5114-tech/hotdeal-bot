@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103290,
-  "pending": [
-    {
-      "id": 103290,
-      "source_post_url": "https://t.me/jirum/103290",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W8VucMB",
-      "source_text": "11,550원 ☆특가\n환타 제로 파인애플 탄산음료, 190ml, 30개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W8VucMB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T23:32:36+00:00",
-      "title": "11,550원 ☆특가",
-      "sale_price_krw": 11550,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ejV8cerWXVnGTkpyf_YCOKkjyV0ZW6um83QbLcjEMBRSs5fu1-fAOK6cXnoDUWb93oR63uy2dZegSd3zAoFHd1JyJvFVSOnzME764WrmYOhjRYoq7PLiHjTLnTguvf94IcSLGo8BukZmbbqogSHp74hfYNnfwgx0AlOhP-DfeaIhqQJFB992zAEpRY54YFMtuD2CSEyM5C5RRm45Wi8L1jRqPpfaU4wCgXOWZW1iCIfNubXCybiLJnAoHCHbhMgmKWjhzOq_z6P-2-5F1q_UvLIbK6Ja1hiifSwWbpYkGL4ihKIqJvWGiA1o-6NA5_CzyePkVsQjZBM1FqYETuSjkw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103290,
-    "status": "CLAIMED",
-    "run_id": "50695287924",
-    "at": "2026-12-20T23:35:44.372708+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2316,6 +2299,16 @@
       "item_id": "18309575174",
       "vendor_item_id": "3007996604",
       "at": "2026-12-20T23:35:11.820521+00:00",
+      "run_id": "50695287924"
+    },
+    "103290": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%EC%A0%9C%EB%A1%9C-%ED%8C%8C%EC%9D%B8%EC%95%A0%ED%94%8C-%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C-190ml-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dzrox37d?from=write",
+      "posted_at_utc": "2026-12-20T23:32:36+00:00",
+      "product_id": "7272135076",
+      "item_id": "27774021090",
+      "vendor_item_id": "94734447100",
+      "at": "2026-12-20T23:36:01.527105+00:00",
       "run_id": "50695287924"
     }
   },
