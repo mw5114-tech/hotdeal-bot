@@ -3,16 +3,6 @@
   "last_scanned_id": 103001,
   "pending": [
     {
-      "id": 102998,
-      "source_message_id": 102998,
-      "source_post_url": "https://t.me/jirum/102998",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FCGnczd",
-      "title": "☆특가 [FM코리아/롯데온] 카카오12,880원",
-      "source_text": "☆특가 [FM코리아/롯데온] 카카오12,880원\n오뜨 치즈 12P + 쇼콜라 12P + 카스타드 딸기생크림 12P\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FCGnczd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12880,
-      "posted_at_utc": "2026-12-20T03:11:31+00:00"
-    },
-    {
       "id": 102999,
       "source_message_id": 102999,
       "source_post_url": "https://t.me/jirum/102999",
@@ -13260,6 +13250,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-20T03:13:10.299041+00:00"
+    },
+    "102998": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-20T03:15:03.090000+00:00"
     }
   },
   "in_flight": null,
