@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103215,
-  "pending": [
-    {
-      "id": 103215,
-      "source_post_url": "https://t.me/jirum/103215",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3rNHLrV",
-      "source_text": "10,000원 ☆특가\n오뚜기 이금기 프리미엄 굴소스 510g 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3rNHLrV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T15:32:38+00:00",
-      "title": "10,000원 ☆특가",
-      "sale_price_krw": 10000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qovlhq67uObrtxdFew80NsawBEhhqZdk0S8TqQx8HhqrMKOg40W7WYDquIR7ICkxr2_hDmkojdrkqdMbvxf85hXTIowHyfhe5efp6T5c4HWlFLidigKraboRTGe0wKI9Qvv2nzavk2UGqzU_OonH2xV-oaPspsT5NDrgvPCCCXWaLCFknJC7a4B1GHGrf71hopF-cnEiwJtpeA7x8F-UeWQBcne3agliTg3IAWsXAlbUsGoBPY7IIWVGWBa40wRzbBRZLdDdNU-2U_v9i8WqmVoakSl5QCR1_BFmN5Cogs_Ad7dD5DXptInyNWCJnlwo0j1H8vDL53ZYpfRtKK4sNA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103215,
-    "status": "CLAIMED",
-    "run_id": "50644461177",
-    "at": "2026-12-20T15:33:58.460457+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6167,6 +6150,16 @@
       "vendor_item_id": "92236597240",
       "at": "2026-12-20T15:13:09.222256+00:00",
       "run_id": "50642138043"
+    },
+    "103215": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%9D%B4%EA%B8%88%EA%B8%B0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EA%B5%B4%EC%86%8C%EC%8A%A4-510g-2%EA%B0%9C-PmvnG7xd?from=write",
+      "posted_at_utc": "2026-12-20T15:32:38+00:00",
+      "product_id": "2453255",
+      "item_id": "17905193682",
+      "vendor_item_id": "85067943007",
+      "at": "2026-12-20T15:34:17.462298+00:00",
+      "run_id": "50644461177"
     }
   },
   "skipped_non_coupang": 4598,
