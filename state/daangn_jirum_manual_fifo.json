@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103281,
-  "pending": [
-    {
-      "id": 103281,
-      "source_post_url": "https://t.me/jirum/103281",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pMdnu6T",
-      "source_text": "8,330원 ☆특가\n삼립 리얼 후레쉬 치즈케익\n[쿠팡] (16.7% 할인)\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 1,670원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pMdnu6T\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T23:16:46+00:00",
-      "title": "8,330원 ☆특가",
-      "sale_price_krw": 8330
-    }
-  ],
-  "in_flight": {
-    "id": 103281,
-    "status": "CLAIMED",
-    "run_id": "50693741467",
-    "at": "2026-12-20T23:18:47.516252+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2265,6 +2250,16 @@
       "vendor_item_id": "95839755042",
       "at": "2026-12-20T23:17:38.780407+00:00",
       "run_id": "50693531901"
+    },
+    "103281": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-%EB%A6%AC%EC%96%BC-%ED%9B%84%EB%A0%88%EC%89%AC-%EC%B9%98%EC%A6%88%EC%BC%80%EC%9D%B5-70g-10%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-P2nJ4EWP?from=write",
+      "posted_at_utc": "2026-12-20T23:16:46+00:00",
+      "product_id": "192137568",
+      "item_id": "549656318",
+      "vendor_item_id": "4442319474",
+      "at": "2026-12-20T23:19:09.452057+00:00",
+      "run_id": "50693741467"
     }
   },
   "skipped_non_coupang": 4618,
