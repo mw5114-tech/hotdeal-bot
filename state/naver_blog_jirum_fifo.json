@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103131,
+  "last_scanned_id": 103203,
   "pending": [],
   "published": {
     "95495": {
@@ -13581,6 +13581,98 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-20T10:50:38.302772+00:00"
+    },
+    "103132": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209273+00:00"
+    },
+    "103133": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209287+00:00"
+    },
+    "103136": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209293+00:00"
+    },
+    "103138": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209298+00:00"
+    },
+    "103139": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209308+00:00"
+    },
+    "103140": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209314+00:00"
+    },
+    "103141": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209318+00:00"
+    },
+    "103148": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209329+00:00"
+    },
+    "103150": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209335+00:00"
+    },
+    "103151": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209339+00:00"
+    },
+    "103152": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209343+00:00"
+    },
+    "103156": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209348+00:00"
+    },
+    "103159": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209352+00:00"
+    },
+    "103160": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209355+00:00"
+    },
+    "103162": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209359+00:00"
+    },
+    "103163": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209362+00:00"
+    },
+    "103165": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209366+00:00"
+    },
+    "103166": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209370+00:00"
+    },
+    "103178": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209375+00:00"
+    },
+    "103179": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209379+00:00"
+    },
+    "103180": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209382+00:00"
+    },
+    "103181": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-20T15:05:50.209386+00:00"
+    },
+    "103187": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-20T15:05:50.209389+00:00"
     }
   },
   "in_flight": null,
