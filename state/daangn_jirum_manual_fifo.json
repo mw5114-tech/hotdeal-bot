@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103004,
-  "pending": [
-    {
-      "id": 103004,
-      "source_post_url": "https://t.me/jirum/103004",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PcejHsK",
-      "source_text": "☆특가 [쿠팡] 15,210원\nElsecho 세이프티 안심 생태어항 화이트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PcejHsK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T03:26:32+00:00",
-      "title": "☆특가 [쿠팡]",
-      "sale_price_krw": 15210
-    }
-  ],
-  "in_flight": {
-    "id": 103004,
-    "status": "CLAIMED",
-    "run_id": "50575675081",
-    "at": "2026-12-20T03:28:08.605466+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5635,6 +5620,16 @@
       "vendor_item_id": "82000631191",
       "at": "2026-12-20T03:27:00.064664+00:00",
       "run_id": "50575560099"
+    },
+    "103004": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Elsecho-%EA%B9%A8%EC%A7%80%EC%A7%80%EC%95%8A%EB%8A%94-%EC%84%B8%EC%9D%B4%ED%94%84%ED%8B%B0-%EC%95%88%EC%8B%AC%EC%96%B4%ED%95%AD-%EC%8B%A0%EC%86%8C%EC%9E%AC-%EC%83%9D%ED%83%9C-%EC%96%B4%ED%95%AD-30%ED%95%A0%EC%9D%B8-d9aEpRed?from=write",
+      "posted_at_utc": "2026-12-20T03:26:32+00:00",
+      "product_id": "9307851928",
+      "item_id": "27578005499",
+      "vendor_item_id": "94541737042",
+      "at": "2026-12-20T03:28:28.276146+00:00",
+      "run_id": "50575675081"
     }
   },
   "skipped_non_coupang": 4493,
