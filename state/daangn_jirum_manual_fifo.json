@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103178,
-  "pending": [
-    {
-      "id": 103178,
-      "source_post_url": "https://t.me/jirum/103178",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7bon9Z4",
-      "source_text": "14,190원 👍대박\n은하수산 생 광어회 (냉장), 200g, 1개\n[쿠팡] (37.0% 할인)\n📌 가격 현황\n- 정상가: 22,524원\n- 할인: 8,334원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7bon9Z4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T13:24:31+00:00",
-      "title": "은하수산 생 광어회 (냉장), 200g, 1개",
-      "sale_price_krw": 14190
-    }
-  ],
-  "in_flight": {
-    "id": 103178,
-    "status": "CLAIMED",
-    "run_id": "50630923876",
-    "at": "2026-12-20T13:25:47.912041+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6105,6 +6090,16 @@
       "vendor_item_id": "86341404807",
       "at": "2026-12-20T12:36:57.543329+00:00",
       "run_id": "50625926677"
+    },
+    "103178": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%80%ED%95%98%EC%88%98%EC%82%B0-%EC%83%9D-%EA%B4%91%EC%96%B4%ED%9A%8C-%EB%83%89%EC%9E%A5-200g-1%EA%B0%9C-35%ED%95%A0%EC%9D%B8-AO3BMqxA?from=write",
+      "posted_at_utc": "2026-12-20T13:24:31+00:00",
+      "product_id": "339173249",
+      "item_id": "1080557141",
+      "vendor_item_id": "5581529002",
+      "at": "2026-12-20T13:26:07.850189+00:00",
+      "run_id": "50630923876"
     }
   },
   "skipped_non_coupang": 4573,
