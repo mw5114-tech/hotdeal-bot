@@ -3,16 +3,6 @@
   "last_scanned_id": 102931,
   "pending": [
     {
-      "id": 102927,
-      "source_message_id": 102927,
-      "source_post_url": "https://t.me/jirum/102927",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/s2WUAdd",
-      "title": "[롯데온] 라인바싸 탄산수 500ml PET 9종 택 2박스 (총 40입)",
-      "source_text": "13,760원 (FM코리아)\n[롯데온] 라인바싸 탄산수 500ml PET 9종 택 2박스 (총 40입)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/s2WUAdd\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13760,
-      "posted_at_utc": "2026-12-20T00:44:30+00:00"
-    },
-    {
       "id": 102928,
       "source_message_id": 102928,
       "source_post_url": "https://t.me/jirum/102928",
@@ -13092,6 +13082,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-20T01:05:41.373896+00:00"
+    },
+    "102927": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-20T01:05:57.308066+00:00"
     }
   },
   "in_flight": null,
