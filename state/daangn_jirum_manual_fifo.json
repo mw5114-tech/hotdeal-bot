@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103245,
-  "pending": [
-    {
-      "id": 103245,
-      "source_post_url": "https://t.me/jirum/103245",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AhbPoDC",
-      "source_text": "3,860원 ☆특가\n사옹원 부침명장 한입 아삭김치전 510g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AhbPoDC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T16:15:27+00:00",
-      "title": "3,860원 ☆특가",
-      "sale_price_krw": 3860
-    }
-  ],
-  "in_flight": {
-    "id": 103245,
-    "status": "CLAIMED",
-    "run_id": "50649028795",
-    "at": "2026-12-20T16:16:23.079031+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6315,6 +6300,16 @@
       "vendor_item_id": "88276186035",
       "at": "2026-12-20T16:14:41.125317+00:00",
       "run_id": "50648720512"
+    },
+    "103245": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B6%80%EC%B9%A8%EB%AA%85%EC%9E%A5-%EC%82%AC%EC%98%B9%EC%9B%90-%ED%95%9C%EC%9E%85-%EC%95%84%EC%82%AD%EA%B9%80%EC%B9%98%EC%A0%84-%EB%83%89%EB%8F%99-510g-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-Aqqg5eRA?from=write",
+      "posted_at_utc": "2026-12-20T16:15:27+00:00",
+      "product_id": "6870631533",
+      "item_id": "16434443853",
+      "vendor_item_id": "83625219475",
+      "at": "2026-12-20T16:16:42.115824+00:00",
+      "run_id": "50649028795"
     }
   },
   "skipped_non_coupang": 4608,
