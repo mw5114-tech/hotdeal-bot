@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102925,
-  "pending": [
-    {
-      "id": 102925,
-      "source_post_url": "https://t.me/jirum/102925",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wYyaDQH",
-      "source_text": "11,110원 (아카라이브)\n신라면 120g, 15개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wYyaDQH\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T00:37:29+00:00",
-      "title": "신라면 120g, 15개",
-      "sale_price_krw": 11110,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iNMXn893bTSEGacksf7x7wSlhWYtV-8v-nlK0qaTZHd00aDGn2X2oh4-2N7MCI3_CPNvib0gIRDFhflVK_n6YZ2mf4CeseNhQ6M7u_8IVvGW-KgKRKK0lB3CEp0gNJWuXaQLj8xAOPmDW86rM5y2Ufb3LyHhcHJYnEFcdrZDrNupobtjf427cHZEvD37qP-aAxtv4j1JsVHC6rnGG5JzEfpEs9nP3G1yICoMsEOMxDrsFvxlzsnkrckv1NIo0CmHah2cqtRBDGVsLsOe0R5ObuNlna8kkEnIUTMRqhf6tem3GlmWTdC1bU46mLJBaigBDDGotjw4C-D30Ek5sIZ6Rw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 102925,
-    "status": "CLAIMED",
-    "run_id": "50560726187",
-    "at": "2026-12-20T00:48:48.766261+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5436,6 +5419,16 @@
       "item_id": "27308950254",
       "vendor_item_id": "91742261291",
       "at": "2026-12-20T00:48:15.692935+00:00",
+      "run_id": "50560726187"
+    },
+    "102925": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8B%A0%EB%9D%BC%EB%A9%B4-120g-15%EA%B0%9C-5%ED%95%A0%EC%9D%B8-A3oV3ZDA?from=write",
+      "posted_at_utc": "2026-12-20T00:37:29+00:00",
+      "product_id": "7958974",
+      "item_id": "1035117811",
+      "vendor_item_id": "84993759353",
+      "at": "2026-12-20T00:49:08.751894+00:00",
       "run_id": "50560726187"
     }
   },
