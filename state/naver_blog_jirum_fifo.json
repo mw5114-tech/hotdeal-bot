@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103102,
-  "pending": [
-    {
-      "id": 103102,
-      "source_message_id": 103102,
-      "source_post_url": "https://t.me/jirum/103102",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7Ck3T3G",
-      "title": "10,530원 ☆특가",
-      "source_text": "10,530원 ☆특가\n미닛메이드 자몽에이드 탄산 355ml 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7Ck3T3G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10530,
-      "posted_at_utc": "2026-12-20T09:26:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9595,6 +9584,10 @@
     "103095": {
       "url": "https://blog.naver.com/mw5114/224524073735",
       "at": "2026-12-20T09:20:11.974759+00:00"
+    },
+    "103102": {
+      "url": "https://blog.naver.com/mw5114/224524081852",
+      "at": "2026-12-20T09:28:39.432434+00:00"
     }
   },
   "skipped": {
@@ -13501,12 +13494,7 @@
       "at": "2026-12-20T09:20:51.583146+00:00"
     }
   },
-  "in_flight": {
-    "id": 103102,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50607551523",
-    "at": "2026-12-20T09:27:50.977722+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
