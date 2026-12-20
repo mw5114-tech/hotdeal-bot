@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103259,
-  "pending": [
-    {
-      "id": 103259,
-      "source_post_url": "https://t.me/jirum/103259",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GqGcfVA",
-      "source_text": "2,140원 🔥🔥🔥무지성\n포카칩 오리온 황치즈, 60g, 2개\n[쿠팡] (50.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 4,280원\n- 할인: 2,140원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GqGcfVA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T21:05:41+00:00",
-      "title": "포카칩 오리온 황치즈, 60g, 2개",
-      "sale_price_krw": 2140
-    }
-  ],
-  "in_flight": {
-    "id": 103259,
-    "status": "CLAIMED",
-    "run_id": "50679937171",
-    "at": "2026-12-20T21:07:03.311890+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2105,6 +2090,16 @@
       "vendor_item_id": "95956050826",
       "at": "2026-12-20T20:49:49.616584+00:00",
       "run_id": "50678102831"
+    },
+    "103259": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%99%A9%EC%B9%98%EC%A6%88-60g-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dQzYxanj?from=write",
+      "posted_at_utc": "2026-12-20T21:05:41+00:00",
+      "product_id": "9735302743",
+      "item_id": "29134469549",
+      "vendor_item_id": "96058309448",
+      "at": "2026-12-20T21:07:23.941079+00:00",
+      "run_id": "50679937171"
     }
   },
   "skipped_non_coupang": 4615,
