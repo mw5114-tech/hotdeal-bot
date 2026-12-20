@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103256,
-  "pending": [
-    {
-      "id": 103254,
-      "source_message_id": 103254,
-      "source_post_url": "https://t.me/jirum/103254",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5qpc8i6",
-      "title": "11,300원 ☆특가",
-      "source_text": "11,300원 ☆특가\n삼양 불닭볶음면 140g X 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5qpc8i6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11300,
-      "posted_at_utc": "2026-12-20T17:40:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9727,6 +9716,10 @@
     "103247": {
       "url": "https://blog.naver.com/mw5114/224524452141",
       "at": "2026-12-20T16:20:00.293808+00:00"
+    },
+    "103254": {
+      "url": "https://blog.naver.com/mw5114/224524484170",
+      "at": "2026-12-20T17:42:15.663987+00:00"
     }
   },
   "skipped": {
@@ -13821,12 +13814,7 @@
       "at": "2026-12-20T17:41:08.729588+00:00"
     }
   },
-  "in_flight": {
-    "id": 103254,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50658137240",
-    "at": "2026-12-20T17:41:26.949212+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
