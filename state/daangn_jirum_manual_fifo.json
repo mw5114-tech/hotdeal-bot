@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103080,
-  "pending": [
-    {
-      "id": 103080,
-      "source_post_url": "https://t.me/jirum/103080",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rEiNG2D",
-      "source_text": "19,940원 🔥🔥🔥무지성\n청년떡집 황금떡세트 1호 770g (냉동), 1세트\n[쿠팡] (50.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 39,880원\n- 할인: 19,940원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rEiNG2D\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T08:43:00+00:00",
-      "title": "청년떡집 황금떡세트 1호 770g (냉동), 1세트",
-      "sale_price_krw": 19940
-    }
-  ],
-  "in_flight": {
-    "id": 103080,
-    "status": "CLAIMED",
-    "run_id": "50603300865",
-    "at": "2026-12-20T08:44:44.549719+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5844,6 +5829,16 @@
       "item_id": "21358613513",
       "vendor_item_id": "85917015256",
       "at": "2026-12-20T08:44:31.472793+00:00",
+      "run_id": "50603300865"
+    },
+    "103080": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B2%AD%EB%85%84%EB%96%A1%EC%A7%91-%ED%99%A9%EA%B8%88%EB%96%A1%EC%84%B8%ED%8A%B8-1%ED%98%B8-770g-%EB%83%89%EB%8F%99-1%EC%84%B8%ED%8A%B8-50%ED%95%A0%EC%9D%B8-Arn4pm5A?from=write",
+      "posted_at_utc": "2026-12-20T08:43:00+00:00",
+      "product_id": "1986249245",
+      "item_id": "3379752284",
+      "vendor_item_id": "71366428078",
+      "at": "2026-12-20T08:45:02.806897+00:00",
       "run_id": "50603300865"
     }
   },
