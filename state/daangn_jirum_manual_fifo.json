@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102993,
-  "pending": [],
+  "last_scanned_id": 102996,
+  "pending": [
+    {
+      "id": 102995,
+      "source_post_url": "https://t.me/jirum/102995",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MUe33sV",
+      "source_text": "☆특가 [FM코리아/쿠팡와우] 4,450원\n오리온 포카칩 어니언맛, 66g, 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MUe33sV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T03:10:30+00:00",
+      "title": "☆특가 [FM코리아/쿠팡와우]",
+      "sale_price_krw": 4450,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/swKYKqnGzUaHc5-bV-iv6FCvWJa7RQvBYo7CCyJVqefi5q4xGH9bE5bbUasDULxgy8UOBQGthkb4KG0BKj-kcS6xbXG2RldRdGj1EwVs_DWoOIOlb5vpQbw4RX42-vDFm9of7lwBBy35lwFCn-TEOI5Sg01tvVUVTx44aoPH48gL1xdrGBfZV57WvLU9vLezJhKrqkL1kxHFwLB6pIf7bVR_-MEr2my27wPeQsDJqVc3H9GK7ZRxv9gA7KUIPcozYeIDXOjUkZGZIwlxa6kLzgTnryLGjcwdVdB4W2EOh9C6P5ErccQLY6Qj52xTvodh3WO3zLe8kJxo1pa4-s4wuQ.jpg"
+    },
+    {
+      "id": 102996,
+      "source_post_url": "https://t.me/jirum/102996",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DvDMkeV",
+      "source_text": "☆특가 [FM코리아/롯데온] 9,860원\n썬키스트 제로 자두자몽소다/제로오렌지소다 355ml x 24캔\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DvDMkeV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-20T03:10:35+00:00",
+      "title": "☆특가 [FM코리아/롯데온]",
+      "sale_price_krw": 9860,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/AXJGS4mN6_9DE1YCOosQuCZ3iG3YzKYOsNO4j5l_iOdsvM6DWtUqzkKzvovpxfpxDj6ie3bKSy8yxVK5YJR8cMWzvEuoPB424mfO3N5sE3N8iaLDwrKJ6LSHUJpL9ddYMfioIX9Moj5Xe6FELRh8FdNULMuVTnVZzIkp9Rom1zdCqPSln3u1TzjOapmvCyS8w-ausW6eAdeWa7nBsEdrNyDxW-RSbTA8xwY-ygUxSuoWDVhdxco9SX_3CFIEvEZD8lpfbbL3pmB8PzAW6sS4U8jYgKSsDnP-Xi-P21tq1rzYqBzbNjuM-7hoWlauYg0KQeP6MID8a7GtxM7LcTpVww.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5572,7 +5595,7 @@
       "run_id": "50574121647"
     }
   },
-  "skipped_non_coupang": 4492,
+  "skipped_non_coupang": 4493,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
