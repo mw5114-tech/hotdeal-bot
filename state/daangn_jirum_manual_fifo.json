@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103180,
-  "pending": [
-    {
-      "id": 103180,
-      "source_post_url": "https://t.me/jirum/103180",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DHbUUD4",
-      "source_text": "3,290원 ☆특가\n빈츠 204g(24봉) 많은박스\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DHbUUD4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T13:28:25+00:00",
-      "title": "3,290원 ☆특가",
-      "sale_price_krw": 3290,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/dH7F5CKa1XvPcdkclWbQMpJDBGA4nsLdy19k4GJ3VnmOROtu2tyn_abrrud910Y9yWyA5kDimhwu5mMB4zsh-gT8MmHpFeySXW0jUHmv6NBo0ZgHsMEu_G527cFlKXR1TteXVQCV8aiuZhvROJjZwh_OiWsHfS0-J8f9i8oItURIioXH96EADX2lCY3QKXW1qEaxrWRhv15J8tlETGfgzs85z37vSWnI5VO9iyQQw-R0--ZUF8MrEbtTWF3zXkxgy9e5Jo6DoUuuYSJDYoGzUXLFUsDjKBCH6ZvXrEhegZ9gXIK_Bin3DbX3Z_4eJ-A71JDpVuqz2jdokMM-Mj3-rQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -9088,6 +9076,30 @@
           "vendor_item_id": "94994443806"
         },
         "run_id": "50631120276"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 103180,
+      "source_post_url": "https://t.me/jirum/103180",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DHbUUD4",
+      "source_text": "3,290원 ☆특가\n빈츠 204g(24봉) 많은박스\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DHbUUD4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T13:28:25+00:00",
+      "title": "3,290원 ☆특가",
+      "sale_price_krw": 3290,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dH7F5CKa1XvPcdkclWbQMpJDBGA4nsLdy19k4GJ3VnmOROtu2tyn_abrrud910Y9yWyA5kDimhwu5mMB4zsh-gT8MmHpFeySXW0jUHmv6NBo0ZgHsMEu_G527cFlKXR1TteXVQCV8aiuZhvROJjZwh_OiWsHfS0-J8f9i8oItURIioXH96EADX2lCY3QKXW1qEaxrWRhv15J8tlETGfgzs85z37vSWnI5VO9iyQQw-R0--ZUF8MrEbtTWF3zXkxgy9e5Jo6DoUuuYSJDYoGzUXLFUsDjKBCH6ZvXrEhegZ9gXIK_Bin3DbX3Z_4eJ-A71JDpVuqz2jdokMM-Mj3-rQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797773732,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "4590016491",
+          "item_id": "19458355334",
+          "vendor_item_id": "85270354362"
+        },
+        "run_id": "50631332313"
       },
       "photo_prepare_failure_count": 1
     }
