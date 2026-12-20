@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102954,
-  "pending": [],
+  "last_scanned_id": 102958,
+  "pending": [
+    {
+      "id": 102958,
+      "source_post_url": "https://t.me/jirum/102958",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/E6Jbi5y",
+      "source_text": "☆특가 13,300원\n포트메리온 스포드 크리스마스 트리머그 기프트 세트, 혼합색상, 1세트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/E6Jbi5y\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T01:37:45+00:00",
+      "title": "포트메리온 스포드 크리스마스 트리머그 기프트 세트, 혼합색상, 1세트",
+      "sale_price_krw": 13300
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5502,7 +5512,7 @@
       "run_id": "50563902191"
     }
   },
-  "skipped_non_coupang": 4469,
+  "skipped_non_coupang": 4472,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
