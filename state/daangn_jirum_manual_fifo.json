@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103058,
-  "pending": [
-    {
-      "id": 103058,
-      "source_post_url": "https://t.me/jirum/103058",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cdGEPdR",
-      "source_text": "쟌슨빌 부대찌개 500g 3팩+김치볶음밥1팩 +라면사리1봉\n☆특가 [어미새/롯데온] 13,530원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cdGEPdR\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T07:26:27+00:00",
-      "title": "쟌슨빌 부대찌개 500g 3팩+김치볶음밥1팩 +라면사리1봉",
-      "sale_price_krw": 13530,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RDx1NrOmA2TMbO3X_d63lh_m45KhU4V6uje8gjSC_UizFW4WbcQiS1ldI0jRJVmnlgrSzONcOb0AT6KCLUjA_HeM3D4g0pwhejlM7_fcQLGsE81OlumGfEibof42yaTGdAPnT4qiHpAy_BLZwPQ8Y1FqFDCXTJXS0YunyY99Y7VJjts8hcZcpQ2GIe5_ezTBanmUvfPKozQFX7xe4yYPaSYBihO-pkDQLq2mixCzkSer7TG63Oi5QA3CXqRXqE8eZ_4ROvvUpDTlPed8nS2YWHeiDs7cc0faveZAX4_SFSu6IHY3X_F5TlNuqZzizIxu9sHm_iwQ1biJjt-IV4-ccg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8477,6 +8465,13 @@
       "source_post_url": "https://t.me/jirum/103055",
       "source_title": "무뼈닭발 직화구이 200g 3팩 외 돼지막창/곱창 직화구이",
       "at": "2026-12-20T07:03:26.246253+00:00",
+      "attempts": 1
+    },
+    "103058": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103058",
+      "source_title": "쟌슨빌 부대찌개 500g 3팩+김치볶음밥1팩 +라면사리1봉",
+      "at": "2026-12-20T07:27:29.519000+00:00",
       "attempts": 1
     }
   },
