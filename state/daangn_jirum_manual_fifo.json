@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102950,
-  "pending": [
-    {
-      "id": 102950,
-      "source_post_url": "https://t.me/jirum/102950",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/X7ocCU6",
-      "source_text": "9,940원 (아카라이브)\n국내산 파김치 1kg\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/X7ocCU6\n📋 실시간 핫딜\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T01:14:33+00:00",
-      "title": "국내산 파김치 1kg",
-      "sale_price_krw": 9940,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Ywq4ge7KH1zd4TCAoEIF92Xmp1A2FlIREgrYrek7PZGkzGbBZJNaQeqLy9c53SwzfyZF3zpaEXdaLZElm0ZfreWQ5DP60bZINxx5AVS0sm_zbsMFXMh8_4C8HTGKeVlCOrfHvvg7h3t_CQckFpfZH6njJnNOJInz8Yn0tWNqB1mrz7Y2G4ugL7ZWe9LLzhkrrGB9GqtXB0KV22frGIRc4ZlyIDiFC4w56BPzbbScf46U0XliDdhEvJAf5mhsCPx4IaVu4iOUV25wSD1FyQ71fjAOamMnBpqgRkywjI89MS4BfJsbfitwoych-jba1KipFYP34_EOj_Jx4E0QC_nbyg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7962,6 +7950,13 @@
       "source_post_url": "https://t.me/jirum/102946",
       "source_title": "나랑드사이다 제로 파인애플 오리지널 그린애플 345ml 24개",
       "at": "2026-12-20T01:14:50.582151+00:00",
+      "attempts": 1
+    },
+    "102950": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102950",
+      "source_title": "국내산 파김치 1kg",
+      "at": "2026-12-20T01:16:41.717866+00:00",
       "attempts": 1
     }
   },
