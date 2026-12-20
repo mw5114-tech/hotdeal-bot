@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102958,
-  "pending": [],
+  "last_scanned_id": 102961,
+  "pending": [
+    {
+      "id": 102960,
+      "source_post_url": "https://t.me/jirum/102960",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2S5uHhh",
+      "source_text": "☆특가 [뽐뿌/롯데온] 68,920원\n테라브레스 후레쉬 브레스 오랄린스 마일드 민트 473ml6통\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2S5uHhh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-20T01:41:31+00:00",
+      "title": "☆특가 [뽐뿌/롯데온]",
+      "sale_price_krw": 68920,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/o4VGb6a9lty-mo3yj2SV5UP7Ei3CoyjcwnblBBnK7IAsz1bkdbMAsNgIn2U5-goljptaP_V4oCJ8nvAbZkhh82kgFA6Slh2_DwSI1S7XfTHRljYWIlpB5mGqImj-jYKgj-3Cx_SsJ2FhochLU-TSk6vgNqYbAN8J4FCoA1BnHUyreJxQcrIJKeHtPxX-WoN7LKes4PSNN41DfX-2u24BrfVuroBSGWA-ho55AgWtqEzbsN0wB1bcXP4Db9iTPPnPtR0uC6jWLFFJUmYmOGGfapiFO_okrWdRWxvhZNK5hjqeuBe4XWZV6pYtknsu31eSHVEQQyfuT_AXfc5r7TbD1A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5512,7 +5524,7 @@
       "run_id": "50565995536"
     }
   },
-  "skipped_non_coupang": 4472,
+  "skipped_non_coupang": 4474,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
