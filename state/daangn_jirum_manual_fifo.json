@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103129,
-  "pending": [],
+  "last_scanned_id": 103131,
+  "pending": [
+    {
+      "id": 103129,
+      "source_post_url": "https://t.me/jirum/103129",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NoR8Y7h",
+      "source_text": "9,790원 👍대박\n이클립스 인텐스민트 캔디, 34g, 8개\n[쿠팡] (31.0% 할인)\n📌 가격 현황\n- 정상가: 14,188원\n- 할인: 4,398원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NoR8Y7h\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T10:53:57+00:00",
+      "title": "이클립스 인텐스민트 캔디, 34g, 8개",
+      "sale_price_krw": 9790,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797764503,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9725905423",
+          "item_id": "29104968302",
+          "vendor_item_id": "92932677829"
+        },
+        "run_id": "50615992847"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5992,7 +6015,7 @@
       "run_id": "50615868594"
     }
   },
-  "skipped_non_coupang": 4543,
+  "skipped_non_coupang": 4545,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8883,28 +8906,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 103129,
-      "source_post_url": "https://t.me/jirum/103129",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NoR8Y7h",
-      "source_text": "9,790원 👍대박\n이클립스 인텐스민트 캔디, 34g, 8개\n[쿠팡] (31.0% 할인)\n📌 가격 현황\n- 정상가: 14,188원\n- 할인: 4,398원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NoR8Y7h\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T10:53:57+00:00",
-      "title": "이클립스 인텐스민트 캔디, 34g, 8개",
-      "sale_price_krw": 9790,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797764503,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9725905423",
-          "item_id": "29104968302",
-          "vendor_item_id": "92932677829"
-        },
-        "run_id": "50615992847"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
