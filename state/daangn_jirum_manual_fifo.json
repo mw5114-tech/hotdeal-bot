@@ -25,7 +25,12 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/oWNGPV_bvgupJ-to6XG6_d036yS5l1GuLeVi5rwCGI-CIA5oZ-L7t6tpZFvUvPpuJ88hnC5P0FeK1FLr72iLgDHqrOkSYtnPsnQbq6bsufpp-8fj6y7DlK_mmj7-RDgvGlTCYrqdXSD9h2lg41Zni7E-n2gedhfPFP2rWsm24dUrraxh41GFf-8YDvEwb65qC8Bu-RXhHuqwKaPQKQA76XNG0l2EDRxpggg_edu_F3VK76lzBdn3dg4HvMz4pAvc60CFlBkI1207ftYozbpEzwBG2o9j33Xxfv7fgardXlebM8is_xP3d6e9LEmb1-ZWaTpbfFhJENHGBqaNGCg8FA.jpg"
     }
   ],
-  "in_flight": null,
+  "in_flight": {
+    "id": 103283,
+    "status": "CLAIMED",
+    "run_id": "50693868454",
+    "at": "2026-12-20T23:20:56.876482+00:00"
+  },
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
