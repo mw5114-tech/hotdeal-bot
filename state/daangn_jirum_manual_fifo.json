@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103124,
-  "pending": [],
+  "last_scanned_id": 103127,
+  "pending": [
+    {
+      "id": 103126,
+      "source_post_url": "https://t.me/jirum/103126",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DTGpYVz",
+      "source_text": "11,870원 ☆특가\n가그린 검가드 오리지널 750ml 2개\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DTGpYVz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-20T10:49:30+00:00",
+      "title": "11,870원 ☆특가",
+      "sale_price_krw": 11870,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/RGbxBMDHU708N3LFfc6KJoUDP3isxzx5FsvNam1IV0bYBp6G_9tUzNQDBIdy_NrwJrDRO9wAU0srYog2ZTsWnZ6cesAUj2eGYVIRvNoeCKdoBJEvytTtbS0aS25vedL9wglKZW4s9NbMHoLp_xtyk2MefaB7I0mR9yUKIDVESeMvnb0DnuzV7jspQrm9vzdYKDmQk3AtwuLDrJiTkGRsjciLmHSAUE_DqN9CyYsZHJqtfIq1SrxibRgzbDZoSkU59HTR0gLZLIFzFCeUcAwhziRB6mc2xLx3z3y9FNOedZDMInkbSduRQyiFAEkBHooykbEZdpOL6pQ3VlaN7bRzog.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5982,7 +5994,7 @@
       "run_id": "50614059998"
     }
   },
-  "skipped_non_coupang": 4541,
+  "skipped_non_coupang": 4543,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
