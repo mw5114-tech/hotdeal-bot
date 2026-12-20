@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103045,
-  "pending": [
-    {
-      "id": 103041,
-      "source_post_url": "https://t.me/jirum/103041",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ncJ47W3",
-      "source_text": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개\n☆특가 [쿠팡] 26,320원 (21.0% 할인)\n📌 가격 현황\n- 정상가: 33,316원\n- 할인: 6,996원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ncJ47W3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T06:10:04+00:00",
-      "title": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개",
-      "sale_price_krw": 26320,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797747474,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7912980162",
-          "item_id": "13213604566",
-          "vendor_item_id": "70372743056"
-        },
-        "run_id": "50589732366"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103041,
-    "status": "CLAIMED",
-    "run_id": "50590334162",
-    "at": "2026-12-20T06:18:19.652700+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5738,6 +5710,16 @@
       "vendor_item_id": "96161532001",
       "at": "2026-12-20T06:10:39.644464+00:00",
       "run_id": "50589608313"
+    },
+    "103041": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD-%EA%B0%95%EC%95%84%EC%A7%80-%EA%B8%B0%EB%8A%A5%EC%84%B1-%EC%82%AC%EB%A3%8C-%EB%8B%AD-34kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-P1XGEDKA?from=write",
+      "posted_at_utc": "2026-12-20T06:10:04+00:00",
+      "product_id": "7912980162",
+      "item_id": "13213604566",
+      "vendor_item_id": "70372743056",
+      "at": "2026-12-20T06:18:37.608371+00:00",
+      "run_id": "50590334162"
     }
   },
   "skipped_non_coupang": 4508,
