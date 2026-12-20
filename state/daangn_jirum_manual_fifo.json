@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103048,
-  "pending": [
-    {
-      "id": 103047,
-      "source_post_url": "https://t.me/jirum/103047",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pbuMaFB",
-      "source_text": "바르온 소갈비탕 600g 4팩\n☆특가 [딜바다/옥션] 17,900원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pbuMaFB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T06:20:33+00:00",
-      "title": "바르온 소갈비탕 600g 4팩",
-      "sale_price_krw": 17900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/hhPslGVVCGBHxpnQG2jgmyjFvscPqTsxeBPV5X-Sn6-bshUeG7NLcZV04b4SNHVTcKLVkPDlh11YRizBR6NmwCbS86erYeIrIiekB9jAYgM1LsYQoMfUoGO9aM5W9kXk76bnbqhLdgbUFCYb6U46wtLNsW1NqsEkGaFl-qUw2sWM8LcERQ7s_it4hVI0km8-VJeuuVQVM9jmo17FXYGkvzqdBUK2yarSC6KBTlNIYmcFMbkQrs6FHOfn-ZooYJvhSrN0C8TJSjHCOxselByL6MeoM3V8TAXXPB8MucKBwy0XAKIQegPmL8qb6vTlRdtB0q21r9O8fbAVVJSF_Xw0Jw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8406,6 +8394,13 @@
       "source_post_url": "https://t.me/jirum/103040",
       "source_title": "순대내장 모둠 2.5kg",
       "at": "2026-12-20T06:10:42.452314+00:00",
+      "attempts": 1
+    },
+    "103047": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103047",
+      "source_title": "바르온 소갈비탕 600g 4팩",
+      "at": "2026-12-20T06:21:25.619841+00:00",
       "attempts": 1
     }
   },
