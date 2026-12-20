@@ -3,17 +3,6 @@
   "last_scanned_id": 103015,
   "pending": [
     {
-      "id": 103012,
-      "source_message_id": 103012,
-      "source_post_url": "https://t.me/jirum/103012",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vArk8rM",
-      "title": "QCY HT10 에일리 버즈 프로 플러스 세미 인이어 ANC 블루투스 이어폰",
-      "source_text": "QCY HT10 에일리 버즈 프로 플러스 세미 인이어 ANC 블루투스 이어폰\n☆특가 [FM코리아/쿠팡] 15,250원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vArk8rM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15250,
-      "posted_at_utc": "2026-12-20T04:13:31+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103014,
       "source_message_id": 103014,
       "source_post_url": "https://t.me/jirum/103014",
@@ -13285,6 +13274,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-20T04:14:47.855275+00:00"
+    },
+    "103012": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-20T04:21:12.115071+00:00"
     }
   },
   "in_flight": null,
