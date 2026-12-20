@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103247,
+  "last_scanned_id": 103251,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -6332,7 +6332,7 @@
       "run_id": "50649224992"
     }
   },
-  "skipped_non_coupang": 4608,
+  "skipped_non_coupang": 4611,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -9296,6 +9296,12 @@
       "source_title": "19,660원 ☆특가",
       "at": "2026-12-20T16:02:03.055959+00:00",
       "attempts": 1
+    },
+    "103251": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103251",
+      "source_title": "이디야 커피 세트메뉴 32%",
+      "at": "2026-12-20T17:18:08.187651+00:00"
     }
   },
   "single_test_repost_20261103": {
