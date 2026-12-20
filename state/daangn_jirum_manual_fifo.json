@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103016,
-  "pending": [
-    {
-      "id": 103016,
-      "source_post_url": "https://t.me/jirum/103016",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/43GgLV4",
-      "source_text": "크리스마스 트리 산타 스노우볼 무드등 14.9cm\n☆특가 [쿠팡] 5,690원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/43GgLV4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T04:19:12+00:00",
-      "title": "크리스마스 트리 산타 스노우볼 무드등 14.9cm",
-      "sale_price_krw": 5690
-    }
-  ],
-  "in_flight": {
-    "id": 103016,
-    "status": "CLAIMED",
-    "run_id": "50580164163",
-    "at": "2026-12-20T04:21:29.632266+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5665,6 +5650,16 @@
       "vendor_item_id": "95431525990",
       "at": "2026-12-20T04:11:43.534689+00:00",
       "run_id": "50579349727"
+    },
+    "103016": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%9B%8C%ED%84%B0%EB%B3%BC-%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%B3%BC-%EB%AC%B4%EB%93%9C%EB%93%B1-%EC%9E%A5%EC%8B%9D-%ED%8A%B8%EB%A6%AC-%EC%82%B0%ED%83%80-%EA%B3%B0%EB%8F%8C%EC%9D%B4-%EC%84%A0%EB%AC%BC-40%ED%95%A0%EC%9D%B8-dzrmzopd?from=write",
+      "posted_at_utc": "2026-12-20T04:19:12+00:00",
+      "product_id": "7562860708",
+      "item_id": "23343513684",
+      "vendor_item_id": "90374940274",
+      "at": "2026-12-20T04:21:51.197292+00:00",
+      "run_id": "50580164163"
     }
   },
   "skipped_non_coupang": 4499,
