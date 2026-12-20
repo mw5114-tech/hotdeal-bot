@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103092,
+  "last_scanned_id": 103094,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -5872,7 +5872,7 @@
       "run_id": "50605242184"
     }
   },
-  "skipped_non_coupang": 4531,
+  "skipped_non_coupang": 4532,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8616,6 +8616,12 @@
       "source_post_url": "https://t.me/jirum/103092",
       "source_title": "아디다스 이지 부스트 350 V2 운동화 EF2905",
       "at": "2026-12-20T09:12:27.604840+00:00"
+    },
+    "103093": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103093",
+      "source_title": "약 7.9만원 ☆특가",
+      "at": "2026-12-20T09:16:25.677597+00:00"
     }
   },
   "single_test_repost_20261103": {
