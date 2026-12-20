@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102972,
-  "pending": [
-    {
-      "id": 102972,
-      "source_post_url": "https://t.me/jirum/102972",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yJgWat2",
-      "source_text": "☆특가 [어미새/롯데온] 126,220원\n어그 털슬리퍼 타스만2 126,220원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yJgWat2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T01:53:25+00:00",
-      "title": "☆특가 [어미새/롯데온]",
-      "sale_price_krw": 126220,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TWLaChJOvmb4j6ZeBc7Ui-k3insn-RBbS4EqmV5E2yYJqIBPCRjPd-pGW1tMe4esQZtnsfICWMugsvQZVzr42cTGsVkJj_IiPHvzUnkQU3aHskXamVbHaUra4COISURUtx1eFtiRZKKtd0CiQX7rHwJXUxN8xOqZa6VjIhDy2PJPZs6JRmXlzVS5x-eg5GFfFwOeMeqcQCbE09TEM1azgV4qHQVBEg-OVpVrVo3RyJBl19aEgQbIvw4pk1yy1wf95nnYqogtEXwnuVxMYvYx6ZKI_uQZfS9IjlVSxUBC7NmJ9gPi4uybBsZq_jfxkszAGYuGLxZGWTvKWysO5bLOpQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8034,6 +8022,13 @@
       "source_post_url": "https://t.me/jirum/102969",
       "source_title": "☆특가 [FM코리아/11번가]",
       "at": "2026-12-20T01:54:37.732322+00:00",
+      "attempts": 1
+    },
+    "102972": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102972",
+      "source_title": "☆특가 [어미새/롯데온]",
+      "at": "2026-12-20T01:54:40.539990+00:00",
       "attempts": 1
     }
   },
