@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103006,
-  "pending": [],
+  "last_scanned_id": 103008,
+  "pending": [
+    {
+      "id": 103007,
+      "source_post_url": "https://t.me/jirum/103007",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6Kx222d",
+      "source_text": "☆특가 [어미새/쿠팡] 12,920원\n) 벨킨 부스트차지 45W\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6Kx222d\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T03:39:26+00:00",
+      "title": "☆특가 [어미새/쿠팡]",
+      "sale_price_krw": 12920,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/fGee3vkrJaPDQuq_r7iuzfyZNZc6yTdlp_nWg_g776NHLe3ajInTxWE3Dit9Uc6NcU8P2qAGE66R9PlA53r1dVYMfdb9aqfZq0G_wu_QPE0aivdbKMNRHda8WuAx1VDeP7GULZUzCLhX0w5HTk2bZv2Pd697Tki7tPG3IKi8XLWBJy2IZiffP5x0GeW7KDZj4IEAA2RupXFrjm_2tKpgKPrAskjsR-ZAew5Wl16DvO9sFFsuDNThi8f2HeMLwRIgfc1mHKDxMMXicnwIFvSzRRvMJMsDNzUHxBvCegvkCjXVpk9FtgprPonhxhF0NFc5A84CKFg0fIyPUI_-p6ACPg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5632,7 +5644,7 @@
       "run_id": "50575675081"
     }
   },
-  "skipped_non_coupang": 4495,
+  "skipped_non_coupang": 4496,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
