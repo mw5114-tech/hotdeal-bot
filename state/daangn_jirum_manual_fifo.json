@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103153,
-  "pending": [
-    {
-      "id": 103152,
-      "source_post_url": "https://t.me/jirum/103152",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sJV2AN4",
-      "source_text": "16,740원 ☆특가\n다홍베이커리 에그타르트 8개입\n[더쿠/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sJV2AN4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T12:02:26+00:00",
-      "title": "16,740원 ☆특가",
-      "sale_price_krw": 16740,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/bQCaY6lnZu8bkzp1HELxLG4WEQlByLTudX-nzRIe7kq46ZwRgFqJQ8wZkxMIrMJh8qK0Fso39fjp0NggQHSkNK25IQw5IMiKJcMDU6-VAdTRudJqO43dC9_yt09PskQ9NDjXGuOVVYhXezXA4a-DELl0V9gz44S9BTKd58nASyFQzODAHrRhg8uy2s59z1gW7IwMBXHX16ZpILwlB9Ik9KvFnsMuTG7ROFlcr1n5I707KjpG9yv0DEbQp9pi5lNE1AFCWXDo9-Zpb9D2C6JJWgmXE9zjciu6Hc_7SX1xbhXeDSD7CBRehc3RmI1emvYqQPfy1A3wP7MZdrYTHUdSuw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8928,6 +8916,13 @@
       "source_post_url": "https://t.me/jirum/103141",
       "source_title": "15,550원 ☆특가",
       "at": "2026-12-20T11:26:46.727785+00:00",
+      "attempts": 1
+    },
+    "103152": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103152",
+      "source_title": "16,740원 ☆특가",
+      "at": "2026-12-20T12:04:06.139029+00:00",
       "attempts": 1
     }
   },
