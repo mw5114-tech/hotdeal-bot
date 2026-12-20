@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103053,
-  "pending": [
-    {
-      "id": 103053,
-      "source_post_url": "https://t.me/jirum/103053",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5PPPDY5",
-      "source_text": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 6개\n☆특가 [쿠팡] 12,960원 (24.8% 할인)\n📌 가격 현황\n- 정상가: 17,240원\n- 할인: 4,280원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5PPPDY5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T07:01:18+00:00",
-      "title": "카레여왕 망고 앤 바나나 달콤한맛, 108g, 6개",
-      "sale_price_krw": 12960
-    }
-  ],
-  "in_flight": {
-    "id": 103053,
-    "status": "CLAIMED",
-    "run_id": "50594183384",
-    "at": "2026-12-20T07:02:42.226906+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5765,6 +5750,16 @@
       "vendor_item_id": "85054583662",
       "at": "2026-12-20T06:23:24.437194+00:00",
       "run_id": "50590752378"
+    },
+    "103053": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B9%B4%EB%A0%88%EC%97%AC%EC%99%95-%EB%A7%9D%EA%B3%A0-%EC%95%A4-%EB%B0%94%EB%82%98%EB%82%98-%EB%8B%AC%EC%BD%A4%ED%95%9C%EB%A7%9B-108g-6%EA%B0%9C-25%ED%95%A0%EC%9D%B8-d7aer1qA?from=write",
+      "posted_at_utc": "2026-12-20T07:01:18+00:00",
+      "product_id": "6659184526",
+      "item_id": "19565485586",
+      "vendor_item_id": "86673366557",
+      "at": "2026-12-20T07:03:01.671453+00:00",
+      "run_id": "50594183384"
     }
   },
   "skipped_non_coupang": 4514,
