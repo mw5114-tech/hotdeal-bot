@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103044,
-  "pending": [],
+  "last_scanned_id": 103045,
+  "pending": [
+    {
+      "id": 103041,
+      "source_message_id": 103041,
+      "source_post_url": "https://t.me/jirum/103041",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ncJ47W3",
+      "title": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개",
+      "source_text": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개\n☆특가 [쿠팡] 26,320원 (21.0% 할인)\n📌 가격 현황\n- 정상가: 33,316원\n- 할인: 6,996원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ncJ47W3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 26320,
+      "posted_at_utc": "2026-12-20T06:10:04+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797747449,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7912980162",
+          "item_id": "13213604566",
+          "vendor_item_id": "70372743056"
+        },
+        "run_id": "50589608313"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -13384,29 +13408,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 103041,
-      "source_message_id": 103041,
-      "source_post_url": "https://t.me/jirum/103041",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ncJ47W3",
-      "title": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개",
-      "source_text": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개\n☆특가 [쿠팡] 26,320원 (21.0% 할인)\n📌 가격 현황\n- 정상가: 33,316원\n- 할인: 6,996원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ncJ47W3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26320,
-      "posted_at_utc": "2026-12-20T06:10:04+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797747449,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7912980162",
-          "item_id": "13213604566",
-          "vendor_item_id": "70372743056"
-        },
-        "run_id": "50589608313"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 103042,
       "source_message_id": 103042,
