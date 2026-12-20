@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103156,
-  "pending": [],
+  "last_scanned_id": 103157,
+  "pending": [
+    {
+      "id": 103156,
+      "source_post_url": "https://t.me/jirum/103156",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VPcBmbW",
+      "source_text": "6,970원 ☆특가\n서울우유치즈 까요까요 딸기 (냉장), 72.5g, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VPcBmbW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T12:14:28+00:00",
+      "title": "6,970원 ☆특가",
+      "sale_price_krw": 6970,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797769290,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "5058060338",
+          "item_id": "6826855771",
+          "vendor_item_id": "92047016399"
+        },
+        "run_id": "50623747782"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6062,7 +6085,7 @@
       "run_id": "50622433252"
     }
   },
-  "skipped_non_coupang": 4558,
+  "skipped_non_coupang": 4559,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8988,28 +9011,5 @@
     }
   },
   "archived_through_id": 100289,
-  "lowchart_deferred": [
-    {
-      "id": 103156,
-      "source_post_url": "https://t.me/jirum/103156",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VPcBmbW",
-      "source_text": "6,970원 ☆특가\n서울우유치즈 까요까요 딸기 (냉장), 72.5g, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VPcBmbW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T12:14:28+00:00",
-      "title": "6,970원 ☆특가",
-      "sale_price_krw": 6970,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797769290,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5058060338",
-          "item_id": "6826855771",
-          "vendor_item_id": "92047016399"
-        },
-        "run_id": "50623747782"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
