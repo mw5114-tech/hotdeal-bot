@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103132,
-  "pending": [
-    {
-      "id": 103132,
-      "source_post_url": "https://t.me/jirum/103132",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Zg5sLF5",
-      "source_text": "15,820원 ☆특가\n올바르고 반듯한 감자 모짜 찰핫도그 6개입 (냉동), 540g, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Zg5sLF5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T11:06:36+00:00",
-      "title": "15,820원 ☆특가",
-      "sale_price_krw": 15820
-    }
-  ],
-  "in_flight": {
-    "id": 103132,
-    "status": "CLAIMED",
-    "run_id": "50617147064",
-    "at": "2026-12-20T11:07:59.514441+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6015,6 +6000,16 @@
       "vendor_item_id": "92932677829",
       "at": "2026-12-20T11:02:32.606731+00:00",
       "run_id": "50616624480"
+    },
+    "103132": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%AC%EB%B0%94%EB%A5%B4%EA%B3%A0-%EB%B0%98%EB%93%AF%ED%95%9C-%EA%B0%90%EC%9E%90-%EB%AA%A8%EC%A7%9C-%EC%B0%B0%ED%95%AB%EB%8F%84%EA%B7%B8-6%EA%B0%9C%EC%9E%85-%EB%83%89%EB%8F%99-540g-35%ED%95%A0%EC%9D%B8-Povb47YA?from=write",
+      "posted_at_utc": "2026-12-20T11:06:36+00:00",
+      "product_id": "7549428858",
+      "item_id": "19920092585",
+      "vendor_item_id": "87019817801",
+      "at": "2026-12-20T11:08:19.862802+00:00",
+      "run_id": "50617147064"
     }
   },
   "skipped_non_coupang": 4545,
