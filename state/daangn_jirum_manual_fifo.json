@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103109,
-  "pending": [
-    {
-      "id": 103109,
-      "source_post_url": "https://t.me/jirum/103109",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sx4dL7p",
-      "source_text": "18,550원 👍대박\n비비고 도톰 동그랑땡 (냉동), 795g, 3개\n[쿠팡] (36.0% 할인)\n📌 가격 현황\n- 정상가: 28,984원\n- 할인: 10,434원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sx4dL7p\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T10:02:49+00:00",
-      "title": "비비고 도톰 동그랑땡 (냉동), 795g, 3개",
-      "sale_price_krw": 18550
-    }
-  ],
-  "in_flight": {
-    "id": 103109,
-    "status": "CLAIMED",
-    "run_id": "50611001003",
-    "at": "2026-12-20T10:04:28.245690+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5935,6 +5920,16 @@
       "vendor_item_id": "95462859492",
       "at": "2026-12-20T09:56:08.877961+00:00",
       "run_id": "50610157155"
+    },
+    "103109": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EB%8F%84%ED%86%B0-%EB%8F%99%EA%B7%B8%EB%9E%91%EB%95%A1-%EB%83%89%EB%8F%99-795g-3%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dYLyVyrP?from=write",
+      "posted_at_utc": "2026-12-20T10:02:49+00:00",
+      "product_id": "8275202951",
+      "item_id": "23883949993",
+      "vendor_item_id": "90906793054",
+      "at": "2026-12-20T10:04:47.196704+00:00",
+      "run_id": "50611001003"
     }
   },
   "skipped_non_coupang": 4538,
