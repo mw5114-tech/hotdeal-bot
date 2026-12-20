@@ -3,15 +3,6 @@
   "last_scanned_id": 103082,
   "pending": [
     {
-      "id": 103081,
-      "source_post_url": "https://t.me/jirum/103081",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NuWrCSC",
-      "source_text": "1,340원 👍대박\n국내산 시금치, 100g, 1개\n[쿠팡] (30.0% 할인)\n📌 가격 현황\n- 정상가: 1,914원\n- 할인: 574원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NuWrCSC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T08:44:35+00:00",
-      "title": "국내산 시금치, 100g, 1개",
-      "sale_price_krw": 1340
-    },
-    {
       "id": 103082,
       "source_post_url": "https://t.me/jirum/103082",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EcoJJRg",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9920
     }
   ],
-  "in_flight": {
-    "id": 103081,
-    "status": "CLAIMED",
-    "run_id": "50603544420",
-    "at": "2026-12-20T08:46:04.779375+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5864,6 +5850,16 @@
       "vendor_item_id": "71366428078",
       "at": "2026-12-20T08:45:02.806897+00:00",
       "run_id": "50603300865"
+    },
+    "103081": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B5%AD%EB%82%B4%EC%82%B0-%EC%8B%9C%EA%B8%88%EC%B9%98-100g-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dQzYnl7j?from=write",
+      "posted_at_utc": "2026-12-20T08:44:35+00:00",
+      "product_id": "6525861606",
+      "item_id": "14477151423",
+      "vendor_item_id": "81720427548",
+      "at": "2026-12-20T08:46:23.871573+00:00",
+      "run_id": "50603544420"
     }
   },
   "skipped_non_coupang": 4525,
