@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103251,
-  "pending": [],
+  "last_scanned_id": 103256,
+  "pending": [
+    {
+      "id": 103254,
+      "source_post_url": "https://t.me/jirum/103254",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5qpc8i6",
+      "source_text": "11,300원 ☆특가\n삼양 불닭볶음면 140g X 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5qpc8i6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T17:40:25+00:00",
+      "title": "11,300원 ☆특가",
+      "sale_price_krw": 11300,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/FCr6pi-FpcsZEv-TswzrYvTwDYUSLqW5lqajk8QeKobA2vI0WqMR9f7yQsyiB8OTDR8lROrQKK3xRLATs7yPphpEZ9J9i3oiNc2sqnHWaansTkzHGyHCiGNruhYDXybl4umwlTyN0SJipSi_VbV_KLIKiNpNHrs08qyF9Phsskdw9vbFqdIR8DvbOm_a56Jd4M4479cxiCI-QC6d_Y_y6984QLy7FJ-VYc_oYUcF9ISB6NJu8PrdS6Jf-Dl1QOt58SkMHCH_NU1nrzt3nbVmAp6bpGD7sxramhj86DYzbVwmZ3xKFkrbGGPqsgPxHUbHSAn_jjk0CEMVpd4T5y8aBw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2072,7 +2084,7 @@
       "run_id": "50649224992"
     }
   },
-  "skipped_non_coupang": 4611,
+  "skipped_non_coupang": 4614,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2917,6 +2929,12 @@
       "source_post_url": "https://t.me/jirum/103251",
       "source_title": "이디야 커피 세트메뉴 32%",
       "at": "2026-12-20T17:18:08.187651+00:00"
+    },
+    "103255": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103255",
+      "source_title": "최대 32% 할인 ☆특가",
+      "at": "2026-12-20T17:41:06.010153+00:00"
     }
   },
   "single_test_repost_20261103": {
