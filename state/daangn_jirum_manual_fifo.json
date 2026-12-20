@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103256,
-  "pending": [],
+  "last_scanned_id": 103258,
+  "pending": [
+    {
+      "id": 103258,
+      "source_post_url": "https://t.me/jirum/103258",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CcTnyEw",
+      "source_text": "3,220원 ☆특가\n오리온 포카칩 황치즈 60g 3개\n[어미새/쿠팡]\n📦 특가 바로가기\n1) 쿠팡 https://hotdeal-site.deal1.workers.dev/c/CcTnyEw\n2) 포카칩 오리온 황치즈 4개\nhttps://hotdeal-site.deal1.workers.dev/c/CcTnyEw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T20:48:25+00:00",
+      "title": "3,220원 ☆특가",
+      "sale_price_krw": 3220,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/g4CwVmRGdl65EtYPwMafv0LU6QMhxr8Vg4yOEXprH8K150MdCIBTJmCuX2sOuSx7MwH07bCpc34q4cTUYvjkfye7tsyqpRmKwnNVimpgXjOb0WYkIlMtzwrsdBV5HPpkitFjFivWSmogWGGQBBazwoqrp2PVWXKYnN3h9jxcPR-zBfw1maEYwP46UQGckK5FMWUnVVv9lrggMUZyaV_kOQ6p4TAulJ-6tKzrPr8DAG9tHviwkzEOSZOjQXPXjbffdCkEukcdo6493noAd8-JlaGIy6-tmmyxtPl0uED_l64BDuLzyzMqMgEfilQcjW4o7tHuH6z2nHG8imeCs8Dxrw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2082,7 +2094,7 @@
       "run_id": "50658137240"
     }
   },
-  "skipped_non_coupang": 4614,
+  "skipped_non_coupang": 4615,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
