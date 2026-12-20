@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103148,
-  "pending": [],
+  "last_scanned_id": 103151,
+  "pending": [
+    {
+      "id": 103150,
+      "source_post_url": "https://t.me/jirum/103150",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WEZkYaX",
+      "source_text": "449,770원 ☆특가\n필립스 에브니아 32M2N5800 4K IPS 모니터\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WEZkYaX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T12:01:26+00:00",
+      "title": "449,770원 ☆특가",
+      "sale_price_krw": 449770,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/TeBUOOfICuqr2i94kCQTn6Hny7TvS9GFjdFjATGVpfvUUq_jphFP9P8765wBSgXyeNJ1ZQa93XklsAMcK3iCNLLuJYfqcQqaC5oi7Sp1Ebs4cIXFXfgVcLeBp1TP8PvGSwo0Z-aZlA7CbSSyg8UO2iWhWgM3_8-i6j1zn42B2BxhP5Y15Jm1sOqeJOSJsSo3DbaTxlAVlA7lxwjaJK4aJ6z7dU8xkB1xuqFn7-OgKZtDfAQcai_WHtemqPFRDlcs7303BNdukGhETbnSm4-kUC1jP3D8fDA87HIDEQSIxn-VIhmpeJS5mUCxf4O40ysMg-2kCtXpxHVeRHrF77frtQ.jpg"
+    },
+    {
+      "id": 103151,
+      "source_post_url": "https://t.me/jirum/103151",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WSrTVRr",
+      "source_text": "17,950원 ☆특가\n후레쉬베리 딸기, 360g, 3개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WSrTVRr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T12:01:32+00:00",
+      "title": "17,950원 ☆특가",
+      "sale_price_krw": 17950,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Tx6OGCRoYbWHZJ551_iqgq3Hczfp9QSLNDRQKRWCEvlop4RyasvD_O-I_dfMHI_UKhs1X46e3VW7krPV2LG33mN8xKFknOzItH2DtucF7Ag98axihxHGrFu_wT7m8JzE8jTTnynNFYZE2xB7y1avM28WjVdo72yfbqm-KVcJWXu0CSeQzRUFj6BjMHaHfxsGD5-MWBh6qx_pLtN8rjxIUshlZ8p4e62EWyw-qyn328pdpTuWcJMEGUWv9fYDqiWtGu-YPTGOf2Is41HHiL5F14tug03uOTf-POmH15oB15_Znan09Z63eWaZ0AoIfhC_wXzFz_r5gClHEYSVieKCMQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6042,7 +6065,7 @@
       "run_id": "50620604054"
     }
   },
-  "skipped_non_coupang": 4554,
+  "skipped_non_coupang": 4555,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
