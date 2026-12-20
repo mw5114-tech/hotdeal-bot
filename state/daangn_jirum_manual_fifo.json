@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103045,
-  "pending": [
-    {
-      "id": 103042,
-      "source_post_url": "https://t.me/jirum/103042",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ojxuJ2B",
-      "source_text": "ANF 생후 4개월 이상 인도어 독 식스프리 건식사료, 양, 6kg, 1개\n☆특가 [쿠팡] 43,110원 (22.0% 할인)\n📌 가격 현황\n- 정상가: 55,269원\n- 할인: 12,159원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ojxuJ2B\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T06:12:08+00:00",
-      "title": "ANF 생후 4개월 이상 인도어 독 식스프리 건식사료, 양, 6kg, 1개",
-      "sale_price_krw": 43110,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797747578,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8502358478",
-          "item_id": "23393188074",
-          "vendor_item_id": "90420493962"
-        },
-        "run_id": "50589877677"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103042,
-    "status": "CLAIMED",
-    "run_id": "50590481163",
-    "at": "2026-12-20T06:20:03.068549+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5748,6 +5720,16 @@
       "vendor_item_id": "70372743056",
       "at": "2026-12-20T06:18:37.608371+00:00",
       "run_id": "50590334162"
+    },
+    "103042": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-ANF-%EC%83%9D%ED%9B%84-4%EA%B0%9C%EC%9B%94-%EC%9D%B4%EC%83%81-%EC%9D%B8%EB%8F%84%EC%96%B4-%EB%8F%85-%EC%8B%9D%EC%8A%A4%ED%94%84%EB%A6%AC-%EA%B1%B4%EC%8B%9D%EC%82%AC%EB%A3%8C-%EC%96%91-30%ED%95%A0%EC%9D%B8-Pmvn027d?from=write",
+      "posted_at_utc": "2026-12-20T06:12:08+00:00",
+      "product_id": "8502358478",
+      "item_id": "23393188074",
+      "vendor_item_id": "90420493962",
+      "at": "2026-12-20T06:20:22.316270+00:00",
+      "run_id": "50590481163"
     }
   },
   "skipped_non_coupang": 4508,
