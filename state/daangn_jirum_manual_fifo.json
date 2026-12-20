@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103040,
-  "pending": [
-    {
-      "id": 103040,
-      "source_post_url": "https://t.me/jirum/103040",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KLSNF9T",
-      "source_text": "순대내장 모둠 2.5kg\n☆특가 [FM코리아/롯데온] 7,340원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KLSNF9T\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T06:09:31+00:00",
-      "title": "순대내장 모둠 2.5kg",
-      "sale_price_krw": 7340,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/etKxHNIUgIcKwY2cWzmmMYuD0dxPwJ-tnPc42BlFb6rAgJ93EgRzqPIZLR8O5HAHMW8HB6Lbm6TbU8YFutrWyrm93zKxwTJFzDWE7ZsuAaRrIMdljZKP6ACVIArl-NxGbmmDOpV3zD7nFwxUbdyob0JtCckgtGV_uJTnfIxmmTivl89ABIFMfT50w3Br67vy8q_lI5WcPH_EP_JCJEHbGqJzfSEADkP2W2_P3IyjKvvZkxz--9YZSgBwKh19ShLFvWRaQUD6dtWhfAm5YcQ91JE7_Ydm7k3rzLie2HOkdP2t7NLaiyUqZVPf75d-HtX-4b_eRj1TzIe634AZtDaaqg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8379,6 +8367,13 @@
       "source_post_url": "https://t.me/jirum/103035",
       "source_title": "조공용 어그 우먼 타스만 2",
       "at": "2026-12-20T05:57:19.401345+00:00",
+      "attempts": 1
+    },
+    "103040": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103040",
+      "source_title": "순대내장 모둠 2.5kg",
+      "at": "2026-12-20T06:10:42.452314+00:00",
       "attempts": 1
     }
   },
