@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103258,
-  "pending": [
-    {
-      "id": 103258,
-      "source_post_url": "https://t.me/jirum/103258",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CcTnyEw",
-      "source_text": "3,220원 ☆특가\n오리온 포카칩 황치즈 60g 3개\n[어미새/쿠팡]\n📦 특가 바로가기\n1) 쿠팡 https://hotdeal-site.deal1.workers.dev/c/CcTnyEw\n2) 포카칩 오리온 황치즈 4개\nhttps://hotdeal-site.deal1.workers.dev/c/CcTnyEw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T20:48:25+00:00",
-      "title": "3,220원 ☆특가",
-      "sale_price_krw": 3220,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/g4CwVmRGdl65EtYPwMafv0LU6QMhxr8Vg4yOEXprH8K150MdCIBTJmCuX2sOuSx7MwH07bCpc34q4cTUYvjkfye7tsyqpRmKwnNVimpgXjOb0WYkIlMtzwrsdBV5HPpkitFjFivWSmogWGGQBBazwoqrp2PVWXKYnN3h9jxcPR-zBfw1maEYwP46UQGckK5FMWUnVVv9lrggMUZyaV_kOQ6p4TAulJ-6tKzrPr8DAG9tHviwkzEOSZOjQXPXjbffdCkEukcdo6493noAd8-JlaGIy6-tmmyxtPl0uED_l64BDuLzyzMqMgEfilQcjW4o7tHuH6z2nHG8imeCs8Dxrw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103258,
-    "status": "CLAIMED",
-    "run_id": "50678102831",
-    "at": "2026-12-20T20:49:29.404973+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2097,6 +2080,16 @@
       "vendor_item_id": "85068703542",
       "at": "2026-12-20T17:41:44.592971+00:00",
       "run_id": "50658137240"
+    },
+    "103258": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%B9%B4%EC%B9%A9-%EC%98%A4%EB%A6%AC%EC%98%A8-%ED%99%A9%EC%B9%98%EC%A6%88-60g-3%EA%B0%9C-40%ED%95%A0%EC%9D%B8-A6a0619j?from=write",
+      "posted_at_utc": "2026-12-20T20:48:25+00:00",
+      "product_id": "9702148649",
+      "item_id": "29028525542",
+      "vendor_item_id": "95956050826",
+      "at": "2026-12-20T20:49:49.616584+00:00",
+      "run_id": "50678102831"
     }
   },
   "skipped_non_coupang": 4615,
