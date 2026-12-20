@@ -3,15 +3,6 @@
   "last_scanned_id": 103080,
   "pending": [
     {
-      "id": 103079,
-      "source_post_url": "https://t.me/jirum/103079",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NRNe7b4",
-      "source_text": "3,600원 ☆특가\n몽쉘 생크림케이크 카카오, 12봉입, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NRNe7b4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T08:42:27+00:00",
-      "title": "3,600원 ☆특가",
-      "sale_price_krw": 3600
-    },
-    {
       "id": 103080,
       "source_post_url": "https://t.me/jirum/103080",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rEiNG2D",
@@ -21,12 +12,7 @@
       "sale_price_krw": 19940
     }
   ],
-  "in_flight": {
-    "id": 103079,
-    "status": "CLAIMED",
-    "run_id": "50603300865",
-    "at": "2026-12-20T08:44:12.904484+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5844,6 +5830,16 @@
       "vendor_item_id": "87791617179",
       "at": "2026-12-20T08:13:25.344472+00:00",
       "run_id": "50600462011"
+    },
+    "103079": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%BD%EC%89%98-%EC%83%9D%ED%81%AC%EB%A6%BC%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%B9%B4%EC%B9%B4%EC%98%A4-204g-3%EA%B0%9C-50%ED%95%A0%EC%9D%B8-PN26nrJP?from=write",
+      "posted_at_utc": "2026-12-20T08:42:27+00:00",
+      "product_id": "8290454136",
+      "item_id": "21358613513",
+      "vendor_item_id": "85917015256",
+      "at": "2026-12-20T08:44:31.472793+00:00",
+      "run_id": "50603300865"
     }
   },
   "skipped_non_coupang": 4525,
