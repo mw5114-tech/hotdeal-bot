@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103069,
-  "pending": [
-    {
-      "id": 103069,
-      "source_post_url": "https://t.me/jirum/103069",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cmHdhKN",
-      "source_text": "슈퍼포우 강아지 오래츄 라지 덴탈껌, 혼합맛\n☆특가 [쿠팡] 14,300원 (28.5% 할인)\n📌 가격 현황\n- 정상가: 20,000원\n- 할인: 5,700원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cmHdhKN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T08:05:14+00:00",
-      "title": "슈퍼포우 강아지 오래츄 라지 덴탈껌, 혼합맛",
-      "sale_price_krw": 14300,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797754351,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9345802429",
-          "item_id": "20720778675",
-          "vendor_item_id": "87791617179"
-        },
-        "run_id": "50599843347"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103069,
-    "status": "CLAIMED",
-    "run_id": "50600462011",
-    "at": "2026-12-20T08:13:05.833938+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5838,6 +5810,16 @@
       "vendor_item_id": "70131050391",
       "at": "2026-12-20T08:04:40.128439+00:00",
       "run_id": "50599659268"
+    },
+    "103069": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%88%ED%8D%BC%ED%8F%AC%EC%9A%B0-%EA%B0%95%EC%95%84%EC%A7%80-%EC%98%A4%EB%9E%98%EC%B8%84-%EB%9D%BC%EC%A7%80-%EB%8D%B4%ED%83%88%EA%BB%8C-%ED%98%BC%ED%95%A9%EB%A7%9B%EB%B8%94%EB%A3%A8%EB%B2%A0%EB%A6%AC%ED%81%AC%EB%9E%9C%EB%B2%A0%EB%A6%AC-30%ED%95%A0%EC%9D%B8-AL14WWJP?from=write",
+      "posted_at_utc": "2026-12-20T08:05:14+00:00",
+      "product_id": "9345802429",
+      "item_id": "20720778675",
+      "vendor_item_id": "87791617179",
+      "at": "2026-12-20T08:13:25.344472+00:00",
+      "run_id": "50600462011"
     }
   },
   "skipped_non_coupang": 4517,
