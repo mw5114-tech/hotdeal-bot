@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103048,
-  "pending": [],
+  "pending": [
+    {
+      "id": 103044,
+      "source_message_id": 103044,
+      "source_post_url": "https://t.me/jirum/103044",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CCuFfna",
+      "title": "롯데 아몬드 빼빼로 37g 8개",
+      "source_text": "롯데 아몬드 빼빼로 37g 8개\n☆특가 [쿠팡] 8,000원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CCuFfna\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8000,
+      "posted_at_utc": "2026-12-20T06:14:25+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797747724,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8349117",
+          "item_id": "11468646012",
+          "vendor_item_id": "85054583662"
+        },
+        "run_id": "50590048986"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -13400,31 +13424,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 103044,
-      "source_message_id": 103044,
-      "source_post_url": "https://t.me/jirum/103044",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CCuFfna",
-      "title": "롯데 아몬드 빼빼로 37g 8개",
-      "source_text": "롯데 아몬드 빼빼로 37g 8개\n☆특가 [쿠팡] 8,000원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CCuFfna\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8000,
-      "posted_at_utc": "2026-12-20T06:14:25+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797747724,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8349117",
-          "item_id": "11468646012",
-          "vendor_item_id": "85054583662"
-        },
-        "run_id": "50590048986"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
