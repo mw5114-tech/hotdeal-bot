@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103048,
-  "pending": [
-    {
-      "id": 103044,
-      "source_post_url": "https://t.me/jirum/103044",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CCuFfna",
-      "source_text": "롯데 아몬드 빼빼로 37g 8개\n☆특가 [쿠팡] 8,000원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CCuFfna\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T06:14:25+00:00",
-      "title": "롯데 아몬드 빼빼로 37g 8개",
-      "sale_price_krw": 8000,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797747756,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8349117",
-          "item_id": "11468646012",
-          "vendor_item_id": "85054583662"
-        },
-        "run_id": "50590048986"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103044,
-    "status": "CLAIMED",
-    "run_id": "50590752378",
-    "at": "2026-12-20T06:23:05.441806+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5768,6 +5740,16 @@
       "vendor_item_id": "86350326072",
       "at": "2026-12-20T06:22:13.295251+00:00",
       "run_id": "50590652665"
+    },
+    "103044": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%BC%EB%B9%BC%EB%A1%9C-%EC%95%84%EB%AA%AC%EB%93%9C-37g-3%EA%B0%9C-daD8mexP?from=write",
+      "posted_at_utc": "2026-12-20T06:14:25+00:00",
+      "product_id": "8349117",
+      "item_id": "11468646012",
+      "vendor_item_id": "85054583662",
+      "at": "2026-12-20T06:23:24.437194+00:00",
+      "run_id": "50590752378"
     }
   },
   "skipped_non_coupang": 4510,
