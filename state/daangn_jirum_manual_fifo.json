@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103224,
+  "last_scanned_id": 103227,
   "pending": [
     {
       "id": 103222,
@@ -13,6 +13,15 @@
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/EEOu5fhzKUmCLfrYwkVSgN9XPY0KvHa8VWpjc17Pzu4KCbGgLDeYOp_6d-WuQV9Uu3A0UO9SpVOhzIkmgsSdSgGEvxNU8irbfapuK8G2HXTNUCQifKxFIuZPtanKQelJCRIpL9bnBscaFbEeeV_GZZQxj8FnMj6pEJuieYudi0fQpoBNRnK-a3Z-sRWwy0Dt2XkAaYT1q6XI6tXXeCurflWjISKjDBmhP25KCpg-c1d-lYHFGGVU1xGysgvY25MNwow5phcr7AxVNnuPu0tgPr9z3H7mkSFfxtPLgohSea-xHGLwAlPswuFs9jY_0d6eilIHy-9X9I68amLmOlaVfA.jpg",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 103227,
+      "source_post_url": "https://t.me/jirum/103227",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FxuX2sm",
+      "source_text": "45,040원 ☆특가\n동원 리챔 오리지널 340g 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FxuX2sm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T15:49:35+00:00",
+      "title": "45,040원 ☆특가",
+      "sale_price_krw": 45040
     }
   ],
   "in_flight": null,
@@ -6175,7 +6184,7 @@
       "run_id": "50644461177"
     }
   },
-  "skipped_non_coupang": 4603,
+  "skipped_non_coupang": 4605,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
