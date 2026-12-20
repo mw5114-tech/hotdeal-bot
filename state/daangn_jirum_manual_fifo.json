@@ -3,15 +3,6 @@
   "last_scanned_id": 103247,
   "pending": [
     {
-      "id": 103246,
-      "source_post_url": "https://t.me/jirum/103246",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8AawXur",
-      "source_text": "1,680원 ☆특가\n오뚜기 초당옥수수 통조림 340g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8AawXur\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T16:17:22+00:00",
-      "title": "1,680원 ☆특가",
-      "sale_price_krw": 1680
-    },
-    {
       "id": 103247,
       "source_post_url": "https://t.me/jirum/103247",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pkmvaiD",
@@ -21,12 +12,7 @@
       "sale_price_krw": 9240
     }
   ],
-  "in_flight": {
-    "id": 103246,
-    "status": "CLAIMED",
-    "run_id": "50649224992",
-    "at": "2026-12-20T16:18:15.037781+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6334,6 +6320,16 @@
       "vendor_item_id": "83625219475",
       "at": "2026-12-20T16:16:42.115824+00:00",
       "run_id": "50649028795"
+    },
+    "103246": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%B4%88%EB%8B%B9%EC%98%A5%EC%88%98%EC%88%98-%ED%86%B5%EC%A1%B0%EB%A6%BC-340g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pk9EwqGj?from=write",
+      "posted_at_utc": "2026-12-20T16:17:22+00:00",
+      "product_id": "7038376532",
+      "item_id": "17397524398",
+      "vendor_item_id": "84566982379",
+      "at": "2026-12-20T16:18:35.429770+00:00",
+      "run_id": "50649224992"
     }
   },
   "skipped_non_coupang": 4608,
