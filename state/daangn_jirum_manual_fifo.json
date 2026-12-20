@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103055,
-  "pending": [
-    {
-      "id": 103055,
-      "source_post_url": "https://t.me/jirum/103055",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MpuccNA",
-      "source_text": "무뼈닭발 직화구이 200g 3팩 외 돼지막창/곱창 직화구이\n☆특가 [뽐뿌/롯데온] 14,970원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MpuccNA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T07:02:33+00:00",
-      "title": "무뼈닭발 직화구이 200g 3팩 외 돼지막창/곱창 직화구이",
-      "sale_price_krw": 14970,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/IGZIv2rjuNITg3XBuHpSdZ8-9W9f2H4KnX-I-44LoaETA5IH_be7ykr0W5q_ZXEvK4ARMQxvIz7H_kGwBP_YTN1UeYRYGGKkYkulKDq_jhjseiKIaVsMlnhAiIeSL01Yr0V1sCn2d_T-98NZ3jAsLy4Yi0Xv-qgOF-H89-SCk0MW1ctyNamzFeNz5C2uEWRW6C8fKD2uKbKoBYmX5UYnFF6Yc0O_1_wgjL4WYPetsUjsNNSIwp_XhkawU-Mn2yU26Js2U4iEO5Kid77DY-uelA4qJ1kNT9laWzhERgYJY-XjL61LFxU65xaE0iG9CqeT3HHVBTksXgktPo9AbMXycw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8450,6 +8438,13 @@
       "source_post_url": "https://t.me/jirum/103054",
       "source_title": "컬롬비아 인터체인지 3IN1 방수 자켓 WE6198 127,300원/무료",
       "at": "2026-12-20T07:03:24.150749+00:00",
+      "attempts": 1
+    },
+    "103055": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103055",
+      "source_title": "무뼈닭발 직화구이 200g 3팩 외 돼지막창/곱창 직화구이",
+      "at": "2026-12-20T07:03:26.246253+00:00",
       "attempts": 1
     }
   },
