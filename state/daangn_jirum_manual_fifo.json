@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102968,
-  "pending": [
-    {
-      "id": 102966,
-      "source_post_url": "https://t.me/jirum/102966",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FZaNYEU",
-      "source_text": "☆특가 [FM코리아/롯데온] 204,450원\n지누스 얼티마 에어 하이브리드 스프링 매트리스 (30cm/슈퍼싱글)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FZaNYEU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T01:51:28+00:00",
-      "title": "☆특가 [FM코리아/롯데온]",
-      "sale_price_krw": 204450,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/kAffNdOvU6J6zhRwJ3Mzbycu-HNsyZEncIABYE3Z--cUEOB8EKimX5g2vjHM34CxX2tFH3gO2KF_3CVKNHugDH8eyLKTWAKSFOZyxHQ9SuVgKIeYVHSo9-I78SG9gOTMysw6os7nSgYrS3p85e0iiknha2behp8mi_cOMZL-yBc3HRIpRt34Eo99VgcEhaeJMWd-aipgIqW_35d0ShQ9u77WXoKnE-MAgJKSoOAb8lSHzmMwsOD1Pk_MXvsluIp2j3muebwDOVuNAdfXIGCLS1PFkUGRsZ-xwS_EKnaMnliisr6od2J2fMe9pIxbajKyUbFMh5MNYVHVKymReA2zZQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8020,6 +8008,13 @@
       "source_post_url": "https://t.me/jirum/102963",
       "source_title": "☆특가 [뽐뿌/GS SHOP]",
       "at": "2026-12-20T01:48:03.470557+00:00",
+      "attempts": 1
+    },
+    "102966": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102966",
+      "source_title": "☆특가 [FM코리아/롯데온]",
+      "at": "2026-12-20T01:52:58.701197+00:00",
       "attempts": 1
     }
   },
