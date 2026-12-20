@@ -13373,7 +13373,12 @@
       "at": "2026-12-20T06:11:23.093770+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 103041,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "50590294592",
+    "at": "2026-12-20T06:18:01.224638+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
