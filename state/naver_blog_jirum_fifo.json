@@ -3,17 +3,6 @@
   "last_scanned_id": 103227,
   "pending": [
     {
-      "id": 103222,
-      "source_message_id": 103222,
-      "source_post_url": "https://t.me/jirum/103222",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3GiRTyD",
-      "title": "3,600원 ☆특가",
-      "source_text": "3,600원 ☆특가\n몽쉘 생크림케이크 카카오, 204g, 2개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3GiRTyD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-20T15:36:26+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 103227,
       "source_message_id": 103227,
       "source_post_url": "https://t.me/jirum/103227",
@@ -9670,6 +9659,10 @@
     "103215": {
       "url": "https://blog.naver.com/mw5114/224524424451",
       "at": "2026-12-20T15:34:47.783226+00:00"
+    },
+    "103222": {
+      "url": "https://blog.naver.com/mw5114/224524436200",
+      "at": "2026-12-20T15:52:30.684200+00:00"
     }
   },
   "skipped": {
@@ -13746,12 +13739,7 @@
       "at": "2026-12-20T15:35:21.003483+00:00"
     }
   },
-  "in_flight": {
-    "id": 103222,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50646309681",
-    "at": "2026-12-20T15:51:42.823893+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
