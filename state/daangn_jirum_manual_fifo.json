@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 102980,
-  "pending": [
-    {
-      "id": 102979,
-      "source_post_url": "https://t.me/jirum/102979",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SJiHS9a",
-      "source_text": "☆특가 [뽐뿌/롯데온] 247,230원\n경동나비엔 숙면매트 카본매트 EME500S-SP 싱글 (고정밴드 + 뉴패드 적용)\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SJiHS9a\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-20T02:18:29+00:00",
-      "title": "☆특가 [뽐뿌/롯데온]",
-      "sale_price_krw": 247230,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/alGw-Bcx2DUkT6nAOQNRxFxH54QJ5Ku7fhW6dejXlVj8k5uwARqu4MWee1qcGd6uw2gwGPAONEDRKoGwND3jCam57EmIQ1w9UFTojLZ64pIy-JsKCKhfbvLHH2qex_jCxHVONrI-bYZ7SkLu2lRySiq8Ex9fg6JByP0rGuELnGR3NZ-WqmcCATml6emw3p1Fb41WwlRaiLnAqFhBT7j8gTF6SSR36UriNURSw1tWrC2TRZ43-TRdf603Wo__u7RgSik76bPv742zVCyHP7jghvkC1S8INzMLr51el3m9NoyFbOBy5Yb9YkmEPyYpzJqgoXtTf4W5HR1SLWD8rtrOMQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8055,6 +8043,13 @@
       "source_post_url": "https://t.me/jirum/102978",
       "source_title": "☆특가 [뽐뿌/옥션]",
       "at": "2026-12-20T02:19:18.567312+00:00",
+      "attempts": 1
+    },
+    "102979": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/102979",
+      "source_title": "☆특가 [뽐뿌/롯데온]",
+      "at": "2026-12-20T02:19:23.426009+00:00",
       "attempts": 1
     }
   },
