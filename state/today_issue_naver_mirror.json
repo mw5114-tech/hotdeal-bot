@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "PN2Wl0JP",
-  "inflight": null,
+  "inflight": {
+    "id": "dDW132yP",
+    "previous_head": "PN2Wl0JP",
+    "run_id": "50605440444",
+    "claimed_at": "2026-12-20T09:06:49.713208+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
