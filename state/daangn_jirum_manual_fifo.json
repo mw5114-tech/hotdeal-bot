@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103001,
-  "pending": [
-    {
-      "id": 103001,
-      "source_post_url": "https://t.me/jirum/103001",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EmjXFjK",
-      "source_text": "☆특가 [FM코리아/쿠팡] 15,160원\n센소다인 멀티케어 치약 100g 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EmjXFjK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T03:12:30+00:00",
-      "title": "☆특가 [FM코리아/쿠팡]",
-      "sale_price_krw": 15160,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/mFowTHs2mN_MCQGm8ip9VVpp8T9Lw2rWjtWbSmlAS_-HOXiejNDZe49QY_3e2kYbZLRLYwtu1ZODVKyBnUFz99EyvHyADuDLmiM0wMJva7DRncoLNa9VLdoOcJknS5Id9dZJndKQ218Rtf66WyBTZ5U51fgqJ7eIu4Zez6QsuOGNeN1k_U5BsYX2ImfV9bdPzJHoSX7v4MxyZZZ5uZQp0T2vWKkWWa7AyRcHG1T4aTltMATwgPPQgpNQ8ym9sPEcqXBRYk_-8SNnxnq6kOAOmI9TUCY9Dj9Adu-tdipunTW0uT2pa8Xs0laUT7MiWpxrGTy2DKFsjQba7USrt7ZBag.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103001,
-    "status": "CLAIMED",
-    "run_id": "50574361344",
-    "at": "2026-12-20T03:14:39.435129+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5606,6 +5589,16 @@
       "item_id": "262629",
       "vendor_item_id": "3000195298",
       "at": "2026-12-20T03:14:18.508260+00:00",
+      "run_id": "50574361344"
+    },
+    "103001": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%BC%EC%86%8C%EB%8B%A4%EC%9D%B8-%EB%A9%80%ED%8B%B0%EC%BC%80%EC%96%B4-%EC%B9%98%EC%95%BD-100g-5%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dpYG1R0j?from=write",
+      "posted_at_utc": "2026-12-20T03:12:30+00:00",
+      "product_id": "7596180022",
+      "item_id": "2343417601",
+      "vendor_item_id": "95503603616",
+      "at": "2026-12-20T03:14:58.929155+00:00",
       "run_id": "50574361344"
     }
   },
