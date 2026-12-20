@@ -20,14 +20,19 @@ BOARD = "🔥 오늘의 핫딜"
 RESTORED_CAFE = "https://cafe.daangn.com/kupang-teuggaye"
 BUSAN_CAFE = "https://cafe.daangn.com/f97o44"
 BUSAN_BOARD = "🔥 오늘의 핫딜"
+SAGEONSAG_CAFE = "https://cafe.daangn.com/busan-sageonsag"
+SAGEONSAG_BOARD = "오늘의 핫딜"
 
 def target_for_cafe(base_url: str) -> tuple[str, str]:
     """Use a fixed, known Daangn-owned cafe; never allow arbitrary destinations."""
     import os
     parsed = urlsplit(base_url)
-    allowed = ("/f97o44",) if os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true" else (
-        "/i-gagyeog-mos-c", "/kupang-teuggaye",
-    )
+    mirror = os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") == "true"
+    busan = os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true"
+    if mirror and busan:
+        raise RuntimeError("DAANGN_CAFE_MODE_CONFLICT")
+    allowed = (("/busan-sageonsag",) if mirror else
+               ("/f97o44",) if busan else ("/i-gagyeog-mos-c", "/kupang-teuggaye"))
     if (parsed.scheme != "https" or parsed.hostname != "cafe.daangn.com"
             or parsed.port is not None or parsed.username is not None
             or parsed.password is not None or parsed.query or parsed.fragment
@@ -89,6 +94,11 @@ def open_editor_before_submit(page, target, prefix, result, *, timeout_error):
 def restored_board_label() -> str:
     """Exact board label observed on user's new cafe in a no-post probe."""
     import os
+    if os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") == "true":
+        label = os.getenv("DAANGN_CAFE_BOARD_LABEL")
+        if label != SAGEONSAG_BOARD:
+            raise RuntimeError("DAANGN_SAGEONSAG_BOARD_LABEL_UNVERIFIED")
+        return label
     if os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true":
         label = os.getenv("DAANGN_CAFE_BOARD_LABEL")
         if label != BUSAN_BOARD:
@@ -113,6 +123,12 @@ def restored_live_gate() -> bool:
         os.getenv("DAANGN_OFFICIAL_API_LINK_ENABLED") == "true",
         os.getenv("COUPANG_PARTNER_SUBID", "") == "",
     ))
+    if os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") == "true":
+        return (general
+                and os.getenv("DAANGN_BUSAN_CAFE_MODE") != "true"
+                and os.getenv("DAANGN_SAGEONSAG_OWNER_PERMISSION") == "true"
+                and os.getenv("DAANGN_CAFE_TARGET_URL") == SAGEONSAG_CAFE
+                and os.getenv("DAANGN_CAFE_BOARD_LABEL") == SAGEONSAG_BOARD)
     if os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true":
         return (general
                 and os.getenv("DAANGN_BUSAN_OWNER_PERMISSION") == "true"
@@ -271,10 +287,13 @@ def publish_one(article: dict, state_secret: str | None = None,
     from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 
     busan = os.getenv("DAANGN_BUSAN_CAFE_MODE") == "true"
-    if busan or os.getenv("DAANGN_CAFE_RESTORED") == "true":
+    mirror = os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") == "true"
+    if busan or mirror or os.getenv("DAANGN_CAFE_RESTORED") == "true":
         if not restored_live_gate():
             raise RuntimeError("DAANGN_CAFE_PARTNERS_PERMISSION_NOT_CONFIRMED")
-        expected_target = BUSAN_CAFE if busan else RESTORED_CAFE
+        expected_target = SAGEONSAG_CAFE if mirror else BUSAN_CAFE if busan else RESTORED_CAFE
+        if mirror and article.get("mirror_exact_assets") is not True:
+            raise RuntimeError("SAGEONSAG_EXACT_ORIGINAL_PAYLOAD_REQUIRED")
         if os.getenv("DAANGN_CAFE_TARGET_URL") != expected_target:
             raise RuntimeError("DAANGN_CAFE_RESTORED_TARGET_MISMATCH")
         if busan:
@@ -316,15 +335,21 @@ def publish_one(article: dict, state_secret: str | None = None,
                 # Use the actual Korean price-history graph for this exact SKU.
                 from gh_only.lowchart_chart_capture import capture_chart_image
                 from gh_only.lowchart_shared_bundle import local_verified_chart
-                chart = local_verified_chart(
-                    article.get("chart_identity"), article["image"].parent,
-                    article.get("source_id"),
-                )
-                if chart is None:
-                    chart = capture_chart_image(
-                        browser, article.get("chart_identity"), article["image"].parent,
+                if mirror:
+                    # No second Lowchart query or regenerated image.
+                    chart = article.get("chart_image")
+                    if chart is not None and not chart.is_file():
+                        raise RuntimeError("SAGEONSAG_ORIGINAL_CHART_MISSING")
+                else:
+                    chart = local_verified_chart(
+                        article.get("chart_identity"), article["image"].parent,
                         article.get("source_id"),
                     )
+                    if chart is None:
+                        chart = capture_chart_image(
+                            browser, article.get("chart_identity"), article["image"].parent,
+                            article.get("source_id"),
+                        )
                 article["chart_image"] = chart
                 result["chart_captured"] = chart is not None
                 result["chart_kind"] = ("lowchart_native_history_graph"
@@ -453,6 +478,8 @@ def publish_one(article: dict, state_secret: str | None = None,
                     int(html_max_length) if html_max_length
                     and html_max_length.isdecimal() else None
                 )
+                if mirror and max_length and len(original_title) > max_length:
+                    raise RuntimeError("SAGEONSAG_TITLE_LIMIT_WOULD_CHANGE_ORIGINAL")
                 post_title = (
                     fit_title_to_limit(original_title, max_length)
                     if max_length and len(original_title) > max_length
@@ -468,6 +495,8 @@ def publish_one(article: dict, state_secret: str | None = None,
                     "observed_length": len(observed_title),
                     "matched": observed_title == post_title,
                 }
+                if mirror and observed_title != post_title:
+                    raise RuntimeError("SAGEONSAG_TITLE_WOULD_CHANGE_ORIGINAL")
                 if observed_title != post_title:
                     # When React or a maxlength rule silently clips a title,
                     # derive the real limit from the observed prefix and retry
@@ -667,6 +696,8 @@ def publish_one(article: dict, state_secret: str | None = None,
                     if all((same_link, photo_visible, footer, title_ok, board_ok))
                     else "PUBLISHED_BUT_FORMAT_UNVERIFIED_DO_NOT_RETRY"
                 )
+                if result["status"] == "POST_PUBLISHED_AND_FORMAT_VERIFIED":
+                    result["published_title"] = post_title
             finally:
                 browser.close()
     except Exception as exc:

@@ -1961,6 +1961,14 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 store, source_id, run_id, outcome["post_url"]
             )
             published_receipts[source_id] = outcome["post_url"]
+            if os.getenv("DAANGN_SAGEONSAG_MIRROR_EXPORT") == "true" and not busan_cafe_mode():
+                try:
+                    from gh_only.sageonsag_mirror import export_verified
+                    export_verified(article, outcome, run_id)
+                except Exception as exc:
+                    # Mirror packaging must never interrupt the original cafe.
+                    print("::warning::SAGEONSAG_EXPORT_FAILED source_id=" +
+                          str(source_id) + " error=" + type(exc).__name__)
         print("JIRUM_MANUAL_PUBLISH " + json.dumps({
             "source_id": source_id, "status": outcome.get("status"),
             "post_url": outcome.get("post_url"),
