@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103166,
-  "pending": [
-    {
-      "id": 103166,
-      "source_post_url": "https://t.me/jirum/103166",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RSHNMMJ",
-      "source_text": "21,370원 👍대박\n하림 용가리치킨 (냉동), 850g, 3개\n[쿠팡] (33.0% 할인)\n📌 가격 현황\n- 정상가: 31,896원\n- 할인: 10,526원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RSHNMMJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T12:34:59+00:00",
-      "title": "하림 용가리치킨 (냉동), 850g, 3개",
-      "sale_price_krw": 21370
-    }
-  ],
-  "in_flight": {
-    "id": 103166,
-    "status": "CLAIMED",
-    "run_id": "50625926677",
-    "at": "2026-12-20T12:36:37.834381+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -6095,6 +6080,16 @@
       "vendor_item_id": "75597778744",
       "at": "2026-12-20T12:35:40.140583+00:00",
       "run_id": "50625791178"
+    },
+    "103166": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A6%BC-%EC%9A%A9%EA%B0%80%EB%A6%AC%EC%B9%98%ED%82%A8-%EB%83%89%EB%8F%99-850g-3%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PVpRrapj?from=write",
+      "posted_at_utc": "2026-12-20T12:34:59+00:00",
+      "product_id": "290174474",
+      "item_id": "19224734245",
+      "vendor_item_id": "86341404807",
+      "at": "2026-12-20T12:36:57.543329+00:00",
+      "run_id": "50625926677"
     }
   },
   "skipped_non_coupang": 4562,
