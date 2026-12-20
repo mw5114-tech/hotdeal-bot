@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103056,
-  "pending": [
-    {
-      "id": 103056,
-      "source_post_url": "https://t.me/jirum/103056",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GkUPXLP",
-      "source_text": "르크루제 1인밥 + 국 세트 + 쇼핑백 S, 주황, 밥그릇(1P) + 국그릇(1P) + 쇼핑백S(1P), 1세트\n🔥🔥🔥무지성 [쿠팡] 26,530원 (54.0% 할인)🔥🔥🔥\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 57,674원\n- 할인: 31,144원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GkUPXLP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T07:03:29+00:00",
-      "title": "르크루제 1인밥 + 국 세트 + 쇼핑백 S, 주황, 밥그릇(1P) + 국그릇(1P) + 쇼핑백S(1P), 1세트",
-      "sale_price_krw": 26530
-    }
-  ],
-  "in_flight": {
-    "id": 103056,
-    "status": "CLAIMED",
-    "run_id": "50594419141",
-    "at": "2026-12-20T07:05:19.401827+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5775,6 +5760,16 @@
       "vendor_item_id": "86673366557",
       "at": "2026-12-20T07:03:01.671453+00:00",
       "run_id": "50594183384"
+    },
+    "103056": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A5%B4%ED%81%AC%EB%A3%A8%EC%A0%9C-1%EC%9D%B8%EB%B0%A5-%EA%B5%AD-%EC%84%B8%ED%8A%B8-%EC%87%BC%ED%95%91%EB%B0%B1-S-%EC%A3%BC%ED%99%A9-%EB%B0%A5%EA%B7%B8%EB%A6%871-50%ED%95%A0%EC%9D%B8-AeeVXpxA?from=write",
+      "posted_at_utc": "2026-12-20T07:03:29+00:00",
+      "product_id": "9210945202",
+      "item_id": "27241680257",
+      "vendor_item_id": "94208651456",
+      "at": "2026-12-20T07:05:39.224772+00:00",
+      "run_id": "50594419141"
     }
   },
   "skipped_non_coupang": 4514,
