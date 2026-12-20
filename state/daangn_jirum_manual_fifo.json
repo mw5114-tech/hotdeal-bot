@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103002,
-  "pending": [
-    {
-      "id": 103002,
-      "source_post_url": "https://t.me/jirum/103002",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dSmtRSJ",
-      "source_text": "☆특가 [쿠팡] 9,720원\n일리윤 세라마이드 아토 로션 175ml 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dSmtRSJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T03:24:03+00:00",
-      "title": "☆특가 [쿠팡]",
-      "sale_price_krw": 9720
-    }
-  ],
-  "in_flight": {
-    "id": 103002,
-    "status": "CLAIMED",
-    "run_id": "50575442025",
-    "at": "2026-12-20T03:25:23.821290+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5615,6 +5600,16 @@
       "vendor_item_id": "95503603616",
       "at": "2026-12-20T03:14:58.929155+00:00",
       "run_id": "50574361344"
+    },
+    "103002": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%BC%EB%A6%AC%EC%9C%A4-%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C-%EC%95%84%ED%86%A0-%EB%A1%9C%EC%85%98-175ml-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-d7aN50aA?from=write",
+      "posted_at_utc": "2026-12-20T03:24:03+00:00",
+      "product_id": "9039379842",
+      "item_id": "29259390771",
+      "vendor_item_id": "96177273364",
+      "at": "2026-12-20T03:25:43.756939+00:00",
+      "run_id": "50575442025"
     }
   },
   "skipped_non_coupang": 4493,
