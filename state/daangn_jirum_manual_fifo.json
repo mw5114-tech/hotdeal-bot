@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 102990,
-  "pending": [],
+  "last_scanned_id": 102993,
+  "pending": [
+    {
+      "id": 102993,
+      "source_post_url": "https://t.me/jirum/102993",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/krK9DB5",
+      "source_text": "☆특가 [FM코리아/쿠팡] 11,590원\n비타500 이온킥 제로 이온음료 240ml 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/krK9DB5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-20T03:09:37+00:00",
+      "title": "☆특가 [FM코리아/쿠팡]",
+      "sale_price_krw": 11590,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/KTYi7KSljlgxaWKApZcNS44vHDkea42ACuQBD0lbnpQu1VC34fqiaNKC96tduoKq6aVIkofbjBwQ0Vu6iMcf_BaQtRNJfZU5bKrbt2Xg9R_yt6G26dihxelRrr_XkVyTpg6hK2q1ZMMEPZ1pQ8scLjT6Bww4-joCaEiDwOzSeRUMnNVSkIKcnYR8tGHOuE_gXwgXa2gjIjrs3jlIV0yMEDlHv42f4W3b2eNWLqdKv2WVlonERcqINokwwWquzthLy0ByblHFF0IVVFS47MxQKTsZjhy1NIicI2Kf6XAxT_c7GhWaUtPa7VliVqmcxNCSGciDR98btb6pk-lqmbwXqg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5562,7 +5574,7 @@
       "run_id": "50573212070"
     }
   },
-  "skipped_non_coupang": 4490,
+  "skipped_non_coupang": 4492,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
