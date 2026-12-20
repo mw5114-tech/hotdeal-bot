@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103280,
-  "pending": [
-    {
-      "id": 103280,
-      "source_message_id": 103280,
-      "source_post_url": "https://t.me/jirum/103280",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8egZ29u",
-      "title": "11,040원 ☆특가",
-      "source_text": "11,040원 ☆특가\n신선설농탕 450g + 양지고기 40g 세트 1~2인분 (냉동), 490g, 2세트\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8egZ29u\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11040,
-      "posted_at_utc": "2026-12-20T23:15:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9795,6 +9784,10 @@
     "103279": {
       "url": "https://blog.naver.com/mw5114/224524598150",
       "at": "2026-12-20T23:17:14.887381+00:00"
+    },
+    "103280": {
+      "url": "https://blog.naver.com/mw5114/224524599011",
+      "at": "2026-12-20T23:18:19.047425+00:00"
     }
   },
   "skipped": {
@@ -13898,12 +13891,7 @@
       "at": "2026-12-20T23:04:17.462262+00:00"
     }
   },
-  "in_flight": {
-    "id": 103280,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50693531901",
-    "at": "2026-12-20T23:17:30.103530+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
