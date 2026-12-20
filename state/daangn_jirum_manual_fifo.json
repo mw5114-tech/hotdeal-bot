@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103057,
-  "pending": [
-    {
-      "id": 103057,
-      "source_post_url": "https://t.me/jirum/103057",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LGKDMAv",
-      "source_text": "Sable 미니 크레페 치즈크림 맛, 20g, 10개\n☆특가 [쿠팡] 4,200원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LGKDMAv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-20T07:12:37+00:00",
-      "title": "Sable 미니 크레페 치즈크림 맛, 20g, 10개",
-      "sale_price_krw": 4200
-    }
-  ],
-  "in_flight": {
-    "id": 103057,
-    "status": "CLAIMED",
-    "run_id": "50595239045",
-    "at": "2026-12-20T07:14:08.257181+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5785,6 +5770,16 @@
       "vendor_item_id": "94208651456",
       "at": "2026-12-20T07:05:39.224772+00:00",
       "run_id": "50594419141"
+    },
+    "103057": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-Sable-%EB%AF%B8%EB%8B%88-%ED%81%AC%EB%A0%88%ED%8E%98-%EC%B9%98%EC%A6%88%ED%81%AC%EB%A6%BC-%EB%A7%9B-20g-10%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AL14zY0P?from=write",
+      "posted_at_utc": "2026-12-20T07:12:37+00:00",
+      "product_id": "9738722518",
+      "item_id": "29085791287",
+      "vendor_item_id": "96030957459",
+      "at": "2026-12-20T07:14:27.223023+00:00",
+      "run_id": "50595239045"
     }
   },
   "skipped_non_coupang": 4514,
