@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103215,
+  "last_scanned_id": 103218,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -6162,7 +6162,7 @@
       "run_id": "50644461177"
     }
   },
-  "skipped_non_coupang": 4598,
+  "skipped_non_coupang": 4600,
   "skipped_expired": {
     "100311": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -9093,6 +9093,12 @@
       "source_title": "21,420원 ☆특가",
       "at": "2026-12-20T15:33:41.525996+00:00",
       "attempts": 1
+    },
+    "103217": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103217",
+      "source_title": "과탄산소다 5kg / 베이킹소다 3kg+3kg",
+      "at": "2026-12-20T15:34:44.791986+00:00"
     }
   },
   "single_test_repost_20261103": {
