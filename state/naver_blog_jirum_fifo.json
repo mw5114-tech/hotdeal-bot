@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103272,
-  "pending": [
-    {
-      "id": 103272,
-      "source_message_id": 103272,
-      "source_post_url": "https://t.me/jirum/103272",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Q9MqtHH",
-      "title": "11,400원 ☆특가",
-      "source_text": "11,400원 ☆특가\n코코팜 화이트 요구르트, 340ml, 24개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Q9MqtHH\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11400,
-      "posted_at_utc": "2026-12-20T22:33:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9775,6 +9764,10 @@
     "103271": {
       "url": "https://blog.naver.com/mw5114/224524571446",
       "at": "2026-12-20T22:36:02.800202+00:00"
+    },
+    "103272": {
+      "url": "https://blog.naver.com/mw5114/224524572133",
+      "at": "2026-12-20T22:37:17.182717+00:00"
     }
   },
   "skipped": {
@@ -13873,12 +13866,7 @@
       "at": "2026-12-20T22:34:52.739821+00:00"
     }
   },
-  "in_flight": {
-    "id": 103272,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50689219077",
-    "at": "2026-12-20T22:36:27.944422+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
