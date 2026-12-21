@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103581,
-  "pending": [
-    {
-      "id": 103580,
-      "source_post_url": "https://t.me/jirum/103580",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sXPauPr",
-      "source_text": "12,900원 ☆특가\n스페인산 듀록 삼겹살 500g x 2팩\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sXPauPr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T11:10:27+00:00",
-      "title": "12,900원 ☆특가",
-      "sale_price_krw": 12900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ZALBrxHVUtSz4Rdc9_VwedG8i59QVDZsqOdp8qJvTRhD80vn-K_CIYGGw4wp4nCy48TO95f4R8GmDThrUSWthVKUOnIOC5npjsd7qhWVC1lmvfAmTd_kQDiwWXfCd1kPa2DqJYn3Rd5t7tXx3-dLbUXBzJHfUafhLn8TI1q2raa7WC1yB_-drEa0RP93wwkSOxXxWPlahEBfHOlFg_4Rrb7_YkRGCiVFTH6lR-Nl6FdX2bewevSnvmNmADdV2j7dHHidGlibifFhYb1QikHGctcrLMC6qlwNqTkcegwXnWpvH1SDzckxeaGxpeaPnSrvGfufJrl13EktT1fU6NU0XA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4564,6 +4552,13 @@
       "source_post_url": "https://t.me/jirum/103581",
       "source_title": "24,480원 ☆특가",
       "at": "2026-12-21T11:11:35.765963+00:00"
+    },
+    "103580": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103580",
+      "source_title": "12,900원 ☆특가",
+      "at": "2026-12-21T11:11:44.674610+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
