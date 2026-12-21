@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103325,
-  "pending": [
-    {
-      "id": 103325,
-      "source_message_id": 103325,
-      "source_post_url": "https://t.me/jirum/103325",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hzLSq9J",
-      "title": "20,880원 ☆특가",
-      "source_text": "20,880원 ☆특가\n연세두유 190ml 검은콩 24팩+호두 아몬드 24팩 세트\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hzLSq9J\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 20880,
-      "posted_at_utc": "2026-12-21T01:35:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -14029,6 +14018,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-21T01:36:44.753119+00:00"
+    },
+    "103325": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-21T01:36:50.384525+00:00"
     }
   },
   "in_flight": null,
