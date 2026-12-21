@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103460,
-  "pending": [
-    {
-      "id": 103460,
-      "source_post_url": "https://t.me/jirum/103460",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wA9ZkbP",
-      "source_text": "4,330원 ☆특가\n오뚜기 진라면 매운맛 용기 110 g, 6개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wA9ZkbP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:12:31+00:00",
-      "title": "4,330원 ☆특가",
-      "sale_price_krw": 4330,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/WDTQHXlyyIpwDqV_sMVYlUAJ83ljIIS4nGHDRBmDY5l34Eb0zEIf9aai5Svvrz9-647jevTqozAHGF73HD8N5jyjgPRuXH259St1IuN_RyAb0FYPdKNd-YvSNPLIBSTT1CqmkNV6LrsiJrOXgjfiXuaURCZtE-Gxnf66LPIJbvTGmSr4sExPz1WYX6sOt5sQVvLUMWfBeXdNqTi1nbVmtmAVQdWxHkZX4hiiIkDVnO5BZiL-KclGP11e03njP36n6cnzP7srup5IKXR8Dz4LqnwwCJ913YcMCj_l-4-_ef2HmwrBaNs8HDMGQcvMHuCdhxqUH7R-OFw9z0ILMuXpMw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4073,6 +4061,30 @@
           "vendor_item_id": "76526596432"
         },
         "run_id": "50741013895"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 103460,
+      "source_post_url": "https://t.me/jirum/103460",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wA9ZkbP",
+      "source_text": "4,330원 ☆특가\n오뚜기 진라면 매운맛 용기 110 g, 6개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wA9ZkbP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T06:12:31+00:00",
+      "title": "4,330원 ☆특가",
+      "sale_price_krw": 4330,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/WDTQHXlyyIpwDqV_sMVYlUAJ83ljIIS4nGHDRBmDY5l34Eb0zEIf9aai5Svvrz9-647jevTqozAHGF73HD8N5jyjgPRuXH259St1IuN_RyAb0FYPdKNd-YvSNPLIBSTT1CqmkNV6LrsiJrOXgjfiXuaURCZtE-Gxnf66LPIJbvTGmSr4sExPz1WYX6sOt5sQVvLUMWfBeXdNqTi1nbVmtmAVQdWxHkZX4hiiIkDVnO5BZiL-KclGP11e03njP36n6cnzP7srup5IKXR8Dz4LqnwwCJ913YcMCj_l-4-_ef2HmwrBaNs8HDMGQcvMHuCdhxqUH7R-OFw9z0ILMuXpMw.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797834006,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7235400784",
+          "item_id": "19081001416",
+          "vendor_item_id": "4102817672"
+        },
+        "run_id": "50741182590"
       },
       "photo_prepare_failure_count": 1
     }
