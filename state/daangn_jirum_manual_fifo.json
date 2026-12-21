@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103504,
-  "pending": [],
+  "pending": [
+    {
+      "id": 103502,
+      "source_post_url": "https://t.me/jirum/103502",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/emUt3od",
+      "source_text": "3,510원 ☆특가\n오뚜기 육개장 컵 104g, 6개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/emUt3od\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T07:41:34+00:00",
+      "title": "3,510원 ☆특가",
+      "sale_price_krw": 3510,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/gTr72GCiZqjS4JYWoX4LSPz7Ehr8a7nanJ5c5SV2hRO_x9aCUURgdKFXCOHQU8MSHVw8fH8eLxEYH4MMBo8YlL2MM5st6xRvAL4c1ElhpDd_L6Aoq38aR_5YkOlaYROgBDKqIPI3QhEmjdaB0DpMv_GHCFEwQLKp75Rl5ssqE2WzpV6PHptPTJ-XQPGxpAZBRLRLO_rT-yGU9IOc4jlTaLuZzX1NTdbnyZILa4mFDrvkuoJ-uqHtV6cQf_KzjOHrmsb7owt5JVNisOXbUnRF0d4hGV6y3KXlJ-761siYVcSKGhJoWa1MUSTWlpzt5Op4Ah1MzqraG8v7_sBTcP88fQ.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797839469,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "5649659198",
+          "item_id": "12257079482",
+          "vendor_item_id": "76526596432"
+        },
+        "run_id": "50753423236"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4323,30 +4348,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103502,
-      "source_post_url": "https://t.me/jirum/103502",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/emUt3od",
-      "source_text": "3,510원 ☆특가\n오뚜기 육개장 컵 104g, 6개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/emUt3od\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T07:41:34+00:00",
-      "title": "3,510원 ☆특가",
-      "sale_price_krw": 3510,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/gTr72GCiZqjS4JYWoX4LSPz7Ehr8a7nanJ5c5SV2hRO_x9aCUURgdKFXCOHQU8MSHVw8fH8eLxEYH4MMBo8YlL2MM5st6xRvAL4c1ElhpDd_L6Aoq38aR_5YkOlaYROgBDKqIPI3QhEmjdaB0DpMv_GHCFEwQLKp75Rl5ssqE2WzpV6PHptPTJ-XQPGxpAZBRLRLO_rT-yGU9IOc4jlTaLuZzX1NTdbnyZILa4mFDrvkuoJ-uqHtV6cQf_KzjOHrmsb7owt5JVNisOXbUnRF0d4hGV6y3KXlJ-761siYVcSKGhJoWa1MUSTWlpzt5Op4Ah1MzqraG8v7_sBTcP88fQ.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797839469,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5649659198",
-          "item_id": "12257079482",
-          "vendor_item_id": "76526596432"
-        },
-        "run_id": "50753423236"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
