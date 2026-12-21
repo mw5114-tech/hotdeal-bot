@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103631,
-  "pending": [],
+  "last_scanned_id": 103634,
+  "pending": [
+    {
+      "id": 103634,
+      "source_post_url": "https://t.me/jirum/103634",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WAfn8Vk",
+      "source_text": "11,500원 ☆특가\n하루온 발난로 발핫팩 2p, 50개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WAfn8Vk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T13:43:35+00:00",
+      "title": "11,500원 ☆특가",
+      "sale_price_krw": 11500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/NGuksli2hqQgofejGpQjTs3zaI1n-biPW9ttj1j3-nvJpfcKn55PLH5pZXrb_smTbQw-ZvmSDe7CqKxf7WnvF2hJnxFYU0yQcuqe3VnkVRmqFz9QVXCmqWBIW6Xx4BjwgRrxfEgJx9ZAJl9tJz-WmyQeV6vz9NTZMytBDxCPuIbs-uUddRVA_eZ7w7HG1XB9A4TDpXaPvHlGEn9KuSZXkonA9R2G4OkgxAR_AnNFuF_gWAi8c_4A17elT4-e7jwi9yprFBhSjGKy0hGhBYCuFm3m6vs9sigN8u0qHbNoTvGk94EBTrpvIzBfkqtrOcIUfwrzAuhSgO-bk7Ku36D9VA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3332,7 +3344,7 @@
       "run_id": "50805819394"
     }
   },
-  "skipped_non_coupang": 4767,
+  "skipped_non_coupang": 4769,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3368,6 +3380,13 @@
       "source_title": "6,270원 ☆특가",
       "posted_at_utc": "2026-12-21T09:49:21+00:00",
       "at": "2026-12-21T11:05:11.735401+00:00"
+    },
+    "103611": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/103611",
+      "source_title": "3,750원 ☆특가",
+      "posted_at_utc": "2026-12-21T12:37:57+00:00",
+      "at": "2026-12-21T13:44:15.282281+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -4888,28 +4907,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103611,
-      "source_post_url": "https://t.me/jirum/103611",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ofWanUT",
-      "source_text": "3,750원 ☆특가\n오뚜기 진짬뽕 130g, 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ofWanUT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T12:37:57+00:00",
-      "title": "3,750원 ☆특가",
-      "sale_price_krw": 3750,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797857492,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "964799",
-          "item_id": "122777483",
-          "vendor_item_id": "3005113483"
-        },
-        "run_id": "50803556586"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
