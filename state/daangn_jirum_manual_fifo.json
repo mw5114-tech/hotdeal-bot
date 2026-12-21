@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103410,
-  "pending": [
-    {
-      "id": 103410,
-      "source_post_url": "https://t.me/jirum/103410",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Yo6HR5G",
-      "source_text": "4,890원 ☆특가\n오리온 포카칩 오리지널, 66g, 5개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Yo6HR5G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T04:00:27+00:00",
-      "title": "4,890원 ☆특가",
-      "sale_price_krw": 4890,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jdagrT7NuNOifYUW_g2DgOSUtRksRER_4HP3n8qikYSwvsasZrRwamI6CloXnibmnEn5IiG92s84lpyQARuDCGHwCYJ6GYfdHC0ytK0I2Rf7V0wUz05L0_LxGsENzh1yrOZKortNtXwDD5hZgpu6nQHzXE-zNJquTru0z7XIwC1GVDlmAHqyl9Lb7b9Ypin5o7WdPsPq06sghEhuovATUfaNPgdyod7kTvxF_Jl67G8p4jYN7SYPHSOXJuskzpwdMyCY30kxHO4qAn0jAomDeTc5i4KonVLyZXEPP2KnfHgf2Y6i_6p0T126Y3g-U2Iclxmqnt0qW4509KzJo32kYA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3814,5 +3802,30 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 103410,
+      "source_post_url": "https://t.me/jirum/103410",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Yo6HR5G",
+      "source_text": "4,890원 ☆특가\n오리온 포카칩 오리지널, 66g, 5개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Yo6HR5G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T04:00:27+00:00",
+      "title": "4,890원 ☆특가",
+      "sale_price_krw": 4890,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/jdagrT7NuNOifYUW_g2DgOSUtRksRER_4HP3n8qikYSwvsasZrRwamI6CloXnibmnEn5IiG92s84lpyQARuDCGHwCYJ6GYfdHC0ytK0I2Rf7V0wUz05L0_LxGsENzh1yrOZKortNtXwDD5hZgpu6nQHzXE-zNJquTru0z7XIwC1GVDlmAHqyl9Lb7b9Ypin5o7WdPsPq06sghEhuovATUfaNPgdyod7kTvxF_Jl67G8p4jYN7SYPHSOXJuskzpwdMyCY30kxHO4qAn0jAomDeTc5i4KonVLyZXEPP2KnfHgf2Y6i_6p0T126Y3g-U2Iclxmqnt0qW4509KzJo32kYA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797826056,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "13288253",
+          "item_id": "262597955",
+          "vendor_item_id": "85129876157"
+        },
+        "run_id": "50725046511"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
