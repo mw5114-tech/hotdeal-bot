@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103544,
-  "pending": [
-    {
-      "id": 103543,
-      "source_post_url": "https://t.me/jirum/103543",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Jd7LJAd",
-      "source_text": "69,300원 ☆특가\n블랙야크 플로우 런 D 카본 트레일 러닝화\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Jd7LJAd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T09:35:35+00:00",
-      "title": "69,300원 ☆특가",
-      "sale_price_krw": 69300,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/A3iGriNDtLdKHzTPvdtxmkOaielH28piWrcEOg3-DtXnSwiV-_keS4pOEsh_H6sBUP7PdBwx_nA1-tgRr9PUWVDoGVx_K33DSsBLF4mc0M5UCuEgHSEgguoS9CEaCDxAxQgc2K0pizSx6qIIog56dyGXWhDjl0wYolDjSLBxgsvdHbP2BUZGSmpVVwRij0bRDKq4GZDoMa65QAZScVGNEvQqkAN5dDE5QqyImchIKcPLYDbFUrceboWJWgAKTOGoqLIFDShmUbzOzzJAMeDadbjyWG71dsEQFt-A_uVlf7nXyWO80rjOkhzijy7DeXPKpXHCMI9NWM16a4w_WAdwWw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4366,6 +4354,13 @@
       "source_post_url": "https://t.me/jirum/103542",
       "source_title": "13,310원 ☆특가",
       "at": "2026-12-21T09:36:42.830188+00:00",
+      "attempts": 1
+    },
+    "103543": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103543",
+      "source_title": "69,300원 ☆특가",
+      "at": "2026-12-21T09:36:45.316867+00:00",
       "attempts": 1
     }
   },
