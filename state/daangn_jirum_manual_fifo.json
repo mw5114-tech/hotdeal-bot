@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103310,
-  "pending": [],
+  "last_scanned_id": 103312,
+  "pending": [
+    {
+      "id": 103312,
+      "source_post_url": "https://t.me/jirum/103312",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ppeyxtj",
+      "source_text": "59,900원 ☆특가\n템퍼 베개 오리지널 S/M\n[어미새/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ppeyxtj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-21T01:16:26+00:00",
+      "title": "59,900원 ☆특가",
+      "sale_price_krw": 59900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/e7l_uHQLUqT2LqcKuibrrNGwd7CTVbAWgdUfeP6DIDKfVmqpmBJQNL7Gcli9nNpYQQqY-ZnA0x2cOXXUI0xoV6XZ43xhkzq9pmCDOgGR6fFd1T620oNSpWRGPfeCfny-bKz1a2eif2UOK6iI-o0SuKqCi9g4KEI-_cvAW8tVvEG6m16beobg9rMEm63Vi5_XBAVaRjW8p5v7qGEC-G-PE-0QT4d2xX71DirpHi_uCqkKX4Lee1kblwmkMc5rhCeCvLNHOc7rpJ81BpRfotdP_2yqTwfBP0_h4R0KXHyU5cUKg8gDc4v3lb7rAQrEPaZqQnQq7lIj8tVri7ArlfweRw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2402,7 +2414,7 @@
       "run_id": "50704389810"
     }
   },
-  "skipped_non_coupang": 4627,
+  "skipped_non_coupang": 4628,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
