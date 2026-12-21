@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103503,
-  "pending": [
-    {
-      "id": 103503,
-      "source_post_url": "https://t.me/jirum/103503",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/beNfHUm",
-      "source_text": "13,400원 ☆특가\n데자와 로얄밀크티 500ml 24입\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/beNfHUm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T07:42:25+00:00",
-      "title": "13,400원 ☆특가",
-      "sale_price_krw": 13400,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tnzC3HwYA37aalPOdcNbKkzfBOfSg8ZNhoWAbn9wp-YrfrZ-cE1eQCcb1d_Kfu-lIkECp3TdAxxHBRd__J8wAKEePocS19LHOPGtPhI9aLMPO0CbUfux002z6z7abmnvgw-LS6xFRwL2P9u2FPNOX2QgSxSfQbnQi7nVlkciRkaK3EuppomCwb8UxunDEBKISNrhsLtV3crKsp_fXy-9gQ5cWpUbAcpsabzjJd_OXQPcAh8Fi2fnHKox78IZaVlFNIoDtD2lXUbQdrEaNrulIiSpIqJJS3nXwQZyOi7zmRZLQeugKC1Oc2a97Us0fokdsPf4OWYz-Y1ciHRQ5MxpVA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4253,6 +4241,13 @@
       "source_post_url": "https://t.me/jirum/103498",
       "source_title": "27,900원 ☆특가",
       "at": "2026-12-21T07:37:03.216278+00:00",
+      "attempts": 1
+    },
+    "103503": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103503",
+      "source_title": "13,400원 ☆특가",
+      "at": "2026-12-21T07:46:11.601289+00:00",
       "attempts": 1
     }
   },
