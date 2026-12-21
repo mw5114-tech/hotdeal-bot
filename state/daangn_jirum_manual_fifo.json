@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103654,
-  "pending": [
-    {
-      "id": 103654,
-      "source_post_url": "https://t.me/jirum/103654",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wKJsLVZ",
-      "source_text": "6,340원 ☆특가\n면사랑 전통 한식잡채 305g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wKJsLVZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T15:06:22+00:00",
-      "title": "6,340원 ☆특가",
-      "sale_price_krw": 6340
-    }
-  ],
-  "in_flight": {
-    "id": 103654,
-    "status": "CLAIMED",
-    "run_id": "50829976245",
-    "at": "2026-12-21T15:08:24.005323+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3425,6 +3410,16 @@
       "vendor_item_id": "94522423075",
       "at": "2026-12-21T15:07:21.269628+00:00",
       "run_id": "50829705761"
+    },
+    "103654": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A9%B4%EC%82%AC%EB%9E%91-%EC%A0%84%ED%86%B5-%ED%95%9C%EC%8B%9D%EC%9E%A1%EC%B1%84-%EB%83%89%EB%8F%99-305g-2%EA%B0%9C-30%ED%95%A0%EC%9D%B8-PW7865xP?from=write",
+      "posted_at_utc": "2026-12-21T15:06:22+00:00",
+      "product_id": "7802318154",
+      "item_id": "21215111432",
+      "vendor_item_id": "88276187539",
+      "at": "2026-12-21T15:08:42.885864+00:00",
+      "run_id": "50829976245"
     }
   },
   "skipped_non_coupang": 4779,
