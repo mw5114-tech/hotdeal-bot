@@ -1,30 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103551,
-  "pending": [
-    {
-      "id": 103551,
-      "source_post_url": "https://t.me/jirum/103551",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VwJH2nA",
-      "source_text": "6,270원 ☆특가\n오뚜기 짜슐랭 145g, 10개\n[쿠팡] (15.3% 할인)\n📌 가격 현황\n- 정상가: 7,400원\n- 할인: 1,130원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VwJH2nA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T09:49:21+00:00",
-      "title": "6,270원 ☆특가",
-      "sale_price_krw": 6270,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797847004,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6480900046",
-          "item_id": "19154733785",
-          "vendor_item_id": "86273585555"
-        },
-        "run_id": "50773876693"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4472,5 +4449,28 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 103551,
+      "source_post_url": "https://t.me/jirum/103551",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VwJH2nA",
+      "source_text": "6,270원 ☆특가\n오뚜기 짜슐랭 145g, 10개\n[쿠팡] (15.3% 할인)\n📌 가격 현황\n- 정상가: 7,400원\n- 할인: 1,130원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VwJH2nA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T09:49:21+00:00",
+      "title": "6,270원 ☆특가",
+      "sale_price_krw": 6270,
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1797847380,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6480900046",
+          "item_id": "19154733785",
+          "vendor_item_id": "86273585555"
+        },
+        "run_id": "50775025225"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
