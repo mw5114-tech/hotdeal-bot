@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103369,
-  "pending": [
-    {
-      "id": 103357,
-      "source_post_url": "https://t.me/jirum/103357",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pRF98w7",
-      "source_text": "9,900원 ☆특가\n앙블랑 100매 대용량 물티슈 네오 그리너리 10팩\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pRF98w7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:20:25+00:00",
-      "title": "9,900원 ☆특가",
-      "sale_price_krw": 9900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/dU8yN2Mon8AvstQT2P62H58L519aDvm-Q9SMayNdz8oBjwwttYL4Yp-mCjkWtqgVu4XQCis0tA_GNEschRSalx23p9Mb2BJeIg8fh3AN7u9za8GcKPA1zvHTmXrsWmreg2aEMHktj7xDmVwqbmBH2GkT82Cwyt6oYXPOQH_nNiTdXqGvcCI7BatAo8JkOmSAkmc-EYjGW701N7pViPYWQI8mcltVUMueJwiCtpdGyiUILW1ZpkViqD9ULdT-Z-WI2gTECW8CM9HgYJDnq6pvQcQc_FonRa82uvJWFDWLB8zynV1m4rs8QJJwiRy_85T4JasU0QpyZVMMKqSrgy6jaA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797820607,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8277581793",
-          "item_id": "23861766808",
-          "vendor_item_id": "91766796255"
-        },
-        "run_id": "50713922621"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103357,
-    "status": "CLAIMED",
-    "run_id": "50715475253",
-    "at": "2026-12-21T02:38:05.565644+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2540,6 +2510,16 @@
       "vendor_item_id": "94942694746",
       "at": "2026-12-21T02:37:39.558399+00:00",
       "run_id": "50715380805"
+    },
+    "103357": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%99%EB%B8%94%EB%9E%91-%EB%84%A4%EC%98%A4-%EA%B7%B8%EB%A6%AC%EB%84%88%EB%A6%AC-%EC%9C%A0%EC%95%84%EC%9A%A9-%EB%AC%BC%ED%8B%B0%EC%8A%88-%EC%BA%A1%ED%98%95-50g-100%EB%A7%A4-10%ED%95%A0%EC%9D%B8-AqqQm55A?from=write",
+      "posted_at_utc": "2026-12-21T02:20:25+00:00",
+      "product_id": "8277581793",
+      "item_id": "23861766808",
+      "vendor_item_id": "91766796255",
+      "at": "2026-12-21T02:38:26.452868+00:00",
+      "run_id": "50715475253"
     }
   },
   "skipped_non_coupang": 4659,
