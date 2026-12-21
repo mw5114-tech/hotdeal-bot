@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103572,
-  "pending": [
-    {
-      "id": 103572,
-      "source_post_url": "https://t.me/jirum/103572",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KCPjLUZ",
-      "source_text": "3,570원 ☆특가\n오뚜기 진라면 순한맛 컵 65g, 6개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KCPjLUZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T10:45:27+00:00",
-      "title": "3,570원 ☆특가",
-      "sale_price_krw": 3570,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/cGz-lGOCspQnXB3Z0f6BtEOcSINF4qvR-IpTxLtUaC5z47oWiKrWMmQReHQxwH4ojqajLppB0TjkprJ945B0VF9HerqiE0IQHFqa2hF5q8uPfwsUYdnblnMurM7bqEANkTU9youvj2dD3c5MlaFiRGGD9w3ZWS1onHzO667fcJW8mE9v33M_kBsM8KQRuQXOuUSpnrlL8ubYoDqBDyLOvD8_65HYOOWkOMu1sGA95dDfb-jgZSVWAz3_O8hx8jLTVxAyydBva88rlxlaTKNqBRelgzLx3Rx_xb7XXsy4sDUZteHtIfo3BCaLy2BpLykzHNU8-5vbx5G0Qgs9QaMYFA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103572,
-    "status": "CLAIMED",
-    "run_id": "50783427018",
-    "at": "2026-12-21T10:46:48.364137+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3177,6 +3160,16 @@
       "vendor_item_id": "86273585555",
       "at": "2026-12-21T10:43:05.569363+00:00",
       "run_id": "50782746503"
+    },
+    "103572": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%A7%84%EB%9D%BC%EB%A9%B4-%EC%88%9C%ED%95%9C%EB%A7%9B-%EC%BB%B5-65g-6%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dJ3QgEXj?from=write",
+      "posted_at_utc": "2026-12-21T10:45:27+00:00",
+      "product_id": "2258070",
+      "item_id": "1150093",
+      "vendor_item_id": "3023682725",
+      "at": "2026-12-21T10:47:08.251519+00:00",
+      "run_id": "50783427018"
     }
   },
   "skipped_non_coupang": 4747,
