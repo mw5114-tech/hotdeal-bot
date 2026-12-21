@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103654,
-  "pending": [
-    {
-      "id": 103654,
-      "source_message_id": 103654,
-      "source_post_url": "https://t.me/jirum/103654",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wKJsLVZ",
-      "title": "6,340원 ☆특가",
-      "source_text": "6,340원 ☆특가\n면사랑 전통 한식잡채 305g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wKJsLVZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6340,
-      "posted_at_utc": "2026-12-21T15:06:22+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10035,6 +10024,10 @@
     "103653": {
       "url": "https://blog.naver.com/mw5114/224525796426",
       "at": "2026-12-21T15:08:12.344588+00:00"
+    },
+    "103654": {
+      "url": "https://blog.naver.com/mw5114/224525797435",
+      "at": "2026-12-21T15:09:20.190890+00:00"
     }
   },
   "skipped": {
@@ -14781,12 +14774,7 @@
       "at": "2026-12-21T15:04:40.739208+00:00"
     }
   },
-  "in_flight": {
-    "id": 103654,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50829346296",
-    "at": "2026-12-21T15:08:31.353092+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
