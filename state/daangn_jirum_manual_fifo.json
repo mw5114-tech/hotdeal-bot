@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103701,
-  "pending": [
-    {
-      "id": 103701,
-      "source_post_url": "https://t.me/jirum/103701",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W4kMp2W",
-      "source_text": "5,530원 ☆특가\n오뚜기 열라면 120g, 10봉\n[쿠팡] (21.0% 할인)\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 1,470원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W4kMp2W\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T21:46:18+00:00",
-      "title": "5,530원 ☆특가",
-      "sale_price_krw": 5530
-    }
-  ],
-  "in_flight": {
-    "id": 103701,
-    "status": "CLAIMED",
-    "run_id": "50906901575",
-    "at": "2026-12-21T21:47:40.372386+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3535,6 +3520,16 @@
       "vendor_item_id": "96244053768",
       "at": "2026-12-21T17:52:54.129709+00:00",
       "run_id": "50862431634"
+    },
+    "103701": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%97%B4%EB%9D%BC%EB%A9%B4-120g-5%EA%B0%9C-dYLoen7P?from=write",
+      "posted_at_utc": "2026-12-21T21:46:18+00:00",
+      "product_id": "6930792814",
+      "item_id": "36896979",
+      "vendor_item_id": "3000293367",
+      "at": "2026-12-21T21:48:00.812699+00:00",
+      "run_id": "50906901575"
     }
   },
   "skipped_non_coupang": 4806,
