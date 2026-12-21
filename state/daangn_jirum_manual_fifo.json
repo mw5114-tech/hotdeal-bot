@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103465,
-  "pending": [
-    {
-      "id": 103465,
-      "source_post_url": "https://t.me/jirum/103465",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YDp4bPP",
-      "source_text": "6,600원 ☆특가\n복음자리 딸기잼, 640g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YDp4bPP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:25:24+00:00",
-      "title": "6,600원 ☆특가",
-      "sale_price_krw": 6600
-    }
-  ],
-  "in_flight": {
-    "id": 103465,
-    "status": "CLAIMED",
-    "run_id": "50742898192",
-    "at": "2026-12-21T06:27:10.280463+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2875,6 +2860,16 @@
       "vendor_item_id": "4102817672",
       "at": "2026-12-21T06:22:16.857714+00:00",
       "run_id": "50742064868"
+    },
+    "103465": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B3%B5%EC%9D%8C%EC%9E%90%EB%A6%AC-%EB%94%B8%EA%B8%B0%EC%9E%BC-500g-2%EA%B0%9C-55%ED%95%A0%EC%9D%B8-Pxq0L5Kd?from=write",
+      "posted_at_utc": "2026-12-21T06:25:24+00:00",
+      "product_id": "2453926",
+      "item_id": "18172588078",
+      "vendor_item_id": "85321890313",
+      "at": "2026-12-21T06:27:29.454537+00:00",
+      "run_id": "50742898192"
     }
   },
   "skipped_non_coupang": 4696,
