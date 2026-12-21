@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103621,
-  "pending": [
-    {
-      "id": 103612,
-      "source_post_url": "https://t.me/jirum/103612",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4DQSq5j",
-      "source_text": "2,840원 ❤️초대박\n백설 찹쌀 호떡믹스, 400g, 1개\n[쿠팡] (43.2% 할인)\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 2,160원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4DQSq5j\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T12:38:14+00:00",
-      "title": "백설 찹쌀 호떡믹스, 400g, 1개",
-      "sale_price_krw": 2840,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797857160,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8636235689",
-          "item_id": "25058469336",
-          "vendor_item_id": "92062734423"
-        },
-        "run_id": "50802434894"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103612,
-    "status": "CLAIMED",
-    "run_id": "50803705527",
-    "at": "2026-12-21T12:47:06.014848+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3338,6 +3310,16 @@
       "vendor_item_id": "85789308969",
       "at": "2026-12-21T12:43:37.796123+00:00",
       "run_id": "50803111462"
+    },
+    "103612": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B0%B1%EC%84%A4-%EC%B0%B9%EC%8C%80-%ED%98%B8%EB%96%A1%EB%AF%B9%EC%8A%A4-400g-1%EA%B0%9C-5%ED%95%A0%EC%9D%B8-d7apkgnA?from=write",
+      "posted_at_utc": "2026-12-21T12:38:14+00:00",
+      "product_id": "8636235689",
+      "item_id": "25058469336",
+      "vendor_item_id": "92062734423",
+      "at": "2026-12-21T12:47:24.918224+00:00",
+      "run_id": "50803705527"
     }
   },
   "skipped_non_coupang": 4762,
