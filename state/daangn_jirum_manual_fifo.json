@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103489,
-  "pending": [],
+  "last_scanned_id": 103491,
+  "pending": [
+    {
+      "id": 103491,
+      "source_post_url": "https://t.me/jirum/103491",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tS6Lprj",
+      "source_text": "10,430원 ☆특가\n퍼기 유아 이유식 파우치토퍼 고래캡 2종, 고래캡 핑크 + 민트\n[쿠팡] (25.5% 할인)\n📌 가격 현황\n- 정상가: 14,000원\n- 할인: 3,570원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tS6Lprj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T07:21:30+00:00",
+      "title": "10,430원 ☆특가",
+      "sale_price_krw": 10430
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2962,7 +2972,7 @@
       "run_id": "50748324898"
     }
   },
-  "skipped_non_coupang": 4702,
+  "skipped_non_coupang": 4703,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -2984,6 +2994,13 @@
       "source_title": "LG전자 FHD PC모니터 방문설치, 68.5cm, 27U421A",
       "posted_at_utc": "2026-12-20T04:55:39+00:00",
       "at": "2026-12-20T05:55:53.059081+00:00"
+    },
+    "103457": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/103457",
+      "source_title": "3,510원 ☆특가",
+      "posted_at_utc": "2026-12-21T06:11:10+00:00",
+      "at": "2026-12-21T07:22:14.090693+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -4245,28 +4262,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103457,
-      "source_post_url": "https://t.me/jirum/103457",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/X8SHCMT",
-      "source_text": "3,510원 ☆특가\n오뚜기 BIG 육개장 큰컵 104g 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/X8SHCMT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:11:10+00:00",
-      "title": "3,510원 ☆특가",
-      "sale_price_krw": 3510,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797834291,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5649659198",
-          "item_id": "12257079482",
-          "vendor_item_id": "76526596432"
-        },
-        "run_id": "50741861810"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
