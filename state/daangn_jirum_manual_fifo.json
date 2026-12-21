@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103422,
-  "pending": [],
+  "last_scanned_id": 103424,
+  "pending": [
+    {
+      "id": 103423,
+      "source_post_url": "https://t.me/jirum/103423",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JNvkGVN",
+      "source_text": "1,940원 ☆특가\n해찬들 사계절 양념 듬뿍 쌈장, 300g, 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JNvkGVN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T04:29:25+00:00",
+      "title": "1,940원 ☆특가",
+      "sale_price_krw": 1940,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/qr57IOFgDgKvd0exRzECWRMLvLRyLtsfNdHa08ut0eDhCsnM5XdbHKTsqPld7lBAQQsQkUIlCA5eG6DQMyPpoBHula0bHG_vRA5IKDt9DjD16Kq4pWq_al8z8DnHoJ5yvWzgp-s08A27AR1fBtQIbdKAQVpzSBCTUCxJAitQIOh82yXXxQheHYemP-ms4rw9SsLbGcyIeAAdbncTOtQyo4T_-u61Vf56i_rb_EtksLpMkrDW_nIckXrW_6kFy1Yv8S7WM2O1qaWWKpWne41pF5SRJ8Ekf6hZmc8SxWse7Kljkwpp8UGFeRyk-YLJJ-CNqE9J_IMGWsUyh2ds72zBKg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2702,7 +2714,7 @@
       "run_id": "50728373089"
     }
   },
-  "skipped_non_coupang": 4681,
+  "skipped_non_coupang": 4682,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
