@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103407,
-  "pending": [
-    {
-      "id": 103404,
-      "source_post_url": "https://t.me/jirum/103404",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3cHJaqX",
-      "source_text": "2,450원 ☆특가\n마더케이 신생아 유아 안전면봉 100개입\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3cHJaqX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T03:36:34+00:00",
-      "title": "2,450원 ☆특가",
-      "sale_price_krw": 2450,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797825106,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9304220786",
-          "item_id": "24031801030",
-          "vendor_item_id": "3000074833"
-        },
-        "run_id": "50722834742"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103404,
-    "status": "CLAIMED",
-    "run_id": "50723956121",
-    "at": "2026-12-21T03:53:51.496466+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2647,6 +2619,16 @@
       "item_id": "24325476883",
       "vendor_item_id": "91341172712",
       "at": "2026-12-21T03:53:37.144225+00:00",
+      "run_id": "50723956121"
+    },
+    "103404": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EB%8D%94%EC%BC%80%EC%9D%B4-%EC%8B%A0%EC%83%9D%EC%95%84%EC%9C%A0%EC%95%84-%EC%95%88%EC%A0%84%EB%A9%B4%EB%B4%89-100%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-AROvoQWP?from=write",
+      "posted_at_utc": "2026-12-21T03:36:34+00:00",
+      "product_id": "9304220786",
+      "item_id": "24031801030",
+      "vendor_item_id": "3000074833",
+      "at": "2026-12-21T03:54:10.006336+00:00",
       "run_id": "50723956121"
     }
   },
