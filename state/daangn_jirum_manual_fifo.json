@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103305,
+  "last_scanned_id": 103306,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -3292,6 +3292,12 @@
       "source_title": "티멤21,070원 ☆특가",
       "at": "2026-12-21T00:41:41.258027+00:00",
       "attempts": 1
+    },
+    "103306": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103306",
+      "source_title": "￦23,610 ☆특가",
+      "at": "2026-12-21T00:51:06.164800+00:00"
     }
   },
   "single_test_repost_20261103": {
