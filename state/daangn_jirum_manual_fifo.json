@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103439,
-  "pending": [
-    {
-      "id": 103438,
-      "source_post_url": "https://t.me/jirum/103438",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uTZTjzT",
-      "source_text": "5,610원 ☆특가\n비비고 고단백 가자미구이 70g 2팩\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uTZTjzT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T05:26:12+00:00",
-      "title": "5,610원 ☆특가",
-      "sale_price_krw": 5610
-    }
-  ],
-  "in_flight": {
-    "id": 103438,
-    "status": "CLAIMED",
-    "run_id": "50735332048",
-    "at": "2026-12-21T05:27:50.263456+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2775,6 +2760,16 @@
       "vendor_item_id": "85760309598",
       "at": "2026-12-21T05:19:49.242347+00:00",
       "run_id": "50734274237"
+    },
+    "103438": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%B9%84%EB%B9%84%EA%B3%A0-%EC%88%9C%EC%82%B4-%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4-%EB%83%89%EC%9E%A5-2%EA%B0%9C-60g-45%ED%95%A0%EC%9D%B8-dQz0o2bj?from=write",
+      "posted_at_utc": "2026-12-21T05:26:12+00:00",
+      "product_id": "8466790993",
+      "item_id": "24503626070",
+      "vendor_item_id": "91516651767",
+      "at": "2026-12-21T05:28:07.705265+00:00",
+      "run_id": "50735332048"
     }
   },
   "skipped_non_coupang": 4689,
