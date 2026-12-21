@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103536,
-  "pending": [
-    {
-      "id": 103532,
-      "source_post_url": "https://t.me/jirum/103532",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8xc6RPY",
-      "source_text": "1,678,680원 ☆특가\nLG전자 디오스 AI 오브제컬렉션 870L 상냉장 하냉동 노크온 프리스탠딩 4도어 냉장고 방문설치, 베이지, 베이지, 베이지, 베이지, T876MEE312\n[쿠팡] (12.9% 할인)\n📌 가격 현황\n- 정상가: 1,927,650원\n- 할인: 248,970원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8xc6RPY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T09:09:01+00:00",
-      "title": "1,678,680원 ☆특가",
-      "sale_price_krw": 1678680,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797844603,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8329451196",
-          "item_id": "28471536737",
-          "vendor_item_id": "95421833072"
-        },
-        "run_id": "50766943326"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103532,
-    "status": "CLAIMED",
-    "run_id": "50768098411",
-    "at": "2026-12-21T09:17:13.061965+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3068,6 +3040,16 @@
       "vendor_item_id": "3033173988",
       "at": "2026-12-21T08:43:40.593564+00:00",
       "run_id": "50762549712"
+    },
+    "103532": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-LG%EC%A0%84%EC%9E%90-%EB%94%94%EC%98%A4%EC%8A%A4-AI-%EC%98%A4%EB%B8%8C%EC%A0%9C%EC%BB%AC%EB%A0%89%EC%85%98-870L-%EC%83%81%EB%83%89%EC%9E%A5-%ED%95%98%EB%83%89%EB%8F%99-%EB%85%B8%ED%81%AC-25%ED%95%A0%EC%9D%B8-ArnRmEzA?from=write",
+      "posted_at_utc": "2026-12-21T09:09:01+00:00",
+      "product_id": "8329451196",
+      "item_id": "28471536737",
+      "vendor_item_id": "95421833072",
+      "at": "2026-12-21T09:17:33.353217+00:00",
+      "run_id": "50768098411"
     }
   },
   "skipped_non_coupang": 4731,
