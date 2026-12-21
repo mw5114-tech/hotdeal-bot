@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103428,
-  "pending": [
-    {
-      "id": 103428,
-      "source_post_url": "https://t.me/jirum/103428",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/umk2yb3",
-      "source_text": "16,940원 ☆특가\n신세계푸드 상하목장 우유 레이어 케이크 550g 16,940\n[더쿠/W컨셉]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/umk2yb3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T04:55:28+00:00",
-      "title": "16,940원 ☆특가",
-      "sale_price_krw": 16940,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tbZDZnmR56wOe-2hGy6Eon5NPru4hpdTOmXXR2ojB2nuDWclN2cLzipaVRroehwu44i8DkacJhFXGNI5PvIHRc89LOUmvOiZJEmkDS3IohgyEnhGjnUeQOI8wk7zeNltEVJBHYSWqa4X2B0SVmVn_xAZja7aiF7UUbia4j8up0B3NXuBiIPDyXSQyMpywVHep84y75uSQwxjqxei0K_6epGmSVv_cza4E1EN5ijN_dAqbkHfsu0IFwvzPTBjB3ZZyytbpVYqePXabhQgkkhyCvhkB8RgCt8v4SHeOvjK3dfsknXfpfHxZdeH886xmVi_lCLKhpolUfbs5uCI2_dY1w.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3846,6 +3834,13 @@
       "source_post_url": "https://t.me/jirum/103421",
       "source_title": "268,800원~ ☆특가",
       "at": "2026-12-21T04:29:44.793336+00:00",
+      "attempts": 1
+    },
+    "103428": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103428",
+      "source_title": "16,940원 ☆특가",
+      "at": "2026-12-21T04:56:40.399572+00:00",
       "attempts": 1
     }
   },
