@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103298,
-  "pending": [
-    {
-      "id": 103298,
-      "source_post_url": "https://t.me/jirum/103298",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uwqLjDh",
-      "source_text": "5,470원 ☆특가\n오리온 왕꿈틀이 젤리, 67g, 10개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uwqLjDh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T00:13:02+00:00",
-      "title": "5,470원 ☆특가",
-      "sale_price_krw": 5470
-    }
-  ],
-  "in_flight": {
-    "id": 103298,
-    "status": "CLAIMED",
-    "run_id": "50699454062",
-    "at": "2026-12-21T00:14:28.476130+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2375,6 +2360,16 @@
       "vendor_item_id": "90876066502",
       "at": "2026-12-21T00:10:21.148612+00:00",
       "run_id": "50698896803"
+    },
+    "103298": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%A6%AC%EC%98%A8-%EC%99%95%EA%BF%88%ED%8B%80%EC%9D%B4-%EC%A0%A4%EB%A6%AC-67g-10%EA%B0%9C-25%ED%95%A0%EC%9D%B8-Pmvnzn2d?from=write",
+      "posted_at_utc": "2026-12-21T00:13:02+00:00",
+      "product_id": "8059560818",
+      "item_id": "12290151857",
+      "vendor_item_id": "94207310187",
+      "at": "2026-12-21T00:14:48.969647+00:00",
+      "run_id": "50699454062"
     }
   },
   "skipped_non_coupang": 4621,
