@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103606,
-  "pending": [
-    {
-      "id": 103606,
-      "source_post_url": "https://t.me/jirum/103606",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fyB5HPV",
-      "source_text": "4,940원 ☆특가\n아브카 퍼퓸 핸드워시 프렌치 라벤더 500ml 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fyB5HPV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T12:31:15+00:00",
-      "title": "4,940원 ☆특가",
-      "sale_price_krw": 4940
-    }
-  ],
-  "in_flight": {
-    "id": 103606,
-    "status": "CLAIMED",
-    "run_id": "50801361471",
-    "at": "2026-12-21T12:33:18.742002+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3285,6 +3270,16 @@
       "vendor_item_id": "85729893111",
       "at": "2026-12-21T12:32:18.434475+00:00",
       "run_id": "50801134285"
+    },
+    "103606": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%B8%8C%EC%B9%B4-%ED%8D%BC%ED%93%B8-%ED%95%B8%EB%93%9C%EC%9B%8C%EC%8B%9C-%ED%94%84%EB%A0%8C%EC%B9%98-%EB%9D%BC%EB%B2%A4%EB%8D%94-500ml-2%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dZ7kzNRj?from=write",
+      "posted_at_utc": "2026-12-21T12:31:15+00:00",
+      "product_id": "7953640349",
+      "item_id": "21964453828",
+      "vendor_item_id": "89012183000",
+      "at": "2026-12-21T12:33:42.831790+00:00",
+      "run_id": "50801361471"
     }
   },
   "skipped_non_coupang": 4758,
