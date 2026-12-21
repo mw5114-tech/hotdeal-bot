@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103440,
-  "pending": [],
+  "last_scanned_id": 103443,
+  "pending": [
+    {
+      "id": 103441,
+      "source_post_url": "https://t.me/jirum/103441",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yyUR4zn",
+      "source_text": "6,040원 ☆특가\n오리온초코파이 정 468g 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yyUR4zn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T05:32:26+00:00",
+      "title": "6,040원 ☆특가",
+      "sale_price_krw": 6040,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/sWbgbldFHLO2S6aNMCVvWbfrb-x3tVIiWXoO6s6nTt0T_Gjt8PaUdq5D7swtWN9WleEji-vJlaIt4pLWGWBF7xiB7B2HEeCwvxvBI2Uh0d8pwSxuDnjJ9QIaQLuCqqGG1Jp8tz52HCrcXRiHvUhoJlICIs_IySPrJzMUXWRrVkeNFZnWcQE8Ho6aMP6Z9w-J3166O3Y0W57wm60yQLKNAtaIQj9ZaQT7H-g7CsqeU1WJn3W7XkC-xkLUzjGRkQTKNWI_mHG8PpOjfCM4Ew7KB8wP3k82pkshDR_CAscH7EuhwEY5SSo1xHVZg6sM95AeDbygm1I221TpUMLjdMSFaQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2782,7 +2794,7 @@
       "run_id": "50735496410"
     }
   },
-  "skipped_non_coupang": 4689,
+  "skipped_non_coupang": 4691,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
