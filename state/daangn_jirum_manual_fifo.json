@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103523,
-  "pending": [],
+  "last_scanned_id": 103528,
+  "pending": [
+    {
+      "id": 103524,
+      "source_post_url": "https://t.me/jirum/103524",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4eVoqQQ",
+      "source_text": "30,000원 ☆특가\n베어파우 HELEN 여성 겨울 방한화 양털 어그슬리퍼 베이지 K2765091RD-W\n[뽐뿌/롯데백화점몰]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4eVoqQQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-21T08:43:27+00:00",
+      "title": "30,000원 ☆특가",
+      "sale_price_krw": 30000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/PaDsAO6Wr-L1KdG6e8VZS-mKVM6gIvFB8D43gCVKQZ_vMSfNO4dr3VslIGmdEKUWMun_8GofmfexD7kALdb_cTl0OluALpkeeb3IYqqPb3qhlUbjq4CB1YGZqw_SqTFC0tTVg7--T97XfvVFm8lJ00PgMUOHbzeYUItaMhn6YIu_qw99SDShBngKhKNt83S2bXz9eX2rsXMWwWJw1VSoS-I_OL3IjbdDr5BtnnUVwQnyKUGUBYjbOgLIIngw2QqRwyFkWJ5Nn3l8Rv8nVUV-zkVRSsQsgtoVB92bmwOmKyNQVITSSGNiMdll3tYcOIrN-mJd0iLVmfniBZIknUbCDQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3042,7 +3054,7 @@
       "run_id": "50762549712"
     }
   },
-  "skipped_non_coupang": 4722,
+  "skipped_non_coupang": 4726,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
