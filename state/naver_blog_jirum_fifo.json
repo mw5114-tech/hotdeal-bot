@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103706,
-  "pending": [
-    {
-      "id": 103705,
-      "source_message_id": 103705,
-      "source_post_url": "https://t.me/jirum/103705",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/45CQiB8",
-      "title": "2,700원 ☆특가",
-      "source_text": "2,700원 ☆특가\n랩신 토탈 포밍 핸드워시 파우더리 허브향, 500ml, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/45CQiB8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2700,
-      "posted_at_utc": "2026-12-21T22:21:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797892130,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9352898493",
-          "item_id": "20797186335",
-          "vendor_item_id": "81525000551"
-        },
-        "run_id": "50913077976"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10112,6 +10088,10 @@
     "103706": {
       "url": "https://blog.naver.com/mw5114/224525983895",
       "at": "2026-12-21T22:25:15.526795+00:00"
+    },
+    "103705": {
+      "url": "https://blog.naver.com/mw5114/224525986734",
+      "at": "2026-12-21T22:30:08.301130+00:00"
     }
   },
   "skipped": {
@@ -14900,12 +14880,7 @@
       "at": "2026-12-21T21:43:02.826122+00:00"
     }
   },
-  "in_flight": {
-    "id": 103705,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50914690272",
-    "at": "2026-12-21T22:29:20.405752+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
