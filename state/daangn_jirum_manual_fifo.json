@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103706,
-  "pending": [
-    {
-      "id": 103705,
-      "source_post_url": "https://t.me/jirum/103705",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/45CQiB8",
-      "source_text": "2,700원 ☆특가\n랩신 토탈 포밍 핸드워시 파우더리 허브향, 500ml, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/45CQiB8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T22:21:25+00:00",
-      "title": "2,700원 ☆특가",
-      "sale_price_krw": 2700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/A39gsC2lnaU2XQ2SJmz1MoTljDDyxlgALmPIzDx11NLDlQ4azJgGOhrC3VvzUdgmH8xz7zDDrl9NIN6cNaN-k36rMaKZ2anV8FHcowXrTifcmWdn8yDT5yEUp48Vn5abK7nN9rfYItrUdBp_Nq37baUsqHW3dQcs2h7uZtqohlzZ8Mi1fM9Xky_p_5hK7IbdQGe1xpHUFR0RUTQrRnVfm2gRajZLNhpSK7KB8cyKuGYFX2fRoA7oyawMns7Hhd0Xb2c4zDoD0v-SGxDc8RqaCDjVpXIZbq3Puqs9evP_ly-ollxTsDEklGT7X-FNwfuhrMoJ8cEhWwmZDlz8symPTg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797892123,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9352898493",
-          "item_id": "20797186335",
-          "vendor_item_id": "81525000551"
-        },
-        "run_id": "50913445420"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103705,
-    "status": "CLAIMED",
-    "run_id": "50914669229",
-    "at": "2026-12-21T22:29:18.749828+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3600,6 +3570,16 @@
       "vendor_item_id": "93289476797",
       "at": "2026-12-21T22:24:48.484268+00:00",
       "run_id": "50913691814"
+    },
+    "103705": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9E%A9%EC%8B%A0-%ED%86%A0%ED%83%88-%ED%8F%AC%EB%B0%8D-%ED%95%B8%EB%93%9C%EC%9B%8C%EC%8B%9C-%ED%8C%8C%EC%9A%B0%EB%8D%94%EB%A6%AC-%ED%97%88%EB%B8%8C%ED%96%A5-500ml-1%EA%B0%9C-50%ED%95%A0%EC%9D%B8-dzreWvld?from=write",
+      "posted_at_utc": "2026-12-21T22:21:25+00:00",
+      "product_id": "9352898493",
+      "item_id": "20797186335",
+      "vendor_item_id": "81525000551",
+      "at": "2026-12-21T22:29:38.337029+00:00",
+      "run_id": "50914669229"
     }
   },
   "skipped_non_coupang": 4806,
