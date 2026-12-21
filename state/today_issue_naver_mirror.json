@@ -1,12 +1,7 @@
 {
   "schema": 1,
-  "head": "Pk9BqzGj",
-  "inflight": {
-    "id": "dGBXbJqP",
-    "previous_head": "Pk9BqzGj",
-    "run_id": "50921357707",
-    "claimed_at": "2026-12-21T23:07:05.269452+00:00"
-  },
+  "head": "dGBXbJqP",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
@@ -221,6 +216,11 @@
     {
       "id": "Pk9BqzGj",
       "status": "SKIPPED_DAILY_QUOTA"
+    },
+    {
+      "id": "dGBXbJqP",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224526011058"
     }
   ]
 }
