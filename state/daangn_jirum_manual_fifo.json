@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103370,
-  "pending": [
-    {
-      "id": 103370,
-      "source_post_url": "https://t.me/jirum/103370",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/c35j5xo",
-      "source_text": "10,220원 👍대박\n토스키 그레나딘 시럽, 1개, 1L\n[쿠팡] (36.0% 할인)\n📌 가격 현황\n- 정상가: 15,969원\n- 할인: 5,749원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/c35j5xo\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:38:55+00:00",
-      "title": "토스키 그레나딘 시럽, 1개, 1L",
-      "sale_price_krw": 10220
-    }
-  ],
-  "in_flight": {
-    "id": 103370,
-    "status": "CLAIMED",
-    "run_id": "50715831859",
-    "at": "2026-12-21T02:40:30.144830+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2535,6 +2520,16 @@
       "vendor_item_id": "91766796255",
       "at": "2026-12-21T02:38:26.452868+00:00",
       "run_id": "50715475253"
+    },
+    "103370": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%86%A0%EC%8A%A4%ED%82%A4-%EA%B7%B8%EB%A0%88%EB%82%98%EB%94%98-%EC%8B%9C%EB%9F%BD-1%EA%B0%9C-1L-40%ED%95%A0%EC%9D%B8-Pk9BJOxj?from=write",
+      "posted_at_utc": "2026-12-21T02:38:55+00:00",
+      "product_id": "8790035989",
+      "item_id": "25583199806",
+      "vendor_item_id": "92574108904",
+      "at": "2026-12-21T02:40:50.028921+00:00",
+      "run_id": "50715831859"
     }
   },
   "skipped_non_coupang": 4659,
