@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103407,
+  "last_scanned_id": 103409,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -2652,7 +2652,7 @@
       "run_id": "50724270495"
     }
   },
-  "skipped_non_coupang": 4673,
+  "skipped_non_coupang": 4674,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3732,6 +3732,12 @@
       "source_post_url": "https://t.me/jirum/103407",
       "source_title": "5,240원 ☆특가",
       "at": "2026-12-21T03:51:36.312517+00:00"
+    },
+    "103408": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103408",
+      "source_title": "풀무원 하루귀리 500ml, 20개",
+      "at": "2026-12-21T03:59:28.705091+00:00"
     }
   },
   "single_test_repost_20261103": {
