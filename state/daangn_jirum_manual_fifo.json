@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103564,
-  "pending": [
-    {
-      "id": 103564,
-      "source_post_url": "https://t.me/jirum/103564",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4ikVmbp",
-      "source_text": "6,840원 ☆특가\n존쿡델리미트 킬바사 부대찌개 (냉동), 800g, 1팩\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4ikVmbp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T10:19:37+00:00",
-      "title": "6,840원 ☆특가",
-      "sale_price_krw": 6840
-    }
-  ],
-  "in_flight": {
-    "id": 103564,
-    "status": "CLAIMED",
-    "run_id": "50779061358",
-    "at": "2026-12-21T10:20:54.991313+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3145,6 +3130,16 @@
       "vendor_item_id": "90844156834",
       "at": "2026-12-21T10:16:36.828239+00:00",
       "run_id": "50778244113"
+    },
+    "103564": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%A1%B4%EC%BF%A1%EB%8D%B8%EB%A6%AC%EB%AF%B8%ED%8A%B8-%ED%82%AC%EB%B0%94%EC%82%AC-%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C-%EB%83%89%EB%8F%99-800g-1%ED%8C%A9-25%ED%95%A0%EC%9D%B8-PmvYyJxd?from=write",
+      "posted_at_utc": "2026-12-21T10:19:37+00:00",
+      "product_id": "7403407080",
+      "item_id": "19166846807",
+      "vendor_item_id": "86285183172",
+      "at": "2026-12-21T10:21:14.700156+00:00",
+      "run_id": "50779061358"
     }
   },
   "skipped_non_coupang": 4743,
