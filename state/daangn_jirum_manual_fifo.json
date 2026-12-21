@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103313,
-  "pending": [],
+  "last_scanned_id": 103315,
+  "pending": [
+    {
+      "id": 103315,
+      "source_post_url": "https://t.me/jirum/103315",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XryRPhm",
+      "source_text": "9,570원 ☆특가\n고래사어묵 가정용 야채봉어묵 밀가루 0% (냉동), 296g, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XryRPhm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T01:23:20+00:00",
+      "title": "9,570원 ☆특가",
+      "sale_price_krw": 9570
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3315,6 +3325,12 @@
       "source_title": "59,900원 ☆특가",
       "at": "2026-12-21T01:17:33.155606+00:00",
       "attempts": 1
+    },
+    "103314": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103314",
+      "source_title": "￦14,700 ☆특가",
+      "at": "2026-12-21T01:23:58.363609+00:00"
     }
   },
   "single_test_repost_20261103": {
