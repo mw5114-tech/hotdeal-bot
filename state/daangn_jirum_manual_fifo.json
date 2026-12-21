@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103475,
-  "pending": [
-    {
-      "id": 103472,
-      "source_post_url": "https://t.me/jirum/103472",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XxKLMF3",
-      "source_text": "3,580원 ☆특가\n크라운 콘치 크림 치즈 스낵, 66g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XxKLMF3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:36:28+00:00",
-      "title": "3,580원 ☆특가",
-      "sale_price_krw": 3580,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RsV0b4lUtYq8UpGwcoSojG2FT1vzeYY3tF9X3l8ulwDXZndMhtQitd9qIrB0BC75OEzEEQU50a3nHHTI5pbebWTV4ZTsDJr6aNh8fVrjAJ5rpV4zSCbKYTfOYEEv6C9aVxZszVqualgt_dhZOjzj0oUkB0z4l12rviub4xuZqZJQUm7jVKHQ3XP6HxT4QBwbYEE6bpNlzW1Y7791a-fGAw7yLc3I7K1jTpjBIzp2H8Ej6vALhqS2YNKm45yQeHyVWQjLKjQ9QW5acc04vy0i5IjJPZ4z7S2CtUh5myglKMJqNihoIh3yuKPfrkzlIzuaNLCnSrlIZ_U8_np1VTBz7w.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797835454,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "4927345",
-          "item_id": "18626825281",
-          "vendor_item_id": "85762198943"
-        },
-        "run_id": "50744389551"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103472,
-    "status": "CLAIMED",
-    "run_id": "50745332740",
-    "at": "2026-12-21T06:44:44.003057+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2940,6 +2910,16 @@
       "vendor_item_id": "87612467873",
       "at": "2026-12-21T06:40:38.922932+00:00",
       "run_id": "50744614887"
+    },
+    "103472": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%81%AC%EB%9D%BC%EC%9A%B4-%EC%BD%98%EC%B9%98-%ED%81%AC%EB%A6%BC-%EC%B9%98%EC%A6%88-%EC%8A%A4%EB%82%B5-66g-4%EA%B0%9C-15%ED%95%A0%EC%9D%B8-jvOWamXA?from=write",
+      "posted_at_utc": "2026-12-21T06:36:28+00:00",
+      "product_id": "4927345",
+      "item_id": "18626825281",
+      "vendor_item_id": "85762198943",
+      "at": "2026-12-21T06:45:02.527655+00:00",
+      "run_id": "50745332740"
     }
   },
   "skipped_non_coupang": 4698,
