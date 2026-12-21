@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103719,
-  "pending": [
-    {
-      "id": 103718,
-      "source_post_url": "https://t.me/jirum/103718",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/d7JheSS",
-      "source_text": "16,990원 ☆특가\n코카콜라 오리지널 무라벨, 370ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/d7JheSS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T23:41:27+00:00",
-      "title": "16,990원 ☆특가",
-      "sale_price_krw": 16990,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/uCHMBXjXXnQgVnN-ZD4qZh4Q0x-49axyWVnZZ5WpLJJcDHVfLLSRj0sFXSWmRO7S9WBIaG3OqjTHRPzBVbW-qtZJVLHRJ4wsJ4MhSxMa8-ItD_-ZAHDqJ5NcISVPCBrctUYvYCcXXQ3a192AvOVeQX8peKw6o0BEX_5sRppLgBDZl6dAG03cf4e2wmVRJlTZE3QTfin9egs069DGbQzsojaTzVL2B6BBzXF-g9T6s9IohkJZxryR7zHJjs5Yihsr51nQi7tixvuNI9YyWTdEu06aZj5Fo1nhZpgzLa1x1jLtk_HenkWmHERE80oYsfu5tUhn4EmomSh6r6Bw22EHmg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103718,
-    "status": "CLAIMED",
-    "run_id": "50927699196",
-    "at": "2026-12-21T23:42:42.542261+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3667,6 +3650,16 @@
       "vendor_item_id": "87019740729",
       "at": "2026-12-21T23:31:58.273358+00:00",
       "run_id": "50925807741"
+    },
+    "103718": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EB%AC%B4%EB%9D%BC%EB%B2%A8-370ml-24%EA%B0%9C-20%ED%95%A0%EC%9D%B8-jvOW4bqA?from=write",
+      "posted_at_utc": "2026-12-21T23:41:27+00:00",
+      "product_id": "7310929139",
+      "item_id": "25822417217",
+      "vendor_item_id": "88377301380",
+      "at": "2026-12-21T23:43:02.895371+00:00",
+      "run_id": "50927699196"
     }
   },
   "skipped_non_coupang": 4809,
