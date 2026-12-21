@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103662,
-  "pending": [],
+  "last_scanned_id": 103666,
+  "pending": [
+    {
+      "id": 103666,
+      "source_post_url": "https://t.me/jirum/103666",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/p8NKawS",
+      "source_text": "3,940원 ☆특가\n꼬북칩 오리온 콘스프맛, 120g, 3개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/p8NKawS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T15:38:36+00:00",
+      "title": "3,940원 ☆특가",
+      "sale_price_krw": 3940,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/KPBWJ-A9QX9SkgY_7KOk4lN5saTj2RD6FD69IJmgVg71AkGHj67DwHp0VVXpn7lh_ZTRNQ4SCc1WLCbg3kh26IY-xxQkYybE3J9-d1OfdVf4bZ9N7SVh4_FUM1zp1dahHbr1g7xJkugM5rqXNkZgpKTriRKFR2rC6rnRFPNoPvfRRuzuSGT3ZSyCgUrsw-axgjV-xZRoU8g0aEtih3g7AMKSZDXF3yaaTd9vRBNA75-l-ED4CBR2MHGPGMb21LSpubVyBZtDgZpaigoNmoLD41YKr4ozaLTNcXGOiEfqL0YDpur8XxHQGzPfJv5R45OS-P9sZGo5l3d1oxUKF2ESwQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3432,7 +3444,7 @@
       "run_id": "50832975711"
     }
   },
-  "skipped_non_coupang": 4786,
+  "skipped_non_coupang": 4789,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
