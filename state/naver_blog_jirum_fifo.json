@@ -14222,7 +14222,12 @@
       "at": "2026-12-21T04:07:51.892549+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 103410,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "50725046511",
+    "at": "2026-12-21T04:08:10.527407+00:00"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
