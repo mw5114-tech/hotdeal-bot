@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103573,
-  "pending": [],
+  "last_scanned_id": 103574,
+  "pending": [
+    {
+      "id": 103574,
+      "source_post_url": "https://t.me/jirum/103574",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bRHyjTe",
+      "source_text": "27,320원 ☆특가\n테리파머 호텔 수건 200g 30수 면사, 베이비블루, 10개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bRHyjTe\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T11:04:26+00:00",
+      "title": "27,320원 ☆특가",
+      "sale_price_krw": 27320,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QrummcAr0ZNOBS28iiJxQCZCdBPr8FGePGfxRYTvBgl2_cJ0yHjHkLUcQU6-OmQ47646jhalN5USC-pHgjB5CJcBiI-AFQSmfBNYl-pmiGu9IB0_CKwGuEPeJt-f1NR41ClPmlxnf1EyKKeODhtDmnUGvmO6V6FATwTqij5FNSzGyaHrmqFMcX11GWkWoKXI5umSbv1iU1iTjMvdt-x9g7-9FlgQQiXch-O4P9D9aZI9w-vcn4e7NDEBTkHid7EIn1jpFcr62_dZLsB4rbmaDzkMWISY4BNHmKF2N14ueRLDlUBhDIoJOsi1wySapz-5M09SST7mcodav7A8ngBOrQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3211,6 +3223,13 @@
       "source_title": "3,510원 ☆특가",
       "posted_at_utc": "2026-12-21T06:11:10+00:00",
       "at": "2026-12-21T07:22:14.090693+00:00"
+    },
+    "103551": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/103551",
+      "source_title": "6,270원 ☆특가",
+      "posted_at_utc": "2026-12-21T09:49:21+00:00",
+      "at": "2026-12-21T11:05:11.735401+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -4579,28 +4598,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103551,
-      "source_post_url": "https://t.me/jirum/103551",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VwJH2nA",
-      "source_text": "6,270원 ☆특가\n오뚜기 짜슐랭 145g, 10개\n[쿠팡] (15.3% 할인)\n📌 가격 현황\n- 정상가: 7,400원\n- 할인: 1,130원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VwJH2nA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T09:49:21+00:00",
-      "title": "6,270원 ☆특가",
-      "sale_price_krw": 6270,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797847380,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6480900046",
-          "item_id": "19154733785",
-          "vendor_item_id": "86273585555"
-        },
-        "run_id": "50775025225"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
