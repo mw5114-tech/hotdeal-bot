@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103466,
-  "pending": [],
+  "last_scanned_id": 103467,
+  "pending": [
+    {
+      "id": 103466,
+      "source_post_url": "https://t.me/jirum/103466",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Dc7c4Yc",
+      "source_text": "9,250원 ☆특가\n이클립스 캔디포도향34g,8개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Dc7c4Yc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T06:27:37+00:00",
+      "title": "9,250원 ☆특가",
+      "sale_price_krw": 9250,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797834881,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9289819939",
+          "item_id": "27534129683",
+          "vendor_item_id": "94489709070"
+        },
+        "run_id": "50743122736"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2872,7 +2895,7 @@
       "run_id": "50742898192"
     }
   },
-  "skipped_non_coupang": 4696,
+  "skipped_non_coupang": 4697,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -4115,28 +4138,6 @@
           "vendor_item_id": "76526596432"
         },
         "run_id": "50741861810"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 103466,
-      "source_post_url": "https://t.me/jirum/103466",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Dc7c4Yc",
-      "source_text": "9,250원 ☆특가\n이클립스 캔디포도향34g,8개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Dc7c4Yc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:27:37+00:00",
-      "title": "9,250원 ☆특가",
-      "sale_price_krw": 9250,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797834881,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9289819939",
-          "item_id": "27534129683",
-          "vendor_item_id": "94489709070"
-        },
-        "run_id": "50743122736"
       },
       "photo_prepare_failure_count": 1
     }
