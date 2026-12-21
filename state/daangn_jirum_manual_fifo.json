@@ -27,7 +27,12 @@
       "photo_prepare_failure_count": 1
     }
   ],
-  "in_flight": null,
+  "in_flight": {
+    "id": 103357,
+    "status": "CLAIMED",
+    "run_id": "50715475253",
+    "at": "2026-12-21T02:38:05.565644+00:00"
+  },
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
