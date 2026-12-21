@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103711,
-  "pending": [
-    {
-      "id": 103710,
-      "source_post_url": "https://t.me/jirum/103710",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/nhPh5iT",
-      "source_text": "13,890원 ☆특가\n모나리자 소프트리 미용티슈 230매 12개\n[뽐뿌/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/nhPh5iT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T23:08:27+00:00",
-      "title": "13,890원 ☆특가",
-      "sale_price_krw": 13890,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/BeawYCjkRJzlE8BbZ7i8RMubgkXM2uUSWKAxmXvCst9VU4bYtYnQVtN4x5yrsWKAwMGL9r1uX5cBylNWLben1GmTkblddiarwXlNP7gicLI34aJ7-o8RDFn0KjIYIas0QNc1QfOFIU1QEoQv3IF2aeHFLA30I42F7ubrYu7H4-C7CzF2DKty9VdM9Sf6pM1k1-Ji4BBKCzSCA0TbqRSlHEvqUzEo04DJqFF0E6wei8rYbOucTC58anzpj2WKJ2txidjNIHi_FHUvIZrIRLccxQQD0jIAV_6TNxKN4VLSIDBZIUve0jGasF-JxSkzL9esqsMh-UGgtcGm1ZuU03gxpQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5197,6 +5185,13 @@
       "source_post_url": "https://t.me/jirum/103698",
       "source_title": "29,400원 ☆특가",
       "at": "2026-12-21T18:31:40.700521+00:00"
+    },
+    "103710": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103710",
+      "source_title": "13,890원 ☆특가",
+      "at": "2026-12-21T23:09:18.333297+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
