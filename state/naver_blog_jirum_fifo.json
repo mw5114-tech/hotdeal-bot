@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103298,
-  "pending": [
-    {
-      "id": 103298,
-      "source_message_id": 103298,
-      "source_post_url": "https://t.me/jirum/103298",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uwqLjDh",
-      "title": "5,470원 ☆특가",
-      "source_text": "5,470원 ☆특가\n오리온 왕꿈틀이 젤리, 67g, 10개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uwqLjDh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5470,
-      "posted_at_utc": "2026-12-21T00:13:02+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9843,6 +9832,10 @@
     "103297": {
       "url": "https://blog.naver.com/mw5114/224524646686",
       "at": "2026-12-21T00:10:49.107466+00:00"
+    },
+    "103298": {
+      "url": "https://blog.naver.com/mw5114/224524651410",
+      "at": "2026-12-21T00:15:14.064555+00:00"
     }
   },
   "skipped": {
@@ -13960,12 +13953,7 @@
       "at": "2026-12-20T23:41:48.042882+00:00"
     }
   },
-  "in_flight": {
-    "id": 103298,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50699454062",
-    "at": "2026-12-21T00:14:27.508139+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
