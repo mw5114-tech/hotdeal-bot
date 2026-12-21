@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103426,
-  "pending": [
-    {
-      "id": 103426,
-      "source_message_id": 103426,
-      "source_post_url": "https://t.me/jirum/103426",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CZFRm8D",
-      "title": "3,580원 ☆특가",
-      "source_text": "3,580원 ☆특가\n크라운 카라멜콘 땅콩 72g 4개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CZFRm8D\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3580,
-      "posted_at_utc": "2026-12-21T04:52:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -9987,6 +9976,10 @@
     "103425": {
       "url": "https://blog.naver.com/mw5114/224525006419",
       "at": "2026-12-21T04:33:57.043241+00:00"
+    },
+    "103426": {
+      "url": "https://blog.naver.com/mw5114/224525035611",
+      "at": "2026-12-21T04:54:30.591864+00:00"
     }
   },
   "skipped": {
@@ -14255,12 +14248,7 @@
       "at": "2026-12-21T04:30:29.144120+00:00"
     }
   },
-  "in_flight": {
-    "id": 103426,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "50731143062",
-    "at": "2026-12-21T04:53:43.005953+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
