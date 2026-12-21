@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103491,
-  "pending": [
-    {
-      "id": 103491,
-      "source_post_url": "https://t.me/jirum/103491",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tS6Lprj",
-      "source_text": "10,430원 ☆특가\n퍼기 유아 이유식 파우치토퍼 고래캡 2종, 고래캡 핑크 + 민트\n[쿠팡] (25.5% 할인)\n📌 가격 현황\n- 정상가: 14,000원\n- 할인: 3,570원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tS6Lprj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T07:21:30+00:00",
-      "title": "10,430원 ☆특가",
-      "sale_price_krw": 10430
-    }
-  ],
-  "in_flight": {
-    "id": 103491,
-    "status": "CLAIMED",
-    "run_id": "50750579722",
-    "at": "2026-12-21T07:22:51.515081+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2975,6 +2960,16 @@
       "vendor_item_id": "82426917586",
       "at": "2026-12-21T07:07:12.870951+00:00",
       "run_id": "50748324898"
+    },
+    "103491": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8D%BC%EA%B8%B0-%EC%9C%A0%EC%95%84-%EC%9D%B4%EC%9C%A0%EC%8B%9D-%ED%8C%8C%EC%9A%B0%EC%B9%98%ED%86%A0%ED%8D%BC-%EA%B3%A0%EB%9E%98%EC%BA%A1-2%EC%A2%85-1%EC%84%B8%ED%8A%B8-%EA%B3%A0%EB%9E%98%EC%BA%A1-%ED%95%91-30%ED%95%A0%EC%9D%B8-A6aOg2Wj?from=write",
+      "posted_at_utc": "2026-12-21T07:21:30+00:00",
+      "product_id": "6078278111",
+      "item_id": "12977407011",
+      "vendor_item_id": "85765868680",
+      "at": "2026-12-21T07:23:11.157674+00:00",
+      "run_id": "50750579722"
     }
   },
   "skipped_non_coupang": 4703,
