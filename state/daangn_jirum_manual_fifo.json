@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103472,
-  "pending": [
-    {
-      "id": 103472,
-      "source_post_url": "https://t.me/jirum/103472",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XxKLMF3",
-      "source_text": "3,580원 ☆특가\n크라운 콘치 크림 치즈 스낵, 66g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XxKLMF3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T06:36:28+00:00",
-      "title": "3,580원 ☆특가",
-      "sale_price_krw": 3580,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RsV0b4lUtYq8UpGwcoSojG2FT1vzeYY3tF9X3l8ulwDXZndMhtQitd9qIrB0BC75OEzEEQU50a3nHHTI5pbebWTV4ZTsDJr6aNh8fVrjAJ5rpV4zSCbKYTfOYEEv6C9aVxZszVqualgt_dhZOjzj0oUkB0z4l12rviub4xuZqZJQUm7jVKHQ3XP6HxT4QBwbYEE6bpNlzW1Y7791a-fGAw7yLc3I7K1jTpjBIzp2H8Ej6vALhqS2YNKm45yQeHyVWQjLKjQ9QW5acc04vy0i5IjJPZ4z7S2CtUh5myglKMJqNihoIh3yuKPfrkzlIzuaNLCnSrlIZ_U8_np1VTBz7w.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4160,6 +4148,30 @@
           "vendor_item_id": "76526596432"
         },
         "run_id": "50741861810"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 103472,
+      "source_post_url": "https://t.me/jirum/103472",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XxKLMF3",
+      "source_text": "3,580원 ☆특가\n크라운 콘치 크림 치즈 스낵, 66g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XxKLMF3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T06:36:28+00:00",
+      "title": "3,580원 ☆특가",
+      "sale_price_krw": 3580,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/RsV0b4lUtYq8UpGwcoSojG2FT1vzeYY3tF9X3l8ulwDXZndMhtQitd9qIrB0BC75OEzEEQU50a3nHHTI5pbebWTV4ZTsDJr6aNh8fVrjAJ5rpV4zSCbKYTfOYEEv6C9aVxZszVqualgt_dhZOjzj0oUkB0z4l12rviub4xuZqZJQUm7jVKHQ3XP6HxT4QBwbYEE6bpNlzW1Y7791a-fGAw7yLc3I7K1jTpjBIzp2H8Ej6vALhqS2YNKm45yQeHyVWQjLKjQ9QW5acc04vy0i5IjJPZ4z7S2CtUh5myglKMJqNihoIh3yuKPfrkzlIzuaNLCnSrlIZ_U8_np1VTBz7w.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797835454,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "4927345",
+          "item_id": "18626825281",
+          "vendor_item_id": "85762198943"
+        },
+        "run_id": "50744389551"
       },
       "photo_prepare_failure_count": 1
     }
