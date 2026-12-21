@@ -3,28 +3,6 @@
   "last_scanned_id": 103407,
   "pending": [
     {
-      "id": 103403,
-      "source_post_url": "https://t.me/jirum/103403",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SnMHb7E",
-      "source_text": "1,870원 ☆특가\n롯데햄 알뜰소시지 500g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SnMHb7E\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T03:36:05+00:00",
-      "title": "1,870원 ☆특가",
-      "sale_price_krw": 1870,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797825056,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8412642732",
-          "item_id": "24325476883",
-          "vendor_item_id": "91341172712"
-        },
-        "run_id": "50722834742"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103404,
       "source_post_url": "https://t.me/jirum/103404",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3cHJaqX",
@@ -47,12 +25,7 @@
       "photo_prepare_failure_count": 1
     }
   ],
-  "in_flight": {
-    "id": 103403,
-    "status": "CLAIMED",
-    "run_id": "50723956121",
-    "at": "2026-12-21T03:53:18.759907+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2659,6 +2632,16 @@
       "item_id": "18873053102",
       "vendor_item_id": "86203576556",
       "at": "2026-12-21T03:53:04.074609+00:00",
+      "run_id": "50723956121"
+    },
+    "103403": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%ED%96%84-%EC%95%8C%EB%9C%B0%EC%86%8C%EC%8B%9C%EC%A7%80-500g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AeebDazA?from=write",
+      "posted_at_utc": "2026-12-21T03:36:05+00:00",
+      "product_id": "8412642732",
+      "item_id": "24325476883",
+      "vendor_item_id": "91341172712",
+      "at": "2026-12-21T03:53:37.144225+00:00",
       "run_id": "50723956121"
     }
   },
