@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103699,
-  "pending": [],
+  "last_scanned_id": 103701,
+  "pending": [
+    {
+      "id": 103701,
+      "source_post_url": "https://t.me/jirum/103701",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W4kMp2W",
+      "source_text": "5,530원 ☆특가\n오뚜기 열라면 120g, 10봉\n[쿠팡] (21.0% 할인)\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 1,470원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W4kMp2W\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T21:46:18+00:00",
+      "title": "5,530원 ☆특가",
+      "sale_price_krw": 5530
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3522,7 +3532,7 @@
       "run_id": "50862431634"
     }
   },
-  "skipped_non_coupang": 4805,
+  "skipped_non_coupang": 4806,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3565,6 +3575,13 @@
       "source_title": "3,750원 ☆특가",
       "posted_at_utc": "2026-12-21T12:37:57+00:00",
       "at": "2026-12-21T13:44:15.282281+00:00"
+    },
+    "103699": {
+      "status": "DEAL_OVER_60_MINUTES_OLD",
+      "source_post_url": "https://t.me/jirum/103699",
+      "source_title": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
+      "posted_at_utc": "2026-12-21T19:17:30+00:00",
+      "at": "2026-12-21T21:47:16.723189+00:00"
     }
   },
   "skipped_unverifiable": {
@@ -5152,28 +5169,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103699,
-      "source_post_url": "https://t.me/jirum/103699",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JP5eZVJ",
-      "source_text": "9,970원 👍대박\n필라델피아 크림치즈, 16.67g, 6개입, 4개\n[쿠팡] (34.2% 할인)\n📌 가격 현황\n- 정상가: 15,160원\n- 할인: 5,190원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JP5eZVJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T19:17:30+00:00",
-      "title": "필라델피아 크림치즈, 16.67g, 6개입, 4개",
-      "sale_price_krw": 9970,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797881480,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7319954910",
-          "item_id": "7803505057",
-          "vendor_item_id": "75093491794"
-        },
-        "run_id": "50880075908"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
