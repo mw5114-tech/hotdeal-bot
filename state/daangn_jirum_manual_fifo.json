@@ -3,28 +3,6 @@
   "last_scanned_id": 103616,
   "pending": [
     {
-      "id": 103607,
-      "source_post_url": "https://t.me/jirum/103607",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BnXVvLg",
-      "source_text": "2,040원 ☆특가\n디어파인 두유 흑임자 그릭요거트 100g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BnXVvLg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T12:33:16+00:00",
-      "title": "2,040원 ☆특가",
-      "sale_price_krw": 2040,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797856837,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8106331419",
-          "item_id": "22947430294",
-          "vendor_item_id": "89981733863"
-        },
-        "run_id": "50801639639"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103613,
       "source_post_url": "https://t.me/jirum/103613",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EPsSoCE",
@@ -56,12 +34,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/A-WJY7_LysqCHn26ikY0cG2OneJ2WbGpQ7ritmK0qQhwr1IxVYDzUm2dsGCwbvjWzIRkveNqDhCNolmweLMGj-wGciy7XBhsutKGymQf4ItF6hknM3wVwnHW3KaVUd3gebKOjh_5mxqmRxtOLCX0k9eV3UiFyyMF-lAXNsLhb2zh7vdhDA_1Dg_tn7lor3xnQ6rwl8dop5_PgHBXOV4X_6i11U5JUcz73zDCIZWfKWPM7YoEjbGoT-QrHrxF6RWTiU7ghKCQgsF_aatdyUM5uFv3bvNEALpc8vQzvDSYa1Xho2I5JKqUaYK4tje7LO7ZMbQ0FWyuWTijbS0A5xR9ZA.jpg"
     }
   ],
-  "in_flight": {
-    "id": 103607,
-    "status": "CLAIMED",
-    "run_id": "50802773677",
-    "at": "2026-12-21T12:41:39.605563+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3339,6 +3312,16 @@
       "vendor_item_id": "89012183000",
       "at": "2026-12-21T12:33:42.831790+00:00",
       "run_id": "50801361471"
+    },
+    "103607": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%94%94%EC%96%B4%ED%8C%8C%EC%9D%B8-%EB%91%90%EC%9C%A0-%ED%9D%91%EC%9E%84%EC%9E%90-%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8-100g-1%EA%B0%9C%EC%9E%85-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-dZ7kp6xj?from=write",
+      "posted_at_utc": "2026-12-21T12:33:16+00:00",
+      "product_id": "8106331419",
+      "item_id": "22947430294",
+      "vendor_item_id": "89981733863",
+      "at": "2026-12-21T12:41:57.790147+00:00",
+      "run_id": "50802773677"
     }
   },
   "skipped_non_coupang": 4760,
