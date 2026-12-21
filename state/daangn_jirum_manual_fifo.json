@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103488,
-  "pending": [
-    {
-      "id": 103486,
-      "source_post_url": "https://t.me/jirum/103486",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HHq5uoy",
-      "source_text": "9,900원 ☆특가\n켈로그 프링글스 110g 7종 2+2+2\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HHq5uoy\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T07:06:25+00:00",
-      "title": "9,900원 ☆특가",
-      "sale_price_krw": 9900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jY1fdSH71O0RuAMFApE6gAyRxYCNv_LBhVev8ls9oD4RB0ZWQIeWxP0_A8_vxXjM0zOA11kn0qf_9H9UGzbaPlsigwHP3t9hVQ1mkrxr0jgM0Dhx4oFqf3Xh4z1NbFlmDwjrU-DB80rwAd73UFfjnYWnQCp5u-rfhicL1c0cXZsTEKouogNlYBbHALP0NKgdqDdXs0Vx4QIeoLfLIiqg3pNMy4g0eznhsIH5FaLWEYQ5mM0GPl9VB_m6zPnivCWQlz3VJA9fpGf2kvSLCqzFErkQaX3JNnfVf5cLZcMV4jw9UOfBJA-4U7srhb2uhb_up-R7DntEiZBEA3FLDD4UgA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4179,6 +4167,13 @@
       "source_post_url": "https://t.me/jirum/103488",
       "source_title": "45,570원 ☆특가",
       "at": "2026-12-21T07:07:36.531797+00:00"
+    },
+    "103486": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103486",
+      "source_title": "9,900원 ☆특가",
+      "at": "2026-12-21T07:07:52.665922+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
