@@ -3,15 +3,6 @@
   "last_scanned_id": 103389,
   "pending": [
     {
-      "id": 103371,
-      "source_post_url": "https://t.me/jirum/103371",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GJEBRop",
-      "source_text": "7,630원 👍대박\n초정탄산수, 190ml, 30개\n[쿠팡] (34.0% 할인)\n📌 가격 현황\n- 정상가: 11,561원\n- 할인: 3,931원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GJEBRop\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:40:52+00:00",
-      "title": "초정탄산수, 190ml, 30개",
-      "sale_price_krw": 7630
-    },
-    {
       "id": 103376,
       "source_post_url": "https://t.me/jirum/103376",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ryCtPgc",
@@ -3714,5 +3705,28 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": []
+  "lowchart_deferred": [
+    {
+      "id": 103371,
+      "source_post_url": "https://t.me/jirum/103371",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GJEBRop",
+      "source_text": "7,630원 👍대박\n초정탄산수, 190ml, 30개\n[쿠팡] (34.0% 할인)\n📌 가격 현황\n- 정상가: 11,561원\n- 할인: 3,931원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GJEBRop\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T02:40:52+00:00",
+      "title": "초정탄산수, 190ml, 30개",
+      "sale_price_krw": 7630,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797823059,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8060571285",
+          "item_id": "17599609311",
+          "vendor_item_id": "3648273397"
+        },
+        "run_id": "50714908172"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ]
 }
