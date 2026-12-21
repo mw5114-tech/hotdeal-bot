@@ -3,28 +3,6 @@
   "last_scanned_id": 103407,
   "pending": [
     {
-      "id": 103401,
-      "source_post_url": "https://t.me/jirum/103401",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8emWiYE",
-      "source_text": "10,530원 🔥🔥🔥무지성\n풀무원 순쌀 떡국떡, 1.5kg, 3개\n[쿠팡] (47.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 19,868원\n- 할인: 9,338원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8emWiYE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T03:34:15+00:00",
-      "title": "풀무원 순쌀 떡국떡, 1.5kg, 3개",
-      "sale_price_krw": 10530,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797824955,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "1278087108",
-          "item_id": "19225061399",
-          "vendor_item_id": "86341717538"
-        },
-        "run_id": "50722834742"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103402,
       "source_post_url": "https://t.me/jirum/103402",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/N8bSkTr",
@@ -91,12 +69,7 @@
       "photo_prepare_failure_count": 1
     }
   ],
-  "in_flight": {
-    "id": 103401,
-    "status": "CLAIMED",
-    "run_id": "50723956121",
-    "at": "2026-12-21T03:52:12.846901+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2684,6 +2657,16 @@
       "vendor_item_id": "88992964550",
       "at": "2026-12-21T03:49:47.346398+00:00",
       "run_id": "50723287698"
+    },
+    "103401": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%92%80%EB%AC%B4%EC%9B%90-%EC%88%9C%EC%8C%80-%EB%96%A1%EA%B5%AD%EB%96%A1-15kg-3%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dDWBOwVP?from=write",
+      "posted_at_utc": "2026-12-21T03:34:15+00:00",
+      "product_id": "1278087108",
+      "item_id": "19225061399",
+      "vendor_item_id": "86341717538",
+      "at": "2026-12-21T03:52:31.442954+00:00",
+      "run_id": "50723956121"
     }
   },
   "skipped_non_coupang": 4673,
