@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103544,
-  "pending": [],
+  "last_scanned_id": 103549,
+  "pending": [
+    {
+      "id": 103546,
+      "source_post_url": "https://t.me/jirum/103546",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ozEJfLr",
+      "source_text": "3,570원 ☆특가\n오뚜기 진라면 컵 매운맛 65g\n[FM코리아/쿠팡프레시]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ozEJfLr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T09:36:39+00:00",
+      "title": "3,570원 ☆특가",
+      "sale_price_krw": 3570,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/rtzbSuIBgr46GZpDjaTSf7xqDLVy-3rhsRTJBon1ceh-cYXPSwAEDP15a2L2a1Tv3dBvwRJNIiIYqYU1Un7RxbQsBauoR0U9BQIx5JkuLY2LgM5uxmVpJpB9IM9yUHweWYdUBtE0loMHg9rYasKSWDWXRlivB7vQZgg1CsT5Bqt6qatNjcQiN05iUb6mvAquLUmZzjHwyW0RQbmv5QoxiTh0YFZQXFFnXtIUHcPTt5wOfMa4_3mCab8N-Gfa8GYDkDrJQwX6t-1ksG0hqo1gMqgB6c_YDgsUnMeLO2CA8ZOfUr_DQ9GHDgRtPNyWPRkPdnt52IMXkZXOhY3K0nrKUw.jpg"
+    },
+    {
+      "id": 103547,
+      "source_post_url": "https://t.me/jirum/103547",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vP8DERQ",
+      "source_text": "12,000원 ☆특가\n플랙커스 트윈라인 치실 300개입\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vP8DERQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-21T09:37:26+00:00",
+      "title": "12,000원 ☆특가",
+      "sale_price_krw": 12000,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/pz-ej5Ok7wyHWLC1gcFT1ZeAqWlXDG3NpsYsV8HU6VBjBPcb45Me9Ylta5CcKL9NmkgXbxwP3xUq54sN_2I3RZAe92aY3TbBsKX4n_i0Mdg3qccJrLNIyxqzgRb-GaWpcdezvQ_hGKTpZy8bNLhEdo9DbNC2zyDj8pU_oRB23jmdwerFurlEFl0ixaQPxpkAYSQ6sIyDzBzovPcrHg4KYu7xUUO5WejC_tR5Mqz82jWbuIjQ8cnjVIhgo3Fq6XVAPkqy96ioA_ntjHCzRHgxN6HFjvjNgXR7WMto0fUFI_8LGkGbFl0C5EPc8a_TP1DbMc7GpHKU4vxSEbbGSGFo3Q.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3062,7 +3085,7 @@
       "run_id": "50769889381"
     }
   },
-  "skipped_non_coupang": 4736,
+  "skipped_non_coupang": 4739,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
