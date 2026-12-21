@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103549,
-  "pending": [
-    {
-      "id": 103547,
-      "source_post_url": "https://t.me/jirum/103547",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vP8DERQ",
-      "source_text": "12,000원 ☆특가\n플랙커스 트윈라인 치실 300개입\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vP8DERQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-21T09:37:26+00:00",
-      "title": "12,000원 ☆특가",
-      "sale_price_krw": 12000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/pz-ej5Ok7wyHWLC1gcFT1ZeAqWlXDG3NpsYsV8HU6VBjBPcb45Me9Ylta5CcKL9NmkgXbxwP3xUq54sN_2I3RZAe92aY3TbBsKX4n_i0Mdg3qccJrLNIyxqzgRb-GaWpcdezvQ_hGKTpZy8bNLhEdo9DbNC2zyDj8pU_oRB23jmdwerFurlEFl0ixaQPxpkAYSQ6sIyDzBzovPcrHg4KYu7xUUO5WejC_tR5Mqz82jWbuIjQ8cnjVIhgo3Fq6XVAPkqy96ioA_ntjHCzRHgxN6HFjvjNgXR7WMto0fUFI_8LGkGbFl0C5EPc8a_TP1DbMc7GpHKU4vxSEbbGSGFo3Q.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4383,6 +4371,13 @@
       "source_post_url": "https://t.me/jirum/103543",
       "source_title": "69,300원 ☆특가",
       "at": "2026-12-21T09:36:45.316867+00:00",
+      "attempts": 1
+    },
+    "103547": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103547",
+      "source_title": "12,000원 ☆특가",
+      "at": "2026-12-21T09:38:47.406183+00:00",
       "attempts": 1
     }
   },
