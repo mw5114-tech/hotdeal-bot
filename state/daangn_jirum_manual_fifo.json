@@ -1,32 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103390,
-  "pending": [
-    {
-      "id": 103379,
-      "source_post_url": "https://t.me/jirum/103379",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/95Pkoiu",
-      "source_text": "159,100원 ☆특가\n세이코 셀렉션 S시리즈 SBTH005\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/95Pkoiu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:58:35+00:00",
-      "title": "159,100원 ☆특가",
-      "sale_price_krw": 159100,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/cD4EY_xLTBfFggLnCY49hz6nb2-6GXD-bgBb0POt5NQwkechFWIbvgXNjnE5SutSky2VZIp-6g8wYkMgpXYSp52zvVlzgRqkWTA0hcByr6AK3jyIGrcBZr8ysm8W3Xkz_e35yHG23yXqJMOUAC61eaZ47zPoFqDzev6oRnXz_qVKZfzT_z5tWqpv4fvpWgWw4h0FHHtI1o0bOTQO_01IqAVqtHKbNiYb9W1tK4d8z1tQT_5wEpmb90ShqKVO4YGkWvAuqXMj4CHvzDJxQ7B3QbG7RPDGPsKIrvjz0E7PiRPHjy5CPH2s1zay4YKva6JB2A9PTYrAWLmZeRBWGgUG1w.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797823113,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7969739810",
-          "item_id": "22069032731",
-          "vendor_item_id": "89116142869"
-        },
-        "run_id": "50714908172"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3638,6 +3613,12 @@
       "source_title": "14,900원 ☆특가",
       "at": "2026-12-21T03:13:34.920136+00:00",
       "attempts": 1
+    },
+    "103379": {
+      "status": "PHOTO_EVIDENCE_UNAVAILABLE",
+      "source_post_url": "https://t.me/jirum/103379",
+      "source_title": "159,100원 ☆특가",
+      "at": "2026-12-21T03:20:18.864463+00:00"
     }
   },
   "single_test_repost_20261103": {
