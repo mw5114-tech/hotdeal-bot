@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103521,
-  "pending": [],
+  "last_scanned_id": 103523,
+  "pending": [
+    {
+      "id": 103523,
+      "source_post_url": "https://t.me/jirum/103523",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cdprEJS",
+      "source_text": "14,800원 ☆특가\n싱하탄산수 325ml 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cdprEJS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T08:41:28+00:00",
+      "title": "14,800원 ☆특가",
+      "sale_price_krw": 14800,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/ZzxYAakvCSL9pIg6KMHIx5YlmxuXKuB0UdISlcIXEJ_sfsqxbnGwVedaGE2PIl34jCjfd7lwDa9tgVMOXSDY6tUlgKn7Y8acpF3xEkhFd04a0inUYehPe580AV6Px4e2bUxGpXSJa1LD_gUW_jKM2Io6SQczWOXp9G7fWoLrYqaeGo89xOP1ntclkbwA05g3nFJHl588BBuvPg5kCX1mDkIWVPtdD4yRZh8kMFHL35bSlWcH0iL1St2DUF_Rm5x2TN3QIAVuVdJi8v7C6n5fBSB9c9HgT-ntaHzWhBJCdk84iiLJe4QuP1UDRBIaOjcGN6u_McfcNjETJFAz0WuqEQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3032,7 +3044,7 @@
       "run_id": "50758712026"
     }
   },
-  "skipped_non_coupang": 4721,
+  "skipped_non_coupang": 4722,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
