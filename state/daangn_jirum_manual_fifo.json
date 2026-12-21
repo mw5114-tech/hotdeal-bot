@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103495,
-  "pending": [],
+  "last_scanned_id": 103497,
+  "pending": [
+    {
+      "id": 103496,
+      "source_post_url": "https://t.me/jirum/103496",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aQRQkFH",
+      "source_text": "34,780원 ☆특가\n비발디파크 리프트 주중 3시간권\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aQRQkFH\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-21T07:35:26+00:00",
+      "title": "34,780원 ☆특가",
+      "sale_price_krw": 34780,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/lV29_zgAn8Ga-UqqnEPrWzoEAT-cC-L1rdRtOl4eAUnErO08Oft0oCuTPCE1snN9l4dfCuuCj6sHrT1Fwi6XxtnmtWxxVxfGJR7bIJmPLuRaEd2rZJlXB-FVeTMVM1It4JBpTjhOydIMK0Ifxg1S28gDnTN7ZrMumky2ozroFsO69dCUfAeDxF56g3QxPVPSsMBmZBPKlLO_WEVTCjT1Tarnbd4HnQI8jRyzhBw9lfxOcw-fRmGWIBvHfPwGmxCFvGQkapmzA1qNcstVpXAgLk8ghe_uuDJzoft-uEczfT7m9guek0pJaEbrA598hEBi38bd4bck5o3IYp3aDfD44g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2982,7 +2994,7 @@
       "run_id": "50752001634"
     }
   },
-  "skipped_non_coupang": 4706,
+  "skipped_non_coupang": 4707,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
