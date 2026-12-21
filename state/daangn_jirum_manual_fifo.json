@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103299,
-  "pending": [],
+  "last_scanned_id": 103304,
+  "pending": [
+    {
+      "id": 103302,
+      "source_post_url": "https://t.me/jirum/103302",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/T59MQUL",
+      "source_text": "19,310원 ☆특가\n청정원 순창 우리쌀로 만든 100% 국산 고추장, 1kg, 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/T59MQUL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T00:39:25+00:00",
+      "title": "19,310원 ☆특가",
+      "sale_price_krw": 19310,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/fGahJ6OsL2xPry2oaAXbWoydhuJUYlWGhgK6UgYo9LhPKUuGeYg-_ZeCJNHavj-QUZ1hu6hTixNlMHcUeHTpn3kfg9WhsgnWrR26X4LhHO0Z3ok3oUgKb4aLX_EPWPGT7vJYII3eewUiyeUl_NIwdyZeXcnYFEhiQEtgjA_9otuWW7fsIdapeKoR5QUJKw9LyBHupHgyN8Jj4ZFJPZ3hZ6ISWuo58Hqd-iMYAGIyiR-MTTZeSd_WrSx6xvvtXUSkZtW-mf5ZdsIr8lO4CleevOEfcxVPzh4i7ARYxl-SqLvGkjpETd5Wn7e36qHMiizT42FU5KeMi0x9lhjNwax3Yw.jpg"
+    },
+    {
+      "id": 103303,
+      "source_post_url": "https://t.me/jirum/103303",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VrbMrxV",
+      "source_text": "9,380원 ☆특가\n롯데제과 칙촉 오리지널, 168g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VrbMrxV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T00:39:29+00:00",
+      "title": "9,380원 ☆특가",
+      "sale_price_krw": 9380,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/U4aJc323yDMUNrlNsJ2DLEJAZJdFo_IR769MgkbdSDwAPWIU7eK8o6JsP81zb37ARnhSaW9axsl4FWIGa3GeFSRKyGxmDphTz3-dwKpX15G66ZQqqwHR5rcEamYa2GIE10ASXLJ_XUv5CXR5NVppemX2r5CK5YrAyt11lXwYn5pFX6j_QDxhS_LdRudmASUTNeYpHDEUjv3uIm1h7bSxXwJ1gmcYkijm4yu6vNmK29HQKoB5SHnqBJv69bTfrAJPyBOUexWqP4Ew-YT8va1deiKgM38KZ_WlphRbn5NVGwtEUiGZMpwzB9quYqkJdw7R32hMSYo2TECZi3CQfp9zHg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -2372,7 +2395,7 @@
       "run_id": "50699454062"
     }
   },
-  "skipped_non_coupang": 4622,
+  "skipped_non_coupang": 4624,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -3259,6 +3282,12 @@
       "source_post_url": "https://t.me/jirum/103295",
       "source_title": "마루찬 미니마루 버터 풍미 콘 미소 라멘 49g, 12개",
       "at": "2026-12-20T23:58:29.399438+00:00"
+    },
+    "103304": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103304",
+      "source_title": "27,440원 ☆특가",
+      "at": "2026-12-21T00:40:10.381000+00:00"
     }
   },
   "single_test_repost_20261103": {
