@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103697,
-  "pending": [
-    {
-      "id": 103696,
-      "source_post_url": "https://t.me/jirum/103696",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Phi9vWf",
-      "source_text": "15,930원 ☆특가\n크리스마스 트리 180cm 북유럽풍 기본\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Phi9vWf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T17:50:26+00:00",
-      "title": "15,930원 ☆특가",
-      "sale_price_krw": 15930,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/iSEAVCiMuWdn0qTdsXZvss0zSAPTo2PnR9DdM9TcEspU8AawaOcXjtR0YlI-TbW1kMQbPhGlxB02auWSvAIQ0MMM8bsi4pjBGLZENK3grQ3Fk7hwW9zwB_h8F5guueeWNxzt9QJMleOF27FyagR1swhr3M01qTYQx1ppKm03bKasH_GU6PsBRD-gBUVTl5ncn8kSvVndqHvuaJVczHNX4IW0zpbTPoVEuuxi_3Ctlpw5Mb9-PH1qKHv-ZRn6NNu-o5jpHnwIMnEKyxhZma1L1NOcMbJEp4URljh7SLVB5TvQLot8E7jgiY2BZSP5yzmjLSHcpYKt5Za6AWkbZDBo0A.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103696,
-    "status": "CLAIMED",
-    "run_id": "50862431634",
-    "at": "2026-12-21T17:52:32.475333+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3527,6 +3510,16 @@
       "vendor_item_id": "85072687587",
       "at": "2026-12-21T17:36:47.277644+00:00",
       "run_id": "50859211496"
+    },
+    "103696": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-XUMJ-%EA%B3%A0%EA%B8%89-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8A%B8%EB%A6%AC-180cm-%EB%B6%81%EC%9C%A0%EB%9F%BD%ED%92%8D-PVCPE-60%ED%95%A0%EC%9D%B8-PmvYnzod?from=write",
+      "posted_at_utc": "2026-12-21T17:50:26+00:00",
+      "product_id": "9795533808",
+      "item_id": "29329885271",
+      "vendor_item_id": "96244053768",
+      "at": "2026-12-21T17:52:54.129709+00:00",
+      "run_id": "50862431634"
     }
   },
   "skipped_non_coupang": 4805,
