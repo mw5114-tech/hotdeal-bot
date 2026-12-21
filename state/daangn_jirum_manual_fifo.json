@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103357,
-  "pending": [
-    {
-      "id": 103357,
-      "source_post_url": "https://t.me/jirum/103357",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pRF98w7",
-      "source_text": "9,900원 ☆특가\n앙블랑 100매 대용량 물티슈 네오 그리너리 10팩\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pRF98w7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:20:25+00:00",
-      "title": "9,900원 ☆특가",
-      "sale_price_krw": 9900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/dU8yN2Mon8AvstQT2P62H58L519aDvm-Q9SMayNdz8oBjwwttYL4Yp-mCjkWtqgVu4XQCis0tA_GNEschRSalx23p9Mb2BJeIg8fh3AN7u9za8GcKPA1zvHTmXrsWmreg2aEMHktj7xDmVwqbmBH2GkT82Cwyt6oYXPOQH_nNiTdXqGvcCI7BatAo8JkOmSAkmc-EYjGW701N7pViPYWQI8mcltVUMueJwiCtpdGyiUILW1ZpkViqD9ULdT-Z-WI2gTECW8CM9HgYJDnq6pvQcQc_FonRa82uvJWFDWLB8zynV1m4rs8QJJwiRy_85T4JasU0QpyZVMMKqSrgy6jaA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3654,6 +3642,30 @@
           "product_id": "9303936790",
           "item_id": "14017346930",
           "vendor_item_id": "80519514869"
+        },
+        "run_id": "50713922621"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 103357,
+      "source_post_url": "https://t.me/jirum/103357",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pRF98w7",
+      "source_text": "9,900원 ☆특가\n앙블랑 100매 대용량 물티슈 네오 그리너리 10팩\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pRF98w7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-21T02:20:25+00:00",
+      "title": "9,900원 ☆특가",
+      "sale_price_krw": 9900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dU8yN2Mon8AvstQT2P62H58L519aDvm-Q9SMayNdz8oBjwwttYL4Yp-mCjkWtqgVu4XQCis0tA_GNEschRSalx23p9Mb2BJeIg8fh3AN7u9za8GcKPA1zvHTmXrsWmreg2aEMHktj7xDmVwqbmBH2GkT82Cwyt6oYXPOQH_nNiTdXqGvcCI7BatAo8JkOmSAkmc-EYjGW701N7pViPYWQI8mcltVUMueJwiCtpdGyiUILW1ZpkViqD9ULdT-Z-WI2gTECW8CM9HgYJDnq6pvQcQc_FonRa82uvJWFDWLB8zynV1m4rs8QJJwiRy_85T4JasU0QpyZVMMKqSrgy6jaA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797820607,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8277581793",
+          "item_id": "23861766808",
+          "vendor_item_id": "91766796255"
         },
         "run_id": "50713922621"
       },
