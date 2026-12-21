@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103713,
-  "pending": [],
+  "last_scanned_id": 103716,
+  "pending": [
+    {
+      "id": 103714,
+      "source_message_id": 103714,
+      "source_post_url": "https://t.me/jirum/103714",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/nNBscEd",
+      "title": "7,900원 ☆특가",
+      "source_text": "7,900원 ☆특가\n유한락스 멀티액션 레귤러 1.8L 2개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/nNBscEd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7900,
+      "posted_at_utc": "2026-12-21T23:26:26+00:00"
+    },
+    {
+      "id": 103716,
+      "source_message_id": 103716,
+      "source_post_url": "https://t.me/jirum/103716",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YYRNHqf",
+      "title": "12,560원 ☆특가",
+      "source_text": "12,560원 ☆특가\n모던하우스 크리스마스 블록 책 속의 작은 집 526pcs\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YYRNHqf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12560,
+      "posted_at_utc": "2026-12-21T23:26:36+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -14899,6 +14920,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-21T23:09:19.350443+00:00"
+    },
+    "103715": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-21T23:27:39.091599+00:00"
     }
   },
   "in_flight": null,
