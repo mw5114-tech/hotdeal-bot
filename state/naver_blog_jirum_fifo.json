@@ -3,17 +3,6 @@
   "last_scanned_id": 103415,
   "pending": [
     {
-      "id": 103407,
-      "source_message_id": 103407,
-      "source_post_url": "https://t.me/jirum/103407",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Y9BAbs6",
-      "title": "5,240원 ☆특가",
-      "source_text": "5,240원 ☆특가\n그라스랜드 가염버터 (냉동), 454g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Y9BAbs6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5240,
-      "posted_at_utc": "2026-12-21T03:44:17+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103410,
       "source_message_id": 103410,
       "source_post_url": "https://t.me/jirum/103410",
@@ -14226,6 +14215,11 @@
     "103408": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-21T04:04:39.232909+00:00"
+    },
+    "103407": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-21T04:07:51.892549+00:00"
     }
   },
   "in_flight": null,
