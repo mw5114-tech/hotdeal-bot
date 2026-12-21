@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103484,
-  "pending": [
-    {
-      "id": 103484,
-      "source_post_url": "https://t.me/jirum/103484",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aEEQHq5",
-      "source_text": "5,230원 ☆특가\n서울우유 더 진한 순수 플레인 요거트 1.8L\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aEEQHq5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T07:01:42+00:00",
-      "title": "5,230원 ☆특가",
-      "sale_price_krw": 5230
-    }
-  ],
-  "in_flight": {
-    "id": 103484,
-    "status": "CLAIMED",
-    "run_id": "50747796259",
-    "at": "2026-12-21T07:02:55.611109+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2955,6 +2940,16 @@
       "vendor_item_id": "91161674966",
       "at": "2026-12-21T07:01:53.912697+00:00",
       "run_id": "50747418787"
+    },
+    "103484": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%84%9C%EC%9A%B8%EC%9A%B0%EC%9C%A0-%EB%8D%94-%EC%A7%84%ED%95%9C-%EC%88%9C%EC%88%98-%ED%94%8C%EB%A0%88%EC%9D%B8-%EC%9A%94%EA%B1%B0%ED%8A%B8-18L-1%EA%B0%9C%EC%9E%85-1-30%ED%95%A0%EC%9D%B8-PmvY4k9d?from=write",
+      "posted_at_utc": "2026-12-21T07:01:42+00:00",
+      "product_id": "296352196",
+      "item_id": "934419020",
+      "vendor_item_id": "5315055138",
+      "at": "2026-12-21T07:03:13.868325+00:00",
+      "run_id": "50747796259"
     }
   },
   "skipped_non_coupang": 4701,
