@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103563,
-  "pending": [
-    {
-      "id": 103563,
-      "source_post_url": "https://t.me/jirum/103563",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jSqQoji",
-      "source_text": "4,840원 ☆특가\n덴마크 드링킹 요거트 플레인 275ml 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jSqQoji\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T10:14:14+00:00",
-      "title": "4,840원 ☆특가",
-      "sale_price_krw": 4840
-    }
-  ],
-  "in_flight": {
-    "id": 103563,
-    "status": "CLAIMED",
-    "run_id": "50778244113",
-    "at": "2026-12-21T10:16:18.111817+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3135,6 +3120,16 @@
       "vendor_item_id": "70356480831",
       "at": "2026-12-21T10:15:19.162938+00:00",
       "run_id": "50777785629"
+    },
+    "103563": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B4%EB%A7%88%ED%81%AC-%EB%93%9C%EB%A7%81%ED%82%B9-%EC%9A%94%EA%B5%AC%EB%A5%B4%ED%8A%B8-%ED%94%8C%EB%A0%88%EC%9D%B8-275ml-1%EA%B0%9C%EC%9E%85-6%EA%B0%9C-45%ED%95%A0%EC%9D%B8-PMlJ8NGA?from=write",
+      "posted_at_utc": "2026-12-21T10:14:14+00:00",
+      "product_id": "6820726908",
+      "item_id": "23820427651",
+      "vendor_item_id": "90844156834",
+      "at": "2026-12-21T10:16:36.828239+00:00",
+      "run_id": "50778244113"
     }
   },
   "skipped_non_coupang": 4743,
