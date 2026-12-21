@@ -3,28 +3,6 @@
   "last_scanned_id": 103365,
   "pending": [
     {
-      "id": 103329,
-      "source_post_url": "https://t.me/jirum/103329",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/skA6HCu",
-      "source_text": "12,720원 ☆특가\n더메나쥬리 상하목장 우유 레이어 케이크(냉동), 550g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/skA6HCu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T01:47:21+00:00",
-      "title": "12,720원 ☆특가",
-      "sale_price_krw": 12720,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797820282,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6774307888",
-          "item_id": "15913771085",
-          "vendor_item_id": "83121237983"
-        },
-        "run_id": "50713922621"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103360,
       "source_post_url": "https://t.me/jirum/103360",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QXu4AVY",
@@ -47,12 +25,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/PjNYl4el2VnYj8tz_k_P8Y-ayPI5ciIxFzF-zDWy_5H9vNydST-DnsgQuansJeoE9P0QQRUiPM36LMTCIRIDQxlb0wELJ96mnprF0Fp_3bJFoCZhK9jRg67PWeENqYSg9JINEdfCmqm-2NPTtXVQTyOuEtAnLdb57K3dgA3MEQfUpvBLf8OVJwHZMqaptU3LMTeEfngKIcNXiMetF1ZPVDCM1TNDbxVN704UpIxX5TgxW67xlTLwBgZEuNICNc0qlpGRxhEwXolLkwKrRV6D_clQhZkEk7FIdLe6BDNIM6nHGDTamGr8PaE4D946CLx-drafrtOBac5TXkQTVva9ag.jpg"
     }
   ],
-  "in_flight": {
-    "id": 103329,
-    "status": "CLAIMED",
-    "run_id": "50714595197",
-    "at": "2026-12-21T02:32:41.132992+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2489,6 +2462,16 @@
       "item_id": "17905761258",
       "vendor_item_id": "85068503549",
       "at": "2026-12-21T02:32:37.139023+00:00",
+      "run_id": "50714595197"
+    },
+    "103329": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%94%EB%A9%94%EB%82%98%EC%A5%AC%EB%A6%AC-%EC%83%81%ED%95%98%EB%AA%A9%EC%9E%A5-%EC%9A%B0%EC%9C%A0-%EB%A0%88%EC%9D%B4%EC%96%B4-%EC%BC%80%EC%9D%B4%ED%81%AC%EB%83%89%EB%8F%99-1%EA%B0%9C-550-55%ED%95%A0%EC%9D%B8-A3okYEDA?from=write",
+      "posted_at_utc": "2026-12-21T01:47:21+00:00",
+      "product_id": "6774307888",
+      "item_id": "15913771085",
+      "vendor_item_id": "83121237983",
+      "at": "2026-12-21T02:33:00.797453+00:00",
       "run_id": "50714595197"
     }
   },
