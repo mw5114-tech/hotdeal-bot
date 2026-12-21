@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103707,
-  "pending": [
-    {
-      "id": 103707,
-      "source_post_url": "https://t.me/jirum/103707",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iz8Ym7Q",
-      "source_text": "18,130원 ☆특가\n아띠래빗 국내제조 안심 미끄럼방지 5구 깊은 에코젠 유아식판, 아이보리, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iz8Ym7Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T22:52:14+00:00",
-      "title": "18,130원 ☆특가",
-      "sale_price_krw": 18130
-    }
-  ],
-  "in_flight": {
-    "id": 103707,
-    "status": "CLAIMED",
-    "run_id": "50919034023",
-    "at": "2026-12-21T22:53:49.357023+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3595,6 +3580,16 @@
       "vendor_item_id": "81525000551",
       "at": "2026-12-21T22:29:38.337029+00:00",
       "run_id": "50914669229"
+    },
+    "103707": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%9D%A0%EB%9E%98%EB%B9%97-%EA%B5%AD%EB%82%B4%EC%A0%9C%EC%A1%B0-%EC%95%88%EC%8B%AC-%EB%AF%B8%EB%81%84%EB%9F%BC%EB%B0%A9%EC%A7%80-5%EA%B5%AC-%EA%B9%8A%EC%9D%80-%EC%97%90%EC%BD%94%EC%A0%A0-%EC%9C%A0%EC%95%84%EC%8B%9D%ED%8C%90-25%ED%95%A0%EC%9D%B8-d7apxzRA?from=write",
+      "posted_at_utc": "2026-12-21T22:52:14+00:00",
+      "product_id": "8708581077",
+      "item_id": "29192975302",
+      "vendor_item_id": "96113739041",
+      "at": "2026-12-21T22:54:09.529497+00:00",
+      "run_id": "50919034023"
     }
   },
   "skipped_non_coupang": 4806,
