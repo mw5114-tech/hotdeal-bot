@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103428,
-  "pending": [
-    {
-      "id": 103428,
-      "source_message_id": 103428,
-      "source_post_url": "https://t.me/jirum/103428",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/umk2yb3",
-      "title": "16,940원 ☆특가",
-      "source_text": "16,940원 ☆특가\n신세계푸드 상하목장 우유 레이어 케이크 550g 16,940\n[더쿠/W컨셉]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/umk2yb3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 16940,
-      "posted_at_utc": "2026-12-21T04:55:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -14261,6 +14250,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-21T04:30:29.144120+00:00"
+    },
+    "103428": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-21T04:57:20.725868+00:00"
     }
   },
   "in_flight": null,
