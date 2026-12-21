@@ -3,16 +3,6 @@
   "last_scanned_id": 103670,
   "pending": [
     {
-      "id": 103668,
-      "source_message_id": 103668,
-      "source_post_url": "https://t.me/jirum/103668",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vu7t6KP",
-      "title": "47,410원 ☆특가",
-      "source_text": "47,410원 ☆특가\n투뿔 1++등급 국내산 한우 갈비살 400g 구이용\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vu7t6KP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 47410,
-      "posted_at_utc": "2026-12-21T15:48:26+00:00"
-    },
-    {
       "id": 103669,
       "source_message_id": 103669,
       "source_post_url": "https://t.me/jirum/103669",
@@ -14801,6 +14791,11 @@
     "103446": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-21T15:04:40.739208+00:00"
+    },
+    "103668": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-21T15:49:29.235204+00:00"
     }
   },
   "in_flight": null,
