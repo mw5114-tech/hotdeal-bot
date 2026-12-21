@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103369,
-  "pending": [
-    {
-      "id": 103369,
-      "source_post_url": "https://t.me/jirum/103369",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tLTkeSM",
-      "source_text": "4,780원 ☆특가\n아이앤어스 무색소 올인원 세탁 캡슐세제 내츄럴 코튼, 100개입, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tLTkeSM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-21T02:35:10+00:00",
-      "title": "4,780원 ☆특가",
-      "sale_price_krw": 4780
-    }
-  ],
-  "in_flight": {
-    "id": 103369,
-    "status": "CLAIMED",
-    "run_id": "50715380805",
-    "at": "2026-12-21T02:37:21.434494+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -2514,6 +2499,16 @@
       "item_id": "14017346930",
       "vendor_item_id": "80519514869",
       "at": "2026-12-21T02:37:08.801066+00:00",
+      "run_id": "50715380805"
+    },
+    "103369": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%9D%B4%EC%95%A4%EC%96%B4%EC%8A%A4-%EB%AC%B4%EC%83%89%EC%86%8C-%EC%98%AC%EC%9D%B8%EC%9B%90-%EC%84%B8%ED%83%81-%EC%BA%A1%EC%8A%90%EC%84%B8%EC%A0%9C-%EB%82%B4%EC%B8%84%EB%9F%B4-%EC%BD%94%ED%8A%BC-100%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dXnmMG7A?from=write",
+      "posted_at_utc": "2026-12-21T02:35:10+00:00",
+      "product_id": "8035046466",
+      "item_id": "22478366083",
+      "vendor_item_id": "94942694746",
+      "at": "2026-12-21T02:37:39.558399+00:00",
       "run_id": "50715380805"
     }
   },
