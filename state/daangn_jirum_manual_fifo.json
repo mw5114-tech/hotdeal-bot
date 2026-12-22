@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103852,
-  "pending": [
-    {
-      "id": 103851,
-      "source_post_url": "https://t.me/jirum/103851",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3rwaD6b",
-      "source_text": "14,320원 ☆특가\n하루견과 넛츠 앤 요거트 믹스넛, 20g, 30개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3rwaD6b\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T04:24:16+00:00",
-      "title": "14,320원 ☆특가",
-      "sale_price_krw": 14320
-    }
-  ],
-  "in_flight": {
-    "id": 103851,
-    "status": "CLAIMED",
-    "run_id": "50971753834",
-    "at": "2026-12-22T04:25:39.781748+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3915,6 +3900,16 @@
       "vendor_item_id": "96026513902",
       "at": "2026-12-22T03:36:39.961259+00:00",
       "run_id": "50964233145"
+    },
+    "103851": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EB%A3%A8%EA%B2%AC%EA%B3%BC-%EB%84%9B%EC%B8%A0-%EC%95%A4-%EC%9A%94%EA%B1%B0%ED%8A%B8-%EB%AF%B9%EC%8A%A4%EB%84%9B-20g-30%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dZ7ZvvOj?from=write",
+      "posted_at_utc": "2026-12-22T04:24:16+00:00",
+      "product_id": "7228272324",
+      "item_id": "23699682649",
+      "vendor_item_id": "85479121013",
+      "at": "2026-12-22T04:26:01.441435+00:00",
+      "run_id": "50971753834"
     }
   },
   "skipped_non_coupang": 4885,
