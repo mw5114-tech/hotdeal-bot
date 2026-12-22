@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104102,
-  "pending": [
-    {
-      "id": 104102,
-      "source_post_url": "https://t.me/jirum/104102",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/r2M64CF",
-      "source_text": "1,780원 ❤️초대박\n롯데웰푸드 아몬드 군위사과 애플요거트, 46g, 2개\n[쿠팡] (40.7% 할인)\n📌 가격 현황\n- 정상가: 3,000원\n- 할인: 1,220원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/r2M64CF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T21:45:27+00:00",
-      "title": "롯데웰푸드 아몬드 군위사과 애플요거트, 46g, 2개",
-      "sale_price_krw": 1780
-    }
-  ],
-  "in_flight": {
-    "id": 104102,
-    "status": "CLAIMED",
-    "run_id": "51178108371",
-    "at": "2026-12-22T21:46:49.468741+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4475,6 +4460,16 @@
       "vendor_item_id": "86851899069",
       "at": "2026-12-22T20:27:32.861837+00:00",
       "run_id": "51161492031"
+    },
+    "104102": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%9B%B0%ED%91%B8%EB%93%9C-%EC%95%84%EB%AA%AC%EB%93%9C-%EA%B5%B0%EC%9C%84%EC%82%AC%EA%B3%BC-%EC%95%A0%ED%94%8C%EC%9A%94%EA%B1%B0%ED%8A%B8-46g-2%EA%B0%9C-40%ED%95%A0%EC%9D%B8-AL1XQb3P?from=write",
+      "posted_at_utc": "2026-12-22T21:45:27+00:00",
+      "product_id": "9708704098",
+      "item_id": "29052262869",
+      "vendor_item_id": "95979020031",
+      "at": "2026-12-22T21:47:11.690586+00:00",
+      "run_id": "51178108371"
     }
   },
   "skipped_non_coupang": 5004,
