@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103931,
-  "pending": [
-    {
-      "id": 103931,
-      "source_message_id": 103931,
-      "source_post_url": "https://t.me/jirum/103931",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XzYEzm3",
-      "title": "삼성10,800원 ☆특가",
-      "source_text": "삼성10,800원 ☆특가\n퓨어 핑크솔트 치약 120g 12개+미니잇몸치약 50g\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XzYEzm3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 10800,
-      "posted_at_utc": "2026-12-22T08:03:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15373,6 +15362,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T08:04:25.933416+00:00"
+    },
+    "103931": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T08:04:29.976075+00:00"
     }
   },
   "in_flight": null,
