@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103819,
-  "pending": [
-    {
-      "id": 103811,
-      "source_post_url": "https://t.me/jirum/103811",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fBvPwLj",
-      "source_text": "7,000원 ☆특가\n삼립 Grab 치킨프라이 크리스피 350g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fBvPwLj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T02:46:29+00:00",
-      "title": "7,000원 ☆특가",
-      "sale_price_krw": 7000,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797908101,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9705877051",
-          "item_id": "29110403061",
-          "vendor_item_id": "96035149910"
-        },
-        "run_id": "50956981785"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103811,
-    "status": "CLAIMED",
-    "run_id": "50958314179",
-    "at": "2026-12-22T02:55:41.099318+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3888,6 +3860,16 @@
       "vendor_item_id": "3038313743",
       "at": "2026-12-22T02:55:15.841274+00:00",
       "run_id": "50958200139"
+    },
+    "103811": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-Grab-%EC%B9%98%ED%82%A8%ED%94%84%EB%9D%BC%EC%9D%B4-%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%BC-%EB%83%89%EB%8F%99-350g-2%EA%B0%9C-35%ED%95%A0%EC%9D%B8-dlkrY8eP?from=write",
+      "posted_at_utc": "2026-12-22T02:46:29+00:00",
+      "product_id": "9705877051",
+      "item_id": "29110403061",
+      "vendor_item_id": "96035149910",
+      "at": "2026-12-22T02:56:00.374564+00:00",
+      "run_id": "50958314179"
     }
   },
   "skipped_non_coupang": 4863,
