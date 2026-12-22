@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103912,
-  "pending": [
-    {
-      "id": 103912,
-      "source_post_url": "https://t.me/jirum/103912",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6AhgMdo",
-      "source_text": "1,860원 ☆특가\n피그인더가든 매콤치킨 참치마요 샐러드 127g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6AhgMdo\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T07:14:40+00:00",
-      "title": "1,860원 ☆특가",
-      "sale_price_krw": 1860
-    }
-  ],
-  "in_flight": {
-    "id": 103912,
-    "status": "CLAIMED",
-    "run_id": "50998230266",
-    "at": "2026-12-22T07:16:26.338716+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4105,6 +4090,16 @@
       "vendor_item_id": "91471056819",
       "at": "2026-12-22T07:08:27.314887+00:00",
       "run_id": "50996644859"
+    },
+    "103912": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EA%B7%B8%EC%9D%B8%EB%8D%94%EA%B0%80%EB%93%A0-%EB%A7%A4%EC%BD%A4%EC%B9%98%ED%82%A8-%EC%B0%B8%EC%B9%98%EB%A7%88%EC%9A%94-%EC%83%90%EB%9F%AC%EB%93%9C-127g-1%EA%B0%9C-40%ED%95%A0%EC%9D%B8-jvOzp13A?from=write",
+      "posted_at_utc": "2026-12-22T07:14:40+00:00",
+      "product_id": "9648253233",
+      "item_id": "28835461028",
+      "vendor_item_id": "95769793953",
+      "at": "2026-12-22T07:16:46.078451+00:00",
+      "run_id": "50998230266"
     }
   },
   "skipped_non_coupang": 4907,
