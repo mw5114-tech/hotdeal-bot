@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104086,
-  "pending": [
-    {
-      "id": 104086,
-      "source_post_url": "https://t.me/jirum/104086",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xHQZuns",
-      "source_text": "4,450원 ☆특가\n피죤 퓨어 뽀드득 주방세제 자몽향 3L\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xHQZuns\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T16:01:58+00:00",
-      "title": "4,450원 ☆특가",
-      "sale_price_krw": 4450
-    }
-  ],
-  "in_flight": {
-    "id": 104086,
-    "status": "CLAIMED",
-    "run_id": "51103845772",
-    "at": "2026-12-22T16:03:26.386715+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4405,6 +4390,16 @@
       "vendor_item_id": "90994047100",
       "at": "2026-12-22T15:46:02.069016+00:00",
       "run_id": "51099852187"
+    },
+    "104086": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%94%BC%EC%A3%A4%ED%93%A8%EC%96%B4-%EB%BD%80%EB%93%9C%EB%93%9D-%EC%A3%BC%EB%B0%A9%EC%84%B8%EC%A0%9C-%EC%9E%90%EB%AA%BD%ED%96%A5-1%EA%B0%9C-3L-15%ED%95%A0%EC%9D%B8-PwnQYKvA?from=write",
+      "posted_at_utc": "2026-12-22T16:01:58+00:00",
+      "product_id": "8418121007",
+      "item_id": "21318207097",
+      "vendor_item_id": "88448097861",
+      "at": "2026-12-22T16:03:44.076694+00:00",
+      "run_id": "51103845772"
     }
   },
   "skipped_non_coupang": 4997,
