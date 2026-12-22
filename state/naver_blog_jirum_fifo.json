@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103794,
-  "pending": [
-    {
-      "id": 103794,
-      "source_message_id": 103794,
-      "source_post_url": "https://t.me/jirum/103794",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JpWMXR9",
-      "title": "23,750원 ☆특가",
-      "source_text": "23,750원 ☆특가\n마망갸또 양갱 4종 드림가든 크리스마스 에디션\n[뽐뿌/롯데백화점]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JpWMXR9\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 23750,
-      "posted_at_utc": "2026-12-22T02:24:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15065,6 +15054,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T02:21:04.118994+00:00"
+    },
+    "103794": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T02:25:26.152862+00:00"
     }
   },
   "in_flight": null,
