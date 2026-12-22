@@ -1,7 +1,28 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104019,
-  "pending": [],
+  "last_scanned_id": 104023,
+  "pending": [
+    {
+      "id": 104020,
+      "source_post_url": "https://t.me/jirum/104020",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hkCSVnS",
+      "source_text": "12,090원 ☆특가\n꼬깔콘 롯데제과 군옥수수맛 67g 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hkCSVnS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T12:11:40+00:00",
+      "title": "12,090원 ☆특가",
+      "sale_price_krw": 12090
+    },
+    {
+      "id": 104022,
+      "source_post_url": "https://t.me/jirum/104022",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dNJGKXu",
+      "source_text": "25,900원 ☆특가\n올도큐브 X GAMESIR X5 LITE 게임패드 게이밍 컨트롤러\n[FM코리아/롯데아이몰]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dNJGKXu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T12:11:51+00:00",
+      "title": "25,900원 ☆특가",
+      "sale_price_krw": 25900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/Oy--4yKBlZn4wA-TQLqJE-_nru5hFjzoKU7NbVlm5FVGQq69kbYdzSDX4RDAyU4yiVDfh6f3-qLPpJZ_vQ3b1jiLUkqtB5JGcvW-Cw_bawDrwd4OgYmBFj9y_MKR5ZCWXkOqW4qaKzh3AT4Y4rYNV-QCMb3DYqBHUUkyK_47I8P_1ZqloRc39H8_Srx3QdRcInlF0nOZs09RdFNmuTAFXBqjqVGyktKwZ1iaWYf1c0M1G9Qfy8ZEMRJst2SyJaVbUtqkY_l5qqHFrRYCpJSZP7lp0Hr4xuwKrqIjfxTaNEfvDKXtz8QE_CTopTmwe8GcaazpNFOt9YCvNtLyjW0dTA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4322,7 +4343,7 @@
       "run_id": "51054072143"
     }
   },
-  "skipped_non_coupang": 4957,
+  "skipped_non_coupang": 4959,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
