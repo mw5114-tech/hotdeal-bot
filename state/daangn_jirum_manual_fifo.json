@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103821,
-  "pending": [
-    {
-      "id": 103816,
-      "source_post_url": "https://t.me/jirum/103816",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Z65x5gb",
-      "source_text": "15,880원 ☆특가\n아몬드브리즈 초콜릿 190ml 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Z65x5gb\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T02:49:57+00:00",
-      "title": "15,880원 ☆특가",
-      "sale_price_krw": 15880,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797908183,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7646920",
-          "item_id": "21317452329",
-          "vendor_item_id": "95226451013"
-        },
-        "run_id": "50957181551"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 103816,
-    "status": "CLAIMED",
-    "run_id": "50958519606",
-    "at": "2026-12-22T02:56:45.944716+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3898,6 +3870,16 @@
       "vendor_item_id": "96035149910",
       "at": "2026-12-22T02:56:00.374564+00:00",
       "run_id": "50958314179"
+    },
+    "103816": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EB%AA%AC%EB%93%9C%EB%B8%8C%EB%A6%AC%EC%A6%88-%EC%B4%88%EC%BD%9C%EB%A6%BF-190ml-24%EA%B0%9C-15%ED%95%A0%EC%9D%B8-AROJopQP?from=write",
+      "posted_at_utc": "2026-12-22T02:49:57+00:00",
+      "product_id": "7646920",
+      "item_id": "21317452329",
+      "vendor_item_id": "95226451013",
+      "at": "2026-12-22T02:57:04.315846+00:00",
+      "run_id": "50958519606"
     }
   },
   "skipped_non_coupang": 4865,
