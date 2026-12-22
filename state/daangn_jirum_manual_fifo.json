@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103796,
-  "pending": [],
+  "last_scanned_id": 103799,
+  "pending": [
+    {
+      "id": 103799,
+      "source_post_url": "https://t.me/jirum/103799",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NuBUWNv",
+      "source_text": "9,900원 ☆특가\n맛있는 타이벡 감귤 10KG\n[딜바다/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NuBUWNv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T02:30:26+00:00",
+      "title": "9,900원 ☆특가",
+      "sale_price_krw": 9900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/R6caUZC8gYRRVxUhZ29RyxPtnVvOTXvxMFc4GcTXG34Hanugqn_ejdprEaGCmLJDsnUn26rCEbiz238p5Fi1hN__x15-D1yBiHA2fS05JmelPqEwhcGOW4i0w8Qw7hGdOlvnY2O7RcTGq1rB5J1bape-60KRjpiCPogHjJLierTYIhFFWROqREgugRHfIfpmpvLW6Trhq-5HTylVs2K2DoZ8DEEO7I2cmrfj7hCcTT1v37dX4w9G9y-uVn7mwuEEha_ti2Ehi7FP9JlOOTcOleSA1lQhk6JlbpT5Y4-YFOafl9hOjHJYNUhis9uvPkqNGIjCvW6OLMQEpBFiC1U9gA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3812,7 +3824,7 @@
       "run_id": "50954045420"
     }
   },
-  "skipped_non_coupang": 4853,
+  "skipped_non_coupang": 4855,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
