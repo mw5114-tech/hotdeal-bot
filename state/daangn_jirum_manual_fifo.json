@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103847,
+  "last_scanned_id": 103848,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -5698,6 +5698,12 @@
       "source_title": "457,540원 ☆특가",
       "at": "2026-12-22T03:49:50.467529+00:00",
       "attempts": 1
+    },
+    "103848": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103848",
+      "source_title": "트루나 3번찌고 3번구운 군고구마바 10개 12,...",
+      "at": "2026-12-22T04:11:32.182807+00:00"
     }
   },
   "single_test_repost_20261103": {
