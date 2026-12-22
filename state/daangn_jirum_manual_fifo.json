@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103968,
-  "pending": [
-    {
-      "id": 103968,
-      "source_post_url": "https://t.me/jirum/103968",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/C6U5dDd",
-      "source_text": "7,100원 ☆특가\n삼립 408시간 주종발효 단팥크림빵 115g 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/C6U5dDd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T09:27:28+00:00",
-      "title": "7,100원 ☆특가",
-      "sale_price_krw": 7100
-    }
-  ],
-  "in_flight": {
-    "id": 103968,
-    "status": "CLAIMED",
-    "run_id": "51022193595",
-    "at": "2026-12-22T09:28:59.984618+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4234,6 +4219,16 @@
       "item_id": "19920092585",
       "vendor_item_id": "87019817801",
       "at": "2026-12-22T09:28:49.203797+00:00",
+      "run_id": "51022193595"
+    },
+    "103968": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-408%EC%8B%9C%EA%B0%84-%EC%A3%BC%EC%A2%85%EB%B0%9C%ED%9A%A8-%EB%8B%A8%ED%8C%A5%ED%81%AC%EB%A6%BC%EB%B9%B5-115g-6%EA%B0%9C-1%EA%B0%9C%EC%9E%85-15%ED%95%A0%EC%9D%B8-jbE5Qpmd?from=write",
+      "posted_at_utc": "2026-12-22T09:27:28+00:00",
+      "product_id": "8599923716",
+      "item_id": "24940760091",
+      "vendor_item_id": "91946776687",
+      "at": "2026-12-22T09:29:19.102050+00:00",
       "run_id": "51022193595"
     }
   },
