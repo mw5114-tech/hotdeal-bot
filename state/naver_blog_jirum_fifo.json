@@ -3,16 +3,6 @@
   "last_scanned_id": 103884,
   "pending": [
     {
-      "id": 103883,
-      "source_message_id": 103883,
-      "source_post_url": "https://t.me/jirum/103883",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BMCKyDp",
-      "title": "33,190원 ☆특가",
-      "source_text": "33,190원 ☆특가\n마장동 투뿔 1++등급 국내산 한우 갈비살 400g\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BMCKyDp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 33190,
-      "posted_at_utc": "2026-12-22T05:54:43+00:00"
-    },
-    {
       "id": 103884,
       "source_message_id": 103884,
       "source_post_url": "https://t.me/jirum/103884",
@@ -15274,6 +15264,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-22T06:00:07.417528+00:00"
+    },
+    "103883": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T06:01:24.631352+00:00"
     }
   },
   "in_flight": null,
