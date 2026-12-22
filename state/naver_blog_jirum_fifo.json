@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104010,
-  "pending": [
-    {
-      "id": 104010,
-      "source_message_id": 104010,
-      "source_post_url": "https://t.me/jirum/104010",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6QJ2qSc",
-      "title": "3,230원 ☆특가",
-      "source_text": "3,230원 ☆특가\n농심 닭다리 핫숯불바베큐 66g 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6QJ2qSc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3230,
-      "posted_at_utc": "2026-12-22T11:11:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797938263,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "182915",
-          "item_id": "29054181894",
-          "vendor_item_id": "85715536329"
-        },
-        "run_id": "51042546104"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10400,6 +10376,10 @@
     "104005": {
       "url": "https://blog.naver.com/mw5114/224526960526",
       "at": "2026-12-22T11:17:15.855013+00:00"
+    },
+    "104010": {
+      "url": "https://blog.naver.com/mw5114/224526962395",
+      "at": "2026-12-22T11:19:08.682036+00:00"
     }
   },
   "skipped": {
@@ -15586,12 +15566,7 @@
       "at": "2026-12-22T11:11:45.702740+00:00"
     }
   },
-  "in_flight": {
-    "id": 104010,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51043835196",
-    "at": "2026-12-22T11:18:20.750090+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
