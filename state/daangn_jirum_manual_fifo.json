@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104085,
-  "pending": [
-    {
-      "id": 104084,
-      "source_post_url": "https://t.me/jirum/104084",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/L28CtaD",
-      "source_text": "25,670원 ☆특가\n남녀공용 기모 와이드팬츠 1+1\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/L28CtaD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T15:53:31+00:00",
-      "title": "25,670원 ☆특가",
-      "sale_price_krw": 25670,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/QZq6MHDMQWTK8MiyY2PdsOX95aGWzwfhdMqAnAAr8HMk90V4keatouKzA4zcadQQL1dfpqzZQ9Z2WVtTYk-cJjRVJuMMLKLJKJ1icYZWIWNqc9oOvEm1UkIfBgEyl7BiaXgEU7MXYck9_qpoUlS6NseSVkwSNzvmg3APDN2zkLil7NDEmPedRUaHxi-WU7dGn2LISr4E-wT7Bp0ok7XWLZBBNK2VFy1hcGcR1EjdddBvg-oCWtAfkUhejSRttjD1FKlQSaszmNfLbPvepAzaS5QP-agsyOuWTBJsxn1QQkQcc8LyeQnYEWMbaLt9uLPFKQYa-IMn1CW3K6XkU3EroQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6691,6 +6679,13 @@
       "source_post_url": "https://t.me/jirum/104083",
       "source_title": "17,670원 ☆특가",
       "at": "2026-12-22T15:54:35.889727+00:00",
+      "attempts": 1
+    },
+    "104084": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104084",
+      "source_title": "25,670원 ☆특가",
+      "at": "2026-12-22T15:54:38.538400+00:00",
       "attempts": 1
     }
   },
