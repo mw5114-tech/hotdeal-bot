@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103916,
-  "pending": [
-    {
-      "id": 103914,
-      "source_message_id": 103914,
-      "source_post_url": "https://t.me/jirum/103914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iNPP3Ay",
-      "title": "10,710원 ☆특가",
-      "source_text": "10,710원 ☆특가\n농심 멸치칼국수, 98g, 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iNPP3Ay\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10710,
-      "posted_at_utc": "2026-12-22T07:22:58+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797924603,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6667211984",
-          "item_id": "16619600073",
-          "vendor_item_id": "3001080488"
-        },
-        "run_id": "50999698722"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10324,6 +10300,10 @@
     "103912": {
       "url": "https://blog.naver.com/mw5114/224526670414",
       "at": "2026-12-22T07:17:15.330735+00:00"
+    },
+    "103914": {
+      "url": "https://blog.naver.com/mw5114/224526691915",
+      "at": "2026-12-22T07:31:25.379504+00:00"
     }
   },
   "skipped": {
@@ -15366,12 +15346,7 @@
       "at": "2026-12-22T07:30:15.845187+00:00"
     }
   },
-  "in_flight": {
-    "id": 103914,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51000735892",
-    "at": "2026-12-22T07:30:39.177555+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
