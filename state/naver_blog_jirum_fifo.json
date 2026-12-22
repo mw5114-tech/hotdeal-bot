@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104002,
+  "last_scanned_id": 104005,
   "pending": [
     {
       "id": 104002,
@@ -17,6 +17,16 @@
         "at": "2026-12-22T10:54:39.908699+00:00",
         "submit_attempted": false
       }
+    },
+    {
+      "id": 104005,
+      "source_message_id": 104005,
+      "source_post_url": "https://t.me/jirum/104005",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/69LABWB",
+      "title": "799,000원 ☆특가",
+      "source_text": "799,000원 ☆특가\n레노버 아이디어패드 슬림3 R5 125 16GB 256GB\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/69LABWB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 799000,
+      "posted_at_utc": "2026-12-22T11:06:33+00:00"
     }
   ],
   "published": {
@@ -15550,6 +15560,10 @@
     "103978": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-22T10:42:00.924801+00:00"
+    },
+    "103985": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-22T11:07:33.421723+00:00"
     }
   },
   "in_flight": null,
@@ -15586,31 +15600,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 103985,
-      "source_message_id": 103985,
-      "source_post_url": "https://t.me/jirum/103985",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HskvFCF",
-      "title": "6,960원 ☆특가",
-      "source_text": "6,960원 ☆특가\n맘스럽 퍼퓸부케 섬유유연제 프랑스 향수첨가 에이프릴 핑크로즈향 실내건조형 구연산첨가 프리미엄, 2.5L, 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HskvFCF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6960,
-      "posted_at_utc": "2026-12-22T10:06:32+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797935004,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8647845194",
-          "item_id": "25100373177",
-          "vendor_item_id": "93974265227"
-        },
-        "run_id": "51031821442"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
