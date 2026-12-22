@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103796,
-  "pending": [
-    {
-      "id": 103796,
-      "source_post_url": "https://t.me/jirum/103796",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/S5ZyzFD",
-      "source_text": "8,170원 ☆특가\n마이노멀 저당 딸기잼, 320g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/S5ZyzFD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T02:26:27+00:00",
-      "title": "8,170원 ☆특가",
-      "sale_price_krw": 8170
-    }
-  ],
-  "in_flight": {
-    "id": 103796,
-    "status": "CLAIMED",
-    "run_id": "50954045420",
-    "at": "2026-12-22T02:28:29.288693+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -3814,6 +3799,16 @@
       "item_id": "29181256428",
       "vendor_item_id": "91471056819",
       "at": "2026-12-22T02:27:56.433689+00:00",
+      "run_id": "50954045420"
+    },
+    "103796": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A7%88%EC%9D%B4%EB%85%B8%EB%A9%80-%EC%A0%80%EB%8B%B9-%EB%94%B8%EA%B8%B0%EC%9E%BC-320g-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9blwxj?from=write",
+      "posted_at_utc": "2026-12-22T02:26:27+00:00",
+      "product_id": "7170869707",
+      "item_id": "24060191284",
+      "vendor_item_id": "85219038329",
+      "at": "2026-12-22T02:28:48.094553+00:00",
       "run_id": "50954045420"
     }
   },
