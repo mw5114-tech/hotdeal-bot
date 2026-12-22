@@ -1,7 +1,48 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103807,
-  "pending": [],
+  "last_scanned_id": 103813,
+  "pending": [
+    {
+      "id": 103808,
+      "source_message_id": 103808,
+      "source_post_url": "https://t.me/jirum/103808",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6SYGnbB",
+      "title": "2,950원 ☆특가",
+      "source_text": "2,950원 ☆특가\n오뚜기 오쉐프 진한라면 스프 285g\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6SYGnbB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2950,
+      "posted_at_utc": "2026-12-22T02:45:53+00:00"
+    },
+    {
+      "id": 103809,
+      "source_message_id": 103809,
+      "source_post_url": "https://t.me/jirum/103809",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WEvBodY",
+      "title": "3,110원 ☆특가",
+      "source_text": "3,110원 ☆특가\n오뚜기 옥수수 마아가린 200g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WEvBodY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3110,
+      "posted_at_utc": "2026-12-22T02:46:10+00:00"
+    },
+    {
+      "id": 103810,
+      "source_message_id": 103810,
+      "source_post_url": "https://t.me/jirum/103810",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eEoLftL",
+      "title": "8,370원 ☆특가",
+      "source_text": "8,370원 ☆특가\n난각번호 2번 무항생제 유정란 구운계란 30구\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eEoLftL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 8370,
+      "posted_at_utc": "2026-12-22T02:46:26+00:00"
+    },
+    {
+      "id": 103811,
+      "source_message_id": 103811,
+      "source_post_url": "https://t.me/jirum/103811",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fBvPwLj",
+      "title": "7,000원 ☆특가",
+      "source_text": "7,000원 ☆특가\n삼립 Grab 치킨프라이 크리스피 350g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fBvPwLj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7000,
+      "posted_at_utc": "2026-12-22T02:46:29+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15090,6 +15131,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T02:46:34.843476+00:00"
+    },
+    "103813": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-22T02:47:41.951417+00:00"
     }
   },
   "in_flight": null,
