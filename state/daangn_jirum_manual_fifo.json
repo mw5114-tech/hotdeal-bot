@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103921,
-  "pending": [
-    {
-      "id": 103921,
-      "source_post_url": "https://t.me/jirum/103921",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TRT3PmN",
-      "source_text": "8,900원 ☆특가\n디심플 크리스마스 선물 키링 인형 소품 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TRT3PmN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T07:42:39+00:00",
-      "title": "8,900원 ☆특가",
-      "sale_price_krw": 8900
-    }
-  ],
-  "in_flight": {
-    "id": 103921,
-    "status": "CLAIMED",
-    "run_id": "51002955119",
-    "at": "2026-12-22T07:43:47.786516+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4135,6 +4120,16 @@
       "vendor_item_id": "92368938281",
       "at": "2026-12-22T07:42:05.414005+00:00",
       "run_id": "51002574217"
+    },
+    "103921": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%94%94%EC%8B%AC%ED%94%8C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%84%A0%EB%AC%BC-%ED%82%A4%EB%A7%81-%EC%9D%B8%ED%98%95-%EC%86%8C%ED%92%88-24pcs-1%EC%84%B8%ED%8A%B8-10%ED%95%A0%EC%9D%B8-PVp05qOj?from=write",
+      "posted_at_utc": "2026-12-22T07:42:39+00:00",
+      "product_id": "9773708506",
+      "item_id": "29256940387",
+      "vendor_item_id": "96174929906",
+      "at": "2026-12-22T07:44:08.535371+00:00",
+      "run_id": "51002955119"
     }
   },
   "skipped_non_coupang": 4912,
