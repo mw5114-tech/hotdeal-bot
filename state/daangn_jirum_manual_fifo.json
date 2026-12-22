@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104047,
-  "pending": [
-    {
-      "id": 104047,
-      "source_post_url": "https://t.me/jirum/104047",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rX7Mk9s",
-      "source_text": "31,900원 ☆특가\n빙그레 붕어싸만코/빵또아 20개+엑설런트 3박스\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rX7Mk9s\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T14:14:33+00:00",
-      "title": "31,900원 ☆특가",
-      "sale_price_krw": 31900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/nFdvUY7fR6EGESCmsCFiiuiF2B6kydQ6bc2UzOKbKCyesLft5gLXdKTciNetrQmLWp7V_rQty-S1P7Y03EGCRmBIESPxgnnL-Zsrmv9nbG7rBixY0uTKIoGJeJJ94pPPl9yb26wWisqqyYeb_VN7o4kI-XIcKsS7PgJS5OMeXAlN6QEMAQA_Jy7JmiXafUoxGnj2g8PhKZIFXNhrOj-o4zOF4xZyrAQBWw0HI7wC4-_vB5cE5Vt-_JpY1N66kzjjqFJBCA5vAtwGaZRtD1qTHshx8pYQcTLKb04E3IgZ7tNl2KTDeVJMPYoPYCh7uLA05-kQrsvsBxIUG6dFftZOfA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6593,6 +6581,13 @@
       "source_post_url": "https://t.me/jirum/104044",
       "source_title": "49,900원 ☆특가",
       "at": "2026-12-22T13:50:25.817449+00:00",
+      "attempts": 1
+    },
+    "104047": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104047",
+      "source_title": "31,900원 ☆특가",
+      "at": "2026-12-22T14:16:26.089020+00:00",
       "attempts": 1
     }
   },
