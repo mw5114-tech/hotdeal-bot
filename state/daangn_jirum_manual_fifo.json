@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103772,
-  "pending": [],
+  "last_scanned_id": 103774,
+  "pending": [
+    {
+      "id": 103774,
+      "source_post_url": "https://t.me/jirum/103774",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Tfwcj3X",
+      "source_text": "9,900원 ☆특가\n칸쵸 X 기린 초코호빵 겨울간식 4개입 340g, 340g, 2개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Tfwcj3X\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T01:41:30+00:00",
+      "title": "9,900원 ☆특가",
+      "sale_price_krw": 9900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/cKdQ3Rcvi7ay8dyKLAuiwzem1MhLReez_m6eC1Aiv7gIVWUwXXGGwarFyu4bMgRf1Ie_szOvK_mwXmWSqRvvkxuM5xh562S7SwASjgKeaMlefhJDwJ_GQZiDCxTFQymx_ULy-z_cdAAMIA0utyjrlTpogLZ5JXyV0MZJod9aGIaQabKgX-UYBfwAHrYkg0OFu5zO2GAktokpDQ5wVqVYZKvtcpB1zk_tjXT7_hkyN5ueYy4GiiBlvIUPEmHSD5T8WlDV9LouBjfGUc1Cy28-XSpezrBONuxPNhxC3BFJgmGI7lJ1d6K7wontOQqhogfQ9Dk2rWmQNvS_2jn2lCH3Gw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3772,7 +3784,7 @@
       "run_id": "50945768603"
     }
   },
-  "skipped_non_coupang": 4838,
+  "skipped_non_coupang": 4839,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
