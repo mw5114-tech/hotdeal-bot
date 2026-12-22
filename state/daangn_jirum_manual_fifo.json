@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104126,
-  "pending": [
-    {
-      "id": 104123,
-      "source_post_url": "https://t.me/jirum/104123",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bmcF5gU",
-      "source_text": "11,770원 ☆특가\n오리온 비쵸비 125g 6개\n[아카라이브/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bmcF5gU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T23:46:34+00:00",
-      "title": "11,770원 ☆특가",
-      "sale_price_krw": 11770,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/ABzEDcTXs-AWwavxf-WICieQYdxiM1u2OX2di9FX80EZcMWN89lwthgp4RwC12eOdYQMM_ZJwWNavXNVPazcLd8Y30AB5s245vEbaEo_nAB29ZzqQvP72GtIqGpWshnZXZsYYYzLi8UXc1NMQl5H8PD2sGgR3LyTM37VsEPjRIupJQPNMo4c7E_lT_Mdr_oqb4LGnOp5IDpBVgz4HYYk0kac-gyZ8g3XUvAfy_TB1nZkB2WV_GUk_kLfFkL5t8t-00WEJvA0d-QiIzLdOuHUVLmy4SsbodnM84S8NsDY0srw6HnKnMFp4mFl0v0478yZ5oembTcK5_6SlX5PlcjCcw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6912,6 +6900,13 @@
       "source_post_url": "https://t.me/jirum/104100",
       "source_title": "61,740원 ☆특가",
       "at": "2026-12-22T21:08:44.111646+00:00",
+      "attempts": 1
+    },
+    "104123": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104123",
+      "source_title": "11,770원 ☆특가",
+      "at": "2026-12-22T23:49:04.805363+00:00",
       "attempts": 1
     }
   },
