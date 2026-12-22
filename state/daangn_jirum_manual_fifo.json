@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104034,
+  "last_scanned_id": 104036,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -4342,7 +4342,7 @@
       "run_id": "51059512633"
     }
   },
-  "skipped_non_coupang": 4964,
+  "skipped_non_coupang": 4965,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -6548,6 +6548,12 @@
       "source_title": "31,920원 ☆특가",
       "at": "2026-12-22T12:48:33.086817+00:00",
       "attempts": 1
+    },
+    "104036": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104036",
+      "source_title": "지리산 물하나생수 2L 24병 9700",
+      "at": "2026-12-22T13:00:29.363432+00:00"
     }
   },
   "single_test_repost_20261103": {
