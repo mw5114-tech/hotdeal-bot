@@ -1,7 +1,41 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103914,
-  "pending": [],
+  "last_scanned_id": 103918,
+  "pending": [
+    {
+      "id": 103914,
+      "source_post_url": "https://t.me/jirum/103914",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iNPP3Ay",
+      "source_text": "10,710원 ☆특가\n농심 멸치칼국수, 98g, 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iNPP3Ay\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T07:22:58+00:00",
+      "title": "10,710원 ☆특가",
+      "sale_price_krw": 10710,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797924628,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6667211984",
+          "item_id": "16619600073",
+          "vendor_item_id": "3001080488"
+        },
+        "run_id": "50999698722"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 103917,
+      "source_post_url": "https://t.me/jirum/103917",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kmxPbE8",
+      "source_text": "9,900원 ☆특가\n무표백 대나무 키친타월 100매 12팩\n[뽐뿌/H몰]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kmxPbE8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T07:30:25+00:00",
+      "title": "9,900원 ☆특가",
+      "sale_price_krw": 9900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/MWt8ReeJ2TWix1jeIZ59xXfXIXO6zl1px1OVwnXrFZ2nEGx7faRgE4Yyq-DJtoTvjXZ7b2Auus-j_CGi2LUVfp35dX0S-5I_j7s_JRWNaorSzKRd18ElZni7Pp_bezTrJgel6N1CCqMszPWoAGFPA-lCAaUkxYzWTlqb9zGOBb8xZj-58TMMhl3IRsoIpEnoUwMvLXjLtALOWpY2y7wSP1fVtK3CHUdWGb2Kos3CvQKx4NTa5HrZAOmaDWyiKo5idij31xsoRv0wCbJDK0GHdcuZUGPpcC49HkUTVuo8v6GdY_2GoqEK-qv36mZDXMHDvfJo1-AlQBrESZ1UDZhPRQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4102,7 +4136,7 @@
       "run_id": "50998230266"
     }
   },
-  "skipped_non_coupang": 4908,
+  "skipped_non_coupang": 4911,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -6093,28 +6127,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 103914,
-      "source_post_url": "https://t.me/jirum/103914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iNPP3Ay",
-      "source_text": "10,710원 ☆특가\n농심 멸치칼국수, 98g, 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iNPP3Ay\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T07:22:58+00:00",
-      "title": "10,710원 ☆특가",
-      "sale_price_krw": 10710,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797924628,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6667211984",
-          "item_id": "16619600073",
-          "vendor_item_id": "3001080488"
-        },
-        "run_id": "50999698722"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
