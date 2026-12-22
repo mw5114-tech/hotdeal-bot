@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103918,
-  "pending": [
-    {
-      "id": 103917,
-      "source_message_id": 103917,
-      "source_post_url": "https://t.me/jirum/103917",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kmxPbE8",
-      "title": "9,900원 ☆특가",
-      "source_text": "9,900원 ☆특가\n무표백 대나무 키친타월 100매 12팩\n[뽐뿌/H몰]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kmxPbE8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-22T07:30:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15355,6 +15344,11 @@
     "103892": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-22T07:30:15.845187+00:00"
+    },
+    "103917": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T07:31:42.113377+00:00"
     }
   },
   "in_flight": null,
