@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103786,
-  "pending": [],
+  "last_scanned_id": 103789,
+  "pending": [
+    {
+      "id": 103787,
+      "source_post_url": "https://t.me/jirum/103787",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6YbexCC",
+      "source_text": "2,500원 ☆특가\n참소스, 570g, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6YbexCC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T02:18:25+00:00",
+      "title": "2,500원 ☆특가",
+      "sale_price_krw": 2500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dD4TQk8MQwMXxqdyFS_JJdRb30s-y_yqDOu-9d9S3m7J2-Vk84nt1tMwbss_h-UgyfyDwUzbC_h_nX4FJCLv3PAKjUGG9Y9UiKomNAwh14ERXkwlagNC3yitMP0LHdiNclCFopHLYF8dAX0ph6FsDMImCf5vyKJBOXWiI71guR4XsMJjke57Z22gdgmajKgX8rO1PQzE-7SBFYhHysdvaFweOTBQ_F-ujozHlOl_u2KgkJPEPyVPQCNxXyFytgWqxy8vPXQ22SnsDOYdg0Yjk9OYowq7HrD7_Pa08o57bYxspYfkxuTIjKg0WG0w279SkOl7NWm-HhSW-B6AbsAskA.jpg"
+    },
+    {
+      "id": 103789,
+      "source_post_url": "https://t.me/jirum/103789",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/f5vDAZd",
+      "source_text": "21,080원 ☆특가\n몬스터헌터 쉬크 하이드로5 스킨프로텍트 센서티브 면도기 핸들+날9+랜덤 키캡 4종\n[아카라이브/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/f5vDAZd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T02:18:36+00:00",
+      "title": "21,080원 ☆특가",
+      "sale_price_krw": 21080,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/aN0KNMACmMgoU4cs-vM9Y_RkXUJlifFLE8BUrpMPrUEXc-Urgj5FnYFDtTX-mcCn_V5b-Ll4grzLQo1qwxElq1q5-eYcWGhoRYpsVn6zn_eIOtJ1iiS9JqU4pM4CGG0jMuEHTyyil3qkY7qikPTyxIc7fX0lg9-Es6QugaJCihZzz4tqBFOlEsxHcYkvpK3M1qW_NpIsf30XAVsNS9i22l3CUj6XVUVwTNG2siFTGIjwWU9pys5l6lI4qYu3zGKAc8-d_KCDw9APYaPfglvO8BQDK7Rt2mbvwP-FClN2-_JQq3naL_JnA_FeR4cJ163SsIRb8i0PhMehrxHnuNXVuw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3782,7 +3805,7 @@
       "run_id": "50949907651"
     }
   },
-  "skipped_non_coupang": 4848,
+  "skipped_non_coupang": 4849,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
