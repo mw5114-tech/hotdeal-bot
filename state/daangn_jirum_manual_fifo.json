@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104082,
-  "pending": [
-    {
-      "id": 104082,
-      "source_post_url": "https://t.me/jirum/104082",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NVfAtQ4",
-      "source_text": "15,100원 ☆특가\n아침햇살 제로슈가, 500ml, 20개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NVfAtQ4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T15:44:26+00:00",
-      "title": "15,100원 ☆특가",
-      "sale_price_krw": 15100,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/qV0KeZ4fRW6jOb1JWyzQdNfsrt9sW3-gCABQlkqSuBdk4TCKQaxLIpmpUVR54EUZJm4s1hT4RjWcCj4OdOyoHF3YlALNGgT6gf3B9ixSkpEYbO7k_9vWXFuqWe-owaAQedVNBNmbIuJ-G2dpIuwSrtInWYp1T-uvPhOghNRXY15hcNTtTcULWUqLUWj3GV3Jt6b2s4MDxv64WuX7rIgsKygarUx6cBHGhYW_DEJc2kicDSxbjM1mM3rluCA4FbNI12Pay2c_8GxyLiHfCLxytiCnt6-3wflcihgVyjn_4WNcEYMTkVP8ViJaX7UHGmF58YOn614Iqn7ald7gkczNOA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104082,
-    "status": "CLAIMED",
-    "run_id": "51099852187",
-    "at": "2026-12-22T15:45:42.492286+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4397,6 +4380,16 @@
       "vendor_item_id": "87645612493",
       "at": "2026-12-22T15:21:10.980881+00:00",
       "run_id": "51094120427"
+    },
+    "104082": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%95%84%EC%B9%A8%ED%96%87%EC%82%B4-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B0%80-500ml-20%EA%B0%9C-15%ED%95%A0%EC%9D%B8-d9aVxa6d?from=write",
+      "posted_at_utc": "2026-12-22T15:44:26+00:00",
+      "product_id": "8308587911",
+      "item_id": "23972754452",
+      "vendor_item_id": "90994047100",
+      "at": "2026-12-22T15:46:02.069016+00:00",
+      "run_id": "51099852187"
     }
   },
   "skipped_non_coupang": 4996,
