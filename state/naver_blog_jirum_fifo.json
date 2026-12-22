@@ -3,17 +3,6 @@
   "last_scanned_id": 103888,
   "pending": [
     {
-      "id": 103887,
-      "source_message_id": 103887,
-      "source_post_url": "https://t.me/jirum/103887",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2trTx7o",
-      "title": "4,840원 ☆특가",
-      "source_text": "4,840원 ☆특가\n일본 글리코 쁘띠 커스터드 미니푸딩 120g (6개입)\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2trTx7o\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4840,
-      "posted_at_utc": "2026-12-22T06:11:56+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 103888,
       "source_message_id": 103888,
       "source_post_url": "https://t.me/jirum/103888",
@@ -15289,6 +15278,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T06:01:38.143338+00:00"
+    },
+    "103887": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-22T06:19:08.045034+00:00"
     }
   },
   "in_flight": null,
