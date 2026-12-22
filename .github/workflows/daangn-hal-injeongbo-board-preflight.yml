@@ -1,0 +1,58 @@
+name: Tests | Hal-injeongbo cafe editor preflight (no submit)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daangn-hal-injeongbo-board-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      DAANGN_CAFE_STORAGE_STATE_JSON: ${{ secrets.DAANGN_CAFE_STORAGE_STATE_JSON }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: headless-shell-linux-x64-playwright-1.64.1-v1
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1
+          python -m playwright install --only-shell chromium
+      - name: Inspect only the requested cafe board and editor
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from playwright.sync_api import sync_playwright
+          from gh_only.daangn_editor_probe import parse_daangn_storage_state
+          state = parse_daangn_storage_state(os.environ["DAANGN_CAFE_STORAGE_STATE_JSON"])
+          url = "https://cafe.daangn.com/hal-injeongbo-h/posts/new"
+          with sync_playwright() as play:
+              browser = play.chromium.launch(headless=True)
+              try:
+                  page = browser.new_context(storage_state=state, locale="ko-KR").new_page()
+                  response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+                  page.wait_for_timeout(2200)
+                  print("HALIN_EDITOR_STATUS", response.status if response else None)
+                  assert response and response.status == 200 and page.url.split("?")[0] == url
+                  board = page.locator("select")
+                  assert board.count() == 1
+                  options = board.locator("option").all_text_contents()
+                  labels = [x.strip() for x in options if re.sub(r"\s+","",x.strip()).removeprefix("🔥").replace("\ufe0f","") == "오늘의핫딜"]
+                  print("HALIN_HOTDEAL_MATCH_COUNT", len(labels))
+                  print("HALIN_BOARD_OPTIONS", json.dumps(options,ensure_ascii=False))
+                  assert len(labels) == 1
+                  print("HALIN_BOARD_LABEL", json.dumps(labels[0],ensure_ascii=False))
+                  assert page.locator("div.ProseMirror[contenteditable=true]").count() == 1
+                  print("HALIN_EDITOR_CONFIRMED_NO_SUBMIT")
+              finally:
+                  browser.close()
+          PY
