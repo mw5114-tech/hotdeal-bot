@@ -1,7 +1,17 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103813,
-  "pending": [],
+  "last_scanned_id": 103816,
+  "pending": [
+    {
+      "id": 103816,
+      "source_post_url": "https://t.me/jirum/103816",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Z65x5gb",
+      "source_text": "15,880원 ☆특가\n아몬드브리즈 초콜릿 190ml 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Z65x5gb\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T02:49:57+00:00",
+      "title": "15,880원 ☆특가",
+      "sale_price_krw": 15880
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3832,7 +3842,7 @@
       "run_id": "50956981785"
     }
   },
-  "skipped_non_coupang": 4860,
+  "skipped_non_coupang": 4862,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
