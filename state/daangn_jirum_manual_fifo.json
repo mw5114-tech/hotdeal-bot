@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104120,
-  "pending": [
-    {
-      "id": 104120,
-      "source_post_url": "https://t.me/jirum/104120",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8TcQEmk",
-      "source_text": "11,890원 ☆특가\n모던하우스 타원볼 + 미니볼 세트 (타원볼 4p + 미니볼 2p)\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8TcQEmk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T23:41:27+00:00",
-      "title": "11,890원 ☆특가",
-      "sale_price_krw": 11890,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/eqbNoZG9ly4DBG0vOktoeqv6E37NEwTQ-kUeumsSS-6Aew_GOy1pJkevMI8LkbzoE2QYSeVZ2OTPaeKC71QzlNyLuC-hsFDVxYFFewQtebHeSfqWp4M53WnLefYDVBScfPnah1WNdCe1k3kLLmTU28xj2-VaLHP-H65pNZ0H7e1CizhxdIb8XelsqkPgiWTLZsshlRCsHqUINF5WP_tLPRseUNgu4eFxz5WJeZDaIjQKW2f-4Rum5llem132dWi3xO__u8NeJL3FcgNnGztnh4tkfaXaaKeBxd-e4maNs0t-5V5XDn7wRcrfVl9tf_qEW2FrHaee1q7iNKlkEtG7yA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6967,6 +6955,30 @@
           "vendor_item_id": "88541756806"
         },
         "run_id": "51199273300"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 104120,
+      "source_post_url": "https://t.me/jirum/104120",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8TcQEmk",
+      "source_text": "11,890원 ☆특가\n모던하우스 타원볼 + 미니볼 세트 (타원볼 4p + 미니볼 2p)\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8TcQEmk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T23:41:27+00:00",
+      "title": "11,890원 ☆특가",
+      "sale_price_krw": 11890,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/eqbNoZG9ly4DBG0vOktoeqv6E37NEwTQ-kUeumsSS-6Aew_GOy1pJkevMI8LkbzoE2QYSeVZ2OTPaeKC71QzlNyLuC-hsFDVxYFFewQtebHeSfqWp4M53WnLefYDVBScfPnah1WNdCe1k3kLLmTU28xj2-VaLHP-H65pNZ0H7e1CizhxdIb8XelsqkPgiWTLZsshlRCsHqUINF5WP_tLPRseUNgu4eFxz5WJeZDaIjQKW2f-4Rum5llem132dWi3xO__u8NeJL3FcgNnGztnh4tkfaXaaKeBxd-e4maNs0t-5V5XDn7wRcrfVl9tf_qEW2FrHaee1q7iNKlkEtG7yA.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797983335,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8466495046",
+          "item_id": "24496692819",
+          "vendor_item_id": "91509842741"
+        },
+        "run_id": "51200321242"
       },
       "photo_prepare_failure_count": 1
     }
