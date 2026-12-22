@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103943,
-  "pending": [
-    {
-      "id": 103942,
-      "source_post_url": "https://t.me/jirum/103942",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ap9bAcJ",
-      "source_text": "21,510원 ☆특가\n브레드이발소 오렌지망고 235mlx24입+포도사과 235mlx24입\n[뽐뿌/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ap9bAcJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T08:33:31+00:00",
-      "title": "21,510원 ☆특가",
-      "sale_price_krw": 21510,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/V5t6AXqJJSei8KQ6dlv9ozx2UQBBNeDqtohJpqu13-I4khOqWyeZQkQVoNM_KQpzxBe5Kht0me4sbTAI8C_SBHhC-J13U63JBOrhB2xD8rGKrdwnY7uiKRevoyE9ql1nhemzGMtbaFNHHFpXT1KBpIhtTpCBfNMGyI4oWkCdEvk03zKolYmPWF6jxUenoEW2SeCCqPxa86uzLA7kCM19XisuaTs0FCiJehl_6nlrzHTrXqpTg8MijUhIA3sZD_h-AQ-Es8DCuFW7rz5RA4MXP5liIFexOnbat8NXNm72qGvpB8BBkf2wCVuhuNaSVfeV1KrptCsGlAL3G0wrqRmFiw.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6157,6 +6145,13 @@
       "source_post_url": "https://t.me/jirum/103941",
       "source_title": "21,990원 ☆특가",
       "at": "2026-12-22T08:34:57.691971+00:00",
+      "attempts": 1
+    },
+    "103942": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103942",
+      "source_title": "21,510원 ☆특가",
+      "at": "2026-12-22T08:35:00.446367+00:00",
       "attempts": 1
     }
   },
