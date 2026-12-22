@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104014,
-  "pending": [
-    {
-      "id": 104014,
-      "source_post_url": "https://t.me/jirum/104014",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bYGomcg",
-      "source_text": "145,070원 ☆특가\n지이크 이태리 수입 원단 남성4종\n[뽐뿌/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bYGomcg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T11:42:40+00:00",
-      "title": "145,070원 ☆특가",
-      "sale_price_krw": 145070,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/NbP8hTqOpT4Gl9cQYxdXtIeemuDkDeJlQm-nZ7Ivf1oFfQHzyEACX1XnDw-8L9iMSxl7VG3nwbkKSyyKnRzt5uwzoICOf-CwKx4jc7nntStu66D4moYm-Ufdtpt0AsP6mUVjVGwG32AjlxaxdTJTSf0pb1Nb9YBVMT2yPToybK1miB3gcE3GyafiuD1VLVFu8oYmfJOGL5Fg2A06nH0xOBpjR7ZOsq2omzJlg0LFbBI5v3JuKiT-nPhF4509OWKX0LDwEnMsWpGrHd-JmdU5ErYEywUGvRdSnaf5-ykQCw7QLEIWY_QzXGatKBASWatgSC8x4b-YAoKMHGBOZ4tDew.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -6461,6 +6449,13 @@
       "source_post_url": "https://t.me/jirum/104013",
       "source_title": "190,370원 ☆특가",
       "at": "2026-12-22T11:43:55.184587+00:00",
+      "attempts": 1
+    },
+    "104014": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104014",
+      "source_title": "145,070원 ☆특가",
+      "at": "2026-12-22T11:43:57.556062+00:00",
       "attempts": 1
     }
   },
