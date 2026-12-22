@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104092,
-  "pending": [
-    {
-      "id": 104092,
-      "source_post_url": "https://t.me/jirum/104092",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/csxEdZR",
-      "source_text": "8,320원 ☆특가\n게토레이 레몬, 300ml, 24개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/csxEdZR\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T16:34:25+00:00",
-      "title": "8,320원 ☆특가",
-      "sale_price_krw": 8320,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/EElFy_nV5RxhXuDt0JEF3PliUAmNcYAbmh2nub-stgenblhBplHhI1BUdVB_pmaQ_xi2sHalu4gyDJLt0n75g3_oHAsS7cGx7UsOYuHhlSV--bt-7e7jQQBfBMFFJJYtnBY70cVXzqpfJHpcNlRfNWzO33yY8gNvc49mvOUVVxRI_wb8S2a4lbDvt8dWzQf4Fl-mma2sj3YENiYcbe3IdArgggzcpGd74o8JX3ijkPUxkKqEQn5V0lxJFEO4h8Eg13VoNTXyugwpoCt3FF9e0G_dtGJxKP-CkGiGd_EvA-4c7GA_6PVfo86skCOMgakOvWES8NNpc6nXpz68yPm6wg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104092,
-    "status": "CLAIMED",
-    "run_id": "51111264719",
-    "at": "2026-12-22T16:35:41.679374+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4427,6 +4410,16 @@
       "vendor_item_id": "95630775726",
       "at": "2026-12-22T16:18:53.468247+00:00",
       "run_id": "51107351193"
+    },
+    "104092": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B2%8C%ED%86%A0%EB%A0%88%EC%9D%B4-%EB%A0%88%EB%AA%AC-300ml-24%EA%B0%9C-45%ED%95%A0%EC%9D%B8-dzrJomyd?from=write",
+      "posted_at_utc": "2026-12-22T16:34:25+00:00",
+      "product_id": "1650278",
+      "item_id": "28707244556",
+      "vendor_item_id": "95648164351",
+      "at": "2026-12-22T16:36:00.527117+00:00",
+      "run_id": "51111264719"
     }
   },
   "skipped_non_coupang": 5001,
