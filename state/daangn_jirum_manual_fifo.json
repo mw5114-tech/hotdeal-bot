@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103739,
-  "pending": [],
+  "last_scanned_id": 103742,
+  "pending": [
+    {
+      "id": 103741,
+      "source_post_url": "https://t.me/jirum/103741",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Y83VisQ",
+      "source_text": "26,970원 ☆특가\n페레로로쉐 바 초콜릿 90g 6개+3개 골라담기\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Y83VisQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T00:43:30+00:00",
+      "title": "26,970원 ☆특가",
+      "sale_price_krw": 26970,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dSxWXbR_gaV8GBZ8_DcY4qAOuexIqHrvU7OZGjt9s4vKOPeMsQwdb331isyPGhp3j2RlJQ6WFGo8kOIh844K_mQ2hKH3o5_-g3pJ_PpFvrI_U71s6-FG35MJo5A7eTmPrnxZKg40FRRJIn3uNk33WIXxGzyskSHhQ_zSdHGHNdMIIhqPrMw_OMRnuL6qy0MfFiAOc9IV4PVtghSVCbHyeS5HGr29SPq6HqzGxs-D6qmm5vRYujKpb8XWig4M5iAMWXfYPcNvxMdA4_29HWvi8o6KK6-wGNmqG9j5f3UDPYvtFIRfYZWHBaqH5OrgdlHNHc_Hj_YowQHcB_z-KL-dcg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3732,7 +3744,7 @@
       "run_id": "50937732407"
     }
   },
-  "skipped_non_coupang": 4817,
+  "skipped_non_coupang": 4819,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
