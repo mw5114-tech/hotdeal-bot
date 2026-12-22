@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103737,
-  "pending": [],
+  "last_scanned_id": 103739,
+  "pending": [
+    {
+      "id": 103739,
+      "source_post_url": "https://t.me/jirum/103739",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aEp5DBc",
+      "source_text": "11,210원 ☆특가\n롯데웰푸드 씨리얼 초코, 42g, 15개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aEp5DBc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T00:42:26+00:00",
+      "title": "11,210원 ☆특가",
+      "sale_price_krw": 11210,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/eiyOErlrFhUr66qn568c-P8VmG6746lO4XGm74jJFLy-XYDVtRP4RR9GKy4Q9UBlz9u2p_68Et2cObQz3k2DW9ELBto3EvvoRyglmaVUd_BDW7-VUd_y_VGi6NAiftobxr9LFtrSehlRqbXSk2vtAc-3QzLW5EmInE5v4PaDXSIgkl_FyfSFulM0a-gRAWjeEDjmyeWS2FmqK9tp1aVrYh3KPaOwZXFwTtZmOw7WdzqfYGo95Ifz-NaTvOddTiZ_n8MxM-sDaZNv27mllKlgZA2O9pkURmzFs2EuODG2FwpybhTqEGv10pe-fA6YzO-9P1jbC7rQ1BPlAJ0nRF-DVg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3722,7 +3734,7 @@
       "run_id": "50934884654"
     }
   },
-  "skipped_non_coupang": 4816,
+  "skipped_non_coupang": 4817,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
