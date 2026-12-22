@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103915,
-  "pending": [],
+  "last_scanned_id": 103916,
+  "pending": [
+    {
+      "id": 103914,
+      "source_message_id": 103914,
+      "source_post_url": "https://t.me/jirum/103914",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iNPP3Ay",
+      "title": "10,710원 ☆특가",
+      "source_text": "10,710원 ☆특가\n농심 멸치칼국수, 98g, 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iNPP3Ay\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10710,
+      "posted_at_utc": "2026-12-22T07:22:58+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797924603,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6667211984",
+          "item_id": "16619600073",
+          "vendor_item_id": "3001080488"
+        },
+        "run_id": "50999698722"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15336,6 +15360,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-22T07:11:19.849706+00:00"
+    },
+    "103892": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-22T07:30:15.845187+00:00"
     }
   },
   "in_flight": null,
@@ -15372,54 +15400,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 103892,
-      "source_message_id": 103892,
-      "source_post_url": "https://t.me/jirum/103892",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YUsbXrn",
-      "title": "9,900원 ☆특가",
-      "source_text": "9,900원 ☆특가\n웨일릿 클래식 프리미엄 전나무 크리스마스트리 무장식 150cm\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YUsbXrn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-22T06:28:26+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797921916,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9003655838",
-          "item_id": "26385111767",
-          "vendor_item_id": "93361538275"
-        },
-        "run_id": "50992278721"
-      }
-    },
-    {
-      "id": 103914,
-      "source_message_id": 103914,
-      "source_post_url": "https://t.me/jirum/103914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iNPP3Ay",
-      "title": "10,710원 ☆특가",
-      "source_text": "10,710원 ☆특가\n농심 멸치칼국수, 98g, 15개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iNPP3Ay\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10710,
-      "posted_at_utc": "2026-12-22T07:22:58+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797924603,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6667211984",
-          "item_id": "16619600073",
-          "vendor_item_id": "3001080488"
-        },
-        "run_id": "50999698722"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
