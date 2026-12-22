@@ -200,6 +200,19 @@ def board_label_visible(content: str, board_label: str) -> bool:
     return bool(label and label in norm(content))
 
 
+def format_daangn_publish_title(title: str, *, mirror: bool = False) -> str:
+    """Use the cafe title prefix without changing the shared draft or mirror."""
+    if mirror:
+        return title
+    prefix = "[🔥핫딜]"
+    legacy_prefix = "[쿠팡🔥핫딜]"
+    if title.startswith(legacy_prefix):
+        return prefix + title[len(legacy_prefix):]
+    if title.startswith(prefix):
+        return title
+    return f"{prefix} {title}"
+
+
 def fit_title_to_limit(title: str, max_length: int) -> str:
     """Preserve the [NN%할인] suffix when Daangn limits post title length."""
     if not isinstance(max_length, int) or max_length < 20 or max_length > 200:
@@ -485,7 +498,7 @@ def publish_one(article: dict, state_secret: str | None = None,
                 title_input = page.locator('input[placeholder="제목을 입력해주세요."]')
                 if title_input.count() != 1:
                     raise RuntimeError("TITLE_NOT_UNIQUE")
-                original_title = article["title"]
+                original_title = format_daangn_publish_title(article["title"], mirror=mirror)
                 html_max_length = title_input.get_attribute("maxlength")
                 max_length = (
                     int(html_max_length) if html_max_length

@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from gh_only.jirum_manual_publisher import (
     choose_editor_submit_index, fit_title_to_limit, leading_image_ui_prefix,
     deal_expired_before_submit, target_for_cafe, restored_live_gate,
-    restored_board_label,
+    restored_board_label, format_daangn_publish_title,
 )
 
 
@@ -183,6 +183,33 @@ class SubmitAnchorTests(unittest.TestCase):
     def test_one_valid_editor_submit(self):
         buttons = [{"index": 3, "visible": True, "below_editor": True}]
         self.assertEqual(choose_editor_submit_index(buttons), 3)
+
+
+class DaangnPublishTitleTests(unittest.TestCase):
+    def test_replaces_only_legacy_title_prefix(self):
+        title = "[쿠팡🔥핫딜] 쿠팡 상품명 [25%할인]"
+        self.assertEqual(
+            format_daangn_publish_title(title),
+            "[🔥핫딜] 쿠팡 상품명 [25%할인]",
+        )
+
+    def test_new_prefix_is_idempotent(self):
+        title = "[🔥핫딜] 샐러드 컵 [15%할인]"
+        self.assertEqual(format_daangn_publish_title(title), title)
+
+    def test_missing_prefix_is_added(self):
+        self.assertEqual(format_daangn_publish_title("상품명"), "[🔥핫딜] 상품명")
+
+    def test_mirror_keeps_original_title(self):
+        title = "[쿠팡🔥핫딜] 기존 제목 [15%할인]"
+        self.assertEqual(format_daangn_publish_title(title, mirror=True), title)
+
+    def test_new_prefix_and_discount_survive_editor_limit(self):
+        title = "[쿠팡🔥핫딜] " + "상품명 " * 25 + "[25%할인]"
+        fitted = fit_title_to_limit(format_daangn_publish_title(title), 50)
+        self.assertLessEqual(len(fitted), 50)
+        self.assertTrue(fitted.startswith("[🔥핫딜] "))
+        self.assertTrue(fitted.endswith("[25%할인]"))
 
 
 class DaangnTitleLengthTests(unittest.TestCase):
