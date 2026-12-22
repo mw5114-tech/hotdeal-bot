@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104082,
-  "pending": [
-    {
-      "id": 104082,
-      "source_message_id": 104082,
-      "source_post_url": "https://t.me/jirum/104082",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NVfAtQ4",
-      "title": "15,100원 ☆특가",
-      "source_text": "15,100원 ☆특가\n아침햇살 제로슈가, 500ml, 20개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NVfAtQ4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15100,
-      "posted_at_utc": "2026-12-22T15:44:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10411,6 +10400,10 @@
     "104071": {
       "url": "https://blog.naver.com/mw5114/224527226977",
       "at": "2026-12-22T15:21:41.764757+00:00"
+    },
+    "104082": {
+      "url": "https://blog.naver.com/mw5114/224527246715",
+      "at": "2026-12-22T15:46:33.360622+00:00"
     }
   },
   "skipped": {
@@ -15702,12 +15695,7 @@
       "at": "2026-12-22T15:22:01.471613+00:00"
     }
   },
-  "in_flight": {
-    "id": 104082,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51099852187",
-    "at": "2026-12-22T15:45:44.845188+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
