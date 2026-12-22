@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103902,
-  "pending": [
-    {
-      "id": 103902,
-      "source_post_url": "https://t.me/jirum/103902",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/A5S6XeX",
-      "source_text": "6,060원 ☆특가\n콘푸라이트 시리얼 1.1kg, 1개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/A5S6XeX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T06:56:26+00:00",
-      "title": "6,060원 ☆특가",
-      "sale_price_krw": 6060,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/HpRzNF7o4ESA7iGezKy638RNGOePfYnjd-CWOLHkouSIHFUq0ZGp6TmYM4wah2PmRGM8Dp_yozw8Tha_aGpOkta-MdP_r-IvZZhPJrkD7xmhxD8fYZ4TbIbDjaRiUIcKzI9Sr9sGhDOX6uQgclNIVIubdzh6Jo1dzt2bqEZQUXwpJmKTbFMVnjky18dr6ciDw05h7w4hCg7r6xUDB71mvNxwSWNtl85GYS3HqgPgzLecFT2qvUe1jQ27M8Xrky45Ez3HGm98GZvFYY2bkUBrhnq3PQiJNHgk5gPQiWDGLUJ5WdifClAHPonJYwxK2rjPlbF7uLhIOGXKkHrZsxwT-w.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 103902,
-    "status": "CLAIMED",
-    "run_id": "50995257840",
-    "at": "2026-12-22T06:58:03.227109+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4067,6 +4050,16 @@
       "vendor_item_id": "85190802599",
       "at": "2026-12-22T06:40:00.148733+00:00",
       "run_id": "50992301041"
+    },
+    "103902": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EC%8A%A4%ED%8A%B8-%EC%BD%98%ED%91%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%8B%9C%EB%A6%AC%EC%96%BC-11kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pov38O7A?from=write",
+      "posted_at_utc": "2026-12-22T06:56:26+00:00",
+      "product_id": "7677080490",
+      "item_id": "21419921270",
+      "vendor_item_id": "3000245577",
+      "at": "2026-12-22T06:58:23.425477+00:00",
+      "run_id": "50995257840"
     }
   },
   "skipped_non_coupang": 4905,
