@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103723,
-  "pending": [],
+  "last_scanned_id": 103727,
+  "pending": [
+    {
+      "id": 103726,
+      "source_post_url": "https://t.me/jirum/103726",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/986UoU6",
+      "source_text": "29,900원 ☆특가\n일본 산토리 펩시 빅 제로 생 콜라, 600ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/986UoU6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T00:12:27+00:00",
+      "title": "29,900원 ☆특가",
+      "sale_price_krw": 29900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/TxpXrvBbDIRUEk7ybPvXjYleAzjMI4sJBmzdrK8lS7WM7WM5y0RwoVNdsLeU4UE1ulyj6l5UzNRSAXOmvVBbGxU3rwi-Ajbnv4UcNs99qcDD7ZDLq-Iz0pWZS4_msUUj0mSJ5HJ0dzPhCyO-C9HrKltaNLDY74CXNmxRKj1EQOHYTjgSQEYJhQ7zeGN07VyQ2wS8JlU6xYLLMUWxIhd_CvpDrw4ElujvjqljO42YT8xOd34vJpOIWadCoHP7lJZ0z9U65LaK4J5b3LG7UyfBYBAdPKPUFJViQtmYlatSmgLiM5qMSkGlyVIMWMS9vBJyUWRpSUj9ZwLc8ZtR2-y5Yg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -3672,7 +3684,7 @@
       "run_id": "50929964583"
     }
   },
-  "skipped_non_coupang": 4810,
+  "skipped_non_coupang": 4812,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5271,6 +5283,12 @@
       "source_post_url": "https://t.me/jirum/103721",
       "source_title": "김자반 40g 10봉 9980",
       "at": "2026-12-21T23:50:17.385747+00:00"
+    },
+    "103727": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103727",
+      "source_title": "14,360원 ☆특가",
+      "at": "2026-12-22T00:13:25.214108+00:00"
     }
   },
   "single_test_repost_20261103": {
