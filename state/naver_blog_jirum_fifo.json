@@ -3,16 +3,6 @@
   "last_scanned_id": 103855,
   "pending": [
     {
-      "id": 103854,
-      "source_message_id": 103854,
-      "source_post_url": "https://t.me/jirum/103854",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/M59nyCC",
-      "title": "24,390원 ☆특가",
-      "source_text": "24,390원 ☆특가\n홀리닭 바로먹는 실온 국내산 간편 닭가슴살 5종 20팩\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/M59nyCC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 24390,
-      "posted_at_utc": "2026-12-22T04:49:26+00:00"
-    },
-    {
       "id": 103855,
       "source_message_id": 103855,
       "source_post_url": "https://t.me/jirum/103855",
@@ -15194,6 +15184,11 @@
     "103848": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-22T04:11:30.113912+00:00"
+    },
+    "103854": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T04:50:45.507484+00:00"
     }
   },
   "in_flight": null,
