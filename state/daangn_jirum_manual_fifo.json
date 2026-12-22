@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103778,
-  "pending": [
-    {
-      "id": 103778,
-      "source_post_url": "https://t.me/jirum/103778",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TSXsPR7",
-      "source_text": "69,000원 ☆특가\n필립스 골전도 블루투스 이어폰 TAA7607\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TSXsPR7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T01:46:31+00:00",
-      "title": "69,000원 ☆특가",
-      "sale_price_krw": 69000,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/RxkV35cpq6cR2DhIkkMbY8Mi-ZvjwM-jrrpBguUKgBBhATqV_PluY3_lG9eZWOjGkim9Zbof67wt5sl1EvP5O5I5NQI9t7wVVsuSnIGiAKSjcilnXewzAsPOmS4VneQSUFlOtG4Jf5b2U62Sr5grn6Z6f1UJrjtYM_w2VpQHYp1RXpuMcYDxDbCErXXvyOqo3UwJKkSnPFEbJiQC0sJQBhSAzUiSjfEYDFs6C0h6g06YzR-VwQX9QcFjjyqMJc8-HwdHnrmP2JIxa9Gd2TTsz05_4S6EDPqJNicJ-G0zf-rs513iQiZuzxQaWXTWS5WycaZ4kvX1WDG29y-28ABGVA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5464,6 +5452,13 @@
       "source_post_url": "https://t.me/jirum/103774",
       "source_title": "9,900원 ☆특가",
       "at": "2026-12-22T01:44:39.153780+00:00"
+    },
+    "103778": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103778",
+      "source_title": "69,000원 ☆특가",
+      "at": "2026-12-22T01:47:12.480536+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
