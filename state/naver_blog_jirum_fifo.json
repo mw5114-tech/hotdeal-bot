@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103981,
-  "pending": [],
+  "pending": [
+    {
+      "id": 103980,
+      "source_message_id": 103980,
+      "source_post_url": "https://t.me/jirum/103980",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vhUcsx3",
+      "title": "9,600원 ☆특가",
+      "source_text": "9,600원 ☆특가\n베베앙 120매 유아물티슈 캡형 10개 , 50g\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vhUcsx3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9600,
+      "posted_at_utc": "2026-12-22T09:42:31+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797933052,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8548508229",
+          "item_id": "21436080703",
+          "vendor_item_id": "84095676789"
+        },
+        "run_id": "51025070096"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15521,29 +15545,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 103980,
-      "source_message_id": 103980,
-      "source_post_url": "https://t.me/jirum/103980",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vhUcsx3",
-      "title": "9,600원 ☆특가",
-      "source_text": "9,600원 ☆특가\n베베앙 120매 유아물티슈 캡형 10개 , 50g\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vhUcsx3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9600,
-      "posted_at_utc": "2026-12-22T09:42:31+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797933052,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8548508229",
-          "item_id": "21436080703",
-          "vendor_item_id": "84095676789"
-        },
-        "run_id": "51025070096"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 103978,
       "source_message_id": 103978,
