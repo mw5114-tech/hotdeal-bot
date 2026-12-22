@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103965,
-  "pending": [
-    {
-      "id": 103965,
-      "source_post_url": "https://t.me/jirum/103965",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vZ58p4Q",
-      "source_text": "4,350원 👍대박\n치토스 US 오리진 치즈맛, 144g, 2개\n[쿠팡] (37.9% 할인)\n📌 가격 현황\n- 정상가: 7,000원\n- 할인: 2,650원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vZ58p4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T09:14:10+00:00",
-      "title": "치토스 US 오리진 치즈맛, 144g, 2개",
-      "sale_price_krw": 4350
-    }
-  ],
-  "in_flight": {
-    "id": 103965,
-    "status": "CLAIMED",
-    "run_id": "51019762568",
-    "at": "2026-12-22T09:15:48.513016+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4215,6 +4200,16 @@
       "vendor_item_id": "86705688138",
       "at": "2026-12-22T09:13:31.413725+00:00",
       "run_id": "51019170194"
+    },
+    "103965": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B9%98%ED%86%A0%EC%8A%A4-US-%EC%98%A4%EB%A6%AC%EC%A7%84-%EC%B9%98%EC%A6%88%EB%A7%9B-2%EA%B0%9C-144g-40%ED%95%A0%EC%9D%B8-PVp0Lrpj?from=write",
+      "posted_at_utc": "2026-12-22T09:14:10+00:00",
+      "product_id": "9570177266",
+      "item_id": "28689392056",
+      "vendor_item_id": "95630775726",
+      "at": "2026-12-22T09:16:12.221539+00:00",
+      "run_id": "51019762568"
     }
   },
   "skipped_non_coupang": 4933,
