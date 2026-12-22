@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104031,
-  "pending": [
-    {
-      "id": 104031,
-      "source_post_url": "https://t.me/jirum/104031",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TnR3CaU",
-      "source_text": "7,640원 ☆특가\n이니스프리 유채꿀 립밤, 3.5g, 2개\n[쿠팡] (23.6% 할인)\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 2,360원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TnR3CaU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T12:38:08+00:00",
-      "title": "7,640원 ☆특가",
-      "sale_price_krw": 7640
-    }
-  ],
-  "in_flight": {
-    "id": 104031,
-    "status": "CLAIMED",
-    "run_id": "51059512633",
-    "at": "2026-12-22T12:39:27.227028+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4345,6 +4330,16 @@
       "vendor_item_id": "94207246447",
       "at": "2026-12-22T12:13:31.251339+00:00",
       "run_id": "51054329990"
+    },
+    "104031": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%8B%88%EC%8A%A4%ED%94%84%EB%A6%AC-%EC%9C%A0%EC%B1%84%EA%BF%80-%EB%A6%BD%EB%B0%A4-35g-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-dlkrzvbP?from=write",
+      "posted_at_utc": "2026-12-22T12:38:08+00:00",
+      "product_id": "8867030743",
+      "item_id": "26490855622",
+      "vendor_item_id": "86289912553",
+      "at": "2026-12-22T12:39:46.120428+00:00",
+      "run_id": "51059512633"
     }
   },
   "skipped_non_coupang": 4963,
