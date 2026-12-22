@@ -1,38 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104126,
-  "pending": [
-    {
-      "id": 104120,
-      "source_post_url": "https://t.me/jirum/104120",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8TcQEmk",
-      "source_text": "11,890원 ☆특가\n모던하우스 타원볼 + 미니볼 세트 (타원볼 4p + 미니볼 2p)\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8TcQEmk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T23:41:27+00:00",
-      "title": "11,890원 ☆특가",
-      "sale_price_krw": 11890,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/eqbNoZG9ly4DBG0vOktoeqv6E37NEwTQ-kUeumsSS-6Aew_GOy1pJkevMI8LkbzoE2QYSeVZ2OTPaeKC71QzlNyLuC-hsFDVxYFFewQtebHeSfqWp4M53WnLefYDVBScfPnah1WNdCe1k3kLLmTU28xj2-VaLHP-H65pNZ0H7e1CizhxdIb8XelsqkPgiWTLZsshlRCsHqUINF5WP_tLPRseUNgu4eFxz5WJeZDaIjQKW2f-4Rum5llem132dWi3xO__u8NeJL3FcgNnGztnh4tkfaXaaKeBxd-e4maNs0t-5V5XDn7wRcrfVl9tf_qEW2FrHaee1q7iNKlkEtG7yA.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797983335,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8466495046",
-          "item_id": "24496692819",
-          "vendor_item_id": "91509842741"
-        },
-        "run_id": "51200321242"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 104120,
-    "status": "CLAIMED",
-    "run_id": "51201485671",
-    "at": "2026-12-22T23:49:44.923515+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4620,6 +4590,16 @@
       "vendor_item_id": "89732439212",
       "at": "2026-12-22T23:49:01.990212+00:00",
       "run_id": "51201197820"
+    },
+    "104120": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%AA%A8%EB%8D%98%ED%95%98%EC%9A%B0%EC%8A%A4-%ED%83%80%EC%9B%90%EB%B3%BC-%EB%AF%B8%EB%8B%88%EB%B3%BC-%EC%84%B8%ED%8A%B8-1%EC%84%B8%ED%8A%B8-%ED%83%80%EC%9B%90%EB%B3%BC-4p-%EB%AF%B8%EB%8B%88-20%ED%95%A0%EC%9D%B8-Pmv3ryzd?from=write",
+      "posted_at_utc": "2026-12-22T23:41:27+00:00",
+      "product_id": "8466495046",
+      "item_id": "24496692819",
+      "vendor_item_id": "91509842741",
+      "at": "2026-12-22T23:50:04.964496+00:00",
+      "run_id": "51201485671"
     }
   },
   "skipped_non_coupang": 5014,
