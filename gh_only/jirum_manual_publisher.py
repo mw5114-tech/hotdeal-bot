@@ -22,6 +22,8 @@ BUSAN_CAFE = "https://cafe.daangn.com/f97o44"
 BUSAN_BOARD = "🔥 오늘의 핫딜"
 SAGEONSAG_CAFE = "https://cafe.daangn.com/busan-sageonsag"
 SAGEONSAG_BOARD = "오늘의 핫딜"
+# Owner requested a complete stop for this cafe on 2026-12-22.
+SAGEONSAG_PUBLISH_PAUSED = True
 
 def target_for_cafe(base_url: str) -> tuple[str, str]:
     """Use a fixed, known Daangn-owned cafe; never allow arbitrary destinations."""
@@ -124,6 +126,8 @@ def restored_live_gate() -> bool:
         os.getenv("COUPANG_PARTNER_SUBID", "") == "",
     ))
     if os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") == "true":
+        if SAGEONSAG_PUBLISH_PAUSED:
+            return False
         return (general
                 and os.getenv("DAANGN_BUSAN_CAFE_MODE") != "true"
                 and os.getenv("DAANGN_SAGEONSAG_OWNER_PERMISSION") == "true"

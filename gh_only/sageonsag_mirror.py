@@ -326,6 +326,10 @@ def mirror_one(manifest, article, store, ledger, execution_id, publisher):
 
 
 def main():
+    from gh_only.jirum_manual_publisher import SAGEONSAG_PUBLISH_PAUSED
+    if SAGEONSAG_PUBLISH_PAUSED:
+        print("SAGEONSAG_PAUSED_NO_SCAN_NO_POST")
+        return 0
     if (os.getenv("GITHUB_ACTIONS") != "true" or os.getenv("GITHUB_REF") != "refs/heads/main"
             or os.getenv("GITHUB_RUN_ATTEMPT") != "1" or not restored_live_gate()
             or os.getenv("DAANGN_SAGEONSAG_MIRROR_MODE") != "true"):

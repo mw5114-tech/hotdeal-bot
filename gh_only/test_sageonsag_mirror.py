@@ -92,7 +92,7 @@ class SageonsagTests(unittest.TestCase):
             "DAANGN_SAGEONSAG_MIRROR_MODE":"true","DAANGN_SAGEONSAG_OWNER_PERMISSION":"true",
             "DAANGN_CAFE_TARGET_URL":m.SAGEONSAG_CAFE,"DAANGN_CAFE_BOARD_LABEL":"오늘의 핫딜"}
         with patch.dict(os.environ,base,clear=True):
-            self.assertTrue(restored_live_gate())
+            self.assertFalse(restored_live_gate())  # Owner-requested pause overrides all live flags.
             self.assertEqual(target_for_cafe(m.SAGEONSAG_CAFE),(m.SAGEONSAG_CAFE+"/posts/new","/busan-sageonsag/posts/"))
             self.assertEqual(restored_board_label(),"오늘의 핫딜")
             with self.assertRaisesRegex(RuntimeError,"TARGET_NOT_APPROVED"):
@@ -102,6 +102,19 @@ class SageonsagTests(unittest.TestCase):
         with patch.dict(os.environ,{},clear=True):
             with self.assertRaisesRegex(RuntimeError,"TARGET_NOT_APPROVED"):
                 target_for_cafe(m.SAGEONSAG_CAFE)
+
+    def test_owner_pause_blocks_main_before_any_state_access(self):
+        with patch.object(m, "GithubState") as state:
+            self.assertEqual(m.main(), 0)
+            state.assert_not_called()
+
+    def test_pause_does_not_close_general_cafe_gate(self):
+        base = {"DAANGN_CAFE_RESTORED":"true","DAANGN_CAFE_PUBLISH_ENABLED":"true",
+            "DAANGN_CAFE_PARTNERS_PERMISSION_CONFIRMED":"true","DAANGN_PUBLISH_PAUSED":"false",
+            "DAANGN_OFFICIAL_API_LINK_ENABLED":"true","COUPANG_PARTNER_SUBID":"",
+            "DAANGN_CAFE_TARGET_URL":m.RESTORED_CAFE,"DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의핫딜"}
+        with patch.dict(os.environ,base,clear=True):
+            self.assertTrue(restored_live_gate())
 
     def test_post_urls_accept_real_slug_and_reject_wrong_cafe(self):
         self.assertTrue(m.valid_post_url(POST,m.RESTORED_CAFE))
