@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103935,
-  "pending": [
-    {
-      "id": 103935,
-      "source_post_url": "https://t.me/jirum/103935",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aRoVjDX",
-      "source_text": "8,000원 ☆특가\n해태제과 사브레 초코크렘,204g, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aRoVjDX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T08:15:27+00:00",
-      "title": "8,000원 ☆특가",
-      "sale_price_krw": 8000
-    }
-  ],
-  "in_flight": {
-    "id": 103935,
-    "status": "CLAIMED",
-    "run_id": "51008634683",
-    "at": "2026-12-22T08:16:41.797889+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4155,6 +4140,16 @@
       "vendor_item_id": "85079702786",
       "at": "2026-12-22T08:08:41.923772+00:00",
       "run_id": "51007009372"
+    },
+    "103935": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%B4%ED%83%9C%EC%A0%9C%EA%B3%BC-%EC%82%AC%EB%B8%8C%EB%A0%88-%EC%B4%88%EC%BD%94%ED%81%AC%EB%A0%98-204g-2%EA%B0%9C-P5a8EnkP?from=write",
+      "posted_at_utc": "2026-12-22T08:15:27+00:00",
+      "product_id": "8163303224",
+      "item_id": "23655264890",
+      "vendor_item_id": "90679015086",
+      "at": "2026-12-22T08:17:01.045554+00:00",
+      "run_id": "51008634683"
     }
   },
   "skipped_non_coupang": 4920,
