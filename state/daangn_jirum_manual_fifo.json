@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103755,
-  "pending": [
-    {
-      "id": 103755,
-      "source_post_url": "https://t.me/jirum/103755",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7nv3Xa7",
-      "source_text": "34,960원 ☆특가\n스타벅스 캡슐커피 총 60캡슐 골라담기+사이렌 런치백 증정\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7nv3Xa7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-22T01:20:42+00:00",
-      "title": "34,960원 ☆특가",
-      "sale_price_krw": 34960,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/UHOYxXA3BV-x0SFoO5oODAZa6_rthveCtXrJ_dOyp_CQv6uK3dTBl-7z91Eyok1FDDkZwKUJ3LVMszynQZ2SPymjJtddEtlezQ3epnXMAjFdBWNDy16ZcR9z-Olp5-s-CLZoWv9Gqg3RC02Slet01FxGGajQO3ltbLWsWrSH6NzGffHS_tH4VL68netiY-gFUVK_Unc9pbvkoMDqPyFprUXZpK9Owvzvu4C8Ns2yJpUQGt-YMicPqxg46dCTHR2PONT6joFvLdWO83U4Om9l_iSyCXVnjypTEwXAbn9uUNfQyL0KU3TT7rKTirtbXLtR3ZyL2C2mYdvA8_AIYD97WQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5419,6 +5407,13 @@
       "source_post_url": "https://t.me/jirum/103753",
       "source_title": "220원 ☆특가",
       "at": "2026-12-22T01:21:44.373614+00:00",
+      "attempts": 1
+    },
+    "103755": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/103755",
+      "source_title": "34,960원 ☆특가",
+      "at": "2026-12-22T01:21:48.188368+00:00",
       "attempts": 1
     }
   },
