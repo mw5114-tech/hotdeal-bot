@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 103723,
-  "pending": [],
+  "last_scanned_id": 103727,
+  "pending": [
+    {
+      "id": 103726,
+      "source_message_id": 103726,
+      "source_post_url": "https://t.me/jirum/103726",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/986UoU6",
+      "title": "29,900원 ☆특가",
+      "source_text": "29,900원 ☆특가\n일본 산토리 펩시 빅 제로 생 콜라, 600ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/986UoU6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 29900,
+      "posted_at_utc": "2026-12-22T00:12:27+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -14932,6 +14943,10 @@
     "103721": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-21T23:50:20.788756+00:00"
+    },
+    "103727": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-22T00:13:25.235437+00:00"
     }
   },
   "in_flight": null,
