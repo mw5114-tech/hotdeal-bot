@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104099,
-  "pending": [
-    {
-      "id": 104099,
-      "source_post_url": "https://t.me/jirum/104099",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EFPzee7",
-      "source_text": "8,900원 ☆특가\n쿠팡을 추천합니다!이니스프리 에너지 마스크 스페셜 10종 x 2p 세트\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EFPzee7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T20:25:26+00:00",
-      "title": "8,900원 ☆특가",
-      "sale_price_krw": 8900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/LfbePWT_ihs29zFdaE_gFGa_FaHXhUpI80F493nIYTl_JWw9qxiTR9dRAbjgzSewPml3R-2w8NE8BleY0HCFZt1UpTn3OKLzcZ1QE5sM-C2Am-FvE6-8w2gxiTsYFiUeD2au67wwZaG-0Qwp07J1h_YE7SBoE24k4ofSO7pWrKXIrzdsX-iAupimFVYbZ360q1CJ6KI7mN2fvZoHCzELWTSy-ga7iRbZy9gqWzTxXfied1SNbC4uSF3b2zq1yd0YQ-_8u6xNhjp87xbL-tbuJQsvBSoSZCmSz23Oz2_ehTdPMFheD7Krq39wNFxd5HbK5GW9O6u7-13N_ybKKVPsXA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104099,
-    "status": "CLAIMED",
-    "run_id": "51161492031",
-    "at": "2026-12-22T20:27:13.189801+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4467,6 +4450,16 @@
       "vendor_item_id": "82236301658",
       "at": "2026-12-22T18:51:37.689111+00:00",
       "run_id": "51140968807"
+    },
+    "104099": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%9D%B4%EB%8B%88%EC%8A%A4%ED%94%84%EB%A6%AC-%EC%97%90%EB%84%88%EC%A7%80-%EB%A7%88%EC%8A%A4%ED%81%AC-%EC%8A%A4%ED%8E%98%EC%85%9C-10%EC%A2%85-x-2p-%EC%84%B8%ED%8A%B8-20%EA%B0%9C-50%ED%95%A0%EC%9D%B8-PVp00XKj?from=write",
+      "posted_at_utc": "2026-12-22T20:25:26+00:00",
+      "product_id": "7525816502",
+      "item_id": "19748354722",
+      "vendor_item_id": "86851899069",
+      "at": "2026-12-22T20:27:32.861837+00:00",
+      "run_id": "51161492031"
     }
   },
   "skipped_non_coupang": 5003,
