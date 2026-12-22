@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104096,
-  "pending": [
-    {
-      "id": 104096,
-      "source_post_url": "https://t.me/jirum/104096",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/p8weBib",
-      "source_text": "7,420원 ☆특가\n오리온 통크 초코 45g 10개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/p8weBib\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T18:28:29+00:00",
-      "title": "7,420원 ☆특가",
-      "sale_price_krw": 7420
-    }
-  ],
-  "in_flight": {
-    "id": 104096,
-    "status": "CLAIMED",
-    "run_id": "51136475216",
-    "at": "2026-12-22T18:30:13.120212+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4435,6 +4420,16 @@
       "vendor_item_id": "95648164351",
       "at": "2026-12-22T16:36:00.527117+00:00",
       "run_id": "51111264719"
+    },
+    "104096": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EB%A6%BD-%EC%B4%88%EC%BD%94-%ED%8D%BC%EC%A7%80%EC%BF%A0%ED%82%A4-20%EA%B0%9C-70g-40%ED%95%A0%EC%9D%B8-d7a9pZ9A?from=write",
+      "posted_at_utc": "2026-12-22T18:28:29+00:00",
+      "product_id": "1646641265",
+      "item_id": "19274758509",
+      "vendor_item_id": "91591093403",
+      "at": "2026-12-22T18:30:34.140130+00:00",
+      "run_id": "51136475216"
     }
   },
   "skipped_non_coupang": 5003,
