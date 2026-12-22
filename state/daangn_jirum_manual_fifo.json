@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 103819,
-  "pending": [],
+  "pending": [
+    {
+      "id": 103811,
+      "source_post_url": "https://t.me/jirum/103811",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fBvPwLj",
+      "source_text": "7,000원 ☆특가\n삼립 Grab 치킨프라이 크리스피 350g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fBvPwLj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T02:46:29+00:00",
+      "title": "7,000원 ☆특가",
+      "sale_price_krw": 7000,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797908101,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9705877051",
+          "item_id": "29110403061",
+          "vendor_item_id": "96035149910"
+        },
+        "run_id": "50956981785"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5675,28 +5698,6 @@
   },
   "archived_through_id": 102617,
   "lowchart_deferred": [
-    {
-      "id": 103811,
-      "source_post_url": "https://t.me/jirum/103811",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fBvPwLj",
-      "source_text": "7,000원 ☆특가\n삼립 Grab 치킨프라이 크리스피 350g 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fBvPwLj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T02:46:29+00:00",
-      "title": "7,000원 ☆특가",
-      "sale_price_krw": 7000,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1797908101,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9705877051",
-          "item_id": "29110403061",
-          "vendor_item_id": "96035149910"
-        },
-        "run_id": "50956981785"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 103816,
       "source_post_url": "https://t.me/jirum/103816",
