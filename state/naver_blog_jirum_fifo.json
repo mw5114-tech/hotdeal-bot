@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103752,
-  "pending": [
-    {
-      "id": 103751,
-      "source_message_id": 103751,
-      "source_post_url": "https://t.me/jirum/103751",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/juB7T59",
-      "title": "34,960원 ☆특가",
-      "source_text": "34,960원 ☆특가\n스타벅스 캡슐커피 12캡슐x5박스 골라담기\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/juB7T59\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 34960,
-      "posted_at_utc": "2026-12-22T01:19:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15003,6 +14992,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T00:46:09.177745+00:00"
+    },
+    "103751": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T01:20:29.934929+00:00"
     }
   },
   "in_flight": null,
