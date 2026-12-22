@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103931,
-  "pending": [],
+  "last_scanned_id": 103934,
+  "pending": [
+    {
+      "id": 103932,
+      "source_post_url": "https://t.me/jirum/103932",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/itnRzqH",
+      "source_text": "381,300원 ☆특가\n인스타360 Ace Pro 2 미드나잇 블랙, 듀얼배터리 표준 번들\n[뽐뿌/하이마트몰]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/itnRzqH\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-22T08:06:26+00:00",
+      "title": "381,300원 ☆특가",
+      "sale_price_krw": 381300,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/dXXyBV4PXlX3yXdFiEONqnwfpPfKoVq9NWwEUqtSS1RRwCOL5sc9iOSyNhsH0CzbIFfih0mJO3oHom3zxJQtS6YqNH5wAxbxmICHS4YiV-Dd_Z7Xnxy44ENLYjbc6H5WLqxRdHvMw4VnWSXdWDOVW0M4cgR51kWTt2yoYwTrUKhRzIAgUn6QUFydA8T5v074jEsmkQgwNz_VzWean8gaojXszm4GC2zcG4vxjvcbLtizl0QsW3z8YFuvr6ZCwcP9iO9Dcy1WSLrhGxqAB77OFVx0mZpR0OEqmprHnZUy29GgLNGpuIwShqH6q8E-zPFF18B4qTvVnCTewHVaFa77Eg.jpg"
+    },
+    {
+      "id": 103934,
+      "source_post_url": "https://t.me/jirum/103934",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8CsnYaA",
+      "source_text": "3,020원 ☆특가\n롯데웰푸드 빼빼로 초코, 55g, 3개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8CsnYaA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T08:06:35+00:00",
+      "title": "3,020원 ☆특가",
+      "sale_price_krw": 3020,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/vO3TRjVXnMfYXApzn_im8ynCNetnXzhkgLeV6JvzqHrhFxsLxbrTIHuBxVsaij-y3VNttgiK4WdJHRuY3UkOnnFmpx9T_r9sZapyr8i7d971CYUzm7JdM9Xd3tePTXf9aa2GpeY-fYXkpHyLYIgl9dXXOYG8xdb8fREZ7kjpJOPwNvv_bOsa9x-8mm6OdWBE05KhUzRnaTyHZ3hPVCNKaZ2uT7GPJplh87VwfPN8jtqXYtLbDUbLtx8lwAA3PC_95--fP1BfRrTXq1GOjA6QgyoiTVo0HX2GL-oLlRjl81jtMSeHUCn_RCYQM0TIrcOpuNwkL3OkUfQpw4jZhSOomQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4132,7 +4155,7 @@
       "run_id": "51002955119"
     }
   },
-  "skipped_non_coupang": 4919,
+  "skipped_non_coupang": 4920,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
