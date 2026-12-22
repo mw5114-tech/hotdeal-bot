@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104071,
-  "pending": [
-    {
-      "id": 104071,
-      "source_post_url": "https://t.me/jirum/104071",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RLo6gp7",
-      "source_text": "19,510원 ☆특가\n데코데코 인싸젤리 메이킷 과자키트\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RLo6gp7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T15:19:15+00:00",
-      "title": "19,510원 ☆특가",
-      "sale_price_krw": 19510
-    }
-  ],
-  "in_flight": {
-    "id": 104071,
-    "status": "CLAIMED",
-    "run_id": "51094120427",
-    "at": "2026-12-22T15:20:51.733784+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4385,6 +4370,16 @@
       "vendor_item_id": "4409004752",
       "at": "2026-12-22T15:08:43.346584+00:00",
       "run_id": "51090955250"
+    },
+    "104071": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EC%BD%94%EB%8D%B0%EC%BD%94-%EC%9D%B8%EC%8B%B8%EC%A0%A4%EB%A6%AC-%EB%A9%94%EC%9D%B4%ED%82%B7-%EA%B3%BC%EC%9E%90-%ED%82%A4%ED%8A%B8-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dgxE62Xj?from=write",
+      "posted_at_utc": "2026-12-22T15:19:15+00:00",
+      "product_id": "7691621157",
+      "item_id": "20570136298",
+      "vendor_item_id": "87645612493",
+      "at": "2026-12-22T15:21:10.980881+00:00",
+      "run_id": "51094120427"
     }
   },
   "skipped_non_coupang": 4987,
