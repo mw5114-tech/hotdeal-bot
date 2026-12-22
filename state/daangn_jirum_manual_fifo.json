@@ -1,36 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104120,
-  "pending": [
-    {
-      "id": 104119,
-      "source_post_url": "https://t.me/jirum/104119",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Bp5KDT3",
-      "source_text": "4,110원 ☆특가\n하인즈 버거소스, 418g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Bp5KDT3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-22T23:35:21+00:00",
-      "title": "4,110원 ☆특가",
-      "sale_price_krw": 4110,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797982978,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5018748027",
-          "item_id": "21487681508",
-          "vendor_item_id": "88541756806"
-        },
-        "run_id": "51199273300"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 104119,
-    "status": "CLAIMED",
-    "run_id": "51200442201",
-    "at": "2026-12-22T23:44:34.605860+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4588,6 +4560,16 @@
       "vendor_item_id": "90052113131",
       "at": "2026-12-22T23:28:00.177309+00:00",
       "run_id": "51197437096"
+    },
+    "104119": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B8%EC%A6%88-%EB%B2%84%EA%B1%B0%EC%86%8C%EC%8A%A4-418g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PW7e03ZP?from=write",
+      "posted_at_utc": "2026-12-22T23:35:21+00:00",
+      "product_id": "5018748027",
+      "item_id": "21487681508",
+      "vendor_item_id": "88541756806",
+      "at": "2026-12-22T23:44:54.160314+00:00",
+      "run_id": "51200442201"
     }
   },
   "skipped_non_coupang": 5011,
