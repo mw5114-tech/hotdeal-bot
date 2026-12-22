@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103906,
-  "pending": [],
+  "last_scanned_id": 103909,
+  "pending": [
+    {
+      "id": 103908,
+      "source_post_url": "https://t.me/jirum/103908",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AWHMdE5",
+      "source_text": "15,520원 ☆특가\n데미소다 자두 350ml 24캔, 350ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AWHMdE5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T07:03:32+00:00",
+      "title": "15,520원 ☆특가",
+      "sale_price_krw": 15520,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/pF7J_QNrm8J6DHtmVXfmUBDZgc-0zlpx5kD3jH9p31JI1uKiKQ5MTIUNQ6qo4uU1TxYDmZMHJJG031tf1Swu__5fSKQRkNcFAoNEwef1TpONvOGXEgDzl69A6tgf_I1dH4kxhrakguyT9E7qCRn5k9ZYe91Y4y0eoVLHBtdY1SnVLIi_y6L_TPHQYyl_RtS_iTOo4uUzOPDmYK7r0X6wp2k1miOkbeR2PG6ZRPStv-Y917omzUke1Pzw9JXno8o4lAaVjVMnYx4T588fuEWZuStjgdjSXwtLVmPb30a8lGVVq2dCgYzY2bIZW4bzfjXIqJx9-UIrmqD7hr7prQhTaQ.jpg"
+    },
+    {
+      "id": 103909,
+      "source_post_url": "https://t.me/jirum/103909",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/y6st5sk",
+      "source_text": "6,060원 ☆특가\n콘푸라이트 시리얼 1.1kg, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/y6st5sk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T07:03:37+00:00",
+      "title": "6,060원 ☆특가",
+      "sale_price_krw": 6060,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/GXb9dBU-tf1tBo45xC0Xm1qgMvlmjgTV6g_RSzbrVMSPYVKjSSaMpd9ttfYAihYZWqpSFeKEklu89DNHbWZkzPdGeZhRyy_gxIAkjA5kK8sO2p7Y8MR-ljE1qxgYO4INvSOQ-YZGhaLJ2fybD55uVFZUL0sA-F7voqb6bNK3cLwUmyXIJq2K2uC7uPIOPQWidqkE-a8jeaGQSNYTposnj_mgUxHvRznLWylDpgOyrihOMmaUHxUkp3FUgqz9woTCf4FXcZ6mDdBQfY4EF6gl0VoUGnAZsqADPaUEO_LyuSPhX_OBffPMxAdsz_nmQncFxY26WAvCrCpJod5_l2p7qQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4062,7 +4085,7 @@
       "run_id": "50995257840"
     }
   },
-  "skipped_non_coupang": 4906,
+  "skipped_non_coupang": 4907,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
