@@ -84,7 +84,7 @@ jobs:
           assert 'python -m gh_only.naver_blog_jirum batch' in main
           assert 'MAX_BATCH_POSTS = 6' in Path('gh_only/naver_blog_jirum.py').read_text()
           restored = Path('.github/workflows/daangn-cafe-restored.yml').read_text()
-          assert 'https://cafe.daangn.com/kupang-teuggaye' in restored
+          assert 'https://cafe.daangn.com/hal-injeongbo-h' in restored
           assert "DAANGN_PUBLISH_PAUSED: 'false'" in restored
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in restored
           assert "DAANGN_CAFE_PARTNERS_PERMISSION_CONFIRMED: 'true'" in restored

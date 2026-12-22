@@ -9,7 +9,7 @@ from gh_only import sageonsag_mirror as m
 from gh_only.jirum_manual_publisher import target_for_cafe, restored_board_label, restored_live_gate
 
 LINK = "https://link.coupang.com/a/AbcDEf1234"
-POST = "https://cafe.daangn.com/kupang-teuggaye/posts/%EC%BF%A0%ED%8C%A1-abc123?from=write"
+POST = "https://cafe.daangn.com/hal-injeongbo-h/posts/%EC%BF%A0%ED%8C%A1-abc123?from=write"
 NEW = "https://cafe.daangn.com/busan-sageonsag/posts/%EC%BF%A0%ED%8C%A1-def456?from=write"
 
 
@@ -112,7 +112,7 @@ class SageonsagTests(unittest.TestCase):
         base = {"DAANGN_CAFE_RESTORED":"true","DAANGN_CAFE_PUBLISH_ENABLED":"true",
             "DAANGN_CAFE_PARTNERS_PERMISSION_CONFIRMED":"true","DAANGN_PUBLISH_PAUSED":"false",
             "DAANGN_OFFICIAL_API_LINK_ENABLED":"true","COUPANG_PARTNER_SUBID":"",
-            "DAANGN_CAFE_TARGET_URL":m.RESTORED_CAFE,"DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의핫딜"}
+            "DAANGN_CAFE_TARGET_URL":m.RESTORED_CAFE,"DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보"}
         with patch.dict(os.environ,base,clear=True):
             self.assertTrue(restored_live_gate())
 

@@ -58,8 +58,8 @@ jobs:
       GH_STATE_TOKEN: ${{ github.token }}
       DAANGN_CAFE_RESTORED: 'true'
       DAANGN_SAGEONSAG_MIRROR_EXPORT: 'false'
-      DAANGN_CAFE_TARGET_URL: https://cafe.daangn.com/kupang-teuggaye
-      DAANGN_CAFE_BOARD_LABEL: '🔥 오늘의핫딜'
+      DAANGN_CAFE_TARGET_URL: https://cafe.daangn.com/hal-injeongbo-h
+      DAANGN_CAFE_BOARD_LABEL: '🔥 핫딜정보'
       DAANGN_PUBLISH_PAUSED: 'false'
       DAANGN_CAFE_PUBLISH_ENABLED: 'true'
       DAANGN_CAFE_PARTNERS_PERMISSION_CONFIRMED: 'true'
@@ -117,8 +117,8 @@ jobs:
           import os
           from gh_only.jirum_manual_publisher import target_for_cafe, restored_live_gate
           url,path=target_for_cafe(os.environ["DAANGN_CAFE_TARGET_URL"])
-          assert url=="https://cafe.daangn.com/kupang-teuggaye/posts/new"
-          assert path=="/kupang-teuggaye/posts/"
+          assert url=="https://cafe.daangn.com/hal-injeongbo-h/posts/new"
+          assert path=="/hal-injeongbo-h/posts/"
           print("DAANGN_LIVE_GATE_OPEN" if restored_live_gate()
                 else "DAANGN_POLICY_GATE_CLOSED_SCAN_ONLY")
           PY

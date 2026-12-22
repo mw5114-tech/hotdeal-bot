@@ -45,7 +45,7 @@ jobs:
           assert "NAVER_BLOG_PUBLISH_ENABLED: 'true'" in naver
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in cafe
           assert "DAANGN_BUSAN_CAFE_MODE:" not in cafe
-          assert "https://cafe.daangn.com/kupang-teuggaye" in cafe
+          assert "https://cafe.daangn.com/hal-injeongbo-h" in cafe
           assert "PAUSED - NO POST" in busan
           from gh_only.jirum_manual_queue import busan_discount_eligible
           def deal(pct, sale):

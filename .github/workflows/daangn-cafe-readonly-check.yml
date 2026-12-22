@@ -39,7 +39,7 @@ jobs:
           except ValueError as exc:
               print("DAANGN_NEW_CAFE_SESSION_UNUSABLE_NO_PUBLISH "+str(exc))
               raise SystemExit(0)
-          target="https://cafe.daangn.com/kupang-teuggaye/posts/new"
+          target="https://cafe.daangn.com/hal-injeongbo-h/posts/new"
           try:
               with sync_playwright() as play:
                   browser=play.chromium.launch(headless=True)
@@ -53,10 +53,10 @@ jobs:
                       boards=[]
                       if selections.count()==1:
                           boards=[x.strip()[:65] for x in selections.locator("option").all_inner_texts()[:20]]
-                          board="🔥 오늘의 핫딜" in boards
+                          board="🔥 핫딜정보" in boards
                       print("DAANGN_NEW_CAFE_READONLY "+json.dumps({
                           "http_status":response.status if response else None,
-                          "correct_cafe_editor":urlsplit(page.url).path=="/kupang-teuggaye/posts/new",
+                          "correct_cafe_editor":urlsplit(page.url).path=="/hal-injeongbo-h/posts/new",
                           "host_correct":urlsplit(page.url).hostname=="cafe.daangn.com",
                           "board_hotdeal_exists":board,
                           "board_options_public_labels":boards,

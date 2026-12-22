@@ -17,7 +17,8 @@ PREFIX = "/i-gagyeog-mos-c/posts/"
 BOARD = "🔥 오늘의 핫딜"
 
 # The restored workflow overrides the archived cafe; no old posts are moved.
-RESTORED_CAFE = "https://cafe.daangn.com/kupang-teuggaye"
+RESTORED_CAFE = "https://cafe.daangn.com/hal-injeongbo-h"
+RESTORED_BOARD = "🔥 핫딜정보"
 BUSAN_CAFE = "https://cafe.daangn.com/f97o44"
 BUSAN_BOARD = "🔥 오늘의 핫딜"
 SAGEONSAG_CAFE = "https://cafe.daangn.com/busan-sageonsag"
@@ -34,7 +35,7 @@ def target_for_cafe(base_url: str) -> tuple[str, str]:
     if mirror and busan:
         raise RuntimeError("DAANGN_CAFE_MODE_CONFLICT")
     allowed = (("/busan-sageonsag",) if mirror else
-               ("/f97o44",) if busan else ("/i-gagyeog-mos-c", "/kupang-teuggaye"))
+               ("/f97o44",) if busan else ("/i-gagyeog-mos-c", "/hal-injeongbo-h"))
     if (parsed.scheme != "https" or parsed.hostname != "cafe.daangn.com"
             or parsed.port is not None or parsed.username is not None
             or parsed.password is not None or parsed.query or parsed.fragment
@@ -108,7 +109,7 @@ def restored_board_label() -> str:
         return label
     if os.getenv("DAANGN_CAFE_RESTORED") == "true":
         label = os.getenv("DAANGN_CAFE_BOARD_LABEL")
-        if label != "🔥 오늘의핫딜":
+        if label != RESTORED_BOARD:
             raise RuntimeError("DAANGN_CAFE_BOARD_LABEL_UNVERIFIED")
         return label
     return BOARD
@@ -138,7 +139,9 @@ def restored_live_gate() -> bool:
                 and os.getenv("DAANGN_BUSAN_OWNER_PERMISSION") == "true"
                 and os.getenv("DAANGN_CAFE_TARGET_URL") == BUSAN_CAFE
                 and os.getenv("DAANGN_CAFE_BOARD_LABEL") == BUSAN_BOARD)
-    return general
+    return (general
+            and os.getenv("DAANGN_CAFE_TARGET_URL") == RESTORED_CAFE
+            and os.getenv("DAANGN_CAFE_BOARD_LABEL") == RESTORED_BOARD)
 
 
 def _busan_visibility_controls(page):
@@ -189,6 +192,12 @@ def deal_expired_before_submit(article: dict, reference=None) -> bool:
 
 def norm(s: str) -> str:
     return re.sub(r"\s+", "", s or "")
+
+
+def board_label_visible(content: str, board_label: str) -> bool:
+    """Verify the actual selected board label after submit, not the retired board."""
+    label = norm(board_label).removeprefix("🔥").replace("\ufe0f", "")
+    return bool(label and label in norm(content))
 
 
 def fit_title_to_limit(title: str, max_length: int) -> str:
@@ -687,7 +696,7 @@ def publish_one(article: dict, state_secret: str | None = None,
                     DISCLOSURE,
                 ))
                 title_ok = post_title in content
-                board_ok = "오늘의핫딜" in norm(content)
+                board_ok = board_label_visible(content, board_label)
                 result.update({
                     "affiliate_href_full": same_link,
                     "photo_visible": photo_visible,

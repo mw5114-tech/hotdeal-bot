@@ -16,7 +16,7 @@ class RestoredCafeTests(unittest.TestCase):
     def test_editor_navigation_classifies_cafe_redirect_without_retry(self):
         from unittest.mock import Mock
         from gh_only.jirum_manual_publisher import open_editor_before_submit
-        for slug in ("kupang-teuggaye", "f97o44"):
+        for slug in ("hal-injeongbo-h", "f97o44"):
             prefix = "/" + slug + "/posts/"
             page = Mock(url="https://cafe.daangn.com/" + slug)
             page.goto.return_value.status = 200
@@ -74,16 +74,17 @@ class RestoredCafeTests(unittest.TestCase):
 
     def test_new_cafe_editor_target(self):
         self.assertEqual(
-            target_for_cafe("https://cafe.daangn.com/kupang-teuggaye"),
-            ("https://cafe.daangn.com/kupang-teuggaye/posts/new",
-             "/kupang-teuggaye/posts/")
+            target_for_cafe("https://cafe.daangn.com/hal-injeongbo-h"),
+            ("https://cafe.daangn.com/hal-injeongbo-h/posts/new",
+             "/hal-injeongbo-h/posts/")
         )
         for target in (
-            "https://evil.example/kupang-teuggaye",
-            "http://cafe.daangn.com/kupang-teuggaye",
-            "https://cafe.daangn.com/kupang-teuggaye/posts/new",
-            "https://cafe.daangn.com/kupang-teuggaye?redirect=evil",
+            "https://evil.example/hal-injeongbo-h",
+            "http://cafe.daangn.com/hal-injeongbo-h",
+            "https://cafe.daangn.com/hal-injeongbo-h/posts/new",
+            "https://cafe.daangn.com/hal-injeongbo-h?redirect=evil",
             "https://cafe.daangn.com/another-cafe",
+            "https://cafe.daangn.com/kupang-teuggaye",
         ):
             with self.subTest(target=target):
                 with self.assertRaisesRegex(RuntimeError, "TARGET_NOT_APPROVED"):
@@ -94,15 +95,22 @@ class RestoredCafeTests(unittest.TestCase):
         from unittest.mock import patch
         with patch.dict(os.environ, {
             "DAANGN_CAFE_RESTORED":"true",
-            "DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의핫딜",
+            "DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보",
         }):
-            self.assertEqual(restored_board_label(), "🔥 오늘의핫딜")
+            self.assertEqual(restored_board_label(), "🔥 핫딜정보")
         with patch.dict(os.environ, {
             "DAANGN_CAFE_RESTORED":"true",
-            "DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의 핫딜",
+            "DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의핫딜",
         }):
             with self.assertRaisesRegex(RuntimeError,"BOARD_LABEL_UNVERIFIED"):
                 restored_board_label()
+
+    def test_new_board_verification_does_not_accept_retired_or_other_board(self):
+        from gh_only.jirum_manual_publisher import board_label_visible
+        self.assertTrue(board_label_visible("할인정보 핫딜추적기 🔥 핫딜정보", "🔥 핫딜정보"))
+        self.assertFalse(board_label_visible("오늘의 핫딜", "🔥 핫딜정보"))
+        self.assertFalse(board_label_visible("💰 할인혜택", "🔥 핫딜정보"))
+        self.assertTrue(board_label_visible("오늘의 핫딜", "🔥 오늘의 핫딜"))
 
     def test_publish_guard_requires_every_condition(self):
         import os
@@ -114,6 +122,8 @@ class RestoredCafeTests(unittest.TestCase):
             "DAANGN_PUBLISH_PAUSED":"false",
             "DAANGN_OFFICIAL_API_LINK_ENABLED":"true",
             "COUPANG_PARTNER_SUBID":"",
+            "DAANGN_CAFE_TARGET_URL":"https://cafe.daangn.com/hal-injeongbo-h",
+            "DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보",
         }
         with patch.dict(os.environ, base):
             self.assertTrue(restored_live_gate())
