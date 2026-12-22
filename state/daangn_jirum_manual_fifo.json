@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103799,
+  "last_scanned_id": 103800,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -5527,6 +5527,12 @@
       "source_title": "9,900원 ☆특가",
       "at": "2026-12-22T02:31:24.672863+00:00",
       "attempts": 1
+    },
+    "103800": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103800",
+      "source_title": "애플 에어팟 5",
+      "at": "2026-12-22T02:33:26.534804+00:00"
     }
   },
   "single_test_repost_20261103": {
