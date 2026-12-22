@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104086,
-  "pending": [],
+  "last_scanned_id": 104089,
+  "pending": [
+    {
+      "id": 104088,
+      "source_post_url": "https://t.me/jirum/104088",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zwdGipW",
+      "source_text": "4,350원 ☆특가\n치토스 US 오리진 치즈맛 144g 2봉지\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zwdGipW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T16:17:27+00:00",
+      "title": "4,350원 ☆특가",
+      "sale_price_krw": 4350,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/lO-NIjMLP0dzwIMdGeziglc7LE0GDJtdVay1EucnWFzutjsm0oVikY-35ql5URwVqmsBgiWZIdW0wtA8FaJyboR3CyxLhT4ayd_PGArNQriRjNwT1_mHrwEix-OsIwIDymAeAfrzvR3cj1mQGxvBVSj6t612q7vKPTVSCbP6J_xQLxx1niez1M0lG4u1UqCOr3Dy_JldtyMuP9Y7KWHnJZGEp3-8rocXILMhyLANHp3gxSqiOT5Aj9Oxkns6GNU-xanbVc878qt8OlqDWsf30oBKSbDtN2wX70QQxqdkCfYk893r9JsiZ4nr20144sTHJkbgLF1y5heHBft9Apn9IA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4402,7 +4414,7 @@
       "run_id": "51103845772"
     }
   },
-  "skipped_non_coupang": 4997,
+  "skipped_non_coupang": 4999,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
