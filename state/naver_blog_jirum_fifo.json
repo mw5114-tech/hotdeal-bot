@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103799,
-  "pending": [
-    {
-      "id": 103799,
-      "source_message_id": 103799,
-      "source_post_url": "https://t.me/jirum/103799",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NuBUWNv",
-      "title": "9,900원 ☆특가",
-      "source_text": "9,900원 ☆특가\n맛있는 타이벡 감귤 10KG\n[딜바다/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NuBUWNv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-22T02:30:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15078,6 +15067,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T02:25:26.152862+00:00"
+    },
+    "103799": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T02:31:30.170380+00:00"
     }
   },
   "in_flight": null,
