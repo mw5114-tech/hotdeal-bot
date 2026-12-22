@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 103899,
+  "last_scanned_id": 103901,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -4052,7 +4052,7 @@
       "run_id": "50992301041"
     }
   },
-  "skipped_non_coupang": 4904,
+  "skipped_non_coupang": 4905,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -5947,6 +5947,12 @@
       "source_post_url": "https://t.me/jirum/103892",
       "source_title": "9,900원 ☆특가",
       "at": "2026-12-22T06:37:52.904441+00:00"
+    },
+    "103901": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/103901",
+      "source_title": "하이마트 뷰티기기 패밀리세일",
+      "at": "2026-12-22T06:56:21.259856+00:00"
     }
   },
   "single_test_repost_20261103": {
