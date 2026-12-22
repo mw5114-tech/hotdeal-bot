@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104010,
-  "pending": [
-    {
-      "id": 104005,
-      "source_message_id": 104005,
-      "source_post_url": "https://t.me/jirum/104005",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/69LABWB",
-      "title": "799,000원 ☆특가",
-      "source_text": "799,000원 ☆특가\n레노버 아이디어패드 슬림3 R5 125 16GB 256GB\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/69LABWB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 799000,
-      "posted_at_utc": "2026-12-22T11:06:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1797938071,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9867718363",
-          "item_id": "29558942023",
-          "vendor_item_id": "96464144902"
-        },
-        "run_id": "51041752739"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10396,6 +10372,10 @@
     "104002": {
       "url": "https://blog.naver.com/mw5114/224526952012",
       "at": "2026-12-22T11:08:31.372963+00:00"
+    },
+    "104005": {
+      "url": "https://blog.naver.com/mw5114/224526960526",
+      "at": "2026-12-22T11:17:15.855013+00:00"
     }
   },
   "skipped": {
@@ -15582,12 +15562,7 @@
       "at": "2026-12-22T11:11:45.702740+00:00"
     }
   },
-  "in_flight": {
-    "id": 104005,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51043215213",
-    "at": "2026-12-22T11:16:25.443316+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
