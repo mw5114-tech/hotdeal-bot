@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104114,
-  "pending": [],
+  "last_scanned_id": 104118,
+  "pending": [
+    {
+      "id": 104116,
+      "source_post_url": "https://t.me/jirum/104116",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pDwgxuW",
+      "source_text": "11,120원 ☆특가\n가나 초콜렛 드링크 190ml 24개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pDwgxuW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T23:25:26+00:00",
+      "title": "11,120원 ☆특가",
+      "sale_price_krw": 11120,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/lLhnb8OKZwplr_H56owHtGDjWxrGI3876LKmidJCeI1WKr_mcEQqaAZx2qkGvLZ2ydL-6tBZhCNZZ93pi2DH3ulXDkVLe9UCRv9-Yw4UT7gkM2ySAFCsDxcrhLHR1MQpJuTOe2uyHkaiUuykWj752xMHRsXUEw3Rlt_Bq7UuyNfyljECd8fC6Z0iu0WrrCb2c0hZpTsuaYHkIh1STcZrYMR2YKjyYMmDxXBIDnVouO5El9zqW9MXj6Xp9nrdOFnLdQ5GsXaLmeD96Jej6_BggcqjutBrmCQS0NrC3VgTKLYmE-W1YgSsaEl7ekPm-USobr_wW_-C4rsxDyRBTOf7hA.jpg"
+    },
+    {
+      "id": 104118,
+      "source_post_url": "https://t.me/jirum/104118",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/b6mm7eD",
+      "source_text": "14,920원 ☆특가\n나랑드사이다 제로, 500ml, 24개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/b6mm7eD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-22T23:25:34+00:00",
+      "title": "14,920원 ☆특가",
+      "sale_price_krw": 14920,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/CssJBWQ42zktawyROGyvg3c2yKCNxM0xqTQjsN-7k40WklhF9vgZxkOYmSNdCn6nhD8LRI8D3QglTcgur8aKu3PSxinS-3k3JtXJmwd6yut2_O0Ij3EwKRO0r4EEsKI_z1Z8fp4_HE4hlgTsQrmCP3ZGaJZ4Z-TQfUqf8xBHCyw1jjLY1boerb7AbgJYfKryCD7tmhqIhDjXDyw-JaE-aTKTVllVBr-Cpt_eXJ0uf4kpkPTNS6OJ1Bh11DJo2HOeKGjjQ7owlMkCPW0ApcVpBikJ2dqsEbIScgJKf5wYRJRNp7zhsBMJlcsVVhHvPmH-hBKiLjsQ7H5ajPSXTctXmg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4542,7 +4565,7 @@
       "run_id": "51196129581"
     }
   },
-  "skipped_non_coupang": 5009,
+  "skipped_non_coupang": 5011,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
