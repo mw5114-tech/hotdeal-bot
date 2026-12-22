@@ -3,17 +3,6 @@
   "last_scanned_id": 103736,
   "pending": [
     {
-      "id": 103735,
-      "source_message_id": 103735,
-      "source_post_url": "https://t.me/jirum/103735",
-      "original_purchase_url": "https://link.coupang.com/a/jF05NezY7w",
-      "title": "540,000원 ☆특가",
-      "source_text": "540,000원 ☆특가\nFIREBAT A6 미니 PC AMD R7 7735HS 16gb 512gb\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://link.coupang.com/a/jF05NezY7w\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 540000,
-      "posted_at_utc": "2026-12-22T00:25:25+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 103736,
       "source_message_id": 103736,
       "source_post_url": "https://t.me/jirum/103736",
@@ -14974,6 +14963,11 @@
     "103727": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-22T00:13:25.235437+00:00"
+    },
+    "103735": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-22T00:27:13.114785+00:00"
     }
   },
   "in_flight": null,
