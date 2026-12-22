@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 103906,
-  "pending": [
-    {
-      "id": 103906,
-      "source_message_id": 103906,
-      "source_post_url": "https://t.me/jirum/103906",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VKD3ecY",
-      "title": "12,900원 ☆특가",
-      "source_text": "12,900원 ☆특가\n온밀담 국내산 한돈 한입 돈 스테이크 150g x 3팩\n[뽐뿌/gs샵]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VKD3ecY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12900,
-      "posted_at_utc": "2026-12-22T07:02:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15321,6 +15310,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-22T07:03:32.469733+00:00"
+    },
+    "103906": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-22T07:03:35.726210+00:00"
     }
   },
   "in_flight": null,
