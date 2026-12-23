@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104269,
-  "pending": [
-    {
-      "id": 104269,
-      "source_post_url": "https://t.me/jirum/104269",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8bcVnAF",
-      "source_text": "25,900원 ☆특가\n그로서리서울 피타브레드 9개 공동구매\n[딜바다/cj더마켓]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8bcVnAF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T07:27:26+00:00",
-      "title": "25,900원 ☆특가",
-      "sale_price_krw": 25900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/wA7jbwdO1Ml0v3t7KsOFNbEPhPX9o0ek5WhRw5LPt-Qz49BCxMdY1pTxeMIi9p5pQV4Eqeoi9L-LblaGbziuwiNGt2uK5uVScXeTq-Li7yaEetXLroGFTpLT_MuWoGK2GW51N77IsBtEcCKih_-JwZh8pKTzSIgHgUdhjsFr7I4y8vFGfTCDqeuov1CYsdgn5mnVZ6qBbuJFDFKWbq-DGoYBqAsldM76TaZIHHH5dmRORzOlSknsdvGkL2QPp8VK647L8DnBnTEZ6DsJiOXukw5ecjfG4vbKBcW5adh-HSbCPhTLTbHs3xmcyTNgoeY2AUCY8pCNP25M1nPm30O9vg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7479,6 +7467,13 @@
       "source_post_url": "https://t.me/jirum/104267",
       "source_title": "10,360원 ☆특가",
       "at": "2026-12-23T07:12:07.824491+00:00",
+      "attempts": 1
+    },
+    "104269": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104269",
+      "source_title": "25,900원 ☆특가",
+      "at": "2026-12-23T07:28:22.650430+00:00",
       "attempts": 1
     }
   },
