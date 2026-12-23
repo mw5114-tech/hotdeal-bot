@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104275,
-  "pending": [],
+  "last_scanned_id": 104280,
+  "pending": [
+    {
+      "id": 104279,
+      "source_post_url": "https://t.me/jirum/104279",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5VdCGot",
+      "source_text": "7,620원 ☆특가\n크런키 설레임 밀크쉐이크맛, 330g, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5VdCGot\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T07:39:41+00:00",
+      "title": "7,620원 ☆특가",
+      "sale_price_krw": 7620,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/tYZGJOgxluhcfG7OspfDfGJOQS4GRZ2FCSt6m642DTQRlnFC2rhP8sUgIcYv98ZNkzb5NTaFjlHeelvFRtb3Ttzg-fBIfWIhGLf2bKKDlh9PtHd7XNVtkSSNbmF7vKz_z3TT7NkB7ykvoLPacNGOX5vOuMt02sZ7rF0Wh-5COYo_6Wur6hRk1wRRz5S-gWGNcTkHNay-gFs9Ouor2lzmlUZ8_dOpHmv1LsOu1rWuTcNYNUvgZ8xXOUSic59rO_uKqsjGj8rZ67kwdFDKBBPwHke5cJwH_YMho07opXoLH9wWeXVvV5sSkqUqtD9ja5405gRJbH241rWVB7pf-qmDaQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4902,7 +4914,7 @@
       "run_id": "51277006057"
     }
   },
-  "skipped_non_coupang": 5090,
+  "skipped_non_coupang": 5094,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
