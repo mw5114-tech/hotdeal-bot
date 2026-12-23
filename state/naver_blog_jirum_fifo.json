@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104166,
-  "pending": [
-    {
-      "id": 104166,
-      "source_message_id": 104166,
-      "source_post_url": "https://t.me/jirum/104166",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bKtJxVS",
-      "title": "3,560원 ☆특가",
-      "source_text": "3,560원 ☆특가\n오리온 포카칩 어니언맛, 66g, 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bKtJxVS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3560,
-      "posted_at_utc": "2026-12-23T01:44:59+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10535,6 +10524,10 @@
     "104158": {
       "url": "https://blog.naver.com/mw5114/224527602211",
       "at": "2026-12-23T01:27:08.872021+00:00"
+    },
+    "104166": {
+      "url": "https://blog.naver.com/mw5114/224527630326",
+      "at": "2026-12-23T01:46:43.338819+00:00"
     }
   },
   "skipped": {
@@ -15910,12 +15903,7 @@
       "at": "2026-12-23T01:41:26.353398+00:00"
     }
   },
-  "in_flight": {
-    "id": 104166,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51221413137",
-    "at": "2026-12-23T01:45:56.348214+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
