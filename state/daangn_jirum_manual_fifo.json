@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104340,
-  "pending": [
-    {
-      "id": 104339,
-      "source_post_url": "https://t.me/jirum/104339",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/REPuKrL",
-      "source_text": "19,900원 ☆특가\n란센 클린봇 충전식 무선 로봇청소기 BPL-05\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/REPuKrL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T10:10:30+00:00",
-      "title": "19,900원 ☆특가",
-      "sale_price_krw": 19900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/lZl5B314UUiz4tnnKOiDW0LLYNTu0B4RalCFUisHAKKrsJxIupQPtpgD9chKMki464rmsqsMxbUHidZrezqS62fh1UW3Kr3OUG1nUZRpgcPfOtwApy0I8WaNWyBwVjTYusWyE98OgXq3iEQAeW2WTNenLd4UyUqnFpd3C51rf48HFNNMDQf6J3zUlZbtVi1NZYCArCtKmpcY0RzkLc86bEIl3X52x1M_TOdDPMZc_GPFwQrgC0GaF9HKvnGj1_YrrnKnRxjtZ2DFNam979Itxicp4g-Pej9plq4bh5jWTJOEzZ6r-Bu4vitAiRWLQm_bYZQgYxZUZJiO-fEP7ZHHOQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7699,6 +7687,13 @@
       "source_post_url": "https://t.me/jirum/104338",
       "source_title": "68,340원 ☆특가",
       "at": "2026-12-23T10:11:47.075885+00:00",
+      "attempts": 1
+    },
+    "104339": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104339",
+      "source_title": "19,900원 ☆특가",
+      "at": "2026-12-23T10:11:49.504109+00:00",
       "attempts": 1
     }
   },
