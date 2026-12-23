@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104344,
-  "pending": [
-    {
-      "id": 104344,
-      "source_message_id": 104344,
-      "source_post_url": "https://t.me/jirum/104344",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bJXGxTG",
-      "title": "카카오14,950원 ☆특가",
-      "source_text": "카카오14,950원 ☆특가\n꼬북칩 얼얼한 샹궈맛 102g 5개 + 도도한나쵸 어니언 92g 5개 + 포카칩 오리지널 66g 5개\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bJXGxTG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 14950,
-      "posted_at_utc": "2026-12-23T10:16:44+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2370,6 +2359,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T10:17:25.070014+00:00"
+    },
+    "104344": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T10:18:32.456527+00:00"
     }
   },
   "in_flight": null,
