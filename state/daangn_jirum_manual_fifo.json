@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104271,
-  "pending": [],
+  "last_scanned_id": 104275,
+  "pending": [
+    {
+      "id": 104274,
+      "source_post_url": "https://t.me/jirum/104274",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/beNfHUm",
+      "source_text": "13,400원 ☆특가\n데자와 로얄밀크티 500ml 24펫 소비기한 임박\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/beNfHUm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T07:34:35+00:00",
+      "title": "13,400원 ☆특가",
+      "sale_price_krw": 13400,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/XFXsyZKusj2KWZDdpN0dwhxThYoGc9fiBZvdqFvtoIAIoJ_ObORZI5-Ufx7nUZddwd8-FyRSx2hag22Fn4jbQm1tT6S4WyaedKSX3ecEptoOr2FIA6uWE5IlNZxGglQGN3YFWu-rQQu4dgtV9MwS4Md1vG8q2KtYK7XyePTD9Od5KaAoxPaPIX11sK1dPM3uCKBWSCo7NJE0rTiMwqNNwT1w2FCatrSDlViQB7Aq4I7HYVUbuti51fLQp_wOSiOdvJa55H_0KW2zf-sbs33Sj35u24gcaywnP74hpRAgzHvEzM3NmizAg8JgiMqm26DOink0L7tanOxM28KAnhPi1g.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4902,7 +4914,7 @@
       "run_id": "51277006057"
     }
   },
-  "skipped_non_coupang": 5088,
+  "skipped_non_coupang": 5090,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7492,6 +7504,12 @@
       "source_title": "111,440원 ☆특가",
       "at": "2026-12-23T07:34:41.725412+00:00",
       "attempts": 1
+    },
+    "104273": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104273",
+      "source_title": "36,860원 ☆특가",
+      "at": "2026-12-23T07:35:43.771172+00:00"
     }
   },
   "single_test_repost_20261103": {
