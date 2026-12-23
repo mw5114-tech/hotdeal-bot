@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104384,
-  "pending": [
-    {
-      "id": 104384,
-      "source_post_url": "https://t.me/jirum/104384",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/S6rkZZL",
-      "source_text": "6,900원 ☆특가\n귀마개 달린 방한 마스크 1+1\n[개드립/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/S6rkZZL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T12:26:33+00:00",
-      "title": "6,900원 ☆특가",
-      "sale_price_krw": 6900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/h8ZyS4QpuZHTcJnjE9KJT8uNK_SLyO9tmoj0v_LIBSdphCFi4o7YG2LDBj_CrvSd0CtjaNvZTnle1s-W_ioirxqhMlU3Ouw2Ra6YX3hYaWjWY1vn8yiLgjG-cri0qRaWyXuIhUvAKB-XtpHmfrc3EKMHur9NGErMn6jMCHZx0ZE_Xf5AbcTiVYXmzaIVaXnqC4WfVyUmy65GXBkpytExVdqevbYMl4Ehm0bjtmQXbEGCtBy7ARx1o2GU6Sze3oHZPAMgxDT9KXfdf3Pun9-2boQ5UIY4FMxETvtPrVSwl5oJovO9dLdXyj3uPWUmJUwG29X7QDRS7PcaKYLlFXugxw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104384,
-    "status": "CLAIMED",
-    "run_id": "51332135767",
-    "at": "2026-12-23T12:29:16.592221+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4997,6 +4980,16 @@
       "vendor_item_id": "96049321342",
       "at": "2026-12-23T12:27:36.788878+00:00",
       "run_id": "51331892353"
+    },
+    "104384": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8F%AC%EA%B7%B8%EC%98%A8-%EC%9D%BC%EC%B2%B4%ED%98%95-%EA%B7%80%EB%A7%88%EA%B0%9C-%EB%B0%A9%ED%95%9C-%EB%A7%88%EC%8A%A4%ED%81%AC-11-15%ED%95%A0%EC%9D%B8-A0nxeWYd?from=write",
+      "posted_at_utc": "2026-12-23T12:26:33+00:00",
+      "product_id": "9782016047",
+      "item_id": "29285584771",
+      "vendor_item_id": "96202038408",
+      "at": "2026-12-23T12:29:35.706565+00:00",
+      "run_id": "51332135767"
     }
   },
   "skipped_non_coupang": 5152,
