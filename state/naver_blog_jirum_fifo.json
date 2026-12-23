@@ -3,16 +3,6 @@
   "last_scanned_id": 104235,
   "pending": [
     {
-      "id": 104232,
-      "source_message_id": 104232,
-      "source_post_url": "https://t.me/jirum/104232",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JyWrXA5",
-      "title": "10,900원 ☆특가",
-      "source_text": "10,900원 ☆특가\n국산대형핫팩 150g 30매\n[뽐뿌/gs샵]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JyWrXA5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-23T04:24:29+00:00"
-    },
-    {
       "id": 104233,
       "source_message_id": 104233,
       "source_post_url": "https://t.me/jirum/104233",
@@ -2130,6 +2120,11 @@
     "104231": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-23T04:25:09.694854+00:00"
+    },
+    "104232": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T04:26:20.735983+00:00"
     }
   },
   "in_flight": null,
