@@ -3,16 +3,6 @@
   "last_scanned_id": 104134,
   "pending": [
     {
-      "id": 104133,
-      "source_message_id": 104133,
-      "source_post_url": "https://t.me/jirum/104133",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uRk6QS9",
-      "title": "12,790원 ☆특가",
-      "source_text": "12,790원 ☆특가\n티세르 피치 기모 파자마 세트\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uRk6QS9\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12790,
-      "posted_at_utc": "2026-12-23T00:14:26+00:00"
-    },
-    {
       "id": 104134,
       "source_message_id": 104134,
       "source_post_url": "https://t.me/jirum/104134",
@@ -15838,6 +15828,11 @@
     "104129": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-23T00:01:51.823889+00:00"
+    },
+    "104133": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T00:20:08.847110+00:00"
     }
   },
   "in_flight": null,
