@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104430,
-  "pending": [
-    {
-      "id": 104430,
-      "source_post_url": "https://t.me/jirum/104430",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vPtMJhz",
-      "source_text": "12,100원 ☆특가\n오뚜기 짜슐랭 145g, 20개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vPtMJhz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T16:31:32+00:00",
-      "title": "12,100원 ☆특가",
-      "sale_price_krw": 12100,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/tBXI21M92xj8ULBc05fboV4Fklowarl1xEvhrcqy7WOheyk5mG87XJhY4NMPnZ1a4nNzy78pm2HE6LdSRWyZCLFeX7-LKI2PFa32Aypyr1LE06ocm0yzd94N4MmsoUbHMms390OjfoVrLOKjp_Y12TeQS2yN4t7Mue2XmGcmKBoEa_5dG8FLvasYI-tZ1sSIfGoZsM0s6L67D_mUmNep5fhKY6vn4HpuWzLq5UCWcRcYHnSa4dds7q0xFV_669zRuUMcPAXs_8Nz2yL0QVsybfZdghkGxemlZUO3EvVG0eFI5-qsw-woUg7WAHOtlUL8aFj56p6MGQBnlyNfCTwFCg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104430,
-    "status": "CLAIMED",
-    "run_id": "51382714213",
-    "at": "2026-12-23T16:32:44.900906+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5097,6 +5080,16 @@
       "vendor_item_id": "91306844782",
       "at": "2026-12-23T15:57:52.155543+00:00",
       "run_id": "51374971163"
+    },
+    "104430": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%A7%9C%EC%8A%90%EB%9E%AD-145g-10%EA%B0%9C-daDOEQ7P?from=write",
+      "posted_at_utc": "2026-12-23T16:31:32+00:00",
+      "product_id": "6480900046",
+      "item_id": "19154733785",
+      "vendor_item_id": "86273585555",
+      "at": "2026-12-23T16:33:04.289976+00:00",
+      "run_id": "51382714213"
     }
   },
   "skipped_non_coupang": 5174,
