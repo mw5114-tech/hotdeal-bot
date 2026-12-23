@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104143,
-  "pending": [
-    {
-      "id": 104143,
-      "source_post_url": "https://t.me/jirum/104143",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eERcZge",
-      "source_text": "13,740원 ☆특가\n농심 라면 124g, 4개입, 4팩(16개)\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eERcZge\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T00:38:53+00:00",
-      "title": "13,740원 ☆특가",
-      "sale_price_krw": 13740
-    }
-  ],
-  "in_flight": {
-    "id": 104143,
-    "status": "CLAIMED",
-    "run_id": "51210373563",
-    "at": "2026-12-23T00:40:13.348824+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4675,6 +4660,16 @@
       "vendor_item_id": "85321077601",
       "at": "2026-12-23T00:36:39.712578+00:00",
       "run_id": "51209685288"
+    },
+    "104143": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%86%8D%EC%8B%AC-%EB%9D%BC%EB%A9%B4-124g-16%EA%B0%9C-15%ED%95%A0%EC%9D%B8-ARO279eP?from=write",
+      "posted_at_utc": "2026-12-23T00:38:53+00:00",
+      "product_id": "8534726504",
+      "item_id": "24710756645",
+      "vendor_item_id": "91720132890",
+      "at": "2026-12-23T00:40:32.690225+00:00",
+      "run_id": "51210373563"
     }
   },
   "skipped_non_coupang": 5018,
