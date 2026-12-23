@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104325,
-  "pending": [
-    {
-      "id": 104324,
-      "source_post_url": "https://t.me/jirum/104324",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jcdf7Wz",
-      "source_text": "9,700원 ☆특가\n지리산 물하나 2L 24통\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jcdf7Wz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T09:33:40+00:00",
-      "title": "9,700원 ☆특가",
-      "sale_price_krw": 9700,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/I30MpuS7sk7OMqDoZIvgnkylaiYzhXtaPP_LmWBW7f22LVRN8x6q1y8prqD9uZyoFCp_lVp2Dj6z7X9Nc-z8LakobSj0qIYfU5fz0uvfH4FSgne2o2U8jGzknbQ_1wa6vokY-qWLZVlfeVSvIr_RmfXgPmnb39BVYNFqMwF-IwYaDXNx31v_022i8mrfoqXa9vKvMw3IeQhaJWmlru5FAr8U4P5GQWFZldGLk0GXBuTdAVBDKKedbzFSor9hB4zVRIV_ivfuW6PyBqwfBiCa69EEKdxsbkjjyd_UFrlveorOCZZp9gfjefSjluiwQhIXBa7wrt9LKgaDnHmvTwW73w.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7646,6 +7634,13 @@
       "source_post_url": "https://t.me/jirum/104322",
       "source_title": "8,940원 ☆특가",
       "at": "2026-12-23T09:34:40.472845+00:00",
+      "attempts": 1
+    },
+    "104324": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104324",
+      "source_title": "9,700원 ☆특가",
+      "at": "2026-12-23T09:34:43.515410+00:00",
       "attempts": 1
     }
   },
