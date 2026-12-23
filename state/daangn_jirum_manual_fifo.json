@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104360,
-  "pending": [
-    {
-      "id": 104356,
-      "source_post_url": "https://t.me/jirum/104356",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kDaS9yA",
-      "source_text": "19,900원 ☆특가\n노스바유 NB A7 싱글 모니터암\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kDaS9yA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T10:49:26+00:00",
-      "title": "19,900원 ☆특가",
-      "sale_price_krw": 19900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jWRgSyiGuRkCqIOWS_OkQh9Z8R7VlEVEDY2bsq8JE7vViQkah1G-0MzrhLwQHr8XVWyF0sRTZoTAw0BZXu0TZoyP1dMtD5QlxwSdYhC3YtvdMrGTrdwcLb1l-2T2J8VKJk7txmhR0abRGVBedQlS9LrgzPrqYqywiUKlxuaHGlNsRpNp6iJsRQwgDPX9HOdi0QhsowJTVpW1bFWz0tn7pYAK1p871bFswTJIt_0aN3I9fMz9jnER-4OgqwJISi2dRaqm5P2JyF6gpfquqGbZgE4bomZ8vCGMGeRSQKPQYWIWfRYQ0GmZBabbTBf_IyqbDSi27C4XsHiXWnkvPM4F0Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104356,
-    "status": "CLAIMED",
-    "run_id": "51317932251",
-    "at": "2026-12-23T11:12:37.845748+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4967,6 +4950,16 @@
       "vendor_item_id": "3001012639",
       "at": "2026-12-23T10:19:18.994294+00:00",
       "run_id": "51307585236"
+    },
+    "104356": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%85%B8%EC%8A%A4%EB%B0%94%EC%9C%A0-%EC%8B%B1%EA%B8%80-%EB%AA%A8%EB%8B%88%ED%84%B0%EC%95%94-%EA%B1%B0%EC%B9%98%EB%8C%80-NB-A5-%EC%83%8C%EB%93%9C%EB%B8%94%EB%9E%99-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pmv3GNXd?from=write",
+      "posted_at_utc": "2026-12-23T10:49:26+00:00",
+      "product_id": "9411947620",
+      "item_id": "27966470555",
+      "vendor_item_id": "94924434599",
+      "at": "2026-12-23T11:12:56.971209+00:00",
+      "run_id": "51317932251"
     }
   },
   "skipped_non_coupang": 5137,
