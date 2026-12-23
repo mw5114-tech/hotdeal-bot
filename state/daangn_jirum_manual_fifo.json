@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104149,
-  "pending": [
-    {
-      "id": 104149,
-      "source_post_url": "https://t.me/jirum/104149",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VTXNX4v",
-      "source_text": "4,940원 ☆특가\n카레여왕 구운마늘 앤 양파 진한 맛, 108g, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VTXNX4v\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T01:08:25+00:00",
-      "title": "4,940원 ☆특가",
-      "sale_price_krw": 4940,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Sw_SBQkCTIK5DyBBrpBA6slLem1sHkKHJSI6f4g_KJVzlry37wUvMXbbJmwhc5awy4XAoG2Ct7UbyuUpr_2NZuBPrtwJ8kw3VQW0rjkEZOowbE7a1e2N2jq8Z_xFn_MCbDhpWDrWeZZTQSHE7HIG11pbW9djoCqehUIYAvEDWB7zJHpWcZ176P6hT7ejhlRZSniGAd705KlseZtZWTx3MdjIHGyt_SnjP6mNRVatnChWXd38WQduJz62s3bazHviSh9Qm9ci0yFvfy9r_jzqmcneDeNl5aSSeYCOfTYzCoS3BvYxZ3WEl3LzXddY-9ajRcDTsebH5fDXvfBJ5mHOJg.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104149,
-    "status": "CLAIMED",
-    "run_id": "51215392292",
-    "at": "2026-12-23T01:09:19.251997+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4697,6 +4680,16 @@
       "vendor_item_id": "85350377865",
       "at": "2026-12-23T00:59:30.109660+00:00",
       "run_id": "51213618095"
+    },
+    "104149": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%B9%B4%EB%A0%88%EC%97%AC%EC%99%95-%EA%B5%AC%EC%9A%B4%EB%A7%88%EB%8A%98-%EC%95%A4-%EC%96%91%ED%8C%8C-%EC%A7%84%ED%95%9C-%EB%A7%9B-108g-4%EA%B0%9C-60%ED%95%A0%EC%9D%B8-PBzg8MVP?from=write",
+      "posted_at_utc": "2026-12-23T01:08:25+00:00",
+      "product_id": "2750384",
+      "item_id": "930506495",
+      "vendor_item_id": "84993762370",
+      "at": "2026-12-23T01:09:38.217989+00:00",
+      "run_id": "51215392292"
     }
   },
   "skipped_non_coupang": 5022,
