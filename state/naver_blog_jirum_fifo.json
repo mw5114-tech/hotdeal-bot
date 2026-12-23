@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104414,
-  "pending": [
-    {
-      "id": 104413,
-      "source_message_id": 104413,
-      "source_post_url": "https://t.me/jirum/104413",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7QBdCia",
-      "title": "3,020원 ☆특가",
-      "source_text": "3,020원 ☆특가\n롯데웰푸드 빼빼로 초코 3개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7QBdCia\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3020,
-      "posted_at_utc": "2026-12-23T15:25:35+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -791,6 +780,12 @@
       "at": "2026-12-23T13:40:45.200868+00:00",
       "product_id": "8289313119",
       "item_id": "3756044249"
+    },
+    "104413": {
+      "url": "https://blog.naver.com/mw5114/224528644054",
+      "at": "2026-12-23T15:27:45.247989+00:00",
+      "product_id": "7138286338",
+      "item_id": "29079981176"
     }
   },
   "skipped": {
@@ -2557,14 +2552,7 @@
       "at": "2026-12-23T14:53:52.670115+00:00"
     }
   },
-  "in_flight": {
-    "id": 104413,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51368585099",
-    "at": "2026-12-23T15:26:58.432815+00:00",
-    "product_id": "7138286338",
-    "item_id": "29079981176"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
