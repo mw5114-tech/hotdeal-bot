@@ -3,17 +3,6 @@
   "last_scanned_id": 104252,
   "pending": [
     {
-      "id": 104250,
-      "source_message_id": 104250,
-      "source_post_url": "https://t.me/jirum/104250",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6a96uSu",
-      "title": "2,200원 ☆특가",
-      "source_text": "2,200원 ☆특가\n로켓프레시)연세우유 전용목장 흰우유, 900ml, 2개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6a96uSu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2200,
-      "posted_at_utc": "2026-12-23T07:05:35+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 104252,
       "source_message_id": 104252,
       "source_post_url": "https://t.me/jirum/104252",
@@ -2179,6 +2168,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T07:07:10.696838+00:00"
+    },
+    "104250": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-23T07:07:20.865637+00:00"
     }
   },
   "in_flight": null,
