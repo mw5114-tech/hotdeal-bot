@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104168,
-  "pending": [],
+  "last_scanned_id": 104170,
+  "pending": [
+    {
+      "id": 104169,
+      "source_post_url": "https://t.me/jirum/104169",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sRShNAJ",
+      "source_text": "10,750원 ☆특가\n이니스프리 화산송이 모공 바하 클렌징 폼 150g 2개\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sRShNAJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T02:03:25+00:00",
+      "title": "10,750원 ☆특가",
+      "sale_price_krw": 10750,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/m1FPXDkVlNyiA-39kPVu8WQsIpx7FJaz9bWlHflK1ps9z_raysM7NN77YCJT4RsJ6js7jwY3pu6OsO0ySeR0MtrcPyn9aVznUCJ1tM9uN1nnvv4hhquYLHZn_ePCYpq2uv15zDDPV-eZoIuwD4aWKE7_Gvg5mMWEjaJTuPF-eE6pUguO7el6U47xUiizelUz6XFpC4bU_cDt5wc80uG3iB0_IXd0gGRbpZvgatVjQP3gBEBpUhBPh8nXGwcLamFC0iKn1nB9C6PoPWO0C4SAZUVyrzdZusahQMJjlyX43o_-0YqhGHoQERDVwyGY-rsrb5kPdWbktMHMk8o1Nr8Yfg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4722,7 +4734,7 @@
       "run_id": "51223571297"
     }
   },
-  "skipped_non_coupang": 5032,
+  "skipped_non_coupang": 5033,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
