@@ -66,6 +66,48 @@ class FakeStore:
 
 
 class ManualQueueTests(unittest.TestCase):
+    def test_product_cooldown_uses_publication_time_exact_option_not_price(self):
+        from gh_only.jirum_manual_queue import recent_product_publication
+        now = datetime(2026, 12, 23, 12, tzinfo=timezone.utc)
+        article = {"product_id": "8289313119", "item_id": "3756044249",
+                   "vendor_item_id": "999", "sale_price_krw": 10000}
+        receipt = {**article, "vendor_item_id": "111", "sale_price_krw": 20000,
+                   "at": (now - timedelta(hours=6, seconds=-1)).isoformat()}
+        history = {"104391": receipt}
+        self.assertEqual(recent_product_publication(history, article, reference=now), "104391")
+        self.assertIsNone(recent_product_publication(history, {**article, "item_id": "3756044250"}, reference=now))
+        self.assertIsNone(recent_product_publication(history, {**article, "product_id": "8289313120"}, reference=now))
+        self.assertIsNone(recent_product_publication(history, article, reference=now + timedelta(seconds=1)))
+        self.assertIsNone(recent_product_publication(history, article, reference=now + timedelta(hours=1)))
+        self.assertIsNone(recent_product_publication({"legacy": {"at": now.isoformat()}}, article, reference=now))
+
+    def test_daangn_drain_skips_repriced_same_option_and_allows_other_option(self):
+        initial, _, _ = ingest(baseline(), [deal(94744, price=20000),
+                                             deal(94745, price=10000),
+                                             deal(94746, price=9000)])
+        store = FakeStore(initial)
+        sent = []
+        def build(st):
+            mid = st["pending"][0]["id"]
+            return {"source_id": mid, "product_id": "100", "item_id": "201" if mid == 94746 else "200",
+                    "vendor_item_id": str(mid), "sale_price_krw": st["pending"][0]["sale_price_krw"]}
+        def post(article):
+            sent.append(article["source_id"])
+            return {"status": "POST_PUBLISHED_AND_FORMAT_VERIFIED",
+                    "post_url": "https://cafe.daangn.com/posts/" + str(article["source_id"]),
+                    "submit_attempted": True}
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "dedup-test", "DAANGN_BUSAN_CAFE_MODE": "false",
+                                     "JIRUM_REQUIRE_FRESH_POST": "false"}), \
+             patch("gh_only.jirum_manual_queue.build_next", side_effect=build), \
+             patch("gh_only.jirum_manual_publisher.publish_one", side_effect=post):
+            self.assertEqual(publish_pending(store, drain=True, clock=lambda: 0), 0)
+        self.assertEqual(sent, [94744, 94746])
+        self.assertEqual(store.value["skipped_unverifiable"]["94745"]["status"], "DUPLICATE_PRODUCT_WITHIN_6H")
+        self.assertEqual(store.value["skipped_unverifiable"]["94745"]["previous_source_id"], "94744")
+        self.assertEqual(store.value["published"]["94744"]["item_id"], "200")
+        self.assertEqual(store.value["pending"], [])
+        self.assertIsNone(store.value["in_flight"])
+
     def test_missing_price_scan_excludes_only_invalid_deals_for_both_cafes(self):
         for busan in ("false", "true"):
             with self.subTest(busan=busan), patch.dict(os.environ, {"DAANGN_BUSAN_CAFE_MODE": busan}):

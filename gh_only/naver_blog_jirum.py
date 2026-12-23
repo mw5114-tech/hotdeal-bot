@@ -571,6 +571,7 @@ def make_article(source: dict, output: Path, *, tag: str,
         "title": naver_title(verified["title"]), "body": body, "blocks": blocks,
         "image": verified["image"],
         "chart_identity": verified.get("chart_identity"),
+        "product_id": verified.get("product_id"), "item_id": verified.get("item_id"),
         "source_id": source["source_message_id"], "link": url,
         "unissued_link": verified["unissued_affsdp_candidate"],
     }
@@ -596,8 +597,9 @@ def prepare_next(store: Store):
     return make_article(source, DRAFT_DIR / str(source["id"]), tag=tag)
 
 
-def claim_before_publish(store: Store, source_id: int) -> None:
-    """Rebase only pre-submit claim writes following a known GitHub 409."""
+def claim_before_publish(store: Store, source_id: int, *, article=None) -> bool:
+    """Return True only for a durably skipped duplicate; otherwise claim once."""
+    # Rebase only pre-submit writes following a known GitHub 409.
     for attempt in range(5):
         state, sha = store.read()
         if (not state["pending"] or state["pending"][0]["id"] != source_id
@@ -605,14 +607,34 @@ def claim_before_publish(store: Store, source_id: int) -> None:
                 or str(source_id) in state["published"]
                 or str(source_id) in state["skipped"]):
             raise RuntimeError("NAVER_FIFO_CHANGED_BEFORE_CLAIM")
-        state["in_flight"] = {
-            "id": source_id, "status": "REVIEW_REQUIRED",
-            "run_id": os.environ.get("GITHUB_RUN_ID", "unknown"),
-            "at": now_utc(),
-        }
+        previous = old.recent_product_publication(state["published"], article or {})
+        if previous is not None:
+            row = state["pending"].pop(0)
+            state["skipped"][str(source_id)] = {
+                "reason": old.DUPLICATE_PRODUCT_REASON,
+                "source_post_url": row.get("source_post_url"),
+                "product_id": article["product_id"], "item_id": article["item_id"],
+                "previous_source_id": previous, "at": now_utc(),
+            }
+            message = "state: skip same Naver product within 6 hours"
+        else:
+            state["in_flight"] = {
+                "id": source_id, "status": "REVIEW_REQUIRED",
+                "run_id": os.environ.get("GITHUB_RUN_ID", "unknown"),
+                "at": now_utc(),
+            }
+            identity = old.exact_product_key(article or {})
+            if identity is not None:
+                state["in_flight"].update(product_id=identity[0], item_id=identity[1])
+            message = "state: Naver one-post pre-submit claim"
         try:
-            store.write(state, sha, "state: Naver one-post pre-submit claim")
-            return
+            store.write(state, sha, message)
+            if previous is not None:
+                print("NAVER_DUPLICATE_PRODUCT_SKIPPED " + json.dumps({
+                    "source_id": source_id, "previous_source_id": previous,
+                    "product_id": article["product_id"], "item_id": article["item_id"],
+                }))
+            return previous is not None
         except NaverStateConflict:
             if attempt == 4:
                 raise
@@ -640,9 +662,13 @@ def checkpoint_published(store: Store, source_id: int, url: str) -> None:
                 or not state["pending"]
                 or state["pending"][0]["id"] != source_id):
             raise RuntimeError("NAVER_POST_CLAIM_LOST")
+        identity = old.exact_product_key(state["in_flight"])
         state["pending"].pop(0)
         state["in_flight"] = None
-        state["published"][str(source_id)] = {"url": url, "at": now_utc()}
+        receipt = {"url": url, "at": now_utc()}
+        if identity is not None:
+            receipt.update(product_id=identity[0], item_id=identity[1])
+        state["published"][str(source_id)] = receipt
         try:
             store.write(state, sha, "state: Naver blog post published exactly once")
             return
@@ -952,7 +978,8 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     if article is None:
         return None if with_receipt else 0
     source_id = article["source_id"]
-    claim_before_publish(store, source_id)
+    if claim_before_publish(store, source_id, article=article) is True:
+        return {"source_id": source_id, "skipped_duplicate": True} if with_receipt else 0
     # Any crash or uncertain confirmation leaves the claim locked. Never
     # automatically retry a second click or repeat that source ID.
     from gh_only.naver_blog_deal_publisher import (
@@ -1225,6 +1252,10 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
                 "source_id": oldest_id, "expired_count": count,
                 "submit_attempted": False,
             }))
+            continue
+        if (isinstance(receipt, dict) and receipt.get("source_id") == oldest_id
+                and receipt.get("skipped_duplicate") is True):
+            identity_skips.add(oldest_id)
             continue
         if (not isinstance(receipt, dict)
                 or receipt.get("source_id") != oldest_id

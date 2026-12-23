@@ -110,6 +110,38 @@ def _parse_utc(raw) -> datetime | None:
         return None
 
 
+PRODUCT_REPOST_COOLDOWN_SECONDS = 6 * 60 * 60
+DUPLICATE_PRODUCT_REASON = "DUPLICATE_PRODUCT_WITHIN_6H"
+
+
+def exact_product_key(article: dict) -> tuple[str, str] | None:
+    """Use verified Coupang product + option IDs, never price, title or seller."""
+    product, item = article.get("product_id"), article.get("item_id")
+    if (isinstance(product, str) and product.isascii() and product.isdigit()
+            and isinstance(item, str) and item.isascii() and item.isdigit()):
+        return product, item
+    return None
+
+
+def recent_product_publication(published: dict, article: dict, *, reference=None):
+    """Find the newest same-option publication inside its rolling six-hour window."""
+    identity = exact_product_key(article)
+    if identity is None:
+        return None
+    now = reference or datetime.now(timezone.utc)
+    newest = None
+    for source_id, receipt in published.items():
+        if exact_product_key(receipt) != identity:
+            continue
+        at = _parse_utc(receipt.get("at"))
+        # Use the publication receipt timestamp, not the source arrival time.
+        # Future timestamps are treated conservatively as still in cooldown.
+        if at is not None and (now - at).total_seconds() < PRODUCT_REPOST_COOLDOWN_SECONDS:
+            if newest is None or at > newest[0]:
+                newest = (at, source_id)
+    return newest[1] if newest else None
+
+
 def editor_access_failure(outcome: dict) -> str | None:
     if (outcome.get("status") != "ABORTED_BEFORE_SUBMIT"
             or outcome.get("submit_attempted") is not False):
@@ -577,6 +609,7 @@ def validate_state(s: dict) -> None:
                      "LOWCHART_TITLE_UNVERIFIED",
                      "PHOTO_EVIDENCE_UNAVAILABLE",
                      "PRICE_NOT_FOUND",
+                     DUPLICATE_PRODUCT_REASON,
                      "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY")
                    for k, v in skipped_unverifiable.items())
             or any(str(i) in skipped_unverifiable for i in ids)
@@ -1559,12 +1592,32 @@ def skip_busan_discount(store, source_id: int, article: dict, *, sleeper=None) -
     return await_busan_skip_checkpoint(store, source_id, receipt, sleeper=sleeper)
 
 
-def claim(store: GithubState, source_id: int, run_id: str) -> None:
+def claim(store: GithubState, source_id: int, run_id: str, *, article=None) -> dict | None:
     state, sha = store.read()
     if (state["in_flight"] is not None or not state["pending"]
         or state["pending"][0]["id"] != source_id
         or str(source_id) in state["published"]):
         raise RuntimeError("QUEUE_CHANGED_BEFORE_CLAIM")
+    # Check against the SAME fresh state/SHA used for the pre-click claim.
+    # A duplicate is finalized as skipped, not delayed or counted as a post.
+    previous = recent_product_publication(state["published"], article or {})
+    if previous is not None:
+        row = state["pending"].pop(0)
+        receipt = {
+            "status": DUPLICATE_PRODUCT_REASON,
+            "source_post_url": row["source_post_url"],
+            "source_title": row.get("title", "")[:180],
+            "product_id": article["product_id"], "item_id": article["item_id"],
+            "previous_source_id": previous, "at": now_utc(),
+        }
+        state.setdefault("skipped_unverifiable", {})[str(source_id)] = receipt
+        store.write(state, sha, "state: skip same Daangn product within 6 hours")
+        observed = await_unverifiable_checkpoint(store, source_id, receipt)
+        print("DAANGN_DUPLICATE_PRODUCT_SKIPPED " + json.dumps({
+            "source_id": source_id, "previous_source_id": previous,
+            "product_id": article["product_id"], "item_id": article["item_id"],
+        }))
+        return observed
     state["in_flight"] = {
         "id": source_id, "status": "CLAIMED", "run_id": run_id, "at": now_utc(),
     }
@@ -1917,7 +1970,13 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 store.write(pruned, sha, "state: skip deal expired during draft preparation")
             continue
         source_id = article["source_id"]
-        claim(store, source_id, run_id)  # Durable pre-click checkpoint.
+        duplicate_state = claim(store, source_id, run_id, article=article)
+        if duplicate_state is not None:
+            verified_checkpoint_state = duplicate_state
+            image_skip_receipts[source_id] = duplicate_state["skipped_unverifiable"][str(source_id)]
+            image_skipped += 1
+            continue
+        # Claim is durable before the browser can click submit.
         outcome = {"status": "PUBLISH_NOT_STARTED", "submit_attempted": False}
         try:
             from gh_only.jirum_manual_publisher import publish_one

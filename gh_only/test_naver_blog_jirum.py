@@ -67,6 +67,47 @@ class ConflictStore:
 
 
 class NaverQueueTests(unittest.TestCase):
+    def test_naver_batch_skips_repriced_same_option_and_keeps_next_option(self):
+        s = state()
+        ingest(s, [deal(95496, price=20000), deal(95497, price=10000), deal(95498, price=9000)])
+        store = ConflictStore(initial=s, conflicts=0)
+        sent = []
+        def prepare(current):
+            row = current.read()[0]["pending"][0]
+            mid = row["id"]
+            return {"source_id": mid, "product_id": "100",
+                    "item_id": "201" if mid == 95498 else "200",
+                    "vendor_item_id": str(mid), "sale_price_krw": row["sale_price_krw"],
+                    "unissued_link": False}
+        def submit(article, *args, **kwargs):
+            sent.append(article["source_id"])
+            return f"https://blog.naver.com/mw5114/{224472000000 + article['source_id']}"
+        with patch("gh_only.naver_blog_jirum.prepare_next", side_effect=prepare), \
+             patch("gh_only.naver_blog_deal_publisher.submit_one", side_effect=submit), \
+             patch("gh_only.naver_daily_quota.can_publish", return_value=True), \
+             patch("gh_only.naver_blog_jirum.time.sleep"):
+            self.assertEqual(publish_batch(store), 0)
+        self.assertEqual(sent, [95496, 95498])
+        self.assertEqual(store.current["published"]["95496"]["product_id"], "100")
+        self.assertEqual(store.current["published"]["95496"]["item_id"], "200")
+        self.assertEqual(store.current["skipped"]["95497"]["reason"], "DUPLICATE_PRODUCT_WITHIN_6H")
+        self.assertEqual(store.current["skipped"]["95497"]["previous_source_id"], "95496")
+        self.assertEqual(store.current["pending"], [])
+        self.assertIsNone(store.current["in_flight"])
+
+    def test_naver_previous_run_cooldown_and_six_hour_expiry(self):
+        identity = {"product_id": "100", "item_id": "200"}
+        for hours, duplicate in ((5, True), (6, False), (7, False)):
+            with self.subTest(hours=hours):
+                s = state()
+                s["published"]["95490"] = {**identity, "url": "https://blog.naver.com/mw5114/1",
+                    "at": (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()}
+                ingest(s, [deal(95496, price=12345)])
+                store = ConflictStore(initial=s, conflicts=0)
+                self.assertIs(claim_before_publish(store, 95496, article=identity), duplicate)
+                self.assertEqual("95496" in store.current["skipped"], duplicate)
+                self.assertEqual(store.current["in_flight"] is None, duplicate)
+
     def test_naver_history_archive_keeps_uncertain_and_recent_and_cursor(self):
         from gh_only.jirum_manual_queue import plan_fifo_archive
         s = state()
@@ -459,7 +500,7 @@ class NaverQueueTests(unittest.TestCase):
             receipt = publish_one(store, with_receipt=True)
         self.assertEqual(prepare.call_count, 2)
         sleep.assert_called_once_with(7)
-        claim.assert_called_once_with(store, source_id)
+        claim.assert_called_once_with(store, source_id, article=article)
         submit.assert_called_once()
         saved.assert_called_once()
         self.assertEqual(receipt["source_id"], source_id)
