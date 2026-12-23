@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104329,
-  "pending": [],
+  "pending": [
+    {
+      "id": 104327,
+      "source_message_id": 104327,
+      "source_post_url": "https://t.me/jirum/104327",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyZK8CE",
+      "title": "5,100원 ☆특가",
+      "source_text": "5,100원 ☆특가\n모리나가 소금카라멜 시오카라멜 83g X 3개, 83g, 3개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyZK8CE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5100,
+      "posted_at_utc": "2026-12-23T09:42:31+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798019423,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9867602617",
+          "item_id": "27414134821",
+          "vendor_item_id": "94379729663"
+        },
+        "run_id": "51300890624"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2374,29 +2398,6 @@
           "vendor_item_id": "94379729663"
         },
         "run_id": "51295800776"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 104327,
-      "source_message_id": 104327,
-      "source_post_url": "https://t.me/jirum/104327",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyZK8CE",
-      "title": "5,100원 ☆특가",
-      "source_text": "5,100원 ☆특가\n모리나가 소금카라멜 시오카라멜 83g X 3개, 83g, 3개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyZK8CE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5100,
-      "posted_at_utc": "2026-12-23T09:42:31+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798019423,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9867602617",
-          "item_id": "27414134821",
-          "vendor_item_id": "94379729663"
-        },
-        "run_id": "51300890624"
       },
       "photo_prepare_failure_count": 1
     },
