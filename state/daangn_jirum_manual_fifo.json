@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104242,
-  "pending": [],
+  "last_scanned_id": 104247,
+  "pending": [
+    {
+      "id": 104246,
+      "source_post_url": "https://t.me/jirum/104246",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/A8mnro6",
+      "source_text": "31,010원 ☆특가\n사조 참치 안심따개 100g 12+12 총 24캔\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/A8mnro6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T07:04:40+00:00",
+      "title": "31,010원 ☆특가",
+      "sale_price_krw": 31010,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/QqzQw5f5o8wXv7cDdqbM3vThhiOCQlYfnRa6l14hR_2qsF3FX9OkM7hGalkYg4V97z9dnlvIRZLDkBIA6TIRVm9LsHo-so_UYx62VoAFGGj-lJuK-CYBNsOjtxWjJ4FRBbDZ-dbfdlrCqTAJ_jwI5zNYdQYHY5w00jqdJ82JuxSqS0rbXs5oavnmcKzYo6b-No5XyKUb1m1PzgQk2tk2szZMgMuBrWJ6zkji8viL8E212HlbawwBQfAk7f1OLBQO3xrk3-I_cIXbP6xtgiXUDEfrPmcVmxcIpCuy4yEMT26bCWJQWfFQpocSXEZOv8pjLA-D6pMK25PQ1UMfNcuQHg.jpg"
+    },
+    {
+      "id": 104247,
+      "source_post_url": "https://t.me/jirum/104247",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xuecut6",
+      "source_text": "9,890원 ☆특가\n노티드 스마일 이뮨 멀티비타민1박스+쇼핑백+핫팩\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xuecut6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T07:04:45+00:00",
+      "title": "9,890원 ☆특가",
+      "sale_price_krw": 9890,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/c9qftlpDw1oDpqZI9jYHHxDJPpqb1IZlFwHks9cyOjM8SuAwwYm03FbEp3a18k_ZD_KNUVpgl_qOBiyTf3VcVoZe1bstGUcaTOm2Iyz-3QwIlFcS1P714I_oaplYgtDe1B6sysbkDZDdx4BQOxwSXMmu2ORbfdo4pf7b7sS5Iem4BNTtR8ptLU1DAUa1trSCJRpckPYy9e4BZZ9LE60L0EfufBxqOEKvL4q0VlzjASH1FtjbFH_DjLXfVxqbyM03eAkSVXQfTzmqE4IEHZcCa9CwMAcp80tukNFmbtkg-qiwFOBbhNyJcno0-2CIMJbz0n6j2Fl8A2u-vb_YADddlw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4832,7 +4855,7 @@
       "run_id": "51242251170"
     }
   },
-  "skipped_non_coupang": 5077,
+  "skipped_non_coupang": 5080,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
