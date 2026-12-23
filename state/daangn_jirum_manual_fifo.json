@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104128,
+  "last_scanned_id": 104129,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -6928,6 +6928,12 @@
       "source_title": "11,770원 ☆특가",
       "at": "2026-12-22T23:49:04.805363+00:00",
       "attempts": 1
+    },
+    "104129": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104129",
+      "source_title": "약 12.6만원 ☆특가",
+      "at": "2026-12-23T00:01:47.879259+00:00"
     }
   },
   "single_test_repost_20261103": {
