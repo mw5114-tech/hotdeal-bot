@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104132,
-  "pending": [
-    {
-      "id": 104132,
-      "source_post_url": "https://t.me/jirum/104132",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cDQfC2B",
-      "source_text": "10,930원 ☆특가\n삼양 짜르르 140g, 12개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cDQfC2B\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T00:13:30+00:00",
-      "title": "10,930원 ☆특가",
-      "sale_price_krw": 10930,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/E0p8-x_O2hLFR_QJf5VYIekQnvgJwuyHKtzYubG4CRPNoBZ0969Ka82VOnep7aE94CoxPREKp0WuyIk45lNBgujgKEpuABS-T-a8VgN0L6tCZENhh2BMHInQhIy9QUSUUoywo4-2kMgBXHQpWhGPXu6iIVraQpeWvss1LZAlLoMsKmj0L_Hl64HqO9vTBmXeOPFpXUFh5H4ZMQKayw1FCtihmw2GKAovPIxWoVPdVK5VmyTXcHrbpzetJFaJvCmWrfx0JlDneCPLY9KLLJJLSvRmDiI6dp1CcloBfouCcN_d8N0GJj750uWtd_84QaZJlJ0Dklw6AxDOC8ggDL-35g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104132,
-    "status": "CLAIMED",
-    "run_id": "51205987573",
-    "at": "2026-12-23T00:16:36.595989+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4627,6 +4610,16 @@
       "vendor_item_id": "72392825999",
       "at": "2026-12-23T00:01:15.776871+00:00",
       "run_id": "51203462976"
+    },
+    "104132": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%96%91-%EC%A7%9C%EB%A5%B4%EB%A5%B4-140g-12%EA%B0%9C-15%ED%95%A0%EC%9D%B8-dJ37XwKj?from=write",
+      "posted_at_utc": "2026-12-23T00:13:30+00:00",
+      "product_id": "9679047534",
+      "item_id": "28883096333",
+      "vendor_item_id": "95686833907",
+      "at": "2026-12-23T00:16:55.321819+00:00",
+      "run_id": "51205987573"
     }
   },
   "skipped_non_coupang": 5016,
