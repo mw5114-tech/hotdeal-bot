@@ -3,16 +3,6 @@
   "last_scanned_id": 104449,
   "pending": [
     {
-      "id": 104448,
-      "source_message_id": 104448,
-      "source_post_url": "https://t.me/jirum/104448",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EK78tBF",
-      "title": "12,890원 ☆특가",
-      "source_text": "12,890원 ☆특가\n롯데제과 퀘이커 마시는 오트밀 오트&그레인 50g, 20개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EK78tBF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12890,
-      "posted_at_utc": "2026-12-23T23:16:22+00:00"
-    },
-    {
       "id": 104449,
       "source_message_id": 104449,
       "source_post_url": "https://t.me/jirum/104449",
@@ -885,6 +875,12 @@
       "at": "2026-12-23T23:16:39.689081+00:00",
       "product_id": "181699807",
       "item_id": "520561494"
+    },
+    "104448": {
+      "url": "https://blog.naver.com/mw5114/224528846419",
+      "at": "2026-12-23T23:18:39.786113+00:00",
+      "product_id": "4971916592",
+      "item_id": "6602664680"
     }
   },
   "skipped": {
@@ -2679,14 +2675,7 @@
       "at": "2026-12-23T21:57:12.885106+00:00"
     }
   },
-  "in_flight": {
-    "id": 104448,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51461812805",
-    "at": "2026-12-23T23:17:51.186866+00:00",
-    "product_id": "4971916592",
-    "item_id": "6602664680"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
