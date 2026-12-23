@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104387,
-  "pending": [
-    {
-      "id": 104387,
-      "source_message_id": 104387,
-      "source_post_url": "https://t.me/jirum/104387",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MhoMbLi",
-      "title": "20,320원 ☆특가",
-      "source_text": "20,320원 ☆특가\n광동 배도라지쌍화스틱 100포 1박스\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MhoMbLi\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 20320,
-      "posted_at_utc": "2026-12-23T12:49:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2473,6 +2462,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T12:50:50.056713+00:00"
+    },
+    "104387": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T12:50:52.837047+00:00"
     }
   },
   "in_flight": null,
