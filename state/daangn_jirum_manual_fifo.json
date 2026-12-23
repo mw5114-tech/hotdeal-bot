@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104192,
-  "pending": [],
+  "last_scanned_id": 104194,
+  "pending": [
+    {
+      "id": 104194,
+      "source_post_url": "https://t.me/jirum/104194",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xmVLc5z",
+      "source_text": "9,890원 ☆특가\n펩시 콜라, 210ml, 30개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xmVLc5z\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T02:43:30+00:00",
+      "title": "9,890원 ☆특가",
+      "sale_price_krw": 9890,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/MaUxqu5QVqJhTtvn4eCvCRGtPLICrD3PiTny1GH-jYh7hdW9ezTbsuhU_KMRxbQ1_8_nsFXS31krmkb1SIq_qNxwChtqUU70HNLxB0u5lDx4bbXk1m1xDAgEuD2ZFChjUmjuou8aGJO3cZrCc3i_i-teKoYPfTltF3FtTxd1q7pMNQpNTQD5hWjGrr-0DMh-hjo5bHjwVTo55NTowSCPHxJ9aISuwAa1O4GmArAzvUQHP9Ja79ktWvgZ8NlGQZMafCgTspcdrZGJ0qULrtSaDtIGjVFRmsemFAreefxAm9R42tuzHPag470-A9glJfUVHOhbQSXBdl7I8megRHKUWQ.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4752,7 +4764,7 @@
       "run_id": "51228841889"
     }
   },
-  "skipped_non_coupang": 5048,
+  "skipped_non_coupang": 5049,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
