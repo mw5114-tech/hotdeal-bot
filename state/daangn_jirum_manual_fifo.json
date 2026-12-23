@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104441,
-  "pending": [
-    {
-      "id": 104441,
-      "source_post_url": "https://t.me/jirum/104441",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BUMAVPC",
-      "source_text": "827,400원 ☆특가\n삼성전자 김치플러스 328L 스탠드형 3도어 냉장고 방문설치, 리파인드이녹스, RQ33DG71J3S9\n[쿠팡] (24.9% 할인)\n📌 가격 현황\n- 정상가: 1,102,270원\n- 할인: 274,870원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BUMAVPC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T22:20:12+00:00",
-      "title": "827,400원 ☆특가",
-      "sale_price_krw": 827400
-    }
-  ],
-  "in_flight": {
-    "id": 104441,
-    "status": "CLAIMED",
-    "run_id": "51452031339",
-    "at": "2026-12-23T22:21:32.070297+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5135,6 +5120,16 @@
       "vendor_item_id": "86341715716",
       "at": "2026-12-23T20:36:47.289548+00:00",
       "run_id": "51432056884"
+    },
+    "104441": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B9%80%EC%B9%98%ED%94%8C%EB%9F%AC%EC%8A%A4-328L-%EC%8A%A4%ED%83%A0%EB%93%9C%ED%98%95-3%EB%8F%84%EC%96%B4-%EB%83%89%EC%9E%A5%EA%B3%A0-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-%EB%A6%AC-35%ED%95%A0%EC%9D%B8-j8aOw7kA?from=write",
+      "posted_at_utc": "2026-12-23T22:20:12+00:00",
+      "product_id": "8321229633",
+      "item_id": "24272920638",
+      "vendor_item_id": "91289410151",
+      "at": "2026-12-23T22:21:50.474702+00:00",
+      "run_id": "51452031339"
     }
   },
   "skipped_non_coupang": 5180,
