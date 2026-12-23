@@ -1,7 +1,30 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104158,
-  "pending": [],
+  "last_scanned_id": 104164,
+  "pending": [
+    {
+      "id": 104163,
+      "source_post_url": "https://t.me/jirum/104163",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KpbeFNj",
+      "source_text": "25,500원 ☆특가\n국내산 100% 포기김치 10kg\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KpbeFNj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T01:40:32+00:00",
+      "title": "25,500원 ☆특가",
+      "sale_price_krw": 25500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/njEINs7uGE3aDDbx4_lJ8i5CunQOBpRkR5vSi4a4oTm9IxQm9n5LBPOlfohI40y1ArEchMnjqtVklCEOoCQDEi8FDyQvApHJxXF6dI6aHvqxsoQFIbbCzUCweqL2xyApjgfwcX5G5PdlefWMM8L_w3aUAhH8zHSLl20LyhW_qMrFPUPdLB3uK70OK-Kj9B7eKoqa57gBoHRg1Qqa6pB0PmgAs1A1rqdo0Xlr7hUDI-qzQq4Vp6EkLuI3rCqm7l5veo2izVU8DM5i62m5k1ntz-SVFdNDivLeXzjzNNUKPwS1HvUwt8l2ojPLok_hV5ZOtxgBS1l6mf1mgjXzHbQm7A.jpg"
+    },
+    {
+      "id": 104164,
+      "source_post_url": "https://t.me/jirum/104164",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xAGmEwQ",
+      "source_text": "티멤36,010원 ☆특가\n코카콜라 190ml 90개+코카콜라 무드등 증정\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xAGmEwQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T01:40:38+00:00",
+      "title": "티멤36,010원 ☆특가",
+      "sale_price_krw": 36010,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/E4Em3Chkb7g3oGToUAwRbGOdJoSRMyDZrQTrFD5bdDBjPV6b7PInN8oxKFZVUrGX2UlviXF3f20crEFK-VWfmEy-LbzTRnF2tPOYagKstbQjg1vkA1NNN9Qdw1tA-WGfnfu4sDhtYyV80CJZZGgR_ya6U9vucNJzLFwiYQXaT9-Nuf2CNRPXuVR1Bt2o9QMNNm_QrKjHkoo8mGJ1dMP9QSokf-P1q1odKh_s52PxOkFRyU5IpeeVbstRmV-IX8Unp3VzFzwZzQYCR_NFYqZraEzmn3IKtFeYQ02_-_cogf2dv9UioUUt13RtK6TJS8646Mjwu7co6JNJNyvKu2C9Dg.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4702,7 +4725,7 @@
       "run_id": "51218213197"
     }
   },
-  "skipped_non_coupang": 5027,
+  "skipped_non_coupang": 5031,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
