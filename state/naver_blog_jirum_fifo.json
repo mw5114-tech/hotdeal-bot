@@ -3,16 +3,6 @@
   "last_scanned_id": 104337,
   "pending": [
     {
-      "id": 104333,
-      "source_message_id": 104333,
-      "source_post_url": "https://t.me/jirum/104333",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QpL6bnu",
-      "title": "286,466원 ☆특가",
-      "source_text": "286,466원 ☆특가\n쿠쿠 파워클론 Jet Slim 무선 청소기\n[뽐뿌/W컨셉]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QpL6bnu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 286466,
-      "posted_at_utc": "2026-12-23T10:09:26+00:00"
-    },
-    {
       "id": 104334,
       "source_message_id": 104334,
       "source_post_url": "https://t.me/jirum/104334",
@@ -2352,6 +2342,11 @@
     "104311": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-23T10:09:59.084970+00:00"
+    },
+    "104333": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T10:10:30.515874+00:00"
     }
   },
   "in_flight": null,
