@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104135,
-  "pending": [],
+  "last_scanned_id": 104138,
+  "pending": [
+    {
+      "id": 104136,
+      "source_message_id": 104136,
+      "source_post_url": "https://t.me/jirum/104136",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cnVfWZu",
+      "title": "8,730원 ☆특가",
+      "source_text": "8,730원 ☆특가\n감자알칩 42g 20개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cnVfWZu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8730,
+      "posted_at_utc": "2026-12-23T00:29:24+00:00"
+    },
+    {
+      "id": 104137,
+      "source_message_id": 104137,
+      "source_post_url": "https://t.me/jirum/104137",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W7kkGSi",
+      "title": "4,110원 ☆특가",
+      "source_text": "4,110원 ☆특가\n하인즈 버거소스, 418g, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W7kkGSi\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4110,
+      "posted_at_utc": "2026-12-23T00:29:28+00:00"
+    }
+  ],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -15831,6 +15852,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T00:20:23.270349+00:00"
+    },
+    "104138": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-23T00:30:17.986070+00:00"
     }
   },
   "in_flight": null,
