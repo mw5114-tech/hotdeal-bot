@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104135,
-  "pending": [
-    {
-      "id": 104135,
-      "source_post_url": "https://t.me/jirum/104135",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XGfAEna",
-      "source_text": "5,810원 ☆특가\n오뚜기 직접 볶은간짜장고형, 212g,2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XGfAEna\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T00:21:13+00:00",
-      "title": "5,810원 ☆특가",
-      "sale_price_krw": 5810
-    }
-  ],
-  "in_flight": {
-    "id": 104135,
-    "status": "CLAIMED",
-    "run_id": "51207328269",
-    "at": "2026-12-23T00:22:37.109903+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4635,6 +4620,16 @@
       "vendor_item_id": "95686833907",
       "at": "2026-12-23T00:16:55.321819+00:00",
       "run_id": "51205987573"
+    },
+    "104135": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%A7%81%EC%A0%91-%EB%B3%B6%EC%9D%80-%EA%B0%84%EC%A7%9C%EC%9E%A5-%EA%B3%A0%ED%98%95-212g-2%EA%B0%9C-25%ED%95%A0%EC%9D%B8-AeeE5bZA?from=write",
+      "posted_at_utc": "2026-12-23T00:21:13+00:00",
+      "product_id": "1057191",
+      "item_id": "18038376861",
+      "vendor_item_id": "86533230867",
+      "at": "2026-12-23T00:22:57.157818+00:00",
+      "run_id": "51207328269"
     }
   },
   "skipped_non_coupang": 5016,
