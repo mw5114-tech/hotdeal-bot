@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104355,
-  "pending": [],
+  "last_scanned_id": 104357,
+  "pending": [
+    {
+      "id": 104356,
+      "source_post_url": "https://t.me/jirum/104356",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kDaS9yA",
+      "source_text": "19,900원 ☆특가\n노스바유 NB A7 싱글 모니터암\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kDaS9yA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T10:49:26+00:00",
+      "title": "19,900원 ☆특가",
+      "sale_price_krw": 19900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/jWRgSyiGuRkCqIOWS_OkQh9Z8R7VlEVEDY2bsq8JE7vViQkah1G-0MzrhLwQHr8XVWyF0sRTZoTAw0BZXu0TZoyP1dMtD5QlxwSdYhC3YtvdMrGTrdwcLb1l-2T2J8VKJk7txmhR0abRGVBedQlS9LrgzPrqYqywiUKlxuaHGlNsRpNp6iJsRQwgDPX9HOdi0QhsowJTVpW1bFWz0tn7pYAK1p871bFswTJIt_0aN3I9fMz9jnER-4OgqwJISi2dRaqm5P2JyF6gpfquqGbZgE4bomZ8vCGMGeRSQKPQYWIWfRYQ0GmZBabbTBf_IyqbDSi27C4XsHiXWnkvPM4F0Q.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4952,7 +4964,7 @@
       "run_id": "51307585236"
     }
   },
-  "skipped_non_coupang": 5133,
+  "skipped_non_coupang": 5134,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
