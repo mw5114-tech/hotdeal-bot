@@ -3,17 +3,6 @@
   "last_scanned_id": 104134,
   "pending": [
     {
-      "id": 104131,
-      "source_message_id": 104131,
-      "source_post_url": "https://t.me/jirum/104131",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WDLrZXF",
-      "title": "12,900원 ☆특가",
-      "source_text": "12,900원 ☆특가\n최대15BRIX 고당도 제주 감귤\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WDLrZXF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12900,
-      "posted_at_utc": "2026-12-23T00:13:26+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104132,
       "source_message_id": 104132,
       "source_post_url": "https://t.me/jirum/104132",
@@ -15891,7 +15880,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 104131,
+      "source_message_id": 104131,
+      "source_post_url": "https://t.me/jirum/104131",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WDLrZXF",
+      "title": "12,900원 ☆특가",
+      "source_text": "12,900원 ☆특가\n최대15BRIX 고당도 제주 감귤\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WDLrZXF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12900,
+      "posted_at_utc": "2026-12-23T00:13:26+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797985440,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9880240420",
+          "item_id": "29601990122",
+          "vendor_item_id": "96505206118"
+        },
+        "run_id": "51206450643"
+      }
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
