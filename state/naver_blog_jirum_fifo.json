@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104346,
+  "last_scanned_id": 104352,
   "pending": [
     {
       "id": 104346,
@@ -12,6 +12,26 @@
       "sale_price_krw": 5700,
       "posted_at_utc": "2026-12-23T10:26:05+00:00",
       "identity_prepare_failure_count": 1
+    },
+    {
+      "id": 104349,
+      "source_message_id": 104349,
+      "source_post_url": "https://t.me/jirum/104349",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VKSGqjX",
+      "title": "107,890원 ☆특가",
+      "source_text": "107,890원 ☆특가\nLogitech 로지텍 MX Master 4 무선 블루투스 마우스\n[뽐뿌/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VKSGqjX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 107890,
+      "posted_at_utc": "2026-12-23T10:44:26+00:00"
+    },
+    {
+      "id": 104350,
+      "source_message_id": 104350,
+      "source_post_url": "https://t.me/jirum/104350",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/95DyMfT",
+      "title": "14,430원 ☆특가",
+      "source_text": "14,430원 ☆특가\n리뉴 후레쉬 렌즈새척액 500ml 3개\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/95DyMfT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 14430,
+      "posted_at_utc": "2026-12-23T10:44:32+00:00"
     }
   ],
   "published": {
@@ -2380,6 +2400,14 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T10:18:32.456527+00:00"
+    },
+    "104326": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-23T10:45:16.724997+00:00"
+    },
+    "104327": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-23T10:45:16.725006+00:00"
     }
   },
   "in_flight": null,
@@ -2416,54 +2444,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 104326,
-      "source_message_id": 104326,
-      "source_post_url": "https://t.me/jirum/104326",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyZK8CE",
-      "title": "5,100원 ☆특가",
-      "source_text": "5,100원 ☆특가\n모리나가 소금카라멜 시오카라멜 83g X 3개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyZK8CE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5100,
-      "posted_at_utc": "2026-12-23T09:42:26+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798019790,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9867602617",
-          "item_id": "27414134821",
-          "vendor_item_id": "94379729663"
-        },
-        "run_id": "51302061721"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 104327,
-      "source_message_id": 104327,
-      "source_post_url": "https://t.me/jirum/104327",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AyZK8CE",
-      "title": "5,100원 ☆특가",
-      "source_text": "5,100원 ☆특가\n모리나가 소금카라멜 시오카라멜 83g X 3개, 83g, 3개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AyZK8CE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5100,
-      "posted_at_utc": "2026-12-23T09:42:31+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798019887,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9867602617",
-          "item_id": "27414134821",
-          "vendor_item_id": "94379729663"
-        },
-        "run_id": "51302061721"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
