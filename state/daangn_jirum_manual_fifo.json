@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104403,
-  "pending": [],
+  "last_scanned_id": 104408,
+  "pending": [
+    {
+      "id": 104407,
+      "source_post_url": "https://t.me/jirum/104407",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sEwt9QZ",
+      "source_text": "25,470원 ☆특가\n오닐 25년 남성 겨울 기모후드티\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sEwt9QZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T14:52:27+00:00",
+      "title": "25,470원 ☆특가",
+      "sale_price_krw": 25470,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/hu_8FL2oryVO888L6ZZO83sEgzEJFRjQ0UpRBP7bWHcQctbLjY34KzuaT0OrnS0J858r26J1OHaIdOqngqPOcraP6_E7s4ekixzr7t-LnDey0Ek1IMZH10cREWQsxC90eewn6TvJZQKugaGZMiycU52jE-1V13Zy6VmAfFZiqm_zwjcQ_viF8s3oVA4pJlvHYMdUg-AMrnIt2tO1w88zrmKWgXti1PSc9OdwVhXaqK4YxvMjBYyYeNtxNkvx4LWJZhbWuukvBKMHdPYwivtE6sjHc2ycZAiW40lcJI0b4hDEmhwC6j0VuviyTZctOx62b988WByikoG7T1zx9j811A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5032,7 +5044,7 @@
       "run_id": "51346076198"
     }
   },
-  "skipped_non_coupang": 5158,
+  "skipped_non_coupang": 5162,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
