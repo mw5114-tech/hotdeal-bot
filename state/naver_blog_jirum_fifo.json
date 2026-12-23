@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104451,
-  "pending": [
-    {
-      "id": 104451,
-      "source_message_id": 104451,
-      "source_post_url": "https://t.me/jirum/104451",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JBoL98P",
-      "title": "7,560원 ☆특가",
-      "source_text": "7,560원 ☆특가\n코카콜라 오리지널, 900ml, 6개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JBoL98P\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7560,
-      "posted_at_utc": "2026-12-23T23:33:32+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -893,6 +882,12 @@
       "at": "2026-12-23T23:35:44.400590+00:00",
       "product_id": "8157286425",
       "item_id": "19204401715"
+    },
+    "104451": {
+      "url": "https://blog.naver.com/mw5114/224528861056",
+      "at": "2026-12-23T23:36:48.832644+00:00",
+      "product_id": "8114968257",
+      "item_id": "26429156280"
     }
   },
   "skipped": {
@@ -2687,14 +2682,7 @@
       "at": "2026-12-23T21:57:12.885106+00:00"
     }
   },
-  "in_flight": {
-    "id": 104451,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51464645679",
-    "at": "2026-12-23T23:36:00.367779+00:00",
-    "product_id": "8114968257",
-    "item_id": "26429156280"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
