@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104149,
-  "pending": [
-    {
-      "id": 104149,
-      "source_message_id": 104149,
-      "source_post_url": "https://t.me/jirum/104149",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VTXNX4v",
-      "title": "4,940원 ☆특가",
-      "source_text": "4,940원 ☆특가\n카레여왕 구운마늘 앤 양파 진한 맛, 108g, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VTXNX4v\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4940,
-      "posted_at_utc": "2026-12-23T01:08:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10527,6 +10516,10 @@
     "104148": {
       "url": "https://blog.naver.com/mw5114/224527562964",
       "at": "2026-12-23T01:00:01.792705+00:00"
+    },
+    "104149": {
+      "url": "https://blog.naver.com/mw5114/224527578247",
+      "at": "2026-12-23T01:10:10.697888+00:00"
     }
   },
   "skipped": {
@@ -15873,12 +15866,7 @@
       "at": "2026-12-23T00:32:46.852837+00:00"
     }
   },
-  "in_flight": {
-    "id": 104149,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51215392292",
-    "at": "2026-12-23T01:09:22.007524+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
