@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104167,
-  "pending": [
-    {
-      "id": 104167,
-      "source_post_url": "https://t.me/jirum/104167",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pyPDCBN",
-      "source_text": "26,310원 ☆특가\n핑크퐁 한글버스\n[쿠팡] (26.9% 할인)\n📌 가격 현황\n- 정상가: 36,000원\n- 할인: 9,690원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pyPDCBN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T01:58:38+00:00",
-      "title": "26,310원 ☆특가",
-      "sale_price_krw": 26310
-    }
-  ],
-  "in_flight": {
-    "id": 104167,
-    "status": "CLAIMED",
-    "run_id": "51223571297",
-    "at": "2026-12-23T01:59:55.162345+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4725,6 +4710,16 @@
       "vendor_item_id": "3007881304",
       "at": "2026-12-23T01:46:15.915937+00:00",
       "run_id": "51221413137"
+    },
+    "104167": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%91%ED%81%AC%ED%90%81-%ED%95%9C%EA%B8%80%EB%B2%84%EC%8A%A4-%EB%8B%A8%ED%92%88-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%84%B0%EB%94%94-25%ED%95%A0%EC%9D%B8-A4n9NNOd?from=write",
+      "posted_at_utc": "2026-12-23T01:58:38+00:00",
+      "product_id": "53098248",
+      "item_id": "186798206",
+      "vendor_item_id": "3444827637",
+      "at": "2026-12-23T02:00:15.197509+00:00",
+      "run_id": "51223571297"
     }
   },
   "skipped_non_coupang": 5032,
