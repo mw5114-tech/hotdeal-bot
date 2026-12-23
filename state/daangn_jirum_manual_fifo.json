@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104435,
-  "pending": [],
+  "last_scanned_id": 104439,
+  "pending": [
+    {
+      "id": 104439,
+      "source_post_url": "https://t.me/jirum/104439",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AXdwddF",
+      "source_text": "11,900원 ☆특가\n오뚜기 X.O.교자 (냉동) 1.008kg 2개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AXdwddF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T20:33:27+00:00",
+      "title": "11,900원 ☆특가",
+      "sale_price_krw": 11900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/iDlzHDxMWHmdaW0KuSDPz1qofNDhI-CeQR-LPbGK2WlfDxJh9JbLh8kA3BlqcpGqwpbBAM5yJzdA_Gr1En1bYAZwuiDWVcC6ch3hi8TseCa7-nm-Ze-19mTdZt4izCO9JLcXyVseK7PhNm9twy_iX8TF-lUtrbhjZogStdRHPOA9_6LO5OzegmFwMTiYUbjFLVTbi6WWOXIjBAuH-9WtVxIemx3EPuB9MnBkY91iRGjNQx49ZMTT7_XdR3LKvoD9RTG8PRWp1KiAIySkoClLbfThzyg3NRPPVUSG1WP5I8Bq723FNwP2ffeaAVhMOpMhWR_JBPsh7Qu2x9i-lSVb6A.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -5112,7 +5124,7 @@
       "run_id": "51404271168"
     }
   },
-  "skipped_non_coupang": 5177,
+  "skipped_non_coupang": 5180,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
