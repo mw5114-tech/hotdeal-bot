@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104164,
-  "pending": [
-    {
-      "id": 104164,
-      "source_post_url": "https://t.me/jirum/104164",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xAGmEwQ",
-      "source_text": "티멤36,010원 ☆특가\n코카콜라 190ml 90개+코카콜라 무드등 증정\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xAGmEwQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T01:40:38+00:00",
-      "title": "티멤36,010원 ☆특가",
-      "sale_price_krw": 36010,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/E4Em3Chkb7g3oGToUAwRbGOdJoSRMyDZrQTrFD5bdDBjPV6b7PInN8oxKFZVUrGX2UlviXF3f20crEFK-VWfmEy-LbzTRnF2tPOYagKstbQjg1vkA1NNN9Qdw1tA-WGfnfu4sDhtYyV80CJZZGgR_ya6U9vucNJzLFwiYQXaT9-Nuf2CNRPXuVR1Bt2o9QMNNm_QrKjHkoo8mGJ1dMP9QSokf-P1q1odKh_s52PxOkFRyU5IpeeVbstRmV-IX8Unp3VzFzwZzQYCR_NFYqZraEzmn3IKtFeYQ02_-_cogf2dv9UioUUt13RtK6TJS8646Mjwu7co6JNJNyvKu2C9Dg.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7096,6 +7084,13 @@
       "source_post_url": "https://t.me/jirum/104163",
       "source_title": "25,500원 ☆특가",
       "at": "2026-12-23T01:41:27.221311+00:00",
+      "attempts": 1
+    },
+    "104164": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104164",
+      "source_title": "티멤36,010원 ☆특가",
+      "at": "2026-12-23T01:41:31.816795+00:00",
       "attempts": 1
     }
   },
