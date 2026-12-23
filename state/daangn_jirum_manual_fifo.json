@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104217,
-  "pending": [],
+  "last_scanned_id": 104224,
+  "pending": [
+    {
+      "id": 104223,
+      "source_post_url": "https://t.me/jirum/104223",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/NDhN7C5",
+      "source_text": "5,770원 ☆특가\n곰곰 두유원액 99.9%로 만든 두유 24개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/NDhN7C5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T03:48:26+00:00",
+      "title": "5,770원 ☆특가",
+      "sale_price_krw": 5770,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/jRkLFq18jZD4CkIq28amn6gxl85QT4GsC5NFMLE6huv42tIlTASsXreveIWnL24kUgFGNaFbsjljtx0DJKspWNqs-QP-mWwqvMgLb7AWvCLyoJoE0Scb63cSta5rBu9O0WHOz7BTXSAZWmrmIPj5qAzzIYNBxjWDM6IrrRBlcPGcCh4ZWpHzH-AZku4U4eDWM_lLJPiyOaxCpY2eo6BweD5Som2humctkk9qcyLgOzNpCIr7QxVAEORlqsM83XSMvLwvYom9qQU8EvIqlXt6g179eQsMqoN5vrmuwzMR8H6uOS5OsFE3lmIE9go_J2vLl55Kr5noLm7YSz-oc0fXwA.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4822,7 +4834,7 @@
       "run_id": "51240748021"
     }
   },
-  "skipped_non_coupang": 5062,
+  "skipped_non_coupang": 5068,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
