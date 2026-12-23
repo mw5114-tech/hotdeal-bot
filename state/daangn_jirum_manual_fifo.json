@@ -3,15 +3,6 @@
   "last_scanned_id": 104449,
   "pending": [
     {
-      "id": 104448,
-      "source_post_url": "https://t.me/jirum/104448",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EK78tBF",
-      "source_text": "12,890원 ☆특가\n롯데제과 퀘이커 마시는 오트밀 오트&그레인 50g, 20개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EK78tBF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T23:16:22+00:00",
-      "title": "12,890원 ☆특가",
-      "sale_price_krw": 12890
-    },
-    {
       "id": 104449,
       "source_post_url": "https://t.me/jirum/104449",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bWdfKsK",
@@ -21,12 +12,7 @@
       "sale_price_krw": 3600
     }
   ],
-  "in_flight": {
-    "id": 104448,
-    "status": "CLAIMED",
-    "run_id": "51461812805",
-    "at": "2026-12-23T23:17:53.437170+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5194,6 +5180,16 @@
       "vendor_item_id": "85694345825",
       "at": "2026-12-23T23:16:12.984584+00:00",
       "run_id": "51461459786"
+    },
+    "104448": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%A1%AF%EB%8D%B0%EC%A0%9C%EA%B3%BC-%ED%80%98%EC%9D%B4%EC%BB%A4-%EB%A7%88%EC%8B%9C%EB%8A%94%EC%98%A4%ED%8A%B8%EB%B0%80-%EC%98%A4%ED%8A%B8%EA%B7%B8%EB%A0%88%EC%9D%B8-50g-20%EA%B0%9C-50%ED%95%A0%EC%9D%B8-PN210pEP?from=write",
+      "posted_at_utc": "2026-12-23T23:16:22+00:00",
+      "product_id": "4971916592",
+      "item_id": "6602664680",
+      "vendor_item_id": "94963026769",
+      "at": "2026-12-23T23:18:10.958622+00:00",
+      "run_id": "51461812805"
     }
   },
   "skipped_non_coupang": 5182,
