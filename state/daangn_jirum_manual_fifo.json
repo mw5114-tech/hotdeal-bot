@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104382,
-  "pending": [],
+  "last_scanned_id": 104384,
+  "pending": [
+    {
+      "id": 104384,
+      "source_post_url": "https://t.me/jirum/104384",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/S6rkZZL",
+      "source_text": "6,900원 ☆특가\n귀마개 달린 방한 마스크 1+1\n[개드립/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/S6rkZZL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-23T12:26:33+00:00",
+      "title": "6,900원 ☆특가",
+      "sale_price_krw": 6900,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/h8ZyS4QpuZHTcJnjE9KJT8uNK_SLyO9tmoj0v_LIBSdphCFi4o7YG2LDBj_CrvSd0CtjaNvZTnle1s-W_ioirxqhMlU3Ouw2Ra6YX3hYaWjWY1vn8yiLgjG-cri0qRaWyXuIhUvAKB-XtpHmfrc3EKMHur9NGErMn6jMCHZx0ZE_Xf5AbcTiVYXmzaIVaXnqC4WfVyUmy65GXBkpytExVdqevbYMl4Ehm0bjtmQXbEGCtBy7ARx1o2GU6Sze3oHZPAMgxDT9KXfdf3Pun9-2boQ5UIY4FMxETvtPrVSwl5oJovO9dLdXyj3uPWUmJUwG29X7QDRS7PcaKYLlFXugxw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4982,7 +4994,7 @@
       "run_id": "51331892353"
     }
   },
-  "skipped_non_coupang": 5151,
+  "skipped_non_coupang": 5152,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
