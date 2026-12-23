@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104201,
-  "pending": [
-    {
-      "id": 104201,
-      "source_message_id": 104201,
-      "source_post_url": "https://t.me/jirum/104201",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cSHFUEJ",
-      "title": "15,670원 ☆특가",
-      "source_text": "15,670원 ☆특가\n자가리코 사라다맛 57g 12개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cSHFUEJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15670,
-      "posted_at_utc": "2026-12-23T02:45:36+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -16023,6 +16012,29 @@
           "vendor_item_id": "92608247783"
         },
         "run_id": "51224852455"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 104201,
+      "source_message_id": 104201,
+      "source_post_url": "https://t.me/jirum/104201",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cSHFUEJ",
+      "title": "15,670원 ☆특가",
+      "source_text": "15,670원 ☆특가\n자가리코 사라다맛 57g 12개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cSHFUEJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15670,
+      "posted_at_utc": "2026-12-23T02:45:36+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1797994334,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6997586935",
+          "item_id": "27797546661",
+          "vendor_item_id": "92608247783"
+        },
+        "run_id": "51230928926"
       },
       "photo_prepare_failure_count": 1
     }
