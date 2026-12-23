@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104345,
-  "pending": [
-    {
-      "id": 104345,
-      "source_message_id": 104345,
-      "source_post_url": "https://t.me/jirum/104345",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sxgHQt6",
-      "title": "13,060원 ☆특가",
-      "source_text": "13,060원 ☆특가\n환타 파인애플, 350ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sxgHQt6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13060,
-      "posted_at_utc": "2026-12-23T10:17:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -729,6 +718,10 @@
     "104343": {
       "url": "https://blog.naver.com/mw5114/224528321530",
       "at": "2026-12-23T10:18:18.649404+00:00"
+    },
+    "104345": {
+      "url": "https://blog.naver.com/mw5114/224528323027",
+      "at": "2026-12-23T10:19:45.965644+00:00"
     }
   },
   "skipped": {
@@ -2377,12 +2370,7 @@
       "at": "2026-12-23T10:18:32.456527+00:00"
     }
   },
-  "in_flight": {
-    "id": 104345,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51307331296",
-    "at": "2026-12-23T10:18:58.754942+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
