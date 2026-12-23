@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104345,
-  "pending": [
-    {
-      "id": 104345,
-      "source_post_url": "https://t.me/jirum/104345",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sxgHQt6",
-      "source_text": "13,060원 ☆특가\n환타 파인애플, 350ml, 24개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sxgHQt6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T10:17:25+00:00",
-      "title": "13,060원 ☆특가",
-      "sale_price_krw": 13060,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/jwDP5Yrw97zvvGZJFG4NBUrf6JnpRRTAmmMPcpTJxXuLgf4CPx0KBaUqe17A3j1evCprcc6_23pILyubKVZhCG41nT75VYHlE0cC6iE_hXIhopn9JwDAOrW6KrHaTjpCOyVORE56Xdg2FVlRnrG9M2PkYQJ38hqoXhi1bgSTv2GYxxeCiKcefo4pv3O9H2rQCokGTaaZDiIRjRpA-eXq2O_YBTVM1bOYF20zTEMpcDhzAQWpJ1KKRpNrHttQj7oOIVxPTTIHweInpwar7B2ik5DzL-ourkOCU1bPMM0ujSW6Cqh-9qQC7tW2S1egRysfnIdWAIV4bCWtppxaX4a2-g.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104345,
-    "status": "CLAIMED",
-    "run_id": "51307585236",
-    "at": "2026-12-23T10:18:59.846927+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4957,6 +4940,16 @@
       "vendor_item_id": "95686833907",
       "at": "2026-12-23T10:17:44.829269+00:00",
       "run_id": "51307331296"
+    },
+    "104345": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%99%98%ED%83%80-%ED%8C%8C%EC%9D%B8%EC%95%A0%ED%94%8C-350ml-24%EA%B0%9C-30%ED%95%A0%EC%9D%B8-jKazoxBP?from=write",
+      "posted_at_utc": "2026-12-23T10:17:25+00:00",
+      "product_id": "8144847015",
+      "item_id": "24371258214",
+      "vendor_item_id": "3001012639",
+      "at": "2026-12-23T10:19:18.994294+00:00",
+      "run_id": "51307585236"
     }
   },
   "skipped_non_coupang": 5129,
