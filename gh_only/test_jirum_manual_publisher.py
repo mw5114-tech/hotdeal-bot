@@ -95,22 +95,42 @@ class RestoredCafeTests(unittest.TestCase):
         from unittest.mock import patch
         with patch.dict(os.environ, {
             "DAANGN_CAFE_RESTORED":"true",
-            "DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보",
+            "DAANGN_CAFE_BOARD_LABEL":"🔥 할인정보",
         }):
-            self.assertEqual(restored_board_label(), "🔥 핫딜정보")
-        with patch.dict(os.environ, {
-            "DAANGN_CAFE_RESTORED":"true",
-            "DAANGN_CAFE_BOARD_LABEL":"🔥 오늘의핫딜",
-        }):
-            with self.assertRaisesRegex(RuntimeError,"BOARD_LABEL_UNVERIFIED"):
-                restored_board_label()
+            self.assertEqual(restored_board_label(), "🔥 할인정보")
+        for retired in ("🔥 오늘의핫딜", "🔥 핫딜정보", "💰 할인혜택"):
+            with self.subTest(retired=retired), patch.dict(os.environ, {
+                "DAANGN_CAFE_RESTORED":"true",
+                "DAANGN_CAFE_BOARD_LABEL":retired,
+            }):
+                with self.assertRaisesRegex(RuntimeError,"BOARD_LABEL_UNVERIFIED"):
+                    restored_board_label()
 
-    def test_new_board_verification_does_not_accept_retired_or_other_board(self):
+    def test_restored_board_verifies_breadcrumb_id_not_sidebar_or_cafe_name(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import restored_published_board_verified
+        page = Mock()
+        link = page.locator.return_value
+        link.count.return_value = 1
+        link.get_attribute.return_value = "/hal-injeongbo-h/boards/🔥-할인정보-4P53JNbj"
+        self.assertTrue(restored_published_board_verified(page))
+        page.locator.assert_called_with('[aria-label="Breadcrumb"] a[href*="/hal-injeongbo-h/boards/"]')
+        for wrong in ("/hal-injeongbo-h/boards/💰-할인혜택-9AObqxyj",
+                      "/hal-injeongbo-h/boards/🔥-할인정보-yj81JlzA",
+                      "https://evil.example/hal-injeongbo-h/boards/🔥-할인정보-4P53JNbj",
+                      "/other/boards/🔥-할인정보-4P53JNbj", None):
+            with self.subTest(wrong=wrong):
+                link.get_attribute.return_value = wrong
+                self.assertFalse(restored_published_board_verified(page))
+        link.get_attribute.return_value = "/hal-injeongbo-h/boards/🔥-할인정보-4P53JNbj"
+        for count in (0, 2):
+            link.count.return_value = count
+            self.assertFalse(restored_published_board_verified(page))
+
+    def test_legacy_board_label_verification_unchanged(self):
         from gh_only.jirum_manual_publisher import board_label_visible
-        self.assertTrue(board_label_visible("할인정보 핫딜추적기 🔥 핫딜정보", "🔥 핫딜정보"))
-        self.assertFalse(board_label_visible("오늘의 핫딜", "🔥 핫딜정보"))
-        self.assertFalse(board_label_visible("💰 할인혜택", "🔥 핫딜정보"))
         self.assertTrue(board_label_visible("오늘의 핫딜", "🔥 오늘의 핫딜"))
+        self.assertFalse(board_label_visible("💰 할인혜택", "🔥 오늘의 핫딜"))
 
     def test_publish_guard_requires_every_condition(self):
         import os
@@ -123,7 +143,7 @@ class RestoredCafeTests(unittest.TestCase):
             "DAANGN_OFFICIAL_API_LINK_ENABLED":"true",
             "COUPANG_PARTNER_SUBID":"",
             "DAANGN_CAFE_TARGET_URL":"https://cafe.daangn.com/hal-injeongbo-h",
-            "DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보",
+            "DAANGN_CAFE_BOARD_LABEL":"🔥 할인정보",
         }
         with patch.dict(os.environ, base):
             self.assertTrue(restored_live_gate())

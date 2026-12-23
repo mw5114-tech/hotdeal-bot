@@ -112,7 +112,7 @@ class SageonsagTests(unittest.TestCase):
         base = {"DAANGN_CAFE_RESTORED":"true","DAANGN_CAFE_PUBLISH_ENABLED":"true",
             "DAANGN_CAFE_PARTNERS_PERMISSION_CONFIRMED":"true","DAANGN_PUBLISH_PAUSED":"false",
             "DAANGN_OFFICIAL_API_LINK_ENABLED":"true","COUPANG_PARTNER_SUBID":"",
-            "DAANGN_CAFE_TARGET_URL":m.RESTORED_CAFE,"DAANGN_CAFE_BOARD_LABEL":"🔥 핫딜정보"}
+            "DAANGN_CAFE_TARGET_URL":m.RESTORED_CAFE,"DAANGN_CAFE_BOARD_LABEL":"🔥 할인정보"}
         with patch.dict(os.environ,base,clear=True):
             self.assertTrue(restored_live_gate())
 

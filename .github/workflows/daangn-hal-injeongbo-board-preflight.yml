@@ -46,7 +46,7 @@ jobs:
                   board = page.locator("select")
                   assert board.count() == 1
                   options = board.locator("option").all_text_contents()
-                  labels = [x.strip() for x in options if x.strip() == "🔥 핫딜정보"]
+                  labels = [x.strip() for x in options if x.strip() == "🔥 할인정보"]
                   print("HALIN_HOTDEAL_MATCH_COUNT", len(labels))
                   print("HALIN_BOARD_OPTIONS", json.dumps(options,ensure_ascii=False))
                   assert len(labels) == 1

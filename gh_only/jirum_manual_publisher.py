@@ -6,7 +6,7 @@ submit and does not mutate the queue. It returns verification evidence only.
 from __future__ import annotations
 
 import re
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 from gh_only.daangn_editor_probe import (
     parse_daangn_storage_state, DISCLOSURE, verify_link_in_one_paragraph,
@@ -18,7 +18,8 @@ BOARD = "🔥 오늘의 핫딜"
 
 # The restored workflow overrides the archived cafe; no old posts are moved.
 RESTORED_CAFE = "https://cafe.daangn.com/hal-injeongbo-h"
-RESTORED_BOARD = "🔥 핫딜정보"
+RESTORED_BOARD = "🔥 할인정보"
+RESTORED_BOARD_ID = "4P53JNbj"
 BUSAN_CAFE = "https://cafe.daangn.com/f97o44"
 BUSAN_BOARD = "🔥 오늘의 핫딜"
 SAGEONSAG_CAFE = "https://cafe.daangn.com/busan-sageonsag"
@@ -198,6 +199,28 @@ def board_label_visible(content: str, board_label: str) -> bool:
     """Verify the actual selected board label after submit, not the retired board."""
     label = norm(board_label).removeprefix("🔥").replace("\ufe0f", "")
     return bool(label and label in norm(content))
+
+
+def restored_board_href_matches(href: str | None) -> bool:
+    """Verify the actual post breadcrumb's stable board ID across label renames."""
+    if not isinstance(href, str) or not href:
+        return False
+    try:
+        link = urlsplit(urljoin(RESTORED_CAFE, href))
+    except ValueError:
+        return False
+    return bool(
+        link.scheme == "https" and link.netloc == "cafe.daangn.com"
+        and not link.query and not link.fragment
+        and re.fullmatch(r"/hal-injeongbo-h/boards/[^/]+-" + RESTORED_BOARD_ID, link.path)
+    )
+
+
+def restored_published_board_verified(page) -> bool:
+    # Sidebar and cafe title also contain "할인정보"; only the post's breadcrumb
+    # establishes which board actually owns this publication.
+    link = page.locator('[aria-label="Breadcrumb"] a[href*="/hal-injeongbo-h/boards/"]')
+    return link.count() == 1 and restored_board_href_matches(link.get_attribute("href"))
 
 
 def format_daangn_publish_title(title: str, *, mirror: bool = False) -> str:
@@ -709,7 +732,11 @@ def publish_one(article: dict, state_secret: str | None = None,
                     DISCLOSURE,
                 ))
                 title_ok = post_title in content
-                board_ok = board_label_visible(content, board_label)
+                board_ok = (
+                    restored_published_board_verified(page)
+                    if target == RESTORED_CAFE + "/posts/new"
+                    else board_label_visible(content, board_label)
+                )
                 result.update({
                     "affiliate_href_full": same_link,
                     "photo_visible": photo_visible,
