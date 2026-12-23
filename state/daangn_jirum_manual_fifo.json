@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104427,
-  "pending": [
-    {
-      "id": 104426,
-      "source_post_url": "https://t.me/jirum/104426",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KEJ577r",
-      "source_text": "10,900원 ☆특가\n물걸레청소포 30시트 X 4팩 + 밀대\n[뽐뿌/GS샵]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KEJ577r\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T16:01:28+00:00",
-      "title": "10,900원 ☆특가",
-      "sale_price_krw": 10900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/UWjm17gjhDtKiw5-AMbhBXPj8OA-Dh0ap6073xNLpVTZ7rmwOaY_5ILJExiuK0NSqY4i8SD6Bb5JsxFZrnZGp-f9rpfsxuLCKC1ZG93FyN7hQnReWC9-4MtA_8Rr_k6hBctDZs4Pe5D8u31SSyIggwQmxEnfUC6glj-yIFzNyEuZ8tI048FQ-NvKzcVP5tiUOSu29vYH3Imo4oe9_wOuri4YHuEaNcL4kmniuGoETT1tsJ5CiIuFkhVxEeP2sEvQ_SFfAqdQKCJ6h-kkCQW0ui7vSjaEoK0AXmWgSBz5gwlgslOSfUa0wV0ZQMXYRGINkrKYidKCNaqNY6zntrk8xQ.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8036,6 +8024,13 @@
       "source_post_url": "https://t.me/jirum/104420",
       "source_title": "8,900원 ☆특가",
       "at": "2026-12-23T15:28:47.706781+00:00",
+      "attempts": 1
+    },
+    "104426": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104426",
+      "source_title": "10,900원 ☆특가",
+      "at": "2026-12-23T16:02:36.621644+00:00",
       "attempts": 1
     }
   },
