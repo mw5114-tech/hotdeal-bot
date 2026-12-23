@@ -1,7 +1,19 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104138,
-  "pending": [],
+  "last_scanned_id": 104141,
+  "pending": [
+    {
+      "id": 104140,
+      "source_post_url": "https://t.me/jirum/104140",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QKSowbW",
+      "source_text": "11,120원 ☆특가\n통영 햇굴 생굴 1kg / 굴수하식수협 경매상품\n[뽐뿌/GS샵]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QKSowbW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-23T00:31:29+00:00",
+      "title": "11,120원 ☆특가",
+      "sale_price_krw": 11120,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/R5jogWNMWYGxH3SDYZZMbeNbtPgn6VpL-arnFmMeksvAM32WwjsYd6OOOYXln9poQbC6v9bOXQgpsMpHABE1YsrI_fyObBIxOD9Kne0bm4B-XCf_-H49rPhZf1R90QDCxTfVZqqzN4ezP96_xQ6FG-LLMcVlZya9CteT_3biC-vVo9zcEpwFWfdySp19sX2XzUtsJyFzCjducnvvEI2_3cSll6xUbwkCtJk6-n23OuLVitfIcp2tlfvKjZl08IpQ5SVp2c1f7QtQo15VPJIMx_p7nClwdpkaAaSphvvrGV3r-nnJqy6AokOnk_wARtvmkdc5ljghLHc2ZHSAgjrMbw.jpg"
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -4652,7 +4664,7 @@
       "run_id": "51208701627"
     }
   },
-  "skipped_non_coupang": 5016,
+  "skipped_non_coupang": 5018,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
