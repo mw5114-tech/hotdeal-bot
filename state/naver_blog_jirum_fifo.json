@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104337,
-  "pending": [],
+  "last_scanned_id": 104340,
+  "pending": [
+    {
+      "id": 104338,
+      "source_message_id": 104338,
+      "source_post_url": "https://t.me/jirum/104338",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZxBFDNt",
+      "title": "68,340원 ☆특가",
+      "source_text": "68,340원 ☆특가\n네파 남녀 스탠넥 경량 다운자켓\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZxBFDNt\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 68340,
+      "posted_at_utc": "2026-12-23T10:10:25+00:00"
+    },
+    {
+      "id": 104339,
+      "source_message_id": 104339,
+      "source_post_url": "https://t.me/jirum/104339",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/REPuKrL",
+      "title": "19,900원 ☆특가",
+      "source_text": "19,900원 ☆특가\n란센 클린봇 충전식 무선 로봇청소기 BPL-05\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/REPuKrL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 19900,
+      "posted_at_utc": "2026-12-23T10:10:30+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2336,6 +2357,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-23T10:10:41.277114+00:00"
+    },
+    "104340": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-23T10:11:42.992301+00:00"
     }
   },
   "in_flight": null,
