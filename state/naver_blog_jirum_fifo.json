@@ -3,16 +3,6 @@
   "last_scanned_id": 104451,
   "pending": [
     {
-      "id": 104450,
-      "source_message_id": 104450,
-      "source_post_url": "https://t.me/jirum/104450",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cQyaFU6",
-      "title": "10,970원 ☆특가",
-      "source_text": "10,970원 ☆특가\n파워에이드 마운틴 블라스트, 900ml, 12개\n[아카라이브/쿠팡]\n📌 가격 흐름\n- 지난 최저: 10,970원 (11/28)\n- 평소 가격: 10,970원 안팎\n- 지난 최저와 같은 가격\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cQyaFU6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10970,
-      "posted_at_utc": "2026-12-23T23:33:26+00:00"
-    },
-    {
       "id": 104451,
       "source_message_id": 104451,
       "source_post_url": "https://t.me/jirum/104451",
@@ -897,6 +887,12 @@
       "at": "2026-12-23T23:19:39.997927+00:00",
       "product_id": "8290454136",
       "item_id": "19933239221"
+    },
+    "104450": {
+      "url": "https://blog.naver.com/mw5114/224528860155",
+      "at": "2026-12-23T23:35:44.400590+00:00",
+      "product_id": "8157286425",
+      "item_id": "19204401715"
     }
   },
   "skipped": {
@@ -2691,14 +2687,7 @@
       "at": "2026-12-23T21:57:12.885106+00:00"
     }
   },
-  "in_flight": {
-    "id": 104450,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51464645679",
-    "at": "2026-12-23T23:34:55.334487+00:00",
-    "product_id": "8157286425",
-    "item_id": "19204401715"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
