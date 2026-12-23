@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104167,
-  "pending": [
-    {
-      "id": 104167,
-      "source_message_id": 104167,
-      "source_post_url": "https://t.me/jirum/104167",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pyPDCBN",
-      "title": "26,310원 ☆특가",
-      "source_text": "26,310원 ☆특가\n핑크퐁 한글버스\n[쿠팡] (26.9% 할인)\n📌 가격 현황\n- 정상가: 36,000원\n- 할인: 9,690원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pyPDCBN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26310,
-      "posted_at_utc": "2026-12-23T01:58:38+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "95495": {
       "url": "https://blog.naver.com/mw5114/224470841603",
@@ -10539,6 +10528,10 @@
     "104166": {
       "url": "https://blog.naver.com/mw5114/224527630326",
       "at": "2026-12-23T01:46:43.338819+00:00"
+    },
+    "104167": {
+      "url": "https://blog.naver.com/mw5114/224527651170",
+      "at": "2026-12-23T02:00:46.256363+00:00"
     }
   },
   "skipped": {
@@ -15914,12 +15907,7 @@
       "at": "2026-12-23T01:41:26.353398+00:00"
     }
   },
-  "in_flight": {
-    "id": 104167,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51223571297",
-    "at": "2026-12-23T01:59:57.975541+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
