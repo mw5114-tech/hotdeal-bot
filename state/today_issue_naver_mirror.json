@@ -1,12 +1,7 @@
 {
   "schema": 1,
-  "head": "Pmv3Jpld",
-  "inflight": {
-    "id": "dpY1yGWj",
-    "previous_head": "Pmv3Jpld",
-    "run_id": "51318614693",
-    "claimed_at": "2026-12-23T11:17:21.542935+00:00"
-  },
+  "head": "dpY1yGWj",
+  "inflight": null,
   "receipts": [
     {
       "id": "PwnyBqmA",
@@ -288,6 +283,11 @@
     {
       "id": "Pmv3Jpld",
       "status": "SKIPPED_NOT_LATEST"
+    },
+    {
+      "id": "dpY1yGWj",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224528381571"
     }
   ]
 }
