@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104434,
-  "pending": [
-    {
-      "id": 104434,
-      "source_post_url": "https://t.me/jirum/104434",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HF3Xu3G",
-      "source_text": "9,700원 ☆특가\n양념 칼집 돼지 왕구이 1kg\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HF3Xu3G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T18:14:46+00:00",
-      "title": "9,700원 ☆특가",
-      "sale_price_krw": 9700
-    }
-  ],
-  "in_flight": {
-    "id": 104434,
-    "status": "CLAIMED",
-    "run_id": "51404271168",
-    "at": "2026-12-23T18:16:25.092377+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5115,6 +5100,16 @@
       "vendor_item_id": "85762364396",
       "at": "2026-12-23T17:35:20.259183+00:00",
       "run_id": "51395848192"
+    },
+    "104434": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%96%91%EB%85%90-%EC%B9%BC%EC%A7%91-%EB%8F%BC%EC%A7%80-%EC%99%95%EA%B5%AC%EC%9D%B4-1kg-1%EA%B0%9C-20%ED%95%A0%EC%9D%B8-A3omxE1A?from=write",
+      "posted_at_utc": "2026-12-23T18:14:46+00:00",
+      "product_id": "8349038065",
+      "item_id": "24118498612",
+      "vendor_item_id": "91137717168",
+      "at": "2026-12-23T18:16:46.074959+00:00",
+      "run_id": "51404271168"
     }
   },
   "skipped_non_coupang": 5176,
