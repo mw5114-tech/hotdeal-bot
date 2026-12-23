@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104310,
-  "pending": [
-    {
-      "id": 104310,
-      "source_post_url": "https://t.me/jirum/104310",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Kh2cLxL",
-      "source_text": "15,630원 ☆특가\n제스프리 썬골드키위 1.5kg (개당 110g내외 14입)\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Kh2cLxL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T09:03:40+00:00",
-      "title": "15,630원 ☆특가",
-      "sale_price_krw": 15630,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/p3ElwDaMyij1Xw3-ycgrBTFqEXIsN532fWrEz7bQMpdhthLqhNgfSCchv60xUBWpRCubJxU-pBFE6CMkmVEzrLu56wMxKH8F2B9aGnZ8GUCIR2XQlgaWB6FWbBamwzlSx9hyrIA5SH0R5Mp9VPOfGltNri8xGlmRONRM2UP-DX9jhdsJgPS43_W3Me5uXSUk6vFT2opZKNF9_JVAjgd4a50uGjBV9ELFxTvLSMxRVO6eZ3xs3meypjEH02ONbG00OQlTT-n7bNBQ5sAGXolq3rWANtnp2woDITEYY2p_xFzM8wE-XfmIgyjSePU_MCn3Hg6nS1EkghygqSC_22FjIA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7607,6 +7595,13 @@
       "source_post_url": "https://t.me/jirum/104308",
       "source_title": "19,460원 ☆특가",
       "at": "2026-12-23T09:04:40.825539+00:00",
+      "attempts": 1
+    },
+    "104310": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104310",
+      "source_title": "15,630원 ☆특가",
+      "at": "2026-12-23T09:04:43.037116+00:00",
       "attempts": 1
     }
   },
