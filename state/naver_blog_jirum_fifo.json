@@ -3,16 +3,6 @@
   "last_scanned_id": 104352,
   "pending": [
     {
-      "id": 104349,
-      "source_message_id": 104349,
-      "source_post_url": "https://t.me/jirum/104349",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VKSGqjX",
-      "title": "107,890원 ☆특가",
-      "source_text": "107,890원 ☆특가\nLogitech 로지텍 MX Master 4 무선 블루투스 마우스\n[뽐뿌/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VKSGqjX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 107890,
-      "posted_at_utc": "2026-12-23T10:44:26+00:00"
-    },
-    {
       "id": 104350,
       "source_message_id": 104350,
       "source_post_url": "https://t.me/jirum/104350",
@@ -2402,6 +2392,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-23T10:45:28.388471+00:00"
+    },
+    "104349": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T10:45:31.908173+00:00"
     }
   },
   "in_flight": null,
