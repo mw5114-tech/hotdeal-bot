@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104337,
-  "pending": [
-    {
-      "id": 104335,
-      "source_post_url": "https://t.me/jirum/104335",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gTDoFgK",
-      "source_text": "11,880원 ☆특가\n한끼통살 오븐 순살 닭다리 12개\n[뽐뿌/CJ더마켓]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gTDoFgK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-23T10:09:36+00:00",
-      "title": "11,880원 ☆특가",
-      "sale_price_krw": 11880,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/vBFyOaN2B2L65-IsvQv0QFe5WiW7pvnqlgfW-JE05cpvbWjl4q_q0QfgBormEi4a2CWL2fESzxduY3wDT7jVnRS0QR45sn6LxTZaJoWYWTyW3Bs8Sb4wbYz2I4Pbxd6szkj5hYYWFtp9ROs1HuZ8m2M5DOBbLjgN-T_yvz0vlToKEyYoLkQm4WzbiAatl2MtyHVdG5d867Z_WKkUcvcKET1sBiDy-S-eagDGTfVU7GyRkUObagYP89EMZtHayTzuC1eu66BTIaIc92DEUQn7hskMelBTJHkVFGup4EKzq_vw-8SHmewmrQ5_hjqd8CNa--DzqgWqxJQzxYEqzc2dpA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -7679,6 +7667,13 @@
       "source_post_url": "https://t.me/jirum/104334",
       "source_title": "4,900원 ☆특가",
       "at": "2026-12-23T10:10:30.998054+00:00",
+      "attempts": 1
+    },
+    "104335": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104335",
+      "source_title": "11,880원 ☆특가",
+      "at": "2026-12-23T10:10:38.759844+00:00",
       "attempts": 1
     }
   },
