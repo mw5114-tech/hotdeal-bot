@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104242,
-  "pending": [
-    {
-      "id": 104242,
-      "source_message_id": 104242,
-      "source_post_url": "https://t.me/jirum/104242",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fbx7qvj",
-      "title": "31,010원 ☆특가",
-      "source_text": "31,010원 ☆특가\n사조 참치 안심따개 100g 12+12 총 24캔 31010원 무배\n[어미새/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fbx7qvj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 31010,
-      "posted_at_utc": "2026-12-23T07:00:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2148,6 +2137,11 @@
     "104227": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-23T07:01:31.125730+00:00"
+    },
+    "104242": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T07:01:40.971849+00:00"
     }
   },
   "in_flight": null,
