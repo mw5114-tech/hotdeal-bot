@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104280,
+  "last_scanned_id": 104282,
   "pending": [],
   "in_flight": null,
   "published": {
@@ -4912,7 +4912,7 @@
       "run_id": "51278212617"
     }
   },
-  "skipped_non_coupang": 5094,
+  "skipped_non_coupang": 5095,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -7515,6 +7515,12 @@
       "source_title": "13,400원 ☆특가",
       "at": "2026-12-23T07:35:55.848924+00:00",
       "attempts": 1
+    },
+    "104281": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104281",
+      "source_title": "23,810원 ☆특가",
+      "at": "2026-12-23T07:41:31.338851+00:00"
     }
   },
   "single_test_repost_20261103": {
