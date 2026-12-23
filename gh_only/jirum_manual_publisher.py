@@ -201,6 +201,15 @@ def board_label_visible(content: str, board_label: str) -> bool:
     return bool(label and label in norm(content))
 
 
+def wait_for_restored_board(page) -> None:
+    """Wait for the editor to populate the unique exact board option."""
+    page.wait_for_function("""label => {
+      const boards = document.querySelectorAll("select");
+      return boards.length === 1 &&
+        Array.from(boards[0].options).filter(o => o.textContent.trim() === label).length === 1;
+    }""", arg=RESTORED_BOARD, timeout=15000)
+
+
 def restored_board_href_matches(href: str | None) -> bool:
     """Verify the actual post breadcrumb's stable board ID across label renames."""
     if not isinstance(href, str) or not href:
@@ -413,6 +422,8 @@ def publish_one(article: dict, state_secret: str | None = None,
                     page, target, prefix, result, timeout_error=PlaywrightTimeout
                 )
                 result["failure_stage"] = "SELECT_BOARD"
+                if target == RESTORED_CAFE + "/posts/new":
+                    wait_for_restored_board(page)
                 board = page.locator("select")
                 if board.count() != 1:
                     raise RuntimeError("BOARD_NOT_UNIQUE")

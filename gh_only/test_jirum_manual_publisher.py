@@ -106,6 +106,16 @@ class RestoredCafeTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError,"BOARD_LABEL_UNVERIFIED"):
                     restored_board_label()
 
+    def test_restored_board_waits_for_exact_option_before_selection(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import wait_for_restored_board
+        page = Mock()
+        wait_for_restored_board(page)
+        page.wait_for_function.assert_called_once()
+        self.assertEqual(page.wait_for_function.call_args.kwargs,
+                         {"arg": "🔥 할인정보", "timeout": 15000})
+        self.assertIn("boards[0].options", page.wait_for_function.call_args.args[0])
+
     def test_restored_board_verifies_breadcrumb_id_not_sidebar_or_cafe_name(self):
         from unittest.mock import Mock
         from gh_only.jirum_manual_publisher import restored_published_board_verified

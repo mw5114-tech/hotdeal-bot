@@ -29,6 +29,7 @@ jobs:
           import os, json
           from urllib.parse import urlsplit
           from gh_only.daangn_editor_probe import parse_daangn_storage_state
+          from gh_only.jirum_manual_publisher import wait_for_restored_board
           from playwright.sync_api import sync_playwright
           raw = os.environ.get("DAANGN_CAFE_STORAGE_STATE_JSON", "")
           if not raw:
@@ -47,7 +48,8 @@ jobs:
                       ctx=browser.new_context(storage_state=state,locale="ko-KR")
                       page=ctx.new_page()
                       response=page.goto(target,wait_until="domcontentloaded",timeout=25000)
-                      page.wait_for_timeout(1600)
+                      wait_for_restored_board(page)
+                      page.locator("div.ProseMirror[contenteditable=true]").wait_for(state="visible", timeout=15000)
                       selections=page.locator("select")
                       board=False
                       boards=[]
@@ -68,4 +70,5 @@ jobs:
           except Exception as exc:
               print("DAANGN_NEW_CAFE_BROWSER_CHECK_FAILED_NO_PUBLISH "+
                     type(exc).__name__)
+              raise SystemExit(1) from None
           PY

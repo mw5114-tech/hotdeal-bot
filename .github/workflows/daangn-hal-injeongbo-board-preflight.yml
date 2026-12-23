@@ -33,6 +33,7 @@ jobs:
           import json, os, re
           from playwright.sync_api import sync_playwright
           from gh_only.daangn_editor_probe import parse_daangn_storage_state
+          from gh_only.jirum_manual_publisher import wait_for_restored_board
           state = parse_daangn_storage_state(os.environ["DAANGN_CAFE_STORAGE_STATE_JSON"])
           url = "https://cafe.daangn.com/hal-injeongbo-h/posts/new"
           with sync_playwright() as play:
@@ -40,7 +41,8 @@ jobs:
               try:
                   page = browser.new_context(storage_state=state, locale="ko-KR").new_page()
                   response = page.goto(url, wait_until="domcontentloaded", timeout=30000)
-                  page.wait_for_timeout(2200)
+                  wait_for_restored_board(page)
+                  page.locator("div.ProseMirror[contenteditable=true]").wait_for(state="visible", timeout=15000)
                   print("HALIN_EDITOR_STATUS", response.status if response else None)
                   assert response and response.status == 200 and page.url.split("?")[0] == url
                   board = page.locator("select")
