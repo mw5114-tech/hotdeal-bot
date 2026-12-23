@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104370,
-  "pending": [
-    {
-      "id": 104369,
-      "source_post_url": "https://t.me/jirum/104369",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aoN59iD",
-      "source_text": "631,120원 ☆특가\n삼성전자 그랑데 드럼 세탁기 19kg 방문설치\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aoN59iD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T11:18:48+00:00",
-      "title": "631,120원 ☆특가",
-      "sale_price_krw": 631120,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/AEUYYCV_RXx_-MBghcEnituejWXWCazpznkr8RmY4CmVLc4m8kQp_MNpo2tjx1K2DtGLemwU01NL693xzpxzRCSLHRpZGEdlujDfx0vn4mI9VTHZl0U5rSs3pIw0wMTsnXBcNYzFjSEHGeRaQHYe0bRYhzxLuPJi1n03JLBE2sSI5JJdAglppP5dInZa2Syxj-SxdefmsUVTnsurEYpK_rvxJxMf6sGqr6FWndc8f6DR0iAc6XaNC0KIZAJLpwVLgQUt11ZUrZBHZCZr7sGQ80TYYfjTp-NMfCz8WAoQbE0d2US5p9669k6bxo8nFUL5jZ-5XeO0GRecoOuBcr4GCQ.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104369,
-    "status": "CLAIMED",
-    "run_id": "51319262116",
-    "at": "2026-12-23T11:20:12.741659+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4977,6 +4960,16 @@
       "vendor_item_id": "94924434599",
       "at": "2026-12-23T11:12:56.971209+00:00",
       "run_id": "51317932251"
+    },
+    "104369": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B7%B8%EB%9E%91%EB%8D%B0-%EB%93%9C%EB%9F%BC-%EC%84%B8%ED%83%81%EA%B8%B0-19kg-%EB%B0%A9%EB%AC%B8%EC%84%A4%EC%B9%98-WF19T6000-25%ED%95%A0%EC%9D%B8-AqqY51lA?from=write",
+      "posted_at_utc": "2026-12-23T11:18:48+00:00",
+      "product_id": "1722408595",
+      "item_id": "2931609886",
+      "vendor_item_id": "70920207939",
+      "at": "2026-12-23T11:20:33.123525+00:00",
+      "run_id": "51319262116"
     }
   },
   "skipped_non_coupang": 5143,
