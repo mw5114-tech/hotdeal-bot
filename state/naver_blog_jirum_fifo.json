@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104252,
-  "pending": [
-    {
-      "id": 104252,
-      "source_message_id": 104252,
-      "source_post_url": "https://t.me/jirum/104252",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZCcQwMZ",
-      "title": "6,880원 ☆특가",
-      "source_text": "6,880원 ☆특가\n유한락스 후로랄, 1L, 3개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZCcQwMZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6880,
-      "posted_at_utc": "2026-12-23T07:05:44+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -685,6 +674,10 @@
     "104223": {
       "url": "https://blog.naver.com/mw5114/224527804907",
       "at": "2026-12-23T03:53:29.639243+00:00"
+    },
+    "104252": {
+      "url": "https://blog.naver.com/mw5114/224528081699",
+      "at": "2026-12-23T07:08:48.132162+00:00"
     }
   },
   "skipped": {
@@ -2175,12 +2168,7 @@
       "at": "2026-12-23T07:07:20.865637+00:00"
     }
   },
-  "in_flight": {
-    "id": 104252,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51272513019",
-    "at": "2026-12-23T07:08:01.103823+00:00"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
