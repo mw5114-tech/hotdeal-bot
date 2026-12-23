@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104292,
-  "pending": [
-    {
-      "id": 104292,
-      "source_post_url": "https://t.me/jirum/104292",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dVd9yFR",
-      "source_text": "10,300원 ☆특가\n퍼실 뉴 디스크 라벤더 플러스 캡슐세제, 26개입\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dVd9yFR\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T08:10:25+00:00",
-      "title": "10,300원 ☆특가",
-      "sale_price_krw": 10300,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/FeveWJnkuXGx9fJz89CKETv6SvukWflWZnO6tDZklIw82hEPeV-4swj2cVErFx8gCpsg6SP35NYZtXo0XZ3Udnsw8uH3iOaGyzRTfFF7obGps4pgOOVYjhzlYijr2vUFHX6JWZpnZY3gALjhte1qKUgb83YGATsn_-AuWWq_TCxRo_hAaQvGk9E96WjZGFNTeVGd0r3HD4EYq_nS1ObGLbCaRuil6xyWgSInlO1k-gfLEO7hRQ0FXBZd3tY7USxrDD6wbTUl6-zKFxZ2iUPnqpSgfsT55TAe_oz-RGgLEyqsGZWDuh0J_s8P8wgvvOjisDS7wnZvtErIVz_XBmPNcA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104292,
-    "status": "CLAIMED",
-    "run_id": "51283616217",
-    "at": "2026-12-23T08:12:02.032408+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4937,6 +4920,16 @@
       "vendor_item_id": "94207182194",
       "at": "2026-12-23T08:08:45.084844+00:00",
       "run_id": "51282709959"
+    },
+    "104292": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%8D%BC%EC%8B%A4-%EB%89%B4-%EB%94%94%EC%8A%A4%ED%81%AC-%EB%9D%BC%EB%B2%A4%EB%8D%94-%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%BA%A1%EC%8A%90%EC%84%B8%EC%A0%9C-26%EA%B0%9C%EC%9E%85-1%EA%B0%9C-30%ED%95%A0%EC%9D%B8-dDW35gkP?from=write",
+      "posted_at_utc": "2026-12-23T08:10:25+00:00",
+      "product_id": "8017545584",
+      "item_id": "22394137594",
+      "vendor_item_id": "95431722464",
+      "at": "2026-12-23T08:12:20.890423+00:00",
+      "run_id": "51283616217"
     }
   },
   "skipped_non_coupang": 5098,
