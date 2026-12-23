@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104447,
-  "pending": [
-    {
-      "id": 104447,
-      "source_message_id": 104447,
-      "source_post_url": "https://t.me/jirum/104447",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xgmqYGk",
-      "title": "8,340원 ☆특가",
-      "source_text": "8,340원 ☆특가\n밀크바오밥 바디워시 화이트머스크향, 1L, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xgmqYGk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8340,
-      "posted_at_utc": "2026-12-23T23:14:47+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -869,6 +858,12 @@
       "at": "2026-12-23T23:14:44.775003+00:00",
       "product_id": "6669022182",
       "item_id": "29023059810"
+    },
+    "104447": {
+      "url": "https://blog.naver.com/mw5114/224528844830",
+      "at": "2026-12-23T23:16:39.689081+00:00",
+      "product_id": "181699807",
+      "item_id": "520561494"
     }
   },
   "skipped": {
@@ -2663,14 +2658,7 @@
       "at": "2026-12-23T21:57:12.885106+00:00"
     }
   },
-  "in_flight": {
-    "id": 104447,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51461459786",
-    "at": "2026-12-23T23:15:52.360367+00:00",
-    "product_id": "181699807",
-    "item_id": "520561494"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
