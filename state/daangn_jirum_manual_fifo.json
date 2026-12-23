@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104382,
-  "pending": [
-    {
-      "id": 104382,
-      "source_post_url": "https://t.me/jirum/104382",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/C6ntq6U",
-      "source_text": "6,900원 ☆특가\n스테온 남성 빅사이즈 수면양말 3P\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/C6ntq6U\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T12:25:35+00:00",
-      "title": "6,900원 ☆특가",
-      "sale_price_krw": 6900,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/OSk5rrRFllJ8sQKCCc9d3JUjRyRtyki_dIe01kqzVvZK2BrmO7CLsUuIqb6-ielLF908w04ZASc7L7PTJvTNQVauwcdVqD85R9F_YlKT9jrlphzWYeUZNfVbiy18VNcsx1WXl6EZ0qaCj0rXvk5iB8z4CTef1Cc2HumqMn4zPUX12zGT9AVa0JVB_RubTCCNEV-SnRNy_LY-wbaNXe2LkZ9bfZv8v1Rlv8_Rbb-jO7L3EgiWEsW_K7j3-5cKQOmSHPRzewfEuwJHDjF8F-o-chgJqNM5oysOyOFZVPAJieXZfrN07r1HWZbIy88LyXXvBwD2IxTqbj3hcMenNqA85Q.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104382,
-    "status": "CLAIMED",
-    "run_id": "51331892353",
-    "at": "2026-12-23T12:27:16.816660+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4987,6 +4970,16 @@
       "vendor_item_id": "70920207939",
       "at": "2026-12-23T11:20:33.123525+00:00",
       "run_id": "51319262116"
+    },
+    "104382": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%8A%A4%ED%85%8C%EC%98%A8-%EB%82%A8%EC%84%B1-%EB%B9%85%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%88%98%EB%A9%B4%EC%96%91%EB%A7%90-AL1Q7ayP?from=write",
+      "posted_at_utc": "2026-12-23T12:25:35+00:00",
+      "product_id": "9732669915",
+      "item_id": "29125125419",
+      "vendor_item_id": "96049321342",
+      "at": "2026-12-23T12:27:36.788878+00:00",
+      "run_id": "51331892353"
     }
   },
   "skipped_non_coupang": 5151,
