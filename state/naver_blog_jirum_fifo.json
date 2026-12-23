@@ -3,16 +3,6 @@
   "last_scanned_id": 104340,
   "pending": [
     {
-      "id": 104338,
-      "source_message_id": 104338,
-      "source_post_url": "https://t.me/jirum/104338",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZxBFDNt",
-      "title": "68,340원 ☆특가",
-      "source_text": "68,340원 ☆특가\n네파 남녀 스탠넥 경량 다운자켓\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZxBFDNt\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 68340,
-      "posted_at_utc": "2026-12-23T10:10:25+00:00"
-    },
-    {
       "id": 104339,
       "source_message_id": 104339,
       "source_post_url": "https://t.me/jirum/104339",
@@ -2361,6 +2351,11 @@
     "104340": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-23T10:11:42.992301+00:00"
+    },
+    "104338": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-23T10:11:55.476859+00:00"
     }
   },
   "in_flight": null,
