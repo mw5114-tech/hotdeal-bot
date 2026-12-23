@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104422,
-  "pending": [
-    {
-      "id": 104422,
-      "source_message_id": 104422,
-      "source_post_url": "https://t.me/jirum/104422",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RAXkQrK",
-      "title": "14,320원 ☆특가",
-      "source_text": "14,320원 ☆특가\n양지뜨레 1등급 계란으로 만든 반숙란 1000g, 20구, 2개\n[쿠팡] (23.7% 할인)\n📌 가격 현황\n- 정상가: 18,770원\n- 할인: 4,450원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RAXkQrK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14320,
-      "posted_at_utc": "2026-12-23T15:52:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -797,6 +786,12 @@
       "at": "2026-12-23T15:27:45.247989+00:00",
       "product_id": "7138286338",
       "item_id": "29079981176"
+    },
+    "104422": {
+      "url": "https://blog.naver.com/mw5114/224528664592",
+      "at": "2026-12-23T15:55:07.892184+00:00",
+      "product_id": "7025812951",
+      "item_id": "19597835866"
     }
   },
   "skipped": {
@@ -2573,14 +2568,7 @@
       "at": "2026-12-23T15:28:53.544480+00:00"
     }
   },
-  "in_flight": {
-    "id": 104422,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51374377201",
-    "at": "2026-12-23T15:54:18.369532+00:00",
-    "product_id": "7025812951",
-    "item_id": "19597835866"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
