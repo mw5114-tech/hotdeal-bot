@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104138,
-  "pending": [
-    {
-      "id": 104137,
-      "source_post_url": "https://t.me/jirum/104137",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W7kkGSi",
-      "source_text": "4,110원 ☆특가\n하인즈 버거소스, 418g, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W7kkGSi\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T00:29:28+00:00",
-      "title": "4,110원 ☆특가",
-      "sale_price_krw": 4110,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/sMJevWHAB_XD3C6DHMuyLoNdZDzsxDviDHjldX1wVr8nUyFJEPycLysQWpbOzp2EXfkv8DgAVsqja_gsUeZZpmemoLTy-ZEyKfDx8-lXwqUn1w8tybLlwmv7__K2hcxuDHIfCbQJkz2I5LpVKmwZauY-9RJ4_PCYGsKWrF4WoIbLnyBYvLmtySGthNlBbQkUfAaCZa9NWF3YHjIDNd-uaViHFHbQt_uNEG5dtN6RMIJ2nyc-xhtPh6hRnjG4JlZMS7imvXhJdhjT0WkEqTCFocjJ6_WGWwRvoER2MZEF-2Ul6Z1k4xyEBnUeD7dEe9Uyzkgm-dYgwvXdR5rKaOADLw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104137,
-    "status": "CLAIMED",
-    "run_id": "51208701627",
-    "at": "2026-12-23T00:31:14.589603+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -4656,6 +4639,16 @@
       "item_id": "5403664468",
       "vendor_item_id": "72703640560",
       "at": "2026-12-23T00:31:00.391098+00:00",
+      "run_id": "51208701627"
+    },
+    "104137": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%ED%95%98%EC%9D%B8%EC%A6%88-%EB%B2%84%EA%B1%B0%EC%86%8C%EC%8A%A4-418g-1%EA%B0%9C-25%ED%95%A0%EC%9D%B8-PwnGM0kA?from=write",
+      "posted_at_utc": "2026-12-23T00:29:28+00:00",
+      "product_id": "5018748027",
+      "item_id": "21487681508",
+      "vendor_item_id": "88541756806",
+      "at": "2026-12-23T00:31:32.594659+00:00",
       "run_id": "51208701627"
     }
   },
