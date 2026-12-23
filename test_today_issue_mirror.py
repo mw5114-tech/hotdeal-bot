@@ -20,6 +20,131 @@ class MemoryIssueStore(m.Store):
         self.data=state
 
 
+class CheckpointRecoveryTests(unittest.TestCase):
+    URL = "https://blog.naver.com/mw5114/123456789"
+    ID = "NewA1234"
+    HEAD = "Head1234"
+
+    @staticmethod
+    def fail_http(code=409):
+        from urllib.error import HTTPError
+        return HTTPError("https://api.github.com/example", code, "test", {}, None)
+
+    def claimed_store(self):
+        store = MemoryIssueStore()
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "12345"}):
+            store.claim(self.ID, self.HEAD)
+        return store
+
+    def test_claim_retries_conflict_and_lost_response_without_second_claim(self):
+        store = MemoryIssueStore()
+        original = store.write
+        calls = []
+
+        def write(state, sha, message):
+            calls.append(message)
+            if len(calls) == 1:
+                raise self.fail_http()
+            original(state, sha, message)
+            raise TimeoutError("lost response")
+
+        with patch.dict(os.environ, {"GITHUB_RUN_ID": "12345"}), \
+             patch.object(store, "write", side_effect=write), \
+             patch.object(m.time, "sleep"):
+            claim = store.claim(self.ID, self.HEAD)
+        self.assertEqual(store.data["inflight"], claim)
+        self.assertEqual(len(calls), 2)
+
+    def test_checkpoint_retries_conflict_and_lost_response_exactly_once(self):
+        store = self.claimed_store()
+        original = store.write
+        calls = []
+
+        def write(state, sha, message):
+            calls.append(message)
+            if len(calls) == 1:
+                raise self.fail_http()
+            original(state, sha, message)
+            raise TimeoutError("lost response")
+
+        with patch.object(store, "write", side_effect=write), \
+             patch.object(m.time, "sleep"):
+            store.advance(self.ID, self.HEAD, url=self.URL)
+        self.assertEqual(store.data["head"], self.ID)
+        self.assertIsNone(store.data["inflight"])
+        self.assertEqual(store.data["receipts"], [{"id": self.ID, "status": "PUBLISHED", "url": self.URL}])
+        self.assertEqual(len(calls), 2)
+        with self.assertRaisesRegex(RuntimeError, "ISSUE_STATE_HEAD_CHANGED"):
+            store.advance(self.ID, self.HEAD, url=self.URL + "1")
+
+    def test_checkpoint_does_not_retry_unrelated_state_or_permission_error(self):
+        store = self.claimed_store()
+        with patch.object(store, "write", side_effect=self.fail_http(401)) as write, \
+             patch.object(m.time, "sleep") as sleep:
+            with self.assertRaises(m.error.HTTPError):
+                store.advance(self.ID, self.HEAD, url=self.URL)
+            write.assert_called_once()
+            sleep.assert_not_called()
+        self.assertIsNotNone(store.data["inflight"])
+
+    def test_confirmed_receipt_survives_checkpoint_failure_and_recovers_without_publish(self):
+        store = MemoryIssueStore()
+        original_write = store.write
+        attempts = []
+
+        def confirmed_publish(browser, article, claim, **kwargs):
+            claim()
+            return self.URL
+
+        def write(state, sha, message):
+            if "checkpoint today issue" in message:
+                attempts.append(message)
+                raise self.fail_http(503)
+            original_write(state, sha, message)
+
+        with TemporaryDirectory() as folder, \
+             patch.dict(os.environ, {"GITHUB_RUN_ID": "12345", "ISSUE_RECEIPT_DIR": folder}), \
+             patch.object(m, "publish_article", side_effect=confirmed_publish) as publish, \
+             patch.object(m.time, "sleep"):
+            with patch.object(store, "write", side_effect=write):
+                with self.assertRaises(m.error.HTTPError):
+                    m.publish_and_checkpoint(store, None, {"title": "test"}, self.ID, self.HEAD)
+            self.assertEqual(len(attempts), len(m.STATE_RETRY_DELAYS))
+            publish.assert_called_once()
+            self.assertTrue((Path(folder) / (self.ID + ".json")).is_file())
+            self.assertIsNotNone(store.data["inflight"])
+            self.assertEqual(store.data["receipts"], [])
+            # Recover using the confirmed artifact after the transient outage ends.
+            self.assertTrue(m.recover_confirmed_receipt(store, store.data, folder))
+            publish.assert_called_once()
+            self.assertEqual(store.data["head"], self.ID)
+            self.assertIsNone(store.data["inflight"])
+            self.assertEqual(store.data["receipts"], [{"id": self.ID, "status": "PUBLISHED", "url": self.URL}])
+            self.assertFalse(m.recover_confirmed_receipt(store, store.data, folder))
+
+    def test_missing_or_mismatched_receipt_never_clears_claim(self):
+        store = self.claimed_store()
+        original_state, _ = store.read()
+        with TemporaryDirectory() as folder, \
+             patch.dict(os.environ, {"ISSUE_RECEIPT_DIR": folder}):
+            with self.assertRaisesRegex(RuntimeError, "MANUAL_REVIEW"):
+                m.recover_confirmed_receipt(store, store.data, folder)
+            m.record_confirmed_receipt({**store.data["inflight"], "run_id": "999"}, self.URL)
+            with self.assertRaisesRegex(RuntimeError, "MANUAL_REVIEW"):
+                m.recover_confirmed_receipt(store, store.data, folder)
+            self.assertEqual(store.data, original_state)
+
+    def test_receipt_run_id_is_read_only(self):
+        store = self.claimed_store()
+        with TemporaryDirectory() as folder, \
+             patch.dict(os.environ, {"GITHUB_OUTPUT": str(Path(folder) / "output"),
+                                    "GITHUB_RUN_ID": "67890"}), \
+             patch.object(store, "write") as write:
+            m.receipt_run_id(store)
+            self.assertEqual((Path(folder) / "output").read_text(), "run_id=12345\n")
+            write.assert_not_called()
+
+
 class LogicTests(unittest.TestCase):
     def test_kst_publication_freshness(self):
         now=datetime(2026,12,18,9,30,tzinfo=timezone.utc)

@@ -44,6 +44,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      actions: read
     # Same Naver publishing lock and daily quota as the existing hotdeal writer.
     concurrency:
       group: naver-blog-jirum-state-and-publisher
@@ -52,6 +53,8 @@ jobs:
       GH_STATE_TOKEN: ${{ github.token }}
       NAVER_BLOG_STORAGE_STATE_JSON: ${{ inputs.mode == 'publish' && secrets.NAVER_BLOG_STORAGE_STATE_JSON || '' }}
       ISSUE_MODE: ${{ inputs.mode }}
+      ISSUE_RECEIPT_DIR: today-issue-receipts
+      ISSUE_RECOVERY_DIR: today-issue-recovery
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,5 +66,26 @@ jobs:
       - run: |
           python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
           python -m playwright install --with-deps --only-shell chromium
+      - name: Find previous run with an unfinished claim
+        if: inputs.mode == 'publish'
+        id: prior_claim
+        run: python -m gh_only.today_issue_mirror receipt-run
+      - name: Restore confirmed publication evidence from previous run
+        if: inputs.mode == 'publish' && steps.prior_claim.outputs.run_id != ''
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: today-issue-confirmed-${{ steps.prior_claim.outputs.run_id }}
+          run-id: ${{ steps.prior_claim.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: today-issue-recovery
       - name: Mirror new public issues only
         run: python -m gh_only.today_issue_mirror "$ISSUE_MODE"
+      - name: Preserve confirmed receipts even when state checkpoint fails
+        if: always() && inputs.mode == 'publish'
+        uses: actions/upload-artifact@v4
+        with:
+          name: today-issue-confirmed-${{ github.run_id }}
+          path: today-issue-receipts/*.json
+          if-no-files-found: ignore
+          retention-days: 14

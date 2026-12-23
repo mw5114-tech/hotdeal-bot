@@ -14,9 +14,10 @@ import json
 import os
 import re
 import tempfile
+import time
 from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
-from urllib import request
+from urllib import error, request
 from urllib.parse import unquote, urljoin, urlsplit
 
 REPO = "mw5114-tech/hotdeal-bot"
@@ -41,6 +42,35 @@ MAX_PAGES = 5
 TEST_MARKER = "manual/today-issue-live-test-20261218-0940-retry3.txt"
 TEST_MESSAGE = "test: mirror latest today issue once 20261218-0940-retry3"
 ID_RE = re.compile(r"^[A-Za-z0-9]{8}$")
+BLOG_RECEIPT_RE = re.compile(r"https://blog\.naver\.com/mw5114/\d{8,18}")
+STATE_RETRY_DELAYS = (0, 1, 2, 4, 8, 15)
+
+
+def retry_state(operation, label):
+    """Retry state I/O only; callers re-read and verify their exact mutation."""
+    for attempt, delay in enumerate(STATE_RETRY_DELAYS, 1):
+        if delay:
+            time.sleep(delay)
+        try:
+            return operation()
+        except (error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError, RuntimeError) as exc:
+            if isinstance(exc, error.HTTPError):
+                retryable = exc.code in (408, 409, 422, 429, 500, 502, 503, 504) or (
+                    exc.code == 403 and exc.headers is not None and (
+                        exc.headers.get("Retry-After") is not None
+                        or exc.headers.get("X-RateLimit-Remaining") == "0"
+                    )
+                )
+                reason = str(exc.code)
+            else:
+                retryable = isinstance(exc, (error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError)) or (
+                    str(exc) == "ISSUE_STATE_WRITE_UNCONFIRMED"
+                )
+                reason = type(exc).__name__
+            if not retryable or attempt == len(STATE_RETRY_DELAYS):
+                raise
+            print(f"ISSUE_STATE_RETRY operation={label} attempt={attempt} reason={reason}", flush=True)
+
 
 
 def post_id(url: str) -> str:
@@ -142,41 +172,59 @@ class Store:
             raise RuntimeError("ISSUE_STATE_WRITE_UNCONFIRMED")
 
     def claim(self, ident, previous_head):
-        state, sha = self.read()
-        if state.get("inflight") or state["head"] != previous_head:
-            raise RuntimeError("ISSUE_SOURCE_ALREADY_CLAIMED_OR_STATE_CHANGED")
-        state["inflight"] = {"id": ident, "previous_head": previous_head,
-                             "run_id": os.getenv("GITHUB_RUN_ID", ""),
-                             "claimed_at": datetime.now(timezone.utc).isoformat()}
-        self.write(state, sha, "state: claim today issue before final publish")
+        claim = {"id": ident, "previous_head": previous_head,
+                 "run_id": os.getenv("GITHUB_RUN_ID", ""),
+                 "claimed_at": datetime.now(timezone.utc).isoformat()}
+
+        def commit_claim():
+            state, sha = self.read()
+            if state["head"] == previous_head and state.get("inflight") == claim:
+                # A prior PUT may have committed while its response was lost.
+                return claim
+            if state.get("inflight") or state["head"] != previous_head:
+                raise RuntimeError("ISSUE_SOURCE_ALREADY_CLAIMED_OR_STATE_CHANGED")
+            state["inflight"] = claim
+            self.write(state, sha, "state: claim today issue before final publish")
+            return claim
+
+        return retry_state(commit_claim, "claim")
 
     def advance(self, ident, previous_head, *, url=None, skipped=False, already_published=False):
-        state, sha = self.read()
-        if state["head"] != previous_head:
-            raise RuntimeError("ISSUE_STATE_HEAD_CHANGED")
-        flight = state.get("inflight")
-        if already_published:
-            if flight is not None or not any(
-                r.get("id") == ident and r.get("status") == "PUBLISHED"
-                for r in state["receipts"]
-            ):
-                raise RuntimeError("ISSUE_EXISTING_RECEIPT_NOT_VERIFIED")
-            state["head"] = ident
-            self.write(state, sha, "state: advance over previously mirrored issue")
-            return
-        if skipped:
-            if flight is not None:
-                raise RuntimeError("ISSUE_CANNOT_SKIP_CLAIMED_POST")
-        elif not flight or flight["id"] != ident or not re.fullmatch(
-                r"https://blog\.naver\.com/mw5114/\d{8,18}", url or ""):
+        if not (skipped or already_published) and not BLOG_RECEIPT_RE.fullmatch(url or ""):
             raise RuntimeError("ISSUE_PUBLISH_RECEIPT_INVALID")
-        state["head"] = ident
-        state["inflight"] = None
-        state["receipts"] = (state["receipts"] + [
-            {"id": ident, "status": "SKIPPED_OTHER_AUTHOR" if skipped else "PUBLISHED",
-             **({"url": url} if url else {})}
-        ])[-200:]
-        self.write(state, sha, "state: checkpoint today issue")
+
+        def commit_advance():
+            state, sha = self.read()
+            flight = state.get("inflight")
+            expected = {"id": ident, "status": "SKIPPED_OTHER_AUTHOR" if skipped else "PUBLISHED",
+                        **({"url": url} if url else {})}
+            if state["head"] == ident and flight is None and (
+                (already_published and published_receipt(state, ident))
+                or expected in state["receipts"]
+            ):
+                # Read-back confirms the same receipt, including its URL.
+                return
+            if state["head"] != previous_head:
+                raise RuntimeError("ISSUE_STATE_HEAD_CHANGED")
+            if already_published:
+                if flight is not None or not published_receipt(state, ident):
+                    raise RuntimeError("ISSUE_EXISTING_RECEIPT_NOT_VERIFIED")
+                state["head"] = ident
+                self.write(state, sha, "state: advance over previously mirrored issue")
+                return
+            if skipped:
+                if flight is not None:
+                    raise RuntimeError("ISSUE_CANNOT_SKIP_CLAIMED_POST")
+            elif not flight or flight["id"] != ident:
+                raise RuntimeError("ISSUE_PUBLISH_RECEIPT_INVALID")
+            if any(r.get("id") == ident for r in state["receipts"]):
+                raise RuntimeError("ISSUE_PUBLISH_RECEIPT_CONFLICT")
+            state["head"] = ident
+            state["inflight"] = None
+            state["receipts"] = (state["receipts"] + [expected])[-200:]
+            self.write(state, sha, "state: checkpoint today issue")
+
+        return retry_state(commit_advance, "checkpoint")
 
     def discard_rows(self, rows, previous_head, status):
         """Advance the source watermark; never delete original café posts.
@@ -207,19 +255,100 @@ class Store:
 
     def finish_latest_test(self, ident, previous_head, url):
         """Do not move the FIFO watermark past older pending issues."""
-        state, sha = self.read()
-        flight = state.get("inflight")
-        if (state["head"] != previous_head or not flight or flight["id"] != ident
-                or not re.fullmatch(r"https://blog\.naver\.com/mw5114/\d{8,18}", url or "")):
+        if not BLOG_RECEIPT_RE.fullmatch(url or ""):
             raise RuntimeError("ISSUE_LIVE_TEST_RECEIPT_INVALID")
-        if any(r.get("id") == ident and r.get("status") == "PUBLISHED"
-               for r in state["receipts"]):
-            raise RuntimeError("ISSUE_LIVE_TEST_ALREADY_PUBLISHED")
-        state["inflight"] = None
-        state["receipts"] = (state["receipts"] + [
-            {"id": ident, "status": "PUBLISHED", "url": url, "latest_test": True}
-        ])[-200:]
-        self.write(state, sha, "state: verified latest issue test receipt")
+        expected = {"id": ident, "status": "PUBLISHED", "url": url, "latest_test": True}
+
+        def commit_test_receipt():
+            state, sha = self.read()
+            flight = state.get("inflight")
+            if state["head"] == previous_head and flight is None and expected in state["receipts"]:
+                return
+            if (state["head"] != previous_head or not flight or flight["id"] != ident):
+                raise RuntimeError("ISSUE_LIVE_TEST_RECEIPT_INVALID")
+            if published_receipt(state, ident):
+                raise RuntimeError("ISSUE_LIVE_TEST_ALREADY_PUBLISHED")
+            state["inflight"] = None
+            state["receipts"] = (state["receipts"] + [expected])[-200:]
+            self.write(state, sha, "state: verified latest issue test receipt")
+
+        return retry_state(commit_test_receipt, "latest_test_checkpoint")
+
+
+def record_confirmed_receipt(claim, url, *, latest_test=False):
+    """Persist confirmation evidence before any GitHub checkpoint request."""
+    if not claim or not ID_RE.fullmatch(claim.get("id", "")) or not BLOG_RECEIPT_RE.fullmatch(url or ""):
+        raise RuntimeError("ISSUE_PUBLISH_RECEIPT_INVALID")
+    print("ISSUE_CONFIRMED_RECEIPT " + json.dumps({
+        "id": claim["id"], "url": url, "run_id": claim.get("run_id", "")
+    }), flush=True)
+    folder = os.getenv("ISSUE_RECEIPT_DIR")
+    if not folder:
+        return
+    payload = {"schema": 1, "claim": claim, "url": url, "latest_test": latest_test}
+    try:
+        path = Path(folder) / (claim["id"] + ".json")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = path.with_suffix(".tmp")
+        temporary.write_text(json.dumps(payload) + "\n", encoding="utf-8")
+        temporary.replace(path)
+    except OSError:
+        # Do not prevent the GitHub checkpoint just because artifact storage failed.
+        print("::warning::ISSUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
+
+
+def recover_confirmed_receipt(store, state, folder):
+    """Recover only an exact prior claim from that run's confirmed receipt."""
+    claim = state.get("inflight")
+    if not claim:
+        return False
+    if not folder or not re.fullmatch(r"\d+", str(claim.get("run_id", ""))):
+        raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    try:
+        path = Path(folder) / (claim["id"] + ".json")
+        if path.stat().st_size > 4096:
+            raise ValueError("receipt too large")
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        if (not isinstance(payload, dict) or payload.get("schema") != 1
+                or payload.get("claim") != claim
+                or type(payload.get("latest_test")) is not bool
+                or not BLOG_RECEIPT_RE.fullmatch(payload.get("url") or "")):
+            raise ValueError("receipt mismatch")
+    except (OSError, ValueError, TypeError):
+        raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW") from None
+    if payload["latest_test"]:
+        store.finish_latest_test(claim["id"], claim["previous_head"], payload["url"])
+    else:
+        store.advance(claim["id"], claim["previous_head"], url=payload["url"])
+    print("ISSUE_RECOVERED_CONFIRMED_RECEIPT " + claim["id"] + " " + payload["url"], flush=True)
+    return True
+
+
+def receipt_run_id(store):
+    """Output the prior run ID for the artifact download; do not write state."""
+    state, _ = retry_state(store.read, "read_recovery_claim")
+    claim = state.get("inflight") or {}
+    run_id = str(claim.get("run_id", ""))
+    if not re.fullmatch(r"\d+", run_id) or run_id == os.getenv("GITHUB_RUN_ID"):
+        run_id = ""
+    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+        output.write("run_id=" + run_id + "\n")
+
+
+def publish_and_checkpoint(store, browser, article, ident, head, *, expected_day=None, latest_test=False):
+    claim = None
+
+    def claim_before_submit():
+        nonlocal claim
+        claim = store.claim(ident, head)
+
+    url = publish_article(browser, article, claim_before_submit, expected_day=expected_day)
+    record_confirmed_receipt(claim, url, latest_test=latest_test)
+    if latest_test:
+        store.finish_latest_test(ident, head, url)
+    else:
+        store.advance(ident, head, url=url)
+    return url
 
 
 BOARD_JS = """() => Array.from(document.querySelectorAll(
@@ -1040,9 +1169,8 @@ def run_newest_issues(store,browser,page,queue,state):
             try:
                 with tempfile.TemporaryDirectory(prefix="today-issue-") as directory:
                     download_images(article,directory)
-                    url=publish_article(browser,article,
-                        lambda: store.claim(row["id"],head),expected_day=day)
-                    store.advance(row["id"],head,url=url)
+                    url=publish_and_checkpoint(store,browser,article,row["id"],head,
+                                               expected_day=day)
                     head=row["id"]
                     print("ISSUE_PUBLISHED "+url)
             except quota.NaverDailyQuotaReached:
@@ -1062,12 +1190,10 @@ def run_newest_issues(store,browser,page,queue,state):
 
 
 def run(mode):
-    from playwright.sync_api import sync_playwright
     store=Store()
-    state,_=store.read()
-    head=state["head"]
-    if state.get("inflight"):
-        raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    if mode=="receipt-run":
+        receipt_run_id(store)
+        return
     if mode=="latest-test" and not authorized_latest_test():
         raise RuntimeError("ISSUE_LIVE_TEST_MARKER_NOT_AUTHORIZED")
     if mode=="publish" and (
@@ -1075,6 +1201,16 @@ def run(mode):
         or os.getenv("GITHUB_REF")!="refs/heads/main" or os.getenv("GITHUB_RUN_ATTEMPT")!="1"
     ):
         raise RuntimeError("ISSUE_PUBLISH_ONLY_EXPLICIT_MAIN_DISPATCH")
+    state,_=retry_state(store.read, "read_initial_state")
+    if state.get("inflight"):
+        if mode!="publish":
+            raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+        recover_confirmed_receipt(store,state,os.getenv("ISSUE_RECOVERY_DIR"))
+        state,_=retry_state(store.read, "read_recovered_state")
+        if state.get("inflight"):
+            raise RuntimeError("ISSUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    head=state["head"]
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as playwright:
         browser=playwright.chromium.launch(headless=True)
         try:
@@ -1094,9 +1230,8 @@ def run(mode):
                     sum(b["kind"]=="image" for b in article["blocks"])))
                 with tempfile.TemporaryDirectory(prefix="today-issue-test-") as directory:
                     download_images(article,directory)
-                    url=publish_article(browser,article,
-                        lambda: store.claim(row["id"],head))
-                    store.finish_latest_test(row["id"],head,url)
+                    url=publish_and_checkpoint(store,browser,article,row["id"],head,
+                                               latest_test=True)
                 print("ISSUE_LIVE_TEST_PUBLISHED "+url)
                 return
             queue=fetch_board(page,head)
@@ -1111,7 +1246,7 @@ def run(mode):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("mode",choices=["check","publish","latest-test"])
+    parser.add_argument("mode",choices=["check","publish","latest-test","receipt-run"])
     args=parser.parse_args()
     try:
         run(args.mode)
