@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104451,
-  "pending": [
-    {
-      "id": 104451,
-      "source_post_url": "https://t.me/jirum/104451",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JBoL98P",
-      "source_text": "7,560원 ☆특가\n코카콜라 오리지널, 900ml, 6개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JBoL98P\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-23T23:33:32+00:00",
-      "title": "7,560원 ☆특가",
-      "sale_price_krw": 7560,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Inp4a1KGqJUtAEo5Kk-Nb5i0vOrKpUj9OsYsT2D4N4Dk-LPWW0lqBs15lXZxG1xAtyP65gmdQgF55duX9hQLholtXIjvDnqrRTzkAx5GmPeFKJYs3hOaKbGWSMPqHJ4JmOrR3NszbVJhnyJLE6WOtHx826DU07ZO6Wc-bC_CS9Ho4901zrK1bPcCrGQQiPJkzesfvBQgls3OrWz0oGvHwnmTtbEU_39Ch9OHovxiOYm6CVK4ohjEIZTxhBtnvzwmjjKsl3Bi9XE4UO5EPdGey41yc2yX-JnDZodHocusFZ2Lc_fEJxmhB2ixdigyPDVbGPwk_ow2QFjj0d2-hudFvw.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104451,
-    "status": "CLAIMED",
-    "run_id": "51464645679",
-    "at": "2026-12-23T23:35:45.841488+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5216,6 +5199,16 @@
       "item_id": "19204401715",
       "vendor_item_id": "4606296347",
       "at": "2026-12-23T23:35:12.521553+00:00",
+      "run_id": "51464645679"
+    },
+    "104451": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-900ml-6%EA%B0%9C-20%ED%95%A0%EC%9D%B8-dJ34XJRj?from=write",
+      "posted_at_utc": "2026-12-23T23:33:32+00:00",
+      "product_id": "8114968257",
+      "item_id": "26429156280",
+      "vendor_item_id": "95726522557",
+      "at": "2026-12-23T23:36:03.360584+00:00",
       "run_id": "51464645679"
     }
   },
