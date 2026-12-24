@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104643,
-  "pending": [
-    {
-      "id": 104643,
-      "source_message_id": 104643,
-      "source_post_url": "https://t.me/jirum/104643",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/deNKnEg",
-      "title": "10,370원 ☆특가",
-      "source_text": "10,370원 ☆특가\n하림 크런치킹 치킨너겟 (냉동), 1kg, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/deNKnEg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10370,
-      "posted_at_utc": "2026-12-24T07:16:54+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1205,6 +1194,12 @@
       "at": "2026-12-24T07:07:51.403110+00:00",
       "product_id": "6536946952",
       "item_id": "18036365132"
+    },
+    "104643": {
+      "url": "https://blog.naver.com/mw5114/224529472768",
+      "at": "2026-12-24T07:18:56.954711+00:00",
+      "product_id": "9708724992",
+      "item_id": "29110414457"
     }
   },
   "skipped": {
@@ -3411,14 +3406,7 @@
       "at": "2026-12-24T06:57:20.572478+00:00"
     }
   },
-  "in_flight": {
-    "id": 104643,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51534428624",
-    "at": "2026-12-24T07:18:07.323267+00:00",
-    "product_id": "9708724992",
-    "item_id": "29110414457"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
