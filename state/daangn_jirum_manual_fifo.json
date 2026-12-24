@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104490,
-  "pending": [
-    {
-      "id": 104490,
-      "source_post_url": "https://t.me/jirum/104490",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/74UK7MK",
-      "source_text": "44,800원 ☆특가\n아워홈 온더고 10팩+김치800g\n[개드립/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/74UK7MK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-24T01:11:38+00:00",
-      "title": "44,800원 ☆특가",
-      "sale_price_krw": 44800,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/uPzjzIeBD_MhVNki5RqepaHyWKKC2aESfaqPxHie6nFsg6VOwoAucH0k5sGTp9KrJoGcONqW69TYB-M6_v5rjPCMjDHyA_TcFelLQyOPE238BjzxARd64NpqH0Gc0i8-DWk_3E4PIHGlHhI507hvqIquMFpUTb-JGalsjDwyyMr2Zb1DdscirWBHMpS4QJfExatS3GzKqXneb-06FASOVMUM0NdBzrDqmo28f2PKtNblXZnVUpFs0T21CRLKNrwOthmLFRk3bkQSdFlsilzoSQKjop5JAEV-PpDO5xOZk816CH6vCyRsLC_2l3F_MikCdGbXljggQFX50tEKm9k_8Q.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8440,6 +8428,13 @@
       "item_id": "18903957057",
       "previous_source_id": "104464",
       "at": "2026-12-24T01:08:48.031914+00:00"
+    },
+    "104490": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104490",
+      "source_title": "44,800원 ☆특가",
+      "at": "2026-12-24T01:13:17.716067+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
