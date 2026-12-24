@@ -3,16 +3,6 @@
   "last_scanned_id": 104712,
   "pending": [
     {
-      "id": 104710,
-      "source_message_id": 104710,
-      "source_post_url": "https://t.me/jirum/104710",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KLQaZad",
-      "title": "18,750원 ☆특가",
-      "source_text": "18,750원 ☆특가\n1++등급 한우육회 150g 2팩\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KLQaZad\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 18750,
-      "posted_at_utc": "2026-12-24T10:12:33+00:00"
-    },
-    {
       "id": 104711,
       "source_message_id": 104711,
       "source_post_url": "https://t.me/jirum/104711",
@@ -3568,6 +3558,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-24T10:19:55.484851+00:00"
+    },
+    "104710": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T10:20:00.098449+00:00"
     }
   },
   "in_flight": null,
