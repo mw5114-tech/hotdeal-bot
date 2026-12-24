@@ -3,17 +3,6 @@
   "last_scanned_id": 104554,
   "pending": [
     {
-      "id": 104542,
-      "source_message_id": 104542,
-      "source_post_url": "https://t.me/jirum/104542",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZHBTHyW",
-      "title": "26,390원 ☆특가",
-      "source_text": "26,390원 ☆특가\n샤오미 미지아 s500 3헤드 전기면도기\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZHBTHyW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26390,
-      "posted_at_utc": "2026-12-24T03:07:39+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104543,
       "source_message_id": 104543,
       "source_post_url": "https://t.me/jirum/104543",
@@ -3101,6 +3090,11 @@
     "104553": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-24T03:12:16.746741+00:00"
+    },
+    "104542": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-24T03:15:27.450299+00:00"
     }
   },
   "in_flight": null,
