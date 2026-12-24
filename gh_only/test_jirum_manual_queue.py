@@ -66,6 +66,42 @@ class FakeStore:
 
 
 class ManualQueueTests(unittest.TestCase):
+    def test_uncertain_submit_records_site_pause_and_does_not_replay_same_option(self):
+        from gh_only.jirum_manual_queue import claim, editor_access_block, archive_abandoned_claim
+        initial, _, _ = ingest(baseline(), [deal(94744), deal(94745)])
+        store = FakeStore(initial)
+        article = {"product_id": "123", "item_id": "456"}
+        claim(store, 94744, "test-submit", article=article)
+        finish(store, 94744, "test-submit", {
+            "status": "PUBLISH_UNCERTAIN_DO_NOT_RETRY", "submit_attempted": True,
+            "submit_observation": {"reason": "DAANGN_SUBMIT_DAILY_LIMIT", "landing": "EDITOR"},
+        })
+        self.assertEqual(store.value["in_flight"]["status"], "REVIEW_REQUIRED")
+        self.assertEqual(editor_access_block(store.value)["reason"], "DAANGN_SUBMIT_DAILY_LIMIT")
+        with patch("gh_only.jirum_manual_queue.claim_writer_finished", return_value=True):
+            self.assertTrue(archive_abandoned_claim(store))
+        self.assertEqual(store.value["skipped_unverifiable"]["94744"]["item_id"], "456")
+        # The identical product remains blocked during the rolling six-hour
+        # ambiguity window, even if a price changed or the pause has elapsed.
+        observed = claim(store, 94745, "test-next", article=article)
+        self.assertEqual(observed["skipped_unverifiable"]["94745"]["status"], "DUPLICATE_PRODUCT_WITHIN_6H")
+        self.assertIsNone(store.value["in_flight"])
+
+    def test_submit_daily_limit_respects_next_korean_day(self):
+        from gh_only.jirum_manual_queue import editor_access_block, publication_pause_seconds
+        detected = datetime(2026, 12, 24, 4, 0, tzinfo=timezone.utc)
+        block = {"reason": "DAANGN_SUBMIT_DAILY_LIMIT", "detected_at": detected.isoformat(),
+                 "source_id": 94744, "http_status": None}
+        s = baseline()
+        s["editor_access_block"] = block
+        self.assertEqual(publication_pause_seconds(block), 11 * 3600 + 1)
+        self.assertIsNotNone(editor_access_block(s, reference=detected + timedelta(hours=10)))
+        self.assertIsNone(editor_access_block(s, reference=detected + timedelta(hours=11, seconds=1)))
+        block["reason"] = "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+        self.assertIsNotNone(editor_access_block(s, reference=detected + timedelta(minutes=14)))
+        self.assertIsNone(editor_access_block(s, reference=detected + timedelta(minutes=15)))
+
+
     def test_product_cooldown_uses_publication_time_exact_option_not_price(self):
         from gh_only.jirum_manual_queue import recent_product_publication
         now = datetime(2026, 12, 23, 12, tzinfo=timezone.utc)

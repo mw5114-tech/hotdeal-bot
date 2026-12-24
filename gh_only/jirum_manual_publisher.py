@@ -6,6 +6,7 @@ submit and does not mutate the queue. It returns verification evidence only.
 from __future__ import annotations
 
 import re
+import time
 from urllib.parse import parse_qs, urljoin, urlsplit
 
 from gh_only.daangn_editor_probe import (
@@ -336,6 +337,270 @@ def _chart_between_product_and_reference(editor) -> bool:
       const follows = (a,b) => !!(a.compareDocumentPosition(b) & 4);
       return follows(product,imgs[1]) && follows(imgs[1],price);
     }"""))
+
+
+SUBMIT_CONFIRM_WAIT_SECONDS = 45
+PUBLISHED_FORMAT_WAIT_SECONDS = 20
+
+
+def published_post_url(url: str, prefix: str) -> str | None:
+    """Never confuse the editor, board/feed, or another cafe with a published post."""
+    try:
+        dest = urlsplit(url)
+        slug = dest.path.removeprefix(prefix)
+        if (dest.scheme == "https" and dest.netloc == "cafe.daangn.com"
+                and dest.path.startswith(prefix) and slug
+                and "/" not in slug and slug not in ("new", "edit", "search")):
+            return url
+    except (TypeError, ValueError):
+        pass
+    return None
+
+
+def classify_submit_message(message: str) -> str | None:
+    """Allowlisted reasons only: never record raw UI text, response bodies or tokens."""
+    if not isinstance(message, str):
+        return None
+    value = " ".join(message.lower().split())[:1000]
+    compact = re.sub(r"\s+", "", value)
+    if (re.search(r"(하루|일일|오늘|1일|24시간).{0,35}(제한|초과|최대|까지만|쓸수|작성할수|등록할수)", compact)
+            or re.search(r"daily[ _-](?:limit|quota)", value)):
+        return "DAANGN_SUBMIT_DAILY_LIMIT"
+    if (re.search(r"(너무많은요청|요청횟수.{0,15}(초과|제한)|잠시후다시시도|연속.{0,12}(작성|등록).{0,15}제한)", compact)
+            or re.search(r"rate[ _-]limit|too[ _-]many[ _-]requests", value)):
+        return "DAANGN_SUBMIT_RATE_LIMITED"
+    if (re.search(r"(로그인.{0,12}(필요|해주세요|해주시|다시)|세션.{0,10}만료)", compact)
+            or "unauthenticated" in value or "unauthorized" in value or "authentication required" in value):
+        return "DAANGN_SUBMIT_AUTH_REQUIRED"
+    if (re.search(r"(작성|글쓰기|게시글|게시물|계정|이용).{0,20}(권한이없|권한이필요|제한되|제한중|정지|차단|금지|할수없)", compact)
+            or re.search(r"permission[ _-]denied|access[ _-]denied|forbidden", value)):
+        return "DAANGN_SUBMIT_ACCESS_RESTRICTED"
+    if (re.search(r"(작성|등록|게시|저장|요청|처리).{0,20}(실패|오류)|오류가발생|문제가발생", compact)
+            or "internal server error" in value or "failed to publish" in value):
+        return "DAANGN_SUBMIT_REJECTED"
+    return None
+
+
+def _cafe_mutation(request) -> bool:
+    """Observe only first-party write requests; log neither URLs nor payloads."""
+    try:
+        host = urlsplit(request.url).hostname or ""
+        return (host == "daangn.com" or host.endswith(".daangn.com")) and (
+            request.method in ("POST", "PUT", "PATCH")
+            and request.resource_type in ("xhr", "fetch", "document")
+        )
+    except (AttributeError, ValueError):
+        return False
+
+
+def _response_error_messages(payload):
+    """Inspect bounded known error fields in a JSON envelope, not arbitrary data."""
+    if not isinstance(payload, dict):
+        return []
+    values = []
+    for key in ("error", "errors", "message", "errorMessage", "code", "errorCode"):
+        value = payload.get(key)
+        for item in (value[:5] if isinstance(value, list) else [value]):
+            if isinstance(item, str):
+                values.append(item[:1000])
+            elif isinstance(item, dict):
+                values.extend(item[k][:1000] for k in ("message", "code", "errorMessage")
+                              if isinstance(item.get(k), str))
+    # Some APIs send a success=false envelope with a nested error object.
+    if isinstance(payload.get("data"), dict) and payload.get("success") is False:
+        values.extend(_response_error_messages({k: v for k, v in payload["data"].items()
+                                                if k != "data"}))
+    return values[:20]
+
+
+class SubmitObservation:
+    """Read-only evidence after the ONE submit click, safe for Actions logs."""
+    def __init__(self):
+        self.http_statuses = set()
+        self.ui_reasons = set()
+        self.api_reasons = set()
+        self.dialog_types = set()
+        self.failed_requests = 0
+        self.click_error = None
+        self.initial_alerts = set()
+        self.observed_alerts = False
+        self.landing = None
+        self.redirect_receipt = None
+
+    @staticmethod
+    def visible_messages(page):
+        try:
+            return page.locator(
+                '[role="alert"],[role="status"],[aria-live="assertive"],'
+                '[data-sonner-toast],[data-radix-toast-root],[data-toast],[role="dialog"]'
+            ).evaluate_all("""nodes => nodes.filter(n => n.getClientRects().length &&
+                getComputedStyle(n).visibility !== 'hidden')
+                .map(n => (n.innerText || '').slice(0,1000)).filter(Boolean).slice(0,15)""")
+        except Exception:
+            return []
+
+    def attach(self, page, prefix):
+        self.initial_alerts = set(self.visible_messages(page))
+        def response_seen(response):
+            try:
+                if not _cafe_mutation(response.request):
+                    return
+                self.http_statuses.add(response.status)
+                location = response.headers.get("location")
+                if location and 200 <= response.status < 400:
+                    candidate = published_post_url(urljoin(response.url, location), prefix)
+                    if candidate:
+                        self.redirect_receipt = candidate
+            except Exception:
+                pass
+        def request_finished(request):
+            try:
+                if not _cafe_mutation(request):
+                    return
+                response = request.response()
+                if response is None or "json" not in response.headers.get("content-type", "").lower():
+                    return
+                length = response.headers.get("content-length")
+                if length and int(length) > 65536:
+                    return
+                for message in _response_error_messages(response.json()):
+                    reason = classify_submit_message(message)
+                    if reason:
+                        self.api_reasons.add(reason)
+            except Exception:
+                pass
+        def request_failed(request):
+            if _cafe_mutation(request):
+                self.failed_requests += 1
+        def dialog_seen(dialog):
+            try:
+                self.dialog_types.add(dialog.type)
+                reason = classify_submit_message(dialog.message)
+                if reason:
+                    self.ui_reasons.add(reason)
+                # Never auto-confirm a site warning or repeat its submit action.
+                dialog.dismiss()
+            except Exception:
+                pass
+        page.on("response", response_seen)
+        page.on("requestfinished", request_finished)
+        page.on("requestfailed", request_failed)
+        page.on("dialog", dialog_seen)
+
+    def sample(self, page, prefix):
+        for message in self.visible_messages(page):
+            if message not in self.initial_alerts:
+                self.observed_alerts = True
+                reason = classify_submit_message(message)
+                if reason:
+                    self.ui_reasons.add(reason)
+        try:
+            path = urlsplit(page.url).path
+            if published_post_url(page.url, prefix):
+                self.landing = "POST"
+            elif path == prefix + "new" and urlsplit(page.url).netloc == "cafe.daangn.com":
+                self.landing = "EDITOR"
+            elif urlsplit(page.url).netloc == "cafe.daangn.com":
+                self.landing = "CAFE_OTHER_PAGE"
+            else:
+                self.landing = "OTHER_OR_UNAVAILABLE"
+        except Exception:
+            self.landing = "OTHER_OR_UNAVAILABLE"
+
+    def reason(self):
+        # Prefer explicit, allowlisted site feedback. A status is only a hint
+        # from first-party writes, not proof of which request rejected the post.
+        for reason in ("DAANGN_SUBMIT_DAILY_LIMIT", "DAANGN_SUBMIT_RATE_LIMITED",
+                       "DAANGN_SUBMIT_AUTH_REQUIRED", "DAANGN_SUBMIT_ACCESS_RESTRICTED",
+                       "DAANGN_SUBMIT_REJECTED"):
+            if reason in self.ui_reasons or reason in self.api_reasons:
+                return reason
+        if "confirm" in self.dialog_types or "prompt" in self.dialog_types:
+            return "DAANGN_SUBMIT_CONFIRMATION_REQUIRED"
+        if 429 in self.http_statuses:
+            return "DAANGN_SUBMIT_HTTP_429"
+        if 401 in self.http_statuses or 403 in self.http_statuses:
+            return "DAANGN_SUBMIT_HTTP_ACCESS_DENIED"
+        return "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+
+    def evidence(self):
+        return {"landing": self.landing, "http_statuses": sorted(self.http_statuses),
+                "ui_reasons": sorted(self.ui_reasons), "api_reasons": sorted(self.api_reasons),
+                "dialog_types": sorted(self.dialog_types), "new_alert_observed": self.observed_alerts,
+                "failed_requests": self.failed_requests, "click_error": self.click_error,
+                "server_redirect_receipt": self.redirect_receipt is not None,
+                "reason": self.reason()}
+
+
+def wait_for_post_after_submit(page, prefix, observation, *, wait_seconds=SUBMIT_CONFIRM_WAIT_SECONDS):
+    """Wait/poll read-only; no second click, even on a timeout or a rejection."""
+    for attempt in range(int(wait_seconds * 2) + 1):
+        observation.sample(page, prefix)
+        destination = published_post_url(page.url, prefix)
+        if destination:
+            return destination
+        # An explicit rejection or confirmation dialog is not a slow redirect.
+        if attempt >= 4 and (observation.ui_reasons
+                             or "confirm" in observation.dialog_types
+                             or "prompt" in observation.dialog_types):
+            break
+        if attempt < int(wait_seconds * 2):
+            page.wait_for_timeout(500)
+    # A genuine same-cafe Location from a first-party write may survive
+    # a lost browser navigation. GET the RECEIPT only; never submit again.
+    if observation.redirect_receipt:
+        try:
+            page.goto(observation.redirect_receipt, wait_until="domcontentloaded", timeout=12000)
+            observation.sample(page, prefix)
+            return published_post_url(page.url, prefix)
+        except Exception:
+            return None
+    return None
+
+
+def read_published_format(page, article, post_title, board_label, target, chart):
+    content = page.locator("body").inner_text(timeout=2500)
+    if article.get("muse_rewrite_pending") is True:
+        selector = 'a[href*="www.coupang.com/vp/products/"]'
+    elif article.get("official_link_receipt") is not None:
+        selector = 'a[href*="link.coupang.com/a/"]'
+    else:
+        selector = 'a[href*="/re/AFFSDP"]'
+    hrefs = page.locator(selector).evaluate_all("(nodes)=>nodes.map(n=>n.getAttribute('href'))")
+    same_link = len(hrefs) == 1 and hrefs[0] == article["candidate_url"]
+    if same_link and selector == 'a[href*="/re/AFFSDP"]':
+        same_link = parse_qs(urlsplit(hrefs[0]).query).get("itemId") == [article["item_id"]]
+    return {
+        "affiliate_href_full": same_link,
+        "photo_visible": page.locator('img[alt^="Post image"]').evaluate_all(
+            "(nodes,minCount)=>nodes.filter(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0).length>=minCount",
+            2 if chart is not None else 1),
+        "footer_verified": all(term in content for term in (
+            "※ 실시간 핫딜 특성상", "카페 가입 알림 설정하고 꿀템 챙겨가세요.", DISCLOSURE)),
+        "title_visible": post_title in content,
+        "board_verified": (restored_published_board_verified(page) if target == RESTORED_CAFE + "/posts/new"
+                           else board_label_visible(content, board_label)),
+    }
+
+
+def wait_for_published_format(page, article, post_title, board_label, target, chart, *,
+                              wait_seconds=PUBLISHED_FORMAT_WAIT_SECONDS):
+    """Images/breadcrumb/link may hydrate after the navigation; verify as before."""
+    expected_path = urlsplit(page.url).path
+    deadline = time.monotonic() + wait_seconds
+    evidence = {key: False for key in ("affiliate_href_full", "photo_visible",
+                                        "footer_verified", "title_visible", "board_verified")}
+    while True:
+        try:
+            if urlsplit(page.url).path != expected_path or urlsplit(page.url).netloc != "cafe.daangn.com":
+                raise RuntimeError("PUBLISHED_POST_NAVIGATION_CHANGED")
+            evidence = read_published_format(page, article, post_title, board_label, target, chart)
+        except Exception:
+            # A navigation/rendering race is not a failed publish. Read again.
+            evidence = dict.fromkeys(evidence, False)
+        if all(evidence.values()) or time.monotonic() >= deadline:
+            return evidence
+        page.wait_for_timeout(750)
 
 
 def publish_one(article: dict, state_secret: str | None = None,
@@ -698,68 +963,35 @@ def publish_one(article: dict, state_secret: str | None = None,
                     result["status"] = "EDITOR_DRY_RUN_VERIFIED_NO_SUBMIT"
                     result["failure_stage"] = "NO_SUBMIT_TEST_COMPLETE"
                     return result
-                # No retry under ANY condition, including timeout or navigation error.
+                # Exactly one click. Capture safe site feedback and wait for
+                # actual navigation/receipt instead of assuming 7.5s is enough.
+                observation = SubmitObservation()
+                observation.attach(page, prefix)
                 result["failure_stage"] = "SUBMIT_CLICKED_OUTCOME_UNCERTAIN"
                 result["submit_attempted"] = True
-                submit.click(timeout=10000)
-                page.wait_for_timeout(7500)
-                dest = urlsplit(page.url)
-                result["post_url"] = page.url if (
-                    dest.scheme == "https"
-                    and dest.hostname == "cafe.daangn.com"
-                    and dest.path.startswith(prefix)
-                    and dest.path != prefix + "new"
-                ) else None
-                if not result["post_url"]:
-                    result["status"] = "PUBLISH_UNCERTAIN_DO_NOT_RETRY"
-                    return result
-                result["failure_stage"] = "VERIFY_PUBLISHED_POST"
-                content = page.locator("body").inner_text(timeout=5000)
-                if article.get("muse_rewrite_pending") is True:
-                    hrefs = page.locator('a[href*="www.coupang.com/vp/products/"]').evaluate_all(
-                        "(nodes)=>nodes.map(n=>n.getAttribute('href'))"
-                    )
-                    same_link = len(hrefs) == 1 and hrefs[0] == article["candidate_url"]
-                elif article.get("official_link_receipt") is not None:
-                    hrefs = page.locator('a[href*="link.coupang.com/a/"]').evaluate_all(
-                        "(nodes)=>nodes.map(n=>n.getAttribute('href'))"
-                    )
-                    same_link = len(hrefs) == 1 and hrefs[0] == article["candidate_url"]
-                else:
-                    hrefs = page.locator('a[href*="/re/AFFSDP"]').evaluate_all(
-                        "(nodes)=>nodes.map(n=>n.getAttribute('href'))"
-                    )
-                    same_link = (len(hrefs) == 1
-                                 and hrefs[0] == article["candidate_url"]
-                                 and parse_qs(urlsplit(hrefs[0]).query).get("itemId")
-                                 == [article["item_id"]])
-                photo_visible = page.locator('img[alt^="Post image"]').evaluate_all(
-                    "(nodes,minCount)=>nodes.filter(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0).length>=minCount",
-                    2 if chart is not None else 1,
-                )
-                footer = all(term in content for term in (
-                    "※ 실시간 핫딜 특성상",
-                    "카페 가입 알림 설정하고 꿀템 챙겨가세요.",
-                    DISCLOSURE,
-                ))
-                title_ok = post_title in content
-                board_ok = (
-                    restored_published_board_verified(page)
-                    if target == RESTORED_CAFE + "/posts/new"
-                    else board_label_visible(content, board_label)
-                )
-                result.update({
-                    "affiliate_href_full": same_link,
-                    "photo_visible": photo_visible,
-                    "footer_verified": footer,
-                    "title_visible": title_ok,
-                    "board_verified": board_ok,
-                })
-                result["status"] = (
-                    "POST_PUBLISHED_AND_FORMAT_VERIFIED"
-                    if all((same_link, photo_visible, footer, title_ok, board_ok))
-                    else "PUBLISHED_BUT_FORMAT_UNVERIFIED_DO_NOT_RETRY"
-                )
+                try:
+                    submit.click(timeout=10000)
+                except Exception as exc:
+                    # The browser might have dispatched the click before raising.
+                    # Recover only via read-only observation, never click again.
+                    observation.click_error = type(exc).__name__
+                try:
+                    result["post_url"] = wait_for_post_after_submit(page, prefix, observation)
+                    if not result["post_url"]:
+                        result["status"] = "PUBLISH_UNCERTAIN_DO_NOT_RETRY"
+                        result["error_reason"] = observation.reason()
+                        return result
+                    result["failure_stage"] = "VERIFY_PUBLISHED_POST"
+                    evidence = wait_for_published_format(
+                        page, article, post_title, board_label, target, chart)
+                    result.update(evidence)
+                    result["status"] = (
+                        "POST_PUBLISHED_AND_FORMAT_VERIFIED" if all(evidence.values())
+                        else "PUBLISHED_BUT_FORMAT_UNVERIFIED_DO_NOT_RETRY")
+                finally:
+                    result["submit_observation"] = observation.evidence()
+                    if result["status"] == "POST_PUBLISHED_AND_FORMAT_VERIFIED":
+                        result["submit_observation"]["reason"] = "DAANGN_SUBMIT_CONFIRMED"
                 if result["status"] == "POST_PUBLISHED_AND_FORMAT_VERIFIED":
                     result["published_title"] = post_title
             finally:

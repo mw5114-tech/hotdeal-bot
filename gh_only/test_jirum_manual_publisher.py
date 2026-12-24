@@ -12,6 +12,108 @@ from gh_only.jirum_manual_publisher import (
 )
 
 
+class SubmitConfirmationTests(unittest.TestCase):
+    prefix = "/hal-injeongbo-h/posts/"
+    editor = "https://cafe.daangn.com" + prefix + "new"
+    post = "https://cafe.daangn.com" + prefix + "verified-Abcd1234?from=write"
+
+    def test_wait_recovers_slow_navigation_without_reclick(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation, wait_for_post_after_submit
+        page = Mock(url=self.editor)
+        page.locator.return_value.evaluate_all.return_value = []
+        ticks = []
+        def advance(_):
+            ticks.append(1)
+            if len(ticks) == 20:  # 10s, later than the old 7.5s timeout.
+                page.url = self.post
+        page.wait_for_timeout.side_effect = advance
+        ob = SubmitObservation()
+        self.assertEqual(wait_for_post_after_submit(page, self.prefix, ob), self.post)
+        self.assertEqual(len(ticks), 20)
+        page.goto.assert_not_called()
+        page.click.assert_not_called()
+
+    def test_no_navigation_is_uncertain_not_success_and_never_resubmits(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation, wait_for_post_after_submit
+        page = Mock(url=self.editor)
+        page.locator.return_value.evaluate_all.return_value = []
+        ob = SubmitObservation()
+        self.assertIsNone(wait_for_post_after_submit(page, self.prefix, ob, wait_seconds=2))
+        self.assertEqual(ob.evidence()["reason"], "DAANGN_SUBMIT_OUTCOME_UNCERTAIN")
+        self.assertEqual(ob.evidence()["landing"], "EDITOR")
+        page.goto.assert_not_called()
+        page.click.assert_not_called()
+
+    def test_wrong_cafe_feed_and_editor_are_not_post_receipts(self):
+        from gh_only.jirum_manual_publisher import published_post_url
+        for url in (self.editor, "https://cafe.daangn.com" + self.prefix,
+                    self.post.replace("hal-injeongbo-h", "another"),
+                    self.post.replace("cafe.daangn.com", "evil.example"),
+                    self.post.replace("verified-Abcd1234", "verified/edit")):
+            self.assertIsNone(published_post_url(url, self.prefix))
+        self.assertEqual(published_post_url(self.post, self.prefix), self.post)
+
+    def test_site_messages_and_http_status_are_safe_and_distinct(self):
+        from gh_only.jirum_manual_publisher import classify_submit_message, SubmitObservation
+        self.assertEqual(classify_submit_message("오늘 게시글 작성 한도를 초과했습니다. 개인정보"), "DAANGN_SUBMIT_DAILY_LIMIT")
+        self.assertEqual(classify_submit_message("너무 많은 요청입니다."), "DAANGN_SUBMIT_RATE_LIMITED")
+        self.assertEqual(classify_submit_message("글쓰기 권한이 없습니다"), "DAANGN_SUBMIT_ACCESS_RESTRICTED")
+        self.assertIsNone(classify_submit_message("상품 정보와 가격"))
+        ob = SubmitObservation()
+        ob.http_statuses.add(429)
+        self.assertEqual(ob.reason(), "DAANGN_SUBMIT_HTTP_429")
+        ob.api_reasons.add("DAANGN_SUBMIT_DAILY_LIMIT")
+        self.assertEqual(ob.reason(), "DAANGN_SUBMIT_DAILY_LIMIT")
+        self.assertNotIn("개인정보", str(ob.evidence()))
+
+    def test_submission_dialog_is_recorded_and_never_auto_confirmed(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation
+        page = Mock()
+        page.locator.return_value.evaluate_all.return_value = []
+        observation = SubmitObservation()
+        observation.attach(page, self.prefix)
+        handlers = {name: handler for (name, handler), _ in page.on.call_args_list}
+        dialog = Mock(type="confirm", message="계속 진행하시겠어요?")
+        handlers["dialog"](dialog)
+        dialog.dismiss.assert_called_once()
+        dialog.accept.assert_not_called()
+        self.assertEqual(observation.reason(), "DAANGN_SUBMIT_CONFIRMATION_REQUIRED")
+
+    def test_first_party_write_response_exposes_only_status_and_error_category(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation
+        page = Mock()
+        page.locator.return_value.evaluate_all.return_value = []
+        observation = SubmitObservation()
+        observation.attach(page, self.prefix)
+        handlers = {name: handler for (name, handler), _ in page.on.call_args_list}
+        req = Mock(url="https://cafe.daangn.com/api", method="POST", resource_type="fetch")
+        response = Mock(status=200, request=req, url=req.url,
+                        headers={"content-type": "application/json"})
+        response.json.return_value = {"errors": [{"message": "게시글 작성이 제한되었습니다. private"}]}
+        req.response.return_value = response
+        handlers["response"](response)
+        handlers["requestfinished"](req)
+        self.assertEqual(observation.reason(), "DAANGN_SUBMIT_ACCESS_RESTRICTED")
+        self.assertEqual(observation.evidence()["http_statuses"], [200])
+        self.assertNotIn("private", str(observation.evidence()))
+
+    def test_format_rechecks_only_reads_after_delayed_hydration(self):
+        from unittest.mock import Mock, patch
+        from gh_only.jirum_manual_publisher import wait_for_published_format
+        page = Mock(url=self.post)
+        with patch("gh_only.jirum_manual_publisher.read_published_format",
+                   side_effect=[{"photo_visible": False}, {"photo_visible": True}]) as read:
+            self.assertEqual(wait_for_published_format(page, {}, "title", "board", "target", None),
+                             {"photo_visible": True})
+        self.assertEqual(read.call_count, 2)
+        page.wait_for_timeout.assert_called_once()
+        page.click.assert_not_called()
+
+
 class RestoredCafeTests(unittest.TestCase):
     def test_editor_navigation_classifies_cafe_redirect_without_retry(self):
         from unittest.mock import Mock

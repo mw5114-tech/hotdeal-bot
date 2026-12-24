@@ -73,6 +73,19 @@ EDITOR_ACCESS_REASONS = frozenset((
     "DAANGN_EDITOR_HTTP_UNEXPECTED", "DAANGN_EDITOR_REDIRECTED_TO_CAFE",
     "DAANGN_EDITOR_UNEXPECTED_DESTINATION",
 ))
+# Submission feedback is channel-local. Respect explicit site restrictions;
+# an ambiguous submission may have succeeded, so never resend it.
+SUBMIT_PAUSE_SECONDS = {
+    "DAANGN_SUBMIT_OUTCOME_UNCERTAIN": 15 * 60,
+    "DAANGN_SUBMIT_REJECTED": 15 * 60,
+    "DAANGN_SUBMIT_CONFIRMATION_REQUIRED": 60 * 60,
+    "DAANGN_SUBMIT_RATE_LIMITED": 60 * 60,
+    "DAANGN_SUBMIT_HTTP_429": 60 * 60,
+    "DAANGN_SUBMIT_AUTH_REQUIRED": 60 * 60,
+    "DAANGN_SUBMIT_ACCESS_RESTRICTED": 24 * 60 * 60,
+    "DAANGN_SUBMIT_HTTP_ACCESS_DENIED": 60 * 60,
+    "DAANGN_SUBMIT_DAILY_LIMIT": 24 * 60 * 60,
+}
 EDITOR_SESSION_REASONS = frozenset((
     "DAANGN_SESSION_EMPTY_OR_TOO_BIG", "DAANGN_SESSION_BAD_JSON",
     "DAANGN_SESSION_BAD_STRUCTURE", "DAANGN_SESSION_NO_SITE_ENTRIES",
@@ -155,6 +168,20 @@ def editor_access_failure(outcome: dict) -> str | None:
     return None
 
 
+def publication_pause_seconds(block: dict) -> int:
+    reason = block.get("reason")
+    if reason == "DAANGN_SUBMIT_DAILY_LIMIT":
+        # Explicit daily limit: wait until next Korean calendar day, and
+        # still enforce at least the normal safe backoff near midnight.
+        detected = _parse_utc(block.get("detected_at"))
+        if detected:
+            korea = timezone(timedelta(hours=9))
+            local = detected.astimezone(korea)
+            midnight = (local + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+            return max(EDITOR_ACCESS_COOLDOWN_SECONDS, int((midnight - local).total_seconds()) + 1)
+    return SUBMIT_PAUSE_SECONDS.get(reason, EDITOR_ACCESS_COOLDOWN_SECONDS)
+
+
 def editor_access_block(state: dict, *, reference: datetime | None = None) -> dict | None:
     block = state.get("editor_access_block")
     if not block:
@@ -163,7 +190,7 @@ def editor_access_block(state: dict, *, reference: datetime | None = None) -> di
     if at is None:
         raise RuntimeError("DAANGN_EDITOR_BLOCK_TIMESTAMP_INVALID")
     now = reference or datetime.now(timezone.utc)
-    if (now - at).total_seconds() < EDITOR_ACCESS_COOLDOWN_SECONDS:
+    if (now - at).total_seconds() < publication_pause_seconds(block):
         return block
     return None
 
@@ -174,7 +201,7 @@ def editor_access_notice(block: dict, pending: int) -> None:
     print("JIRUM_EDITOR_ACCESS_PAUSED " + json.dumps({
         "reason": block["reason"], "http_status": block.get("http_status"),
         "detected_at": block["detected_at"], "pending": pending,
-        "cooldown_seconds": EDITOR_ACCESS_COOLDOWN_SECONDS,
+        "cooldown_seconds": publication_pause_seconds(block),
         "submit_attempted": False,
     }))
 
@@ -629,7 +656,7 @@ def validate_state(s: dict) -> None:
     editor_block = s.get("editor_access_block")
     if editor_block is not None and (
         not isinstance(editor_block, dict)
-        or editor_block.get("reason") not in EDITOR_ACCESS_REASONS | EDITOR_SESSION_REASONS
+        or editor_block.get("reason") not in EDITOR_ACCESS_REASONS | EDITOR_SESSION_REASONS | SUBMIT_PAUSE_SECONDS.keys()
         or _parse_utc(editor_block.get("detected_at")) is None
         or type(editor_block.get("source_id")) is not int
         or (editor_block.get("http_status") is not None and
@@ -976,7 +1003,7 @@ def archive_abandoned_claim(store, *, reference: datetime | None = None) -> bool
     if not state["pending"] or state["pending"][0]["id"] != flight["id"]:
         raise RuntimeError("ABANDONED_CLAIM_FIFO_INCONSISTENT")
     row = state["pending"].pop(0)
-    state.setdefault("skipped_unverifiable", {})[str(row["id"])] = {
+    receipt = {
         "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
         "source_post_url": row["source_post_url"],
         "source_title": row.get("title", "")[:180],
@@ -986,6 +1013,14 @@ def archive_abandoned_claim(store, *, reference: datetime | None = None) -> bool
         "may_already_be_published": True,
         "at": reference.isoformat(),
     }
+    identity = exact_product_key(flight)
+    if identity is not None:
+        receipt.update(product_id=identity[0], item_id=identity[1])
+    if flight.get("possible_post_url"):
+        receipt["possible_post_url"] = flight["possible_post_url"]
+    if flight.get("submit_observation"):
+        receipt["submit_observation"] = flight["submit_observation"]
+    state.setdefault("skipped_unverifiable", {})[str(row["id"])] = receipt
     state["in_flight"] = None
     store.write(state, sha, "state: quarantine abandoned claim without repost")
     print("JIRUM_ABANDONED_CLAIM_QUARANTINED " + json.dumps({
@@ -1600,7 +1635,13 @@ def claim(store: GithubState, source_id: int, run_id: str, *, article=None) -> d
         raise RuntimeError("QUEUE_CHANGED_BEFORE_CLAIM")
     # Check against the SAME fresh state/SHA used for the pre-click claim.
     # A duplicate is finalized as skipped, not delayed or counted as a post.
-    previous = recent_product_publication(state["published"], article or {})
+    # A possibly successful click is guarded too, using its claim timestamp,
+    # rather than extending the cooldown each time a later scan archives it.
+    possible = {key: {**receipt, "at": receipt.get("claimed_at")}
+                for key, receipt in state.get("skipped_unverifiable", {}).items()
+                if receipt.get("status") == "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY"
+                and receipt.get("may_already_be_published") is True}
+    previous = recent_product_publication({**possible, **state["published"]}, article or {})
     if previous is not None:
         row = state["pending"].pop(0)
         receipt = {
@@ -1621,6 +1662,9 @@ def claim(store: GithubState, source_id: int, run_id: str, *, article=None) -> d
     state["in_flight"] = {
         "id": source_id, "status": "CLAIMED", "run_id": run_id, "at": now_utc(),
     }
+    identity = exact_product_key(article or {})
+    if identity is not None:
+        state["in_flight"].update(product_id=identity[0], item_id=identity[1])
     store.write(state, sha, f"state: claim Jirum {source_id} before one post")
 
 
@@ -1668,6 +1712,18 @@ def finish(store: GithubState, source_id: int, run_id: str, outcome: dict) -> No
             "submit_attempted": bool(outcome.get("submit_attempted")),
             "checked_at": now_utc(),
         }
+        observation = outcome.get("submit_observation")
+        if outcome.get("submit_attempted") is True and isinstance(observation, dict):
+            state["in_flight"]["submit_observation"] = observation
+            if outcome.get("post_url"):
+                state["in_flight"]["possible_post_url"] = outcome["post_url"]
+            reason = observation.get("reason")
+            if reason not in SUBMIT_PAUSE_SECONDS:
+                reason = "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+            state["editor_access_block"] = {
+                "reason": reason, "source_id": source_id,
+                "detected_at": now_utc(), "http_status": None,
+            }
     try:
         store.write(state, sha, f"state: finalize Jirum {source_id} without repeat")
     except RuntimeError as exc:
@@ -2002,6 +2058,7 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 "source_id": source_id, "run_id": run_id,
                 "status": outcome.get("status"), "post_url": outcome.get("post_url"),
                 "submit_attempted": outcome.get("submit_attempted"),
+                "submit_observation": outcome.get("submit_observation"),
                 "captured_at": now_utc(),
             }
             (DRAFT_DIR / "publish_outcome_receipt.json").write_text(
@@ -2042,6 +2099,7 @@ def publish_pending(store: GithubState, *, drain: bool = False,
             "editor_checks": outcome.get("editor_checks"),
             "title_checks": outcome.get("title_checks"),
             "submit_checks": outcome.get("submit_checks"),
+            "submit_observation": outcome.get("submit_observation"),
             "photo_upload_completed": outcome.get("photo_upload_completed"),
             "busan_members_only_selected": outcome.get("busan_members_only_selected"),
             "busan_members_only_verified_before_submit": outcome.get("busan_members_only_verified_before_submit"),
@@ -2053,6 +2111,10 @@ def publish_pending(store: GithubState, *, drain: bool = False,
                 # for this channel only until the normal cooldown expires.
                 print("::warning title=Daangn editor paused for 15 minutes::"
                       + editor_access_failure(outcome))
+            if outcome.get("submit_attempted") is True and outcome.get("submit_observation"):
+                print("::warning title=Daangn submit needs audit::"
+                      + str(outcome["submit_observation"].get("reason", "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"))
+                      + "; no resubmit; channel-local cooldown applied")
             # STOP on first failure. For pre-submit failure the head remains,
             # and for uncertain submissions the queue is review-locked.
             print("JIRUM_FIFO_DRAIN_STOPPED " + json.dumps({
