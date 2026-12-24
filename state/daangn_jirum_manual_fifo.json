@@ -1,63 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104591,
-  "pending": [
-    {
-      "id": 104580,
-      "source_post_url": "https://t.me/jirum/104580",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zurSRqw",
-      "source_text": "7,670원 ☆특가\n리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용, 2.7L\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zurSRqw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T04:13:36+00:00",
-      "title": "7,670원 ☆특가",
-      "sale_price_krw": 7670,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798088843,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9724594864",
-          "item_id": "29101206059",
-          "vendor_item_id": "96026327769"
-        },
-        "run_id": "51513961717"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
-  "in_flight": {
-    "id": 104580,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51514850793",
-    "at": "2026-12-24T05:07:43.742624+00:00",
-    "product_id": "9724594864",
-    "item_id": "29101206059",
-    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
-    "submit_attempted": true,
-    "checked_at": "2026-12-24T05:08:41.177821+00:00",
-    "submit_observation": {
-      "landing": "EDITOR",
-      "http_statuses": [
-        200
-      ],
-      "ui_reasons": [],
-      "api_reasons": [],
-      "ui_markers": [
-        "POLICY",
-        "POST"
-      ],
-      "api_markers": [],
-      "response_formats": [
-        "SERVER_ACTION"
-      ],
-      "dialog_types": [],
-      "new_alert_observed": true,
-      "failed_requests": 0,
-      "click_error": null,
-      "server_redirect_receipt": false,
-      "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
-    }
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -9020,6 +8965,40 @@
       "source_post_url": "https://t.me/jirum/104591",
       "source_title": "약 22만원 ☆특가",
       "at": "2026-12-24T05:07:28.126528+00:00"
+    },
+    "104580": {
+      "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
+      "source_post_url": "https://t.me/jirum/104580",
+      "source_title": "7,670원 ☆특가",
+      "claimed_run_id": "51514850793",
+      "claimed_at": "2026-12-24T05:07:43.742624+00:00",
+      "previous_claim_status": "REVIEW_REQUIRED",
+      "may_already_be_published": true,
+      "at": "2026-12-24T05:08:58.137395+00:00",
+      "product_id": "9724594864",
+      "item_id": "29101206059",
+      "submit_observation": {
+        "landing": "EDITOR",
+        "http_statuses": [
+          200
+        ],
+        "ui_reasons": [],
+        "api_reasons": [],
+        "ui_markers": [
+          "POLICY",
+          "POST"
+        ],
+        "api_markers": [],
+        "response_formats": [
+          "SERVER_ACTION"
+        ],
+        "dialog_types": [],
+        "new_alert_observed": true,
+        "failed_requests": 0,
+        "click_error": null,
+        "server_redirect_receipt": false,
+        "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+      }
     }
   },
   "single_test_repost_20261103": {
