@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104575,
+  "last_scanned_id": 104578,
   "pending": [
     {
       "id": 104575,
@@ -10,6 +10,17 @@
       "posted_at_utc": "2026-12-24T04:09:45+00:00",
       "title": "14,190원 ☆특가",
       "sale_price_krw": 14190
+    },
+    {
+      "id": 104578,
+      "source_post_url": "https://t.me/jirum/104578",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/C84LbKB",
+      "source_text": "9,500원 ☆특가\n데체코 스파게티 1kg 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/C84LbKB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-24T04:12:31+00:00",
+      "title": "9,500원 ☆특가",
+      "sale_price_krw": 9500,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/YZLSM4W5he5UXyofoI5m9wdyMRQktRwxcLFhhUTUEg8WONc8KpxprVu7uqbStU66KoSJHerTuruGeC17wyWP_tVc5WvQED5fVb2meroB_r-r4PwcgN8ea1LMF2olIWPXeS7bl_QpFzLvAwwTDAFRmXXCrDvskcbM_Df3F0EL87i-ukGrEjRfTUYiHuVDho6e7yWU0zHtgtuZ1N7aJ_7jwQbMC__y2OEdkotxy7zHUcRfwgitei5GAHf72JxbXWCTV4CIz_ToOFnlDTnxvh7NgYAgwLtZp5NdXxLBWbZhikuY0C1VngAxBzmJeqv6Gz02z9NelucHqSpp3Jhbwu41rQ.jpg"
     }
   ],
   "in_flight": null,
@@ -5582,7 +5593,7 @@
       "run_id": "51502187435"
     }
   },
-  "skipped_non_coupang": 5224,
+  "skipped_non_coupang": 5225,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -8885,6 +8896,12 @@
       "previous_claim_status": "REVIEW_REQUIRED",
       "may_already_be_published": true,
       "at": "2026-12-24T04:13:10.716120+00:00"
+    },
+    "104576": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104576",
+      "source_title": "롯데27,800원 ☆특가",
+      "at": "2026-12-24T04:13:14.980608+00:00"
     }
   },
   "single_test_repost_20261103": {
