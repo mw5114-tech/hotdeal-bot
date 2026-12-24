@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104580,
-  "pending": [
-    {
-      "id": 104580,
-      "source_message_id": 104580,
-      "source_post_url": "https://t.me/jirum/104580",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zurSRqw",
-      "title": "7,670원 ☆특가",
-      "source_text": "7,670원 ☆특가\n리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용, 2.7L\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zurSRqw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7670,
-      "posted_at_utc": "2026-12-24T04:13:36+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1145,6 +1134,12 @@
       "at": "2026-12-24T04:21:28.980431+00:00",
       "product_id": "8288876533",
       "item_id": "28322081037"
+    },
+    "104580": {
+      "url": "https://blog.naver.com/mw5114/224529229373",
+      "at": "2026-12-24T04:23:01.033868+00:00",
+      "product_id": "9724594864",
+      "item_id": "29101206059"
     }
   },
   "skipped": {
@@ -3198,14 +3193,7 @@
       "at": "2026-12-24T04:21:59.977696+00:00"
     }
   },
-  "in_flight": {
-    "id": 104580,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51507288898",
-    "at": "2026-12-24T04:22:12.157191+00:00",
-    "product_id": "9724594864",
-    "item_id": "29101206059"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
