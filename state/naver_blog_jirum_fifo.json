@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104776,
-  "pending": [
-    {
-      "id": 104776,
-      "source_message_id": 104776,
-      "source_post_url": "https://t.me/jirum/104776",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Zg5zQqo",
-      "title": "7,640원 ☆특가",
-      "source_text": "7,640원 ☆특가\n이탈리아산 파로 엠머밀 500g 3봉\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Zg5zQqo\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 7640,
-      "posted_at_utc": "2026-12-24T15:15:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3737,6 +3726,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-24T15:16:35.134498+00:00"
+    },
+    "104776": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T15:16:38.668497+00:00"
     }
   },
   "in_flight": null,
