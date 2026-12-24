@@ -3,16 +3,6 @@
   "last_scanned_id": 104743,
   "pending": [
     {
-      "id": 104742,
-      "source_message_id": 104742,
-      "source_post_url": "https://t.me/jirum/104742",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AXu6P67",
-      "title": "10,710원 ☆특가",
-      "source_text": "10,710원 ☆특가\n오션스프레이 스파클링 피치 345ml 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AXu6P67\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10710,
-      "posted_at_utc": "2026-12-24T11:40:20+00:00"
-    },
-    {
       "id": 104743,
       "source_message_id": 104743,
       "source_post_url": "https://t.me/jirum/104743",
@@ -1287,6 +1277,12 @@
       "at": "2026-12-24T11:09:32.689670+00:00",
       "product_id": "8871563796",
       "item_id": "25883377232"
+    },
+    "104742": {
+      "url": "https://blog.naver.com/mw5114/224529745379",
+      "at": "2026-12-24T11:42:55.760539+00:00",
+      "product_id": "5926506253",
+      "item_id": "10518639306"
     }
   },
   "skipped": {
@@ -3670,14 +3666,7 @@
       "at": "2026-12-24T11:40:05.680773+00:00"
     }
   },
-  "in_flight": {
-    "id": 104742,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51577561191",
-    "at": "2026-12-24T11:42:05.949170+00:00",
-    "product_id": "5926506253",
-    "item_id": "10518639306"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
