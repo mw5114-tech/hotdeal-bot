@@ -1,7 +1,48 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104495,
-  "pending": [],
+  "last_scanned_id": 104500,
+  "pending": [
+    {
+      "id": 104496,
+      "source_message_id": 104496,
+      "source_post_url": "https://t.me/jirum/104496",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HngXS5G",
+      "title": "24,670원 ☆특가",
+      "source_text": "24,670원 ☆특가\n웅진 누룽지차 500ml 24입+결명자차 500ml 24입 삼성페이 기준\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HngXS5G\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 24670,
+      "posted_at_utc": "2026-12-24T01:29:25+00:00"
+    },
+    {
+      "id": 104497,
+      "source_message_id": 104497,
+      "source_post_url": "https://t.me/jirum/104497",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AKA2TT2",
+      "title": "9,900원 ☆특가",
+      "source_text": "9,900원 ☆특가\n프링글스 110g/100g/48g 총 6개 골라담기\n[FM코리아/gs샵]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AKA2TT2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 9900,
+      "posted_at_utc": "2026-12-24T01:29:30+00:00"
+    },
+    {
+      "id": 104499,
+      "source_message_id": 104499,
+      "source_post_url": "https://t.me/jirum/104499",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CdKbVP9",
+      "title": "5,460원 ☆특가",
+      "source_text": "5,460원 ☆특가\n바릴라 르네상스 링귀니, 500g, 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CdKbVP9\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5460,
+      "posted_at_utc": "2026-12-24T01:29:38+00:00"
+    },
+    {
+      "id": 104500,
+      "source_message_id": 104500,
+      "source_post_url": "https://t.me/jirum/104500",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Jvedec7",
+      "title": "19,770원 ☆특가",
+      "source_text": "19,770원 ☆특가\n스무스 65g 1병 + 스무스 10입 1개 + 브라이트 10입 2개 + 스타벅스 그린머그컵 350ml 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Jvedec7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 19770,
+      "posted_at_utc": "2026-12-24T01:29:55+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2873,6 +2914,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-24T01:27:33.705934+00:00"
+    },
+    "104498": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-24T01:30:35.139156+00:00"
     }
   },
   "in_flight": null,
