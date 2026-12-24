@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104812,
-  "pending": [
-    {
-      "id": 104812,
-      "source_message_id": 104812,
-      "source_post_url": "https://t.me/jirum/104812",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Vk3pieS",
-      "title": "224,910원 ☆특가",
-      "source_text": "224,910원 ☆특가\n삼성전자 갤럭시 버즈4 프로 블루투스 이어폰 유럽 버젼\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Vk3pieS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 224910,
-      "posted_at_utc": "2026-12-24T17:15:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1331,6 +1320,12 @@
       "at": "2026-12-24T16:29:34.456147+00:00",
       "product_id": "8169089818",
       "item_id": "28656399305"
+    },
+    "104812": {
+      "url": "https://blog.naver.com/mw5114/224529993047",
+      "at": "2026-12-24T17:17:34.498713+00:00",
+      "product_id": "9432223109",
+      "item_id": "28045182415"
     }
   },
   "skipped": {
@@ -3829,14 +3824,7 @@
       "at": "2026-12-24T16:30:09.250534+00:00"
     }
   },
-  "in_flight": {
-    "id": 104812,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51632613868",
-    "at": "2026-12-24T17:16:47.298681+00:00",
-    "product_id": "9432223109",
-    "item_id": "28045182415"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
