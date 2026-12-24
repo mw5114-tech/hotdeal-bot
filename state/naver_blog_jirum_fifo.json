@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104712,
-  "pending": [],
+  "last_scanned_id": 104716,
+  "pending": [
+    {
+      "id": 104716,
+      "source_message_id": 104716,
+      "source_post_url": "https://t.me/jirum/104716",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wsRXLvc",
+      "title": "13,770원 ☆특가",
+      "source_text": "13,770원 ☆특가\n더미식 오징어라면 130g, 12개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wsRXLvc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13770,
+      "posted_at_utc": "2026-12-24T10:30:56+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3557,6 +3568,14 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T10:20:04.909257+00:00"
+    },
+    "104691": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-24T10:31:42.260794+00:00"
+    },
+    "104692": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-24T10:31:42.260803+00:00"
     }
   },
   "in_flight": null,
@@ -3594,52 +3613,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 104691,
-      "source_message_id": 104691,
-      "source_post_url": "https://t.me/jirum/104691",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/35TkVph",
-      "title": "돈시몬 유기농 착즙 레몬즙, 25g, 28개",
-      "source_text": "9,280원 👍대박\n돈시몬 유기농 착즙 레몬즙, 25g, 28개\n[쿠팡] (38.1% 할인)\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 5,720원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/35TkVph\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9280,
-      "posted_at_utc": "2026-12-24T09:30:43+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798105444,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9091477325",
-          "item_id": "26725555415",
-          "vendor_item_id": "93697045422"
-        },
-        "run_id": "51557260911"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 104692,
-      "source_message_id": 104692,
-      "source_post_url": "https://t.me/jirum/104692",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aJXt4Mh",
-      "title": "33,970원 ☆특가",
-      "source_text": "33,970원 ☆특가\n칠갑농산 메밀국수, 1.5kg, 6개\n[쿠팡] (26.0% 할인)\n📌 가격 현황\n- 정상가: 45,930원\n- 할인: 11,960원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aJXt4Mh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 33970,
-      "posted_at_utc": "2026-12-24T09:31:01+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798105501,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "3597143",
-          "item_id": "18172884882",
-          "vendor_item_id": "85322173581"
-        },
-        "run_id": "51557260911"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 104699,
       "source_message_id": 104699,
