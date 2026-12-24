@@ -139,7 +139,14 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/JyMBCpNi8Zu2ya7hWCWXvsbxyC_T7BpYS88_AFHL-_GQk_2tdd_BoFaIMlzAjtmw20eSLnF58xxXRGYFqxGQPNgILlP09LL8WxgmyMTFMQSnEX2q4RBK__ouEPKPMGKhvX4cQOloPZbuWfkOY_bZRQy6_kpFkHcjdW7VGL8n_iO2AQJo-CgUbaCV_j6OUYUVlAfYYtfniTA_G7TCpFxWNCrp8xLsBvJb-hj_O4kNCz5PMYXXNHvhVP1P1dHpva5-Kp2FEz9hryY87OVjejwzQ0acu3FJ0nqi38RnTySXEh81fNQr_iCxvDx8gLXrbrcvWcY9lNc7xQvDbIGX2PJVgQ.jpg"
     }
   ],
-  "in_flight": null,
+  "in_flight": {
+    "id": 104587,
+    "status": "CLAIMED",
+    "run_id": "51517529951",
+    "at": "2026-12-24T05:27:21.223704+00:00",
+    "product_id": "7093215205",
+    "item_id": "17909995553"
+  },
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
