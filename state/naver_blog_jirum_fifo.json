@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104737,
-  "pending": [],
+  "last_scanned_id": 104741,
+  "pending": [
+    {
+      "id": 104738,
+      "source_message_id": 104738,
+      "source_post_url": "https://t.me/jirum/104738",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hYYTmhc",
+      "title": "15,900원 ☆특가",
+      "source_text": "15,900원 ☆특가\n국내산 자포니카 손질 생장어 1kg 손질 후 700g 2-4미\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hYYTmhc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 15900,
+      "posted_at_utc": "2026-12-24T11:38:25+00:00"
+    },
+    {
+      "id": 104741,
+      "source_message_id": 104741,
+      "source_post_url": "https://t.me/jirum/104741",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/kBaLveE",
+      "title": "57,040원 ☆특가",
+      "source_text": "57,040원 ☆특가\n1++ 등급 한우 아롱사태 수육용 1.2kg\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/kBaLveE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 57040,
+      "posted_at_utc": "2026-12-24T11:38:40+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3633,6 +3654,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T11:31:15.782571+00:00"
+    },
+    "104739": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-24T11:39:48.351120+00:00"
     }
   },
   "in_flight": null,
