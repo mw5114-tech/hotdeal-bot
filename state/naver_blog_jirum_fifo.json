@@ -3,16 +3,6 @@
   "last_scanned_id": 104489,
   "pending": [
     {
-      "id": 104474,
-      "source_message_id": 104474,
-      "source_post_url": "https://t.me/jirum/104474",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SibKB4Q",
-      "title": "3,450원 ☆특가",
-      "source_text": "3,450원 ☆특가\n마가렛트 구운모카, 352g, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SibKB4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3450,
-      "posted_at_utc": "2026-12-24T00:27:28+00:00"
-    },
-    {
       "id": 104476,
       "source_message_id": 104476,
       "source_post_url": "https://t.me/jirum/104476",
@@ -1037,6 +1027,12 @@
       "at": "2026-12-24T01:12:00.052607+00:00",
       "product_id": "7173279213",
       "item_id": "8309892210"
+    },
+    "104474": {
+      "url": "https://blog.naver.com/mw5114/224528972480",
+      "at": "2026-12-24T01:14:04.868240+00:00",
+      "product_id": "6120280122",
+      "item_id": "14297169584"
     }
   },
   "skipped": {
@@ -2876,14 +2872,7 @@
       "at": "2026-12-24T01:13:02.543448+00:00"
     }
   },
-  "in_flight": {
-    "id": 104474,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51478684112",
-    "at": "2026-12-24T01:13:18.762232+00:00",
-    "product_id": "6120280122",
-    "item_id": "14297169584"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
