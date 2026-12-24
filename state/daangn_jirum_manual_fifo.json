@@ -3,17 +3,6 @@
   "last_scanned_id": 104580,
   "pending": [
     {
-      "id": 104579,
-      "source_post_url": "https://t.me/jirum/104579",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zkayLxL",
-      "source_text": "10,420원 ☆특가\n크라운 고소한 땅콩샌드 279g 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zkayLxL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T04:12:35+00:00",
-      "title": "10,420원 ☆특가",
-      "sale_price_krw": 10420,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/Hl_ej3hE79c9tguTbE9EXb10hWUxgD9qP-KYMPSdBmdJB458U0jmAqAeQRJI4jjOOCrXy2h-tgYO7XdAW8JUKZVUKI1Cu9Mq8MnKF4EjBMQkG2DDIgzl2sJR7893seuYHGKl_AvO_TY6DQkDNM96ktLNjGfvYeZtL5dXouHL4pzxwU7IYKLRccPC17c-knhe5vJ44jUG06g5fPSuq5S_yEsK22fXlf68Csx9_It4fNDCSWAxMNiMDVzzlD-xqO1BZMgnXsZfOcW4FRDYjJAqNgPkGi7CwF3fY0mfwc0JmnfoxAPlDxo3dVyFLum_3nYTOVmSD6dqH7Y_iafv_e0n-g.jpg"
-    },
-    {
       "id": 104580,
       "source_post_url": "https://t.me/jirum/104580",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zurSRqw",
@@ -23,31 +12,7 @@
       "sale_price_krw": 7670
     }
   ],
-  "in_flight": {
-    "id": 104579,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51509799595",
-    "at": "2026-12-24T04:33:03.422315+00:00",
-    "product_id": "8289731246",
-    "item_id": "23833081949",
-    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
-    "submit_attempted": true,
-    "checked_at": "2026-12-24T04:33:59.388135+00:00",
-    "submit_observation": {
-      "landing": "EDITOR",
-      "http_statuses": [
-        200
-      ],
-      "ui_reasons": [],
-      "api_reasons": [],
-      "dialog_types": [],
-      "new_alert_observed": true,
-      "failed_requests": 0,
-      "click_error": null,
-      "server_redirect_receipt": false,
-      "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
-    }
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -8946,6 +8911,32 @@
       "previous_claim_status": "REVIEW_REQUIRED",
       "may_already_be_published": true,
       "at": "2026-12-24T04:31:55.827314+00:00"
+    },
+    "104579": {
+      "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
+      "source_post_url": "https://t.me/jirum/104579",
+      "source_title": "10,420원 ☆특가",
+      "claimed_run_id": "51509799595",
+      "claimed_at": "2026-12-24T04:33:03.422315+00:00",
+      "previous_claim_status": "REVIEW_REQUIRED",
+      "may_already_be_published": true,
+      "at": "2026-12-24T04:37:16.963634+00:00",
+      "product_id": "8289731246",
+      "item_id": "23833081949",
+      "submit_observation": {
+        "landing": "EDITOR",
+        "http_statuses": [
+          200
+        ],
+        "ui_reasons": [],
+        "api_reasons": [],
+        "dialog_types": [],
+        "new_alert_observed": true,
+        "failed_requests": 0,
+        "click_error": null,
+        "server_redirect_receipt": false,
+        "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+      }
     }
   },
   "single_test_repost_20261103": {
