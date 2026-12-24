@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104514,
-  "pending": [
-    {
-      "id": 104514,
-      "source_post_url": "https://t.me/jirum/104514",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vUgxQYP",
-      "source_text": "14,580원 ☆특가\n비비고 더 고소한 참기름김, 54g, 4개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vUgxQYP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T01:59:27+00:00",
-      "title": "14,580원 ☆특가",
-      "sale_price_krw": 14580,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/DfHd2uI2siO2IZCse9QYZF7CWARQlS2B4GKz8tWTiPCOa00ziZ3t8fKhsc1JOSUGq2yb6cdoN0rs64Ql1ej3JS0sKnA7Y4EWYyOBxGJ7nhXzi1sTChaRuHvzwW_XhoP-rDTvfofG1kzAdZdgsG8SVbtdcocXahlX5Ash6SH8E69sJPW2fPCExz2kOAX5sQdYVbB1x8eAidQfDpJKlBh8OeLPqRempH8iHKDh0WwAUd-qrHdzBFW3KAQsuIinNA6umNcjNGNvZ7FEK8KTaLYsEEoPw0rlg7wuUnv6GRnXaWe59YvBNYUWjb9XDog8J3nIPbxqGldKf6kq0S8stKsA5w.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8573,6 +8561,15 @@
       "item_id": "23169663146",
       "previous_source_id": "104487",
       "at": "2026-12-24T01:52:14.062085+00:00"
+    },
+    "104514": {
+      "status": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104514",
+      "source_title": "14,580원 ☆특가",
+      "product_id": "7173279213",
+      "item_id": "8309892210",
+      "previous_source_id": "104468",
+      "at": "2026-12-24T02:01:49.712927+00:00"
     }
   },
   "single_test_repost_20261103": {
