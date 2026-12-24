@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104750,
-  "pending": [
-    {
-      "id": 104749,
-      "source_message_id": 104749,
-      "source_post_url": "https://t.me/jirum/104749",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TRVPjbJ",
-      "title": "13,960원 ☆특가",
-      "source_text": "13,960원 ☆특가\n일화차시 더 진한 헛개차 500mL x 20pet\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TRVPjbJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13960,
-      "posted_at_utc": "2026-12-24T12:27:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3681,6 +3670,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T12:10:05.313664+00:00"
+    },
+    "104749": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T12:28:15.838091+00:00"
     }
   },
   "in_flight": null,
