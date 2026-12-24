@@ -3,30 +3,6 @@
   "last_scanned_id": 104605,
   "pending": [
     {
-      "id": 104587,
-      "source_post_url": "https://t.me/jirum/104587",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bmhCVKv",
-      "source_text": "7,500원 ☆특가\n오뚜기 진비빔면 12개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bmhCVKv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T05:00:25+00:00",
-      "title": "7,500원 ☆특가",
-      "sale_price_krw": 7500,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/VyD77UTtSSW4jKFCEnenw__CIzf129ijKOuP3HNBvFGHG3BwzmwXE3gndMQfHPZm2-7NuSA34I5TFqyR6OdpKw-_SvXGlLNV_nJs0lIOH3lF4IJBCRfRI_xyxKlCV2szjf4ErzK_Qf6AivA0jFROJWDNjj-nTDpkJcy_LboBmsP_wWArOIr7N1MN_at4ZHTUwmxk2w-_4Z97hk6IccDbhHNozAQrW3MxxMVTrGVk5DuTmxZ0b4dcoJ4mAOZsVhcfayy8ShQmp01cb_mR7VaC5QJ_3fgeddh1rkVVUO3XRLNTyL6wiQ4sUdcdvfVwCzR6i2SOAoJFkOydrzkgxTb2sg.jpg",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798088944,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7093215205",
-          "item_id": "17909995553",
-          "vendor_item_id": "85072684615"
-        },
-        "run_id": "51513961717"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104589,
       "source_post_url": "https://t.me/jirum/104589",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BCfQDTu",
@@ -139,39 +115,7 @@
       "image_url_candidate": "https://cdn4.telesco.pe/file/JyMBCpNi8Zu2ya7hWCWXvsbxyC_T7BpYS88_AFHL-_GQk_2tdd_BoFaIMlzAjtmw20eSLnF58xxXRGYFqxGQPNgILlP09LL8WxgmyMTFMQSnEX2q4RBK__ouEPKPMGKhvX4cQOloPZbuWfkOY_bZRQy6_kpFkHcjdW7VGL8n_iO2AQJo-CgUbaCV_j6OUYUVlAfYYtfniTA_G7TCpFxWNCrp8xLsBvJb-hj_O4kNCz5PMYXXNHvhVP1P1dHpva5-Kp2FEz9hryY87OVjejwzQ0acu3FJ0nqi38RnTySXEh81fNQr_iCxvDx8gLXrbrcvWcY9lNc7xQvDbIGX2PJVgQ.jpg"
     }
   ],
-  "in_flight": {
-    "id": 104587,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51517529951",
-    "at": "2026-12-24T05:27:21.223704+00:00",
-    "product_id": "7093215205",
-    "item_id": "17909995553",
-    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
-    "submit_attempted": true,
-    "checked_at": "2026-12-24T05:28:18.312965+00:00",
-    "submit_observation": {
-      "landing": "EDITOR",
-      "http_statuses": [
-        200
-      ],
-      "ui_reasons": [],
-      "api_reasons": [],
-      "ui_markers": [
-        "POLICY",
-        "POST"
-      ],
-      "api_markers": [],
-      "response_formats": [
-        "SERVER_ACTION"
-      ],
-      "dialog_types": [],
-      "new_alert_observed": true,
-      "failed_requests": 0,
-      "click_error": null,
-      "server_redirect_receipt": false,
-      "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
-    }
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -9192,6 +9136,40 @@
       "source_post_url": "https://t.me/jirum/104581",
       "source_title": "￦9,980원 ☆특가",
       "at": "2026-12-24T05:27:10.632821+00:00"
+    },
+    "104587": {
+      "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
+      "source_post_url": "https://t.me/jirum/104587",
+      "source_title": "7,500원 ☆특가",
+      "claimed_run_id": "51517529951",
+      "claimed_at": "2026-12-24T05:27:21.223704+00:00",
+      "previous_claim_status": "REVIEW_REQUIRED",
+      "may_already_be_published": true,
+      "at": "2026-12-24T05:29:42.144065+00:00",
+      "product_id": "7093215205",
+      "item_id": "17909995553",
+      "submit_observation": {
+        "landing": "EDITOR",
+        "http_statuses": [
+          200
+        ],
+        "ui_reasons": [],
+        "api_reasons": [],
+        "ui_markers": [
+          "POLICY",
+          "POST"
+        ],
+        "api_markers": [],
+        "response_formats": [
+          "SERVER_ACTION"
+        ],
+        "dialog_types": [],
+        "new_alert_observed": true,
+        "failed_requests": 0,
+        "click_error": null,
+        "server_redirect_receipt": false,
+        "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+      }
     }
   },
   "single_test_repost_20261103": {
