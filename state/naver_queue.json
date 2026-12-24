@@ -1,15 +1,16 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "iu-boyoung-1225",
-    "run_id": "51610867960",
-    "claimed_at": "2026-12-24T15:05:39.109521+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224529833390"
+    },
+    {
+      "id": "iu-boyoung-1225",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224529917680"
     }
   ]
 }
