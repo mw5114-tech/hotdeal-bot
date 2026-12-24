@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "gwansesa-ai-1225",
-    "run_id": "51684621993",
-    "claimed_at": "2026-12-24T23:16:29.782580+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -15,6 +11,11 @@
       "id": "iu-boyoung-1225",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224529917680"
+    },
+    {
+      "id": "gwansesa-ai-1225",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224530111169"
     }
   ]
 }
