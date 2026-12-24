@@ -1,0 +1,303 @@
+"""Queue packages committed under queue/ -> owner Naver Blog 오늘의 이슈.
+
+This is separate from the Daangn today-issue mirror: it never reads the café,
+never touches the mirror watermark state, and keeps its own receipts in
+state/naver_queue.json. It reuses only the mirror's editor publish engine
+(publish_article) and therefore shares the same Naver daily quota ledger and
+the workflow concurrency lock.
+
+Queue package format (queue/<id>.json, id = filename stem):
+    {
+      "title": "...",
+      "blocks": [
+        {"kind": "image", "file": "queue/assets/<id>-1.jpg"},
+        {"kind": "text", "text": "..."},
+        {"kind": "text", "text": "...", "bold": true}
+      ]
+    }
+Image files must be committed under queue/assets/ (jpg/png/webp, <=2.5MB).
+One unprocessed package is published per run, oldest filename first.
+An inflight claim blocks further runs until a human confirms the outcome;
+uncertain publications are never retried automatically.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import hashlib
+import json
+import os
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib import error, request
+
+from gh_only.today_issue_mirror import BLOG_RECEIPT_RE, publish_article, retry_state
+
+REPO = "mw5114-tech/hotdeal-bot"
+QUEUE_DIR = Path("queue")
+ASSETS_DIR = QUEUE_DIR / "assets"
+STATE_PATH = "state/naver_queue.json"
+ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$")
+MAX_IMAGE_SIZE = 2_500_000
+MAX_IMAGES = 12
+IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+
+
+def validate_queue_state(state):
+    if (not isinstance(state, dict) or state.get("schema") != 1
+            or not isinstance(state.get("receipts"), list)):
+        raise RuntimeError("QUEUE_STATE_INVALID")
+    inflight = state.get("inflight")
+    if inflight is not None and (
+        not isinstance(inflight, dict)
+        or not ID_RE.fullmatch(str(inflight.get("id", "")))
+    ):
+        raise RuntimeError("QUEUE_CLAIM_INVALID")
+    for receipt in state["receipts"]:
+        if (not isinstance(receipt, dict)
+                or not ID_RE.fullmatch(str(receipt.get("id", "")))
+                or receipt.get("status") != "PUBLISHED"
+                or not BLOG_RECEIPT_RE.fullmatch(receipt.get("url") or "")):
+            raise RuntimeError("QUEUE_STATE_INVALID")
+
+
+class QueueStore:
+    """GitHub Contents CAS for the queue-only state file."""
+
+    def __init__(self):
+        self.token = os.getenv("GH_STATE_TOKEN", "")
+        if os.getenv("GITHUB_REPOSITORY") != REPO or not self.token:
+            raise RuntimeError("QUEUE_STATE_AUTH_REQUIRED")
+
+    def api(self, method, payload=None):
+        req = request.Request(
+            f"https://api.github.com/repos/{REPO}/contents/{STATE_PATH}",
+            method=method, data=None if payload is None else json.dumps(payload).encode(),
+            headers={"Authorization": "Bearer " + self.token,
+                     "Accept": "application/vnd.github+json",
+                     "X-GitHub-Api-Version": "2022-11-28",
+                     "Content-Type": "application/json", "Cache-Control": "no-cache",
+                     "User-Agent": "NaverQueuePublisher/1.0"},
+        )
+        with request.urlopen(req, timeout=20) as res:
+            return json.load(res)
+
+    def read(self):
+        obj = self.api("GET")
+        state = json.loads(base64.b64decode(obj["content"]))
+        validate_queue_state(state)
+        return state, obj["sha"]
+
+    def write(self, state, sha, message):
+        validate_queue_state(state)
+        result = self.api("PUT", {
+            "message": message, "sha": sha, "branch": "main",
+            "content": base64.b64encode((json.dumps(state, ensure_ascii=False, indent=2)
+                                         + "\n").encode()).decode(),
+        })
+        if not isinstance(result.get("content", {}).get("sha"), str):
+            raise RuntimeError("QUEUE_STATE_WRITE_UNCONFIRMED")
+
+    def claim(self, ident):
+        claim = {"id": ident, "run_id": os.getenv("GITHUB_RUN_ID", ""),
+                 "claimed_at": datetime.now(timezone.utc).isoformat()}
+
+        def commit_claim():
+            state, sha = self.read()
+            if state.get("inflight") == claim:
+                return claim
+            if state.get("inflight"):
+                raise RuntimeError("QUEUE_ALREADY_CLAIMED_OR_STATE_CHANGED")
+            if any(r.get("id") == ident for r in state["receipts"]):
+                raise RuntimeError("QUEUE_ALREADY_PUBLISHED")
+            state["inflight"] = claim
+            self.write(state, sha, "state: claim naver queue package before final publish [skip ci]")
+            return claim
+
+        return retry_state(commit_claim, "queue_claim")
+
+    def finish(self, ident, url):
+        if not BLOG_RECEIPT_RE.fullmatch(url or ""):
+            raise RuntimeError("QUEUE_PUBLISH_RECEIPT_INVALID")
+        expected = {"id": ident, "status": "PUBLISHED", "url": url}
+
+        def commit_finish():
+            state, sha = self.read()
+            flight = state.get("inflight")
+            if flight is None and expected in state["receipts"]:
+                return
+            if not flight or flight.get("id") != ident:
+                raise RuntimeError("QUEUE_PUBLISH_RECEIPT_INVALID")
+            if any(r.get("id") == ident for r in state["receipts"]):
+                raise RuntimeError("QUEUE_PUBLISH_RECEIPT_CONFLICT")
+            state["inflight"] = None
+            state["receipts"] = (state["receipts"] + [expected])[-200:]
+            self.write(state, sha, "state: checkpoint naver queue package [skip ci]")
+
+        return retry_state(commit_finish, "queue_checkpoint")
+
+
+def load_package(path: Path):
+    ident = path.stem
+    if not ID_RE.fullmatch(ident):
+        raise RuntimeError("QUEUE_PACKAGE_ID_INVALID")
+    try:
+        pkg = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        raise RuntimeError("QUEUE_PACKAGE_UNREADABLE") from None
+    if not isinstance(pkg, dict):
+        raise RuntimeError("QUEUE_PACKAGE_INVALID")
+    title = pkg.get("title")
+    if (not isinstance(title, str) or not title.strip()
+            or len(title.encode("utf-16-le")) // 2 > 88):
+        raise RuntimeError("QUEUE_TITLE_UNSAFE_OR_TOO_LONG")
+    raw_blocks = pkg.get("blocks")
+    if not isinstance(raw_blocks, list) or not 1 <= len(raw_blocks) <= 100:
+        raise RuntimeError("QUEUE_BODY_EMPTY_OR_TOO_LARGE")
+    blocks = []
+    images = 0
+    total = 0
+    for block in raw_blocks:
+        if not isinstance(block, dict):
+            raise RuntimeError("QUEUE_UNKNOWN_BLOCK")
+        if block.get("kind") == "image":
+            images += 1
+            blocks.append({"kind": "image", "file": resolve_asset(block.get("file"))})
+        elif block.get("kind") == "text":
+            text = block.get("text")
+            if not isinstance(text, str) or not text.strip():
+                raise RuntimeError("QUEUE_TEXT_INVALID")
+            total += len(text)
+            run = {"text": text}
+            if block.get("bold") is True:
+                run["bold"] = True
+            blocks.append({"kind": "text", "text": text, "runs": [run]})
+        else:
+            raise RuntimeError("QUEUE_UNKNOWN_BLOCK")
+    if total == 0:
+        raise RuntimeError("QUEUE_BODY_EMPTY")
+    if total > 15000:
+        raise RuntimeError("QUEUE_BODY_TOO_LONG")
+    if images > MAX_IMAGES:
+        raise RuntimeError("QUEUE_TOO_MANY_IMAGES")
+    return ident, {"title": title.strip(), "blocks": blocks}
+
+
+def resolve_asset(value):
+    if not isinstance(value, str) or not value:
+        raise RuntimeError("QUEUE_IMAGE_FILE_INVALID")
+    path = Path(value)
+    # Only committed files under queue/assets/, never URLs or traversal.
+    if (path.is_absolute() or ".." in path.parts
+            or path.parts[:2] != ("queue", "assets")
+            or path.suffix.lower() not in IMAGE_EXTS):
+        raise RuntimeError("QUEUE_IMAGE_FILE_NOT_ALLOWED")
+    if not path.is_file():
+        raise RuntimeError("QUEUE_IMAGE_FILE_MISSING")
+    size = path.stat().st_size
+    if not 0 < size <= MAX_IMAGE_SIZE:
+        raise RuntimeError("QUEUE_IMAGE_SIZE_UNSUPPORTED")
+    from PIL import Image
+    with Image.open(path) as img:
+        if img.format not in {"WEBP", "PNG", "JPEG"} or getattr(img, "n_frames", 1) != 1:
+            raise RuntimeError("QUEUE_IMAGE_FORMAT_UNSUPPORTED")
+        img.verify()
+    return path
+
+
+def attach_image_hashes(article):
+    for block in article["blocks"]:
+        if block["kind"] == "image":
+            block["sha256"] = hashlib.sha256(block["file"].read_bytes()).hexdigest()
+
+
+def queue_packages():
+    if not QUEUE_DIR.is_dir():
+        return []
+    return sorted(p for p in QUEUE_DIR.glob("*.json") if p.is_file())
+
+
+def record_confirmed_receipt(ident, url):
+    print("QUEUE_CONFIRMED_RECEIPT " + json.dumps({"id": ident, "url": url}), flush=True)
+    folder = os.getenv("QUEUE_RECEIPT_DIR")
+    if not folder:
+        return
+    try:
+        path = Path(folder) / (ident + ".json")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = path.with_suffix(".tmp")
+        temporary.write_text(json.dumps(
+            {"schema": 1, "id": ident, "url": url,
+             "run_id": os.getenv("GITHUB_RUN_ID", "")}) + "\n", encoding="utf-8")
+        temporary.replace(path)
+    except OSError:
+        print("::warning::QUEUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
+
+
+def run(mode):
+    packages = queue_packages()
+    if mode == "check":
+        for path in packages:
+            ident, article = load_package(path)
+            print(f"QUEUE_PACKAGE_OK id={ident} photos="
+                  f"{sum(b['kind'] == 'image' for b in article['blocks'])}")
+        print(f"QUEUE_CHECK_ONLY packages={len(packages)} NO_NAVER_NO_STATE_WRITE")
+        return
+    if (os.getenv("GITHUB_ACTIONS") != "true"
+            or os.getenv("GITHUB_EVENT_NAME") not in {"push", "workflow_dispatch"}
+            or os.getenv("GITHUB_REF") != "refs/heads/main"
+            or os.getenv("GITHUB_RUN_ATTEMPT") != "1"):
+        raise RuntimeError("QUEUE_PUBLISH_ONLY_MAIN_PUSH_OR_DISPATCH")
+    store = QueueStore()
+    state, _ = retry_state(store.read, "queue_read_initial_state")
+    if state.get("inflight"):
+        raise RuntimeError("QUEUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
+    done = {r["id"] for r in state["receipts"]}
+    pending = [p for p in packages if p.stem not in done]
+    print(f"QUEUE_PENDING={len(pending)}")
+    if not pending:
+        print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
+        return
+    ident, article = load_package(pending[0])
+    attach_image_hashes(article)
+    from gh_only import naver_daily_quota as quota
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(headless=True)
+        try:
+            try:
+                url = publish_article(browser, article, lambda: store.claim(ident))
+            except quota.NaverDailyQuotaReached:
+                latest, _ = retry_state(store.read, "queue_read_after_quota")
+                if latest.get("inflight"):
+                    raise
+                # Keep the package queued for a later day; never discard.
+                print("QUEUE_DAILY_QUOTA_REACHED_KEPT_FOR_LATER")
+                return
+        finally:
+            browser.close()
+    record_confirmed_receipt(ident, url)
+    store.finish(ident, url)
+    print(f"QUEUE_PUBLISHED id={ident} {url}")
+    if len(pending) > 1:
+        print(f"QUEUE_REMAINING={len(pending) - 1} (one per run; dispatch again)")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=["check", "publish"])
+    args = parser.parse_args()
+    try:
+        run(args.mode)
+    except Exception as exc:
+        message = str(exc)
+        matched = re.search(r"\b(?:QUEUE|ISSUE|NAVER)_[A-Z0-9_]{4,100}\b", message)
+        code = matched.group(0) if matched else (message if re.fullmatch(
+            r"[A-Z][A-Z0-9_]{5,100}", message) else type(exc).__name__)
+        print("::error::NAVER_QUEUE_STOPPED " + code)
+        raise SystemExit(1) from None
+
+
+if __name__ == "__main__":
+    main()

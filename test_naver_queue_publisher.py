@@ -1,0 +1,87 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from gh_only import naver_queue_publisher as q
+
+
+class QueuePublisherTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / "queue" / "assets").mkdir(parents=True)
+        self._cwd = Path.cwd()
+        import os
+        os.chdir(self.root)
+
+    def tearDown(self):
+        import os
+        os.chdir(self._cwd)
+        self.tmp.cleanup()
+
+    def write_pkg(self, name, pkg):
+        path = self.root / "queue" / name
+        path.write_text(json.dumps(pkg, ensure_ascii=False), encoding="utf-8")
+        return path
+
+    def make_image(self, name="a-1.jpg"):
+        from PIL import Image
+        path = self.root / "queue" / "assets" / name
+        Image.new("RGB", (8, 8), "red").save(path, "JPEG")
+        return path
+
+    def test_text_and_image_package(self):
+        self.make_image()
+        path = self.write_pkg("2026-12-24-test.json", {
+            "title": "테스트 제목",
+            "blocks": [
+                {"kind": "image", "file": "queue/assets/a-1.jpg"},
+                {"kind": "text", "text": "본문입니다."},
+                {"kind": "text", "text": "굵게", "bold": True},
+            ],
+        })
+        ident, article = q.load_package(path)
+        self.assertEqual(ident, "2026-12-24-test")
+        self.assertEqual(article["blocks"][1]["runs"], [{"text": "본문입니다."}])
+        self.assertTrue(article["blocks"][2]["runs"][0]["bold"])
+        q.attach_image_hashes(article)
+        self.assertEqual(len(article["blocks"][0]["sha256"]), 64)
+
+    def test_rejects_url_and_traversal_images(self):
+        for bad in ("https://example.com/a.jpg", "queue/assets/../a.jpg",
+                    "queue/a.jpg", "/tmp/a.jpg"):
+            path = self.write_pkg("bad.json", {
+                "title": "제목",
+                "blocks": [{"kind": "image", "file": bad},
+                           {"kind": "text", "text": "본문"}],
+            })
+            with self.assertRaises(RuntimeError):
+                q.load_package(path)
+
+    def test_rejects_empty_and_unknown_blocks(self):
+        for blocks in ([], [{"kind": "video"}], [{"kind": "text", "text": "  "}]):
+            path = self.write_pkg("bad2.json", {"title": "제목", "blocks": blocks})
+            with self.assertRaises(RuntimeError):
+                q.load_package(path)
+
+    def test_state_validation(self):
+        q.validate_queue_state({"schema": 1, "inflight": None, "receipts": []})
+        q.validate_queue_state({"schema": 1, "inflight": {"id": "a-1"},
+                                "receipts": [{"id": "b-1", "status": "PUBLISHED",
+                                              "url": "https://blog.naver.com/mw5114/224529342938"}]})
+        with self.assertRaises(RuntimeError):
+            q.validate_queue_state({"schema": 1, "inflight": None,
+                                    "receipts": [{"id": "b-1", "status": "PUBLISHED",
+                                                  "url": "https://example.com/1"}]})
+
+    def test_check_mode_no_state(self):
+        self.write_pkg("only.json", {"title": "제목",
+                                     "blocks": [{"kind": "text", "text": "본문"}]})
+        with mock.patch.object(q, "QueueStore", side_effect=AssertionError):
+            q.run("check")
+
+
+if __name__ == "__main__":
+    unittest.main()

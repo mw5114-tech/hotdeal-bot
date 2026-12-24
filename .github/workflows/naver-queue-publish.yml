@@ -1,0 +1,79 @@
+name: NAVER BLOG | 큐 발행 (queue/ 패키지)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'publish = 큐 미처리 1개 발행 / check = 패키지 검증만'
+        type: choice
+        default: publish
+        options:
+          - publish
+          - check
+  push:
+    branches: [main]
+    paths:
+      - 'queue/**'
+      - '.github/workflows/naver-queue-publish.yml'
+      - 'gh_only/naver_queue_publisher.py'
+      - 'test_naver_queue_publisher.py'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # Code pushes run synthetic tests only: no site access, secrets or posting.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --with-deps --only-shell chromium
+      - run: python -m unittest -v test_naver_queue_publisher.py
+
+  publish-queue:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    # Same Naver publishing lock and daily quota as the hotdeal writer and
+    # the today-issue mirror.
+    concurrency:
+      group: naver-blog-jirum-state-and-publisher
+      cancel-in-progress: false
+    env:
+      GH_STATE_TOKEN: ${{ github.token }}
+      NAVER_BLOG_STORAGE_STATE_JSON: ${{ (github.event_name == 'push' || inputs.mode == 'publish') && secrets.NAVER_BLOG_STORAGE_STATE_JSON || '' }}
+      QUEUE_MODE: ${{ github.event_name == 'push' && 'publish' || inputs.mode }}
+      QUEUE_RECEIPT_DIR: naver-queue-receipts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --with-deps --only-shell chromium
+      - run: python -m unittest -v test_naver_queue_publisher.py
+      - name: Publish oldest pending queue package
+        run: python -m gh_only.naver_queue_publisher "$QUEUE_MODE"
+      - name: Preserve confirmed receipts even when state checkpoint fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naver-queue-confirmed-${{ github.run_id }}
+          path: naver-queue-receipts/*.json
+          if-no-files-found: ignore
+          retention-days: 14
