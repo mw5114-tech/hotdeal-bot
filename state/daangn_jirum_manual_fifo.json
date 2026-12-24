@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104558,
-  "pending": [
-    {
-      "id": 104558,
-      "source_post_url": "https://t.me/jirum/104558",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/op5Drjq",
-      "source_text": "21,460원 ☆특가\n락토핏 다이어트 유산균 60p, 120g, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/op5Drjq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T03:15:27+00:00",
-      "title": "21,460원 ☆특가",
-      "sale_price_krw": 21460
-    }
-  ],
-  "in_flight": {
-    "id": 104558,
-    "status": "CLAIMED",
-    "run_id": "51498890818",
-    "at": "2026-12-24T03:17:36.236643+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5515,6 +5500,16 @@
       "vendor_item_id": "95974508520",
       "at": "2026-12-24T03:11:54.491865+00:00",
       "run_id": "51497867217"
+    },
+    "104558": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%9D%BD%ED%86%A0%ED%95%8F-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8-%EC%9C%A0%EC%82%B0%EA%B7%A0-60p-120g-2%EA%B0%9C-20%ED%95%A0%EC%9D%B8-Pk9NYRBj?from=write",
+      "posted_at_utc": "2026-12-24T03:15:27+00:00",
+      "product_id": "7956476557",
+      "item_id": "24733685856",
+      "vendor_item_id": "91742539748",
+      "at": "2026-12-24T03:17:53.850088+00:00",
+      "run_id": "51498890818"
     }
   },
   "skipped_non_coupang": 5219,
