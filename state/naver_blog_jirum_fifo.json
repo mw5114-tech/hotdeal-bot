@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104590,
-  "pending": [],
+  "last_scanned_id": 104591,
+  "pending": [
+    {
+      "id": 104581,
+      "source_message_id": 104581,
+      "source_post_url": "https://t.me/jirum/104581",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RAhn5eY",
+      "title": "￦9,980원 ☆특가",
+      "source_text": "￦9,980원 ☆특가\n오리코 C타입 4 in 1 USB 3.0 Type-C PD 60W 알루미늄 멀티허브 BHC2\n[퀘이사존/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RAhn5eY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9980,
+      "posted_at_utc": "2026-12-24T04:36:26+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798088847,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9737712877",
+          "item_id": "29143014837",
+          "vendor_item_id": "96066490299"
+        },
+        "run_id": "51513961717"
+      }
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3217,6 +3241,10 @@
       "item_id": "27240175077",
       "previous_source_id": "104467",
       "at": "2026-12-24T05:05:53.989508+00:00"
+    },
+    "104591": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-24T05:07:31.398141+00:00"
     }
   },
   "in_flight": null,
@@ -3254,29 +3282,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 104581,
-      "source_message_id": 104581,
-      "source_post_url": "https://t.me/jirum/104581",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RAhn5eY",
-      "title": "￦9,980원 ☆특가",
-      "source_text": "￦9,980원 ☆특가\n오리코 C타입 4 in 1 USB 3.0 Type-C PD 60W 알루미늄 멀티허브 BHC2\n[퀘이사존/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RAhn5eY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9980,
-      "posted_at_utc": "2026-12-24T04:36:26+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798088847,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9737712877",
-          "item_id": "29143014837",
-          "vendor_item_id": "96066490299"
-        },
-        "run_id": "51513961717"
-      }
-    },
     {
       "id": 104587,
       "source_message_id": 104587,
