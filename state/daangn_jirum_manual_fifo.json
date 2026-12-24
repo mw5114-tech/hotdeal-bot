@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104501,
-  "pending": [
-    {
-      "id": 104501,
-      "source_post_url": "https://t.me/jirum/104501",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HTS5ZB3",
-      "source_text": "12,100원 ☆특가\n오뚜기 짜슐랭 145g, 20개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HTS5ZB3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T01:36:26+00:00",
-      "title": "12,100원 ☆특가",
-      "sale_price_krw": 12100,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/v5sghoidJ2nq-tHfmv7uNXCcv3AgyPDiyD_rmibUzRIafXBpPrB1o4-oLIvyLXOhtAS_BhPwB62mqnUcgNg0fEtt3bP6BO473BC_OuDi9duVp5Vp_MYMrw1KpUUDK1YZ7GVBTpKn6hSrfc4yp4kVX8zZmkClPNGn15B9IZMB3dvxcUP10AgSLVPOnhc2eiRvKHH4sylPwh0H03l8CpWKGhpFflripabi42hqT7d3AYMVBNiBQ26Lom2zTeuQE_mCDQjhHyRzVdaYcB0ySFLKpS4aBowknsfg_SDQeWBOdZwu_g5M0fUvkzGWyq3PHlerPuq8eQfArHGYStUkXM1Xow.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104501,
-    "status": "CLAIMED",
-    "run_id": "51484001493",
-    "at": "2026-12-24T01:37:57.127606+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5407,6 +5390,16 @@
       "vendor_item_id": "86701725893",
       "at": "2026-12-24T01:21:46.608188+00:00",
       "run_id": "51481467964"
+    },
+    "104501": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EC%98%A4%EB%9A%9C%EA%B8%B0-%EC%A7%9C%EC%8A%90%EB%9E%AD-145g-10%EA%B0%9C-AO3YD1DA?from=write",
+      "posted_at_utc": "2026-12-24T01:36:26+00:00",
+      "product_id": "6480900046",
+      "item_id": "19154733785",
+      "vendor_item_id": "86273585555",
+      "at": "2026-12-24T01:38:16.352321+00:00",
+      "run_id": "51484001493"
     }
   },
   "skipped_non_coupang": 5195,
