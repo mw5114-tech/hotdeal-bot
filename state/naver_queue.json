@@ -1,9 +1,11 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "2026-12-24-kimsong",
-    "run_id": "51593941953",
-    "claimed_at": "2026-12-24T13:23:50.010523+00:00"
-  },
-  "receipts": []
+  "inflight": null,
+  "receipts": [
+    {
+      "id": "2026-12-24-kimsong",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224529833390"
+    }
+  ]
 }
