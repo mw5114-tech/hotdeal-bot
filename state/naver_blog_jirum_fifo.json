@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104619,
-  "pending": [
-    {
-      "id": 104619,
-      "source_message_id": 104619,
-      "source_post_url": "https://t.me/jirum/104619",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dj3SFXi",
-      "title": "14,920원 ☆특가",
-      "source_text": "14,920원 ☆특가\n메고지고 찹쌀 누룽지 6가지맛 선물세트\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dj3SFXi\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14920,
-      "posted_at_utc": "2026-12-24T06:13:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1175,6 +1164,12 @@
       "at": "2026-12-24T06:08:45.042573+00:00",
       "product_id": "7191798659",
       "item_id": "18625446950"
+    },
+    "104619": {
+      "url": "https://blog.naver.com/mw5114/224529386454",
+      "at": "2026-12-24T06:15:52.890693+00:00",
+      "product_id": "9743185013",
+      "item_id": "29164265379"
     }
   },
   "skipped": {
@@ -3337,14 +3332,7 @@
       "at": "2026-12-24T06:01:23.265150+00:00"
     }
   },
-  "in_flight": {
-    "id": 104619,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51524742268",
-    "at": "2026-12-24T06:15:03.503580+00:00",
-    "product_id": "9743185013",
-    "item_id": "29164265379"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
