@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104814,
+  "last_scanned_id": 104815,
   "pending": [],
   "published": {
     "103385": {
@@ -3828,6 +3828,10 @@
       "item_id": "28656399305",
       "previous_source_id": "104805",
       "at": "2026-12-24T16:30:09.250534+00:00"
+    },
+    "104814": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-24T19:01:30.124351+00:00"
     }
   },
   "in_flight": null,
@@ -3864,31 +3868,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 104814,
-      "source_message_id": 104814,
-      "source_post_url": "https://t.me/jirum/104814",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RXvtnWh",
-      "title": "12,580원 ☆특가",
-      "source_text": "12,580원 ☆특가\n지도표성경 김 참돌자반 밥반찬 80g x 4개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RXvtnWh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12580,
-      "posted_at_utc": "2026-12-24T17:34:26+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798134494,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7360003427",
-          "item_id": "18960159796",
-          "vendor_item_id": "3066534715"
-        },
-        "run_id": "51636676354"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
