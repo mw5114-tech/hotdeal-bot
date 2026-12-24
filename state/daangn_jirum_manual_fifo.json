@@ -3,17 +3,6 @@
   "last_scanned_id": 104575,
   "pending": [
     {
-      "id": 104573,
-      "source_post_url": "https://t.me/jirum/104573",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/q4NKwQB",
-      "source_text": "10,420원 ☆특가\n크라운 고소한 땅콩샌드 279g 4개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/q4NKwQB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T04:09:29+00:00",
-      "title": "10,420원 ☆특가",
-      "sale_price_krw": 10420,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/a2th8HzHaUyRQAqMNFEh6jW7SX_AyldMyFc8KaGOqEyuXYivfXSd9qQoNQn_UkovArM3-EfYouupx36VKCQ3kuIiwKI91vICR2XtkgOfTK2l3OtWsc5urK_0LL43zj3LFDinrduI9xMKDeNFC_tcoVyONdT5_ElTMPtWjzNo3IsSqsIfeeg-B1PrnYC58Qla1C6TnF9s7GaEUu4TM4_zKK18aqj9fkhfeTwucI1P5ZLto0CbYEt-XrK5AYQ_N77zjZ2zRrVa4Nk9PkGpBWFzpWtLvbO5mzY1C_Di2GQ2Sgfq4RQCk5lpHUO2JBSLgtpM9fEjQP55bPxzl4ERGN41_g.jpg"
-    },
-    {
       "id": 104575,
       "source_post_url": "https://t.me/jirum/104575",
       "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ttPD7NK",
@@ -23,15 +12,7 @@
       "sale_price_krw": 14190
     }
   ],
-  "in_flight": {
-    "id": 104573,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51506656662",
-    "at": "2026-12-24T04:12:37.461039+00:00",
-    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
-    "submit_attempted": true,
-    "checked_at": "2026-12-24T04:12:56.685534+00:00"
-  },
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -8894,6 +8875,16 @@
       "source_post_url": "https://t.me/jirum/104572",
       "source_title": "17,350원 ☆특가",
       "at": "2026-12-24T04:12:03.634883+00:00"
+    },
+    "104573": {
+      "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
+      "source_post_url": "https://t.me/jirum/104573",
+      "source_title": "10,420원 ☆특가",
+      "claimed_run_id": "51506656662",
+      "claimed_at": "2026-12-24T04:12:37.461039+00:00",
+      "previous_claim_status": "REVIEW_REQUIRED",
+      "may_already_be_published": true,
+      "at": "2026-12-24T04:13:10.716120+00:00"
     }
   },
   "single_test_repost_20261103": {
