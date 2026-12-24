@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104564,
-  "pending": [],
+  "last_scanned_id": 104566,
+  "pending": [
+    {
+      "id": 104565,
+      "source_message_id": 104565,
+      "source_post_url": "https://t.me/jirum/104565",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2XxuMk8",
+      "title": "9,740원 ☆특가",
+      "source_text": "9,740원 ☆특가\n사이오스 올레오크림 염모제, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2XxuMk8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9740,
+      "posted_at_utc": "2026-12-24T03:38:25+00:00"
+    },
+    {
+      "id": 104566,
+      "source_message_id": 104566,
+      "source_post_url": "https://t.me/jirum/104566",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Zm8pzEr",
+      "title": "10,000원 ☆특가",
+      "source_text": "10,000원 ☆특가\n오뚜기 이금기 프리미엄 굴소스, 510g, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Zm8pzEr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10000,
+      "posted_at_utc": "2026-12-24T03:38:29+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3118,6 +3139,10 @@
       "item_id": "23169663146",
       "previous_source_id": "104487",
       "at": "2026-12-24T03:18:37.146160+00:00"
+    },
+    "104535": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-24T03:39:00.368434+00:00"
     }
   },
   "in_flight": null,
@@ -3154,31 +3179,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 104535,
-      "source_message_id": 104535,
-      "source_post_url": "https://t.me/jirum/104535",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zEgKocx",
-      "title": "5,460원 ☆특가",
-      "source_text": "5,460원 ☆특가\n바릴라 르네상스 링귀니, 500g, 2개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zEgKocx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5460,
-      "posted_at_utc": "2026-12-24T02:38:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798080842,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7450289495",
-          "item_id": "25926891363",
-          "vendor_item_id": "92912287936"
-        },
-        "run_id": "51494342449"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
