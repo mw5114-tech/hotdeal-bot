@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104543,
-  "pending": [
-    {
-      "id": 104543,
-      "source_post_url": "https://t.me/jirum/104543",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Rsnj8uv",
-      "source_text": "21,840원 ☆특가\n찍먹오감자버터갈릭 5개+찍먹 나쵸 치폴레마요 5개+찍먹 예감 치폴레 5개+갈릭마요 5개\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Rsnj8uv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-24T03:07:45+00:00",
-      "title": "21,840원 ☆특가",
-      "sale_price_krw": 21840,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/KU3gDV3zkvH23zILHodsFCtOt6gayqy7E-07Ng44fV76gWk1BYv9VG-VPoZxkgeDQMuxwgy8U09OEPq0ie7BB2U_E0GcnyKqiENW5LuaWpUwo5fBA4mMgGPNW4ba4uHKMjvds7wRfXLQym8AY7-uSW1G2-IUi94nFYLlomd7HsBcWT8FKAtBNZa-B_SqDud2LkSuu4UhWq2wenqZKTjPeBvE9L8oWdDq7oZKwoboqMcFmBh1WKmzh2LFdDxWU9VPvvvZDz1uJArtfPiMdTgKeOY73vFjydC0bFXmk8m2pJWJuYz30XOHgv0qxVWbw4g7nDpgMQlCt-2PBPRACQpZtA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8683,6 +8671,13 @@
       "item_id": "19725077642",
       "previous_source_id": "104537",
       "at": "2026-12-24T03:09:03.477580+00:00"
+    },
+    "104543": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104543",
+      "source_title": "21,840원 ☆특가",
+      "at": "2026-12-24T03:09:53.922989+00:00",
+      "attempts": 1
     }
   },
   "single_test_repost_20261103": {
