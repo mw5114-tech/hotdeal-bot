@@ -3,16 +3,6 @@
   "last_scanned_id": 104604,
   "pending": [
     {
-      "id": 104600,
-      "source_message_id": 104600,
-      "source_post_url": "https://t.me/jirum/104600",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ykfJTsS",
-      "title": "11,850원 ☆특가",
-      "source_text": "11,850원 ☆특가\n오리온 치즈뿌린 치킨팝 65g 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ykfJTsS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11850,
-      "posted_at_utc": "2026-12-24T05:16:46+00:00"
-    },
-    {
       "id": 104601,
       "source_message_id": 104601,
       "source_post_url": "https://t.me/jirum/104601",
@@ -1193,6 +1183,12 @@
       "at": "2026-12-24T05:18:51.591691+00:00",
       "product_id": "6233011802",
       "item_id": "19421827741"
+    },
+    "104600": {
+      "url": "https://blog.naver.com/mw5114/224529308091",
+      "at": "2026-12-24T05:20:09.057488+00:00",
+      "product_id": "7357911371",
+      "item_id": "27240245695"
     }
   },
   "skipped": {
@@ -3302,14 +3298,7 @@
       "at": "2026-12-24T05:18:56.712775+00:00"
     }
   },
-  "in_flight": {
-    "id": 104600,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51516351649",
-    "at": "2026-12-24T05:19:22.219799+00:00",
-    "product_id": "7357911371",
-    "item_id": "27240245695"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
