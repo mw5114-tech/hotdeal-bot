@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104760,
-  "pending": [
-    {
-      "id": 104759,
-      "source_message_id": 104759,
-      "source_post_url": "https://t.me/jirum/104759",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UY9ScCL",
-      "title": "6,900원 ☆특가",
-      "source_text": "6,900원 ☆특가\n포그온 귀마개 일체형 방한마스크 1+1\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UY9ScCL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-24T13:42:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1307,6 +1296,12 @@
       "at": "2026-12-24T13:07:04.710356+00:00",
       "product_id": "2287357977",
       "item_id": "3931696161"
+    },
+    "104759": {
+      "url": "https://blog.naver.com/mw5114/224529850658",
+      "at": "2026-12-24T13:44:37.507798+00:00",
+      "product_id": "9782016047",
+      "item_id": "29285584771"
     }
   },
   "skipped": {
@@ -3714,14 +3709,7 @@
       "at": "2026-12-24T13:43:35.357030+00:00"
     }
   },
-  "in_flight": {
-    "id": 104759,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51597248167",
-    "at": "2026-12-24T13:43:51.266265+00:00",
-    "product_id": "9782016047",
-    "item_id": "29285584771"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
