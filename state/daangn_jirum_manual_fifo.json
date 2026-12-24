@@ -25,7 +25,14 @@
       "photo_prepare_failure_count": 1
     }
   ],
-  "in_flight": null,
+  "in_flight": {
+    "id": 104580,
+    "status": "CLAIMED",
+    "run_id": "51514850793",
+    "at": "2026-12-24T05:07:43.742624+00:00",
+    "product_id": "9724594864",
+    "item_id": "29101206059"
+  },
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
