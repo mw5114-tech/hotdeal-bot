@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104679,
-  "pending": [
-    {
-      "id": 104679,
-      "source_message_id": 104679,
-      "source_post_url": "https://t.me/jirum/104679",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/eUmhimV",
-      "title": "5,640원 ☆특가",
-      "source_text": "5,640원 ☆특가\n꽃게랑 오리지널맛, 70g, 6개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/eUmhimV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5640,
-      "posted_at_utc": "2026-12-24T09:15:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1223,6 +1212,12 @@
       "at": "2026-12-24T09:17:13.853214+00:00",
       "product_id": "7851781103",
       "item_id": "21403183064"
+    },
+    "104679": {
+      "url": "https://blog.naver.com/mw5114/224529618507",
+      "at": "2026-12-24T09:18:24.910787+00:00",
+      "product_id": "3986136",
+      "item_id": "18172594139"
     }
   },
   "skipped": {
@@ -3485,14 +3480,7 @@
       "at": "2026-12-24T09:06:55.276008+00:00"
     }
   },
-  "in_flight": {
-    "id": 104679,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51553558531",
-    "at": "2026-12-24T09:17:39.490365+00:00",
-    "product_id": "3986136",
-    "item_id": "18172594139"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
