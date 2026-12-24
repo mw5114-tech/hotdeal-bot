@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104571,
-  "pending": [
-    {
-      "id": 104571,
-      "source_post_url": "https://t.me/jirum/104571",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UqY6CLf",
-      "source_text": "7,380원 ☆특가\n무뚝뚝 감자칩 통후추소금맛 4봉\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UqY6CLf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T04:06:25+00:00",
-      "title": "7,380원 ☆특가",
-      "sale_price_krw": 7380,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/FcozawMMnKSnhuF2osAc00L8_vmdEkr2KFuhwTOEQHJIJp4g4bdwC-hgpgpnKKroMuduUkoBDxHtC-PEkTCBwbuDx4hS6ZnrzK4G2IUEC7XaiQTE3wfgZ86DW6oLUBixANKtmDbAHvLf42h4j6JQkhZjBKdcTgfHO8uEEJFZIhsq4zmCPV6_09zgylmNwfl9Eo74EpzOJlGMb5lkyqJIl9HnTjuD3L6-DV0YKMQ8faM8e-W0OOi67wLu4sGgJuC3vty7sICf-TPMPdRl57bRkQBXH2aQIFOcK5VlzkLcDmraRkBEdZur01ULw96gBUZ-DtDdcKb8Q5IZ2_81LdXwiA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8862,6 +8850,15 @@
       "previous_claim_status": "REVIEW_REQUIRED",
       "may_already_be_published": true,
       "at": "2026-12-24T04:07:13.230300+00:00"
+    },
+    "104571": {
+      "status": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104571",
+      "source_title": "7,380원 ☆특가",
+      "product_id": "6482402422",
+      "item_id": "23169663146",
+      "previous_source_id": "104487",
+      "at": "2026-12-24T04:08:43.487191+00:00"
     }
   },
   "single_test_repost_20261103": {
