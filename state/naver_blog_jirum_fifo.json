@@ -3,16 +3,6 @@
   "last_scanned_id": 104543,
   "pending": [
     {
-      "id": 104540,
-      "source_message_id": 104540,
-      "source_post_url": "https://t.me/jirum/104540",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/icyKcrL",
-      "title": "19,270원 ☆특가",
-      "source_text": "19,270원 ☆특가\n나랑드사이다 제로 그린애플 245ml 60개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/icyKcrL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19270,
-      "posted_at_utc": "2026-12-24T03:07:30+00:00"
-    },
-    {
       "id": 104541,
       "source_message_id": 104541,
       "source_post_url": "https://t.me/jirum/104541",
@@ -3042,6 +3032,14 @@
     "104505": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-24T02:41:44.955196+00:00"
+    },
+    "104540": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104540",
+      "product_id": "7460519780",
+      "item_id": "25742251492",
+      "previous_source_id": "104519",
+      "at": "2026-12-24T03:09:00.220876+00:00"
     }
   },
   "in_flight": null,
