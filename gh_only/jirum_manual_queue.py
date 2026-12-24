@@ -2162,6 +2162,16 @@ def main():
     parser.add_argument("command", choices=("scan", "publish", "drain"))
     args = parser.parse_args()
     check_run_trigger()
+    # The shared Naver channel imports this module's helpers, not this CLI.
+    # Stop Daangn scans/claims before state access or browser launch.
+    from gh_only.jirum_manual_publisher import DAANGN_GLOBAL_PUBLISH_PAUSED
+    if DAANGN_GLOBAL_PUBLISH_PAUSED:
+        print("DAANGN_GLOBAL_PAUSED_NO_SCAN_NO_POST")
+        output = os.getenv("GITHUB_OUTPUT")
+        if output and args.command == "scan":
+            with open(output, "a", encoding="utf-8") as f:
+                f.write("has_deal=false\n")
+        return 0
     store = GithubState()
     if args.command == "scan":
         expected = int(os.getenv("JIRUM_EXPECTED_SOURCE_ID") or "0")

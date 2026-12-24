@@ -12,6 +12,25 @@ from gh_only.jirum_manual_publisher import (
 )
 
 
+class OwnerGlobalPauseTests(unittest.TestCase):
+    def test_live_publish_is_blocked_before_browser_and_before_receipts(self):
+        from unittest.mock import patch
+        from gh_only.jirum_manual_publisher import publish_one
+        for target in ("https://cafe.daangn.com/hal-injeongbo-h",
+                       "https://cafe.daangn.com/f97o44",
+                       "https://cafe.daangn.com/busan-sageonsag",
+                       "https://cafe.daangn.com/i-gagyeog-mos-c"):
+            with self.subTest(target=target), patch.dict(
+                    "os.environ", {"DAANGN_CAFE_TARGET_URL": target,
+                                   "DAANGN_CAFE_PUBLISH_ENABLED": "true",
+                                   "DAANGN_PUBLISH_PAUSED": "false"}):
+                result = publish_one({"source_id": 104580})
+                self.assertEqual(result["error_reason"], "DAANGN_GLOBAL_PUBLISH_PAUSED")
+                self.assertEqual(result["status"], "ABORTED_BEFORE_SUBMIT")
+                self.assertIs(result["submit_attempted"], False)
+                self.assertIsNone(result["post_url"])
+
+
 class SubmitConfirmationTests(unittest.TestCase):
     prefix = "/hal-injeongbo-h/posts/"
     editor = "https://cafe.daangn.com" + prefix + "new"

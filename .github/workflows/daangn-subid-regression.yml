@@ -83,7 +83,17 @@ jobs:
           assert 'apply_official_api_link' in Path('gh_only/naver_blog_jirum.py').read_text()
           assert 'python -m gh_only.naver_blog_jirum batch' in main
           assert 'MAX_BATCH_POSTS = 6' in Path('gh_only/naver_blog_jirum.py').read_text()
-          restored = Path('.github/workflows/daangn-cafe-restored.yml').read_text()
+          paused = Path('.github/workflows/daangn-cafe-restored.yml').read_text()
+          restored = Path('archive/daangn/daangn-restored-before-owner-pause-20261224.yml').read_text()
+          # Preserve the original approved target/config for an owner-requested
+          # restart, but the executable workflow must have no posting capability.
+          assert "DAANGN_HOTDEAL_PAUSED_NO_SCAN_NO_POST" in paused
+          assert "workflow_call:" in paused and "workflow_dispatch:" in paused
+          assert "permissions: {}" in paused
+          for forbidden in ("  schedule:", "  push:", "cron:", "secrets.", "uses:",
+                            "contents: write", "actions: write", "python -m", "gh workflow run"):
+              assert forbidden not in paused, forbidden
+          assert paused.count("        run:") == 1
           assert 'https://cafe.daangn.com/hal-injeongbo-h' in restored
           assert "DAANGN_PUBLISH_PAUSED: 'false'" in restored
           assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in restored
@@ -106,9 +116,11 @@ jobs:
           queue_code = Path('gh_only/jirum_manual_queue.py').read_text()
           assert 'geojijeol-yagje' not in publisher_code
           assert 'SECONDARY_STATE_PATH' not in queue_code
+          assert "DAANGN_GLOBAL_PUBLISH_PAUSED = True" in publisher_code
+          assert "DAANGN_GLOBAL_PAUSED_NO_SCAN_NO_POST" in queue_code
           assert "state/daangn_jirum_manual_fifo.json" in queue_code
           busan = (workflow_dir / 'daangn-cafe-busan-over30.yml').read_text()
-          # Keep the shared caller compatible, but only Busan is paused.
+          # Keep both shared caller interfaces compatible while Daangn is paused.
           assert 'daangn-busan-over30:' in main
           assert 'uses: ./.github/workflows/daangn-cafe-busan-over30.yml' in main
           assert "DAANGN_BUSAN_PAUSED_NO_SCAN_NO_POST" in busan

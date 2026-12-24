@@ -27,6 +27,9 @@ SAGEONSAG_CAFE = "https://cafe.daangn.com/busan-sageonsag"
 SAGEONSAG_BOARD = "오늘의 핫딜"
 # Owner requested a complete stop for this cafe on 2026-12-22.
 SAGEONSAG_PUBLISH_PAUSED = True
+# Owner-requested global posting stop, 2026-12-24. No Daangn live submit
+# even if a legacy workflow/manual entrypoint still carries old enable flags.
+DAANGN_GLOBAL_PUBLISH_PAUSED = True
 
 def target_for_cafe(base_url: str) -> tuple[str, str]:
     """Use a fixed, known Daangn-owned cafe; never allow arbitrary destinations."""
@@ -691,6 +694,13 @@ def wait_for_published_format(page, article, post_title, board_label, target, ch
 def publish_one(article: dict, state_secret: str | None = None,
                 *, dry_run: bool = False) -> dict:
     """Attempt exactly one submission. Caller already persisted claim."""
+    if DAANGN_GLOBAL_PUBLISH_PAUSED and not dry_run:
+        return {
+            "status": "ABORTED_BEFORE_SUBMIT",
+            "source_id": article.get("source_id"), "submit_attempted": False,
+            "post_url": None, "failure_stage": "OWNER_PUBLISH_PAUSED",
+            "error_reason": "DAANGN_GLOBAL_PUBLISH_PAUSED",
+        }
     import os
     from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 

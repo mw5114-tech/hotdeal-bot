@@ -43,9 +43,15 @@ jobs:
           assert "uses: ./.github/workflows/daangn-cafe-busan-over30.yml" in naver
           assert "uses: ./.github/workflows/daangn-cafe-restored.yml" in naver
           assert "NAVER_BLOG_PUBLISH_ENABLED: 'true'" in naver
-          assert "DAANGN_CAFE_PUBLISH_ENABLED: 'true'" in cafe
-          assert "DAANGN_BUSAN_CAFE_MODE:" not in cafe
-          assert "https://cafe.daangn.com/hal-injeongbo-h" in cafe
+          assert "DAANGN_HOTDEAL_PAUSED_NO_SCAN_NO_POST" in cafe
+          assert "workflow_call:" in cafe and "workflow_dispatch:" in cafe
+          assert "permissions: {}" in cafe
+          for forbidden in ("  schedule:", "  push:", "cron:", "secrets.", "uses:",
+                            "contents: write", "actions: write", "python -m", "gh workflow run"):
+              assert forbidden not in cafe, forbidden
+          assert cafe.count("        run:") == 1
+          archived = Path("archive/daangn/daangn-restored-before-owner-pause-20261224.yml").read_text()
+          assert "https://cafe.daangn.com/hal-injeongbo-h" in archived
           assert "PAUSED - NO POST" in busan
           from gh_only.jirum_manual_queue import busan_discount_eligible
           def deal(pct, sale):
@@ -57,5 +63,6 @@ jobs:
           assert not busan_discount_eligible(deal(30, 7250))
           pub=Path("gh_only/jirum_manual_publisher.py").read_text()
           assert pub.index('result["busan_members_only_verified_before_submit"] = verify_busan_members_only(page)') < pub.index('submit.click(timeout=10000)')
-          print("BUSAN_PAUSED_OTHER_CHANNELS_ACTIVE_GUARDS_OK")
+          assert "DAANGN_GLOBAL_PUBLISH_PAUSED = True" in pub
+          print("DAANGN_ALL_PAUSED_NAVER_ACTIVE_GUARDS_OK")
           PY
