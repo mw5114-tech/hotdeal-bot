@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104743,
-  "pending": [
-    {
-      "id": 104743,
-      "source_message_id": 104743,
-      "source_post_url": "https://t.me/jirum/104743",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/B2nua48",
-      "title": "17,390원 ☆특가",
-      "source_text": "17,390원 ☆특가\n도무스 낭만 플러스 전기그릴 700W\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/B2nua48\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17390,
-      "posted_at_utc": "2026-12-24T11:40:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1283,6 +1272,12 @@
       "at": "2026-12-24T11:42:55.760539+00:00",
       "product_id": "5926506253",
       "item_id": "10518639306"
+    },
+    "104743": {
+      "url": "https://blog.naver.com/mw5114/224529746288",
+      "at": "2026-12-24T11:44:06.381495+00:00",
+      "product_id": "5047878184",
+      "item_id": "6804827715"
     }
   },
   "skipped": {
@@ -3666,14 +3661,7 @@
       "at": "2026-12-24T11:40:05.680773+00:00"
     }
   },
-  "in_flight": {
-    "id": 104743,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51577561191",
-    "at": "2026-12-24T11:43:18.693475+00:00",
-    "product_id": "5047878184",
-    "item_id": "6804827715"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
