@@ -1,7 +1,48 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104599,
-  "pending": [],
+  "last_scanned_id": 104604,
+  "pending": [
+    {
+      "id": 104600,
+      "source_message_id": 104600,
+      "source_post_url": "https://t.me/jirum/104600",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ykfJTsS",
+      "title": "11,850원 ☆특가",
+      "source_text": "11,850원 ☆특가\n오리온 치즈뿌린 치킨팝 65g 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ykfJTsS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11850,
+      "posted_at_utc": "2026-12-24T05:16:46+00:00"
+    },
+    {
+      "id": 104601,
+      "source_message_id": 104601,
+      "source_post_url": "https://t.me/jirum/104601",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CvmqtWQ",
+      "title": "5,300원 ☆특가",
+      "source_text": "5,300원 ☆특가\n롯데제과 빠다코코낫 오리지날, 600g, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CvmqtWQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5300,
+      "posted_at_utc": "2026-12-24T05:16:50+00:00"
+    },
+    {
+      "id": 104603,
+      "source_message_id": 104603,
+      "source_post_url": "https://t.me/jirum/104603",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yHFJpCh",
+      "title": "13,650원 ☆특가",
+      "source_text": "13,650원 ☆특가\n국내산 구운계란 60구 대란\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yHFJpCh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 13650,
+      "posted_at_utc": "2026-12-24T05:17:25+00:00"
+    },
+    {
+      "id": 104604,
+      "source_message_id": 104604,
+      "source_post_url": "https://t.me/jirum/104604",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bUDcUDK",
+      "title": "14,840원 ☆특가",
+      "source_text": "14,840원 ☆특가\n국내산 돈후지(뒷다리살) 제육용 1kg+1kg\n[FM코리아/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bUDcUDK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 14840,
+      "posted_at_utc": "2026-12-24T05:17:30+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3255,6 +3296,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T05:17:49.407612+00:00"
+    },
+    "104602": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-24T05:18:56.712775+00:00"
     }
   },
   "in_flight": null,
