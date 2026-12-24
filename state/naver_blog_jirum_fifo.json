@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104727,
-  "pending": [
-    {
-      "id": 104727,
-      "source_message_id": 104727,
-      "source_post_url": "https://t.me/jirum/104727",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/t5cfYrn",
-      "title": "3,620원 ☆특가",
-      "source_text": "3,620원 ☆특가\n탐사 베이킹소다 주방세제 오렌지향 780ml 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/t5cfYrn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3620,
-      "posted_at_utc": "2026-12-24T10:57:51+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1259,6 +1248,12 @@
       "at": "2026-12-24T10:35:50.860539+00:00",
       "product_id": "7088737172",
       "item_id": "17657649305"
+    },
+    "104727": {
+      "url": "https://blog.naver.com/mw5114/224529707652",
+      "at": "2026-12-24T10:59:33.884448+00:00",
+      "product_id": "322580927",
+      "item_id": "1033277166"
     }
   },
   "skipped": {
@@ -3608,14 +3603,7 @@
       "at": "2026-12-24T10:58:26.479942+00:00"
     }
   },
-  "in_flight": {
-    "id": 104727,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51570534383",
-    "at": "2026-12-24T10:58:48.031034+00:00",
-    "product_id": "322580927",
-    "item_id": "1033277166"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
