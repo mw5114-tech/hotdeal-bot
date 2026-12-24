@@ -1,26 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104568,
-  "pending": [
-    {
-      "id": 104568,
-      "source_post_url": "https://t.me/jirum/104568",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bEDwqMr",
-      "source_text": "9,750원 ☆특가\n300ml, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bEDwqMr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T04:01:27+00:00",
-      "title": "9,750원 ☆특가",
-      "sale_price_krw": 9750
-    }
-  ],
-  "in_flight": {
-    "id": 104568,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51505478418",
-    "at": "2026-12-24T04:04:26.741057+00:00",
-    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
-    "submit_attempted": true,
-    "checked_at": "2026-12-24T04:04:42.483664+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -8858,6 +8840,16 @@
       "item_id": "17905193682",
       "previous_source_id": "104545",
       "at": "2026-12-24T03:39:59.197119+00:00"
+    },
+    "104568": {
+      "status": "PUBLISH_OUTCOME_UNKNOWN_NO_RETRY",
+      "source_post_url": "https://t.me/jirum/104568",
+      "source_title": "9,750원 ☆특가",
+      "claimed_run_id": "51505478418",
+      "claimed_at": "2026-12-24T04:04:26.741057+00:00",
+      "previous_claim_status": "REVIEW_REQUIRED",
+      "may_already_be_published": true,
+      "at": "2026-12-24T04:07:13.230300+00:00"
     }
   },
   "single_test_repost_20261103": {
