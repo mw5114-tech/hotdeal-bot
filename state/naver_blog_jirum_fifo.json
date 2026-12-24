@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104729,
-  "pending": [
-    {
-      "id": 104729,
-      "source_message_id": 104729,
-      "source_post_url": "https://t.me/jirum/104729",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PTiMont",
-      "title": "11,440원 ☆특가",
-      "source_text": "11,440원 ☆특가\n배스킨라빈스 소금 우유 미니 초코바, 405g, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PTiMont\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11440,
-      "posted_at_utc": "2026-12-24T11:07:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1271,6 +1260,12 @@
       "at": "2026-12-24T11:03:49.658644+00:00",
       "product_id": "7706807736",
       "item_id": "18011029496"
+    },
+    "104729": {
+      "url": "https://blog.naver.com/mw5114/224529716573",
+      "at": "2026-12-24T11:09:32.689670+00:00",
+      "product_id": "8871563796",
+      "item_id": "25883377232"
     }
   },
   "skipped": {
@@ -3620,14 +3615,7 @@
       "at": "2026-12-24T10:58:26.479942+00:00"
     }
   },
-  "in_flight": {
-    "id": 104729,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51572082719",
-    "at": "2026-12-24T11:08:45.092593+00:00",
-    "product_id": "8871563796",
-    "item_id": "25883377232"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
