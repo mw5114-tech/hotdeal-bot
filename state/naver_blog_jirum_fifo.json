@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104615,
-  "pending": [
-    {
-      "id": 104613,
-      "source_message_id": 104613,
-      "source_post_url": "https://t.me/jirum/104613",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GXFpvvL",
-      "title": "21,840원 ☆특가",
-      "source_text": "21,840원 ☆특가\n꼬북칩 초코츄러스, 80g, 20개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GXFpvvL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 21840,
-      "posted_at_utc": "2026-12-24T05:55:26+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798092167,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "2315399066",
-          "item_id": "29197560283",
-          "vendor_item_id": "96118081448"
-        },
-        "run_id": "51522031355"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3399,6 +3375,29 @@
           "vendor_item_id": "85760832938"
         },
         "run_id": "51522709150"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 104613,
+      "source_message_id": 104613,
+      "source_post_url": "https://t.me/jirum/104613",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GXFpvvL",
+      "title": "21,840원 ☆특가",
+      "source_text": "21,840원 ☆특가\n꼬북칩 초코츄러스, 80g, 20개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GXFpvvL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 21840,
+      "posted_at_utc": "2026-12-24T05:55:26+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798092539,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "2315399066",
+          "item_id": "29197560283",
+          "vendor_item_id": "96118081448"
+        },
+        "run_id": "51522954915"
       },
       "photo_prepare_failure_count": 1
     }
