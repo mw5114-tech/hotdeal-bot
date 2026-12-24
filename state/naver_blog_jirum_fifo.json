@@ -3,16 +3,6 @@
   "last_scanned_id": 104687,
   "pending": [
     {
-      "id": 104686,
-      "source_message_id": 104686,
-      "source_post_url": "https://t.me/jirum/104686",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2HECskG",
-      "title": "7,780원 ☆특가",
-      "source_text": "7,780원 ☆특가\n트라이 프리컷 동내의세트\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2HECskG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 7780,
-      "posted_at_utc": "2026-12-24T09:28:40+00:00"
-    },
-    {
       "id": 104687,
       "source_message_id": 104687,
       "source_post_url": "https://t.me/jirum/104687",
@@ -3526,6 +3516,11 @@
       "item_id": "18172594139",
       "previous_source_id": "104679",
       "at": "2026-12-24T09:29:29.253000+00:00"
+    },
+    "104686": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T09:29:32.561247+00:00"
     }
   },
   "in_flight": null,
