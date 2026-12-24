@@ -3,16 +3,6 @@
   "last_scanned_id": 104489,
   "pending": [
     {
-      "id": 104471,
-      "source_message_id": 104471,
-      "source_post_url": "https://t.me/jirum/104471",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8nBbgeg",
-      "title": "10,970원 ☆특가",
-      "source_text": "10,970원 ☆특가\n파워에이드 마운틴 블라스트 900ml 12개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8nBbgeg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10970,
-      "posted_at_utc": "2026-12-24T00:26:38+00:00"
-    },
-    {
       "id": 104472,
       "source_message_id": 104472,
       "source_post_url": "https://t.me/jirum/104472",
@@ -2880,6 +2870,14 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T01:12:14.339901+00:00"
+    },
+    "104471": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104471",
+      "product_id": "8157286425",
+      "item_id": "19204401715",
+      "previous_source_id": "104450",
+      "at": "2026-12-24T01:12:30.331356+00:00"
     }
   },
   "in_flight": null,
