@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104650,
-  "pending": [
-    {
-      "id": 104650,
-      "source_message_id": 104650,
-      "source_post_url": "https://t.me/jirum/104650",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/b74CwDm",
-      "title": "6,140원 ☆특가",
-      "source_text": "6,140원 ☆특가\n탐사 베이킹소다 함유 주방세제 비누, 100g, 5개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/b74CwDm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6140,
-      "posted_at_utc": "2026-12-24T07:50:45+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1211,6 +1200,12 @@
       "at": "2026-12-24T07:18:56.954711+00:00",
       "product_id": "9708724992",
       "item_id": "29110414457"
+    },
+    "104650": {
+      "url": "https://blog.naver.com/mw5114/224529517692",
+      "at": "2026-12-24T07:52:34.747364+00:00",
+      "product_id": "7660005418",
+      "item_id": "20405031957"
     }
   },
   "skipped": {
@@ -3431,14 +3426,7 @@
       "at": "2026-12-24T07:33:25.183410+00:00"
     }
   },
-  "in_flight": {
-    "id": 104650,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51539710888",
-    "at": "2026-12-24T07:51:47.960383+00:00",
-    "product_id": "7660005418",
-    "item_id": "20405031957"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
