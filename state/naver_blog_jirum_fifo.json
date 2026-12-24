@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104791,
-  "pending": [
-    {
-      "id": 104791,
-      "source_message_id": 104791,
-      "source_post_url": "https://t.me/jirum/104791",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jzSGKsq",
-      "title": "12,890원 ☆특가",
-      "source_text": "12,890원 ☆특가\n남여 양모타이즈 3장\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jzSGKsq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12890,
-      "posted_at_utc": "2026-12-24T15:40:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3762,6 +3751,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T15:41:56.411903+00:00"
+    },
+    "104791": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T15:41:59.991688+00:00"
     }
   },
   "in_flight": null,
