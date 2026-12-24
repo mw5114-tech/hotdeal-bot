@@ -3,17 +3,6 @@
   "last_scanned_id": 104785,
   "pending": [
     {
-      "id": 104784,
-      "source_message_id": 104784,
-      "source_post_url": "https://t.me/jirum/104784",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ARG2i2E",
-      "title": "3,600원 ☆특가",
-      "source_text": "3,600원 ☆특가\n빈츠 프리미어 황치즈 치플레 204g\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ARG2i2E\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-24T15:26:29+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 104785,
       "source_message_id": 104785,
       "source_post_url": "https://t.me/jirum/104785",
@@ -3753,6 +3742,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T15:16:38.668497+00:00"
+    },
+    "104784": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-24T15:27:30.754445+00:00"
     }
   },
   "in_flight": null,
