@@ -3,16 +3,6 @@
   "last_scanned_id": 104623,
   "pending": [
     {
-      "id": 104620,
-      "source_message_id": 104620,
-      "source_post_url": "https://t.me/jirum/104620",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ACdPR2i",
-      "title": "12,510원 ☆특가",
-      "source_text": "12,510원 ☆특가\n국내산 포슬한 카스테라 홍감자 대 5kg\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ACdPR2i\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12510,
-      "posted_at_utc": "2026-12-24T06:14:25+00:00"
-    },
-    {
       "id": 104621,
       "source_message_id": 104621,
       "source_post_url": "https://t.me/jirum/104621",
@@ -3361,6 +3351,11 @@
     "104589": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-24T06:01:23.265150+00:00"
+    },
+    "104620": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T06:16:10.891999+00:00"
     }
   },
   "in_flight": null,
