@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104826,
-  "pending": [
-    {
-      "id": 104826,
-      "source_message_id": 104826,
-      "source_post_url": "https://t.me/jirum/104826",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/TdtTxEh",
-      "title": "9,670원 ☆특가",
-      "source_text": "9,670원 ☆특가\n돈시몬 스파클링 레몬에이드, 330ml, 12개\n[쿠팡] (12.1% 할인)\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 1,330원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/TdtTxEh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9670,
-      "posted_at_utc": "2026-12-24T23:39:50+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1391,6 +1380,12 @@
       "at": "2026-12-24T23:39:06.918658+00:00",
       "product_id": "6468147369",
       "item_id": "2780098324"
+    },
+    "104826": {
+      "url": "https://blog.naver.com/mw5114/224530126692",
+      "at": "2026-12-24T23:41:53.797395+00:00",
+      "product_id": "8619378366",
+      "item_id": "24413428347"
     }
   },
   "skipped": {
@@ -3893,14 +3888,7 @@
       "at": "2026-12-24T19:01:30.124351+00:00"
     }
   },
-  "in_flight": {
-    "id": 104826,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51687964760",
-    "at": "2026-12-24T23:41:04.753805+00:00",
-    "product_id": "8619378366",
-    "item_id": "24413428347"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
