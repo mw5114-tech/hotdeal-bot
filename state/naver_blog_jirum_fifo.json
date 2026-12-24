@@ -3,17 +3,6 @@
   "last_scanned_id": 104712,
   "pending": [
     {
-      "id": 104708,
-      "source_message_id": 104708,
-      "source_post_url": "https://t.me/jirum/104708",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wfMMoKK",
-      "title": "13,700원 ☆특가",
-      "source_text": "13,700원 ☆특가\n타이벡 제주 감귤 5kg\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wfMMoKK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13700,
-      "posted_at_utc": "2026-12-24T10:12:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104710,
       "source_message_id": 104710,
       "source_post_url": "https://t.me/jirum/104710",
@@ -3574,6 +3563,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T09:43:57.164901+00:00"
+    },
+    "104708": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-24T10:19:55.484851+00:00"
     }
   },
   "in_flight": null,
