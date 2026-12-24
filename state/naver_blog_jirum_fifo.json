@@ -3,16 +3,6 @@
   "last_scanned_id": 104489,
   "pending": [
     {
-      "id": 104478,
-      "source_message_id": 104478,
-      "source_post_url": "https://t.me/jirum/104478",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gYFF3Ab",
-      "title": "3,600원 ☆특가",
-      "source_text": "3,600원 ☆특가\n롯데제과 카스타드 리얼 크림, 138g, 2개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gYFF3Ab\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-24T00:29:33+00:00"
-    },
-    {
       "id": 104480,
       "source_message_id": 104480,
       "source_post_url": "https://t.me/jirum/104480",
@@ -2868,6 +2858,14 @@
       "item_id": "7025226635",
       "previous_source_id": "104463",
       "at": "2026-12-24T01:14:19.526813+00:00"
+    },
+    "104478": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104478",
+      "product_id": "9265144268",
+      "item_id": "18903957057",
+      "previous_source_id": "104464",
+      "at": "2026-12-24T01:14:33.540219+00:00"
     }
   },
   "in_flight": null,
