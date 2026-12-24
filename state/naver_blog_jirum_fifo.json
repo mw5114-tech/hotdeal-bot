@@ -3,16 +3,6 @@
   "last_scanned_id": 104486,
   "pending": [
     {
-      "id": 104465,
-      "source_message_id": 104465,
-      "source_post_url": "https://t.me/jirum/104465",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DWkgeUK",
-      "title": "3,450원 ☆특가",
-      "source_text": "3,450원 ☆특가\n마가렛트 오리지널 352g 1개\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DWkgeUK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3450,
-      "posted_at_utc": "2026-12-24T00:25:34+00:00"
-    },
-    {
       "id": 104466,
       "source_message_id": 104466,
       "source_post_url": "https://t.me/jirum/104466",
@@ -1083,6 +1073,12 @@
       "at": "2026-12-24T01:07:26.681805+00:00",
       "product_id": "9265144268",
       "item_id": "18903957057"
+    },
+    "104465": {
+      "url": "https://blog.naver.com/mw5114/224528964474",
+      "at": "2026-12-24T01:08:30.418242+00:00",
+      "product_id": "7649884594",
+      "item_id": "17972723075"
     }
   },
   "skipped": {
@@ -2893,14 +2889,7 @@
       "at": "2026-12-24T01:03:13.600932+00:00"
     }
   },
-  "in_flight": {
-    "id": 104465,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51478446597",
-    "at": "2026-12-24T01:07:42.060832+00:00",
-    "product_id": "7649884594",
-    "item_id": "17972723075"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
