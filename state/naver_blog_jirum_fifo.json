@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104699,
-  "pending": [],
+  "last_scanned_id": 104702,
+  "pending": [
+    {
+      "id": 104699,
+      "source_message_id": 104699,
+      "source_post_url": "https://t.me/jirum/104699",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cSozLxT",
+      "title": "15,600원 ☆특가",
+      "source_text": "15,600원 ☆특가\n아이오페 맨 올데이 퍼펙트 올인원, 120ml\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cSozLxT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 15600,
+      "posted_at_utc": "2026-12-24T09:53:23+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798106413,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7853426780",
+          "item_id": "21412330171",
+          "vendor_item_id": "3029254527"
+        },
+        "run_id": "51559967537"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3622,29 +3646,6 @@
           "vendor_item_id": "85322173581"
         },
         "run_id": "51557260911"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 104699,
-      "source_message_id": 104699,
-      "source_post_url": "https://t.me/jirum/104699",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cSozLxT",
-      "title": "15,600원 ☆특가",
-      "source_text": "15,600원 ☆특가\n아이오페 맨 올데이 퍼펙트 올인원, 120ml\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cSozLxT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15600,
-      "posted_at_utc": "2026-12-24T09:53:23+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798106413,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7853426780",
-          "item_id": "21412330171",
-          "vendor_item_id": "3029254527"
-        },
-        "run_id": "51559967537"
       },
       "photo_prepare_failure_count": 1
     }
