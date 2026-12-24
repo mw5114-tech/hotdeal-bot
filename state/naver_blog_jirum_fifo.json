@@ -3,16 +3,6 @@
   "last_scanned_id": 104604,
   "pending": [
     {
-      "id": 104601,
-      "source_message_id": 104601,
-      "source_post_url": "https://t.me/jirum/104601",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CvmqtWQ",
-      "title": "5,300원 ☆특가",
-      "source_text": "5,300원 ☆특가\n롯데제과 빠다코코낫 오리지날, 600g, 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CvmqtWQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5300,
-      "posted_at_utc": "2026-12-24T05:16:50+00:00"
-    },
-    {
       "id": 104603,
       "source_message_id": 104603,
       "source_post_url": "https://t.me/jirum/104603",
@@ -3296,6 +3286,14 @@
     "104602": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-24T05:18:56.712775+00:00"
+    },
+    "104601": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104601",
+      "product_id": "88361",
+      "item_id": "19608288",
+      "previous_source_id": "104510",
+      "at": "2026-12-24T05:20:33.522802+00:00"
     }
   },
   "in_flight": null,
