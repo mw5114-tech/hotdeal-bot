@@ -3,16 +3,6 @@
   "last_scanned_id": 104490,
   "pending": [
     {
-      "id": 104487,
-      "source_message_id": 104487,
-      "source_post_url": "https://t.me/jirum/104487",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jLXHNZ4",
-      "title": "7,380원 ☆특가",
-      "source_text": "7,380원 ☆특가\n오리온 무뚝뚝 감자칩 통후추소금맛, 106g, 4개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jLXHNZ4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7380,
-      "posted_at_utc": "2026-12-24T01:02:27+00:00"
-    },
-    {
       "id": 104490,
       "source_message_id": 104490,
       "source_post_url": "https://t.me/jirum/104490",
@@ -1011,6 +1001,12 @@
       "at": "2026-12-24T01:19:15.702384+00:00",
       "product_id": "8670889752",
       "item_id": "24374415556"
+    },
+    "104487": {
+      "url": "https://blog.naver.com/mw5114/224528981321",
+      "at": "2026-12-24T01:20:17.168300+00:00",
+      "product_id": "6482402422",
+      "item_id": "23169663146"
     }
   },
   "skipped": {
@@ -2866,14 +2862,7 @@
       "at": "2026-12-24T01:14:33.540219+00:00"
     }
   },
-  "in_flight": {
-    "id": 104487,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51480203225",
-    "at": "2026-12-24T01:19:31.789189+00:00",
-    "product_id": "6482402422",
-    "item_id": "23169663146"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
