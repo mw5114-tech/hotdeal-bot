@@ -1,7 +1,32 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104536,
-  "pending": [],
+  "pending": [
+    {
+      "id": 104535,
+      "source_post_url": "https://t.me/jirum/104535",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zEgKocx",
+      "source_text": "5,460원 ☆특가\n바릴라 르네상스 링귀니, 500g, 2개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zEgKocx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "posted_at_utc": "2026-12-24T02:38:30+00:00",
+      "title": "5,460원 ☆특가",
+      "sale_price_krw": 5460,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/h7YBzsM8TFoTU5gxQHIhVpCep_sieWLyJc5MZpcKfpPn0Us4h8-stMiSMD10nq_ICbWBWNkTPVXiuTOx2h0OxQ3e4gkthpZvTotc6s2bUl_ER65Kb9iFOq8eR-OPBSrCbFEWJaqAxZP9YZOpjqK0si52qO0o0HmYs0ywUkY6v2fZpDHLu45Gg6SkS0Q1oUY5r2du99X5MMIk2Zjzwgybk5g2VSIE83rI23Rb5k7mR4cv60lm9b2z2pNWvFrQhlcHOS0wK72eTbe08wtayoWX-wdKN8IZ7JUCCKfV7VRHCuqAjjaaYZoMxGDxoakPbS07cwTIEGOzUGJbKBIGYNprag.jpg",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798080419,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7450289495",
+          "item_id": "25926891363",
+          "vendor_item_id": "92912287936"
+        },
+        "run_id": "51493395387"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8701,30 +8726,5 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": [
-    {
-      "id": 104535,
-      "source_post_url": "https://t.me/jirum/104535",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zEgKocx",
-      "source_text": "5,460원 ☆특가\n바릴라 르네상스 링귀니, 500g, 2개\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zEgKocx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T02:38:30+00:00",
-      "title": "5,460원 ☆특가",
-      "sale_price_krw": 5460,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/h7YBzsM8TFoTU5gxQHIhVpCep_sieWLyJc5MZpcKfpPn0Us4h8-stMiSMD10nq_ICbWBWNkTPVXiuTOx2h0OxQ3e4gkthpZvTotc6s2bUl_ER65Kb9iFOq8eR-OPBSrCbFEWJaqAxZP9YZOpjqK0si52qO0o0HmYs0ywUkY6v2fZpDHLu45Gg6SkS0Q1oUY5r2du99X5MMIk2Zjzwgybk5g2VSIE83rI23Rb5k7mR4cv60lm9b2z2pNWvFrQhlcHOS0wK72eTbe08wtayoWX-wdKN8IZ7JUCCKfV7VRHCuqAjjaaYZoMxGDxoakPbS07cwTIEGOzUGJbKBIGYNprag.jpg",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798080419,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7450289495",
-          "item_id": "25926891363",
-          "vendor_item_id": "92912287936"
-        },
-        "run_id": "51493395387"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ]
+  "lowchart_deferred": []
 }
