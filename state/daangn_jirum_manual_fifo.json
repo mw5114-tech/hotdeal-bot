@@ -1,23 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104561,
-  "pending": [
-    {
-      "id": 104561,
-      "source_post_url": "https://t.me/jirum/104561",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AbrW34E",
-      "source_text": "6,610원 ☆특가\n깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개\n[쿠팡] (11.9% 할인)\n📌 가격 현황\n- 정상가: 7,500원\n- 할인: 890원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AbrW34E\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T03:28:54+00:00",
-      "title": "6,610원 ☆특가",
-      "sale_price_krw": 6610
-    }
-  ],
-  "in_flight": {
-    "id": 104561,
-    "status": "CLAIMED",
-    "run_id": "51500814048",
-    "at": "2026-12-24T03:29:58.090044+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5535,6 +5520,16 @@
       "vendor_item_id": "3274820845",
       "at": "2026-12-24T03:26:58.927946+00:00",
       "run_id": "51500315516"
+    },
+    "104561": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EA%B9%A8%EB%81%97%ED%95%9C%EB%82%98%EB%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%B2%9C%EC%97%B0%ED%8E%84%ED%94%84-%ED%82%A4%EC%B9%9C%ED%83%80%EC%9B%94-8%EB%A1%A4-1%EA%B0%9C-10%ED%95%A0%EC%9D%B8-dyJYwlVj?from=write",
+      "posted_at_utc": "2026-12-24T03:28:54+00:00",
+      "product_id": "7660554607",
+      "item_id": "24566083969",
+      "vendor_item_id": "3000140916",
+      "at": "2026-12-24T03:30:18.928283+00:00",
+      "run_id": "51500814048"
     }
   },
   "skipped_non_coupang": 5219,
