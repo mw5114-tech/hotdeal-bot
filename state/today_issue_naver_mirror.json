@@ -1,7 +1,12 @@
 {
   "schema": 1,
   "head": "PVpJ7D0j",
-  "inflight": null,
+  "inflight": {
+    "id": "dyJYwV3j",
+    "previous_head": "PVpJ7D0j",
+    "run_id": "51503252581",
+    "claimed_at": "2026-12-24T03:49:29.258954+00:00"
+  },
   "receipts": [
     {
       "id": "PwnyBqmA",
