@@ -1,6 +1,6 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
-  "last_scanned_id": 104592,
+  "last_scanned_id": 104597,
   "pending": [
     {
       "id": 104581,
@@ -84,6 +84,17 @@
       "sale_price_krw": 9500,
       "image_provenance": "telegram_attached_photo",
       "image_url_candidate": "https://cdn4.telesco.pe/file/azmsffojblHTKejk2FbFb9YLLE5U6e0SVLnRMKl3WviX0v3hPBy_gCZliUtuy-CYLmOyHqkOKDWo8XqMgddGoXyy8nj1TBtX7uZn2e-hMqkbI8jnSc65byhwdZVwteEqMkecYaKBsqkjzCzZpllzEdW6plpNq0lXGol6tgRdvC7_SDSQ1r7g2rAekF-Rs06gINhUwSxP3Jd3RW3dNjycx7f96ahuCcPk6jV6b6c1y113rOt_5NlQcprcJGeFKSBFrigXWIYTKvl1YRKxuZoGRtGZQnAMOcJRZTqo8K9kzB53Vc4KoFaqCJ9_WenPHdS8bTwDw0WfyvW-4wA2409_0A.jpg"
+    },
+    {
+      "id": 104596,
+      "source_post_url": "https://t.me/jirum/104596",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iFfzSJN",
+      "source_text": "23,580원 ☆특가\n펩시 제로슈거 라임 OR 제로카페인 210ml 60캔\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iFfzSJN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "posted_at_utc": "2026-12-24T05:12:35+00:00",
+      "title": "23,580원 ☆특가",
+      "sale_price_krw": 23580,
+      "image_provenance": "telegram_attached_photo",
+      "image_url_candidate": "https://cdn4.telesco.pe/file/d5jAlJEoYf4w83jhXLaM_qhMNAhZlIww988m6nAd7ZUifY1NEIyCbvz5Y3Bi0HSrvaycqc09ybDTttAAuWBrDmRCMG34LOXnyYqx1Qu-G_d_77lOL5obgkNil1xbKfZcXDeBa2mnEnt4HZgQIp8DAnpXaCsHO20RKmaWgAaa-SjD7NtJ3YyrGxisZm6KbKc3wu4VY9Ot_k7L5bNbzZZp11ZaM18DUcuTrlUTaWzpfm06ewZ0qnUGWFvEwPyJiGa-Gib8_g0LeOcEyDHFGpSU4r8trxMUPlILUMXS6qd4SvPfm8bjNDmeiFZ2EAE5fex5F0RjaLzttbIEmsSIPwgtPw.jpg"
     }
   ],
   "in_flight": null,
@@ -5656,7 +5667,7 @@
       "run_id": "51502187435"
     }
   },
-  "skipped_non_coupang": 5228,
+  "skipped_non_coupang": 5231,
   "skipped_expired": {
     "102624": {
       "status": "DEAL_OVER_60_MINUTES_OLD",
@@ -9083,6 +9094,12 @@
         "server_redirect_receipt": false,
         "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
       }
+    },
+    "104595": {
+      "status": "PRICE_NOT_FOUND",
+      "source_post_url": "https://t.me/jirum/104595",
+      "source_title": "15,900원 ☆특가",
+      "at": "2026-12-24T05:13:54.129045+00:00"
     }
   },
   "single_test_repost_20261103": {
