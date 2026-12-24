@@ -3,16 +3,6 @@
   "last_scanned_id": 104489,
   "pending": [
     {
-      "id": 104469,
-      "source_message_id": 104469,
-      "source_post_url": "https://t.me/jirum/104469",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RdCCZkq",
-      "title": "13,500원 ☆특가",
-      "source_text": "13,500원 ☆특가\n올반키친 얇은피 인생 왕교자 210g 10봉\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RdCCZkq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13500,
-      "posted_at_utc": "2026-12-24T00:26:29+00:00"
-    },
-    {
       "id": 104471,
       "source_message_id": 104471,
       "source_post_url": "https://t.me/jirum/104471",
@@ -2885,6 +2875,11 @@
     "104459": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-24T01:03:13.600932+00:00"
+    },
+    "104469": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T01:12:14.339901+00:00"
     }
   },
   "in_flight": null,
