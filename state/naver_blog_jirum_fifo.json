@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104677,
-  "pending": [
-    {
-      "id": 104676,
-      "source_message_id": 104676,
-      "source_post_url": "https://t.me/jirum/104676",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Rrant5F",
-      "title": "4,440원 ☆특가",
-      "source_text": "4,440원 ☆특가\n동원 자연산 골뱅이, 230g, 1개\n[쿠팡] (26.0% 할인)\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,560원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Rrant5F\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4440,
-      "posted_at_utc": "2026-12-24T09:08:59+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798103752,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7851781103",
-          "item_id": "21403183064",
-          "vendor_item_id": "88459779065"
-        },
-        "run_id": "51552459298"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1230,6 +1206,12 @@
       "at": "2026-12-24T07:52:34.747364+00:00",
       "product_id": "7660005418",
       "item_id": "20405031957"
+    },
+    "104676": {
+      "url": "https://blog.naver.com/mw5114/224529617318",
+      "at": "2026-12-24T09:17:13.853214+00:00",
+      "product_id": "7851781103",
+      "item_id": "21403183064"
     }
   },
   "skipped": {
@@ -3492,14 +3474,7 @@
       "at": "2026-12-24T09:06:55.276008+00:00"
     }
   },
-  "in_flight": {
-    "id": 104676,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51553558531",
-    "at": "2026-12-24T09:16:27.711501+00:00",
-    "product_id": "7851781103",
-    "item_id": "21403183064"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
