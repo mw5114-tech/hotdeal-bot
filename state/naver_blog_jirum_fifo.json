@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104744,
-  "pending": [
-    {
-      "id": 104744,
-      "source_message_id": 104744,
-      "source_post_url": "https://t.me/jirum/104744",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3w4cmE5",
-      "title": "바세린 인텐시브 케어 헬씨 핸드 앤 스트롱거 네일 로션, 120ml, 6개",
-      "source_text": "10,690원 👍대박\n바세린 인텐시브 케어 헬씨 핸드 앤 스트롱거 네일 로션, 120ml, 6개\n[쿠팡] (30.4% 할인)\n📌 가격 현황\n- 정상가: 15,360원\n- 할인: 4,670원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3w4cmE5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10690,
-      "posted_at_utc": "2026-12-24T11:46:58+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1289,6 +1278,12 @@
       "at": "2026-12-24T11:44:06.381495+00:00",
       "product_id": "5047878184",
       "item_id": "6804827715"
+    },
+    "104744": {
+      "url": "https://blog.naver.com/mw5114/224529750216",
+      "at": "2026-12-24T11:49:12.021311+00:00",
+      "product_id": "1413678569",
+      "item_id": "18038253689"
     }
   },
   "skipped": {
@@ -3672,14 +3667,7 @@
       "at": "2026-12-24T11:40:05.680773+00:00"
     }
   },
-  "in_flight": {
-    "id": 104744,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51578511268",
-    "at": "2026-12-24T11:48:23.731010+00:00",
-    "product_id": "1413678569",
-    "item_id": "18038253689"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
