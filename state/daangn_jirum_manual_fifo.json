@@ -25,11 +25,28 @@
   ],
   "in_flight": {
     "id": 104579,
-    "status": "CLAIMED",
+    "status": "REVIEW_REQUIRED",
     "run_id": "51509799595",
     "at": "2026-12-24T04:33:03.422315+00:00",
     "product_id": "8289731246",
-    "item_id": "23833081949"
+    "item_id": "23833081949",
+    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
+    "submit_attempted": true,
+    "checked_at": "2026-12-24T04:33:59.388135+00:00",
+    "submit_observation": {
+      "landing": "EDITOR",
+      "http_statuses": [
+        200
+      ],
+      "ui_reasons": [],
+      "api_reasons": [],
+      "dialog_types": [],
+      "new_alert_observed": true,
+      "failed_requests": 0,
+      "click_error": null,
+      "server_redirect_receipt": false,
+      "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN"
+    }
   },
   "published": {
     "94737": {
@@ -8993,5 +9010,11 @@
     }
   },
   "archived_through_id": 102617,
-  "lowchart_deferred": []
+  "lowchart_deferred": [],
+  "editor_access_block": {
+    "reason": "DAANGN_SUBMIT_OUTCOME_UNCERTAIN",
+    "source_id": 104579,
+    "detected_at": "2026-12-24T04:33:59.388155+00:00",
+    "http_status": null
+  }
 }
