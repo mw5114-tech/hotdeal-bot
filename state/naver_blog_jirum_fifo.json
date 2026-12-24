@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104609,
-  "pending": [
-    {
-      "id": 104609,
-      "source_message_id": 104609,
-      "source_post_url": "https://t.me/jirum/104609",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Fk373wH",
-      "title": "5,180원 ☆특가",
-      "source_text": "5,180원 ☆특가\n오뚜기 참깨라면 컵 65g, 6개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Fk373wH\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5180,
-      "posted_at_utc": "2026-12-24T05:40:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3307,6 +3296,14 @@
     "104581": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-24T05:41:04.342230+00:00"
+    },
+    "104609": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104609",
+      "product_id": "7235459337",
+      "item_id": "15738272739",
+      "previous_source_id": "104559",
+      "at": "2026-12-24T05:41:50.639187+00:00"
     }
   },
   "in_flight": null,
