@@ -3,17 +3,6 @@
   "last_scanned_id": 104579,
   "pending": [
     {
-      "id": 104572,
-      "source_message_id": 104572,
-      "source_post_url": "https://t.me/jirum/104572",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wZFBJhw",
-      "title": "17,350원 ☆특가",
-      "source_text": "17,350원 ☆특가\n나이키 아이콘 에어맥스 90 카드지갑\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wZFBJhw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17350,
-      "posted_at_utc": "2026-12-24T04:09:25+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104573,
       "source_message_id": 104573,
       "source_post_url": "https://t.me/jirum/104573",
@@ -3206,6 +3195,11 @@
     "104576": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-24T04:13:57.453940+00:00"
+    },
+    "104572": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-24T04:17:08.544873+00:00"
     }
   },
   "in_flight": null,
