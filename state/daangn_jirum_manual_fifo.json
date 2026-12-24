@@ -1,19 +1,7 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104553,
-  "pending": [
-    {
-      "id": 104551,
-      "source_post_url": "https://t.me/jirum/104551",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rzj5yWb",
-      "source_text": "5,430원 ☆특가\n대숲맑은물애 26년산 19가지 잡곡 모음전\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rzj5yWb\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "posted_at_utc": "2026-12-24T03:09:35+00:00",
-      "title": "5,430원 ☆특가",
-      "sale_price_krw": 5430,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/TCshiA_ig2lttx0OtO8MvpUUm9pvCulDgcf9ifBXEUm4ufuf_okb5n5hdxm1enrKwtdz9aU3rEEeoWQty_PB2NmCZxOYEo8P59YZvB7s3Ymi1NydTuObD--XajdESzXms7xPPv25SZkFVuaJUR8NPmIH86HSXs7ml2MH3TbTW1VKmaXaZ_89A-0TUepVQAhQgw2XdZartZYWnf1R7y72wbb7WuOvmgOM-7eyhT8kDqNi0IPBz8wEmh_8UoGhdNCQ8UcLFYGGLLMbcKT1SmXaNhYncsSfg1hRNM-b9XqgqQqR7bb3Dg2TQMCEXeoIqVo5FPMET5FXEfMnFlwrXCkdeA.jpg"
-    }
-  ],
+  "pending": [],
   "in_flight": null,
   "published": {
     "94737": {
@@ -8741,6 +8729,13 @@
       "source_post_url": "https://t.me/jirum/104546",
       "source_title": "27,950원 ☆특가",
       "at": "2026-12-24T03:10:58.550805+00:00",
+      "attempts": 1
+    },
+    "104551": {
+      "status": "SOURCE_NON_COUPANG_DESTINATION",
+      "source_post_url": "https://t.me/jirum/104551",
+      "source_title": "5,430원 ☆특가",
+      "at": "2026-12-24T03:11:57.879604+00:00",
       "attempts": 1
     }
   },
