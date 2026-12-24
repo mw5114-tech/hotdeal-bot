@@ -1,25 +1,8 @@
 {
   "schema": "daangn-jirum-manual-fifo-v1",
   "last_scanned_id": 104537,
-  "pending": [
-    {
-      "id": 104537,
-      "source_post_url": "https://t.me/jirum/104537",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sgMCFhT",
-      "source_text": "9,500원 ☆특가\n데체코 링귀니, 1kg, 2개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sgMCFhT\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "posted_at_utc": "2026-12-24T02:57:25+00:00",
-      "title": "9,500원 ☆특가",
-      "sale_price_krw": 9500,
-      "image_provenance": "telegram_attached_photo",
-      "image_url_candidate": "https://cdn4.telesco.pe/file/b3cKR6dGzpfNB3NMEQdx5o_WdAk3wtBm_HaRJHJSOzwQE80pTlcD6PrxfRqKwNPKPLnSfSfhM4R23GwvKK8SjWiU7ZIpglBK9xrIdzt2Dq7EkyDzfYUzNL3gYPilvml7vVwPPP0yWgWbfwjJrpw--KhnqwDo3PNbNVzY9FTLnubJ4xcQPI9gP__HcF6KnWbtUIsWVXgdANAgPt0qoaC86n5NOdzsoFixI1ToY4vnNKjpEIfPkUzPLwGkCUk-x-usUjwEGvfd-GmjbQoQ66ZRm3bHsu2Uo06-4fLUy3BMAM2kFvGPw0FUYL8wUiBaLAduPD0S88YPEWH1WDLph-KusA.jpg"
-    }
-  ],
-  "in_flight": {
-    "id": 104537,
-    "status": "CLAIMED",
-    "run_id": "51496174779",
-    "at": "2026-12-24T02:59:06.978614+00:00"
-  },
+  "pending": [],
+  "in_flight": null,
   "published": {
     "94737": {
       "status": "ALREADY_PUBLISHED_BEFORE_QUEUE"
@@ -5487,6 +5470,16 @@
       "vendor_item_id": "96209538744",
       "at": "2026-12-24T02:46:37.553465+00:00",
       "run_id": "51494333326"
+    },
+    "104537": {
+      "status": "PUBLISHED_VERIFIED",
+      "post_url": "https://cafe.daangn.com/hal-injeongbo-h/posts/%F0%9F%94%A5%ED%95%AB%EB%94%9C-%EB%8D%B0%EC%B2%B4%EC%BD%94-%EB%A7%81%EA%B7%80%EB%8B%88-1kg-2%EA%B0%9C-PMlBYv9A?from=write",
+      "posted_at_utc": "2026-12-24T02:57:25+00:00",
+      "product_id": "40573203",
+      "item_id": "19725077642",
+      "vendor_item_id": "86829133697",
+      "at": "2026-12-24T02:59:25.412128+00:00",
+      "run_id": "51496174779"
     }
   },
   "skipped_non_coupang": 5213,
