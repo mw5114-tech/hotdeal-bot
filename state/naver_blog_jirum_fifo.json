@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104494,
-  "pending": [
-    {
-      "id": 104493,
-      "source_message_id": 104493,
-      "source_post_url": "https://t.me/jirum/104493",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RRfvqxg",
-      "title": "3,710원 ☆특가",
-      "source_text": "3,710원 ☆특가\n베이비본죽 크림 버섯 리조또 완료기, 200g, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RRfvqxg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3710,
-      "posted_at_utc": "2026-12-24T01:19:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1007,6 +996,12 @@
       "at": "2026-12-24T01:20:17.168300+00:00",
       "product_id": "6482402422",
       "item_id": "23169663146"
+    },
+    "104493": {
+      "url": "https://blog.naver.com/mw5114/224528993109",
+      "at": "2026-12-24T01:28:25.766550+00:00",
+      "product_id": "7492369673",
+      "item_id": "19594418715"
     }
   },
   "skipped": {
@@ -2880,14 +2875,7 @@
       "at": "2026-12-24T01:27:33.705934+00:00"
     }
   },
-  "in_flight": {
-    "id": 104493,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51481467964",
-    "at": "2026-12-24T01:27:38.670075+00:00",
-    "product_id": "7492369673",
-    "item_id": "19594418715"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
