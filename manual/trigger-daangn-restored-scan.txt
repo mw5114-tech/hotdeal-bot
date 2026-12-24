@@ -4,3 +4,5 @@ Run the existing channel scan and drain once. Preserve original freshness, disco
 2026-12-10: restore general cafe from verified receipt 99479; scan fresh deals only, no replay.
 
 2026-12-17 owner-authorized exact Deal1 fresh publication test: source 101888. Previously scanned before Deal1 support; one verified unposted item restored to each normal FIFO without moving the watermark. Keep all freshness, deduplication, exact option and official link gates.
+
+2026-12-24: one normal fresh FIFO verification after submit-observation repair. No replay, no additional test post; respect all existing authorization, freshness, cooldown and deduplication gates.
