@@ -36,9 +36,12 @@
   ],
   "in_flight": {
     "id": 104578,
-    "status": "CLAIMED",
+    "status": "REVIEW_REQUIRED",
     "run_id": "51507288898",
-    "at": "2026-12-24T04:16:15.064409+00:00"
+    "at": "2026-12-24T04:16:15.064409+00:00",
+    "last_result": "PUBLISH_UNCERTAIN_DO_NOT_RETRY",
+    "submit_attempted": true,
+    "checked_at": "2026-12-24T04:16:35.254060+00:00"
   },
   "published": {
     "94737": {
