@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104513,
-  "pending": [
-    {
-      "id": 104513,
-      "source_message_id": 104513,
-      "source_post_url": "https://t.me/jirum/104513",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xyGxNuL",
-      "title": "7,380원 ☆특가",
-      "source_text": "7,380원 ☆특가\n오리온 무뚝뚝 감자칩 통후추소금맛, 106g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xyGxNuL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7380,
-      "posted_at_utc": "2026-12-24T01:49:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2939,6 +2928,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-24T01:37:06.161323+00:00"
+    },
+    "104513": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104513",
+      "product_id": "6482402422",
+      "item_id": "23169663146",
+      "previous_source_id": "104487",
+      "at": "2026-12-24T01:56:42.526007+00:00"
     }
   },
   "in_flight": null,
