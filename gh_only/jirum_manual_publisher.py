@@ -364,21 +364,51 @@ def classify_submit_message(message: str) -> str | None:
     value = " ".join(message.lower().split())[:1000]
     compact = re.sub(r"\s+", "", value)
     if (re.search(r"(하루|일일|오늘|1일|24시간).{0,35}(제한|초과|최대|까지만|쓸수|작성할수|등록할수)", compact)
-            or re.search(r"daily[ _-](?:limit|quota)", value)):
+            or re.search(r"(?:daily|24h|per[ _-]day).{0,15}(?:limit|quota|exceeded)", value)
+            or re.search(r"(하루|일일|오늘|1일|24시간).{0,25}(횟수|개까지만|개이상|개까지)", compact)):
         return "DAANGN_SUBMIT_DAILY_LIMIT"
     if (re.search(r"(너무많은요청|요청횟수.{0,15}(초과|제한)|잠시후다시시도|연속.{0,12}(작성|등록).{0,15}제한)", compact)
-            or re.search(r"rate[ _-]limit|too[ _-]many[ _-]requests", value)):
+            or re.search(r"rate[ _-]limit|too[ _-]many[ _-]requests|too[ _-]frequent", value)
+            or re.search(r"(너무자주|너무빠르|짧은시간|연속).{0,25}(글|게시|작성|등록|요청)|(?:글|게시|작성|등록|요청).{0,25}(너무자주|너무빠르|짧은시간)", compact)):
         return "DAANGN_SUBMIT_RATE_LIMITED"
     if (re.search(r"(로그인.{0,12}(필요|해주세요|해주시|다시)|세션.{0,10}만료)", compact)
             or "unauthenticated" in value or "unauthorized" in value or "authentication required" in value):
         return "DAANGN_SUBMIT_AUTH_REQUIRED"
     if (re.search(r"(작성|글쓰기|게시글|게시물|계정|이용).{0,20}(권한이없|권한이필요|제한되|제한중|정지|차단|금지|할수없)", compact)
-            or re.search(r"permission[ _-]denied|access[ _-]denied|forbidden", value)):
+            or re.search(r"permission[ _-]denied|access[ _-]denied|forbidden|post[ _-]restricted", value)
+            or re.search(r"(운영정책|이용정책|이용수칙|비정상적인활동|스팸).{0,35}(제한|차단|작성|등록|금지)", compact)):
         return "DAANGN_SUBMIT_ACCESS_RESTRICTED"
     if (re.search(r"(작성|등록|게시|저장|요청|처리).{0,20}(실패|오류)|오류가발생|문제가발생", compact)
-            or "internal server error" in value or "failed to publish" in value):
+            or re.search(r"(internal[ _-]server[ _-]error|failed[ _-]to[ _-]publish|post[ _-](?:creation|create)[ _-]failed)", value)
+            or re.search(r"(글|게시글|게시물|등록|작성).{0,20}(안됐|안되었|되지않|할수없|못했|못하)", compact)):
         return "DAANGN_SUBMIT_REJECTED"
     return None
+
+
+# Generic markers only, never publish the raw toast/response in this public repo.
+_SUBMIT_NOTICE_MARKERS = {
+    "POST": r"게시글|게시물|글쓰기|글작성|등록|post",
+    "LIMIT": r"제한|한도|초과|최대|quota|limit|exceed",
+    "DAILY": r"하루|오늘|일일|24시간|daily",
+    "FREQUENCY": r"너무자주|너무빠르|연속|짧은시간|frequent",
+    "RETRY_LATER": r"잠시|다시시도|나중에|retry|tryagain",
+    "FAILURE": r"실패|오류|문제|되지않|할수없|못했|error|fail",
+    "SUCCESS": r"등록되었|등록됐|작성완료|등록완료|게시완료|success",
+    "ACCESS": r"권한|로그인|인증|세션|permission|auth",
+    "POLICY": r"운영정책|이용정책|비정상|스팸|신고|policy|spam",
+    "VALIDATION": r"입력|형식|필수|유효|validation|invalid|required",
+    "LINK": r"링크|주소|url|link",
+    "IMAGE": r"이미지|사진|첨부|업로드|image|upload",
+    "NETWORK": r"네트워크|연결|서버|network|server",
+    "DUPLICATE": r"중복|같은글|동일|duplicate",
+    "WAIT": r"기다려|로딩|처리중|등록중|작성중|loading|processing",
+}
+
+
+def notice_markers(message):
+    compact = re.sub(r"\s+", "", message.lower())[:1000] if isinstance(message, str) else ""
+    return {label for label, pattern in _SUBMIT_NOTICE_MARKERS.items()
+            if re.search(pattern, compact)}
 
 
 def _cafe_mutation(request) -> bool:
@@ -410,7 +440,44 @@ def _response_error_messages(payload):
     if isinstance(payload.get("data"), dict) and payload.get("success") is False:
         values.extend(_response_error_messages({k: v for k, v in payload["data"].items()
                                                 if k != "data"}))
+    # The platform can wrap GraphQL or server-action errors in data/results.
+    # Traverse only bounded object/list envelopes; emit only error-field
+    # values for classification (never log these raw values).
+    for key in ("data", "result", "results", "response"):
+        nested = payload.get(key)
+        if isinstance(nested, dict):
+            for name in ("error", "errors", "message", "errorMessage", "code", "errorCode"):
+                v = nested.get(name)
+                if isinstance(v, str):
+                    values.append(v[:1000])
+                elif isinstance(v, dict):
+                    values.extend(v[k][:1000] for k in ("message", "code") if isinstance(v.get(k), str))
+                elif isinstance(v, list):
+                    for item in v[:5]:
+                        if isinstance(item, dict):
+                            values.extend(item[k][:1000] for k in ("message", "code") if isinstance(item.get(k), str))
     return values[:20]
+
+
+def server_action_error_messages(raw):
+    """Next-style server actions can return HTTP 200 with a text/RSC error envelope."""
+    import json
+    if not isinstance(raw, str):
+        return []
+    messages = []
+    # Only named error/message/code fields in the RSC stream. Do not search
+    # arbitrary serialized page/article content or expose response text.
+    pattern = r'"(?:errorMessage|message|errorCode|code|error)"\s*:\s*("(?:\\.|[^"\\]){1,1000}")'
+    for match in re.finditer(pattern, raw[:65536]):
+        try:
+            value = json.loads(match.group(1))
+            if isinstance(value, str):
+                messages.append(value[:1000])
+        except (TypeError, ValueError):
+            pass
+        if len(messages) >= 20:
+            break
+    return messages
 
 
 class SubmitObservation:
@@ -419,6 +486,9 @@ class SubmitObservation:
         self.http_statuses = set()
         self.ui_reasons = set()
         self.api_reasons = set()
+        self.ui_markers = set()
+        self.api_markers = set()
+        self.response_formats = set()
         self.dialog_types = set()
         self.failed_requests = 0
         self.click_error = None
@@ -458,12 +528,23 @@ class SubmitObservation:
                 if not _cafe_mutation(request):
                     return
                 response = request.response()
-                if response is None or "json" not in response.headers.get("content-type", "").lower():
+                if response is None:
                     return
+                media = response.headers.get("content-type", "").lower()
+                format_kind = ("JSON" if "json" in media else "SERVER_ACTION" if "text/x-component" in media
+                               else "TEXT" if "text/plain" in media else "OTHER")
+                self.response_formats.add(format_kind)
                 length = response.headers.get("content-length")
                 if length and int(length) > 65536:
                     return
-                for message in _response_error_messages(response.json()):
+                if format_kind == "JSON":
+                    messages = _response_error_messages(response.json())
+                elif format_kind in ("SERVER_ACTION", "TEXT"):
+                    messages = server_action_error_messages(response.text())
+                else:
+                    return
+                for message in messages:
+                    self.api_markers.update(notice_markers(message))
                     reason = classify_submit_message(message)
                     if reason:
                         self.api_reasons.add(reason)
@@ -475,6 +556,7 @@ class SubmitObservation:
         def dialog_seen(dialog):
             try:
                 self.dialog_types.add(dialog.type)
+                self.ui_markers.update(notice_markers(dialog.message))
                 reason = classify_submit_message(dialog.message)
                 if reason:
                     self.ui_reasons.add(reason)
@@ -491,6 +573,7 @@ class SubmitObservation:
         for message in self.visible_messages(page):
             if message not in self.initial_alerts:
                 self.observed_alerts = True
+                self.ui_markers.update(notice_markers(message))
                 reason = classify_submit_message(message)
                 if reason:
                     self.ui_reasons.add(reason)
@@ -526,6 +609,8 @@ class SubmitObservation:
     def evidence(self):
         return {"landing": self.landing, "http_statuses": sorted(self.http_statuses),
                 "ui_reasons": sorted(self.ui_reasons), "api_reasons": sorted(self.api_reasons),
+                "ui_markers": sorted(self.ui_markers), "api_markers": sorted(self.api_markers),
+                "response_formats": sorted(self.response_formats),
                 "dialog_types": sorted(self.dialog_types), "new_alert_observed": self.observed_alerts,
                 "failed_requests": self.failed_requests, "click_error": self.click_error,
                 "server_redirect_receipt": self.redirect_receipt is not None,

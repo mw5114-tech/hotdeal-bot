@@ -101,6 +101,39 @@ class SubmitConfirmationTests(unittest.TestCase):
         self.assertEqual(observation.evidence()["http_statuses"], [200])
         self.assertNotIn("private", str(observation.evidence()))
 
+    def test_server_action_200_envelope_classifies_frequency_without_raw_text(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation
+        page = Mock()
+        page.locator.return_value.evaluate_all.return_value = []
+        observation = SubmitObservation()
+        observation.attach(page, self.prefix)
+        handlers = {name: handler for (name, handler), _ in page.on.call_args_list}
+        req = Mock(url="https://cafe.daangn.com/submit", method="POST", resource_type="fetch")
+        response = Mock(status=200, request=req, url=req.url,
+                        headers={"content-type": "text/x-component"})
+        response.text.return_value = '0:{"success":false,"message":"너무 자주 글을 등록하고 있어요. private"}'
+        req.response.return_value = response
+        handlers["response"](response)
+        handlers["requestfinished"](req)
+        evidence = observation.evidence()
+        self.assertEqual(evidence["response_formats"], ["SERVER_ACTION"])
+        self.assertEqual(evidence["reason"], "DAANGN_SUBMIT_RATE_LIMITED")
+        self.assertIn("FREQUENCY", evidence["api_markers"])
+        self.assertNotIn("private", str(evidence))
+
+    def test_generic_toast_keeps_only_allowlisted_markers(self):
+        from unittest.mock import Mock
+        from gh_only.jirum_manual_publisher import SubmitObservation
+        page = Mock(url=self.editor)
+        page.locator.return_value.evaluate_all.return_value = ["이미지 업로드 처리중 secret123"]
+        observation = SubmitObservation()
+        observation.sample(page, self.prefix)
+        self.assertTrue(observation.observed_alerts)
+        self.assertIn("IMAGE", observation.evidence()["ui_markers"])
+        self.assertIn("WAIT", observation.evidence()["ui_markers"])
+        self.assertNotIn("secret123", str(observation.evidence()))
+
     def test_format_rechecks_only_reads_after_delayed_hydration(self):
         from unittest.mock import Mock, patch
         from gh_only.jirum_manual_publisher import wait_for_published_format
