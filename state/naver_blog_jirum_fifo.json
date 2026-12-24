@@ -3,22 +3,6 @@
   "last_scanned_id": 104512,
   "pending": [
     {
-      "id": 104506,
-      "source_message_id": 104506,
-      "source_post_url": "https://t.me/jirum/104506",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xfBNgwA",
-      "title": "19,430원 ☆특가",
-      "source_text": "19,430원 ☆특가\n닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트 950ml\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xfBNgwA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19430,
-      "posted_at_utc": "2026-12-24T01:41:24+00:00",
-      "last_editor_access_failure": {
-        "run_id": "51484815086",
-        "http_status": 403,
-        "at": "2026-12-24T01:46:33.447183+00:00",
-        "submit_attempted": false
-      }
-    },
-    {
       "id": 104507,
       "source_message_id": 104507,
       "source_post_url": "https://t.me/jirum/104507",
@@ -1061,6 +1045,12 @@
       "at": "2026-12-24T01:39:27.009316+00:00",
       "product_id": "6480900046",
       "item_id": "19154733785"
+    },
+    "104506": {
+      "url": "https://blog.naver.com/mw5114/224529025082",
+      "at": "2026-12-24T01:51:27.482016+00:00",
+      "product_id": "1026872",
+      "item_id": "21401386495"
     }
   },
   "skipped": {
@@ -2953,14 +2943,7 @@
       "at": "2026-12-24T01:37:06.161323+00:00"
     }
   },
-  "in_flight": {
-    "id": 104506,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51485967138",
-    "at": "2026-12-24T01:50:37.667113+00:00",
-    "product_id": "1026872",
-    "item_id": "21401386495"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
