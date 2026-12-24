@@ -3,16 +3,6 @@
   "last_scanned_id": 104580,
   "pending": [
     {
-      "id": 104579,
-      "source_message_id": 104579,
-      "source_post_url": "https://t.me/jirum/104579",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zkayLxL",
-      "title": "10,420원 ☆특가",
-      "source_text": "10,420원 ☆특가\n크라운 고소한 땅콩샌드 279g 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zkayLxL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10420,
-      "posted_at_utc": "2026-12-24T04:12:35+00:00"
-    },
-    {
       "id": 104580,
       "source_message_id": 104580,
       "source_post_url": "https://t.me/jirum/104580",
@@ -3198,6 +3188,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-24T04:17:08.544873+00:00"
+    },
+    "104579": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104579",
+      "product_id": "8289731246",
+      "item_id": "23833081949",
+      "previous_source_id": "104573",
+      "at": "2026-12-24T04:21:59.977696+00:00"
     }
   },
   "in_flight": null,
