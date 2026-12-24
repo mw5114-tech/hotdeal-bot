@@ -3,16 +3,6 @@
   "last_scanned_id": 104520,
   "pending": [
     {
-      "id": 104517,
-      "source_message_id": 104517,
-      "source_post_url": "https://t.me/jirum/104517",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7xuaHVR",
-      "title": "10,500원 ☆특가",
-      "source_text": "10,500원 ☆특가\n콩앤콩 저당두유 마시는 하루견과 190ml x 24팩\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7xuaHVR\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 10500,
-      "posted_at_utc": "2026-12-24T02:04:31+00:00"
-    },
-    {
       "id": 104519,
       "source_message_id": 104519,
       "source_post_url": "https://t.me/jirum/104519",
@@ -2965,6 +2955,11 @@
       "item_id": "8309892210",
       "previous_source_id": "104468",
       "at": "2026-12-24T02:01:36.613308+00:00"
+    },
+    "104517": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T02:05:46.736364+00:00"
     }
   },
   "in_flight": null,
