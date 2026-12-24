@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104661,
-  "pending": [
-    {
-      "id": 104661,
-      "source_message_id": 104661,
-      "source_post_url": "https://t.me/jirum/104661",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YWheN49",
-      "title": "686,300원~ ☆특가",
-      "source_text": "686,300원~ ☆특가\n마나도 NO쇼핑,NO팁 3박5일 자유일정\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YWheN49\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 686300,
-      "posted_at_utc": "2026-12-24T08:28:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3444,6 +3433,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-24T08:29:47.993334+00:00"
+    },
+    "104661": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-24T08:29:50.999392+00:00"
     }
   },
   "in_flight": null,
