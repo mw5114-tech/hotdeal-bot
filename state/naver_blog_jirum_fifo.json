@@ -3,16 +3,6 @@
   "last_scanned_id": 104963,
   "pending": [
     {
-      "id": 104962,
-      "source_message_id": 104962,
-      "source_post_url": "https://t.me/jirum/104962",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/m4RAZrV",
-      "title": "3,350원 ☆특가",
-      "source_text": "3,350원 ☆특가\n바세린 프로텍팅 젤리 멀티밤, 오리지널, 50ml, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/m4RAZrV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3350,
-      "posted_at_utc": "2026-12-25T07:40:07+00:00"
-    },
-    {
       "id": 104963,
       "source_message_id": 104963,
       "source_post_url": "https://t.me/jirum/104963",
@@ -1683,6 +1673,12 @@
       "at": "2026-12-25T07:26:25.053582+00:00",
       "product_id": "8336040965",
       "item_id": "24278386103"
+    },
+    "104962": {
+      "url": "https://blog.naver.com/mw5114/224530567484",
+      "at": "2026-12-25T07:51:13.914167+00:00",
+      "product_id": "4310015590",
+      "item_id": "429581494"
     }
   },
   "skipped": {
@@ -4404,14 +4400,7 @@
       "at": "2026-12-25T07:50:15.854031+00:00"
     }
   },
-  "in_flight": {
-    "id": 104962,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51749438732",
-    "at": "2026-12-25T07:50:28.107009+00:00",
-    "product_id": "4310015590",
-    "item_id": "429581494"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
