@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105007,
-  "pending": [
-    {
-      "id": 105006,
-      "source_message_id": 105006,
-      "source_post_url": "https://t.me/jirum/105006",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QaJJb4a",
-      "title": "17,610원 ☆특가",
-      "source_text": "17,610원 ☆특가\n자이언트 킹 대왕 등심 스테이크 300g 2팩 + 버터증정\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QaJJb4a\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 17610,
-      "posted_at_utc": "2026-12-25T09:38:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4504,6 +4493,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-25T09:05:14.492884+00:00"
+    },
+    "105006": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T09:39:58.617674+00:00"
     }
   },
   "in_flight": null,
