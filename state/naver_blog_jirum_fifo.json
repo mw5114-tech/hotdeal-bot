@@ -3,17 +3,6 @@
   "last_scanned_id": 105099,
   "pending": [
     {
-      "id": 105097,
-      "source_message_id": 105097,
-      "source_post_url": "https://t.me/jirum/105097",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/2DrHpXj",
-      "title": "마루짱 거친 한창 때기쓰네 우동108g× 12개",
-      "source_text": "14,430원 🔥🔥🔥무지성\n마루짱 거친 한창 때기쓰네 우동108g× 12개\n[쿠팡] (46.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 26,722원\n- 할인: 12,292원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/2DrHpXj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14430,
-      "posted_at_utc": "2026-12-25T13:20:46+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105098,
       "source_message_id": 105098,
       "source_post_url": "https://t.me/jirum/105098",
@@ -4843,6 +4832,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-25T13:08:10.934320+00:00"
+    },
+    "105097": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-25T13:40:10.133323+00:00"
     }
   },
   "in_flight": null,
