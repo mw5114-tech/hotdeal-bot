@@ -3,29 +3,6 @@
   "last_scanned_id": 105058,
   "pending": [
     {
-      "id": 105043,
-      "source_message_id": 105043,
-      "source_post_url": "https://t.me/jirum/105043",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tSHpEuk",
-      "title": "10,590원 ☆특가",
-      "source_text": "10,590원 ☆특가\n곰곰 김치볶음밥 300g 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tSHpEuk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10590,
-      "posted_at_utc": "2026-12-25T10:51:13+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798197410,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "185917305",
-          "item_id": "531676761",
-          "vendor_item_id": "5016417157"
-        },
-        "run_id": "51775012411"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105044,
       "source_message_id": 105044,
       "source_post_url": "https://t.me/jirum/105044",
@@ -1916,6 +1893,12 @@
       "at": "2026-12-25T10:36:23.237938+00:00",
       "product_id": "6468147369",
       "item_id": "2780098324"
+    },
+    "105043": {
+      "url": "https://blog.naver.com/mw5114/224530739332",
+      "at": "2026-12-25T11:26:34.127986+00:00",
+      "product_id": "185917305",
+      "item_id": "531676761"
     }
   },
   "skipped": {
@@ -4766,14 +4749,7 @@
       "at": "2026-12-25T11:13:37.033599+00:00"
     }
   },
-  "in_flight": {
-    "id": 105043,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51777284171",
-    "at": "2026-12-25T11:25:47.222233+00:00",
-    "product_id": "185917305",
-    "item_id": "531676761"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
