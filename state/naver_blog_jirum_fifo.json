@@ -3,16 +3,6 @@
   "last_scanned_id": 105054,
   "pending": [
     {
-      "id": 105048,
-      "source_message_id": 105048,
-      "source_post_url": "https://t.me/jirum/105048",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Ao2guey",
-      "title": "삼페9,500원 ☆특가",
-      "source_text": "삼페9,500원 ☆특가\n초록매실+초록매실제로 혼합 1.5리터 x 6페트\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Ao2guey\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 9500,
-      "posted_at_utc": "2026-12-25T11:01:28+00:00"
-    },
-    {
       "id": 105049,
       "source_message_id": 105049,
       "source_post_url": "https://t.me/jirum/105049",
@@ -4670,6 +4660,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T11:02:57.403025+00:00"
+    },
+    "105048": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T11:13:37.033599+00:00"
     }
   },
   "in_flight": null,
