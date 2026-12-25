@@ -3,17 +3,6 @@
   "last_scanned_id": 105054,
   "pending": [
     {
-      "id": 105037,
-      "source_message_id": 105037,
-      "source_post_url": "https://t.me/jirum/105037",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/f7Jbuum",
-      "title": "19,930원 ☆특가",
-      "source_text": "19,930원 ☆특가\n에치고제과 훈와리메이진 키나코모찌 인절미과자 75g 12봉\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/f7Jbuum\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19930,
-      "posted_at_utc": "2026-12-25T10:41:58+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105039,
       "source_message_id": 105039,
       "source_post_url": "https://t.me/jirum/105039",
@@ -4787,7 +4776,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 105037,
+      "source_message_id": 105037,
+      "source_post_url": "https://t.me/jirum/105037",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/f7Jbuum",
+      "title": "19,930원 ☆특가",
+      "source_text": "19,930원 ☆특가\n에치고제과 훈와리메이진 키나코모찌 인절미과자 75g 12봉\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/f7Jbuum\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 19930,
+      "posted_at_utc": "2026-12-25T10:41:58+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798197150,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7133815650",
+          "item_id": "29476419953",
+          "vendor_item_id": "88742351739"
+        },
+        "run_id": "51775012411"
+      }
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
