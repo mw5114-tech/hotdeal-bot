@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104965,
-  "pending": [
-    {
-      "id": 104964,
-      "source_message_id": 104964,
-      "source_post_url": "https://t.me/jirum/104964",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FnVRwSP",
-      "title": "10,650원 ☆특가",
-      "source_text": "10,650원 ☆특가\n실리콘스토리 국내제조 실리콘 데일리 양면 항균 도마, 바이올렛, 대(420x300), 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FnVRwSP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10650,
-      "posted_at_utc": "2026-12-25T07:47:08+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1685,6 +1674,12 @@
       "at": "2026-12-25T07:52:22.488921+00:00",
       "product_id": "3675802",
       "item_id": "24290582477"
+    },
+    "104964": {
+      "url": "https://blog.naver.com/mw5114/224530569691",
+      "at": "2026-12-25T07:53:35.695097+00:00",
+      "product_id": "7194337150",
+      "item_id": "24445758362"
     }
   },
   "skipped": {
@@ -4406,14 +4401,7 @@
       "at": "2026-12-25T07:50:15.854031+00:00"
     }
   },
-  "in_flight": {
-    "id": 104964,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51749438732",
-    "at": "2026-12-25T07:52:49.795078+00:00",
-    "product_id": "7194337150",
-    "item_id": "24445758362"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
