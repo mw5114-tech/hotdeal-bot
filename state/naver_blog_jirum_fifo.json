@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105068,
-  "pending": [
-    {
-      "id": 105068,
-      "source_message_id": 105068,
-      "source_post_url": "https://t.me/jirum/105068",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ctFUAGS",
-      "title": "58,728원 ☆특가",
-      "source_text": "58,728원 ☆특가\n햇반 210g 36개와 햇반 잡곡 210g 36개\n[아카라이브/CJ더마켓]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ctFUAGS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 58728,
-      "posted_at_utc": "2026-12-25T12:00:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4732,6 +4721,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-25T12:00:54.158521+00:00"
+    },
+    "105068": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T12:00:59.665506+00:00"
     }
   },
   "in_flight": null,
