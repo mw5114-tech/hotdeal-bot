@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105113,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105113,
+      "source_message_id": 105113,
+      "source_post_url": "https://t.me/jirum/105113",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DBxe46J",
+      "title": "19,900원 ☆특가",
+      "source_text": "19,900원 ☆특가\n폴라도레 1+1 프리미엄 호텔 베개 목편한 수면 경추베개 사계절용\n[개드립/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DBxe46J\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 19900,
+      "posted_at_utc": "2026-12-25T14:26:26+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798209216,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9811423090",
+          "item_id": "29383302098",
+          "vendor_item_id": "96297024702"
+        },
+        "run_id": "51799598353"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4928,31 +4952,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 105113,
-      "source_message_id": 105113,
-      "source_post_url": "https://t.me/jirum/105113",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DBxe46J",
-      "title": "19,900원 ☆특가",
-      "source_text": "19,900원 ☆특가\n폴라도레 1+1 프리미엄 호텔 베개 목편한 수면 경추베개 사계절용\n[개드립/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DBxe46J\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 19900,
-      "posted_at_utc": "2026-12-25T14:26:26+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798209216,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9811423090",
-          "item_id": "29383302098",
-          "vendor_item_id": "96297024702"
-        },
-        "run_id": "51799598353"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
