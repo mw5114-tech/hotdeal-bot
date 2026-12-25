@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104948,
-  "pending": [
-    {
-      "id": 104948,
-      "source_message_id": 104948,
-      "source_post_url": "https://t.me/jirum/104948",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Hii6AaL",
-      "title": "13,900원 ☆특가",
-      "source_text": "13,900원 ☆특가\n피죤 섬유유연제 3.1L 용기 2개 + 2.3L 리필 2개\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Hii6AaL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13900,
-      "posted_at_utc": "2026-12-25T06:47:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4345,6 +4334,11 @@
       "item_id": "29351980759",
       "previous_source_id": "104945",
       "at": "2026-12-25T06:39:08.605004+00:00"
+    },
+    "104948": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T06:49:26.063709+00:00"
     }
   },
   "in_flight": null,
