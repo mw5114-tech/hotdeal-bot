@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104868,
-  "pending": [
-    {
-      "id": 104868,
-      "source_message_id": 104868,
-      "source_post_url": "https://t.me/jirum/104868",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/swAKhti",
-      "title": "브라운 네이처 밤부 아기 물티슈 휴대형, 73g, 20매, 24개",
-      "source_text": "22,800원 👍대박\n브라운 네이처 밤부 아기 물티슈 휴대형, 73g, 20매, 24개\n[쿠팡] (35.0% 할인)\n📌 가격 현황\n- 정상가: 35,077원\n- 할인: 12,277원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/swAKhti\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22800,
-      "posted_at_utc": "2026-12-25T01:44:07+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1499,6 +1488,12 @@
       "at": "2026-12-25T01:40:38.171441+00:00",
       "product_id": "1314971",
       "item_id": "25074218378"
+    },
+    "104868": {
+      "url": "https://blog.naver.com/mw5114/224530225760",
+      "at": "2026-12-25T01:46:02.779958+00:00",
+      "product_id": "7252156319",
+      "item_id": "27633827221"
     }
   },
   "skipped": {
@@ -4049,14 +4044,7 @@
       "at": "2026-12-25T01:44:51.855268+00:00"
     }
   },
-  "in_flight": {
-    "id": 104868,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51703954149",
-    "at": "2026-12-25T01:45:14.895756+00:00",
-    "product_id": "7252156319",
-    "item_id": "27633827221"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
