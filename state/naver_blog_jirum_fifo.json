@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104916,
-  "pending": [
-    {
-      "id": 104916,
-      "source_message_id": 104916,
-      "source_post_url": "https://t.me/jirum/104916",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8zmFpgw",
-      "title": "9,130원 ☆특가",
-      "source_text": "9,130원 ☆특가\n포스트 콘푸라이트 시리얼, 1.1kg, 2개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8zmFpgw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9130,
-      "posted_at_utc": "2026-12-25T04:50:30+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4215,6 +4204,14 @@
       "item_id": "21419921270",
       "previous_source_id": "104877",
       "at": "2026-12-25T04:52:09.016240+00:00"
+    },
+    "104916": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104916",
+      "product_id": "7677080490",
+      "item_id": "21419921270",
+      "previous_source_id": "104877",
+      "at": "2026-12-25T04:52:23.661564+00:00"
     }
   },
   "in_flight": null,
