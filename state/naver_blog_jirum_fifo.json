@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105107,
-  "pending": [
-    {
-      "id": 105106,
-      "source_message_id": 105106,
-      "source_post_url": "https://t.me/jirum/105106",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WTQtKE8",
-      "title": "25,760원 ☆특가",
-      "source_text": "25,760원 ☆특가\n펩시제로라임 355ml 48캔 + 엘포인트 1천점 적립\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WTQtKE8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 25760,
-      "posted_at_utc": "2026-12-25T14:02:41+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4877,6 +4866,11 @@
       "item_id": "29222672326",
       "previous_source_id": "105081",
       "at": "2026-12-25T14:05:06.148373+00:00"
+    },
+    "105106": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T14:06:21.340627+00:00"
     }
   },
   "in_flight": null,
