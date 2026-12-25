@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105080,
+  "last_scanned_id": 105081,
   "pending": [
     {
       "id": 105074,
@@ -22,6 +22,16 @@
       "source_text": "7,100원 ☆특가\n삼립 408시간 주종발효 단팥크림빵 115g 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7XJXJUF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 7100,
       "posted_at_utc": "2026-12-25T12:23:49+00:00"
+    },
+    {
+      "id": 105081,
+      "source_message_id": 105081,
+      "source_post_url": "https://t.me/jirum/105081",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/j8mkM9e",
+      "title": "2,500원 ☆특가",
+      "source_text": "2,500원 ☆특가\n초코송이 말차맛, 144g, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/j8mkM9e\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2500,
+      "posted_at_utc": "2026-12-25T12:26:27+00:00"
     }
   ],
   "published": {
@@ -4770,6 +4780,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T12:27:54.488077+00:00"
+    },
+    "105059": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-25T12:31:09.862663+00:00"
     }
   },
   "in_flight": null,
@@ -4807,29 +4821,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105059,
-      "source_message_id": 105059,
-      "source_post_url": "https://t.me/jirum/105059",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/q8E5twe",
-      "title": "코이케야 돈 타코스 치즈 칠리 타코스, 57g, 12개",
-      "source_text": "12,310원 🔥🔥🔥무지성\n코이케야 돈 타코스 치즈 칠리 타코스, 57g, 12개\n[쿠팡] (48.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 23,673원\n- 할인: 11,363원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/q8E5twe\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12310,
-      "posted_at_utc": "2026-12-25T11:26:23+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798199917,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9181310326",
-          "item_id": "27076763408",
-          "vendor_item_id": "94045048376"
-        },
-        "run_id": "51780740330"
-      }
-    },
     {
       "id": 105061,
       "source_message_id": 105061,
