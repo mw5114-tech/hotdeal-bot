@@ -1,7 +1,38 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104884,
-  "pending": [],
+  "last_scanned_id": 104890,
+  "pending": [
+    {
+      "id": 104888,
+      "source_message_id": 104888,
+      "source_post_url": "https://t.me/jirum/104888",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/nXfHX4Q",
+      "title": "42,960원 ☆특가",
+      "source_text": "42,960원 ☆특가\n래핑카우 치즈 벨큐브 6팩 + 세모포션 3팩 선물세트\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/nXfHX4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 42960,
+      "posted_at_utc": "2026-12-25T02:48:28+00:00"
+    },
+    {
+      "id": 104889,
+      "source_message_id": 104889,
+      "source_post_url": "https://t.me/jirum/104889",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jjDDWZj",
+      "title": "삼페10,990원 ☆특가",
+      "source_text": "삼페10,990원 ☆특가\n초록매실 제로+자연은 알로에 제로 혼합패키지 500ml x 12페트\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jjDDWZj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 10990,
+      "posted_at_utc": "2026-12-25T02:48:34+00:00"
+    },
+    {
+      "id": 104890,
+      "source_message_id": 104890,
+      "source_post_url": "https://t.me/jirum/104890",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vTgffVZ",
+      "title": "13,380원 ☆특가",
+      "source_text": "13,380원 ☆특가\n스프라이트 사이다, 300ml, 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vTgffVZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13380,
+      "posted_at_utc": "2026-12-25T02:48:39+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4093,6 +4124,10 @@
     "104884": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-25T02:19:40.684242+00:00"
+    },
+    "104863": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-25T02:49:49.874858+00:00"
     }
   },
   "in_flight": null,
@@ -4129,31 +4164,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 104863,
-      "source_message_id": 104863,
-      "source_post_url": "https://t.me/jirum/104863",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5SVBLAe",
-      "title": "스키틀즈 팝드 프리즈 드라이드 캔디 사우어, 1개, 155.9g",
-      "source_text": "14,420원 👍대박\n스키틀즈 팝드 프리즈 드라이드 캔디 사우어, 1개, 155.9g\n[쿠팡] (33.0% 할인)\n📌 가격 현황\n- 정상가: 21,522원\n- 할인: 7,102원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5SVBLAe\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14420,
-      "posted_at_utc": "2026-12-25T01:25:22+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798162783,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8535882276",
-          "item_id": "26588077729",
-          "vendor_item_id": "96463936227"
-        },
-        "run_id": "51702416783"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
