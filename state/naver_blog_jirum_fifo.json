@@ -3,16 +3,6 @@
   "last_scanned_id": 105020,
   "pending": [
     {
-      "id": 105016,
-      "source_message_id": 105016,
-      "source_post_url": "https://t.me/jirum/105016",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/owu8mDB",
-      "title": "3,600원 ☆특가",
-      "source_text": "3,600원 ☆특가\n몽쉘 카카오 408g\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/owu8mDB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-25T10:02:25+00:00"
-    },
-    {
       "id": 105018,
       "source_message_id": 105018,
       "source_post_url": "https://t.me/jirum/105018",
@@ -4564,6 +4554,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T10:08:31.952767+00:00"
+    },
+    "105016": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/105016",
+      "product_id": "8290454136",
+      "item_id": "19933239221",
+      "previous_source_id": "105013",
+      "at": "2026-12-25T10:08:40.342164+00:00"
     }
   },
   "in_flight": null,
