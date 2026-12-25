@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105065,
-  "pending": [
-    {
-      "id": 105063,
-      "source_message_id": 105063,
-      "source_post_url": "https://t.me/jirum/105063",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Fe5rw54",
-      "title": "14,550원 ☆특가",
-      "source_text": "14,550원 ☆특가\n일본 마루짱 고츠모리 소스 야키소바 특대사이즈 일본 컵라면 닛신 야끼소바 컵라면추천, 12개\n[쿠팡] (27.1% 할인)\n📌 가격 현황\n- 정상가: 19,950원\n- 할인: 5,400원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Fe5rw54\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14550,
-      "posted_at_utc": "2026-12-25T11:42:49+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4717,6 +4705,11 @@
     "105044": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-25T11:52:36.020460+00:00"
+    },
+    "105063": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-25T11:53:40.750501+00:00"
     }
   },
   "in_flight": null,
