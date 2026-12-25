@@ -3,16 +3,6 @@
   "last_scanned_id": 105166,
   "pending": [
     {
-      "id": 105165,
-      "source_message_id": 105165,
-      "source_post_url": "https://t.me/jirum/105165",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HagUWA5",
-      "title": "13,860원 ☆특가",
-      "source_text": "13,860원 ☆특가\n코카콜라 제로 제로 무라벨, 370ml, 18개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HagUWA5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13860,
-      "posted_at_utc": "2026-12-25T23:23:31+00:00"
-    },
-    {
       "id": 105166,
       "source_message_id": 105166,
       "source_post_url": "https://t.me/jirum/105166",
@@ -1929,6 +1919,12 @@
       "at": "2026-12-25T23:25:50.890085+00:00",
       "product_id": "9743068825",
       "item_id": "29163796217"
+    },
+    "105165": {
+      "url": "https://blog.naver.com/mw5114/224531121735",
+      "at": "2026-12-25T23:27:01.786176+00:00",
+      "product_id": "9046858036",
+      "item_id": "24938167113"
     }
   },
   "skipped": {
@@ -5022,14 +5018,7 @@
       "at": "2026-12-25T22:54:47.509454+00:00"
     }
   },
-  "in_flight": {
-    "id": 105165,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51863785616",
-    "at": "2026-12-25T23:26:13.268405+00:00",
-    "product_id": "9046858036",
-    "item_id": "24938167113"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
