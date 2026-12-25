@@ -3,16 +3,6 @@
   "last_scanned_id": 105154,
   "pending": [
     {
-      "id": 105153,
-      "source_message_id": 105153,
-      "source_post_url": "https://t.me/jirum/105153",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/A7qRXJo",
-      "title": "9,150원 ☆특가",
-      "source_text": "9,150원 ☆특가\n오뚜기 참깨라면 컵 65g, 12개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/A7qRXJo\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9150,
-      "posted_at_utc": "2026-12-25T17:07:33+00:00"
-    },
-    {
       "id": 105154,
       "source_message_id": 105154,
       "source_post_url": "https://t.me/jirum/105154",
@@ -4955,6 +4945,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T17:11:25.295276+00:00"
+    },
+    "105153": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/105153",
+      "product_id": "7235459337",
+      "item_id": "15738272739",
+      "previous_source_id": "105139",
+      "at": "2026-12-25T17:32:57.012589+00:00"
     }
   },
   "in_flight": null,
