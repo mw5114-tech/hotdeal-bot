@@ -3,16 +3,6 @@
   "last_scanned_id": 104893,
   "pending": [
     {
-      "id": 104891,
-      "source_message_id": 104891,
-      "source_post_url": "https://t.me/jirum/104891",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dRrbTnZ",
-      "title": "국내산 양배추, 1개입, 1개",
-      "source_text": "2,390원 👍대박\n국내산 양배추, 1개입, 1개\n[쿠팡] (30.0% 할인)\n📌 가격 현황\n- 정상가: 3,414원\n- 할인: 1,024원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dRrbTnZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2390,
-      "posted_at_utc": "2026-12-25T02:55:06+00:00"
-    },
-    {
       "id": 104892,
       "source_message_id": 104892,
       "source_post_url": "https://t.me/jirum/104892",
@@ -1555,6 +1545,12 @@
       "at": "2026-12-25T02:51:06.477828+00:00",
       "product_id": "1650352",
       "item_id": "606928577"
+    },
+    "104891": {
+      "url": "https://blog.naver.com/mw5114/224530296422",
+      "at": "2026-12-25T02:56:56.014484+00:00",
+      "product_id": "4778232493",
+      "item_id": "6106533654"
     }
   },
   "skipped": {
@@ -4146,14 +4142,7 @@
       "at": "2026-12-25T02:50:02.869116+00:00"
     }
   },
-  "in_flight": {
-    "id": 104891,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51712975915",
-    "at": "2026-12-25T02:56:09.981750+00:00",
-    "product_id": "4778232493",
-    "item_id": "6106533654"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
