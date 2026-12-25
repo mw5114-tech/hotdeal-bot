@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 104867,
-  "pending": [],
+  "last_scanned_id": 104868,
+  "pending": [
+    {
+      "id": 104868,
+      "source_message_id": 104868,
+      "source_post_url": "https://t.me/jirum/104868",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/swAKhti",
+      "title": "브라운 네이처 밤부 아기 물티슈 휴대형, 73g, 20매, 24개",
+      "source_text": "22,800원 👍대박\n브라운 네이처 밤부 아기 물티슈 휴대형, 73g, 20매, 24개\n[쿠팡] (35.0% 할인)\n📌 가격 현황\n- 정상가: 35,077원\n- 할인: 12,277원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/swAKhti\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 22800,
+      "posted_at_utc": "2026-12-25T01:44:07+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4032,6 +4043,10 @@
     "104833": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-25T01:16:50.631182+00:00"
+    },
+    "104843": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-25T01:44:51.855268+00:00"
     }
   },
   "in_flight": null,
@@ -4069,29 +4084,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 104843,
-      "source_message_id": 104843,
-      "source_post_url": "https://t.me/jirum/104843",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Gx4NQbk",
-      "title": "18,470원 ☆특가",
-      "source_text": "18,470원 ☆특가\n샤오미 미지아 대용량 가습기 4L\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Gx4NQbk\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18470,
-      "posted_at_utc": "2026-12-25T00:42:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798160187,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6751103510",
-          "item_id": "15789110117",
-          "vendor_item_id": "84046744879"
-        },
-        "run_id": "51696777011"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 104863,
       "source_message_id": 104863,
