@@ -3,16 +3,6 @@
   "last_scanned_id": 105060,
   "pending": [
     {
-      "id": 105055,
-      "source_message_id": 105055,
-      "source_post_url": "https://t.me/jirum/105055",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XhkB6hN",
-      "title": "15,840원 ☆특가",
-      "source_text": "15,840원 ☆특가\n카스 올제로 라임 0.00 330ml X 24캔\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XhkB6hN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 15840,
-      "posted_at_utc": "2026-12-25T11:06:26+00:00"
-    },
-    {
       "id": 105057,
       "source_message_id": 105057,
       "source_post_url": "https://t.me/jirum/105057",
@@ -4706,6 +4696,11 @@
     "105060": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-25T11:33:54.999440+00:00"
+    },
+    "105055": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T11:34:08.047380+00:00"
     }
   },
   "in_flight": null,
