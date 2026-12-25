@@ -3,17 +3,6 @@
   "last_scanned_id": 105081,
   "pending": [
     {
-      "id": 105074,
-      "source_message_id": 105074,
-      "source_post_url": "https://t.me/jirum/105074",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8Ds5h59",
-      "title": "가루비 자가폿쿠루 가리비소금맛 10개입, 1개, 180g",
-      "source_text": "10,900원 👍대박\n가루비 자가폿쿠루 가리비소금맛 10개입, 1개, 180g\n[쿠팡] (39.0% 할인)\n📌 가격 현황\n- 정상가: 17,869원\n- 할인: 6,969원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8Ds5h59\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-25T12:13:49+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105079,
       "source_message_id": 105079,
       "source_post_url": "https://t.me/jirum/105079",
@@ -4784,6 +4773,11 @@
     "105059": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-25T12:31:09.862663+00:00"
+    },
+    "105074": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-25T12:34:15.736441+00:00"
     }
   },
   "in_flight": null,
