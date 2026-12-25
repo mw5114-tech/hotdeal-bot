@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105154,
-  "pending": [
-    {
-      "id": 105152,
-      "source_message_id": 105152,
-      "source_post_url": "https://t.me/jirum/105152",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qkkZbVh",
-      "title": "14,260원 ☆특가",
-      "source_text": "14,260원 ☆특가\n닛신 식품 데카 우마 진한 감칠맛 간장 116g 12 개, 12개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qkkZbVh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14260,
-      "posted_at_utc": "2026-12-25T17:07:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798220226,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8094476617",
-          "item_id": "13954674752",
-          "vendor_item_id": "91051931501"
-        },
-        "run_id": "51822048860"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -5067,6 +5043,29 @@
           "product_id": "8294201194",
           "item_id": "24153265456",
           "vendor_item_id": "91171952327"
+        },
+        "run_id": "51822829369"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 105152,
+      "source_message_id": 105152,
+      "source_post_url": "https://t.me/jirum/105152",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qkkZbVh",
+      "title": "14,260원 ☆특가",
+      "source_text": "14,260원 ☆특가\n닛신 식품 데카 우마 진한 감칠맛 간장 116g 12 개, 12개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qkkZbVh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14260,
+      "posted_at_utc": "2026-12-25T17:07:29+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798220745,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8094476617",
+          "item_id": "13954674752",
+          "vendor_item_id": "91051931501"
         },
         "run_id": "51822829369"
       },
