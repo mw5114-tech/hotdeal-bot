@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104980,
-  "pending": [
-    {
-      "id": 104976,
-      "source_message_id": 104976,
-      "source_post_url": "https://t.me/jirum/104976",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YghWYGf",
-      "title": "3,770원 ☆특가",
-      "source_text": "3,770원 ☆특가\n빼빼로 아몬드, 132g, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YghWYGf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3770,
-      "posted_at_utc": "2026-12-25T08:27:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798187670,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7851829780",
-          "item_id": "21403368589",
-          "vendor_item_id": "88459962197"
-        },
-        "run_id": "51755312741"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1728,6 +1704,12 @@
       "at": "2026-12-25T08:22:34.498765+00:00",
       "product_id": "1721776465",
       "item_id": "19233099660"
+    },
+    "104976": {
+      "url": "https://blog.naver.com/mw5114/224530605619",
+      "at": "2026-12-25T08:35:48.047404+00:00",
+      "product_id": "7851829780",
+      "item_id": "21403368589"
     }
   },
   "skipped": {
@@ -4453,14 +4435,7 @@
       "at": "2026-12-25T07:53:52.758669+00:00"
     }
   },
-  "in_flight": {
-    "id": 104976,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51756135281",
-    "at": "2026-12-25T08:35:02.462345+00:00",
-    "product_id": "7851829780",
-    "item_id": "21403368589"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
