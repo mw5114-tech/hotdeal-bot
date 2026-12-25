@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104933,
-  "pending": [
-    {
-      "id": 104933,
-      "source_message_id": 104933,
-      "source_post_url": "https://t.me/jirum/104933",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WrDFMq2",
-      "title": "7,490원 ☆특가",
-      "source_text": "7,490원 ☆특가\n청해명가 품질 인증 새미네부엌 아몬드 호두 멸치볶음 (냉동), 220g, 1개\n[쿠팡] (14.9% 할인)\n📌 가격 현황\n- 정상가: 8,800원\n- 할인: 1,310원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WrDFMq2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7490,
-      "posted_at_utc": "2026-12-25T06:08:44+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1613,6 +1602,12 @@
       "at": "2026-12-25T06:08:32.770378+00:00",
       "product_id": "8391354627",
       "item_id": "24262648120"
+    },
+    "104933": {
+      "url": "https://blog.naver.com/mw5114/224530471282",
+      "at": "2026-12-25T06:10:58.933514+00:00",
+      "product_id": "8259372865",
+      "item_id": "23790884560"
     }
   },
   "skipped": {
@@ -4282,14 +4277,7 @@
       "at": "2026-12-25T05:53:37.997877+00:00"
     }
   },
-  "in_flight": {
-    "id": 104933,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51737239624",
-    "at": "2026-12-25T06:10:11.268710+00:00",
-    "product_id": "8259372865",
-    "item_id": "23790884560"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
