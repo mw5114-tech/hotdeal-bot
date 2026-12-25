@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105065,
-  "pending": [
-    {
-      "id": 105062,
-      "source_message_id": 105062,
-      "source_post_url": "https://t.me/jirum/105062",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9LrXbSq",
-      "title": "28,400원 ☆특가",
-      "source_text": "28,400원 ☆특가\n카프 PTC 욕실용 무타공 수건걸이 전기 온풍기\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9LrXbSq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 28400,
-      "posted_at_utc": "2026-12-25T11:38:44+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798199637,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9738843380",
-          "item_id": "29147268796",
-          "vendor_item_id": "96070567483"
-        },
-        "run_id": "51779690569"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1830,6 +1806,12 @@
       "at": "2026-12-25T11:36:23.529183+00:00",
       "product_id": "109225888",
       "item_id": "27316186608"
+    },
+    "105062": {
+      "url": "https://blog.naver.com/mw5114/224530765181",
+      "at": "2026-12-25T11:55:58.044364+00:00",
+      "product_id": "9738843380",
+      "item_id": "29147268796"
     }
   },
   "skipped": {
@@ -4736,14 +4718,7 @@
       "at": "2026-12-25T11:53:40.750501+00:00"
     }
   },
-  "in_flight": {
-    "id": 105062,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51780925439",
-    "at": "2026-12-25T11:55:11.533872+00:00",
-    "product_id": "9738843380",
-    "item_id": "29147268796"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
