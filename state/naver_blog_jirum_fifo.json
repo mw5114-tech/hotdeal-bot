@@ -3,16 +3,6 @@
   "last_scanned_id": 105024,
   "pending": [
     {
-      "id": 105019,
-      "source_message_id": 105019,
-      "source_post_url": "https://t.me/jirum/105019",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uT7GsUA",
-      "title": "13,210원 ☆특가",
-      "source_text": "13,210원 ☆특가\n오리온 베스트파이콤보 24입, 2개\n[아카라이브/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uT7GsUA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13210,
-      "posted_at_utc": "2026-12-25T10:02:41+00:00"
-    },
-    {
       "id": 105020,
       "source_message_id": 105020,
       "source_post_url": "https://t.me/jirum/105020",
@@ -4591,6 +4581,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T10:15:09.461442+00:00"
+    },
+    "105019": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T10:15:13.041129+00:00"
     }
   },
   "in_flight": null,
