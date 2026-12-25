@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105004,
-  "pending": [
-    {
-      "id": 105002,
-      "source_message_id": 105002,
-      "source_post_url": "https://t.me/jirum/105002",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dp5CoXH",
-      "title": "17,940원 ☆특가",
-      "source_text": "17,940원 ☆특가\n닛신 돈베이 키츠네 우동 서일본편 12개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dp5CoXH\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17940,
-      "posted_at_utc": "2026-12-25T09:22:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798190990,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7866106895",
-          "item_id": "18185885527",
-          "vendor_item_id": "91051993598"
-        },
-        "run_id": "51762427747"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1770,6 +1746,12 @@
       "at": "2026-12-25T09:04:57.028378+00:00",
       "product_id": "6928234098",
       "item_id": "16755590602"
+    },
+    "105002": {
+      "url": "https://blog.naver.com/mw5114/224530651670",
+      "at": "2026-12-25T09:31:08.765032+00:00",
+      "product_id": "7866106895",
+      "item_id": "18185885527"
     }
   },
   "skipped": {
@@ -4513,14 +4495,7 @@
       "at": "2026-12-25T09:05:14.492884+00:00"
     }
   },
-  "in_flight": {
-    "id": 105002,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51763219629",
-    "at": "2026-12-25T09:30:21.665181+00:00",
-    "product_id": "7866106895",
-    "item_id": "18185885527"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
