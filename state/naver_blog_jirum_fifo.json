@@ -3,16 +3,6 @@
   "last_scanned_id": 105068,
   "pending": [
     {
-      "id": 105067,
-      "source_message_id": 105067,
-      "source_post_url": "https://t.me/jirum/105067",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/B4QdMPZ",
-      "title": "16,570원 ☆특가",
-      "source_text": "16,570원 ☆특가\n로얄라이프 순수 3겹 천연펄프 화장지(30m 30롤) x 2팩\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/B4QdMPZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 16570,
-      "posted_at_utc": "2026-12-25T11:59:31+00:00"
-    },
-    {
       "id": 105068,
       "source_message_id": 105068,
       "source_post_url": "https://t.me/jirum/105068",
@@ -4737,6 +4727,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-25T11:53:40.750501+00:00"
+    },
+    "105067": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T12:00:54.158521+00:00"
     }
   },
   "in_flight": null,
