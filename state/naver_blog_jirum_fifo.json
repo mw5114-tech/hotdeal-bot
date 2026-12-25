@@ -3,16 +3,6 @@
   "last_scanned_id": 104837,
   "pending": [
     {
-      "id": 104836,
-      "source_message_id": 104836,
-      "source_post_url": "https://t.me/jirum/104836",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AGTSm2m",
-      "title": "7,650원 ☆특가",
-      "source_text": "7,650원 ☆특가\n아라찬 고등어구이 90g 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AGTSm2m\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7650,
-      "posted_at_utc": "2026-12-25T00:18:01+00:00"
-    },
-    {
       "id": 104837,
       "source_message_id": 104837,
       "source_post_url": "https://t.me/jirum/104837",
@@ -1431,6 +1421,12 @@
       "at": "2026-12-25T00:14:58.900226+00:00",
       "product_id": "6928070899",
       "item_id": "16754686874"
+    },
+    "104836": {
+      "url": "https://blog.naver.com/mw5114/224530155051",
+      "at": "2026-12-25T00:21:23.329360+00:00",
+      "product_id": "9578969577",
+      "item_id": "28617520082"
     }
   },
   "skipped": {
@@ -3938,14 +3934,7 @@
       "at": "2026-12-25T00:13:53.966117+00:00"
     }
   },
-  "in_flight": {
-    "id": 104836,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51692833052",
-    "at": "2026-12-25T00:20:32.566246+00:00",
-    "product_id": "9578969577",
-    "item_id": "28617520082"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
