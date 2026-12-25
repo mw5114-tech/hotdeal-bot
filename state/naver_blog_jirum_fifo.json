@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104908,
-  "pending": [
-    {
-      "id": 104908,
-      "source_message_id": 104908,
-      "source_post_url": "https://t.me/jirum/104908",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WuXCbqw",
-      "title": "호구레 야끼소바면, 750g, 1개",
-      "source_text": "3,980원 👍대박\n호구레 야끼소바면, 750g, 1개\n[쿠팡] (30.0% 할인)\n📌 가격 현황\n- 정상가: 5,686원\n- 할인: 1,706원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WuXCbqw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3980,
-      "posted_at_utc": "2026-12-25T04:04:24+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798171956,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6867797535",
-          "item_id": "16419728797",
-          "vendor_item_id": "83610640226"
-        },
-        "run_id": "51721581040"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1584,6 +1560,12 @@
       "at": "2026-12-25T04:13:01.359149+00:00",
       "product_id": "7062849291",
       "item_id": "19272202558"
+    },
+    "104908": {
+      "url": "https://blog.naver.com/mw5114/224530366583",
+      "at": "2026-12-25T04:14:15.804372+00:00",
+      "product_id": "6867797535",
+      "item_id": "16419728797"
     }
   },
   "skipped": {
@@ -4205,14 +4187,7 @@
       "at": "2026-12-25T03:48:54.253336+00:00"
     }
   },
-  "in_flight": {
-    "id": 104908,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51722506246",
-    "at": "2026-12-25T04:13:30.347015+00:00",
-    "product_id": "6867797535",
-    "item_id": "16419728797"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
