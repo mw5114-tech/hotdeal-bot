@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104872,
-  "pending": [
-    {
-      "id": 104872,
-      "source_message_id": 104872,
-      "source_post_url": "https://t.me/jirum/104872",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5CTtbTc",
-      "title": "44,800원 ☆특가",
-      "source_text": "44,800원 ☆특가\n아워홈 온더고 10팩+낙지김치 800g\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5CTtbTc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 44800,
-      "posted_at_utc": "2026-12-25T01:50:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4066,6 +4055,11 @@
       "item_id": "19064039716",
       "previous_source_id": "104822",
       "at": "2026-12-25T01:52:02.821151+00:00"
+    },
+    "104872": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T01:52:06.109207+00:00"
     }
   },
   "in_flight": null,
