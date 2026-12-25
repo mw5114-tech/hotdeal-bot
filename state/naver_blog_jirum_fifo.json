@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104865,
-  "pending": [
-    {
-      "id": 104864,
-      "source_message_id": 104864,
-      "source_post_url": "https://t.me/jirum/104864",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/UpbCyGV",
-      "title": "4,170원 ☆특가",
-      "source_text": "4,170원 ☆특가\n유기농 감자, 1kg, 1봉\n[쿠팡] (29.0% 할인)\n📌 가격 현황\n- 정상가: 5,873원\n- 할인: 1,703원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/UpbCyGV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4170,
-      "posted_at_utc": "2026-12-25T01:25:33+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798162404,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5660410887",
-          "item_id": "9288786929",
-          "vendor_item_id": "76574262679"
-        },
-        "run_id": "51701553149"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1494,6 +1470,12 @@
       "at": "2026-12-25T01:03:21.524373+00:00",
       "product_id": "7992079901",
       "item_id": "18741539148"
+    },
+    "104864": {
+      "url": "https://blog.naver.com/mw5114/224530216341",
+      "at": "2026-12-25T01:35:51.718601+00:00",
+      "product_id": "5660410887",
+      "item_id": "9288786929"
     }
   },
   "skipped": {
@@ -4040,14 +4022,7 @@
       "at": "2026-12-25T01:16:50.631182+00:00"
     }
   },
-  "in_flight": {
-    "id": 104864,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51702416783",
-    "at": "2026-12-25T01:35:04.863873+00:00",
-    "product_id": "5660410887",
-    "item_id": "9288786929"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
