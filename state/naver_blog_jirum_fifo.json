@@ -3,16 +3,6 @@
   "last_scanned_id": 104860,
   "pending": [
     {
-      "id": 104859,
-      "source_message_id": 104859,
-      "source_post_url": "https://t.me/jirum/104859",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pBDEhva",
-      "title": "12,500원 ☆특가",
-      "source_text": "12,500원 ☆특가\n유니레버 썬 식기세척기용 타블렛 세제 베이킹소다 앤 소금 50개입, 500g, 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pBDEhva\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12500,
-      "posted_at_utc": "2026-12-25T01:12:26+00:00"
-    },
-    {
       "id": 104860,
       "source_message_id": 104860,
       "source_post_url": "https://t.me/jirum/104860",
@@ -4011,6 +4001,14 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T01:16:27.762974+00:00"
+    },
+    "104859": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/104859",
+      "product_id": "8341650588",
+      "item_id": "24096815400",
+      "previous_source_id": "104852",
+      "at": "2026-12-25T01:16:40.775253+00:00"
     }
   },
   "in_flight": null,
