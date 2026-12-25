@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104908,
-  "pending": [
-    {
-      "id": 104907,
-      "source_message_id": 104907,
-      "source_post_url": "https://t.me/jirum/104907",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FnGtTgM",
-      "title": "석관동떡볶이 국물 떡볶이 (밀떡) (냉동), 4개, 490g",
-      "source_text": "12,110원 👍대박\n석관동떡볶이 국물 떡볶이 (밀떡) (냉동), 4개, 490g\n[쿠팡] (36.0% 할인)\n📌 가격 현황\n- 정상가: 18,922원\n- 할인: 6,812원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FnGtTgM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12110,
-      "posted_at_utc": "2026-12-25T04:04:16+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798171901,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7062849291",
-          "item_id": "19272202558",
-          "vendor_item_id": "86387372448"
-        },
-        "run_id": "51721581040"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1578,6 +1554,12 @@
       "at": "2026-12-25T03:51:43.539946+00:00",
       "product_id": "8901944536",
       "item_id": "19062991299"
+    },
+    "104907": {
+      "url": "https://blog.naver.com/mw5114/224530365537",
+      "at": "2026-12-25T04:13:01.359149+00:00",
+      "product_id": "7062849291",
+      "item_id": "19272202558"
     }
   },
   "skipped": {
@@ -4199,14 +4181,7 @@
       "at": "2026-12-25T03:48:54.253336+00:00"
     }
   },
-  "in_flight": {
-    "id": 104907,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51722506246",
-    "at": "2026-12-25T04:12:14.119887+00:00",
-    "product_id": "7062849291",
-    "item_id": "19272202558"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
