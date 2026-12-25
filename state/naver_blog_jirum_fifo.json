@@ -3,17 +3,6 @@
   "last_scanned_id": 105024,
   "pending": [
     {
-      "id": 105018,
-      "source_message_id": 105018,
-      "source_post_url": "https://t.me/jirum/105018",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/o25bBFx",
-      "title": "14,930원 ☆특가",
-      "source_text": "14,930원 ☆특가\n일본 롯데 파이노미 초콜릿파이, 73g, 10개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/o25bBFx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14930,
-      "posted_at_utc": "2026-12-25T10:02:35+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105019,
       "source_message_id": 105019,
       "source_post_url": "https://t.me/jirum/105019",
@@ -4597,6 +4586,11 @@
     "105024": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-25T10:12:01.161914+00:00"
+    },
+    "105018": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-25T10:15:09.461442+00:00"
     }
   },
   "in_flight": null,
