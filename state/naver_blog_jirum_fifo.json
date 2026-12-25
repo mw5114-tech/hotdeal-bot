@@ -3,17 +3,6 @@
   "last_scanned_id": 105089,
   "pending": [
     {
-      "id": 105088,
-      "source_message_id": 105088,
-      "source_post_url": "https://t.me/jirum/105088",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dmQXbwi",
-      "title": "3,600원 ☆특가",
-      "source_text": "3,600원 ☆특가\n샀다가 품절로 취소당할수도있는데 빈츠 황치즈 204g ㄱㄱ\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dmQXbwi\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3600,
-      "posted_at_utc": "2026-12-25T12:58:27+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 105089,
       "source_message_id": 105089,
       "source_post_url": "https://t.me/jirum/105089",
@@ -1858,6 +1847,12 @@
       "at": "2026-12-25T12:37:36.345342+00:00",
       "product_id": "9101375359",
       "item_id": "29222672326"
+    },
+    "105088": {
+      "url": "https://blog.naver.com/mw5114/224530829361",
+      "at": "2026-12-25T13:05:03.013474+00:00",
+      "product_id": "9811450316",
+      "item_id": "29383410936"
     }
   },
   "skipped": {
@@ -4802,14 +4797,7 @@
       "at": "2026-12-25T12:37:52.714219+00:00"
     }
   },
-  "in_flight": {
-    "id": 105088,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51789373507",
-    "at": "2026-12-25T13:04:15.564513+00:00",
-    "product_id": "9811450316",
-    "item_id": "29383410936"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
