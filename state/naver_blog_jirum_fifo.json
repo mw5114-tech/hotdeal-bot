@@ -3,17 +3,6 @@
   "last_scanned_id": 104860,
   "pending": [
     {
-      "id": 104856,
-      "source_message_id": 104856,
-      "source_post_url": "https://t.me/jirum/104856",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RAHD3UE",
-      "title": "카누 다크 로스트 아메리카노 원두커피스틱 60개입",
-      "source_text": "11,400원 🔥🔥🔥무지성\n카누 다크 로스트 아메리카노 원두커피스틱 60개입\n[쿠팡] (45.7% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 21,000원\n- 할인: 9,600원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RAHD3UE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11400,
-      "posted_at_utc": "2026-12-25T01:05:15+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 104859,
       "source_message_id": 104859,
       "source_post_url": "https://t.me/jirum/104859",
@@ -4017,6 +4006,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-25T00:54:56.813661+00:00"
+    },
+    "104856": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-25T01:16:27.762974+00:00"
     }
   },
   "in_flight": null,
