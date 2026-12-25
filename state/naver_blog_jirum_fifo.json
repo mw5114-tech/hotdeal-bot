@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104849,
-  "pending": [
-    {
-      "id": 104844,
-      "source_message_id": 104844,
-      "source_post_url": "https://t.me/jirum/104844",
-      "original_purchase_url": "https://link.coupang.com/a/jK01fRmFFs",
-      "title": "23,300원 ☆특가",
-      "source_text": "23,300원 ☆특가\n울란지 MA38 마그 락 스마트폰 촬영 거치대 겸용 삼각대\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://link.coupang.com/a/jK01fRmFFs\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 23300,
-      "posted_at_utc": "2026-12-25T00:42:30+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3963,6 +3951,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-25T00:13:53.966117+00:00"
+    },
+    "104844": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-25T00:49:47.091717+00:00"
     }
   },
   "in_flight": null,
