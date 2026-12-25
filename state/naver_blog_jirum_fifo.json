@@ -3,16 +3,6 @@
   "last_scanned_id": 105028,
   "pending": [
     {
-      "id": 105027,
-      "source_message_id": 105027,
-      "source_post_url": "https://t.me/jirum/105027",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Q8QyPCh",
-      "title": "12,100원 ☆특가",
-      "source_text": "12,100원 ☆특가\n티즐 제로 피치우롱티 500m,l 20개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Q8QyPCh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12100,
-      "posted_at_utc": "2026-12-25T10:20:00+00:00"
-    },
-    {
       "id": 105028,
       "source_message_id": 105028,
       "source_post_url": "https://t.me/jirum/105028",
@@ -1791,6 +1781,12 @@
       "at": "2026-12-25T10:35:12.854762+00:00",
       "product_id": "9196219302",
       "item_id": "27145693972"
+    },
+    "105027": {
+      "url": "https://blog.naver.com/mw5114/224530701238",
+      "at": "2026-12-25T10:36:23.237938+00:00",
+      "product_id": "6468147369",
+      "item_id": "2780098324"
     }
   },
   "skipped": {
@@ -4597,14 +4593,7 @@
       "at": "2026-12-25T10:34:12.205213+00:00"
     }
   },
-  "in_flight": {
-    "id": 105027,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51770872367",
-    "at": "2026-12-25T10:35:34.713820+00:00",
-    "product_id": "6468147369",
-    "item_id": "2780098324"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
