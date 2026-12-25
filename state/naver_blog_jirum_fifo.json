@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 104853,
-  "pending": [
-    {
-      "id": 104853,
-      "source_message_id": 104853,
-      "source_post_url": "https://t.me/jirum/104853",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/tCrPrNj",
-      "title": "12,570원 ☆특가",
-      "source_text": "12,570원 ☆특가\n웅진식품 유기농 어린이 차음료 2종 혼합 200ml x 24페트\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/tCrPrNj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 12570,
-      "posted_at_utc": "2026-12-25T00:54:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3967,6 +3956,11 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-25T00:49:47.091717+00:00"
+    },
+    "104853": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-25T00:54:56.813661+00:00"
     }
   },
   "in_flight": null,
