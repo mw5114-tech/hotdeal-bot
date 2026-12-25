@@ -3,16 +3,6 @@
   "last_scanned_id": 105060,
   "pending": [
     {
-      "id": 105057,
-      "source_message_id": 105057,
-      "source_post_url": "https://t.me/jirum/105057",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VZCXBC6",
-      "title": "17,800원 ☆특가",
-      "source_text": "17,800원 ☆특가\n닛신 시스코 크리스피 초코 과자 8개입 14박스\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VZCXBC6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17800,
-      "posted_at_utc": "2026-12-25T11:14:55+00:00"
-    },
-    {
       "id": 105058,
       "source_message_id": 105058,
       "source_post_url": "https://t.me/jirum/105058",
@@ -1831,6 +1821,12 @@
       "at": "2026-12-25T11:33:42.259291+00:00",
       "product_id": "8289287504",
       "item_id": "11555766294"
+    },
+    "105057": {
+      "url": "https://blog.naver.com/mw5114/224530747121",
+      "at": "2026-12-25T11:36:23.529183+00:00",
+      "product_id": "109225888",
+      "item_id": "27316186608"
     }
   },
   "skipped": {
@@ -4703,14 +4699,7 @@
       "at": "2026-12-25T11:34:08.047380+00:00"
     }
   },
-  "in_flight": {
-    "id": 105057,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51777761841",
-    "at": "2026-12-25T11:35:37.834523+00:00",
-    "product_id": "109225888",
-    "item_id": "27316186608"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
