@@ -3,16 +3,6 @@
   "last_scanned_id": 105246,
   "pending": [
     {
-      "id": 105240,
-      "source_message_id": 105240,
-      "source_post_url": "https://t.me/jirum/105240",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5cDSqnJ",
-      "title": "4,720원 ☆특가",
-      "source_text": "4,720원 ☆특가\n해태제과 오사쯔 60g 6개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5cDSqnJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4720,
-      "posted_at_utc": "2026-12-26T03:04:25+00:00"
-    },
-    {
       "id": 105241,
       "source_message_id": 105241,
       "source_post_url": "https://t.me/jirum/105241",
@@ -5286,6 +5276,14 @@
     "105223": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-26T03:40:56.528508+00:00"
+    },
+    "105240": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/105240",
+      "product_id": "1379454338",
+      "item_id": "9035270",
+      "previous_source_id": "105211",
+      "at": "2026-12-26T03:42:52.528291+00:00"
     }
   },
   "in_flight": null,
