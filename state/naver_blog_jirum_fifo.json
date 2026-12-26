@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105351,
-  "pending": [
-    {
-      "id": 105351,
-      "source_message_id": 105351,
-      "source_post_url": "https://t.me/jirum/105351",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xFSoaVh",
-      "title": "5,950원 ☆특가",
-      "source_text": "5,950원 ☆특가\n기본에 이런 2겹 식빵수세미, 6개입, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xFSoaVh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5950,
-      "posted_at_utc": "2026-12-26T10:19:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -5676,6 +5665,29 @@
           "vendor_item_id": "3478315088"
         },
         "run_id": "51930789801"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 105351,
+      "source_message_id": 105351,
+      "source_post_url": "https://t.me/jirum/105351",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xFSoaVh",
+      "title": "5,950원 ☆특가",
+      "source_text": "5,950원 ☆특가\n기본에 이런 2겹 식빵수세미, 6개입, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xFSoaVh\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5950,
+      "posted_at_utc": "2026-12-26T10:19:46+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798280807,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6480457425",
+          "item_id": "14402530050",
+          "vendor_item_id": "81646638263"
+        },
+        "run_id": "51933869174"
       },
       "photo_prepare_failure_count": 1
     }
