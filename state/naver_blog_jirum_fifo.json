@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105467,
-  "pending": [
-    {
-      "id": 105467,
-      "source_message_id": 105467,
-      "source_post_url": "https://t.me/jirum/105467",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4SyhWsg",
-      "title": "6,260원 ☆특가",
-      "source_text": "6,260원 ☆특가\n첫맛 만능 멸치육수, 1kg, 1개\n[쿠팡] (21.8% 할인)\n📌 가격 현황\n- 정상가: 8,000원\n- 할인: 1,740원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4SyhWsg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6260,
-      "posted_at_utc": "2026-12-26T23:36:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2321,6 +2310,12 @@
       "at": "2026-12-26T23:27:35.008364+00:00",
       "product_id": "7778899675",
       "item_id": "15996113423"
+    },
+    "105467": {
+      "url": "https://blog.naver.com/mw5114/224532189148",
+      "at": "2026-12-26T23:39:00.677010+00:00",
+      "product_id": "6352727510",
+      "item_id": "13374482829"
     }
   },
   "skipped": {
@@ -5927,14 +5922,7 @@
       "at": "2026-12-26T23:34:06.488577+00:00"
     }
   },
-  "in_flight": {
-    "id": 105467,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52026009958",
-    "at": "2026-12-26T23:38:11.646932+00:00",
-    "product_id": "6352727510",
-    "item_id": "13374482829"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
