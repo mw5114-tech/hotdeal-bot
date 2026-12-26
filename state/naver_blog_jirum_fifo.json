@@ -3,16 +3,6 @@
   "last_scanned_id": 105300,
   "pending": [
     {
-      "id": 105292,
-      "source_message_id": 105292,
-      "source_post_url": "https://t.me/jirum/105292",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5rXsrxf",
-      "title": "7,200원 ☆특가",
-      "source_text": "7,200원 ☆특가\n마이노멀 저당 딸기잼 320g 1개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5rXsrxf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7200,
-      "posted_at_utc": "2026-12-26T06:24:36+00:00"
-    },
-    {
       "id": 105294,
       "source_message_id": 105294,
       "source_post_url": "https://t.me/jirum/105294",
@@ -2157,6 +2147,12 @@
       "at": "2026-12-26T06:30:40.290759+00:00",
       "product_id": "9744081818",
       "item_id": "29172776707"
+    },
+    "105292": {
+      "url": "https://blog.naver.com/mw5114/224531517637",
+      "at": "2026-12-26T06:39:20.576124+00:00",
+      "product_id": "7170869707",
+      "item_id": "24060191284"
     }
   },
   "skipped": {
@@ -5517,14 +5513,7 @@
       "at": "2026-12-26T06:37:11.895126+00:00"
     }
   },
-  "in_flight": {
-    "id": 105292,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51909843473",
-    "at": "2026-12-26T06:38:35.119589+00:00",
-    "product_id": "7170869707",
-    "item_id": "24060191284"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
