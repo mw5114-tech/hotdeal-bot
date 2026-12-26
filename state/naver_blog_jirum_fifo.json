@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105358,
+  "last_scanned_id": 105360,
   "pending": [],
   "published": {
     "103385": {
@@ -5624,6 +5624,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-26T10:25:57.413827+00:00"
+    },
+    "105347": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-26T10:45:45.258228+00:00"
     }
   },
   "in_flight": null,
@@ -5661,29 +5665,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105347,
-      "source_message_id": 105347,
-      "source_post_url": "https://t.me/jirum/105347",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pZbZoiU",
-      "title": "모나미 굵은글씨용 네임펜 M, 흑색, 12개",
-      "source_text": "5,600원 👍대박\n모나미 굵은글씨용 네임펜 M, 흑색, 12개\n[쿠팡] (31.0% 할인)\n📌 가격 현황\n- 정상가: 8,116원\n- 할인: 2,516원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pZbZoiU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5600,
-      "posted_at_utc": "2026-12-26T09:44:56+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798279119,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5637830704",
-          "item_id": "9188614479",
-          "vendor_item_id": "3478315088"
-        },
-        "run_id": "51930789801"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 105351,
       "source_message_id": 105351,
