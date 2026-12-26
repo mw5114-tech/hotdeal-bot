@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "kimyounghee-daesang-1227",
-    "run_id": "52022978753",
-    "claimed_at": "2026-12-26T23:11:43.681227+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -45,6 +41,11 @@
       "id": "kimminseok-sinsa-1226",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224531765244"
+    },
+    {
+      "id": "kimyounghee-daesang-1227",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224532173491"
     }
   ]
 }
