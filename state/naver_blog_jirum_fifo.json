@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105286,
-  "pending": [
-    {
-      "id": 105286,
-      "source_message_id": 105286,
-      "source_post_url": "https://t.me/jirum/105286",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uH8nV9p",
-      "title": "5,380원 ☆특가",
-      "source_text": "5,380원 ☆특가\n서울우유 치즈 치즈큐빅 플레인, 5.8g, 15개입, 2개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uH8nV9p\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5380,
-      "posted_at_utc": "2026-12-26T05:52:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2099,6 +2088,12 @@
       "at": "2026-12-26T05:46:18.725861+00:00",
       "product_id": "6233598120",
       "item_id": "22105067799"
+    },
+    "105286": {
+      "url": "https://blog.naver.com/mw5114/224531471948",
+      "at": "2026-12-26T05:54:43.674582+00:00",
+      "product_id": "9366370022",
+      "item_id": "27830281988"
     }
   },
   "skipped": {
@@ -5445,14 +5440,7 @@
       "at": "2026-12-26T05:52:22.758167+00:00"
     }
   },
-  "in_flight": {
-    "id": 105286,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51905591618",
-    "at": "2026-12-26T05:53:54.581051+00:00",
-    "product_id": "9366370022",
-    "item_id": "27830281988"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
