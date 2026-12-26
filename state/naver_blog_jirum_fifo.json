@@ -3,29 +3,6 @@
   "last_scanned_id": 105469,
   "pending": [
     {
-      "id": 105466,
-      "source_message_id": 105466,
-      "source_post_url": "https://t.me/jirum/105466",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CiHRU8X",
-      "title": "8,940원 ☆특가",
-      "source_text": "8,940원 ☆특가\n펑크린 울트라겔 배수관 세정제, 1.5L, 1개\n[쿠팡] (18.7% 할인)\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 2,060원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CiHRU8X\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8940,
-      "posted_at_utc": "2026-12-26T23:34:29+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798328469,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7196702728",
-          "item_id": "22833379568",
-          "vendor_item_id": "90437401189"
-        },
-        "run_id": "52025707841"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105469,
       "source_message_id": 105469,
       "source_post_url": "https://t.me/jirum/105469",
@@ -2356,6 +2333,12 @@
       "at": "2026-12-26T23:40:46.948216+00:00",
       "product_id": "3008251",
       "item_id": "14076765"
+    },
+    "105466": {
+      "url": "https://blog.naver.com/mw5114/224532191349",
+      "at": "2026-12-26T23:42:24.808633+00:00",
+      "product_id": "7196702728",
+      "item_id": "22833379568"
     }
   },
   "skipped": {
@@ -5962,14 +5945,7 @@
       "at": "2026-12-26T23:34:06.488577+00:00"
     }
   },
-  "in_flight": {
-    "id": 105466,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52026398939",
-    "at": "2026-12-26T23:41:38.497689+00:00",
-    "product_id": "7196702728",
-    "item_id": "22833379568"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
