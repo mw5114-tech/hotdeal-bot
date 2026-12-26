@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105323,
-  "pending": [
-    {
-      "id": 105323,
-      "source_message_id": 105323,
-      "source_post_url": "https://t.me/jirum/105323",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YW9kT93",
-      "title": "114,000원 ☆특가",
-      "source_text": "114,000원 ☆특가\nLG PC모니터 24U421A\n[딜바다/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YW9kT93\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 114000,
-      "posted_at_utc": "2026-12-26T08:33:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2165,6 +2154,12 @@
       "at": "2026-12-26T07:58:59.418675+00:00",
       "product_id": "6593565209",
       "item_id": "2991836703"
+    },
+    "105323": {
+      "url": "https://blog.naver.com/mw5114/224531635342",
+      "at": "2026-12-26T08:35:08.677611+00:00",
+      "product_id": "8736172887",
+      "item_id": "25389050919"
     }
   },
   "skipped": {
@@ -5554,14 +5549,7 @@
       "at": "2026-12-26T08:22:10.692334+00:00"
     }
   },
-  "in_flight": {
-    "id": 105323,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51922427921",
-    "at": "2026-12-26T08:34:19.189258+00:00",
-    "product_id": "8736172887",
-    "item_id": "25389050919"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
