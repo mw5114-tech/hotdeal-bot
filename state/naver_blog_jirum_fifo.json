@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105223,
-  "pending": [
-    {
-      "id": 105223,
-      "source_message_id": 105223,
-      "source_post_url": "https://t.me/jirum/105223",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Zq488HP",
-      "title": "9,020원 ☆특가",
-      "source_text": "9,020원 ☆특가\n가나 초코바 아몬드 43g 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Zq488HP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9020,
-      "posted_at_utc": "2026-12-26T01:58:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -5260,7 +5249,31 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [],
+  "lowchart_deferred": [
+    {
+      "id": 105223,
+      "source_message_id": 105223,
+      "source_post_url": "https://t.me/jirum/105223",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Zq488HP",
+      "title": "9,020원 ☆특가",
+      "source_text": "9,020원 ☆특가\n가나 초코바 아몬드 43g 15개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Zq488HP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9020,
+      "posted_at_utc": "2026-12-26T01:58:37+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798250770,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "6750998742",
+          "item_id": "27240175077",
+          "vendor_item_id": "94207182194"
+        },
+        "run_id": "51880803635"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
