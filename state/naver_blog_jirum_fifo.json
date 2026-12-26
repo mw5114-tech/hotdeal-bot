@@ -1,18 +1,36 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105457,
+  "last_scanned_id": 105463,
   "pending": [
     {
-      "id": 105456,
-      "source_message_id": 105456,
-      "source_post_url": "https://t.me/jirum/105456",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CKUArJP",
-      "title": "128,800원 ☆특가",
-      "source_text": "128,800원 ☆특가\n세이코 - S시리즈 페어 솔라(맨즈) SBPX145 실버\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CKUArJP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 128800,
-      "posted_at_utc": "2026-12-26T22:21:28+00:00",
-      "photo_prepare_failure_count": 1,
-      "identity_prepare_failure_count": 1
+      "id": 105460,
+      "source_message_id": 105460,
+      "source_post_url": "https://t.me/jirum/105460",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PHydn4w",
+      "title": "10,350원 ☆특가",
+      "source_text": "10,350원 ☆특가\n테일러 공식 딥워터 제로 푸룬, 180ml, 4개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PHydn4w\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10350,
+      "posted_at_utc": "2026-12-26T23:23:26+00:00"
+    },
+    {
+      "id": 105461,
+      "source_message_id": 105461,
+      "source_post_url": "https://t.me/jirum/105461",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SCmyDAP",
+      "title": "12,170원 ☆특가",
+      "source_text": "12,170원 ☆특가\n트윅스 미니스 초코바, 990g, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SCmyDAP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12170,
+      "posted_at_utc": "2026-12-26T23:23:31+00:00"
+    },
+    {
+      "id": 105462,
+      "source_message_id": 105462,
+      "source_post_url": "https://t.me/jirum/105462",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/gDwsLbx",
+      "title": "10,450원 ☆특가",
+      "source_text": "10,450원 ☆특가\n립톤 아이스티 믹스 복숭아맛, 1.5kg, 1개입, 1개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/gDwsLbx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10450,
+      "posted_at_utc": "2026-12-26T23:23:35+00:00"
     }
   ],
   "published": {
@@ -5896,6 +5914,14 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-26T21:23:18.732937+00:00"
+    },
+    "105463": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-26T23:24:05.357447+00:00"
+    },
+    "105456": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-26T23:24:05.357457+00:00"
     }
   },
   "in_flight": null,
