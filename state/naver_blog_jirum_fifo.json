@@ -3,29 +3,6 @@
   "last_scanned_id": 105173,
   "pending": [
     {
-      "id": 105170,
-      "source_message_id": 105170,
-      "source_post_url": "https://t.me/jirum/105170",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mMsw6dF",
-      "title": "9,450원 ☆특가",
-      "source_text": "9,450원 ☆특가\n해표 해바라기유, 500ml, 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mMsw6dF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9450,
-      "posted_at_utc": "2026-12-25T23:50:48+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798243126,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6496319420",
-          "item_id": "17997541456",
-          "vendor_item_id": "85350389831"
-        },
-        "run_id": "51866390683"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105171,
       "source_message_id": 105171,
       "source_post_url": "https://t.me/jirum/105171",
@@ -1979,6 +1956,12 @@
       "at": "2026-12-26T00:00:22.949238+00:00",
       "product_id": "7243716923",
       "item_id": "18410893653"
+    },
+    "105170": {
+      "url": "https://blog.naver.com/mw5114/224531143438",
+      "at": "2026-12-26T00:01:38.123498+00:00",
+      "product_id": "6496319420",
+      "item_id": "17997541456"
     }
   },
   "skipped": {
@@ -5072,14 +5055,7 @@
       "at": "2026-12-25T22:54:47.509454+00:00"
     }
   },
-  "in_flight": {
-    "id": 105170,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51867530979",
-    "at": "2026-12-26T00:00:52.408436+00:00",
-    "product_id": "6496319420",
-    "item_id": "17997541456"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
