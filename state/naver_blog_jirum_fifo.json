@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105195,
-  "pending": [
-    {
-      "id": 105195,
-      "source_message_id": 105195,
-      "source_post_url": "https://t.me/jirum/105195",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/yzzkAaS",
-      "title": "8,980원 ☆특가",
-      "source_text": "8,980원 ☆특가\n서울우유 더진한 그릭요거트, 100g, 4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/yzzkAaS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8980,
-      "posted_at_utc": "2026-12-26T01:12:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -1973,6 +1962,12 @@
       "at": "2026-12-26T01:07:10.312222+00:00",
       "product_id": "6642906081",
       "item_id": "15193196747"
+    },
+    "105195": {
+      "url": "https://blog.naver.com/mw5114/224531204182",
+      "at": "2026-12-26T01:14:51.572369+00:00",
+      "product_id": "8040329171",
+      "item_id": "22509449032"
     }
   },
   "skipped": {
@@ -5101,14 +5096,7 @@
       "at": "2026-12-26T00:57:52.807779+00:00"
     }
   },
-  "in_flight": {
-    "id": 105195,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51875943955",
-    "at": "2026-12-26T01:14:04.855749+00:00",
-    "product_id": "8040329171",
-    "item_id": "22509449032"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
