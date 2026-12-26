@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105395,
-  "pending": [
-    {
-      "id": 105395,
-      "source_message_id": 105395,
-      "source_post_url": "https://t.me/jirum/105395",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vFBMb9f",
-      "title": "￦5,900원 ☆특가",
-      "source_text": "￦5,900원 ☆특가\n1+1 겨울용 방한 넥워머\n[퀘이사존/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vFBMb9f\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5900,
-      "posted_at_utc": "2026-12-26T13:06:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2267,6 +2256,12 @@
       "at": "2026-12-26T13:00:42.422822+00:00",
       "product_id": "6905482992",
       "item_id": "16622487563"
+    },
+    "105395": {
+      "url": "https://blog.naver.com/mw5114/224531871553",
+      "at": "2026-12-26T13:08:08.821687+00:00",
+      "product_id": "9790768874",
+      "item_id": "29313325824"
     }
   },
   "skipped": {
@@ -5759,14 +5754,7 @@
       "at": "2026-12-26T12:50:53.684399+00:00"
     }
   },
-  "in_flight": {
-    "id": 105395,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51951997134",
-    "at": "2026-12-26T13:07:22.363453+00:00",
-    "product_id": "9790768874",
-    "item_id": "29313325824"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
