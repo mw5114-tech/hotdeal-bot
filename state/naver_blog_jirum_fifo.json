@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105235,
-  "pending": [
-    {
-      "id": 105235,
-      "source_message_id": 105235,
-      "source_post_url": "https://t.me/jirum/105235",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/w6hJG2P",
-      "title": "12,850원 ☆특가",
-      "source_text": "12,850원 ☆특가\n피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개\n[쿠팡] (14.3% 할인)\n📌 가격 현황\n- 정상가: 15,000원\n- 할인: 2,150원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/w6hJG2P\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12850,
-      "posted_at_utc": "2026-12-26T02:40:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2021,6 +2010,12 @@
       "at": "2026-12-26T02:40:48.036915+00:00",
       "product_id": "7567982798",
       "item_id": "26443433748"
+    },
+    "105235": {
+      "url": "https://blog.naver.com/mw5114/224531291588",
+      "at": "2026-12-26T02:42:29.078509+00:00",
+      "product_id": "8542806480",
+      "item_id": "24734972615"
     }
   },
   "skipped": {
@@ -5254,14 +5249,7 @@
       "at": "2026-12-26T02:41:12.633782+00:00"
     }
   },
-  "in_flight": {
-    "id": 105235,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51885210428",
-    "at": "2026-12-26T02:41:40.072518+00:00",
-    "product_id": "8542806480",
-    "item_id": "24734972615"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
