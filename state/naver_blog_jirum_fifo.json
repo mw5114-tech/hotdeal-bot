@@ -5268,6 +5268,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-26T03:42:56.014190+00:00"
+    },
+    "105237": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-26T03:45:53.644627+00:00"
     }
   },
   "in_flight": null,
@@ -5305,29 +5309,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105237,
-      "source_message_id": 105237,
-      "source_post_url": "https://t.me/jirum/105237",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EbjNUCc",
-      "title": "바렌 네일 & 큐티클 케어 에센스 오일 펜, 2ml, 2개",
-      "source_text": "5,900원 ❤️초대박\n바렌 네일 & 큐티클 케어 에센스 오일 펜, 2ml, 2개\n[쿠팡] (40.0% 할인)\n📌 가격 현황\n- 정상가: 9,833원\n- 할인: 3,933원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EbjNUCc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5900,
-      "posted_at_utc": "2026-12-26T02:44:35+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798256820,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "322890259",
-          "item_id": "19178298268",
-          "vendor_item_id": "86285547772"
-        },
-        "run_id": "51891773259"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 105244,
       "source_message_id": 105244,
