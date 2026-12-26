@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105195,
-  "pending": [],
+  "last_scanned_id": 105199,
+  "pending": [
+    {
+      "id": 105198,
+      "source_message_id": 105198,
+      "source_post_url": "https://t.me/jirum/105198",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hCzQ42W",
+      "title": "33,860원 ☆특가",
+      "source_text": "33,860원 ☆특가\n숙면예감 순면 피그먼트 패치형 메밀 베개, 검정 + 보라, 대형(48 x 23..., 2개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hCzQ42W\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 33860,
+      "posted_at_utc": "2026-12-26T01:15:35+00:00"
+    },
+    {
+      "id": 105199,
+      "source_message_id": 105199,
+      "source_post_url": "https://t.me/jirum/105199",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Uw3ihVF",
+      "title": "11,100원 ☆특가",
+      "source_text": "11,100원 ☆특가\n스너글 건조기용 드라이시트 블루스파클 플러스 상쾌한 포근향 본품, 120개입, 1개\n[더쿠/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Uw3ihVF\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 11100,
+      "posted_at_utc": "2026-12-26T01:15:40+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -5094,6 +5115,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-26T00:57:52.807779+00:00"
+    },
+    "105197": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-26T01:16:43.923012+00:00"
     }
   },
   "in_flight": null,
