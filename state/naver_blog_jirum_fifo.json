@@ -3,16 +3,6 @@
   "last_scanned_id": 105213,
   "pending": [
     {
-      "id": 105212,
-      "source_message_id": 105212,
-      "source_post_url": "https://t.me/jirum/105212",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5BvaPp4",
-      "title": "7,570원 ☆특가",
-      "source_text": "7,570원 ☆특가\n크라운 빅파이 딸기 216g 4개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5BvaPp4\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7570,
-      "posted_at_utc": "2026-12-26T01:48:25+00:00"
-    },
-    {
       "id": 105213,
       "source_message_id": 105213,
       "source_post_url": "https://t.me/jirum/105213",
@@ -2013,6 +2003,12 @@
       "at": "2026-12-26T01:50:59.409678+00:00",
       "product_id": "1379454338",
       "item_id": "9035270"
+    },
+    "105212": {
+      "url": "https://blog.naver.com/mw5114/224531241347",
+      "at": "2026-12-26T01:52:14.259576+00:00",
+      "product_id": "106013",
+      "item_id": "18626991163"
     }
   },
   "skipped": {
@@ -5177,14 +5173,7 @@
       "at": "2026-12-26T01:47:10.391093+00:00"
     }
   },
-  "in_flight": {
-    "id": 105212,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51879719808",
-    "at": "2026-12-26T01:51:25.793581+00:00",
-    "product_id": "106013",
-    "item_id": "18626991163"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
