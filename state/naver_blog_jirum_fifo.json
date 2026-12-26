@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105283,
-  "pending": [
-    {
-      "id": 105283,
-      "source_message_id": 105283,
-      "source_post_url": "https://t.me/jirum/105283",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PHzV7cb",
-      "title": "코도모 안심 젤리 영유아칫솔, 랜덤 발송, 2개입, 2개",
-      "source_text": "9,900원 👍대박\n코도모 안심 젤리 영유아칫솔, 랜덤 발송, 2개입, 2개\n[쿠팡] (31.0% 할인)\n📌 가격 현황\n- 정상가: 14,348원\n- 할인: 4,448원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PHzV7cb\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-26T05:44:18+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2093,6 +2082,12 @@
       "at": "2026-12-26T05:35:42.207061+00:00",
       "product_id": "9046858036",
       "item_id": "24938167113"
+    },
+    "105283": {
+      "url": "https://blog.naver.com/mw5114/224531464568",
+      "at": "2026-12-26T05:46:18.725861+00:00",
+      "product_id": "6233598120",
+      "item_id": "22105067799"
     }
   },
   "skipped": {
@@ -5434,14 +5429,7 @@
       "at": "2026-12-26T05:45:20.552651+00:00"
     }
   },
-  "in_flight": {
-    "id": 105283,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "51904714891",
-    "at": "2026-12-26T05:45:32.584196+00:00",
-    "product_id": "6233598120",
-    "item_id": "22105067799"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
