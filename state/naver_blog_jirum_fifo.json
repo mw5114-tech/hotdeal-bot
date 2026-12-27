@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105615,
-  "pending": [
-    {
-      "id": 105615,
-      "source_message_id": 105615,
-      "source_post_url": "https://t.me/jirum/105615",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XE9JFCn",
-      "title": "29,930원 ☆특가",
-      "source_text": "29,930원 ☆특가\nGAP 폴드 패딩 슬리퍼\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XE9JFCn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 29930,
-      "posted_at_utc": "2026-12-27T08:23:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6422,6 +6411,11 @@
     "105611": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-27T08:15:11.932922+00:00"
+    },
+    "105615": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T08:25:05.189974+00:00"
     }
   },
   "in_flight": null,
