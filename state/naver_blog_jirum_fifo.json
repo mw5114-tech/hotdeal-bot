@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105601,
-  "pending": [
-    {
-      "id": 105600,
-      "source_message_id": 105600,
-      "source_post_url": "https://t.me/jirum/105600",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Ehb2hXA",
-      "title": "16,400원 ☆특가",
-      "source_text": "16,400원 ☆특가\n삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Ehb2hXA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16400,
-      "posted_at_utc": "2026-12-27T07:23:04+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798356619,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8816315493",
-          "item_id": "25689832440",
-          "vendor_item_id": "92679047787"
-        },
-        "run_id": "52074706853"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2586,6 +2562,12 @@
       "at": "2026-12-27T07:00:36.912171+00:00",
       "product_id": "8420658733",
       "item_id": "16368524138"
+    },
+    "105600": {
+      "url": "https://blog.naver.com/mw5114/224532634638",
+      "at": "2026-12-27T07:31:50.486277+00:00",
+      "product_id": "8816315493",
+      "item_id": "25689832440"
     }
   },
   "skipped": {
@@ -6392,14 +6374,7 @@
       "at": "2026-12-27T07:03:46.465752+00:00"
     }
   },
-  "in_flight": {
-    "id": 105600,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52075346572",
-    "at": "2026-12-27T07:31:01.453681+00:00",
-    "product_id": "8816315493",
-    "item_id": "25689832440"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
