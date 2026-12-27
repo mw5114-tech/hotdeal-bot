@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hyomin-43kg-1227",
-    "run_id": "52099449297",
-    "claimed_at": "2026-12-27T11:09:41.252826+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -55,6 +51,11 @@
       "id": "kangsora-danggeun-1227",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224532495447"
+    },
+    {
+      "id": "hyomin-43kg-1227",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224532853010"
     }
   ]
 }
