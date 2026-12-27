@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105612,
-  "pending": [
-    {
-      "id": 105608,
-      "source_message_id": 105608,
-      "source_post_url": "https://t.me/jirum/105608",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/SXELsWy",
-      "title": "17,500원 ☆특가",
-      "source_text": "17,500원 ☆특가\n아이캔컴퍼니 국내생산 E0 800 LPM 4단 높이조절 베이직 접이식 테이블\n[쿠팡] (27.1% 할인)\n📌 가격 현황\n- 정상가: 24,000원\n- 할인: 6,500원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/SXELsWy\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17500,
-      "posted_at_utc": "2026-12-27T08:12:28+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798359555,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8427769030",
-          "item_id": "6064042514",
-          "vendor_item_id": "73360919267"
-        },
-        "run_id": "52079793306"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2598,6 +2574,12 @@
       "at": "2026-12-27T07:49:22.082829+00:00",
       "product_id": "8853409687",
       "item_id": "25690444824"
+    },
+    "105608": {
+      "url": "https://blog.naver.com/mw5114/224532685440",
+      "at": "2026-12-27T08:20:53.576729+00:00",
+      "product_id": "8427769030",
+      "item_id": "6064042514"
     }
   },
   "skipped": {
@@ -6413,14 +6395,7 @@
       "at": "2026-12-27T08:15:11.932922+00:00"
     }
   },
-  "in_flight": {
-    "id": 105608,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52080491252",
-    "at": "2026-12-27T08:20:05.220706+00:00",
-    "product_id": "8427769030",
-    "item_id": "6064042514"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
