@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105745,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105745,
+      "source_message_id": 105745,
+      "source_post_url": "https://t.me/jirum/105745",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BsY9YAr",
+      "title": "8,500원 ☆특가",
+      "source_text": "8,500원 ☆특가\n참프레 동물복지 인증 우리쌀 치킨텐더 (냉동), 500g, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BsY9YAr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8500,
+      "posted_at_utc": "2026-12-27T22:33:08+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798411210,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9552651274",
+          "item_id": "28530861771",
+          "vendor_item_id": "95476677342"
+        },
+        "run_id": "52181900259"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6838,29 +6862,6 @@
           "vendor_item_id": "95877177506"
         },
         "run_id": "52177155071"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 105745,
-      "source_message_id": 105745,
-      "source_post_url": "https://t.me/jirum/105745",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BsY9YAr",
-      "title": "8,500원 ☆특가",
-      "source_text": "8,500원 ☆특가\n참프레 동물복지 인증 우리쌀 치킨텐더 (냉동), 500g, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BsY9YAr\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8500,
-      "posted_at_utc": "2026-12-27T22:33:08+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798411210,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9552651274",
-          "item_id": "28530861771",
-          "vendor_item_id": "95476677342"
-        },
-        "run_id": "52181900259"
       },
       "photo_prepare_failure_count": 1
     }
