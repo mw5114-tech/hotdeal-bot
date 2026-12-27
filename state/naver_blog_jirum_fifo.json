@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105745,
-  "pending": [],
+  "last_scanned_id": 105748,
+  "pending": [
+    {
+      "id": 105748,
+      "source_message_id": 105748,
+      "source_post_url": "https://t.me/jirum/105748",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZhMMUjC",
+      "title": "10,950원 ☆특가",
+      "source_text": "10,950원 ☆특가\n동아오츠카 나랑드사이다 제로 파인애플 캔 탄산음료 1박스 245ml 30캔\n[FM코리아/쿠팡와우]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZhMMUjC\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10950,
+      "posted_at_utc": "2026-12-27T22:59:28+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6781,6 +6792,10 @@
     "105730": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-27T19:28:26.356377+00:00"
+    },
+    "105735": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-27T23:00:20.637832+00:00"
     }
   },
   "in_flight": null,
@@ -6818,29 +6833,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105735,
-      "source_message_id": 105735,
-      "source_post_url": "https://t.me/jirum/105735",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8TFVaQ3",
-      "title": "3,650원 ☆특가",
-      "source_text": "3,650원 ☆특가\n꼬깔콘 쌈장 삼겹살맛, 134g, 2개\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 5,000원\n- 할인: 1,350원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8TFVaQ3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3650,
-      "posted_at_utc": "2026-12-27T21:47:14+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798408822,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9678496380",
-          "item_id": "28946415741",
-          "vendor_item_id": "95877177506"
-        },
-        "run_id": "52177155071"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 105745,
       "source_message_id": 105745,
