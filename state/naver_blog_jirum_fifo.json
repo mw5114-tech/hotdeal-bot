@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105530,
-  "pending": [
-    {
-      "id": 105530,
-      "source_message_id": 105530,
-      "source_post_url": "https://t.me/jirum/105530",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BwNLP55",
-      "title": "59,900원 ☆특가",
-      "source_text": "59,900원 ☆특가\n휘슬러 인덕션 스낵냄비 3종 세트 실버 × 스튜팟 14cm + 소스팬 14cm + 프라이팬 16cm × 1세트\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BwNLP55\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 59900,
-      "posted_at_utc": "2026-12-27T02:23:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2441,6 +2430,12 @@
       "at": "2026-12-27T02:24:34.698334+00:00",
       "product_id": "8194744735",
       "item_id": "9977649185"
+    },
+    "105530": {
+      "url": "https://blog.naver.com/mw5114/224532330405",
+      "at": "2026-12-27T02:25:51.998646+00:00",
+      "product_id": "6978508540",
+      "item_id": "17039688567"
     }
   },
   "skipped": {
@@ -6136,14 +6131,7 @@
       "at": "2026-12-27T02:22:24.455830+00:00"
     }
   },
-  "in_flight": {
-    "id": 105530,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52043926579",
-    "at": "2026-12-27T02:25:00.374970+00:00",
-    "product_id": "6978508540",
-    "item_id": "17039688567"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
