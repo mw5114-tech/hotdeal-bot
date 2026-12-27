@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105673,
-  "pending": [
-    {
-      "id": 105671,
-      "source_message_id": 105671,
-      "source_post_url": "https://t.me/jirum/105671",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/dtJUs3x",
-      "title": "17,500원 ☆특가",
-      "source_text": "17,500원 ☆특가\n양반 100밥 현미밥, 130g, 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/dtJUs3x\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17500,
-      "posted_at_utc": "2026-12-27T12:09:45+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798373769,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "5829376555",
-          "item_id": "28457936431",
-          "vendor_item_id": "77366283081"
-        },
-        "run_id": "52106280331"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2724,6 +2700,12 @@
       "at": "2026-12-27T12:16:39.448396+00:00",
       "product_id": "8301270893",
       "item_id": "24764897073"
+    },
+    "105671": {
+      "url": "https://blog.naver.com/mw5114/224532924757",
+      "at": "2026-12-27T12:17:54.037805+00:00",
+      "product_id": "5829376555",
+      "item_id": "28457936431"
     }
   },
   "skipped": {
@@ -6616,14 +6598,7 @@
       "at": "2026-12-27T12:13:25.552393+00:00"
     }
   },
-  "in_flight": {
-    "id": 105671,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52107009036",
-    "at": "2026-12-27T12:17:08.240030+00:00",
-    "product_id": "5829376555",
-    "item_id": "28457936431"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
