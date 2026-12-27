@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105634,
-  "pending": [
-    {
-      "id": 105632,
-      "source_message_id": 105632,
-      "source_post_url": "https://t.me/jirum/105632",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9BmcPUW",
-      "title": "누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh",
-      "source_text": "9,800원 ❤️초대박\n누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh\n[쿠팡] (42.4% 할인)\n📌 가격 현황\n- 정상가: 17,000원\n- 할인: 7,200원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9BmcPUW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9800,
-      "posted_at_utc": "2026-12-27T09:22:13+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798363707,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9184068664",
-          "item_id": "27088571769",
-          "vendor_item_id": "94056799765"
-        },
-        "run_id": "52087325525"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2646,6 +2622,12 @@
       "at": "2026-12-27T09:28:53.452491+00:00",
       "product_id": "7425675992",
       "item_id": "19274300274"
+    },
+    "105632": {
+      "url": "https://blog.naver.com/mw5114/224532756056",
+      "at": "2026-12-27T09:30:08.567811+00:00",
+      "product_id": "9184068664",
+      "item_id": "27088571769"
     }
   },
   "skipped": {
@@ -6486,14 +6468,7 @@
       "at": "2026-12-27T09:27:12.143404+00:00"
     }
   },
-  "in_flight": {
-    "id": 105632,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52088077793",
-    "at": "2026-12-27T09:29:20.314327+00:00",
-    "product_id": "9184068664",
-    "item_id": "27088571769"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
