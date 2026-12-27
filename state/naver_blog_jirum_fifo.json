@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105613,
-  "pending": [
-    {
-      "id": 105613,
-      "source_message_id": 105613,
-      "source_post_url": "https://t.me/jirum/105613",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/H2s7MaE",
-      "title": "돌체구스토 지니오S 베이직 캡슐 커피머신",
-      "source_text": "47,000원 👍대박\n돌체구스토 지니오S 베이직 캡슐 커피머신\n[쿠팡] (30.9% 할인)\n📌 가격 현황\n- 정상가: 68,000원\n- 할인: 21,000원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/H2s7MaE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 47000,
-      "posted_at_utc": "2026-12-27T08:21:03+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2603,6 +2592,12 @@
       "at": "2026-12-27T08:23:39.073866+00:00",
       "product_id": "9194024767",
       "item_id": "27135815754"
+    },
+    "105613": {
+      "url": "https://blog.naver.com/mw5114/224532689023",
+      "at": "2026-12-27T08:24:49.369814+00:00",
+      "product_id": "1947444077",
+      "item_id": "3306694424"
     }
   },
   "skipped": {
@@ -6418,14 +6413,7 @@
       "at": "2026-12-27T08:15:11.932922+00:00"
     }
   },
-  "in_flight": {
-    "id": 105613,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52080733092",
-    "at": "2026-12-27T08:24:00.950446+00:00",
-    "product_id": "1947444077",
-    "item_id": "3306694424"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
