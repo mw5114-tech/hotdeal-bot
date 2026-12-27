@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105550,
-  "pending": [
-    {
-      "id": 105549,
-      "source_message_id": 105549,
-      "source_post_url": "https://t.me/jirum/105549",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BKa2zvV",
-      "title": "23,900원 ☆특가",
-      "source_text": "23,900원 ☆특가\n천일 간편한 체다치즈오믈렛 700g 2봉\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BKa2zvV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 23900,
-      "posted_at_utc": "2026-12-27T03:56:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6207,6 +6196,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T03:30:45.844245+00:00"
+    },
+    "105549": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T03:57:18.329044+00:00"
     }
   },
   "in_flight": null,
