@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105494,
-  "pending": [
-    {
-      "id": 105494,
-      "source_message_id": 105494,
-      "source_post_url": "https://t.me/jirum/105494",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/K6z7mBM",
-      "title": "8,390원 ☆특가",
-      "source_text": "8,390원 ☆특가\n필립스 보풀제거기\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/K6z7mBM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8390,
-      "posted_at_utc": "2026-12-27T01:20:13+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2393,6 +2382,12 @@
       "at": "2026-12-27T01:22:37.252610+00:00",
       "product_id": "8169089818",
       "item_id": "28656399305"
+    },
+    "105494": {
+      "url": "https://blog.naver.com/mw5114/224532271355",
+      "at": "2026-12-27T01:23:48.495510+00:00",
+      "product_id": "4947594003",
+      "item_id": "6529631478"
     }
   },
   "skipped": {
@@ -6039,14 +6034,7 @@
       "at": "2026-12-27T01:20:29.831719+00:00"
     }
   },
-  "in_flight": {
-    "id": 105494,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52037357609",
-    "at": "2026-12-27T01:23:00.317483+00:00",
-    "product_id": "4947594003",
-    "item_id": "6529631478"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
