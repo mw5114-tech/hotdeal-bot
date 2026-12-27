@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105668,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105664,
+      "source_message_id": 105664,
+      "source_post_url": "https://t.me/jirum/105664",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sYDqTM5",
+      "title": "쿤달 시그니처 룸 부티크 에디션 디퓨저 선물세트, 1개, 500ml, 파인브리즈",
+      "source_text": "7,420원 ❤️초대박\n쿤달 시그니처 룸 부티크 에디션 디퓨저 선물세트, 1개, 500ml, 파인브리즈\n[쿠팡] (41.0% 할인)\n📌 가격 현황\n- 정상가: 12,576원\n- 할인: 5,156원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sYDqTM5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7420,
+      "posted_at_utc": "2026-12-27T11:30:41+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798371463,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9192166227",
+          "item_id": "27127173715",
+          "vendor_item_id": "94095193521"
+        },
+        "run_id": "52102039732"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6603,31 +6627,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 105664,
-      "source_message_id": 105664,
-      "source_post_url": "https://t.me/jirum/105664",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sYDqTM5",
-      "title": "쿤달 시그니처 룸 부티크 에디션 디퓨저 선물세트, 1개, 500ml, 파인브리즈",
-      "source_text": "7,420원 ❤️초대박\n쿤달 시그니처 룸 부티크 에디션 디퓨저 선물세트, 1개, 500ml, 파인브리즈\n[쿠팡] (41.0% 할인)\n📌 가격 현황\n- 정상가: 12,576원\n- 할인: 5,156원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sYDqTM5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7420,
-      "posted_at_utc": "2026-12-27T11:30:41+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798371463,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9192166227",
-          "item_id": "27127173715",
-          "vendor_item_id": "94095193521"
-        },
-        "run_id": "52102039732"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
