@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "jeonhyunmoo-daesang-1228",
-    "run_id": "52186459468",
-    "claimed_at": "2026-12-27T23:14:49.542876+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -60,6 +56,11 @@
       "id": "hyomin-43kg-1227",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224532853010"
+    },
+    {
+      "id": "jeonhyunmoo-daesang-1228",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224533338519"
     }
   ]
 }
