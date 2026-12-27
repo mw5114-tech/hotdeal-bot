@@ -6129,6 +6129,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T02:22:24.455830+00:00"
+    },
+    "105503": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-27T02:46:54.441645+00:00"
     }
   },
   "in_flight": null,
@@ -6166,29 +6170,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105503,
-      "source_message_id": 105503,
-      "source_post_url": "https://t.me/jirum/105503",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iyZzm4W",
-      "title": "7,900원 ☆특가",
-      "source_text": "7,900원 ☆특가\n국내산 강원도 수미 감자 햇감자, 1개, 5kg (중)\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iyZzm4W\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7900,
-      "posted_at_utc": "2026-12-27T01:46:25+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798337185,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8802272872",
-          "item_id": "28895866189",
-          "vendor_item_id": "95543824680"
-        },
-        "run_id": "52041187063"
-      }
-    },
     {
       "id": 105533,
       "source_message_id": 105533,
