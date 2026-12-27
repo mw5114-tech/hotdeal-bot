@@ -3,29 +3,6 @@
   "last_scanned_id": 105613,
   "pending": [
     {
-      "id": 105612,
-      "source_message_id": 105612,
-      "source_post_url": "https://t.me/jirum/105612",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wFLxdJy",
-      "title": "￦53,400원 ☆특가",
-      "source_text": "￦53,400원 ☆특가\n브레넨스툴 수퍼솔리드 서지 프로텍션 멀티탭 8구\n[퀘이사존/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wFLxdJy\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 53400,
-      "posted_at_utc": "2026-12-27T08:14:37+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798359664,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9194024767",
-          "item_id": "27135815754",
-          "vendor_item_id": "94103758860"
-        },
-        "run_id": "52079793306"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105613,
       "source_message_id": 105613,
       "source_post_url": "https://t.me/jirum/105613",
@@ -2620,6 +2597,12 @@
       "at": "2026-12-27T08:22:15.028567+00:00",
       "product_id": "1258985",
       "item_id": "198837330"
+    },
+    "105612": {
+      "url": "https://blog.naver.com/mw5114/224532687981",
+      "at": "2026-12-27T08:23:39.073866+00:00",
+      "product_id": "9194024767",
+      "item_id": "27135815754"
     }
   },
   "skipped": {
@@ -6435,14 +6418,7 @@
       "at": "2026-12-27T08:15:11.932922+00:00"
     }
   },
-  "in_flight": {
-    "id": 105612,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52080733092",
-    "at": "2026-12-27T08:22:52.554094+00:00",
-    "product_id": "9194024767",
-    "item_id": "27135815754"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
