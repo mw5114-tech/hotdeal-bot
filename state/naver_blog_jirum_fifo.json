@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105664,
-  "pending": [],
+  "last_scanned_id": 105668,
+  "pending": [
+    {
+      "id": 105665,
+      "source_message_id": 105665,
+      "source_post_url": "https://t.me/jirum/105665",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4BU3rPW",
+      "title": "삼페12,480원 ☆특가",
+      "source_text": "삼페12,480원 ☆특가\n트리오 대용량 주방세제 14kg\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4BU3rPW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 12480,
+      "posted_at_utc": "2026-12-27T11:35:26+00:00"
+    },
+    {
+      "id": 105668,
+      "source_message_id": 105668,
+      "source_post_url": "https://t.me/jirum/105668",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DTGpYVz",
+      "title": "11,870원 ☆특가",
+      "source_text": "11,870원 ☆특가\n가그린 검가드 오리지널 구강청결제 750ml 2개\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DTGpYVz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 11870,
+      "posted_at_utc": "2026-12-27T11:35:42+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6553,6 +6574,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T11:15:49.040068+00:00"
+    },
+    "105666": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-27T11:36:14.298672+00:00"
     }
   },
   "in_flight": null,
