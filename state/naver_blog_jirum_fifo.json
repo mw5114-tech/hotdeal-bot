@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105650,
-  "pending": [
-    {
-      "id": 105649,
-      "source_message_id": 105649,
-      "source_post_url": "https://t.me/jirum/105649",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/4bf9VMU",
-      "title": "13,910원 ☆특가",
-      "source_text": "13,910원 ☆특가\n해태제과 홈런볼 초코, 41g, 16개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/4bf9VMU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13910,
-      "posted_at_utc": "2026-12-27T10:14:42+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798366881,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6429441553",
-          "item_id": "13974486119",
-          "vendor_item_id": "85172290567"
-        },
-        "run_id": "52093438095"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2682,6 +2658,12 @@
       "at": "2026-12-27T10:14:26.445656+00:00",
       "product_id": "8704728078",
       "item_id": "25287141582"
+    },
+    "105649": {
+      "url": "https://blog.naver.com/mw5114/224532809716",
+      "at": "2026-12-27T10:22:44.381987+00:00",
+      "product_id": "6429441553",
+      "item_id": "13974486119"
     }
   },
   "skipped": {
@@ -6541,14 +6523,7 @@
       "at": "2026-12-27T10:18:11.461383+00:00"
     }
   },
-  "in_flight": {
-    "id": 105649,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52094161769",
-    "at": "2026-12-27T10:21:58.194441+00:00",
-    "product_id": "6429441553",
-    "item_id": "13974486119"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
