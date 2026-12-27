@@ -3,16 +3,6 @@
   "last_scanned_id": 105693,
   "pending": [
     {
-      "id": 105684,
-      "source_message_id": 105684,
-      "source_post_url": "https://t.me/jirum/105684",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/VPaCDAf",
-      "title": "150,150원 ☆특가",
-      "source_text": "150,150원 ☆특가\n네파 26FW 여성 롱패딩 7M82087\n[뽐뿌/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/VPaCDAf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 150150,
-      "posted_at_utc": "2026-12-27T12:42:25+00:00"
-    },
-    {
       "id": 105686,
       "source_message_id": 105686,
       "source_post_url": "https://t.me/jirum/105686",
@@ -6687,6 +6677,11 @@
     "105680": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-27T13:35:06.435325+00:00"
+    },
+    "105684": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T13:35:17.262841+00:00"
     }
   },
   "in_flight": null,
