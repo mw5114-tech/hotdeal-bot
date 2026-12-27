@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105568,
-  "pending": [
-    {
-      "id": 105566,
-      "source_message_id": 105566,
-      "source_post_url": "https://t.me/jirum/105566",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/azMpgfK",
-      "title": "15,410원 ☆특가",
-      "source_text": "15,410원 ☆특가\n코카콜라 오리지널 300ml 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/azMpgfK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15410,
-      "posted_at_utc": "2026-12-27T05:16:32+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798348997,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8114968257",
-          "item_id": "26429156280",
-          "vendor_item_id": "95726522557"
-        },
-        "run_id": "52061708241"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2532,6 +2508,12 @@
       "at": "2026-12-27T05:15:14.420252+00:00",
       "product_id": "9784001078",
       "item_id": "29292463102"
+    },
+    "105566": {
+      "url": "https://blog.naver.com/mw5114/224532507370",
+      "at": "2026-12-27T05:24:30.989292+00:00",
+      "product_id": "8114968257",
+      "item_id": "26429156280"
     }
   },
   "skipped": {
@@ -6279,14 +6261,7 @@
       "at": "2026-12-27T05:18:20.452867+00:00"
     }
   },
-  "in_flight": {
-    "id": 105566,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52062356199",
-    "at": "2026-12-27T05:23:45.815308+00:00",
-    "product_id": "8114968257",
-    "item_id": "26429156280"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
