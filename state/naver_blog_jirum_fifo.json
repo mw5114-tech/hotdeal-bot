@@ -3,17 +3,6 @@
   "last_scanned_id": 105484,
   "pending": [
     {
-      "id": 105482,
-      "source_message_id": 105482,
-      "source_post_url": "https://t.me/jirum/105482",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mdMXE8J",
-      "title": "엘쏘 여성용 캐주얼 스웨이드 숄더백, 다크브라운, 36 x 31 x 13 cm",
-      "source_text": "14,200원 ❤️초대박\n엘쏘 여성용 캐주얼 스웨이드 숄더백, 다크브라운, 36 x 31 x 13 cm\n[쿠팡] (42.0% 할인)\n📌 가격 현황\n- 정상가: 24,483원\n- 할인: 10,283원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mdMXE8J\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14200,
-      "posted_at_utc": "2026-12-27T00:45:09+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105484,
       "source_message_id": 105484,
       "source_post_url": "https://t.me/jirum/105484",
@@ -6000,6 +5989,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T00:28:32.742128+00:00"
+    },
+    "105482": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-27T00:52:43.404894+00:00"
     }
   },
   "in_flight": null,
