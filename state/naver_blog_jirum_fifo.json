@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105595,
-  "pending": [
-    {
-      "id": 105594,
-      "source_message_id": 105594,
-      "source_post_url": "https://t.me/jirum/105594",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/efCUcpV",
-      "title": "6,900원 ☆특가",
-      "source_text": "6,900원 ☆특가\n피지오겔 데일리 모이스쳐 테라피 핸드크림, 50ml, 1개\n[쿠팡] (18.8% 할인)\n📌 가격 현황\n- 정상가: 8,500원\n- 할인: 1,600원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/efCUcpV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-27T06:58:31+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2567,6 +2556,12 @@
       "at": "2026-12-27T06:56:16.350994+00:00",
       "product_id": "6855917521",
       "item_id": "19346819006"
+    },
+    "105594": {
+      "url": "https://blog.naver.com/mw5114/224532602110",
+      "at": "2026-12-27T07:00:36.912171+00:00",
+      "product_id": "8420658733",
+      "item_id": "16368524138"
     }
   },
   "skipped": {
@@ -6363,14 +6358,7 @@
       "at": "2026-12-27T06:35:32.302107+00:00"
     }
   },
-  "in_flight": {
-    "id": 105594,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52072052550",
-    "at": "2026-12-27T06:59:50.767552+00:00",
-    "product_id": "8420658733",
-    "item_id": "16368524138"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
