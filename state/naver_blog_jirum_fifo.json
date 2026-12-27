@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105637,
-  "pending": [
-    {
-      "id": 105637,
-      "source_message_id": 105637,
-      "source_post_url": "https://t.me/jirum/105637",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CgyDDAL",
-      "title": "우마이봉 파티타임 초코맛, 360g, 1개",
-      "source_text": "13,820원 ❤️초대박\n우마이봉 파티타임 초코맛, 360g, 1개\n[쿠팡] (42.0% 할인)\n📌 가격 현황\n- 정상가: 23,828원\n- 할인: 10,008원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CgyDDAL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13820,
-      "posted_at_utc": "2026-12-27T09:43:12+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2639,6 +2628,12 @@
       "at": "2026-12-27T09:30:08.567811+00:00",
       "product_id": "9184068664",
       "item_id": "27088571769"
+    },
+    "105637": {
+      "url": "https://blog.naver.com/mw5114/224532770664",
+      "at": "2026-12-27T09:45:07.121123+00:00",
+      "product_id": "6627401890",
+      "item_id": "21181576316"
     }
   },
   "skipped": {
@@ -6484,14 +6479,7 @@
       "at": "2026-12-27T09:33:16.948717+00:00"
     }
   },
-  "in_flight": {
-    "id": 105637,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52089897096",
-    "at": "2026-12-27T09:44:20.536514+00:00",
-    "product_id": "6627401890",
-    "item_id": "21181576316"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
