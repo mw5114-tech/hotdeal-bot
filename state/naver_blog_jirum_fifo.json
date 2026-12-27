@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105568,
-  "pending": [
-    {
-      "id": 105568,
-      "source_message_id": 105568,
-      "source_post_url": "https://t.me/jirum/105568",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/jxsWAef",
-      "title": "13,290원 ☆특가",
-      "source_text": "13,290원 ☆특가\n그래놀라 크랜베리 아몬드 570g 3개 + 증정 외\n[FM코리아/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/jxsWAef\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13290,
-      "posted_at_utc": "2026-12-27T05:16:43+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6259,6 +6248,11 @@
     "105567": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-27T05:17:14.885255+00:00"
+    },
+    "105568": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T05:18:20.452867+00:00"
     }
   },
   "in_flight": null,
