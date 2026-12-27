@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105563,
-  "pending": [
-    {
-      "id": 105563,
-      "source_message_id": 105563,
-      "source_post_url": "https://t.me/jirum/105563",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AW5jtaZ",
-      "title": "22,680원 ☆특가",
-      "source_text": "22,680원 ☆특가\n순살장어탕 1kg 3개\n[더쿠/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AW5jtaZ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 22680,
-      "posted_at_utc": "2026-12-27T05:07:42+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6244,6 +6233,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T04:58:28.187033+00:00"
+    },
+    "105563": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T05:08:44.983850+00:00"
     }
   },
   "in_flight": null,
