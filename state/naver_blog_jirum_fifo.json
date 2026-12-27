@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105702,
-  "pending": [
-    {
-      "id": 105700,
-      "source_message_id": 105700,
-      "source_post_url": "https://t.me/jirum/105700",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PQPGCAn",
-      "title": "142,370원 ☆특가",
-      "source_text": "142,370원 ☆특가\nSSG]네파 공용 프리미아 구스롱 벤치파카\n[딜바다/옥션]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PQPGCAn\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 142370,
-      "posted_at_utc": "2026-12-27T14:13:34+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -6694,6 +6683,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-27T14:14:48.426843+00:00"
+    },
+    "105700": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-27T14:14:51.390573+00:00"
     }
   },
   "in_flight": null,
