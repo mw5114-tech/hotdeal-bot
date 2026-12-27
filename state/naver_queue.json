@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "kangsora-danggeun-1227",
-    "run_id": "52061065965",
-    "claimed_at": "2026-12-27T05:11:40.603056+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -50,6 +46,11 @@
       "id": "kimyounghee-daesang-1227",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224532173491"
+    },
+    {
+      "id": "kangsora-danggeun-1227",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224532495447"
     }
   ]
 }
