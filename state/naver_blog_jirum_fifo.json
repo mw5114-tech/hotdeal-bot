@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105758,
-  "pending": [
-    {
-      "id": 105758,
-      "source_message_id": 105758,
-      "source_post_url": "https://t.me/jirum/105758",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Azqvzo3",
-      "title": "7,900원 ☆특가",
-      "source_text": "7,900원 ☆특가\n피죤 건조기용 오리지널 드라이시트 섬유유연제 옐로미모사 본품, 120개입, 1개\n[쿠팡] (28.2% 할인)\n📌 가격 현황\n- 정상가: 11,000원\n- 할인: 3,100원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Azqvzo3\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7900,
-      "posted_at_utc": "2026-12-27T23:27:00+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2843,6 +2832,12 @@
       "at": "2026-12-27T23:26:48.085576+00:00",
       "product_id": "6925255684",
       "item_id": "16737825985"
+    },
+    "105758": {
+      "url": "https://blog.naver.com/mw5114/224533350529",
+      "at": "2026-12-27T23:28:48.113295+00:00",
+      "product_id": "8166599379",
+      "item_id": "23304742614"
     }
   },
   "skipped": {
@@ -6846,14 +6841,7 @@
       "at": "2026-12-27T23:00:20.637832+00:00"
     }
   },
-  "in_flight": {
-    "id": 105758,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52188072156",
-    "at": "2026-12-27T23:27:58.847184+00:00",
-    "product_id": "8166599379",
-    "item_id": "23304742614"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
