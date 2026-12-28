@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105853,
-  "pending": [],
+  "last_scanned_id": 105858,
+  "pending": [
+    {
+      "id": 105855,
+      "source_message_id": 105855,
+      "source_post_url": "https://t.me/jirum/105855",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FQg63Wv",
+      "title": "1,435,500원 ☆특가",
+      "source_text": "1,435,500원 ☆특가\n조립PC 완본체 기획전\n[FM코리아/하이마트]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FQg63Wv\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 1435500,
+      "posted_at_utc": "2026-12-28T03:11:31+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7139,6 +7150,14 @@
       "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
       "attempts": 2,
       "at": "2026-12-28T03:11:36.284749+00:00"
+    },
+    "105832": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-28T03:13:19.765223+00:00"
+    },
+    "105833": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-28T03:13:19.765233+00:00"
     }
   },
   "in_flight": null,
@@ -7176,52 +7195,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105832,
-      "source_message_id": 105832,
-      "source_post_url": "https://t.me/jirum/105832",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/BBsiGen",
-      "title": "80,100원 ☆특가",
-      "source_text": "80,100원 ☆특가\n플라이디지 BS3 PRO 노트북 쿨러 받침대\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/BBsiGen\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 80100,
-      "posted_at_utc": "2026-12-28T02:12:36+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798425211,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9615821578",
-          "item_id": "28711555549",
-          "vendor_item_id": "95658849796"
-        },
-        "run_id": "52209572523"
-      }
-    },
-    {
-      "id": 105833,
-      "source_message_id": 105833,
-      "source_post_url": "https://t.me/jirum/105833",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/pWXfnk6",
-      "title": "4,720원 ☆특가",
-      "source_text": "4,720원 ☆특가\n폰타나 프렌치 로스티드 어니언 크림 컵수프, 60g, 3개\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/pWXfnk6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4720,
-      "posted_at_utc": "2026-12-28T02:12:41+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798425269,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7680156221",
-          "item_id": "18739947549",
-          "vendor_item_id": "85500409181"
-        },
-        "run_id": "52209572523"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 105835,
       "source_message_id": 105835,
