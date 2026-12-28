@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105995,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105995,
+      "source_message_id": 105995,
+      "source_post_url": "https://t.me/jirum/105995",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W7L52SW",
+      "title": "4,190원 ☆특가",
+      "source_text": "4,190원 ☆특가\nCJ씨푸드 한입사각유부초밥, 400g, 1개\n[쿠팡] (26.0% 할인)\n📌 가격 현황\n- 정상가: 5,662원\n- 할인: 1,472원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W7L52SW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 4190,
+      "posted_at_utc": "2026-12-28T09:49:39+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798451788,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "1357080183",
+          "item_id": "2387737238",
+          "vendor_item_id": "70383108958"
+        },
+        "run_id": "52269788644"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7582,31 +7606,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 105995,
-      "source_message_id": 105995,
-      "source_post_url": "https://t.me/jirum/105995",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/W7L52SW",
-      "title": "4,190원 ☆특가",
-      "source_text": "4,190원 ☆특가\nCJ씨푸드 한입사각유부초밥, 400g, 1개\n[쿠팡] (26.0% 할인)\n📌 가격 현황\n- 정상가: 5,662원\n- 할인: 1,472원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/W7L52SW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4190,
-      "posted_at_utc": "2026-12-28T09:49:39+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798451788,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "1357080183",
-          "item_id": "2387737238",
-          "vendor_item_id": "70383108958"
-        },
-        "run_id": "52269788644"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
