@@ -160,6 +160,9 @@ def load_package(path: Path):
         raise RuntimeError("QUEUE_PACKAGE_UNREADABLE") from None
     if not isinstance(pkg, dict):
         raise RuntimeError("QUEUE_PACKAGE_INVALID")
+    board = pkg.get("board", "오늘의 이슈")
+    if board not in {"오늘의 이슈", "상품 리뷰"}:
+        raise RuntimeError("QUEUE_BOARD_INVALID")
     title = pkg.get("title")
     if (not isinstance(title, str) or not title.strip()
             or len(title.encode("utf-16-le")) // 2 > 88):
@@ -199,7 +202,7 @@ def load_package(path: Path):
         raise RuntimeError("QUEUE_BODY_TOO_LONG")
     if images > MAX_IMAGES:
         raise RuntimeError("QUEUE_TOO_MANY_IMAGES")
-    return ident, {"title": title.strip(), "blocks": blocks}
+    return ident, {"title": title.strip(), "blocks": blocks, "board": board}
 
 
 def resolve_asset(value):
@@ -286,7 +289,7 @@ def record_confirmed_receipt(ident, url):
         print("::warning::QUEUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
 
 
-def run(mode, queue_dir=None, state_path=STATE_PATH, category=CATEGORY):
+def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
     global QUEUE_DIR
     if queue_dir is not None:
         QUEUE_DIR = Path(queue_dir)
@@ -321,7 +324,7 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=CATEGORY):
         browser = playwright.chromium.launch(headless=True)
         try:
             try:
-                url = publish_article(browser, article, lambda: store.claim(ident), category=category)
+                url = publish_article(browser, article, lambda: store.claim(ident), category=category or article.get('board', CATEGORY))
             except quota.NaverDailyQuotaReached:
                 latest, _ = retry_state(store.read, "queue_read_after_quota")
                 if latest.get("inflight"):
@@ -343,7 +346,7 @@ def main():
     parser.add_argument("mode", choices=["check", "publish"])
     parser.add_argument("--queue-dir", default="queue")
     parser.add_argument("--state-path", default=STATE_PATH)
-    parser.add_argument("--category", default=CATEGORY,
+    parser.add_argument("--category", default=None,
                         choices=["오늘의 이슈", "상품 리뷰"])
     args = parser.parse_args()
     try:

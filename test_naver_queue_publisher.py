@@ -115,6 +115,18 @@ class QueuePublisherTests(unittest.TestCase):
                   "상품 리뷰")
         self.assertEqual(q.QUEUE_DIR.name, "review-queue")
 
+    def test_board_field(self):
+        path = self.write_pkg("review1.json", {
+            "title": "리뷰", "board": "상품 리뷰",
+            "blocks": [{"kind": "text", "text": "본문"}]})
+        _, article = q.load_package(path)
+        self.assertEqual(article["board"], "상품 리뷰")
+        bad = self.write_pkg("review2.json", {
+            "title": "리뷰", "board": "없는게시판",
+            "blocks": [{"kind": "text", "text": "본문"}]})
+        with self.assertRaises(RuntimeError):
+            q.load_package(bad)
+
     def test_check_mode_no_state(self):
         self.write_pkg("only.json", {"title": "제목",
                                      "blocks": [{"kind": "text", "text": "본문"}]})
