@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "meringue-roll-1228",
-    "run_id": "52233848352",
-    "claimed_at": "2026-12-28T05:46:25.102621+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -70,6 +66,11 @@
       "id": "heokyunghwan-kongi-1228",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224533678851"
+    },
+    {
+      "id": "meringue-roll-1228",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224533878267"
     }
   ]
 }
