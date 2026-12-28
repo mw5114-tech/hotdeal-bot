@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "rescene-samgak-1228",
-    "run_id": "52303208924",
-    "claimed_at": "2026-12-28T13:19:06.861956+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -75,6 +71,11 @@
       "id": "meringue-roll-1228",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224533878267"
+    },
+    {
+      "id": "rescene-samgak-1228",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224534468090"
     }
   ]
 }
