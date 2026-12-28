@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106076,
-  "pending": [
-    {
-      "id": 106076,
-      "source_message_id": 106076,
-      "source_post_url": "https://t.me/jirum/106076",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/nktZy4o",
-      "title": "256,160원 ☆특가",
-      "source_text": "256,160원 ☆특가\n미닉스 더 플렌더 mini 건조분쇄 음식물처리기\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/nktZy4o\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 256160,
-      "posted_at_utc": "2026-12-28T15:08:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3305,6 +3294,12 @@
       "at": "2026-12-28T15:08:48.507606+00:00",
       "product_id": "6750998742",
       "item_id": "27240175070"
+    },
+    "106076": {
+      "url": "https://blog.naver.com/mw5114/224534597131",
+      "at": "2026-12-28T15:10:34.261369+00:00",
+      "product_id": "9566612948",
+      "item_id": "28551367254"
     }
   },
   "skipped": {
@@ -7788,14 +7783,7 @@
       "at": "2026-12-28T13:54:26.878456+00:00"
     }
   },
-  "in_flight": {
-    "id": 106076,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52322612527",
-    "at": "2026-12-28T15:09:44.811489+00:00",
-    "product_id": "9566612948",
-    "item_id": "28551367254"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
