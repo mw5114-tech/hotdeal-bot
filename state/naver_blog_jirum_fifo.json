@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106075,
-  "pending": [
-    {
-      "id": 106075,
-      "source_message_id": 106075,
-      "source_post_url": "https://t.me/jirum/106075",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CP52Hsd",
-      "title": "24,090원 ☆특가",
-      "source_text": "24,090원 ☆특가\n가나 초코바 아몬드, 43g, 40개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CP52Hsd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 24090,
-      "posted_at_utc": "2026-12-28T15:05:37+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3299,6 +3288,12 @@
       "at": "2026-12-28T15:07:38.008890+00:00",
       "product_id": "9782825468",
       "item_id": "29288261823"
+    },
+    "106075": {
+      "url": "https://blog.naver.com/mw5114/224534595193",
+      "at": "2026-12-28T15:08:48.507606+00:00",
+      "product_id": "6750998742",
+      "item_id": "27240175070"
     }
   },
   "skipped": {
@@ -7782,14 +7777,7 @@
       "at": "2026-12-28T13:54:26.878456+00:00"
     }
   },
-  "in_flight": {
-    "id": 106075,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52322056213",
-    "at": "2026-12-28T15:08:02.748763+00:00",
-    "product_id": "6750998742",
-    "item_id": "27240175070"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
