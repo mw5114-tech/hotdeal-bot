@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105774,
-  "pending": [
-    {
-      "id": 105774,
-      "source_message_id": 105774,
-      "source_post_url": "https://t.me/jirum/105774",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6M8XVM7",
-      "title": "4,230원 ☆특가",
-      "source_text": "4,230원 ☆특가\n탐사 고양이 간식 스낵, 40g, 혼합맛\n[쿠팡] (29.5% 할인)\n📌 가격 현황\n- 정상가: 6,000원\n- 할인: 1,770원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6M8XVM7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4230,
-      "posted_at_utc": "2026-12-28T00:43:20+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2885,6 +2874,12 @@
       "at": "2026-12-28T00:40:21.240606+00:00",
       "product_id": "8529049251",
       "item_id": "24694641027"
+    },
+    "105774": {
+      "url": "https://blog.naver.com/mw5114/224533438007",
+      "at": "2026-12-28T00:45:28.098181+00:00",
+      "product_id": "8680712587",
+      "item_id": "25200274247"
     }
   },
   "skipped": {
@@ -6901,14 +6896,7 @@
       "at": "2026-12-28T00:01:28.869684+00:00"
     }
   },
-  "in_flight": {
-    "id": 105774,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52197047142",
-    "at": "2026-12-28T00:44:40.166873+00:00",
-    "product_id": "8680712587",
-    "item_id": "25200274247"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
