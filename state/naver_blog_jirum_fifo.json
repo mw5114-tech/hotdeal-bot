@@ -3,17 +3,6 @@
   "last_scanned_id": 105914,
   "pending": [
     {
-      "id": 105910,
-      "source_message_id": 105910,
-      "source_post_url": "https://t.me/jirum/105910",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hc7TVhf",
-      "title": "11,920원 ☆특가",
-      "source_text": "11,920원 ☆특가\n미츠야 톡톡 캔디 사이다 + 레몬 + 그레이프 + 오렌지 103g 6개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hc7TVhf\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11920,
-      "posted_at_utc": "2026-12-28T06:04:26+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105912,
       "source_message_id": 105912,
       "source_post_url": "https://t.me/jirum/105912",
@@ -7332,6 +7321,11 @@
     "105889": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-28T05:58:40.480133+00:00"
+    },
+    "105910": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-28T06:17:25.006832+00:00"
     }
   },
   "in_flight": null,
