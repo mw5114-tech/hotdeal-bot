@@ -7621,6 +7621,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-28T11:13:35.942975+00:00"
+    },
+    "106007": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-28T11:27:21.855871+00:00"
     }
   },
   "in_flight": null,
@@ -7657,31 +7661,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 106007,
-      "source_message_id": 106007,
-      "source_post_url": "https://t.me/jirum/106007",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/k9BPERM",
-      "title": "브라이튼 디즈니 세노 RFID 차단 데일리 백팩 (베이지 × S)",
-      "source_text": "39,900원 🔥🔥🔥무지성\n브라이튼 디즈니 세노 RFID 차단 데일리 백팩 (베이지 × S)\n[쿠팡] (71.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 137,586원\n- 할인: 97,686원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/k9BPERM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 39900,
-      "posted_at_utc": "2026-12-28T10:18:57+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798453987,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9095117814",
-          "item_id": "26731341622",
-          "vendor_item_id": "93702744946"
-        },
-        "run_id": "52275589747"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
