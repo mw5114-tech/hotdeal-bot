@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105889,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105889,
+      "source_message_id": 105889,
+      "source_post_url": "https://t.me/jirum/105889",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RBRNWr5",
+      "title": "5,590원 ☆특가",
+      "source_text": "5,590원 ☆특가\n미라클 샘물 무라벨, 2L, 12개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RBRNWr5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 5590,
+      "posted_at_utc": "2026-12-28T04:58:35+00:00",
+      "photo_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798434551,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9341601738",
+          "item_id": "27704818148",
+          "vendor_item_id": "94666469999"
+        },
+        "run_id": "52228099492"
+      }
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7236,6 +7260,10 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-28T04:54:46.502155+00:00"
+    },
+    "105872": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-28T05:09:21.228434+00:00"
     }
   },
   "in_flight": null,
@@ -7273,29 +7301,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 105872,
-      "source_message_id": 105872,
-      "source_post_url": "https://t.me/jirum/105872",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YXjRtcA",
-      "title": "8,400원 ☆특가",
-      "source_text": "8,400원 ☆특가\n은하수산 노르웨이 연어필렛 스테이크용, 200g, 1개\n[쿠팡] (29.0% 할인)\n📌 가격 현황\n- 정상가: 11,831원\n- 할인: 3,431원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YXjRtcA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8400,
-      "posted_at_utc": "2026-12-28T04:08:23+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798431692,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "339173263",
-          "item_id": "1080557184",
-          "vendor_item_id": "5581529087"
-        },
-        "run_id": "52222739588"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 105873,
       "source_message_id": 105873,
@@ -7341,29 +7346,6 @@
         "run_id": "52223663277"
       },
       "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 105889,
-      "source_message_id": 105889,
-      "source_post_url": "https://t.me/jirum/105889",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RBRNWr5",
-      "title": "5,590원 ☆특가",
-      "source_text": "5,590원 ☆특가\n미라클 샘물 무라벨, 2L, 12개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RBRNWr5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5590,
-      "posted_at_utc": "2026-12-28T04:58:35+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798434551,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9341601738",
-          "item_id": "27704818148",
-          "vendor_item_id": "94666469999"
-        },
-        "run_id": "52228099492"
-      }
     }
   ],
   "naver_auth_block": {
