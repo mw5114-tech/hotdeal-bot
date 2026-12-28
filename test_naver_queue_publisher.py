@@ -49,6 +49,34 @@ class QueuePublisherTests(unittest.TestCase):
         q.attach_image_hashes(article)
         self.assertEqual(len(article["blocks"][0]["sha256"]), 64)
 
+    def test_base64_image_package(self):
+        import base64, io
+        from PIL import Image
+        buf = io.BytesIO()
+        Image.new("RGB", (8, 8), "blue").save(buf, "JPEG")
+        path = self.write_pkg("b64.json", {
+            "title": "제목",
+            "blocks": [
+                {"kind": "image",
+                 "data_base64": base64.b64encode(buf.getvalue()).decode()},
+                {"kind": "text", "text": "본문"},
+            ],
+        })
+        ident, article = q.load_package(path)
+        self.assertTrue(article["blocks"][0]["file"].is_file())
+        q.attach_image_hashes(article)
+        self.assertEqual(len(article["blocks"][0]["sha256"]), 64)
+
+    def test_rejects_invalid_base64_image(self):
+        for bad in ("!!!not-base64!!!", "aGVsbG8="):
+            path = self.write_pkg("badb64.json", {
+                "title": "제목",
+                "blocks": [{"kind": "image", "data_base64": bad},
+                           {"kind": "text", "text": "본문"}],
+            })
+            with self.assertRaises(RuntimeError):
+                q.load_package(path)
+
     def test_rejects_url_and_traversal_images(self):
         for bad in ("https://example.com/a.jpg", "queue/assets/../a.jpg",
                     "queue/a.jpg", "/tmp/a.jpg"):

@@ -11,11 +11,15 @@ Queue package format (queue/<id>.json, id = filename stem):
       "title": "...",
       "blocks": [
         {"kind": "image", "file": "queue/assets/<id>-1.jpg"},
+        {"kind": "image", "data_base64": "<base64 jpeg/png/webp>"},
         {"kind": "text", "text": "..."},
         {"kind": "text", "text": "...", "bold": true}
       ]
     }
-Image files must be committed under queue/assets/ (jpg/png/webp, <=2.5MB).
+Image files must be committed under queue/assets/ (jpg/png/webp, <=2.5MB),
+or embedded as data_base64 in the package (same format/size limits) for
+writers whose tooling can only push UTF-8 text. Embedded images are decoded
+to a temp file after the same PIL format verification; URLs are never fetched.
 One unprocessed package is published per run, oldest filename first.
 An inflight claim blocks further runs until a human confirms the outcome;
 uncertain publications are never retried automatically.
@@ -25,9 +29,11 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+import io
 import json
 import os
 import re
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib import error, request
@@ -163,7 +169,13 @@ def load_package(path: Path):
             raise RuntimeError("QUEUE_UNKNOWN_BLOCK")
         if block.get("kind") == "image":
             images += 1
-            blocks.append({"kind": "image", "file": resolve_asset(block.get("file"))})
+            if block.get("data_base64") is not None:
+                if block.get("file") is not None:
+                    raise RuntimeError("QUEUE_IMAGE_FILE_INVALID")
+                blocks.append({"kind": "image",
+                               "file": resolve_base64_image(block.get("data_base64"))})
+            else:
+                blocks.append({"kind": "image", "file": resolve_asset(block.get("file"))})
         elif block.get("kind") == "text":
             text = block.get("text")
             if not isinstance(text, str) or not text.strip():
@@ -204,6 +216,39 @@ def resolve_asset(value):
             raise RuntimeError("QUEUE_IMAGE_FORMAT_UNSUPPORTED")
         img.verify()
     return path
+
+
+def resolve_base64_image(value):
+    if not isinstance(value, str) or not value:
+        raise RuntimeError("QUEUE_IMAGE_DATA_INVALID")
+    # Reject oversized payloads before decoding (base64 expands by ~4/3).
+    if len(value) > (MAX_IMAGE_SIZE * 4 // 3) + 1024:
+        raise RuntimeError("QUEUE_IMAGE_SIZE_UNSUPPORTED")
+    try:
+        data = base64.b64decode(value, validate=True)
+    except (ValueError, TypeError):
+        raise RuntimeError("QUEUE_IMAGE_DATA_INVALID") from None
+    if not 0 < len(data) <= MAX_IMAGE_SIZE:
+        raise RuntimeError("QUEUE_IMAGE_SIZE_UNSUPPORTED")
+    from PIL import Image
+    try:
+        with Image.open(io.BytesIO(data)) as img:
+            fmt = img.format
+            if fmt not in {"WEBP", "PNG", "JPEG"} or getattr(img, "n_frames", 1) != 1:
+                raise RuntimeError("QUEUE_IMAGE_FORMAT_UNSUPPORTED")
+            img.verify()
+    except RuntimeError:
+        raise
+    except Exception:
+        raise RuntimeError("QUEUE_IMAGE_FORMAT_UNSUPPORTED") from None
+    suffix = {"JPEG": ".jpg", "PNG": ".png", "WEBP": ".webp"}[fmt]
+    handle = tempfile.NamedTemporaryFile(
+        prefix="naver-queue-image-", suffix=suffix, delete=False)
+    try:
+        handle.write(data)
+    finally:
+        handle.close()
+    return Path(handle.name)
 
 
 def attach_image_hashes(article):
