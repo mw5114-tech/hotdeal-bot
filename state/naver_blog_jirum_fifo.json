@@ -3,17 +3,6 @@
   "last_scanned_id": 105796,
   "pending": [
     {
-      "id": 105794,
-      "source_message_id": 105794,
-      "source_post_url": "https://t.me/jirum/105794",
-      "original_purchase_url": "https://link.coupang.com/a/jP05wxJq5A",
-      "title": "16,990원 ☆특가",
-      "source_text": "16,990원 ☆특가\nMANTU 3단/4단/5단 원터치 접이식 이동가능 철제 스탠드 선반\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://link.coupang.com/a/jP05wxJq5A\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16990,
-      "posted_at_utc": "2026-12-28T01:02:47+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 105795,
       "source_message_id": 105795,
       "source_post_url": "https://t.me/jirum/105795",
@@ -7004,6 +6993,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-28T01:00:12.116004+00:00"
+    },
+    "105794": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2026-12-28T01:09:23.129186+00:00"
     }
   },
   "in_flight": null,
