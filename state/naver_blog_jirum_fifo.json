@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105923,
-  "pending": [],
+  "last_scanned_id": 105924,
+  "pending": [
+    {
+      "id": 105924,
+      "source_message_id": 105924,
+      "source_post_url": "https://t.me/jirum/105924",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/MK2Enjp",
+      "title": "12,400원 ☆특가",
+      "source_text": "12,400원 ☆특가\n키크론 K8 / K8 Pro / C1 / C1 Pro 호환 키보드 실리콘 팜레스트, 블랙, PR45\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 16,986원\n- 할인: 4,586원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/MK2Enjp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12400,
+      "posted_at_utc": "2026-12-28T06:53:30+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7340,6 +7351,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-28T06:33:38.088224+00:00"
+    },
+    "105901": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-28T06:54:19.049475+00:00"
     }
   },
   "in_flight": null,
@@ -7376,31 +7391,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 105901,
-      "source_message_id": 105901,
-      "source_post_url": "https://t.me/jirum/105901",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/vFRjBPs",
-      "title": "4,000원 ☆특가",
-      "source_text": "4,000원 ☆특가\n부르본 루만도 크레이프 쿠키 12개입 88.8g 2개\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/vFRjBPs\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4000,
-      "posted_at_utc": "2026-12-28T05:36:27+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798437023,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9858349909",
-          "item_id": "28936205233",
-          "vendor_item_id": "95769201485"
-        },
-        "run_id": "52233784716"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
