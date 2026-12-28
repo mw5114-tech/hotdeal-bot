@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105936,
-  "pending": [
-    {
-      "id": 105925,
-      "source_message_id": 105925,
-      "source_post_url": "https://t.me/jirum/105925",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cHYX9t2",
-      "title": "민지네 샤워기 헤드 고압 3단조절 360도 각도조절, 실버+화이트, 1개",
-      "source_text": "3,900원 🔥🔥🔥무지성\n민지네 샤워기 헤드 고압 3단조절 360도 각도조절, 실버+화이트, 1개\n[쿠팡] (48.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 7,500원\n- 할인: 3,600원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cHYX9t2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3900,
-      "posted_at_utc": "2026-12-28T06:56:18+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798441401,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9680239173",
-          "item_id": "28946458222",
-          "vendor_item_id": "95881477986"
-        },
-        "run_id": "52243577722"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3114,6 +3090,12 @@
       "at": "2026-12-28T07:04:28.270344+00:00",
       "product_id": "1946659295",
       "item_id": "20559880136"
+    },
+    "105925": {
+      "url": "https://blog.naver.com/mw5114/224533991036",
+      "at": "2026-12-28T07:05:41.574270+00:00",
+      "product_id": "9680239173",
+      "item_id": "28946458222"
     }
   },
   "skipped": {
@@ -7416,14 +7398,7 @@
       "at": "2026-12-28T07:00:58.569297+00:00"
     }
   },
-  "in_flight": {
-    "id": 105925,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52244489317",
-    "at": "2026-12-28T07:04:53.811508+00:00",
-    "product_id": "9680239173",
-    "item_id": "28946458222"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
