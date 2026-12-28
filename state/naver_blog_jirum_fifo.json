@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105994,
-  "pending": [
-    {
-      "id": 105994,
-      "source_message_id": 105994,
-      "source_post_url": "https://t.me/jirum/105994",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qtWScBx",
-      "title": "13,780원 ☆특가",
-      "source_text": "13,780원 ☆특가\n롯데웰푸드 몽쉘 생크림 케이크 오리지널 408g, 2개 + 카카오 408g, 2개 티멤버십\n[FM코리아/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qtWScBx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 13780,
-      "posted_at_utc": "2026-12-28T09:42:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7552,6 +7541,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-28T09:45:27.337992+00:00"
+    },
+    "105994": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-28T09:46:50.902705+00:00"
     }
   },
   "in_flight": null,
