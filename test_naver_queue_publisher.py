@@ -104,6 +104,17 @@ class QueuePublisherTests(unittest.TestCase):
                                     "receipts": [{"id": "b-1", "status": "PUBLISHED",
                                                   "url": "https://example.com/1"}]})
 
+    def test_review_queue_check_mode(self):
+        (self.root / "review-queue").mkdir()
+        (self.root / "review-queue" / "jagarico.json").write_text(
+            json.dumps({"title": "자가리코 리뷰",
+                        "blocks": [{"kind": "text", "text": "본문"}]},
+                       ensure_ascii=False), encoding="utf-8")
+        with mock.patch.object(q, "QueueStore", side_effect=AssertionError):
+            q.run("check", "review-queue", "state/naver_review_queue.json",
+                  "상품 리뷰")
+        self.assertEqual(q.QUEUE_DIR.name, "review-queue")
+
     def test_check_mode_no_state(self):
         self.write_pkg("only.json", {"title": "제목",
                                      "blocks": [{"kind": "text", "text": "본문"}]})

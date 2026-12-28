@@ -923,17 +923,17 @@ def exact_category_button(frame):
     raise RuntimeError("ISSUE_NAVER_CATEGORY_CONTROL_NOT_UNIQUE")
 
 
-def pick_exact_category(frame, page):
+def pick_exact_category(frame, page, category=CATEGORY):
     selector = exact_category_button(frame)
-    if selector.inner_text().strip() != CATEGORY:
+    if selector.inner_text().strip() != category:
         selector.click(timeout=6000)
         page.wait_for_timeout(400)
-        options = visible(frame.get_by_text(CATEGORY, exact=True))
+        options = visible(frame.get_by_text(category, exact=True))
         if len(options) != 1:
             raise RuntimeError("ISSUE_NAVER_CATEGORY_OPTION_NOT_UNIQUE")
         options[0].click(timeout=6000)
         page.wait_for_timeout(400)
-    if exact_category_button(frame).inner_text().strip() != CATEGORY:
+    if exact_category_button(frame).inner_text().strip() != category:
         raise RuntimeError("ISSUE_NAVER_CATEGORY_NOT_SELECTED")
     print("ISSUE_NAVER_CATEGORY_VERIFIED")
 
@@ -983,7 +983,7 @@ def dismiss_known_draft_popup(page):
     raise RuntimeError("ISSUE_NAVER_DRAFT_ALERT_NOT_DISMISSED")
 
 
-def publish_article(browser, article, claim, *, expected_day=None):
+def publish_article(browser, article, claim, *, expected_day=None, category=CATEGORY):
     from gh_only import naver_daily_quota as quota
     from gh_only.naver_blog_deal_publisher import (
         open_editor_before_submit, section_empty, apply_verified_title, _exact_editor_title,
@@ -1025,7 +1025,7 @@ def publish_article(browser, article, claim, *, expected_day=None):
                 raise quota.NaverDailyQuotaReached()
             raise RuntimeError("ISSUE_NAVER_CONFIRM_BUTTON_NOT_UNIQUE")
         try:
-            pick_exact_category(frame,page)
+            pick_exact_category(frame,page,category)
             require_public_visibility(frame)
         except Exception:
             # Static modal metadata only; no article contents or credentials.
@@ -1038,7 +1038,7 @@ def publish_article(browser, article, claim, *, expected_day=None):
                     path.push({tag:e.tagName,cls:typeof e.className==='string'?e.className.slice(0,100):'',
                       control_count:e.querySelectorAll('button,input,select,[role=combobox]').length,
                       category_labels:[...e.querySelectorAll('label,span,div,button')].filter(x=>x.children.length===0 &&
-                        ['카테고리','오늘의 이슈','전체공개','전체 공개'].includes(x.innerText.trim())).map(x=>({tag:x.tagName,cls:x.className,text:x.innerText.trim()})),
+                        ['카테고리','오늘의 이슈','상품 리뷰','전체공개','전체 공개'].includes(x.innerText.trim())).map(x=>({tag:x.tagName,cls:x.className,text:x.innerText.trim()})),
                       controls:[...e.querySelectorAll('button,input,select,[role=combobox]')].filter(x=>x.getClientRects().length).slice(0,25).map(x=>({
                        tag:x.tagName,cls:typeof x.className==='string'?x.className.slice(0,100):'',
                        type:x.getAttribute('type'),role:x.getAttribute('role'),text_length:x.innerText?.trim().length||0
@@ -1056,7 +1056,7 @@ def publish_article(browser, article, claim, *, expected_day=None):
         missing=verify_layout(article,frame.evaluate(EDITOR_JS),strict_bold=False)
         if missing:
             print("::warning::ISSUE_EDITOR_FINAL_BOLD_PARTIAL remaining="+str(len(missing)))
-        if exact_category_button(frame).inner_text().strip()!=CATEGORY:
+        if exact_category_button(frame).inner_text().strip()!=category:
             raise RuntimeError("ISSUE_NAVER_CATEGORY_CHANGED")
         previous_numbers=_post_receipts_in_open_pages(page)
         if expected_day is not None and expected_day != kst_day():

@@ -1,4 +1,9 @@
-"""Queue packages committed under queue/ -> owner Naver Blog 오늘의 이슈.
+"""Queue packages -> owner Naver Blog category (오늘의 이슈 / 상품 리뷰).
+
+Two separate pipelines share this publisher: queue/ -> 오늘의 이슈
+(state/naver_queue.json) and review-queue/ -> 상품 리뷰
+(state/naver_review_queue.json), selected by --queue-dir/--state-path/
+--category. The category is fixed by the workflow, never by the package.
 
 This is separate from the Daangn today-issue mirror: it never reads the café,
 never touches the mirror watermark state, and keeps its own receipts in
@@ -42,8 +47,8 @@ from gh_only.today_issue_mirror import BLOG_RECEIPT_RE, publish_article, retry_s
 
 REPO = "mw5114-tech/hotdeal-bot"
 QUEUE_DIR = Path("queue")
-ASSETS_DIR = QUEUE_DIR / "assets"
 STATE_PATH = "state/naver_queue.json"
+CATEGORY = "오늘의 이슈"
 ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$")
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
@@ -71,14 +76,15 @@ def validate_queue_state(state):
 class QueueStore:
     """GitHub Contents CAS for the queue-only state file."""
 
-    def __init__(self):
+    def __init__(self, state_path=STATE_PATH):
+        self.state_path = state_path
         self.token = os.getenv("GH_STATE_TOKEN", "")
         if os.getenv("GITHUB_REPOSITORY") != REPO or not self.token:
             raise RuntimeError("QUEUE_STATE_AUTH_REQUIRED")
 
     def api(self, method, payload=None):
         req = request.Request(
-            f"https://api.github.com/repos/{REPO}/contents/{STATE_PATH}",
+            f"https://api.github.com/repos/{REPO}/contents/{self.state_path}",
             method=method, data=None if payload is None else json.dumps(payload).encode(),
             headers={"Authorization": "Bearer " + self.token,
                      "Accept": "application/vnd.github+json",
@@ -202,7 +208,7 @@ def resolve_asset(value):
     path = Path(value)
     # Only committed files under queue/assets/, never URLs or traversal.
     if (path.is_absolute() or ".." in path.parts
-            or path.parts[:2] != ("queue", "assets")
+            or path.parts[:2] != (QUEUE_DIR.name, "assets")
             or path.suffix.lower() not in IMAGE_EXTS):
         raise RuntimeError("QUEUE_IMAGE_FILE_NOT_ALLOWED")
     if not path.is_file():
@@ -280,7 +286,10 @@ def record_confirmed_receipt(ident, url):
         print("::warning::QUEUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
 
 
-def run(mode):
+def run(mode, queue_dir=None, state_path=STATE_PATH, category=CATEGORY):
+    global QUEUE_DIR
+    if queue_dir is not None:
+        QUEUE_DIR = Path(queue_dir)
     packages = queue_packages()
     if mode == "check":
         for path in packages:
@@ -294,7 +303,7 @@ def run(mode):
             or os.getenv("GITHUB_REF") != "refs/heads/main"
             or os.getenv("GITHUB_RUN_ATTEMPT") != "1"):
         raise RuntimeError("QUEUE_PUBLISH_ONLY_MAIN_PUSH_OR_DISPATCH")
-    store = QueueStore()
+    store = QueueStore(state_path)
     state, _ = retry_state(store.read, "queue_read_initial_state")
     if state.get("inflight"):
         raise RuntimeError("QUEUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
@@ -312,7 +321,7 @@ def run(mode):
         browser = playwright.chromium.launch(headless=True)
         try:
             try:
-                url = publish_article(browser, article, lambda: store.claim(ident))
+                url = publish_article(browser, article, lambda: store.claim(ident), category=category)
             except quota.NaverDailyQuotaReached:
                 latest, _ = retry_state(store.read, "queue_read_after_quota")
                 if latest.get("inflight"):
@@ -332,9 +341,13 @@ def run(mode):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=["check", "publish"])
+    parser.add_argument("--queue-dir", default="queue")
+    parser.add_argument("--state-path", default=STATE_PATH)
+    parser.add_argument("--category", default=CATEGORY,
+                        choices=["오늘의 이슈", "상품 리뷰"])
     args = parser.parse_args()
     try:
-        run(args.mode)
+        run(args.mode, args.queue_dir, args.state_path, args.category)
     except Exception as exc:
         message = str(exc)
         matched = re.search(r"\b(?:QUEUE|ISSUE|NAVER)_[A-Z0-9_]{4,100}\b", message)
