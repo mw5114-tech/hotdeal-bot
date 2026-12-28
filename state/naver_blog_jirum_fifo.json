@@ -3,16 +3,6 @@
   "last_scanned_id": 105923,
   "pending": [
     {
-      "id": 105922,
-      "source_message_id": 105922,
-      "source_post_url": "https://t.me/jirum/105922",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/v7atBhA",
-      "title": "8,210원 ☆특가",
-      "source_text": "8,210원 ☆특가\n난각번호 1번 자유방목 유기인증 무항생제 유정란 구운계란 10구*2개\n[더쿠/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/v7atBhA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 8210,
-      "posted_at_utc": "2026-12-28T06:32:27+00:00"
-    },
-    {
       "id": 105923,
       "source_message_id": 105923,
       "source_post_url": "https://t.me/jirum/105923",
@@ -7351,6 +7341,11 @@
     "105921": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-28T06:26:42.597450+00:00"
+    },
+    "105922": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-28T06:33:33.072969+00:00"
     }
   },
   "in_flight": null,
