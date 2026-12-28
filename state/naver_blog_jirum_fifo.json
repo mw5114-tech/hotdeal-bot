@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105936,
-  "pending": [
-    {
-      "id": 105936,
-      "source_message_id": 105936,
-      "source_post_url": "https://t.me/jirum/105936",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/abXoook",
-      "title": "8,040원 ☆특가",
-      "source_text": "8,040원 ☆특가\n바세린 립테라피 스틱 4.8 g.4개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/abXoook\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8040,
-      "posted_at_utc": "2026-12-28T07:02:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3095,6 +3084,12 @@
       "at": "2026-12-28T06:55:26.941057+00:00",
       "product_id": "7883616148",
       "item_id": "21566165008"
+    },
+    "105936": {
+      "url": "https://blog.naver.com/mw5114/224533989337",
+      "at": "2026-12-28T07:04:28.270344+00:00",
+      "product_id": "1946659295",
+      "item_id": "20559880136"
     }
   },
   "skipped": {
@@ -7397,14 +7392,7 @@
       "at": "2026-12-28T07:00:58.569297+00:00"
     }
   },
-  "in_flight": {
-    "id": 105936,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52244489317",
-    "at": "2026-12-28T07:03:41.990094+00:00",
-    "product_id": "1946659295",
-    "item_id": "20559880136"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
