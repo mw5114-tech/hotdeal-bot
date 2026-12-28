@@ -7139,7 +7139,14 @@
       "at": "2026-12-28T02:06:30.988593+00:00"
     }
   },
-  "in_flight": null,
+  "in_flight": {
+    "id": 105830,
+    "status": "REVIEW_REQUIRED",
+    "run_id": "52207730896",
+    "at": "2026-12-28T02:15:30.626878+00:00",
+    "product_id": "9867718363",
+    "item_id": "29558942023"
+  },
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
