@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105879,
-  "pending": [],
+  "pending": [
+    {
+      "id": 105877,
+      "source_message_id": 105877,
+      "source_post_url": "https://t.me/jirum/105877",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AiTd5Ba",
+      "title": "18,250원 ☆특가",
+      "source_text": "18,250원 ☆특가\n칠갑농산 메밀국수, 1.5kg, 3개\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 25,000원\n- 할인: 6,750원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AiTd5Ba\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 18250,
+      "posted_at_utc": "2026-12-28T04:15:37+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798431808,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "3597143",
+          "item_id": "18172884882",
+          "vendor_item_id": "85322173581"
+        },
+        "run_id": "52222739588"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7266,29 +7290,6 @@
           "product_id": "339173263",
           "item_id": "1080557184",
           "vendor_item_id": "5581529087"
-        },
-        "run_id": "52222739588"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 105877,
-      "source_message_id": 105877,
-      "source_post_url": "https://t.me/jirum/105877",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/AiTd5Ba",
-      "title": "18,250원 ☆특가",
-      "source_text": "18,250원 ☆특가\n칠갑농산 메밀국수, 1.5kg, 3개\n[쿠팡] (27.0% 할인)\n📌 가격 현황\n- 정상가: 25,000원\n- 할인: 6,750원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/AiTd5Ba\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18250,
-      "posted_at_utc": "2026-12-28T04:15:37+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798431808,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "3597143",
-          "item_id": "18172884882",
-          "vendor_item_id": "85322173581"
         },
         "run_id": "52222739588"
       },
