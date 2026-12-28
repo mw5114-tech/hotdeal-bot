@@ -3,16 +3,6 @@
   "last_scanned_id": 106035,
   "pending": [
     {
-      "id": 106031,
-      "source_message_id": 106031,
-      "source_post_url": "https://t.me/jirum/106031",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3NLSLeR",
-      "title": "16,900원 ☆특가",
-      "source_text": "16,900원 ☆특가\n국내산 원육 1/1+ 돼지 옛날 양념갈비 총 2KG\n[뽐뿌/11번가]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3NLSLeR\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 16900,
-      "posted_at_utc": "2026-12-28T11:47:26+00:00"
-    },
-    {
       "id": 106032,
       "source_message_id": 106032,
       "source_post_url": "https://t.me/jirum/106032",
@@ -7690,6 +7680,11 @@
     "106007": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-28T11:27:21.855871+00:00"
+    },
+    "106031": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-28T11:48:35.651011+00:00"
     }
   },
   "in_flight": null,
