@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105825,
-  "pending": [
-    {
-      "id": 105825,
-      "source_message_id": 105825,
-      "source_post_url": "https://t.me/jirum/105825",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LMMuifz",
-      "title": "41,705원 ☆특가",
-      "source_text": "41,705원 ☆특가\n프로헬스 롱제비티 NMN Pro 500 30캡슐\n[FM코리아/아이허브]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LMMuifz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 41705,
-      "posted_at_utc": "2026-12-28T02:05:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7090,6 +7079,11 @@
     "105823": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-28T02:02:15.653390+00:00"
+    },
+    "105825": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-28T02:06:30.988593+00:00"
     }
   },
   "in_flight": null,
