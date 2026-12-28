@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106131,
-  "pending": [
-    {
-      "id": 106130,
-      "source_message_id": 106130,
-      "source_post_url": "https://t.me/jirum/106130",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xquCNxm",
-      "title": "24,000원 ☆특가",
-      "source_text": "24,000원 ☆특가\n파이어볼 슈터 브라이트 50ml 1ea\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xquCNxm\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 24000,
-      "posted_at_utc": "2026-12-28T22:07:28+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3335,6 +3324,12 @@
       "at": "2026-12-28T18:11:40.819293+00:00",
       "product_id": "111244699",
       "item_id": "22126124347"
+    },
+    "106130": {
+      "url": "https://blog.naver.com/mw5114/224534802646",
+      "at": "2026-12-28T22:09:37.752788+00:00",
+      "product_id": "8519796019",
+      "item_id": "25592592786"
     }
   },
   "skipped": {
@@ -7853,14 +7848,7 @@
       "at": "2026-12-28T18:10:26.484382+00:00"
     }
   },
-  "in_flight": {
-    "id": 106130,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52395920372",
-    "at": "2026-12-28T22:08:50.856792+00:00",
-    "product_id": "8519796019",
-    "item_id": "25592592786"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
