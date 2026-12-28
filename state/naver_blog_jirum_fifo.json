@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105829,
-  "pending": [
-    {
-      "id": 105826,
-      "source_message_id": 105826,
-      "source_post_url": "https://t.me/jirum/105826",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sXJ3R6z",
-      "title": "7,570원 ☆특가",
-      "source_text": "7,570원 ☆특가\n크라운 빅파이 딸기, 216g, 4개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sXJ3R6z\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7570,
-      "posted_at_utc": "2026-12-28T02:05:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798423943,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "106013",
-          "item_id": "7830847744",
-          "vendor_item_id": "85225404662"
-        },
-        "run_id": "52206944703"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3012,6 +2988,12 @@
       "at": "2026-12-28T02:09:26.111996+00:00",
       "product_id": "50777145",
       "item_id": "380699947"
+    },
+    "105826": {
+      "url": "https://blog.naver.com/mw5114/224533579507",
+      "at": "2026-12-28T02:13:44.000664+00:00",
+      "product_id": "106013",
+      "item_id": "7830847744"
     }
   },
   "skipped": {
@@ -7116,14 +7098,7 @@
       "at": "2026-12-28T02:06:30.988593+00:00"
     }
   },
-  "in_flight": {
-    "id": 105826,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52207730896",
-    "at": "2026-12-28T02:12:57.337754+00:00",
-    "product_id": "106013",
-    "item_id": "7830847744"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
