@@ -3,16 +3,6 @@
   "last_scanned_id": 105894,
   "pending": [
     {
-      "id": 105891,
-      "source_message_id": 105891,
-      "source_post_url": "https://t.me/jirum/105891",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JtAWvb8",
-      "title": "16,840원 ☆특가",
-      "source_text": "16,840원 ☆특가\n크로커다일 베이직 옴므 드로즈 5종세트\n[FM코리아/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JtAWvb8\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 16840,
-      "posted_at_utc": "2026-12-28T05:11:26+00:00"
-    },
-    {
       "id": 105892,
       "source_message_id": 105892,
       "source_post_url": "https://t.me/jirum/105892",
@@ -7280,6 +7270,11 @@
       "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
       "attempts": 2,
       "at": "2026-12-28T05:17:40.668313+00:00"
+    },
+    "105891": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-28T05:17:45.968594+00:00"
     }
   },
   "in_flight": null,
