@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106114,
-  "pending": [],
+  "last_scanned_id": 106116,
+  "pending": [
+    {
+      "id": 106115,
+      "source_message_id": 106115,
+      "source_post_url": "https://t.me/jirum/106115",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GCxUsjj",
+      "title": "24,750원 ☆특가",
+      "source_text": "24,750원 ☆특가\n국내산 프리미엄 산림조합중앙회 화고 선물세트\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GCxUsjj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 24750,
+      "posted_at_utc": "2026-12-28T16:50:29+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -7815,6 +7826,10 @@
     "106109": {
       "reason": "PRICE_NOT_FOUND",
       "at": "2026-12-28T16:14:02.877245+00:00"
+    },
+    "106116": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-28T16:51:19.947244+00:00"
     }
   },
   "in_flight": null,
