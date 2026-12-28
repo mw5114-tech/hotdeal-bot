@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 105939,
+  "last_scanned_id": 105944,
   "pending": [
     {
       "id": 105939,
@@ -7419,6 +7419,14 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-28T07:15:09.729032+00:00"
+    },
+    "105943": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-28T07:33:15.513663+00:00"
+    },
+    "105944": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2026-12-28T07:33:15.513677+00:00"
     }
   },
   "in_flight": null,
