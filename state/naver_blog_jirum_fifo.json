@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105878,
-  "pending": [
-    {
-      "id": 105878,
-      "source_message_id": 105878,
-      "source_post_url": "https://t.me/jirum/105878",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/96gvMaQ",
-      "title": "씨게이트 FAST One Touch 외장SSD STKG2000400, 2TB, 블랙",
-      "source_text": "699,000원 ❤️초대박\n씨게이트 FAST One Touch 외장SSD STKG2000400, 2TB, 블랙\n[쿠팡] (41.0% 할인)\n📌 가격 현황\n- 정상가: 1,184,746원\n- 할인: 485,746원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/96gvMaQ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 699000,
-      "posted_at_utc": "2026-12-28T04:18:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3047,6 +3036,12 @@
       "at": "2026-12-28T03:22:17.063847+00:00",
       "product_id": "8609290342",
       "item_id": "24969041638"
+    },
+    "105878": {
+      "url": "https://blog.naver.com/mw5114/224533756281",
+      "at": "2026-12-28T04:20:28.418686+00:00",
+      "product_id": "5696644608",
+      "item_id": "9453830987"
     }
   },
   "skipped": {
@@ -7218,14 +7213,7 @@
       "at": "2026-12-28T04:17:32.535278+00:00"
     }
   },
-  "in_flight": {
-    "id": 105878,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52223248033",
-    "at": "2026-12-28T04:19:41.545397+00:00",
-    "product_id": "5696644608",
-    "item_id": "9453830987"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
