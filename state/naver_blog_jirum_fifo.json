@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 105813,
-  "pending": [
-    {
-      "id": 105813,
-      "source_message_id": 105813,
-      "source_post_url": "https://t.me/jirum/105813",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/6Jv5oX2",
-      "title": "티젠 콤부차 블루베리, 5g, 1개, 50개입",
-      "source_text": "10,900원 👍대박\n티젠 콤부차 블루베리, 5g, 1개, 50개입\n[쿠팡] (34.0% 할인)\n📌 가격 현황\n- 정상가: 16,515원\n- 할인: 5,615원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/6Jv5oX2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-28T01:35:18+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -2975,6 +2964,12 @@
       "at": "2026-12-28T01:35:35.602474+00:00",
       "product_id": "9296315582",
       "item_id": "27535990015"
+    },
+    "105813": {
+      "url": "https://blog.naver.com/mw5114/224533521107",
+      "at": "2026-12-28T01:38:04.913346+00:00",
+      "product_id": "9782722277",
+      "item_id": "29592517015"
     }
   },
   "skipped": {
@@ -7050,14 +7045,7 @@
       "at": "2026-12-28T01:31:22.237302+00:00"
     }
   },
-  "in_flight": {
-    "id": 105813,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52203157734",
-    "at": "2026-12-28T01:37:18.879859+00:00",
-    "product_id": "9782722277",
-    "item_id": "29592517015"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
