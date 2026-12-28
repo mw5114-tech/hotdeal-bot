@@ -18,6 +18,7 @@ class QueuePublisherTests(unittest.TestCase):
 
     def tearDown(self):
         import os
+        q.QUEUE_DIR = Path("queue")
         os.chdir(self._cwd)
         self.tmp.cleanup()
 
