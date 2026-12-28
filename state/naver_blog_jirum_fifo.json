@@ -3,29 +3,6 @@
   "last_scanned_id": 105859,
   "pending": [
     {
-      "id": 105852,
-      "source_message_id": 105852,
-      "source_post_url": "https://t.me/jirum/105852",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DbNpTLM",
-      "title": "8,900원 ☆특가",
-      "source_text": "8,900원 ☆특가\n도브 포밍 핸드워시 딥 모이스처, 240ml, 3개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DbNpTLM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8900,
-      "posted_at_utc": "2026-12-28T03:07:30+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798427846,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6945258911",
-          "item_id": "17489247739",
-          "vendor_item_id": "84656630027"
-        },
-        "run_id": "52214932563"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 105853,
       "source_message_id": 105853,
       "source_post_url": "https://t.me/jirum/105853",
@@ -3065,6 +3042,12 @@
       "at": "2026-12-28T03:18:26.346283+00:00",
       "product_id": "6671730452",
       "item_id": "2181332065"
+    },
+    "105852": {
+      "url": "https://blog.naver.com/mw5114/224533673148",
+      "at": "2026-12-28T03:19:39.862224+00:00",
+      "product_id": "6945258911",
+      "item_id": "17489247739"
     }
   },
   "skipped": {
@@ -7207,14 +7190,7 @@
       "at": "2026-12-28T03:13:23.327539+00:00"
     }
   },
-  "in_flight": {
-    "id": 105852,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52215699119",
-    "at": "2026-12-28T03:18:52.693794+00:00",
-    "product_id": "6945258911",
-    "item_id": "17489247739"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
