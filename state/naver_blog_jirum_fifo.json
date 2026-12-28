@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106119,
-  "pending": [
-    {
-      "id": 106119,
-      "source_message_id": 106119,
-      "source_post_url": "https://t.me/jirum/106119",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qNBGb5D",
-      "title": "3,900원 ☆특가",
-      "source_text": "3,900원 ☆특가\n맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터\n[뽐뿌/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qNBGb5D\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3900,
-      "posted_at_utc": "2026-12-28T17:35:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3323,6 +3312,12 @@
       "at": "2026-12-28T16:48:41.766514+00:00",
       "product_id": "7961415777",
       "item_id": "22635204912"
+    },
+    "106119": {
+      "url": "https://blog.naver.com/mw5114/224534694880",
+      "at": "2026-12-28T17:37:40.692860+00:00",
+      "product_id": "9506325370",
+      "item_id": "28325572495"
     }
   },
   "skipped": {
@@ -7837,14 +7832,7 @@
       "at": "2026-12-28T17:00:37.224237+00:00"
     }
   },
-  "in_flight": {
-    "id": 106119,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52349094844",
-    "at": "2026-12-28T17:36:49.978292+00:00",
-    "product_id": "9506325370",
-    "item_id": "28325572495"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
