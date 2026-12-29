@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106304,
-  "pending": [],
+  "last_scanned_id": 106305,
+  "pending": [
+    {
+      "id": 106305,
+      "source_message_id": 106305,
+      "source_post_url": "https://t.me/jirum/106305",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Jvv8SJo",
+      "title": "22,347원 ☆특가",
+      "source_text": "22,347원 ☆특가\n홀리닭 스팀 한입 닭가슴살 3종 30팩 / ￦22,347\n[어미새/롯데온]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Jvv8SJo\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
+      "sale_price_krw": 22347,
+      "posted_at_utc": "2026-12-29T06:05:25+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8300,6 +8311,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-29T06:01:50.340111+00:00"
+    },
+    "106281": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-29T06:06:29.127421+00:00"
     }
   },
   "in_flight": null,
@@ -8337,29 +8352,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 106281,
-      "source_message_id": 106281,
-      "source_post_url": "https://t.me/jirum/106281",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/xj5FGKD",
-      "title": "7,680원 ☆특가",
-      "source_text": "7,680원 ☆특가\n덴마크 테이크 얼라이브 머스캣 청포도 주스, 120ml, 24개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/xj5FGKD\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7680,
-      "posted_at_utc": "2026-12-29T05:05:54+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798521558,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6248773350",
-          "item_id": "12654569225",
-          "vendor_item_id": "79921943566"
-        },
-        "run_id": "52454681711"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 106303,
       "source_message_id": 106303,
