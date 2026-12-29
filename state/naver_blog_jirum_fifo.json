@@ -3,29 +3,6 @@
   "last_scanned_id": 106348,
   "pending": [
     {
-      "id": 106340,
-      "source_message_id": 106340,
-      "source_post_url": "https://t.me/jirum/106340",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/5SWdD2v",
-      "title": "10,900원 ☆특가",
-      "source_text": "10,900원 ☆특가\nYEAAYE 사이드 테이블 멀티 레이어 이동식 트롤리 3단\n[아카라이브/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/5SWdD2v\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10900,
-      "posted_at_utc": "2026-12-29T07:22:32+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798529381,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9305248053",
-          "item_id": "27568075879",
-          "vendor_item_id": "94531991408"
-        },
-        "run_id": "52472329346"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 106347,
       "source_message_id": 106347,
       "source_post_url": "https://t.me/jirum/106347",
@@ -3699,6 +3676,12 @@
       "at": "2026-12-29T07:05:54.082565+00:00",
       "product_id": "8591387655",
       "item_id": "18065019523"
+    },
+    "106340": {
+      "url": "https://blog.naver.com/mw5114/224535500139",
+      "at": "2026-12-29T07:30:57.218139+00:00",
+      "product_id": "9305248053",
+      "item_id": "27568075879"
     }
   },
   "skipped": {
@@ -8468,14 +8451,7 @@
       "at": "2026-12-29T07:25:42.239585+00:00"
     }
   },
-  "in_flight": {
-    "id": 106340,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52473221824",
-    "at": "2026-12-29T07:30:09.571040+00:00",
-    "product_id": "9305248053",
-    "item_id": "27568075879"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
