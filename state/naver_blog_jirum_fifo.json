@@ -3,16 +3,6 @@
   "last_scanned_id": 106518,
   "pending": [
     {
-      "id": 106517,
-      "source_message_id": 106517,
-      "source_post_url": "https://t.me/jirum/106517",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ssHfrkx",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 3,020원\n올반 바짝 오리 고추장불고기 200g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ssHfrkx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3020,
-      "posted_at_utc": "2026-12-29T15:58:19+00:00"
-    },
-    {
       "id": 106518,
       "source_message_id": 106518,
       "source_post_url": "https://t.me/jirum/106518",
@@ -3903,6 +3893,12 @@
       "at": "2026-12-29T16:00:11.823011+00:00",
       "product_id": "7338080330",
       "item_id": "18671994087"
+    },
+    "106517": {
+      "url": "https://blog.naver.com/mw5114/224536026215",
+      "at": "2026-12-29T16:01:29.644126+00:00",
+      "product_id": "7764469401",
+      "item_id": "20945764789"
     }
   },
   "skipped": {
@@ -8825,14 +8821,7 @@
       "at": "2026-12-29T16:00:17.217627+00:00"
     }
   },
-  "in_flight": {
-    "id": 106517,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52558277646",
-    "at": "2026-12-29T16:00:40.701151+00:00",
-    "product_id": "7764469401",
-    "item_id": "20945764789"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
