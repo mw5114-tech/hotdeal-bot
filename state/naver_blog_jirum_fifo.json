@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106167,
-  "pending": [
-    {
-      "id": 106167,
-      "source_message_id": 106167,
-      "source_post_url": "https://t.me/jirum/106167",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/FTS2QKx",
-      "title": "13,490원 ☆특가",
-      "source_text": "13,490원 ☆특가\n바프 미니 파티박스 그린 5종 x 5p 세트\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/FTS2QKx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13490,
-      "posted_at_utc": "2026-12-29T00:27:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3419,6 +3408,12 @@
       "at": "2026-12-29T00:27:38.896250+00:00",
       "product_id": "6745975334",
       "item_id": "27878614522"
+    },
+    "106167": {
+      "url": "https://blog.naver.com/mw5114/224534927492",
+      "at": "2026-12-29T00:29:39.226433+00:00",
+      "product_id": "8815970775",
+      "item_id": "23418168686"
     }
   },
   "skipped": {
@@ -7965,14 +7960,7 @@
       "at": "2026-12-29T00:23:37.362867+00:00"
     }
   },
-  "in_flight": {
-    "id": 106167,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52417088623",
-    "at": "2026-12-29T00:28:51.721794+00:00",
-    "product_id": "8815970775",
-    "item_id": "23418168686"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
