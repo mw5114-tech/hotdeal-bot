@@ -1,19 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106539,
-  "pending": [
-    {
-      "id": 106539,
-      "source_message_id": 106539,
-      "source_post_url": "https://t.me/jirum/106539",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LXdkmhs",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 12,600원\n초록매실 페트, 500ml, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LXdkmhs\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12600,
-      "posted_at_utc": "2026-12-29T22:58:41+00:00",
-      "identity_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8997,6 +8985,30 @@
           "vendor_item_id": "73436003598"
         },
         "run_id": "52632192691"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106539,
+      "source_message_id": 106539,
+      "source_post_url": "https://t.me/jirum/106539",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/LXdkmhs",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 12,600원\n초록매실 페트, 500ml, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/LXdkmhs\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12600,
+      "posted_at_utc": "2026-12-29T22:58:41+00:00",
+      "identity_prepare_failure_count": 1,
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798585548,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "2170961135",
+          "item_id": "3054992846",
+          "vendor_item_id": "71042993005"
+        },
+        "run_id": "52632421416"
       },
       "photo_prepare_failure_count": 1
     }
