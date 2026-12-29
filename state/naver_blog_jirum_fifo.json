@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106495,
-  "pending": [
-    {
-      "id": 106486,
-      "source_message_id": 106486,
-      "source_post_url": "https://t.me/jirum/106486",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CqVcSV6",
-      "title": "14,650원 ☆특가",
-      "source_text": "14,650원 ☆특가\n롯데 가나 초코바 45g 20개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CqVcSV6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14650,
-      "posted_at_utc": "2026-12-29T15:00:00+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798556963,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6806498046",
-          "item_id": "29198008750",
-          "vendor_item_id": "96118508610"
-        },
-        "run_id": "52547265548"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3876,6 +3852,12 @@
       "at": "2026-12-29T15:13:31.097225+00:00",
       "product_id": "1662883334",
       "item_id": "19421771500"
+    },
+    "106486": {
+      "url": "https://blog.naver.com/mw5114/224535990144",
+      "at": "2026-12-29T15:14:53.010537+00:00",
+      "product_id": "6806498046",
+      "item_id": "29198008750"
     }
   },
   "skipped": {
@@ -8794,14 +8776,7 @@
       "at": "2026-12-29T15:06:58.095854+00:00"
     }
   },
-  "in_flight": {
-    "id": 106486,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52549024309",
-    "at": "2026-12-29T15:14:06.554821+00:00",
-    "product_id": "6806498046",
-    "item_id": "29198008750"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
