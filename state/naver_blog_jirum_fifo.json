@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106417,
-  "pending": [
-    {
-      "id": 106416,
-      "source_message_id": 106416,
-      "source_post_url": "https://t.me/jirum/106416",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/PQtZyBq",
-      "title": "15,960원 ☆특가",
-      "source_text": "15,960원 ☆특가\n고래사어묵탕 얼큰한맛 360g 6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/PQtZyBq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15960,
-      "posted_at_utc": "2026-12-29T10:15:19+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798539833,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6523461345",
-          "item_id": "14462726132",
-          "vendor_item_id": "81706153666"
-        },
-        "run_id": "52499027541"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3768,6 +3744,12 @@
       "at": "2026-12-29T10:24:48.814181+00:00",
       "product_id": "6956057174",
       "item_id": "18170745916"
+    },
+    "106416": {
+      "url": "https://blog.naver.com/mw5114/224535701747",
+      "at": "2026-12-29T10:26:07.823252+00:00",
+      "product_id": "6523461345",
+      "item_id": "14462726132"
     }
   },
   "skipped": {
@@ -8615,14 +8597,7 @@
       "at": "2026-12-29T10:16:12.223623+00:00"
     }
   },
-  "in_flight": {
-    "id": 106416,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52500377420",
-    "at": "2026-12-29T10:25:20.999720+00:00",
-    "product_id": "6523461345",
-    "item_id": "14462726132"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
