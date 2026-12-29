@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106516,
-  "pending": [
-    {
-      "id": 106508,
-      "source_message_id": 106508,
-      "source_post_url": "https://t.me/jirum/106508",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZYXxigx",
-      "title": "6,520원 ☆특가",
-      "source_text": "6,520원 ☆특가\n한성기업 런천미트 200g 4개  곧 품절\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZYXxigx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6520,
-      "posted_at_utc": "2026-12-29T15:32:00+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3887,6 +3876,12 @@
       "at": "2026-12-29T15:30:51.902490+00:00",
       "product_id": "9678344877",
       "item_id": "28945685930"
+    },
+    "106508": {
+      "url": "https://blog.naver.com/mw5114/224536025286",
+      "at": "2026-12-29T16:00:11.823011+00:00",
+      "product_id": "7338080330",
+      "item_id": "18671994087"
     }
   },
   "skipped": {
@@ -8805,14 +8800,7 @@
       "at": "2026-12-29T15:06:58.095854+00:00"
     }
   },
-  "in_flight": {
-    "id": 106508,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52558277646",
-    "at": "2026-12-29T15:59:22.009966+00:00",
-    "product_id": "7338080330",
-    "item_id": "18671994087"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
