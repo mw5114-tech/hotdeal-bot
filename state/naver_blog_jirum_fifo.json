@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106544,
-  "pending": [
-    {
-      "id": 106544,
-      "source_message_id": 106544,
-      "source_post_url": "https://t.me/jirum/106544",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EEaG2F2",
-      "title": "[FM코리아/쿠팡와우] ☆특가",
-      "source_text": "[FM코리아/쿠팡와우] ☆특가 12,870원\n티즐 제로 오미자 히비스커스 블랜딩티 500ml 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EEaG2F2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12870,
-      "posted_at_utc": "2026-12-29T23:19:33+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9068,6 +9057,29 @@
           "product_id": "7025641915",
           "item_id": "19355709007",
           "vendor_item_id": "3047370475"
+        },
+        "run_id": "52635644178"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106544,
+      "source_message_id": 106544,
+      "source_post_url": "https://t.me/jirum/106544",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EEaG2F2",
+      "title": "[FM코리아/쿠팡와우] ☆특가",
+      "source_text": "[FM코리아/쿠팡와우] ☆특가 12,870원\n티즐 제로 오미자 히비스커스 블랜딩티 500ml 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EEaG2F2\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 12870,
+      "posted_at_utc": "2026-12-29T23:19:33+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798586826,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9390119745",
+          "item_id": "27815388367",
+          "vendor_item_id": "94775171223"
         },
         "run_id": "52635644178"
       },
