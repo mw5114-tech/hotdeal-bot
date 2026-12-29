@@ -1,7 +1,28 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106259,
-  "pending": [],
+  "last_scanned_id": 106261,
+  "pending": [
+    {
+      "id": 106260,
+      "source_message_id": 106260,
+      "source_post_url": "https://t.me/jirum/106260",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QFYBRBx",
+      "title": "우마이봉 파티타임 초코맛, 360g, 1개",
+      "source_text": "13,820원 ❤️초대박\n우마이봉 파티타임 초코맛, 360g, 1개\n[쿠팡] (42.0% 할인)\n📌 가격 현황\n- 정상가: 23,828원\n- 할인: 10,008원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QFYBRBx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13820,
+      "posted_at_utc": "2026-12-29T04:01:18+00:00"
+    },
+    {
+      "id": 106261,
+      "source_message_id": 106261,
+      "source_post_url": "https://t.me/jirum/106261",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/phXYWHe",
+      "title": "프로스펙스 남녀공용 에너젯 쌕, 40 x 45 cm, 블랙, 1개",
+      "source_text": "2,520원 🔥🔥🔥무지성\n프로스펙스 남녀공용 에너젯 쌕, 40 x 45 cm, 블랙, 1개\n[쿠팡] (52.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 5,250원\n- 할인: 2,730원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/phXYWHe\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 2520,
+      "posted_at_utc": "2026-12-29T04:01:53+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8198,6 +8219,10 @@
       "item_id": "25573621783",
       "previous_source_id": "106246",
       "at": "2026-12-29T03:23:54.314065+00:00"
+    },
+    "106242": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-29T04:02:33.192559+00:00"
     }
   },
   "in_flight": null,
@@ -8234,31 +8259,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 106242,
-      "source_message_id": 106242,
-      "source_post_url": "https://t.me/jirum/106242",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qK8XEoM",
-      "title": "아키클래식 어반트래커 남녀공용 운동화 AKAIFUW01 (화이트 + 아이보리, 240)",
-      "source_text": "36,470원 👍대박\n아키클래식 어반트래커 남녀공용 운동화 AKAIFUW01 (화이트 + 아이보리, 240)\n[쿠팡] (32.0% 할인)\n📌 가격 현황\n- 정상가: 53,632원\n- 할인: 17,162원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qK8XEoM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 36470,
-      "posted_at_utc": "2026-12-29T02:58:54+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798514235,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8421107890",
-          "item_id": "13839783154",
-          "vendor_item_id": "81089906347"
-        },
-        "run_id": "52438829756"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
