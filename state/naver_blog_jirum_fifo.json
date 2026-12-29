@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106417,
-  "pending": [
-    {
-      "id": 106417,
-      "source_message_id": 106417,
-      "source_post_url": "https://t.me/jirum/106417",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GjEFNVg",
-      "title": "3,750원 ☆특가",
-      "source_text": "3,750원 ☆특가\n하림 모짜렐라 치즈볼 140g 5개입 1봉 선택시\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GjEFNVg\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3750,
-      "posted_at_utc": "2026-12-29T10:18:18+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3737,6 +3726,12 @@
       "at": "2026-12-29T09:57:40.081750+00:00",
       "product_id": "142412365",
       "item_id": "6012488484"
+    },
+    "106417": {
+      "url": "https://blog.naver.com/mw5114/224535696463",
+      "at": "2026-12-29T10:20:32.856936+00:00",
+      "product_id": "8746853058",
+      "item_id": "25467572288"
     }
   },
   "skipped": {
@@ -8584,14 +8579,7 @@
       "at": "2026-12-29T10:16:12.223623+00:00"
     }
   },
-  "in_flight": {
-    "id": 106417,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52499528112",
-    "at": "2026-12-29T10:19:43.974239+00:00",
-    "product_id": "8746853058",
-    "item_id": "25467572288"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
