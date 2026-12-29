@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106378,
-  "pending": [
-    {
-      "id": 106378,
-      "source_message_id": 106378,
-      "source_post_url": "https://t.me/jirum/106378",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wh5QuJM",
-      "title": "7,300원 ☆특가",
-      "source_text": "7,300원 ☆특가\n크린랩 휴대용 크린백 25cm x 35cm. M중.30개입.6개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wh5QuJM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7300,
-      "posted_at_utc": "2026-12-29T08:37:46+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3701,6 +3690,12 @@
       "at": "2026-12-29T08:24:23.147484+00:00",
       "product_id": "8527588523",
       "item_id": "24691363807"
+    },
+    "106378": {
+      "url": "https://blog.naver.com/mw5114/224535590621",
+      "at": "2026-12-29T08:39:47.686948+00:00",
+      "product_id": "8586271728",
+      "item_id": "26079643843"
     }
   },
   "skipped": {
@@ -8509,14 +8504,7 @@
       "at": "2026-12-29T08:35:31.560849+00:00"
     }
   },
-  "in_flight": {
-    "id": 106378,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52483382472",
-    "at": "2026-12-29T08:39:01.652600+00:00",
-    "product_id": "8586271728",
-    "item_id": "26079643843"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
