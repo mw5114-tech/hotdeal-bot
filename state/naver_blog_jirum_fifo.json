@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106256,
-  "pending": [
-    {
-      "id": 106256,
-      "source_message_id": 106256,
-      "source_post_url": "https://t.me/jirum/106256",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XCFw2V7",
-      "title": "12,720원 ☆특가",
-      "source_text": "12,720원 ☆특가\n이니스프리 비자 트러블 토너 + 로션 세트\n[어미새/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XCFw2V7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12720,
-      "posted_at_utc": "2026-12-29T03:22:25+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8195,6 +8184,14 @@
     "106223": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-29T03:22:02.474221+00:00"
+    },
+    "106256": {
+      "reason": "DUPLICATE_PRODUCT_WITHIN_6H",
+      "source_post_url": "https://t.me/jirum/106256",
+      "product_id": "8878911821",
+      "item_id": "25573621783",
+      "previous_source_id": "106246",
+      "at": "2026-12-29T03:23:54.314065+00:00"
     }
   },
   "in_flight": null,
