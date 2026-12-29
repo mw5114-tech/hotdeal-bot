@@ -3,16 +3,6 @@
   "last_scanned_id": 106242,
   "pending": [
     {
-      "id": 106241,
-      "source_message_id": 106241,
-      "source_post_url": "https://t.me/jirum/106241",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9piBiW7",
-      "title": "15,360원 ☆특가",
-      "source_text": "15,360원 ☆특가\n오뚜기옛날 당면, 1kg, 2개\n[쿠팡] (25.0% 할인)\n📌 가격 현황\n- 정상가: 20,480원\n- 할인: 5,120원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9piBiW7\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15360,
-      "posted_at_utc": "2026-12-29T02:58:21+00:00"
-    },
-    {
       "id": 106242,
       "source_message_id": 106242,
       "source_post_url": "https://t.me/jirum/106242",
@@ -3519,6 +3509,12 @@
       "at": "2026-12-29T02:20:31.484788+00:00",
       "product_id": "9801683732",
       "item_id": "29350548310"
+    },
+    "106241": {
+      "url": "https://blog.naver.com/mw5114/224535142885",
+      "at": "2026-12-29T03:00:38.397084+00:00",
+      "product_id": "7235489606",
+      "item_id": "18170681805"
     }
   },
   "skipped": {
@@ -8159,14 +8155,7 @@
       "at": "2026-12-29T02:50:46.124326+00:00"
     }
   },
-  "in_flight": {
-    "id": 106241,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52437346019",
-    "at": "2026-12-29T02:59:52.073961+00:00",
-    "product_id": "7235489606",
-    "item_id": "18170681805"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
