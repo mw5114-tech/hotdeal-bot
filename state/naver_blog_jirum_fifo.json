@@ -8832,6 +8832,10 @@
     "106481": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-29T16:00:17.217627+00:00"
+    },
+    "106530": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-29T21:45:30.808276+00:00"
     }
   },
   "in_flight": null,
@@ -8868,31 +8872,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 106530,
-      "source_message_id": 106530,
-      "source_post_url": "https://t.me/jirum/106530",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/cjt5Boz",
-      "title": "[FM코리아/쿠팡] ☆특가",
-      "source_text": "[FM코리아/쿠팡] ☆특가 18,900원\n퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필, 2L, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/cjt5Boz\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18900,
-      "posted_at_utc": "2026-12-29T20:13:28+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798576003,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9491755451",
-          "item_id": "29630419316",
-          "vendor_item_id": "95250853603"
-        },
-        "run_id": "52605812654"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
