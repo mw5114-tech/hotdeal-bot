@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106166,
-  "pending": [
-    {
-      "id": 106163,
-      "source_message_id": 106163,
-      "source_post_url": "https://t.me/jirum/106163",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HNcwk28",
-      "title": "13,900원 ☆특가",
-      "source_text": "13,900원 ☆특가\n대천김 재래김, 22g, 10개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HNcwk28\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13900,
-      "posted_at_utc": "2026-12-29T00:19:27+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3413,6 +3402,12 @@
       "at": "2026-12-29T00:26:22.993155+00:00",
       "product_id": "9824267499",
       "item_id": "29424695969"
+    },
+    "106163": {
+      "url": "https://blog.naver.com/mw5114/224534925048",
+      "at": "2026-12-29T00:27:38.896250+00:00",
+      "product_id": "6745975334",
+      "item_id": "27878614522"
     }
   },
   "skipped": {
@@ -7959,14 +7954,7 @@
       "at": "2026-12-29T00:23:37.362867+00:00"
     }
   },
-  "in_flight": {
-    "id": 106163,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52415974205",
-    "at": "2026-12-29T00:26:50.256311+00:00",
-    "product_id": "6745975334",
-    "item_id": "27878614522"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
