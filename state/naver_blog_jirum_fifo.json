@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106541,
-  "pending": [
-    {
-      "id": 106540,
-      "source_message_id": 106540,
-      "source_post_url": "https://t.me/jirum/106540",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wxHFM8i",
-      "title": "오뚜기 X.O.교자 새우&홍게살 (냉동)",
-      "source_text": "[쿠팡] ☆특가 8,980원 (10.2% 할인)\n오뚜기 X.O.교자 새우&홍게살 (냉동)\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 1,020원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wxHFM8i\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8980,
-      "posted_at_utc": "2026-12-29T23:07:04+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798586019,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "1156685943",
-          "item_id": "2132529982",
-          "vendor_item_id": "70131050391"
-        },
-        "run_id": "52633695317"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9056,6 +9032,29 @@
           "vendor_item_id": "95321224852"
         },
         "run_id": "52634242754"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106540,
+      "source_message_id": 106540,
+      "source_post_url": "https://t.me/jirum/106540",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/wxHFM8i",
+      "title": "오뚜기 X.O.교자 새우&홍게살 (냉동)",
+      "source_text": "[쿠팡] ☆특가 8,980원 (10.2% 할인)\n오뚜기 X.O.교자 새우&홍게살 (냉동)\n📌 가격 현황\n- 정상가: 10,000원\n- 할인: 1,020원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/wxHFM8i\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8980,
+      "posted_at_utc": "2026-12-29T23:07:04+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798586400,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "1156685943",
+          "item_id": "2132529982",
+          "vendor_item_id": "70131050391"
+        },
+        "run_id": "52634666080"
       },
       "photo_prepare_failure_count": 1
     }
