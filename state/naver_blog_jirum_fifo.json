@@ -3,29 +3,6 @@
   "last_scanned_id": 106193,
   "pending": [
     {
-      "id": 106181,
-      "source_message_id": 106181,
-      "source_post_url": "https://t.me/jirum/106181",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rHpi856",
-      "title": "353,300원 ☆특가",
-      "source_text": "353,300원 ☆특가\n레노버 샤오신 프로 13 태블릿 pc 13인치 8gb\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rHpi856\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 353300,
-      "posted_at_utc": "2026-12-29T01:12:37+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798507332,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9868951030",
-          "item_id": "29563367505",
-          "vendor_item_id": "95149731639"
-        },
-        "run_id": "52423308835"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 106187,
       "source_message_id": 106187,
       "source_post_url": "https://t.me/jirum/106187",
@@ -3496,6 +3473,12 @@
       "at": "2026-12-29T01:04:01.821983+00:00",
       "product_id": "4918381737",
       "item_id": "17910000488"
+    },
+    "106181": {
+      "url": "https://blog.naver.com/mw5114/224535006512",
+      "at": "2026-12-29T01:25:40.181842+00:00",
+      "product_id": "9868951030",
+      "item_id": "29563367505"
     }
   },
   "skipped": {
@@ -8062,14 +8045,7 @@
       "at": "2026-12-29T01:17:14.339020+00:00"
     }
   },
-  "in_flight": {
-    "id": 106181,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52424411858",
-    "at": "2026-12-29T01:24:52.271469+00:00",
-    "product_id": "9868951030",
-    "item_id": "29563367505"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
