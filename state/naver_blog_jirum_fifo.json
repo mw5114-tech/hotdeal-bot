@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106522,
-  "pending": [
-    {
-      "id": 106522,
-      "source_message_id": 106522,
-      "source_post_url": "https://t.me/jirum/106522",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EccG6jM",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 9,900원\n부리나 포켓형 특대형 핫팩 140g 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EccG6jM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-29T16:17:01+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3917,6 +3906,12 @@
       "at": "2026-12-29T16:33:23.061003+00:00",
       "product_id": "246453025",
       "item_id": "20947246319"
+    },
+    "106522": {
+      "url": "https://blog.naver.com/mw5114/224536046106",
+      "at": "2026-12-29T16:34:40.569920+00:00",
+      "product_id": "8428027392",
+      "item_id": "21006739273"
     }
   },
   "skipped": {
@@ -8839,14 +8834,7 @@
       "at": "2026-12-29T16:00:17.217627+00:00"
     }
   },
-  "in_flight": {
-    "id": 106522,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52564089386",
-    "at": "2026-12-29T16:33:51.692603+00:00",
-    "product_id": "8428027392",
-    "item_id": "21006739273"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
