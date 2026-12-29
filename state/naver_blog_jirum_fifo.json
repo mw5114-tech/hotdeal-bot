@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106475,
-  "pending": [
-    {
-      "id": 106474,
-      "source_message_id": 106474,
-      "source_post_url": "https://t.me/jirum/106474",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/R726rRj",
-      "title": "리치팜너트 3종 견과선물세트, 1세트",
-      "source_text": "44,820원 🔥🔥🔥무지성\n리치팜너트 3종 견과선물세트, 1세트\n[쿠팡] (45.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 81,491원\n- 할인: 36,671원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/R726rRj\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 44820,
-      "posted_at_utc": "2026-12-29T14:05:56+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798553561,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8515570329",
-          "item_id": "24652180325",
-          "vendor_item_id": "72901186879"
-        },
-        "run_id": "52537436672"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3846,6 +3822,12 @@
       "at": "2026-12-29T14:04:43.338911+00:00",
       "product_id": "9515672614",
       "item_id": "28361123073"
+    },
+    "106474": {
+      "url": "https://blog.naver.com/mw5114/224535931746",
+      "at": "2026-12-29T14:14:03.824766+00:00",
+      "product_id": "8515570329",
+      "item_id": "24652180325"
     }
   },
   "skipped": {
@@ -8760,14 +8742,7 @@
       "at": "2026-12-29T13:29:46.271282+00:00"
     }
   },
-  "in_flight": {
-    "id": 106474,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52538576253",
-    "at": "2026-12-29T14:13:18.248612+00:00",
-    "product_id": "8515570329",
-    "item_id": "24652180325"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
