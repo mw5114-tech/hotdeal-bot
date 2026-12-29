@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106359,
-  "pending": [
-    {
-      "id": 106359,
-      "source_message_id": 106359,
-      "source_post_url": "https://t.me/jirum/106359",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hL8koYV",
-      "title": "3,400원 ☆특가",
-      "source_text": "3,400원 ☆특가\n올데이키친 싱크대 거름망, 500개입, 1개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hL8koYV\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3400,
-      "posted_at_utc": "2026-12-29T08:22:41+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3695,6 +3684,12 @@
       "at": "2026-12-29T08:04:21.894168+00:00",
       "product_id": "5717458619",
       "item_id": "9553042624"
+    },
+    "106359": {
+      "url": "https://blog.naver.com/mw5114/224535571091",
+      "at": "2026-12-29T08:24:23.147484+00:00",
+      "product_id": "8527588523",
+      "item_id": "24691363807"
     }
   },
   "skipped": {
@@ -8488,14 +8483,7 @@
       "at": "2026-12-29T08:01:22.135258+00:00"
     }
   },
-  "in_flight": {
-    "id": 106359,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52481010448",
-    "at": "2026-12-29T08:23:36.656635+00:00",
-    "product_id": "8527588523",
-    "item_id": "24691363807"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
