@@ -44,7 +44,23 @@ def open_editor_before_submit(page, *, timeout_error=None):
             status = None
         print("NAVER_EDITOR_HTTP_STATUS=" + str(status) + " attempt=" + str(attempt + 1))
         if status is not None and 200 <= status < 400:
-            page.wait_for_timeout(3300)
+            # The editor shell can return 200 before SmartEditor mounts.
+            # Poll briefly for the title section instead of checking once
+            # after a fixed sleep (2026-12-29 queue run failed with zero
+            # editables after 3.3s while the main automation was healthy).
+            for _ in range(40):
+                page.wait_for_timeout(500)
+                try:
+                    if any(fr.locator(".se-section-documentTitle").count()
+                           or fr.locator("input[type=password]").count()
+                           for fr in page.frames):
+                        return
+                except Exception:
+                    continue
+            if attempt == 0:
+                print("NAVER_EDITOR_CONTROLS_LATE_RELOAD")
+                page.wait_for_timeout(5000)
+                continue
             return
         # No repeated requests on authentication, permission or rate-limit
         # responses. Respect the service's refusal and stop this run.
