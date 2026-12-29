@@ -3,17 +3,6 @@
   "last_scanned_id": 106178,
   "pending": [
     {
-      "id": 106177,
-      "source_message_id": 106177,
-      "source_post_url": "https://t.me/jirum/106177",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/c4UEq4u",
-      "title": "런드리유 약산성 폼 클렌징 마일드, 160g, 2개",
-      "source_text": "22,000원 🔥🔥🔥무지성\n런드리유 약산성 폼 클렌징 마일드, 160g, 2개\n[쿠팡] (51.0% 할인)\n🔥선구매후고민, 🔥선구매후고민, 🔥선구매후고민\n📌 가격 현황\n- 정상가: 44,898원\n- 할인: 22,898원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/c4UEq4u\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 22000,
-      "posted_at_utc": "2026-12-29T01:02:14+00:00",
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 106178,
       "source_message_id": 106178,
       "source_post_url": "https://t.me/jirum/106178",
@@ -7998,6 +7987,11 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-29T00:23:37.362867+00:00"
+    },
+    "106177": {
+      "reason": "NO_VERIFIED_PHOTO_AFTER_TWO_PRE_SUBMIT_RUNS",
+      "attempts": 2,
+      "at": "2026-12-29T01:11:52.435687+00:00"
     }
   },
   "in_flight": null,
