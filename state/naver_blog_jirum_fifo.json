@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106470,
-  "pending": [
-    {
-      "id": 106470,
-      "source_message_id": 106470,
-      "source_post_url": "https://t.me/jirum/106470",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/b2U5Yny",
-      "title": "12,590원 ☆특가",
-      "source_text": "12,590원 ☆특가\n곰곰 간편 누룽지, 30g, 12개\n[쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/b2U5Yny\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12590,
-      "posted_at_utc": "2026-12-29T13:29:54+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -3821,6 +3810,12 @@
       "at": "2026-12-29T13:28:06.282094+00:00",
       "product_id": "8209844068",
       "item_id": "17045900545"
+    },
+    "106470": {
+      "url": "https://blog.naver.com/mw5114/224535888244",
+      "at": "2026-12-29T13:31:49.884319+00:00",
+      "product_id": "186347425",
+      "item_id": "532796543"
     }
   },
   "skipped": {
@@ -8735,14 +8730,7 @@
       "at": "2026-12-29T13:29:46.271282+00:00"
     }
   },
-  "in_flight": {
-    "id": 106470,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52531071844",
-    "at": "2026-12-29T13:31:03.746786+00:00",
-    "product_id": "186347425",
-    "item_id": "532796543"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
