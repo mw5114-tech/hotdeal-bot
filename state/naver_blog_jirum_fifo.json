@@ -3,16 +3,6 @@
   "last_scanned_id": 106161,
   "pending": [
     {
-      "id": 106159,
-      "source_message_id": 106159,
-      "source_post_url": "https://t.me/jirum/106159",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/twE98Gw",
-      "title": "13,440원 ☆특가",
-      "source_text": "13,440원 ☆특가\n코카콜라 환타 오렌지, 300ml, 24개\n[FM코리아/쿠팡]\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/twE98Gw\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13440,
-      "posted_at_utc": "2026-12-29T00:12:40+00:00"
-    },
-    {
       "id": 106160,
       "source_message_id": 106160,
       "source_post_url": "https://t.me/jirum/106160",
@@ -3415,6 +3405,12 @@
       "at": "2026-12-29T00:22:02.872431+00:00",
       "product_id": "8144862503",
       "item_id": "18122676575"
+    },
+    "106159": {
+      "url": "https://blog.naver.com/mw5114/224534919999",
+      "at": "2026-12-29T00:23:20.679204+00:00",
+      "product_id": "7867721279",
+      "item_id": "17802302152"
     }
   },
   "skipped": {
@@ -7956,14 +7952,7 @@
       "at": "2026-12-29T00:20:53.916462+00:00"
     }
   },
-  "in_flight": {
-    "id": 106159,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52415264333",
-    "at": "2026-12-29T00:22:30.699170+00:00",
-    "product_id": "7867721279",
-    "item_id": "17802302152"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
