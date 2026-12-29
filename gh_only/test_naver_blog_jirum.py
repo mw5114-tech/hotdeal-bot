@@ -167,10 +167,13 @@ class NaverQueueTests(unittest.TestCase):
                 page.wait_for_timeout.assert_not_called()
         for first in (Mock(status=503), None, TimeoutError("navigation")):
             page = Mock()
+            frame = Mock()
+            frame.locator.return_value.count.return_value = 1
+            page.frames = [frame]
             page.goto.side_effect = [first, Mock(status=200)]
             open_editor_before_submit(page, timeout_error=TimeoutError)
             self.assertEqual(page.goto.call_count, 2)
-            self.assertEqual([c.args[0] for c in page.wait_for_timeout.call_args_list], [7000, 3300])
+            self.assertEqual([c.args[0] for c in page.wait_for_timeout.call_args_list], [7000, 500])
         page = Mock()
         page.goto.return_value.status = 503
         with self.assertRaises(NaverPreSubmitEditorAccessError):
