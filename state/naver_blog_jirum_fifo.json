@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106207,
+  "last_scanned_id": 106208,
   "pending": [
     {
       "id": 106207,
@@ -12,6 +12,16 @@
       "sale_price_krw": 33200,
       "posted_at_utc": "2026-12-29T01:59:37+00:00",
       "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106208,
+      "source_message_id": 106208,
+      "source_post_url": "https://t.me/jirum/106208",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3mXZRSU",
+      "title": "밀크바오밥 베이비 수딩 젤 로션, 70ml, 2개",
+      "source_text": "6,000원 👍대박\n밀크바오밥 베이비 수딩 젤 로션, 70ml, 2개\n[쿠팡] (35.0% 할인)\n📌 가격 현황\n- 정상가: 9,231원\n- 할인: 3,231원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3mXZRSU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6000,
+      "posted_at_utc": "2026-12-29T02:00:10+00:00"
     }
   ],
   "published": {
@@ -8081,6 +8091,10 @@
       "reason": "SOURCE_NON_COUPANG_DESTINATION",
       "attempts": 1,
       "at": "2026-12-29T01:54:45.487020+00:00"
+    },
+    "106178": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-29T02:03:47.106723+00:00"
     }
   },
   "in_flight": null,
@@ -8117,31 +8131,7 @@
       "preserved_in_pending": true
     }
   },
-  "lowchart_deferred": [
-    {
-      "id": 106178,
-      "source_message_id": 106178,
-      "source_post_url": "https://t.me/jirum/106178",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/WRWGSw6",
-      "title": "26,930원 ☆특가",
-      "source_text": "26,930원 ☆특가\n로로벨 와와 시린이 플러스 치약, 100g, 5개\n[쿠팡] (26.0% 할인)\n📌 가격 현황\n- 정상가: 36,392원\n- 할인: 9,462원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/WRWGSw6\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 26930,
-      "posted_at_utc": "2026-12-29T01:02:47+00:00",
-      "photo_prepare_failure_count": 1,
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798507696,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9706082836",
-          "item_id": "29043036133",
-          "vendor_item_id": "95970044438"
-        },
-        "run_id": "52424411858"
-      }
-    }
-  ],
+  "lowchart_deferred": [],
   "naver_auth_block": {
     "fingerprint": "5f7e686661a334a2b20e26c878f0d58bee96bee5ba63544ca1a2058b0d6622d1",
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
