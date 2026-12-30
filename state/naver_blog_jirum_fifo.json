@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106587,
-  "pending": [],
+  "last_scanned_id": 106595,
+  "pending": [
+    {
+      "id": 106595,
+      "source_message_id": 106595,
+      "source_post_url": "https://t.me/jirum/106595",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QCbn3VL",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 9,900원\n한울 매일 아침 든든한 가뿐 고구마560g.1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QCbn3VL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9900,
+      "posted_at_utc": "2026-12-30T01:49:08+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8904,6 +8915,46 @@
     "106562": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T01:25:39.658702+00:00"
+    },
+    "106565": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549005+00:00"
+    },
+    "106566": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549014+00:00"
+    },
+    "106567": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549018+00:00"
+    },
+    "106569": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549022+00:00"
+    },
+    "106570": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549026+00:00"
+    },
+    "106572": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549039+00:00"
+    },
+    "106573": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549044+00:00"
+    },
+    "106574": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549051+00:00"
+    },
+    "106575": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549055+00:00"
+    },
+    "106576": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T01:49:40.549059+00:00"
     }
   },
   "in_flight": null,
@@ -8941,236 +8992,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 106565,
-      "source_message_id": 106565,
-      "source_post_url": "https://t.me/jirum/106565",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/V7T9mKY",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 18,170원\n조지아 저당라떼 커피, 470ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/V7T9mKY\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18170,
-      "posted_at_utc": "2026-12-30T00:27:27+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798591341,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7320179472",
-          "item_id": "19647395145",
-          "vendor_item_id": "93867177523"
-        },
-        "run_id": "52647174782"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106566,
-      "source_message_id": 106566,
-      "source_post_url": "https://t.me/jirum/106566",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iq923YM",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 8,870원\n유로푸드 유기농 레몬주스, 500ml, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iq923YM\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8870,
-      "posted_at_utc": "2026-12-30T00:27:32+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798591399,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7239236782",
-          "item_id": "18522058889",
-          "vendor_item_id": "85861664221"
-        },
-        "run_id": "52647174782"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106567,
-      "source_message_id": 106567,
-      "source_post_url": "https://t.me/jirum/106567",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/zijvWCP",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 17,750원\n코카콜라 제로 무라벨, 370ml, 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/zijvWCP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17750,
-      "posted_at_utc": "2026-12-30T00:27:38+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798591483,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6955197525",
-          "item_id": "17771296119",
-          "vendor_item_id": "88377301303"
-        },
-        "run_id": "52647439405"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106569,
-      "source_message_id": 106569,
-      "source_post_url": "https://t.me/jirum/106569",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/78AZTht",
-      "title": "보몽드 마이크로화이버 극세사 고정밴드 누빔패드 겸 카페트 (크림민트 × Q)",
-      "source_text": "[쿠팡] ☆특가 17,520원 (20.0% 할인)\n보몽드 마이크로화이버 극세사 고정밴드 누빔패드 겸 카페트 (크림민트 × Q)\n📌 가격 현황\n- 정상가: 21,900원\n- 할인: 4,380원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/78AZTht\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17520,
-      "posted_at_utc": "2026-12-30T00:32:12+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798591543,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "126289261",
-          "item_id": "24263119944",
-          "vendor_item_id": "91279813152"
-        },
-        "run_id": "52647439405"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106570,
-      "source_message_id": 106570,
-      "source_post_url": "https://t.me/jirum/106570",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fBoKM9h",
-      "title": "모모프렌즈 홍대쭈꾸미 매운맛 (냉동), 300g (2개)",
-      "source_text": "[쿠팡] ☆특가 12,500원 (16.0% 할인)\n모모프렌즈 홍대쭈꾸미 매운맛 (냉동), 300g (2개)\n📌 가격 현황\n- 정상가: 14,881원\n- 할인: 2,381원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fBoKM9h\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12500,
-      "posted_at_utc": "2026-12-30T00:33:17+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798591628,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "4567753711",
-          "item_id": "19272407488",
-          "vendor_item_id": "86387573457"
-        },
-        "run_id": "52647782295"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106572,
-      "source_message_id": 106572,
-      "source_post_url": "https://t.me/jirum/106572",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DUkCXnX",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 18,300원\n블랑카우 보습지속 모이스처 리페어 바디로션, 500ml, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DUkCXnX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18300,
-      "posted_at_utc": "2026-12-30T00:44:58+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798592299,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7854091711",
-          "item_id": "21415511628",
-          "vendor_item_id": "95197768223"
-        },
-        "run_id": "52649494449"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106573,
-      "source_message_id": 106573,
-      "source_post_url": "https://t.me/jirum/106573",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HSYjUeK",
-      "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
-      "source_text": "[쿠팡] ☆특가 7,160원 (20.3% 할인)\n퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필\n📌 가격 현황\n- 정상가: 8,980원\n- 할인: 1,820원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HSYjUeK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7160,
-      "posted_at_utc": "2026-12-30T00:45:05+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798592365,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9354349642",
-          "item_id": "27972548084",
-          "vendor_item_id": "94930448028"
-        },
-        "run_id": "52649494449"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106574,
-      "source_message_id": 106574,
-      "source_post_url": "https://t.me/jirum/106574",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3g8uPV9",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 2,900원\n부케가르니 글로우 퍼퓸드 헤어앤바디미스트 바닐라머스크, 145ml, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3g8uPV9\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2900,
-      "posted_at_utc": "2026-12-30T00:46:04+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798592446,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7232515233",
-          "item_id": "25566550335",
-          "vendor_item_id": "70065090578"
-        },
-        "run_id": "52649870819"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106575,
-      "source_message_id": 106575,
-      "source_post_url": "https://t.me/jirum/106575",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YENMgVE",
-      "title": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품",
-      "source_text": "[쿠팡] ☆특가 12,850원 (19.2% 할인)\n피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품\n📌 가격 현황\n- 정상가: 15,900원\n- 할인: 3,050원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YENMgVE\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 12850,
-      "posted_at_utc": "2026-12-30T00:47:04+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798592499,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9219436965",
-          "item_id": "27242368652",
-          "vendor_item_id": "95181766755"
-        },
-        "run_id": "52649870819"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106576,
-      "source_message_id": 106576,
-      "source_post_url": "https://t.me/jirum/106576",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sHF8wue",
-      "title": "요플레 플레인 멀티, 85g, 4개",
-      "source_text": "[쿠팡] 👍대박 2,580원 (32.1% 할인)\n요플레 플레인 멀티, 85g, 4개\n📌 가격 현황\n- 정상가: 3,800원\n- 할인: 1,220원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sHF8wue\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2580,
-      "posted_at_utc": "2026-12-30T00:48:59+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798592610,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "4986663036",
-          "item_id": "380699693",
-          "vendor_item_id": "3922486305"
-        },
-        "run_id": "52649870819"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 106577,
       "source_message_id": 106577,
