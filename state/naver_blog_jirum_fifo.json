@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106658,
-  "pending": [
-    {
-      "id": 106658,
-      "source_message_id": 106658,
-      "source_post_url": "https://t.me/jirum/106658",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HPxEY4Q",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 8,890원\n프랭크버거 오리지널 버거 패티 800g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HPxEY4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8890,
-      "posted_at_utc": "2026-12-30T05:16:16+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9303,6 +9292,29 @@
           "vendor_item_id": "95176093347"
         },
         "run_id": "52684037428"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106658,
+      "source_message_id": 106658,
+      "source_post_url": "https://t.me/jirum/106658",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HPxEY4Q",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 8,890원\n프랭크버거 오리지널 버거 패티 800g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HPxEY4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8890,
+      "posted_at_utc": "2026-12-30T05:16:16+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798608187,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8953239619",
+          "item_id": "26190995063",
+          "vendor_item_id": "93170367336"
+        },
+        "run_id": "52685467850"
       },
       "photo_prepare_failure_count": 1
     }
