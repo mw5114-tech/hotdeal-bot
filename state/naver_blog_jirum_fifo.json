@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106635,
-  "pending": [
-    {
-      "id": 106634,
-      "source_message_id": 106634,
-      "source_post_url": "https://t.me/jirum/106634",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XbwD8Jp",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 6,560원\n이금기 팬더 굴소스 510g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XbwD8Jp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6560,
-      "posted_at_utc": "2026-12-30T03:46:28+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798602865,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8202544905",
-          "item_id": "17909998399",
-          "vendor_item_id": "85072687613"
-        },
-        "run_id": "52673670876"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9186,6 +9162,29 @@
           "product_id": "9304799162",
           "item_id": "27566262014",
           "vendor_item_id": "94530220683"
+        },
+        "run_id": "52674577134"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106634,
+      "source_message_id": 106634,
+      "source_post_url": "https://t.me/jirum/106634",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XbwD8Jp",
+      "title": "[아카라이브/쿠팡] ☆특가",
+      "source_text": "[아카라이브/쿠팡] ☆특가 6,560원\n이금기 팬더 굴소스 510g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XbwD8Jp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 6560,
+      "posted_at_utc": "2026-12-30T03:46:28+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798603243,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "8202544905",
+          "item_id": "17909998399",
+          "vendor_item_id": "85072687613"
         },
         "run_id": "52674577134"
       },
