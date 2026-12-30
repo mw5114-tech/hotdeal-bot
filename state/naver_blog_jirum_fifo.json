@@ -1,7 +1,18 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106672,
-  "pending": [],
+  "last_scanned_id": 106674,
+  "pending": [
+    {
+      "id": 106674,
+      "source_message_id": 106674,
+      "source_post_url": "https://t.me/jirum/106674",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8Xj5W8E",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 14,660원\n대천김 살짝 구운 곱창김, 14g, 10개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8Xj5W8E\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 14660,
+      "posted_at_utc": "2026-12-30T06:18:15+00:00"
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9068,6 +9079,10 @@
     "106655": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T06:00:23.528964+00:00"
+    },
+    "106658": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T06:19:35.666290+00:00"
     }
   },
   "in_flight": null,
@@ -9105,29 +9120,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 106658,
-      "source_message_id": 106658,
-      "source_post_url": "https://t.me/jirum/106658",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HPxEY4Q",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 8,890원\n프랭크버거 오리지널 버거 패티 800g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HPxEY4Q\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8890,
-      "posted_at_utc": "2026-12-30T05:16:16+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798608555,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8953239619",
-          "item_id": "26190995063",
-          "vendor_item_id": "93170367336"
-        },
-        "run_id": "52686290529"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 106667,
       "source_message_id": 106667,
