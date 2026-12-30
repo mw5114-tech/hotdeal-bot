@@ -176,6 +176,22 @@ def capture_chart_image(browser, identity: dict | None, folder: Path,
         )
         page = ctx.new_page()
         from gh_only.lowchart_denial_diagnostics import begin_request, record_response
+        from gh_only.lowchart_pacing import wait_for_slot
+        # The browser already downloads the native chart PNG while loading
+        # the page; keep that response body so the identical PNG is not
+        # requested a second time below.
+        captured_png = {}
+        def _keep_native_png(resp):
+            try:
+                if resp.url == native_url and resp.status == 200:
+                    captured_png["data"] = resp.body()
+            except Exception:
+                pass
+        try:
+            page.on("response", _keep_native_png)
+        except Exception:
+            pass
+        wait_for_slot()
         observation = begin_request("chart_page", *keys)
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=19000)
@@ -207,23 +223,28 @@ def capture_chart_image(browser, identity: dict | None, folder: Path,
             return None
         # Public image linked on the exact-item product page only, not the
         # recommendation grid, another option or an unrelated search result.
-        observation = begin_request("chart_png", *keys)
-        try:
-            result = ctx.request.get(native_url, timeout=18000, max_redirects=0)
-        except Exception as exc:
-            record_response(observation, None, error_type=type(exc).__name__)
-            raise
-        record_response(observation, getattr(result, "status", None),
-                        getattr(result, "headers", None))
-        if (result.status != 200 or result.url != native_url or
-                not result.headers.get("content-type", "").lower().startswith("image/png")):
-            print("LOWCHART_NATIVE_CHART_SKIPPED_SOURCE_INVALID")
-            return None
-        length = result.headers.get("content-length", "")
-        if length.isdecimal() and int(length) > MAX_CHART_BYTES:
-            print("LOWCHART_NATIVE_CHART_SKIPPED_TOO_LARGE")
-            return None
-        data = result.body()
+        data = captured_png.get("data")
+        if not isinstance(data, (bytes, bytearray)) or not data:
+            wait_for_slot()
+            observation = begin_request("chart_png", *keys)
+            try:
+                result = ctx.request.get(native_url, timeout=18000, max_redirects=0)
+            except Exception as exc:
+                record_response(observation, None, error_type=type(exc).__name__)
+                raise
+            record_response(observation, getattr(result, "status", None),
+                            getattr(result, "headers", None))
+            if (result.status != 200 or result.url != native_url or
+                    not result.headers.get("content-type", "").lower().startswith("image/png")):
+                print("LOWCHART_NATIVE_CHART_SKIPPED_SOURCE_INVALID")
+                return None
+            length = result.headers.get("content-length", "")
+            if length.isdecimal() and int(length) > MAX_CHART_BYTES:
+                print("LOWCHART_NATIVE_CHART_SKIPPED_TOO_LARGE")
+                return None
+            data = result.body()
+        else:
+            data = bytes(data)
         quality = _inspect_native_png(data)
         if quality is None:
             print("LOWCHART_NATIVE_CHART_SKIPPED_UNREADABLE_PNG")
