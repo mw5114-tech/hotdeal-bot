@@ -3,16 +3,6 @@
   "last_scanned_id": 106573,
   "pending": [
     {
-      "id": 106572,
-      "source_message_id": 106572,
-      "source_post_url": "https://t.me/jirum/106572",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DUkCXnX",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 18,300원\n블랑카우 보습지속 모이스처 리페어 바디로션, 500ml, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DUkCXnX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18300,
-      "posted_at_utc": "2026-12-30T00:44:58+00:00"
-    },
-    {
       "id": 106573,
       "source_message_id": 106573,
       "source_post_url": "https://t.me/jirum/106573",
@@ -9165,6 +9155,29 @@
           "vendor_item_id": "86387573457"
         },
         "run_id": "52647782295"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106572,
+      "source_message_id": 106572,
+      "source_post_url": "https://t.me/jirum/106572",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DUkCXnX",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 18,300원\n블랑카우 보습지속 모이스처 리페어 바디로션, 500ml, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DUkCXnX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 18300,
+      "posted_at_utc": "2026-12-30T00:44:58+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798591905,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7854091711",
+          "item_id": "21415511628",
+          "vendor_item_id": "95197768223"
+        },
+        "run_id": "52648559860"
       },
       "photo_prepare_failure_count": 1
     }
