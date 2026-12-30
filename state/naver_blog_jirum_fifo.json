@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106649,
-  "pending": [],
+  "pending": [
+    {
+      "id": 106646,
+      "source_message_id": 106646,
+      "source_post_url": "https://t.me/jirum/106646",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bcPBfzK",
+      "title": "[FM코리아/쿠팡] ☆특가",
+      "source_text": "[FM코리아/쿠팡] ☆특가 619,430원\n삼성전자 4K UHD Mini LED TV 55인치 KU55MH70AFXKR 스탠드형 방문설치\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bcPBfzK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 619430,
+      "posted_at_utc": "2026-12-30T04:30:37+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798605571,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9486705443",
+          "item_id": "28250106941",
+          "vendor_item_id": "96156204851"
+        },
+        "run_id": "52679575365"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9008,6 +9032,10 @@
     "106630": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T04:34:35.714923+00:00"
+    },
+    "106631": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T04:41:09.770508+00:00"
     }
   },
   "in_flight": null,
@@ -9045,29 +9073,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 106631,
-      "source_message_id": 106631,
-      "source_post_url": "https://t.me/jirum/106631",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/3Heahp5",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 10,580원\n테리파머 스트라이프 디자인 선염 호텔 수건 180g 30수 코마사, 그린 + 아이보리, 5개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/3Heahp5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10580,
-      "posted_at_utc": "2026-12-30T03:39:25+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798602761,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "8266269738",
-          "item_id": "24962935881",
-          "vendor_item_id": "91968634765"
-        },
-        "run_id": "52673670876"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 106633,
       "source_message_id": 106633,
@@ -9157,29 +9162,6 @@
           "vendor_item_id": "96445775504"
         },
         "run_id": "52677220102"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106646,
-      "source_message_id": 106646,
-      "source_post_url": "https://t.me/jirum/106646",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bcPBfzK",
-      "title": "[FM코리아/쿠팡] ☆특가",
-      "source_text": "[FM코리아/쿠팡] ☆특가 619,430원\n삼성전자 4K UHD Mini LED TV 55인치 KU55MH70AFXKR 스탠드형 방문설치\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bcPBfzK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 619430,
-      "posted_at_utc": "2026-12-30T04:30:37+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798605571,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9486705443",
-          "item_id": "28250106941",
-          "vendor_item_id": "96156204851"
-        },
-        "run_id": "52679575365"
       },
       "photo_prepare_failure_count": 1
     },
