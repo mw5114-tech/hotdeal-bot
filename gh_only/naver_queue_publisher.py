@@ -1,4 +1,4 @@
-"""Queue packages -> owner Naver Blog category (오늘의 이슈 / 상품 리뷰).
+"""Queue packages -> owner Naver Blog category (오늘의 이슈 / 상품 리뷰 / 오늘의 핫딜).
 
 Two separate pipelines share this publisher: queue/ -> 오늘의 이슈
 (state/naver_queue.json) and review-queue/ -> 상품 리뷰
@@ -161,7 +161,7 @@ def load_package(path: Path):
     if not isinstance(pkg, dict):
         raise RuntimeError("QUEUE_PACKAGE_INVALID")
     board = pkg.get("board", "오늘의 이슈")
-    if board not in {"오늘의 이슈", "상품 리뷰"}:
+    if board not in {"오늘의 이슈", "상품 리뷰", "오늘의 핫딜"}:
         raise RuntimeError("QUEUE_BOARD_INVALID")
     title = pkg.get("title")
     if (not isinstance(title, str) or not title.strip()
@@ -347,7 +347,7 @@ def main():
     parser.add_argument("--queue-dir", default="queue")
     parser.add_argument("--state-path", default=STATE_PATH)
     parser.add_argument("--category", default=None,
-                        choices=["오늘의 이슈", "상품 리뷰"])
+                        choices=["오늘의 이슈", "상품 리뷰", "오늘의 핫딜"])
     args = parser.parse_args()
     try:
         run(args.mode, args.queue_dir, args.state_path, args.category)
