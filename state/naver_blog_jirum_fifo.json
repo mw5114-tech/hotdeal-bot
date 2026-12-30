@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106842,
-  "pending": [
-    {
-      "id": 106842,
-      "source_message_id": 106842,
-      "source_post_url": "https://t.me/jirum/106842",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/RoRUPCX",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 15,210원\n뽀로로 봉제 인형, 28cm, 혼합색상, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/RoRUPCX\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15210,
-      "posted_at_utc": "2026-12-30T22:15:49+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4067,6 +4056,12 @@
       "at": "2026-12-30T22:18:38.214772+00:00",
       "product_id": "130180913",
       "item_id": "383114455"
+    },
+    "106842": {
+      "url": "https://blog.naver.com/mw5114/224537572495",
+      "at": "2026-12-30T22:19:46.205172+00:00",
+      "product_id": "65388899",
+      "item_id": "220765484"
     }
   },
   "skipped": {
@@ -11697,14 +11692,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106842,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52850783597",
-    "at": "2026-12-30T22:19:01.194136+00:00",
-    "product_id": "65388899",
-    "item_id": "220765484"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
