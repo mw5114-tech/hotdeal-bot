@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "cu-sss-dubai-sand-1230",
-    "run_id": "52710623591",
-    "claimed_at": "2026-12-30T08:21:00.434975+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -165,6 +161,11 @@
       "id": "hotdeal-106697-1230",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224536912786"
+    },
+    {
+      "id": "cu-sss-dubai-sand-1230",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224536932920"
     }
   ]
 }
