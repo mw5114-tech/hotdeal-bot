@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106804,
-  "pending": [
-    {
-      "id": 106804,
-      "source_message_id": 106804,
-      "source_post_url": "https://t.me/jirum/106804",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/moLQ7AP",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 7,990원\n정다운 느린농장 무항생제 인증 오리 다리살 슬라이스 500g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/moLQ7AP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7990,
-      "posted_at_utc": "2026-12-30T15:08:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4001,6 +3990,12 @@
       "at": "2026-12-30T15:06:38.050046+00:00",
       "product_id": "6828573854",
       "item_id": "16204019232"
+    },
+    "106804": {
+      "url": "https://blog.naver.com/mw5114/224537363846",
+      "at": "2026-12-30T15:10:19.667420+00:00",
+      "product_id": "8957512676",
+      "item_id": "26319643252"
     }
   },
   "skipped": {
@@ -11247,14 +11242,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106804,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52777236580",
-    "at": "2026-12-30T15:09:28.672877+00:00",
-    "product_id": "8957512676",
-    "item_id": "26319643252"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
