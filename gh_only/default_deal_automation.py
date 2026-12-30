@@ -366,7 +366,8 @@ def enrich_deal(deal: dict, output_dir: Path,
         if muse_handoff.enabled() and using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED":
             failure = muse_handoff.failure_reason(og)
             if failure:
-                raise muse_handoff.LowchartHandoff(source_id, identity, failure)
+                raise muse_handoff.LowchartHandoff(source_id, identity, failure,
+                    og.get("og_title") if og.get("lowchart_title_verified") is True else None)
         # A sibling may finish during the normal photo request. Read the
         # ready verified bundle once before issuing a separate price request.
         if og.get("http_status") == 403:

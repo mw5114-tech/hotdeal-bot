@@ -1284,6 +1284,29 @@ class MuseHandoffTests(unittest.TestCase):
                 history.assert_not_called()
                 photo.assert_not_called()
 
+    def test_history_access_failure_stops_before_any_more_provider_work(self):
+        from pathlib import Path
+        from gh_only.default_deal_automation import enrich_deal
+        from gh_only.naver_muse_handoff import LowchartHandoff
+        from gh_only.lowchart_price_reference import build_url
+        og = {"http_status": 200, "status": "LOWCHART_EXACT_ITEM_IMAGE",
+              "og_title": "테스트 상품, 200g, 2개",
+              "og_url": build_url(self.identity["product_id"], self.identity["item_id"]),
+              "og_image": "https://thumbnail.coupangcdn.com/test.jpg",
+              "lowchart_title_verified": True}
+        with patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true",
+                                     "JIRUM_LOWCHART_403_RETRY_ENABLED": "false"}), \
+             patch("gh_only.default_deal_automation.lookup_exact_item_photo", return_value=og) as lookup, \
+             patch("gh_only.default_deal_automation.download_exact_photo") as photo, \
+             patch("gh_only.default_deal_automation.fetch_one",
+                   return_value={"http_status": 403, "reason": "HTTP_ERROR"}) as history:
+            with self.assertRaisesRegex(LowchartHandoff, "LOWCHART_HTTP_403"):
+                enrich_deal(self.source(), Path("."), resolver=lambda _: self.identity,
+                            history_fetch=history)
+            lookup.assert_called_once()
+            history.assert_called_once()
+            photo.assert_not_called()
+
     def test_failed_item_logs_real_link_once_and_next_item_publishes(self):
         import contextlib, io, json, tempfile
         from pathlib import Path
@@ -1326,6 +1349,9 @@ class MuseHandoffTests(unittest.TestCase):
             self.assertNotIn("notowner", receipt["body"])
             self.assertFalse(receipt["automatic_retry"])
             self.assertFalse(receipt["publish_attempted"])
+            self.assertTrue(receipt["manual_completion_required"])
+            self.assertEqual(receipt["product_name_source"], "telegram_source_unverified")
+            self.assertTrue(receipt["lowchart_item_url"].endswith("12345-54321"))
         self.assertNotIn("95496", store.current["published"])
         self.assertIn("95497", store.current["published"])
         self.assertEqual(store.current["pending"], [])

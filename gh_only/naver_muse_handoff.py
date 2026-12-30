@@ -43,6 +43,7 @@ def build_receipt(row, exc):
     from gh_only.lowchart_deferred import exact_identity
     from gh_only.coupang_partners_api import create_product_deeplink, issued_link_url
     from gh_only.naver_blog_jirum import DISCLOSURE, naver_title, source_fresh
+    from gh_only.lowchart_price_reference import build_url
     sid = row["id"]
     identity = {}
     try:
@@ -118,19 +119,27 @@ def build_receipt(row, exc):
         "reason": exc.reason, "publish_attempted": False, "automatic_retry": False,
         "product_id": identity.get("product_id"), "item_id": identity.get("item_id"),
         "vendor_item_id": identity.get("vendor_item_id"),
-        "product_name": product or None, "source_sale_price_krw": price,
+        "product_name": product or None,
+        "product_name_source": ("verified_lowchart_title" if exc.title else
+            "source_link_selected_title" if exc.identity.get("link_product_title") else "telegram_source_unverified"),
+        "lowchart_item_url": build_url(identity["product_id"], identity["item_id"]) if identity else None,
+        "source_identity_hint": {key: value for key in ("product_id", "item_id", "vendor_item_id")
+            if isinstance((value := exc.identity.get(key)), str) and re.fullmatch(r"\d{1,18}", value)},
+        "source_sale_price_krw": price,
         "reference_price_krw": None, "discount_pct": None,
         "affiliate_link": link, "affiliate_link_status": link_status,
         "title": title, "body": body,
-        "media_to_add": ["product_photo", "price_graph"],
+        "media_to_add": ["product_photo", "price_graph"], "manual_completion_required": True,
         "manual_requirements": ["정확한 상품명·옵션·현재 판매가 확인", "사진 및 실제 가격 그래프 추가", "평균가·할인율은 확인된 자료만 사용", "6시간 동일 상품 중복 및 발행 여부 확인"],
     }
 
 
 def emit(receipt, folder):
+    # The Actions transcript is the primary downstream handoff. Persist the
+    # same record as an artifact even if Muse does not parse JSON logs.
+    print(LOG_PREFIX + json.dumps(receipt, ensure_ascii=False), flush=True)
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "muse_handoff.json").write_text(
         json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (folder / "muse_handoff.txt").write_text(
         receipt["title"] + "\n\n" + receipt["body"] + "\n", encoding="utf-8")
-    print(LOG_PREFIX + json.dumps(receipt, ensure_ascii=False), flush=True)

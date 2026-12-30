@@ -3,6 +3,7 @@ on:
   push:
     branches: [fix/naver-presubmit-photo-guard-20261116, main]
     paths:
+      - gh_only/naver_muse_handoff.py
       - gh_only/naver_blog_jirum.py
       - gh_only/test_naver_blog_jirum.py
       - gh_only/naver_blog_deal_publisher.py
