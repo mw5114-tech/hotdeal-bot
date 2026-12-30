@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106630,
-  "pending": [
-    {
-      "id": 106626,
-      "source_message_id": 106626,
-      "source_post_url": "https://t.me/jirum/106626",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Bzw2Hfq",
-      "title": "[FM코리아/쿠팡와우] ☆특가",
-      "source_text": "[FM코리아/쿠팡와우] ☆특가 8,730원\n영양제과 감자알칩, 42g, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Bzw2Hfq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8730,
-      "posted_at_utc": "2026-12-30T03:29:26+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798601801,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "4501110857",
-          "item_id": "5403664468",
-          "vendor_item_id": "72703640560"
-        },
-        "run_id": "52671465324"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9157,6 +9133,29 @@
           "vendor_item_id": "85296875234"
         },
         "run_id": "52672169999"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106626,
+      "source_message_id": 106626,
+      "source_post_url": "https://t.me/jirum/106626",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Bzw2Hfq",
+      "title": "[FM코리아/쿠팡와우] ☆특가",
+      "source_text": "[FM코리아/쿠팡와우] ☆특가 8,730원\n영양제과 감자알칩, 42g, 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Bzw2Hfq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8730,
+      "posted_at_utc": "2026-12-30T03:29:26+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798602170,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "4501110857",
+          "item_id": "5403664468",
+          "vendor_item_id": "72703640560"
+        },
+        "run_id": "52672343145"
       },
       "photo_prepare_failure_count": 1
     }
