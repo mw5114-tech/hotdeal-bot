@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106635,
-  "pending": [],
+  "pending": [
+    {
+      "id": 106633,
+      "source_message_id": 106633,
+      "source_post_url": "https://t.me/jirum/106633",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sQ6WWHx",
+      "title": "[아카라이브/쿠팡] ☆특가",
+      "source_text": "[아카라이브/쿠팡] ☆특가 3,530원\n하인즈 치킨소스 295ml\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sQ6WWHx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 3530,
+      "posted_at_utc": "2026-12-30T03:46:24+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798602815,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9304799162",
+          "item_id": "27566262014",
+          "vendor_item_id": "94530220683"
+        },
+        "run_id": "52673670876"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8988,6 +9012,10 @@
     "106614": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T03:49:43.586527+00:00"
+    },
+    "106617": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T03:53:46.805149+00:00"
     }
   },
   "in_flight": null,
@@ -9025,29 +9053,6 @@
     }
   },
   "lowchart_deferred": [
-    {
-      "id": 106617,
-      "source_message_id": 106617,
-      "source_post_url": "https://t.me/jirum/106617",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/rChrgJU",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 13,980원\n해태제과 구운감자 24g 30개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/rChrgJU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 13980,
-      "posted_at_utc": "2026-12-30T02:52:35+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798599945,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "6675314352",
-          "item_id": "19444192608",
-          "vendor_item_id": "86555142184"
-        },
-        "run_id": "52667237075"
-      },
-      "photo_prepare_failure_count": 1
-    },
     {
       "id": 106618,
       "source_message_id": 106618,
@@ -9158,29 +9163,6 @@
           "product_id": "8266269738",
           "item_id": "24962935881",
           "vendor_item_id": "91968634765"
-        },
-        "run_id": "52673670876"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106633,
-      "source_message_id": 106633,
-      "source_post_url": "https://t.me/jirum/106633",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/sQ6WWHx",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 3,530원\n하인즈 치킨소스 295ml\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/sQ6WWHx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3530,
-      "posted_at_utc": "2026-12-30T03:46:24+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798602815,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9304799162",
-          "item_id": "27566262014",
-          "vendor_item_id": "94530220683"
         },
         "run_id": "52673670876"
       },
