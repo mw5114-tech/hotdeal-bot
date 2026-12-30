@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106656,
-  "pending": [],
+  "pending": [
+    {
+      "id": 106651,
+      "source_message_id": 106651,
+      "source_post_url": "https://t.me/jirum/106651",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9sxBKns",
+      "title": "카누 오렌지라떼, 17.3g, 1개, 24개입",
+      "source_text": "[쿠팡] ☆특가 10,100원 (25.0% 할인)\n카누 오렌지라떼, 17.3g, 1개, 24개입\n📌 가격 현황\n- 정상가: 13,467원\n- 할인: 3,367원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9sxBKns\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10100,
+      "posted_at_utc": "2026-12-30T04:58:20+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798607127,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9816147343",
+          "item_id": "29399036085",
+          "vendor_item_id": "96309927800"
+        },
+        "run_id": "52683053568"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9242,29 +9266,6 @@
           "vendor_item_id": "96156204851"
         },
         "run_id": "52680617247"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106651,
-      "source_message_id": 106651,
-      "source_post_url": "https://t.me/jirum/106651",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/9sxBKns",
-      "title": "카누 오렌지라떼, 17.3g, 1개, 24개입",
-      "source_text": "[쿠팡] ☆특가 10,100원 (25.0% 할인)\n카누 오렌지라떼, 17.3g, 1개, 24개입\n📌 가격 현황\n- 정상가: 13,467원\n- 할인: 3,367원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/9sxBKns\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10100,
-      "posted_at_utc": "2026-12-30T04:58:20+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798607127,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9816147343",
-          "item_id": "29399036085",
-          "vendor_item_id": "96309927800"
-        },
-        "run_id": "52683053568"
       },
       "photo_prepare_failure_count": 1
     },
