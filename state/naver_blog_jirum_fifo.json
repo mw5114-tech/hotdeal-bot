@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106671,
-  "pending": [],
+  "last_scanned_id": 106672,
+  "pending": [
+    {
+      "id": 106670,
+      "source_message_id": 106670,
+      "source_post_url": "https://t.me/jirum/106670",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/isdQnMS",
+      "title": "우고래빗 올웨이즈 영양바, 25g, 20개",
+      "source_text": "[쿠팡] 👍대박 10,000원 (36.0% 할인)\n우고래빗 올웨이즈 영양바, 25g, 20개\n📌 가격 현황\n- 정상가: 15,625원\n- 할인: 5,625원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/isdQnMS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 10000,
+      "posted_at_utc": "2026-12-30T05:59:45+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798610781,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9801790643",
+          "item_id": "29350912638",
+          "vendor_item_id": "96272847910"
+        },
+        "run_id": "52691057280"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9148,29 +9172,6 @@
           "vendor_item_id": "90272835601"
         },
         "run_id": "52690262375"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106670,
-      "source_message_id": 106670,
-      "source_post_url": "https://t.me/jirum/106670",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/isdQnMS",
-      "title": "우고래빗 올웨이즈 영양바, 25g, 20개",
-      "source_text": "[쿠팡] 👍대박 10,000원 (36.0% 할인)\n우고래빗 올웨이즈 영양바, 25g, 20개\n📌 가격 현황\n- 정상가: 15,625원\n- 할인: 5,625원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/isdQnMS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10000,
-      "posted_at_utc": "2026-12-30T05:59:45+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798610781,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9801790643",
-          "item_id": "29350912638",
-          "vendor_item_id": "96272847910"
-        },
-        "run_id": "52691057280"
       },
       "photo_prepare_failure_count": 1
     },
