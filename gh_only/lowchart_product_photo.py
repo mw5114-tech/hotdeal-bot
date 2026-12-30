@@ -135,7 +135,8 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
                 "retry_after_seconds":remaining,"provider_cooldown":True,"og_image":None}
     opener = opener or request.build_opener(StopRedirect()).open
     req = request.Request(url, headers={
-        "Accept": "text/html", "User-Agent": "Mozilla/5.0 (compatible; HotDealItemPhoto/1.0)",
+        "Accept": "text/html", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
     })
     observation = begin_request("photo", pid, iid)
     response_seen = False
@@ -255,7 +256,8 @@ def download_exact_photo(url: str | None, output, source_message_id: int,
         return out
     op = opener or request.build_opener(StopRedirect()).open
     req = request.Request(url, headers={"Accept": "image/*",
-                                        "User-Agent": "Mozilla/5.0"})
+                                        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                                        "Accept-Language": "ko-KR,ko;q=0.9"})
     try:
         with op(req, timeout=25) as resp:
             if resp.status != 200 or resp.geturl() != url:
