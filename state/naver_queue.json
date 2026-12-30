@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "parkbyungeun-wedding-1230",
-    "run_id": "52677790051",
-    "claimed_at": "2026-12-30T04:18:54.195261+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -100,6 +96,11 @@
       "id": "seongbin-dance-1230",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224536279689"
+    },
+    {
+      "id": "parkbyungeun-wedding-1230",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224536601175"
     }
   ]
 }
