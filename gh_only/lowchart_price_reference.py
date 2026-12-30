@@ -171,6 +171,16 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
     if remaining:
         return {"provider":"lowchart","http_status":403,"reason":"HTTP_ERROR",
                 "retry_after_seconds":remaining,"provider_cooldown":True,"usable_historical_reference":False}
+    if opener is None:
+        # The photo reader already fetched this exact page in this process:
+        # parse that copy instead of requesting the identical URL again.
+        from gh_only.lowchart_pacing import cached_page, wait_for_slot
+        shared_html = cached_page(product_id, item_id)
+        if shared_html is not None:
+            return {"http_status": 200, "read_from_shared_page_cache": True,
+                    **parse_reference(shared_html, url, product_id, item_id,
+                                      expected_tokens, deal_price)}
+        wait_for_slot()
     fetch = opener or request.urlopen
     req = request.Request(url, headers={
         "Accept": "text/html",
@@ -198,8 +208,12 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
     if status != 200 or host not in ("lowchart.com", "www.lowchart.com") or len(body)>MAX_BODY:
         return {"provider": "lowchart", "http_status":status,
                 "reason":"UNEXPECTED_RESPONSE", "usable_historical_reference":False}
+    html = body.decode("utf-8","replace")
+    if opener is None:
+        from gh_only.lowchart_pacing import store_page
+        store_page(product_id, item_id, html)
     return {"http_status": status,
-            **parse_reference(body.decode("utf-8","replace"),url,product_id,item_id,
+            **parse_reference(html,url,product_id,item_id,
                               expected_tokens,deal_price)}
 
 
