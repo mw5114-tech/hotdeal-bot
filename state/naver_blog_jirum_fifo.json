@@ -3,16 +3,6 @@
   "last_scanned_id": 106826,
   "pending": [
     {
-      "id": 106805,
-      "source_message_id": 106805,
-      "source_post_url": "https://t.me/jirum/106805",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ahkLfy5",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 10,410원\n락앤락 쌀통 5kg+계량컵+제습제\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ahkLfy5\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10410,
-      "posted_at_utc": "2026-12-30T15:13:40+00:00"
-    },
-    {
       "id": 106806,
       "source_message_id": 106806,
       "source_post_url": "https://t.me/jirum/106806",
@@ -4097,6 +4087,12 @@
       "at": "2026-12-30T15:10:19.667420+00:00",
       "product_id": "8957512676",
       "item_id": "26319643252"
+    },
+    "106805": {
+      "url": "https://blog.naver.com/mw5114/224537414845",
+      "at": "2026-12-30T16:09:56.696801+00:00",
+      "product_id": "7728382071",
+      "item_id": "21207559458"
     }
   },
   "skipped": {
@@ -11343,14 +11339,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106805,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52788144788",
-    "at": "2026-12-30T16:09:08.390912+00:00",
-    "product_id": "7728382071",
-    "item_id": "21207559458"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
