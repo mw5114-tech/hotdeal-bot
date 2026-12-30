@@ -3,16 +3,6 @@
   "last_scanned_id": 106826,
   "pending": [
     {
-      "id": 106807,
-      "source_message_id": 106807,
-      "source_post_url": "https://t.me/jirum/106807",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JNuSUeW",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 2,970원\n동원 양반 진국 사골곰탕 500g 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JNuSUeW\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 2970,
-      "posted_at_utc": "2026-12-30T15:16:30+00:00"
-    },
-    {
       "id": 106808,
       "source_message_id": 106808,
       "source_post_url": "https://t.me/jirum/106808",
@@ -4089,6 +4079,12 @@
       "at": "2026-12-30T16:11:05.945152+00:00",
       "product_id": "6820457877",
       "item_id": "17234995246"
+    },
+    "106807": {
+      "url": "https://blog.naver.com/mw5114/224537416343",
+      "at": "2026-12-30T16:12:14.702146+00:00",
+      "product_id": "7510904770",
+      "item_id": "19679740455"
     }
   },
   "skipped": {
@@ -11335,14 +11331,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106807,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52788144788",
-    "at": "2026-12-30T16:11:30.052233+00:00",
-    "product_id": "7510904770",
-    "item_id": "19679740455"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
