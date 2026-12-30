@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106840,
-  "pending": [
-    {
-      "id": 106840,
-      "source_message_id": 106840,
-      "source_post_url": "https://t.me/jirum/106840",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/N74jK5c",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 14,900원\n델포유 오븐에 구운 십센치 파운드 케이크 50g, 50g, 25개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/N74jK5c\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14900,
-      "posted_at_utc": "2026-12-30T22:12:40+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4055,6 +4044,12 @@
       "at": "2026-12-30T22:16:11.323800+00:00",
       "product_id": "7961386819",
       "item_id": "23171283848"
+    },
+    "106840": {
+      "url": "https://blog.naver.com/mw5114/224537571125",
+      "at": "2026-12-30T22:17:23.852601+00:00",
+      "product_id": "7679943903",
+      "item_id": "24752724094"
     }
   },
   "skipped": {
@@ -11685,14 +11680,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106840,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52850783597",
-    "at": "2026-12-30T22:16:34.859742+00:00",
-    "product_id": "7679943903",
-    "item_id": "24752724094"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
