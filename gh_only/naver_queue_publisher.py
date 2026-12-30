@@ -193,6 +193,13 @@ def load_package(path: Path):
             run = {"text": text}
             if block.get("bold") is True:
                 run["bold"] = True
+            if block.get("underline") is True:
+                run["underline"] = True
+            href = block.get("href")
+            if href is not None:
+                if not isinstance(href, str) or not href.startswith("https://"):
+                    raise RuntimeError("QUEUE_LINK_INVALID")
+                run["href"] = href
             blocks.append({"kind": "text", "text": text, "runs": [run]})
         else:
             raise RuntimeError("QUEUE_UNKNOWN_BLOCK")
