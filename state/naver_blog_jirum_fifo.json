@@ -3,16 +3,6 @@
   "last_scanned_id": 106826,
   "pending": [
     {
-      "id": 106813,
-      "source_message_id": 106813,
-      "source_post_url": "https://t.me/jirum/106813",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/EFzRg5j",
-      "title": "[더쿠/쿠팡] 👍대박",
-      "source_text": "[더쿠/쿠팡] 👍대박 11,780원\n다향 1등급 훈제 오리 슬라이스, 600g, 2개\n📌 가격 흐름\n- 평소 가격: 15,900원 안팎\n- 평소보다 26% 쌈\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/EFzRg5j\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 11780,
-      "posted_at_utc": "2026-12-30T15:29:51+00:00"
-    },
-    {
       "id": 106814,
       "source_message_id": 106814,
       "source_post_url": "https://t.me/jirum/106814",
@@ -4071,6 +4061,12 @@
       "at": "2026-12-30T16:13:40.270635+00:00",
       "product_id": "7420499538",
       "item_id": "18856475595"
+    },
+    "106813": {
+      "url": "https://blog.naver.com/mw5114/224537418122",
+      "at": "2026-12-30T16:14:52.805436+00:00",
+      "product_id": "8830227246",
+      "item_id": "19224731547"
     }
   },
   "skipped": {
@@ -11364,14 +11360,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106813,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52788144788",
-    "at": "2026-12-30T16:14:04.497480+00:00",
-    "product_id": "8830227246",
-    "item_id": "19224731547"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
