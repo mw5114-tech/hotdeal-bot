@@ -3,16 +3,6 @@
   "last_scanned_id": 106826,
   "pending": [
     {
-      "id": 106806,
-      "source_message_id": 106806,
-      "source_post_url": "https://t.me/jirum/106806",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Mi4feci",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 3,980원\n오뚜기 라이트앤조이 1/2 하프케찹 475g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Mi4feci\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3980,
-      "posted_at_utc": "2026-12-30T15:14:31+00:00"
-    },
-    {
       "id": 106807,
       "source_message_id": 106807,
       "source_post_url": "https://t.me/jirum/106807",
@@ -4093,6 +4083,12 @@
       "at": "2026-12-30T16:09:56.696801+00:00",
       "product_id": "7728382071",
       "item_id": "21207559458"
+    },
+    "106806": {
+      "url": "https://blog.naver.com/mw5114/224537415594",
+      "at": "2026-12-30T16:11:05.945152+00:00",
+      "product_id": "6820457877",
+      "item_id": "17234995246"
     }
   },
   "skipped": {
@@ -11339,14 +11335,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106806,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52788144788",
-    "at": "2026-12-30T16:10:20.445967+00:00",
-    "product_id": "6820457877",
-    "item_id": "17234995246"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
