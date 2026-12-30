@@ -3,16 +3,6 @@
   "last_scanned_id": 106850,
   "pending": [
     {
-      "id": 106849,
-      "source_message_id": 106849,
-      "source_post_url": "https://t.me/jirum/106849",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/mBtMFXc",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 64,900원\n레고 해리포터 76430 호그와트 부엉이 장\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/mBtMFXc\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 64900,
-      "posted_at_utc": "2026-12-30T22:37:28+00:00"
-    },
-    {
       "id": 106850,
       "source_message_id": 106850,
       "source_post_url": "https://t.me/jirum/106850",
@@ -4113,6 +4103,12 @@
       "at": "2026-12-30T22:40:27.139161+00:00",
       "product_id": "9124255739",
       "item_id": "26841418915"
+    },
+    "106849": {
+      "url": "https://blog.naver.com/mw5114/224537585500",
+      "at": "2026-12-30T22:41:39.349589+00:00",
+      "product_id": "7885260081",
+      "item_id": "21573990645"
     }
   },
   "skipped": {
@@ -11743,14 +11739,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106849,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52854265587",
-    "at": "2026-12-30T22:40:53.849073+00:00",
-    "product_id": "7885260081",
-    "item_id": "21573990645"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
