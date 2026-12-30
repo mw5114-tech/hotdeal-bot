@@ -61,6 +61,72 @@ class HTTPObservationTests(unittest.TestCase):
     def test_no_unlabelled_cf_code_or_raw_body(self):
         self.assertIsNone(d._body_markers("product 1020")["cloudflare_error_code"])
         self.assertEqual(d._body_markers("Error code: 1015")["cloudflare_error_code"],"1015")
+    def test_denial_classification_uses_official_header_and_static_hints(self):
+        headers = {"Server": "cloudflare", "CF-Mitigated": "challenge"}
+        unknown = d._body_markers("<title>Just a moment...</title><script>secret_checkbox_token</script>", headers)
+        self.assertEqual(unknown["denial_kind"], "CHALLENGE_TYPE_UNKNOWN")
+        self.assertTrue(unknown["cf_challenge_header"])
+        self.assertFalse(unknown["checkbox_markup_hint"])
+        interactive = d._body_markers(
+            '<title>Just a moment...</title><p>Verify you are human</p><input type="checkbox">',
+            headers)
+        self.assertEqual(interactive["denial_kind"], "CHALLENGE_INTERACTIVE_HINT")
+        self.assertTrue(interactive["human_prompt_hint"])
+        self.assertTrue(interactive["checkbox_markup_hint"])
+        browser = d._body_markers(
+            "<title>Just a moment...</title><p>Performing security verification</p>", headers)
+        self.assertEqual(browser["denial_kind"], "CHALLENGE_BROWSER_CHECK_HINT")
+        self.assertTrue(browser["browser_check_hint"])
+
+    def test_direct_block_ambiguous_and_conflict(self):
+        direct = d._body_markers("<title>Error 1020</title>Cloudflare Access Denied")
+        self.assertEqual(direct["denial_kind"], "DIRECT_BLOCK_SIGNAL")
+        legacy = d._body_markers("<title>Attention Required! | Cloudflare</title><script>captcha</script>")
+        self.assertEqual(legacy["denial_kind"], "CHALLENGE_OR_BLOCK_AMBIGUOUS")
+        self.assertEqual(legacy["denial_title_category"], "ATTENTION_REQUIRED")
+        self.assertFalse(legacy["human_prompt_hint"])
+        denied = d._body_markers("<title>Forbidden</title>Cloudflare Access Denied")
+        self.assertEqual(denied["denial_kind"], "ACCESS_DENIED_HINT")
+        self.assertEqual(d._body_markers(
+            "Cloudflare Error 1020", {"cf-mitigated": "challenge"})["denial_kind"],
+            "CONFLICTING_SIGNALS")
+
+    def test_denial_body_is_bounded_and_all_output_is_sanitized(self):
+        # A live provider call is NOT needed: exercise the same HTTPError
+        # handler using a mock response with markers beyond the old 4KiB limit.
+        secret = "SECRET_CHALLENGE_TOKEN_12345"
+        body = ('<title>' + secret + '</title><!--' + 'x' * 5000
+                + '--><p>Verify you are human</p><input type="checkbox" value="' + secret
+                + '"><script>' + secret + '</script>' + 'x' * d.DENIAL_BODY_LIMIT).encode()
+        class BoundedStream(io.BytesIO):
+            def read(self, size=-1):
+                self.read_size = size
+                return super().read(size)
+        stream = BoundedStream(body)
+        exc = HTTPError("https://www.lowchart.com/12345-67890", 403, "Forbidden",
+                        {"server": "cloudflare", "cf-mitigated": "challenge", "Set-Cookie": secret},
+                        stream)
+        with patch("builtins.print") as log:
+            result = d.diagnose_denial(exc, "photo", d.begin_request("photo", PID, IID))
+        self.assertEqual(stream.read_size, d.DENIAL_BODY_LIMIT + 1)
+        event = self.events(log)[0]
+        self.assertEqual(event["denial_kind"], "CHALLENGE_INTERACTIVE_HINT")
+        self.assertTrue(event["denial_body_truncated"])
+        self.assertEqual(event["denial_title_category"], "OTHER")
+        self.assertNotIn(secret, str(log.call_args_list))
+        self.assertNotIn("Set-Cookie", str(log.call_args_list))
+        self.assertEqual(result, {"retry_after_seconds": None, "denial_category": "unknown"})
+
+    def test_unrelated_checkbox_does_not_prove_challenge(self):
+        out = d._body_markers('<title>Product form</title><input type="checkbox">')
+        self.assertEqual(out["denial_kind"], "UNCLASSIFIED_DENIAL")
+        self.assertFalse(out["checkbox_markup_hint"])
+        out = d._body_markers(
+            '<title>Just a moment</title><script>verify you are human; "<input type=checkbox>"</script>',
+            {"CF-Mitigated": "challenge"})
+        self.assertEqual(out["denial_kind"], "CHALLENGE_TYPE_UNKNOWN")
+        self.assertFalse(out["human_prompt_hint"])
+        self.assertFalse(out["checkbox_markup_hint"])
     def test_diagnostics_fail_open(self):
         with patch("builtins.print",side_effect=OSError("broken stdout")):
             d.record_response(d.begin_request("photo",PID,IID),200,{})
