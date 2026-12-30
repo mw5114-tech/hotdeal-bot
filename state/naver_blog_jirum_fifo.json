@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106857,
-  "pending": [
-    {
-      "id": 106857,
-      "source_message_id": 106857,
-      "source_post_url": "https://t.me/jirum/106857",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CKC9YcG",
-      "title": "풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입, 708g, 1세트",
-      "source_text": "[쿠팡] ☆특가 6,500원 (17.7% 할인)\n풀무원 한끼 연두부 + 오리엔탈 유자 소스 6개입, 708g, 1세트\n📌 가격 현황\n- 정상가: 7,900원\n- 할인: 1,400원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CKC9YcG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 6500,
-      "posted_at_utc": "2026-12-30T23:11:16+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4121,6 +4110,12 @@
       "at": "2026-12-30T23:05:17.578279+00:00",
       "product_id": "4713342575",
       "item_id": "5949199340"
+    },
+    "106857": {
+      "url": "https://blog.naver.com/mw5114/224537607522",
+      "at": "2026-12-30T23:13:06.165377+00:00",
+      "product_id": "280608869",
+      "item_id": "890782153"
     }
   },
   "skipped": {
@@ -11845,14 +11840,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106857,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52859649395",
-    "at": "2026-12-30T23:12:16.702213+00:00",
-    "product_id": "280608869",
-    "item_id": "890782153"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
