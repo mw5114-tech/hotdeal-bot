@@ -768,7 +768,7 @@ EDITOR_JS = r"""() => {
    if(e.classList.contains('se-text') || e.querySelector('.se-section-text')) {
       const paras=[...e.querySelectorAll('.se-text-paragraph')];
       const text=paras.map(p=>p.innerText).join('\n');
-      const links=[...e.querySelectorAll('a[href]')].map(a=>a.href);
+      const links=[...e.querySelectorAll('a[href],.se-link[data-href]')].map(a=>a.getAttribute('href')||a.getAttribute('data-href'));
       const bold=[...e.querySelectorAll('.se-text-paragraph,strong,b,span')].filter(x=>{
         const w=getComputedStyle(x).fontWeight;return w==='bold'||parseInt(w,10)>=600;
       }).map(x=>x.innerText);
