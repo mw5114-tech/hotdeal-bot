@@ -3,16 +3,6 @@
   "last_scanned_id": 106840,
   "pending": [
     {
-      "id": 106838,
-      "source_message_id": 106838,
-      "source_post_url": "https://t.me/jirum/106838",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/GUkQ7cA",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 9,870원\n쿠쉘 고메 프렌치 버터쿠키, 700g, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/GUkQ7cA\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9870,
-      "posted_at_utc": "2026-12-30T22:12:28+00:00"
-    },
-    {
       "id": 106839,
       "source_message_id": 106839,
       "source_post_url": "https://t.me/jirum/106839",
@@ -4063,6 +4053,12 @@
       "at": "2026-12-30T16:16:20.664524+00:00",
       "product_id": "9531565144",
       "item_id": "28432489093"
+    },
+    "106838": {
+      "url": "https://blog.naver.com/mw5114/224537569754",
+      "at": "2026-12-30T22:14:59.929029+00:00",
+      "product_id": "9611149149",
+      "item_id": "28694611136"
     }
   },
   "skipped": {
@@ -11693,14 +11689,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106838,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52850783597",
-    "at": "2026-12-30T22:14:12.381053+00:00",
-    "product_id": "9611149149",
-    "item_id": "28694611136"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
