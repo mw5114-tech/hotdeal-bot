@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106844,
-  "pending": [
-    {
-      "id": 106843,
-      "source_message_id": 106843,
-      "source_post_url": "https://t.me/jirum/106843",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/t8zTSpN",
-      "title": "바프 카라멜 앤 치즈 팝콘, 80g, 6개",
-      "source_text": "[쿠팡] ☆특가 5,940원 (23.8% 할인)\n바프 카라멜 앤 치즈 팝콘, 80g, 6개\n📌 가격 현황\n- 정상가: 7,800원\n- 할인: 1,860원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/t8zTSpN\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5940,
-      "posted_at_utc": "2026-12-30T22:17:08+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4073,6 +4062,12 @@
       "at": "2026-12-30T22:19:46.205172+00:00",
       "product_id": "65388899",
       "item_id": "220765484"
+    },
+    "106843": {
+      "url": "https://blog.naver.com/mw5114/224537573299",
+      "at": "2026-12-30T22:21:12.903677+00:00",
+      "product_id": "9499154536",
+      "item_id": "28297166109"
     }
   },
   "skipped": {
@@ -11703,14 +11698,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106843,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52851535233",
-    "at": "2026-12-30T22:20:25.926698+00:00",
-    "product_id": "9499154536",
-    "item_id": "28297166109"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
