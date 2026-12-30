@@ -1295,7 +1295,7 @@ class MuseHandoffTests(unittest.TestCase):
             row = current.read()[0]["pending"][0]
             if row["id"] == 95496:
                 raise LowchartHandoff(row["id"], self.identity, "LOWCHART_HTTP_403")
-            return {"source_id": row["id"], "product_id": "12346", "item_id": "54322"}
+            return {"source_id": row["id"], "product_id": "12346", "item_id": "54322", "unissued_link": False}
         with tempfile.TemporaryDirectory() as tmp, \
              patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true"}), \
              patch("gh_only.naver_blog_jirum.DRAFT_DIR", Path(tmp)), \
