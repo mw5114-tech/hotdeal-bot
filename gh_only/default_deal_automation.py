@@ -443,7 +443,7 @@ def enrich_deal(deal: dict, output_dir: Path,
                 history = {"http_status":403,"reason":"HTTP_ERROR",
                            "usable_historical_reference":False,"same_page_denial_reused":True}
                 print("LOWCHART_DUPLICATE_PRICE_REQUEST_SUPPRESSED source_id=" + str(source_id))
-            elif cache_first:
+            elif cache_first and not muse_handoff.enabled():
                 history = history_fetch(p, i, get_title_tokens(price_title), sale,
                                         ready=ready_history)
                 if cached is not None:

@@ -51,7 +51,19 @@ def build_receipt(row, exc):
         pass
     # The Telegram title is only a source claim until manually checked.
     # For deal1 use the selected storefront name when available.
-    product = exc.title or exc.identity.get("link_product_title") or normalized_title(row.get("source_text") or "")
+    raw_lines = (row.get("source_text") or "").splitlines()
+    # @jirum sources include '[FM코리아/쿠팡와우] ☆특가 3,450원'
+    # as the first line. It is a channel/price header, not a product name.
+    product_lines = []
+    for raw in raw_lines:
+        line = raw.strip()
+        if re.match(r"^\s*\[[^\]]+\].*(?:특가|핫딜|할인)", line):
+            continue
+        if re.match(r"^[📌📦📋]|^https?://|^※", line):
+            break
+        product_lines.append(line)
+    product = (exc.title or exc.identity.get("link_product_title")
+               or normalized_title("\n".join(product_lines)))
     product = re.sub(r"\s+", " ", product).strip()[:120] if isinstance(product, str) else ""
     if not product or re.search(r"https?://|www\.", product, re.I):
         product = ""
