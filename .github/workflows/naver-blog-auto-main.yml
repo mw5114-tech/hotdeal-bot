@@ -129,10 +129,11 @@ jobs:
       # Public Fallcent NAME search when exact Lowchart price is unavailable.
       # Similar SKU price is labelled reference only, never a discount basis.
       JIRUM_FALLCENT_SIMILAR_CURRENT_ENABLED: 'true'
-      # Retry exact Lowchart 403 only (4 attempts, 7/14/21s backoff).
-      # A verified success is separately shared through the cache branch.
-      JIRUM_LOWCHART_403_RETRY_ENABLED: 'true'
-      JIRUM_LOWCHART_DEFERRED_ENABLED: 'true'
+      # Owner-requested: failed Lowchart items become unpublished Muse
+      # drafts, never enter a provider retry or scheduled wakeup.
+      NAVER_LOWCHART_MUSE_HANDOFF_ENABLED: 'true'
+      JIRUM_LOWCHART_403_RETRY_ENABLED: 'false'
+      JIRUM_LOWCHART_DEFERRED_ENABLED: 'false'
       # Share verified Lowchart title, photo bytes and original native
       # chart PNG between independent channel jobs. Disable unrelated
       # search-first image fallbacks; never trade identity for volume.
@@ -201,11 +202,11 @@ jobs:
         with:
           name: naver-blog-fifo-${{ github.run_id }}
           path: naver-blog-one-draft/
-          retention-days: 1
+          retention-days: 7
           if-no-files-found: ignore
       - name: Export only newly parked retry deadlines
         id: lowchart_wakeup
-        if: always() && !cancelled()
+        if: always() && !cancelled() && env.NAVER_LOWCHART_MUSE_HANDOFF_ENABLED != 'true'
         run: python -m gh_only.lowchart_deferred naver
 
   lowchart-retry-timer:

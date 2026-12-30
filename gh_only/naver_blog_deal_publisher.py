@@ -744,7 +744,8 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
                 article.get("chart_identity"), image.parent,
                 article.get("source_id"),
             )
-            if chart is None:
+            from gh_only.naver_muse_handoff import enabled as muse_handoff_enabled
+            if chart is None and not muse_handoff_enabled():
                 chart = capture_chart_image(
                     browser, article.get("chart_identity"), image.parent,
                     article.get("source_id"),

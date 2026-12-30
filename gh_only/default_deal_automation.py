@@ -246,6 +246,7 @@ def enrich_deal(deal: dict, output_dir: Path,
                 fallcent_high_lookup=None,
                 fallcent_similar_current_lookup=None) -> dict:
     """Dependency-injected single item for deterministic offline contract tests."""
+    from gh_only import naver_muse_handoff as muse_handoff
     source_id = deal.get("source_message_id")
     sale = deal.get("sale_price_krw")
     link = deal.get("original_purchase_url") or ""
@@ -261,6 +262,10 @@ def enrich_deal(deal: dict, output_dir: Path,
         identity = resolver(link)
     # Only production resolver: injected/offline resolvers remain network-free.
     if (resolver is resolve_identity and identity.get("status") == "EXACT_ITEM_ID_MISSING"):
+        if muse_handoff.enabled():
+            # Missing option IDs cannot be safely linked. Do not start a
+            # multi-query Lowchart identity search in no-retry handoff mode.
+            raise muse_handoff.LowchartHandoff(source_id, identity, "EXACT_ITEM_ID_REQUIRED")
         from gh_only.lowchart_option_recovery import recover_identity
         identity = recover_identity(identity, link, fallback_title)
     link_authoritative = identify_url(link).get("url_kind") == "deal1_product"
@@ -319,7 +324,7 @@ def enrich_deal(deal: dict, output_dir: Path,
                 break
     if using_public_lowchart:
         def og_lookup(_link, _session):
-            if cache_first:
+            if cache_first and not muse_handoff.enabled():
                 return lookup_exact_item_photo(identity, fallback_title, ready=ready_photo)
             return lookup_exact_item_photo(identity, fallback_title)
         photo_downloader = photo_downloader or download_exact_photo
@@ -358,6 +363,10 @@ def enrich_deal(deal: dict, output_dir: Path,
               if identity.get("status") == "EXACT_ITEM_IDENTIFIED"
               else {"status": "UNRESOLVED_COUPANG_ITEM", "og_title": None,
                     "og_url": None, "og_image": None})
+        if muse_handoff.enabled() and using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED":
+            failure = muse_handoff.failure_reason(og)
+            if failure:
+                raise muse_handoff.LowchartHandoff(source_id, identity, failure)
         # A sibling may finish during the normal photo request. Read the
         # ready verified bundle once before issuing a separate price request.
         if og.get("http_status") == 403:
@@ -453,6 +462,12 @@ def enrich_deal(deal: dict, output_dir: Path,
             history = {"reason": "HISTORY_QUERY_ERROR",
                        "error_type": type(exc).__name__}
 
+    if muse_handoff.enabled() and using_public_lowchart and price_lookup_allowed:
+        failure = muse_handoff.failure_reason(history, stage="history")
+        if failure:
+            raise muse_handoff.LowchartHandoff(source_id, identity, failure,
+                                               og_title if lowchart_title_verified else None)
+
     # Both channels can hit different Lowchart GitHub runner outcomes for the
     # same Telegram source (e.g., 96120: Naver 403; Daangn 200/10,840 KRW).
     # Publish only locally verified public historical means, and if a runner
@@ -524,6 +539,11 @@ def enrich_deal(deal: dict, output_dir: Path,
         }
     elif matching and eligible_cdn:
         photo = photo_downloader(og["og_image"], output_dir, source_id)
+    if (muse_handoff.enabled() and using_public_lowchart and cached is None
+            and not lowchart_unlisted and photo.get("status") != "IMAGE_SAVED"
+            and identity.get("status") == "EXACT_ITEM_IDENTIFIED"):
+        raise muse_handoff.LowchartHandoff(source_id, identity,
+            "LOWCHART_PHOTO_UNAVAILABLE", og_title if lowchart_title_verified else None)
     # Preserve the underlying download outcome before bundle/fallback logic
     # replaces an unavailable image with the generic missing-photo status.
     exact_photo_attempt = None
@@ -556,6 +576,9 @@ def enrich_deal(deal: dict, output_dir: Path,
             # Capture original chart while a runner has Lowchart access.
             # The publisher later consumes the same verified local file.
             native_chart = prepare_native_chart(identity, output_dir, source_id)
+            if (muse_handoff.enabled() and os.getenv("JIRUM_LOWCHART_CHART_IMAGE_ENABLED") == "true"
+                    and native_chart is None):
+                raise muse_handoff.LowchartHandoff(source_id, identity, "LOWCHART_CHART_UNAVAILABLE", og_title)
             stored = publish_bundle(
                 source_id, identity, history, og_title.strip(),
                 og.get("og_image"), source_photo, native_chart,

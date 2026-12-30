@@ -1248,5 +1248,151 @@ class NewNaverSourceIdentityTests(unittest.TestCase):
         self.assertIsNone(store.current["in_flight"])
 
 
+
+class MuseHandoffTests(unittest.TestCase):
+    identity = {"status": "EXACT_ITEM_IDENTIFIED", "url_kind": "coupang_shortlink",
+                "product_id": "12345", "item_id": "54321", "vendor_item_id": "123456"}
+    link = "https://link.coupang.com/a/owner123"
+
+    def official(self):
+        return {**self.identity, "partners_link": self.link, "subid_requested": None}
+
+    def source(self, source_id=95496):
+        return {**deal(source_id), "source_text": "[FM코리아/쿠팡] ☆특가 11,900원\n테스트 상품, 200g, 2개\n📦 특가 바로가기\nhttps://link.coupang.com/a/notowner"}
+
+    def test_access_error_never_queries_history_or_photo_again(self):
+        from pathlib import Path
+        from gh_only.default_deal_automation import enrich_deal
+        from gh_only.naver_muse_handoff import LowchartHandoff
+        for failure in (
+            {"http_status": 403, "status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR"},
+            {"http_status": 429, "status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR"},
+            {"http_status": 404, "status": "LOWCHART_ITEM_PAGE_NOT_FOUND"},
+            {"status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR", "error_type": "TimeoutError"},
+            {"http_status": 200, "status": "LOWCHART_PRODUCT_IMAGE_NOT_FOUND"},
+        ):
+            with self.subTest(failure=failure), \
+                 patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true",
+                     "JIRUM_LOWCHART_403_RETRY_ENABLED": "false"}), \
+                 patch("gh_only.default_deal_automation.lookup_exact_item_photo", return_value=failure) as lookup, \
+                 patch("gh_only.default_deal_automation.fetch_one") as history, \
+                 patch("gh_only.default_deal_automation.download_exact_photo") as photo:
+                with self.assertRaises(LowchartHandoff):
+                    enrich_deal(self.source(), Path("."), resolver=lambda _: self.identity,
+                                history_fetch=history)
+                lookup.assert_called_once()
+                history.assert_not_called()
+                photo.assert_not_called()
+
+    def test_failed_item_logs_real_link_once_and_next_item_publishes(self):
+        import contextlib, io, json, tempfile
+        from pathlib import Path
+        from gh_only.naver_muse_handoff import LowchartHandoff, SKIP_REASON
+        s = state()
+        ingest(s, [self.source(), self.source(95497)])
+        store = ConflictStore(initial=s, conflicts=1)
+        def prepare(current):
+            row = current.read()[0]["pending"][0]
+            if row["id"] == 95496:
+                raise LowchartHandoff(row["id"], self.identity, "LOWCHART_HTTP_403")
+            return {"source_id": row["id"], "product_id": "12346", "item_id": "54322"}
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true"}), \
+             patch("gh_only.naver_blog_jirum.DRAFT_DIR", Path(tmp)), \
+             patch("gh_only.naver_blog_jirum.prepare_next", side_effect=prepare) as prep, \
+             patch("gh_only.coupang_partners_api.create_product_deeplink", return_value=self.official()) as issue, \
+             patch("gh_only.naver_blog_deal_publisher.submit_one", return_value="https://blog.naver.com/mw5114/224472095497") as submit, \
+             patch("gh_only.lowchart_deferred.park_head") as park, \
+             patch("gh_only.naver_daily_quota.can_publish", return_value=True), \
+             patch("gh_only.naver_blog_jirum.time.sleep"), contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(publish_batch(store), 0)
+            issue.assert_called_once()
+            self.assertEqual(prep.call_count, 2)
+            submit.assert_called_once()
+            self.assertEqual(submit.call_args.args[0]["source_id"], 95497)
+            park.assert_not_called()
+            audit = store.current["skipped"]["95496"]
+            self.assertEqual(audit["reason"], SKIP_REASON)
+            receipt = audit["muse_handoff"]
+            self.assertEqual(json.loads((Path(tmp) / "95496/muse_handoff.json").read_text()), receipt)
+            logs = [json.loads(line.split(" ", 1)[1]) for line in out.getvalue().splitlines()
+                    if line.startswith("NAVER_MUSE_DRAFT ")]
+            self.assertEqual(logs, [receipt])
+            self.assertEqual(receipt["status"], "MUSE_DRAFT_READY_NO_POST")
+            self.assertIn(self.link, receipt["body"])
+            self.assertIn("테스트 상품, 200g, 2개", receipt["title"])
+            self.assertIn("[상품 사진 삽입]", receipt["body"])
+            self.assertIn("[가격 그래프 삽입]", receipt["body"])
+            self.assertNotIn("notowner", receipt["body"])
+            self.assertFalse(receipt["automatic_retry"])
+            self.assertFalse(receipt["publish_attempted"])
+        self.assertNotIn("95496", store.current["published"])
+        self.assertIn("95497", store.current["published"])
+        self.assertEqual(store.current["pending"], [])
+        self.assertIsNone(store.current["in_flight"])
+
+    def test_old_deferred_marker_never_calls_provider(self):
+        from gh_only.naver_blog_jirum import prepare_next, scan
+        from gh_only.lowchart_deferred import MARK, KEY
+        from gh_only.naver_muse_handoff import LowchartHandoff
+        s = state()
+        ingest(s, [self.source()])
+        row = s["pending"].pop()
+        row[MARK] = {"phase": "cache", "not_before": 9999999999,
+                     "identity": self.identity, "run_id": "previous"}
+        s[KEY] = [row]
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true",
+                        "JIRUM_LOWCHART_DEFERRED_ENABLED": "false", "COUPANG_PARTNER_LPTAG": "test"}), \
+             patch("gh_only.naver_daily_quota.can_publish", return_value=True), \
+             patch("gh_only.jirum_manual_queue.collect_since", return_value=[]), \
+             patch("gh_only.naver_blog_jirum.make_article") as article, \
+             patch("gh_only.lowchart_deferred.reserve_retry") as reserve, \
+             patch("gh_only.lowchart_deferred.cache_ready") as cache:
+            self.assertTrue(scan(store)["ready"])
+            with self.assertRaises(LowchartHandoff):
+                prepare_next(store)
+            article.assert_not_called()
+            reserve.assert_not_called()
+            cache.assert_not_called()
+            self.assertEqual(store.current[KEY], [])
+
+    def test_api_failure_does_not_use_unissued_or_source_link(self):
+        from gh_only.naver_muse_handoff import LowchartHandoff, build_receipt
+        s = state()
+        ingest(s, [self.source()])
+        exc = LowchartHandoff(95496, self.identity, "LOWCHART_HTTP_403")
+        with patch("gh_only.coupang_partners_api.create_product_deeplink", side_effect=RuntimeError("private")) as issue:
+            receipt = build_receipt(s["pending"][0], exc)
+        issue.assert_called_once()
+        self.assertEqual(receipt["status"], "MUSE_DRAFT_INCOMPLETE_NO_POST")
+        self.assertIsNone(receipt["affiliate_link"])
+        self.assertNotIn("notowner", receipt["body"])
+        self.assertNotIn("private", str(receipt))
+
+    def test_missing_exact_identity_never_issues_link(self):
+        from gh_only.naver_muse_handoff import LowchartHandoff, build_receipt
+        s = state()
+        ingest(s, [self.source()])
+        with patch("gh_only.coupang_partners_api.create_product_deeplink") as issue:
+            receipt = build_receipt(s["pending"][0], LowchartHandoff(95496, {}, "EXACT_ITEM_ID_REQUIRED"))
+        issue.assert_not_called()
+        self.assertEqual(receipt["status"], "MUSE_DRAFT_INCOMPLETE_NO_POST")
+
+    def test_previously_published_same_option_is_not_handed_off(self):
+        from gh_only.naver_muse_handoff import LowchartHandoff
+        from gh_only.naver_blog_jirum import checkpoint_muse_handoff
+        s = state()
+        ingest(s, [self.source()])
+        s["published"]["95490"] = {**self.identity, "url": "https://blog.naver.com/mw5114/1",
+            "at": datetime.now(timezone.utc).isoformat()}
+        store = ConflictStore(initial=s, conflicts=0)
+        with patch("gh_only.coupang_partners_api.create_product_deeplink") as issue:
+            self.assertIsNone(checkpoint_muse_handoff(store, 95496,
+                LowchartHandoff(95496, self.identity, "LOWCHART_HTTP_403")))
+        issue.assert_not_called()
+        self.assertEqual(store.current["skipped"]["95496"]["reason"], "DUPLICATE_PRODUCT_WITHIN_6H")
+
+
 if __name__ == "__main__":
     unittest.main()

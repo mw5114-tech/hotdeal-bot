@@ -20,6 +20,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from gh_only import jirum_manual_queue as old
 from gh_only import lowchart_deferred as retry_queue
+from gh_only import naver_muse_handoff as muse_handoff
 from gh_only.default_deal_automation import enrich_deal, UnresolvedSourceIdentity
 from gh_only.pipeline import fetch_public_html, enrich_posts
 
@@ -353,7 +354,8 @@ def scan(store: Store):
         added, expired = ingest(s, discovered)
         promoted = retry_queue.promote(s, fresh=source_fresh,
             expire_row=lambda state, row: state["skipped"].__setitem__(str(row["id"]), {"reason": "STALE_OR_UNKNOWN_TIMESTAMP", "at": now_utc()}),
-            max_pending=MAX_PENDING) if retry_queue.enabled() else False
+            max_pending=MAX_PENDING, probe=(lambda _row: True) if muse_handoff.enabled() else None
+        ) if retry_queue.enabled() or muse_handoff.enabled() else False
         if archived or added or expired or discovered or promoted:
             try:
                 store.write(s, sha, "state: Naver scan, quarantine stale claim and expire old deals")
@@ -541,9 +543,25 @@ def make_article(source: dict, output: Path, *, tag: str,
         if (str(exc) == "POST_EVIDENCE_NOT_READY"
                 and _photo_unavailable_before_submit(
                     output, source["source_message_id"])):
+            if muse_handoff.enabled():
+                raise muse_handoff.LowchartHandoff(source["source_message_id"],
+                    draft["product_identity"], "LOWCHART_PHOTO_UNAVAILABLE",
+                    draft.get("lowchart_product_title")) from exc
             raise NaverPreSubmitPhotoUnavailable(
                 source["source_message_id"]) from exc
         raise
+    if muse_handoff.enabled() and os.getenv("JIRUM_LOWCHART_CHART_IMAGE_ENABLED") == "true":
+        # When a verified native chart is expected, complete it BEFORE a
+        # publish claim; never let the publisher retry a denied chart.
+        verified_before_link = old.validate_draft(output, source["source_message_id"])
+        chart_identity = verified_before_link.get("chart_identity")
+        if chart_identity:
+            from gh_only.lowchart_shared_bundle import local_verified_chart, prepare_native_chart
+            sid = source["source_message_id"]
+            if (local_verified_chart(chart_identity, output, sid) is None
+                    and prepare_native_chart(draft["product_identity"], output, sid) is None):
+                raise muse_handoff.LowchartHandoff(sid, draft["product_identity"],
+                    "LOWCHART_CHART_UNAVAILABLE", draft.get("lowchart_product_title"))
     # Fail closed: if the API returns an error, never fall back to the
     # synthetic AFFSDP draft. No claim/click occurs until the API link passes.
     apply_official_api_link(draft, source["source_message_id"])
@@ -590,6 +608,9 @@ def prepare_next(store: Store):
     tag = os.environ.get("COUPANG_PARTNER_LPTAG", "")
     if not tag:
         raise RuntimeError("NAVER_OWNER_TAG_MISSING")
+    if muse_handoff.enabled() and source.get(retry_queue.MARK):
+        raise muse_handoff.LowchartHandoff(source["id"],
+            source[retry_queue.MARK]["identity"], "PREVIOUS_LOWCHART_FAILURE")
     if retry_queue.enabled() and source.get(retry_queue.MARK, {}).get("phase") == "retry":
         s = retry_queue.reserve_retry(store, s)
         source = s["pending"][0]
@@ -969,6 +990,8 @@ def publish_one(store: Store, *, with_receipt: bool = False):
     try:
         article = prepare_next(store)
     except NaverPreSubmitPhotoUnavailable:
+        if muse_handoff.enabled():
+            raise
         # Brief second *pre-submit* preparation on this same fresh source.
         # A different public image response may succeed; never retry once
         # the actual Naver submit button may have been touched.
@@ -1074,6 +1097,53 @@ def expire_unclaimed_before_next(store: Store) -> int:
     raise RuntimeError("NAVER_BATCH_EXPIRE_409_EXHAUSTED")
 
 
+def checkpoint_muse_handoff(store: Store, source_id: int, exc) -> dict | None:
+    """Archive the source once, before printing a Muse-consumable receipt.
+
+    Only a known GitHub 409 is rebased. No repeat provider/API call and no
+    publish claim, even when the state write fails or is not yet visible.
+    """
+    receipt = None
+    for attempt in range(5):
+        state, sha = store.read()
+        if (state["in_flight"] is not None or not state["pending"]
+                or state["pending"][0]["id"] != source_id):
+            raise RuntimeError("NAVER_MUSE_HANDOFF_HEAD_CHANGED_NO_POST")
+        row = state["pending"][0]
+        previous = old.recent_product_publication(state["published"], exc.identity)
+        if previous is not None:
+            audit = {"reason": old.DUPLICATE_PRODUCT_REASON, "at": now_utc(),
+                "source_post_url": row.get("source_post_url"),
+                "product_id": exc.identity.get("product_id"), "item_id": exc.identity.get("item_id"),
+                "previous_source_id": previous}
+        else:
+            if receipt is None:
+                receipt = muse_handoff.build_receipt(row, exc)
+            audit = {"reason": muse_handoff.SKIP_REASON, "at": now_utc(),
+                "source_post_url": row.get("source_post_url"), "muse_handoff": receipt}
+        state["pending"].pop(0)
+        state["skipped"][str(source_id)] = audit
+        try:
+            store.write(state, sha, "state: archive unpublished Naver Muse draft; no Lowchart retry")
+            break
+        except NaverStateConflict:
+            if attempt == 4:
+                raise
+            _after_known_conflict(attempt)
+    for _ in range(BATCH_COMMIT_VISIBILITY_READS):
+        observed, _ = store.read()
+        if (observed["skipped"].get(str(source_id)) == audit
+                and observed["in_flight"] is None
+                and not any(p["id"] == source_id for p in observed["pending"])):
+            if audit.get("muse_handoff"):
+                muse_handoff.emit(receipt, DRAFT_DIR / str(source_id))
+                return receipt
+            print("NAVER_DUPLICATE_PRODUCT_SKIPPED source_id=" + str(source_id))
+            return None
+        time.sleep(BATCH_COMMIT_VISIBILITY_SLEEP_SECONDS)
+    raise RuntimeError("NAVER_MUSE_HANDOFF_CHECKPOINT_NOT_VISIBLE_NO_POST")
+
+
 def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
                   rescan=None) -> int:
     """Publish the oldest fresh Telegram deals sequentially and with a hard cap.
@@ -1095,6 +1165,7 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
     }))
     identity_skips = set()
     parked_ids = set()
+    muse_ids = set()
     # Allow bounded pre-submit identity retries without consuming the
     # six-success publication cap. A one-item manual batch is unchanged.
     for _ in range(max_posts * 2 if max_posts > 1 else 1):
@@ -1178,9 +1249,22 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
                 print("NAVER_UNCERTAIN_CHECKPOINT_NOT_VISIBLE_SAFE_STOP")
                 break
             continue
+        except muse_handoff.LowchartHandoff as exc:
+            if exc.source_id != oldest_id:
+                raise RuntimeError("NAVER_MUSE_SOURCE_CHANGED")
+            if checkpoint_muse_handoff(store, oldest_id, exc) is not None:
+                muse_ids.add(oldest_id)
+            identity_skips.add(oldest_id)
+            continue
         except retry_queue.DeferredLowchart as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_DEFERRED_SOURCE_CHANGED")
+            if muse_handoff.enabled():
+                handoff = muse_handoff.LowchartHandoff(oldest_id, exc.identity, "LOWCHART_ACCESS_UNAVAILABLE")
+                if checkpoint_muse_handoff(store, oldest_id, handoff) is not None:
+                    muse_ids.add(oldest_id)
+                identity_skips.add(oldest_id)
+                continue
             retry_queue.park_head(store, exc)
             parked_ids.add(oldest_id)
             continue
@@ -1201,6 +1285,12 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         except NaverPreSubmitPhotoUnavailable as exc:
             if exc.source_id != oldest_id:
                 raise RuntimeError("NAVER_PRE_SUBMIT_PHOTO_SOURCE_CHANGED")
+            if muse_handoff.enabled():
+                handoff = muse_handoff.LowchartHandoff(oldest_id, {}, "LOWCHART_PHOTO_UNAVAILABLE")
+                if checkpoint_muse_handoff(store, oldest_id, handoff) is not None:
+                    muse_ids.add(oldest_id)
+                identity_skips.add(oldest_id)
+                continue
             status = checkpoint_pre_submit_photo_unavailable(
                 store, oldest_id)
             # Deferral is not a publish failure: preserve the fresh item
@@ -1272,6 +1362,8 @@ def publish_batch(store: Store, *, max_posts: int = MAX_BATCH_POSTS,
         "source_ids": published_ids,
         "uncertain_count": len(uncertain_ids),
         "uncertain_source_ids": sorted(uncertain_ids),
+        "muse_draft_count": len(muse_ids),
+        "muse_source_ids": sorted(muse_ids),
         "pending_remaining": len(latest["pending"]),
     }))
     return 0
@@ -1332,6 +1424,8 @@ def main():
     if args.action == "batch":
         expected = int(os.getenv("JIRUM_EXPECTED_SOURCE_ID") or "0")
         return publish_batch(store, rescan=lambda current: scan_with_source_wait(current, expected))
+    if muse_handoff.enabled():
+        return publish_batch(store, max_posts=1)
     from gh_only import naver_daily_quota as quota
     try:
         return publish_one(store)
