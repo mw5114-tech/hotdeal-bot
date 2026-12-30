@@ -3,29 +3,6 @@
   "last_scanned_id": 106682,
   "pending": [
     {
-      "id": 106674,
-      "source_message_id": 106674,
-      "source_post_url": "https://t.me/jirum/106674",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/8Xj5W8E",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 14,660원\n대천김 살짝 구운 곱창김, 14g, 10개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/8Xj5W8E\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 14660,
-      "posted_at_utc": "2026-12-30T06:18:15+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798612321,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "21214584",
-          "item_id": "82843043",
-          "vendor_item_id": "3141224957"
-        },
-        "run_id": "52694525192"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 106677,
       "source_message_id": 106677,
       "source_post_url": "https://t.me/jirum/106677",
@@ -9197,6 +9174,45 @@
     "106671": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T07:02:41.311554+00:00"
+    },
+    "106674": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2026-12-30T07:02:50.802646+00:00",
+      "source_post_url": "https://t.me/jirum/106674",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 106674,
+        "source_post_url": "https://t.me/jirum/106674",
+        "posted_at_utc": "2026-12-30T06:18:15+00:00",
+        "fresh_until_utc": "2026-12-30T07:18:15+00:00",
+        "recorded_at_utc": "2026-12-30T07:02:50.802621+00:00",
+        "run_id": "52699548800",
+        "reason": "PREVIOUS_LOWCHART_FAILURE",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "21214584",
+        "item_id": "82843043",
+        "vendor_item_id": "3141224957",
+        "product_name": "대천김 살짝 구운 곱창김, 14g, 10개",
+        "source_sale_price_krw": 14660,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jTK5d4IIzA",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 대천김 살짝 구운 곱창김, 14g, 10개",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n대천김 살짝 구운 곱창김, 14g, 10개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 14,660원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jTK5d4IIzA",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
     }
   },
   "in_flight": null,
