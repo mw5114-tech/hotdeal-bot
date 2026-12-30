@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106597,
-  "pending": [],
+  "last_scanned_id": 106600,
+  "pending": [
+    {
+      "id": 106596,
+      "source_message_id": 106596,
+      "source_post_url": "https://t.me/jirum/106596",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CXXqKbJ",
+      "title": "가리비 관자살 (냉동), 500g, 1개",
+      "source_text": "[쿠팡] ☆특가 8,990원 (25.0% 할인)\n가리비 관자살 (냉동), 500g, 1개\n📌 가격 현황\n- 정상가: 11,987원\n- 할인: 2,997원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CXXqKbJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 8990,
+      "posted_at_utc": "2026-12-30T01:59:20+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798596367,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "7592026628",
+          "item_id": "20064281327",
+          "vendor_item_id": "87160199243"
+        },
+        "run_id": "52659076446"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -8952,6 +8976,10 @@
     "106578": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-30T02:02:00.686490+00:00"
+    },
+    "106579": {
+      "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
+      "at": "2026-12-30T02:06:19.343835+00:00"
     }
   },
   "in_flight": null,
@@ -8990,29 +9018,6 @@
   },
   "lowchart_deferred": [
     {
-      "id": 106579,
-      "source_message_id": 106579,
-      "source_post_url": "https://t.me/jirum/106579",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/XELYJqq",
-      "title": "CJ씨푸드 한입사각유부초밥, 400g, 1개",
-      "source_text": "[쿠팡] ☆특가 4,190원 (26.0% 할인)\nCJ씨푸드 한입사각유부초밥, 400g, 1개\n📌 가격 현황\n- 정상가: 5,662원\n- 할인: 1,472원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/XELYJqq\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4190,
-      "posted_at_utc": "2026-12-30T01:04:44+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798593481,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "1357080183",
-          "item_id": "2387737238",
-          "vendor_item_id": "70383108958"
-        },
-        "run_id": "52652396408"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
       "id": 106595,
       "source_message_id": 106595,
       "source_post_url": "https://t.me/jirum/106595",
@@ -9032,29 +9037,6 @@
           "vendor_item_id": "95156155559"
         },
         "run_id": "52658540875"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106596,
-      "source_message_id": 106596,
-      "source_post_url": "https://t.me/jirum/106596",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/CXXqKbJ",
-      "title": "가리비 관자살 (냉동), 500g, 1개",
-      "source_text": "[쿠팡] ☆특가 8,990원 (25.0% 할인)\n가리비 관자살 (냉동), 500g, 1개\n📌 가격 현황\n- 정상가: 11,987원\n- 할인: 2,997원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/CXXqKbJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 8990,
-      "posted_at_utc": "2026-12-30T01:59:20+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798596367,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "7592026628",
-          "item_id": "20064281327",
-          "vendor_item_id": "87160199243"
-        },
-        "run_id": "52659076446"
       },
       "photo_prepare_failure_count": 1
     },
