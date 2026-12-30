@@ -146,6 +146,7 @@ def _candidate_routes(current_url, anchors, pid, title, vendor=None):
 def lowchart_candidates(link, title, pid, vendor=None):
     """Bounded public search; no merchant navigation or challenge bypass."""
     from playwright.sync_api import sync_playwright
+    from gh_only.lowchart_pacing import wait_for_slot
     rows, seen = {}, set()
     deadline = time.monotonic() + SEARCH_BUDGET_SECONDS
     incomplete = False
@@ -168,6 +169,7 @@ def lowchart_candidates(link, title, pid, vendor=None):
                     incomplete = True
                     break
                 try:
+                    wait_for_slot()
                     response = page.goto(HOME, wait_until="domcontentloaded", timeout=timeout_ms(8000))
                     if response is None or response.status != 200:
                         if response is not None and response.status in (403,429):
@@ -199,6 +201,7 @@ def lowchart_candidates(link, title, pid, vendor=None):
                     break
                 seen.add(url)
                 try:
+                    wait_for_slot()
                     response = page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms(6000))
                     if response is None or response.status != 200 or route_ids(page.url) != route_ids(url):
                         incomplete = True
