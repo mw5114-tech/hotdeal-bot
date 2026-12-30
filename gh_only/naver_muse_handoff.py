@@ -138,6 +138,23 @@ def emit(receipt, folder):
     # The Actions transcript is the primary downstream handoff. Persist the
     # same record as an artifact even if Muse does not parse JSON logs.
     print(LOG_PREFIX + json.dumps(receipt, ensure_ascii=False), flush=True)
+    # GitHub masks some JSON delimiters in Actions logs. Also emit
+    # plain, line-delimited public fields so Muse need not parse masked JSON.
+    # The exact unmodified Markdown-style title/body remain in the artifact.
+    print("NAVER_MUSE_TEXT_BEGIN source_id=" + str(receipt["source_id"]))
+    for key in ("status", "reason", "product_id", "item_id", "vendor_item_id",
+                "source_post_url", "posted_at_utc", "fresh_until_utc",
+                "source_sale_price_krw", "affiliate_link_status", "affiliate_link"):
+        print("NAVER_MUSE_" + key.upper() + " " + str(receipt[key] if receipt[key] is not None else "UNAVAILABLE"))
+    print("NAVER_MUSE_TITLE_PREFIX 쿠팡🔥핫딜")
+    print("NAVER_MUSE_TITLE_PRODUCT " + receipt["title"].removeprefix("[쿠팡🔥핫딜] "))
+    print("NAVER_MUSE_BODY_BEGIN")
+    print(receipt["body"].replace("[상품 사진 삽입]", "(상품 사진 삽입)")
+                       .replace("[가격 그래프 삽입]", "(가격 그래프 삽입)")
+                       .replace("[정확한 상품명 확인 필요]", "(정확한 상품명 확인 필요)")
+                       .replace("[공식 파트너스 링크 확인 필요]", "(공식 파트너스 링크 확인 필요)"))
+    print("NAVER_MUSE_BODY_END")
+    print("NAVER_MUSE_TEXT_END source_id=" + str(receipt["source_id"]), flush=True)
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "muse_handoff.json").write_text(
         json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -1341,6 +1341,13 @@ class MuseHandoffTests(unittest.TestCase):
             logs = [json.loads(line.split(" ", 1)[1]) for line in out.getvalue().splitlines()
                     if line.startswith("NAVER_MUSE_DRAFT ")]
             self.assertEqual(logs, [receipt])
+            plain = out.getvalue().split("NAVER_MUSE_TEXT_BEGIN", 1)[1].split("NAVER_MUSE_TEXT_END", 1)[0]
+            self.assertIn("NAVER_MUSE_TITLE_PRODUCT 테스트 상품, 200g, 2개", plain)
+            self.assertIn("NAVER_MUSE_AFFILIATE_LINK " + self.link, plain)
+            self.assertIn("NAVER_MUSE_BODY_BEGIN", plain)
+            self.assertIn("(상품 사진 삽입)", plain)
+            self.assertIn("(가격 그래프 삽입)", plain)
+            self.assertIn("NAVER_MUSE_BODY_END", plain)
             self.assertEqual(receipt["status"], "MUSE_DRAFT_READY_NO_POST")
             self.assertIn(self.link, receipt["body"])
             self.assertIn("테스트 상품, 200g, 2개", receipt["title"])
