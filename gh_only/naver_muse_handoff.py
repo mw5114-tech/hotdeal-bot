@@ -26,10 +26,14 @@ def failure_reason(result, *, stage="photo"):
     code = result.get("http_status")
     if type(code) is int and code != 200:
         return "LOWCHART_HTTP_" + str(code)
-    if stage == "photo" and result.get("status") not in (
-        "LOWCHART_EXACT_ITEM_IMAGE", "LOWCHART_CONFIRMED_UNLISTED_200",
-    ):
-        return "LOWCHART_PHOTO_PAGE_UNAVAILABLE"
+    if stage == "photo":
+        status = result.get("status")
+        # An explicit unlisted 200 is also a manual handoff, not an
+        # authorization to fetch fallback media or automatically publish.
+        if status == "LOWCHART_CONFIRMED_UNLISTED_200":
+            return "LOWCHART_CONFIRMED_UNLISTED_200"
+        if status != "LOWCHART_EXACT_ITEM_IMAGE":
+            return "LOWCHART_PHOTO_PAGE_UNAVAILABLE"
     if stage == "history" and result.get("reason") in (
         "HTTP_ERROR", "NETWORK_ERROR", "UNEXPECTED_RESPONSE", "HISTORY_QUERY_ERROR",
     ):

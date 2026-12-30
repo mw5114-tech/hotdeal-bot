@@ -1284,6 +1284,56 @@ class MuseHandoffTests(unittest.TestCase):
                 history.assert_not_called()
                 photo.assert_not_called()
 
+    def test_confirmed_unlisted_200_is_drafted_once_without_submit_or_fallback(self):
+        import contextlib, io, json, tempfile
+        from pathlib import Path
+        from gh_only.naver_muse_handoff import SKIP_REASON
+        s = state()
+        ingest(s, [self.source()])
+        store = ConflictStore(initial=s, conflicts=0)
+        unlisted = {"http_status": 200, "status": "LOWCHART_CONFIRMED_UNLISTED_200",
+                    "og_image": None, "lowchart_title_verified": False}
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch.dict(os.environ, {"NAVER_LOWCHART_MUSE_HANDOFF_ENABLED": "true",
+                         "JIRUM_LOWCHART_403_RETRY_ENABLED": "false",
+                         "JIRUM_LOWCHART_DEFERRED_ENABLED": "false",
+                         "JIRUM_LOWCHART_BUNDLE_ENABLED": "false",
+                         "COUPANG_PARTNER_LPTAG": "test"}), \
+             patch("gh_only.naver_blog_jirum.DRAFT_DIR", Path(tmp)), \
+             patch("gh_only.default_deal_automation.resolve_source", return_value=self.identity), \
+             patch("gh_only.default_deal_automation.lookup_exact_item_photo", return_value=unlisted) as lookup, \
+             patch("gh_only.lowchart_price_reference._fetch_one_once") as history, \
+             patch("gh_only.default_deal_automation.download_exact_photo") as photo, \
+             patch("gh_only.default_deal_automation.lookup_search_product_photo") as fallback, \
+             patch("gh_only.coupang_partners_api.create_product_deeplink", return_value=self.official()) as issue, \
+             patch("gh_only.naver_blog_deal_publisher.submit_one") as submit, \
+             patch("gh_only.lowchart_deferred.park_head") as park, \
+             patch("gh_only.naver_daily_quota.can_publish", return_value=True), \
+             contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(publish_batch(store, max_posts=1), 0)
+            lookup.assert_called_once()
+            issue.assert_called_once()
+            history.assert_not_called()
+            photo.assert_not_called()
+            fallback.assert_not_called()
+            submit.assert_not_called()
+            park.assert_not_called()
+            audit = store.current["skipped"]["95496"]
+            self.assertEqual(audit["reason"], SKIP_REASON)
+            receipt = audit["muse_handoff"]
+            self.assertEqual(receipt["reason"], "LOWCHART_CONFIRMED_UNLISTED_200")
+            self.assertEqual(receipt["status"], "MUSE_DRAFT_READY_NO_POST")
+            self.assertFalse(receipt["publish_attempted"])
+            self.assertFalse(receipt["automatic_retry"])
+            self.assertIn(self.link, receipt["body"])
+            self.assertIn("[상품 사진 삽입]", receipt["body"])
+            self.assertIn("[가격 그래프 삽입]", receipt["body"])
+            self.assertIn("NAVER_MUSE_REASON LOWCHART_CONFIRMED_UNLISTED_200", out.getvalue())
+            self.assertEqual(json.loads((Path(tmp) / "95496/muse_handoff.json").read_text()), receipt)
+        self.assertEqual(store.current["pending"], [])
+        self.assertNotIn("95496", store.current["published"])
+        self.assertIsNone(store.current["in_flight"])
+
     def test_history_access_failure_stops_before_any_more_provider_work(self):
         from pathlib import Path
         from gh_only.default_deal_automation import enrich_deal
