@@ -1,7 +1,31 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106576,
-  "pending": [],
+  "pending": [
+    {
+      "id": 106573,
+      "source_message_id": 106573,
+      "source_post_url": "https://t.me/jirum/106573",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HSYjUeK",
+      "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
+      "source_text": "[쿠팡] ☆특가 7,160원 (20.3% 할인)\n퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필\n📌 가격 현황\n- 정상가: 8,980원\n- 할인: 1,820원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HSYjUeK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 7160,
+      "posted_at_utc": "2026-12-30T00:45:05+00:00",
+      "lowchart_retry": {
+        "phase": "retry",
+        "not_before": 1798591954,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9354349642",
+          "item_id": "27972548084",
+          "vendor_item_id": "94930448028"
+        },
+        "run_id": "52648559860"
+      },
+      "photo_prepare_failure_count": 1
+    }
+  ],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9144,29 +9168,6 @@
           "vendor_item_id": "86387573457"
         },
         "run_id": "52647782295"
-      },
-      "photo_prepare_failure_count": 1
-    },
-    {
-      "id": 106573,
-      "source_message_id": 106573,
-      "source_post_url": "https://t.me/jirum/106573",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/HSYjUeK",
-      "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
-      "source_text": "[쿠팡] ☆특가 7,160원 (20.3% 할인)\n퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필\n📌 가격 현황\n- 정상가: 8,980원\n- 할인: 1,820원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/HSYjUeK\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7160,
-      "posted_at_utc": "2026-12-30T00:45:05+00:00",
-      "lowchart_retry": {
-        "phase": "retry",
-        "not_before": 1798591954,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9354349642",
-          "item_id": "27972548084",
-          "vendor_item_id": "94930448028"
-        },
-        "run_id": "52648559860"
       },
       "photo_prepare_failure_count": 1
     },
