@@ -1,31 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106595,
-  "pending": [
-    {
-      "id": 106595,
-      "source_message_id": 106595,
-      "source_post_url": "https://t.me/jirum/106595",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QCbn3VL",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 9,900원\n한울 매일 아침 든든한 가뿐 고구마560g.1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QCbn3VL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9900,
-      "posted_at_utc": "2026-12-30T01:49:08+00:00",
-      "lowchart_retry": {
-        "phase": "cache",
-        "not_before": 1798595742,
-        "identity": {
-          "status": "EXACT_ITEM_IDENTIFIED",
-          "url_kind": "deal1_product",
-          "product_id": "9474186696",
-          "item_id": "28201872720",
-          "vendor_item_id": "95156155559"
-        },
-        "run_id": "52657707042"
-      },
-      "photo_prepare_failure_count": 1
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -9052,6 +9028,29 @@
           "vendor_item_id": "70383108958"
         },
         "run_id": "52652396408"
+      },
+      "photo_prepare_failure_count": 1
+    },
+    {
+      "id": 106595,
+      "source_message_id": 106595,
+      "source_post_url": "https://t.me/jirum/106595",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/QCbn3VL",
+      "title": "[쿠팡] ☆특가",
+      "source_text": "[쿠팡] ☆특가 9,900원\n한울 매일 아침 든든한 가뿐 고구마560g.1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/QCbn3VL\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 9900,
+      "posted_at_utc": "2026-12-30T01:49:08+00:00",
+      "lowchart_retry": {
+        "phase": "cache",
+        "not_before": 1798596114,
+        "identity": {
+          "status": "EXACT_ITEM_IDENTIFIED",
+          "url_kind": "deal1_product",
+          "product_id": "9474186696",
+          "item_id": "28201872720",
+          "vendor_item_id": "95156155559"
+        },
+        "run_id": "52658540875"
       },
       "photo_prepare_failure_count": 1
     }
