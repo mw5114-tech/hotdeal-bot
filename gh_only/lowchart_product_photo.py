@@ -133,6 +133,16 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
     if remaining:
         return {"status":"LOWCHART_IMAGE_PAGE_REQUEST_ERROR","http_status":403,
                 "retry_after_seconds":remaining,"provider_cooldown":True,"og_image":None}
+    if opener is None:
+        # The price reader may already have fetched this exact page in this
+        # process; reuse it instead of requesting the identical URL again.
+        from gh_only.lowchart_pacing import cached_page, wait_for_slot
+        shared_html = cached_page(pid, iid)
+        if shared_html is not None:
+            return _photo_result_from_html(shared_html, identity,
+                                           telegram_title, url)
+        wait_for_slot()
+    production_fetch = opener is None
     opener = opener or request.build_opener(StopRedirect()).open
     req = request.Request(url, headers={
         "Accept": "text/html", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -163,11 +173,22 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
                 "error_type": type(exc).__name__, "og_image": None}
     if len(content) > MAX_HTML_BYTES:
         return {"status": "LOWCHART_PAGE_TOO_LARGE", "og_image": None}
+    html = content.decode("utf-8", "replace")
+    if production_fetch:
+        # Share this one 200 response with the price reader (same process)
+        # so the identical exact-item URL is not requested a second time.
+        from gh_only.lowchart_pacing import store_page
+        store_page(pid, iid, html)
+    return _photo_result_from_html(html, identity, telegram_title, url)
+
+
+def _photo_result_from_html(html: str, identity: dict, telegram_title: str,
+                            url: str) -> dict:
+    pid, iid = identity.get("product_id"), identity.get("item_id")
     # The historical mean is displayed on this exact same public item page.
     # Reuse the successful 200-response HTML in memory for the price reader:
     # two independent HTTP requests previously caused 200(photo)/403(price).
     # The HTML is NEVER copied into a post, stored in GitHub or logged.
-    html = content.decode("utf-8", "replace")
     # A 200 alone is not a missing-product proof. Accept only explicit
     # visible missing-product text on the exact route, not script strings,
     # generic errors, missing images, or missing IDs by themselves.
