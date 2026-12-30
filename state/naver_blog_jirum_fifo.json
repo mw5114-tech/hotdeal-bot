@@ -3,16 +3,6 @@
   "last_scanned_id": 106862,
   "pending": [
     {
-      "id": 106860,
-      "source_message_id": 106860,
-      "source_post_url": "https://t.me/jirum/106860",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/q7jtVVx",
-      "title": "[어미새/쿠팡] ☆특가",
-      "source_text": "[어미새/쿠팡] ☆특가 17,060원\n비비고 얇은피 진한 고기만두 (냉동), 1.12kg, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/q7jtVVx\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 17060,
-      "posted_at_utc": "2026-12-30T23:17:27+00:00"
-    },
-    {
       "id": 106861,
       "source_message_id": 106861,
       "source_post_url": "https://t.me/jirum/106861",
@@ -4147,6 +4137,12 @@
       "at": "2026-12-30T23:13:06.165377+00:00",
       "product_id": "280608869",
       "item_id": "890782153"
+    },
+    "106860": {
+      "url": "https://blog.naver.com/mw5114/224537613134",
+      "at": "2026-12-30T23:20:06.341773+00:00",
+      "product_id": "9086699899",
+      "item_id": "26708879210"
     }
   },
   "skipped": {
@@ -11918,14 +11914,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106860,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52860597465",
-    "at": "2026-12-30T23:19:20.593697+00:00",
-    "product_id": "9086699899",
-    "item_id": "26708879210"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
