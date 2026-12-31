@@ -147,6 +147,14 @@ class QueuePublisherTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             q.load_package(bad)
 
+    def test_source_key_dedup(self):
+        self.assertEqual(q.source_key("hotdeal-106966-1231"),
+                         q.source_key("hotdeal-106966-0101"))
+        self.assertNotEqual(q.source_key("hotdeal-106966-1231"),
+                            q.source_key("hotdeal-106967-1231"))
+        self.assertEqual(q.source_key("jisung-mbc-daesang-1231"),
+                         "jisung-mbc-daesang-1231")
+
     def test_check_mode_no_state(self):
         self.write_pkg("only.json", {"title": "제목",
                                      "blocks": [{"kind": "text", "text": "본문"}]})
