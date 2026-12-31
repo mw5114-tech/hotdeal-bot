@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106989,
-  "pending": [
-    {
-      "id": 106989,
-      "source_message_id": 106989,
-      "source_post_url": "https://t.me/jirum/106989",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/JKVeRn9",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 15,170원\n풀무원 노엣지피자 토마토&미트콤보 350g 4판\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/JKVeRn9\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15170,
-      "posted_at_utc": "2026-12-31T08:00:55+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4403,6 +4392,12 @@
       "at": "2026-12-31T08:02:12.944971+00:00",
       "product_id": "8222210263",
       "item_id": "23637236052"
+    },
+    "106989": {
+      "url": "https://blog.naver.com/mw5114/224538294187",
+      "at": "2026-12-31T08:03:55.587506+00:00",
+      "product_id": "8176832550",
+      "item_id": "23368185149"
     }
   },
   "skipped": {
@@ -13105,14 +13100,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106989,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52927698205",
-    "at": "2026-12-31T08:02:40.010546+00:00",
-    "product_id": "8176832550",
-    "item_id": "23368185149"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
