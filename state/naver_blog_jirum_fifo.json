@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107111,
-  "pending": [
-    {
-      "id": 107111,
-      "source_message_id": 107111,
-      "source_post_url": "https://t.me/jirum/107111",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Du9vDaS",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 18,100원\n베베브 소근육 발달놀이 종합세트\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Du9vDaS\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 18100,
-      "posted_at_utc": "2026-12-31T15:52:07+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106378": {
       "url": "https://blog.naver.com/mw5114/224535590621",
@@ -5234,6 +5223,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "[쿠팡🔥핫딜] 세이프 천연미네랄 주방세제 오리지널 리필, 1L, 2개",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n세이프 천연미네랄 주방세제 오리지널 리필, 1L, 2개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 7,950원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jV1QyOfbxt",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107111": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2026-12-31T15:53:10.491432+00:00",
+      "source_post_url": "https://t.me/jirum/107111",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107111,
+        "source_post_url": "https://t.me/jirum/107111",
+        "posted_at_utc": "2026-12-31T15:52:07+00:00",
+        "fresh_until_utc": "2026-12-31T16:52:07+00:00",
+        "recorded_at_utc": "2026-12-31T15:53:10.491389+00:00",
+        "run_id": "52994277034",
+        "reason": "LOWCHART_HTTP_403",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "8867028058",
+        "item_id": "25861758650",
+        "vendor_item_id": "92848049066",
+        "product_name": "베베브 소근육 발달놀이 종합세트, 1개, 혼합색상",
+        "product_name_source": "source_link_selected_title",
+        "lowchart_item_url": "https://www.lowchart.com/8867028058-25861758650",
+        "source_identity_hint": {
+          "product_id": "8867028058",
+          "item_id": "25861758650",
+          "vendor_item_id": "92848049066"
+        },
+        "source_sale_price_krw": 18100,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jV1SVPBpbU",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 베베브 소근육 발달놀이 종합세트, 1개, 혼합색상",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n베베브 소근육 발달놀이 종합세트, 1개, 혼합색상\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 18,100원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jV1SVPBpbU",
         "media_to_add": [
           "product_photo",
           "price_graph"
