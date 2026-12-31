@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106993,
-  "pending": [
-    {
-      "id": 106993,
-      "source_message_id": 106993,
-      "source_post_url": "https://t.me/jirum/106993",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/hY62Der",
-      "title": "[어미새/쿠팡] ☆특가",
-      "source_text": "[어미새/쿠팡] ☆특가 4,980원\n에스앤비골든 카레 중간매운맛 220g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/hY62Der\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4980,
-      "posted_at_utc": "2026-12-31T08:07:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4409,6 +4398,12 @@
       "at": "2026-12-31T08:03:55.587506+00:00",
       "product_id": "8176832550",
       "item_id": "23368185149"
+    },
+    "106993": {
+      "url": "https://blog.naver.com/mw5114/224538302237",
+      "at": "2026-12-31T08:10:01.238061+00:00",
+      "product_id": "6568087462",
+      "item_id": "24017216622"
     }
   },
   "skipped": {
@@ -13163,14 +13158,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106993,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52928720539",
-    "at": "2026-12-31T08:08:42.408184+00:00",
-    "product_id": "6568087462",
-    "item_id": "24017216622"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
