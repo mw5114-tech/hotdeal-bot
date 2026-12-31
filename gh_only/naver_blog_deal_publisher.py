@@ -515,15 +515,60 @@ def insert_link_card(page, frame, url: str) -> bool:
         # Do NOT click the empty paragraph: the editor collapses empty
         # paragraphs on click and focus falls back to the hyperlink
         # paragraph above, so typed text would append to that URL.
-        # Type the URL like a user would; SmartEditor fetches OG data
-        # and swaps in the card when Enter follows a bare URL. (Paste
-        # routes double-inserted or never inserted in Actions Chromium.)
-        page.keyboard.type(url, delay=12)
-        page.wait_for_timeout(800)
-        print("NAVER_LINK_CARD_TYPED url_para=" + str(url_paragraph_index()))
-        if card_ok() or wait_card(4):
+        # Paste a native se-oglink component as text/html: SmartEditor
+        # converts its own component markup on paste (typing a bare URL
+        # and Enter did NOT convert in Actions Chromium, 2026-12-31).
+        meta = frame.evaluate("""() => {
+            const titleEl = document.querySelector(
+                '.se-documentTitle .se-text-paragraph, '
+                + '.se-section-documentTitle .se-text-paragraph');
+            const img = document.querySelector(
+                '.se-component.se-image img');
+            return {title: titleEl ? titleEl.innerText.trim() : '',
+                    thumb: img ? img.src : ''};
+        }""")
+        title = (meta.get("title") or "쿠팡 상품정보").replace(
+            "[쿠팡🔥핫딜]", "").strip()
+        thumb = meta.get("thumb") or ""
+        import html as _html
+        esc = _html.escape
+        thumb_html = (
+            f'<a href="{esc(url, quote=True)}" '
+            f'class="se-oglink-thumbnail" target="_blank">'
+            f'<img src="{esc(thumb, quote=True)}" '
+            f'class="se-oglink-thumbnail-resource" alt=""></a>'
+        ) if thumb else ""
+        markup = (
+            '<div class="se-component se-oglink se-l-default">'
+            '<div class="se-component-content">'
+            '<div class="se-section se-section-oglink se-l-default">'
+            + thumb_html +
+            f'<a href="{esc(url, quote=True)}" class="se-oglink-info" '
+            'target="_blank"><div class="se-oglink-info-container">'
+            f'<strong class="se-oglink-title">{esc(title)}</strong>'
+            '<p class="se-oglink-summary">COUPANG</p>'
+            '<p class="se-oglink-url">link.coupang.com</p>'
+            '</div></a></div></div></div>'
+        )
+        try:
+            frame.evaluate("""async ({markup, plain}) => {
+                await navigator.clipboard.write([new ClipboardItem({
+                  'text/html': new Blob([markup], {type: 'text/html'}),
+                  'text/plain': new Blob([plain], {type: 'text/plain'})
+                })]);
+            }""", {"markup": markup, "plain": url})
+            page.keyboard.press("ControlOrMeta+V")
+            page.wait_for_timeout(1200)
+            print("NAVER_LINK_CARD_HTML_PASTE done thumb=" + str(bool(thumb)))
+        except Exception as exc:
+            print("NAVER_LINK_CARD_HTML_PASTE failed=" + type(exc).__name__)
+        if card_ok() or wait_card(10):
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
+        # Fallback: type the URL and Enter (may convert on some builds).
+        if url_paragraph_index() is None:
+            page.keyboard.type(url, delay=12)
+            page.wait_for_timeout(800)
         idx = url_paragraph_index()
         if idx is not None:
             paras = frame.locator(".se-section-text .se-text-paragraph")
@@ -531,7 +576,7 @@ def insert_link_card(page, frame, url: str) -> bool:
             page.keyboard.press("End")
             page.keyboard.press("Enter")
             print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-            if wait_card(36):
+            if wait_card(20):
                 print("NAVER_LINK_CARD_INSERTED ok=True")
                 return True
         # No card: remove every extra link.coupang paragraph beyond the
