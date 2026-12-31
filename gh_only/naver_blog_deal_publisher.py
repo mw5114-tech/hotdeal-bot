@@ -467,11 +467,37 @@ def _insert_clean_standalone_url(page, frame, url: str) -> bool:
 def insert_link_card(page, frame, url: str) -> bool:
     """Best-effort Coupang product box (SmartEditor OG link card).
 
-    Pasting a bare URL into its own empty paragraph makes SmartEditor
-    build a native se-oglink card (thumbnail + title + domain) pointing at
-    the URL. Any failure removes the pasted URL paragraph again so the
-    post keeps the previous hyperlink-only format; never blocks publish.
+    SmartEditor turns a bare URL alone in a paragraph into a native
+    se-oglink card (thumbnail + title + domain) once Enter follows it.
+    The async Clipboard API is unreliable in the Actions browser (no
+    clipboard permission on the main path), so deliver the URL three
+    ways, cheapest first: synthetic paste event with a DataTransfer,
+    real clipboard paste, then plain typing. Any failure removes the
+    URL paragraph again so the post keeps the hyperlink-only format;
+    never blocks publish.
     """
+    def card_ok():
+        card = frame.locator(".se-module-oglink, .se-oglink, [class*='oglink']")
+        if not card.count():
+            return False
+        hrefs = card.first.locator("a[href]").evaluate_all(
+            "els => els.map(e => e.getAttribute('href'))")
+        return any(h and (h == url or "link.coupang.com" in h) for h in hrefs)
+
+    def wait_card(rounds):
+        for _ in range(rounds):
+            page.wait_for_timeout(500)
+            if card_ok():
+                return True
+        return False
+
+    def url_paragraph_index():
+        paras = frame.locator(".se-section-text .se-text-paragraph")
+        for i, text in enumerate(paras.all_inner_texts()):
+            if text.strip() == url:
+                return i
+        return None
+
     try:
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
@@ -480,37 +506,73 @@ def insert_link_card(page, frame, url: str) -> bool:
         if not last_para.count() or last_para.inner_text().strip():
             print("NAVER_LINK_CARD_SKIPPED no_empty_paragraph")
             return False
-        frame.evaluate("""async (url) => {
-            await navigator.clipboard.write([new ClipboardItem({
-              'text/plain': new Blob([url], {type: 'text/plain'})
-            })]);
+        last_para.click(timeout=4000)
+        # 1) Synthetic paste: no clipboard permission needed. SmartEditor
+        #    reads clipboardData from the paste event itself.
+        pasted = frame.evaluate("""(url) => {
+            const target = document.activeElement;
+            if (!target) return 'no_active_element';
+            const dt = new DataTransfer();
+            dt.setData('text/plain', url);
+            const ev = new ClipboardEvent('paste', {
+                bubbles: true, cancelable: true, clipboardData: dt});
+            target.dispatchEvent(ev);
+            return ev.defaultPrevented ? 'handled' : 'dispatched';
         }""", url)
-        page.keyboard.press("ControlOrMeta+V")
-        card = frame.locator(".se-module-oglink, .se-oglink, [class*='oglink']")
-        for _ in range(16):
+        print("NAVER_LINK_CARD_SYNTHETIC_PASTE " + str(pasted))
+        page.wait_for_timeout(700)
+        if url_paragraph_index() is None and not card_ok():
+            # 2) Real clipboard paste (permission granted on both paths).
+            try:
+                frame.evaluate("""async (url) => {
+                    await navigator.clipboard.write([new ClipboardItem({
+                      'text/plain': new Blob([url], {type: 'text/plain'})
+                    })]);
+                }""", url)
+                page.keyboard.press("ControlOrMeta+V")
+                page.wait_for_timeout(700)
+                print("NAVER_LINK_CARD_CLIPBOARD_PASTE done")
+            except Exception as exc:
+                print("NAVER_LINK_CARD_CLIPBOARD_PASTE failed="
+                      + type(exc).__name__)
+        if url_paragraph_index() is None and not card_ok():
+            # 3) Plain typing into the empty paragraph.
+            last_para = frame.locator(
+                ".se-section-text .se-text-paragraph").last
+            last_para.click(timeout=4000)
+            page.keyboard.type(url, delay=8)
             page.wait_for_timeout(500)
-            if card.count():
-                hrefs = card.first.locator("a[href]").evaluate_all(
-                    "els => els.map(e => e.getAttribute('href'))")
-                ok = any(h and (h == url or "link.coupang.com" in h)
-                         for h in hrefs)
-                print("NAVER_LINK_CARD_INSERTED ok=" + str(ok))
-                return bool(ok)
-        # No card appeared: remove the pasted URL paragraph (scoped to the
+            print("NAVER_LINK_CARD_TYPED done")
+        if card_ok() or wait_card(4):
+            print("NAVER_LINK_CARD_INSERTED ok=True")
+            return True
+        # URL is sitting as text: Enter right after it is what makes
+        # SmartEditor fetch the OG data and swap in the card.
+        idx = url_paragraph_index()
+        if idx is not None:
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            paras.nth(idx).click(timeout=4000)
+            page.keyboard.press("End")
+            page.keyboard.press("Enter")
+            print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
+            if wait_card(20):
+                print("NAVER_LINK_CARD_INSERTED ok=True")
+                return True
+        # No card appeared: remove the URL paragraph (scoped to the
         # paragraph whose exact text is the URL) and keep the old format.
-        paras = frame.locator(".se-section-text .se-text-paragraph")
-        for i, text in enumerate(paras.all_inner_texts()):
-            if text.strip() == url:
-                paras.nth(i).click(timeout=4000)
-                page.keyboard.press("Home")
-                page.keyboard.press("Shift+End")
-                page.keyboard.press("Backspace")
-                page.wait_for_timeout(400)
-                break
+        idx = url_paragraph_index()
+        if idx is not None:
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            paras.nth(idx).click(timeout=4000)
+            page.keyboard.press("Home")
+            page.keyboard.press("Shift+End")
+            page.keyboard.press("Backspace")
+            page.wait_for_timeout(400)
         print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
         return False
     except Exception as exc:
-        print("NAVER_LINK_CARD_FALLBACK error=" + type(exc).__name__)
+        print("NAVER_LINK_CARD_FALLBACK error=" + type(exc).__name__
+              + " detail=" + str(exc)[:160].replace(chr(10), " "))
         return False
 
 
@@ -794,6 +856,9 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
         browser = playwright.chromium.launch(headless=True)
         try:
             context = browser.new_context(storage_state=state, locale="ko-KR")
+            context.grant_permissions(
+                ["clipboard-read", "clipboard-write"],
+                origin="https://blog.naver.com")
             # Preserve Lowchart's actual Korean price-history graph, not a
             # synthetic flat summary. Capture only the exact verified item.
             from gh_only.lowchart_chart_capture import capture_chart_image
