@@ -509,6 +509,12 @@ def insert_link_card(page, frame, url: str) -> bool:
                 if text.strip() == url]
 
     baseline = None
+    baseline_sub = None
+
+    def coupang_paragraph_indexes():
+        paras = frame.locator(".se-section-text .se-text-paragraph")
+        return [i for i, text in enumerate(paras.all_inner_texts())
+                if "link.coupang.com" in text]
 
     def extra_url_paragraph():
         indexes = url_paragraph_indexes()
@@ -517,20 +523,41 @@ def insert_link_card(page, frame, url: str) -> bool:
     def cleanup_extra():
         """Delete typed URL paragraphs beyond the baseline count.
 
-        Only exact-URL paragraphs are touched and the first
-        `baseline` of them (the original hyperlink) are never
-        deleted, so the hyperlink-only format always survives.
-        Best effort: failures here are swallowed by the caller.
+        The typed paragraph can survive conversion in truncated
+        form (2026-12-31, 106923: visible text missing the last
+        character, href intact), so match any paragraph containing
+        link.coupang.com, not only exact-URL ones. The first
+        `baseline_sub` such paragraphs (the original hyperlink)
+        are never deleted. Deletion is char-by-char from the end
+        after verifying the cursor really is in the target
+        paragraph, so a failed selection can never eat the
+        original hyperlink instead.
         """
         for _ in range(4):
-            indexes = url_paragraph_indexes()
-            if len(indexes) <= baseline:
+            indexes = coupang_paragraph_indexes()
+            if len(indexes) <= baseline_sub:
                 return
+            target = indexes[-1]
             paras = frame.locator(".se-section-text .se-text-paragraph")
-            paras.nth(indexes[-1]).click(timeout=4000)
-            page.keyboard.press("Home")
-            page.keyboard.press("Shift+End")
-            page.keyboard.press("Backspace")
+            text = paras.nth(target).inner_text().strip()
+            paras.nth(target).click(timeout=4000)
+            page.keyboard.press("End")
+            cursor_para = frame.evaluate("""() => {
+                const sel = window.getSelection();
+                if (!sel || !sel.anchorNode) return -1;
+                const el = sel.anchorNode.nodeType === 1
+                    ? sel.anchorNode : sel.anchorNode.parentElement;
+                const para = el && el.closest('.se-text-paragraph');
+                if (!para) return -1;
+                return [...document.querySelectorAll(
+                    '.se-section-text .se-text-paragraph')].indexOf(para);
+            }""")
+            if cursor_para != target:
+                print("NAVER_LINK_CARD_CLEANUP_SKIPPED cursor="
+                      + str(cursor_para) + " target=" + str(target))
+                return
+            for _ in range(len(text) + 1):
+                page.keyboard.press("Backspace")
             page.wait_for_timeout(400)
 
     def wait_card(rounds):
@@ -548,6 +575,7 @@ def insert_link_card(page, frame, url: str) -> bool:
         # Baseline inside the try: if the editor frame is not
         # readable we skip the card before typing anything.
         baseline = len(url_paragraph_indexes())
+        baseline_sub = len(coupang_paragraph_indexes())
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
         page.wait_for_timeout(500)
@@ -559,6 +587,18 @@ def insert_link_card(page, frame, url: str) -> bool:
         # the hyperlink paragraph above and typing would append there.
         page.keyboard.type(url, delay=12)
         page.wait_for_timeout(800)
+        # The editor can eat the last typed character when it
+        # linkifies/converts mid-typing; repair a truncated typed
+        # paragraph before triggering conversion.
+        typed_indexes = coupang_paragraph_indexes()
+        if len(typed_indexes) > baseline_sub:
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            typed_text = paras.nth(typed_indexes[-1]).inner_text().strip()
+            if typed_text != url and url.startswith(typed_text):
+                page.keyboard.type(url[len(typed_text):], delay=12)
+                page.wait_for_timeout(500)
+                print("NAVER_LINK_CARD_TYPED_REPAIRED from="
+                      + str(len(typed_text)))
         print("NAVER_LINK_CARD_TYPED url_para="
               + str(extra_url_paragraph()))
         converted = wait_card(8)
@@ -586,7 +626,7 @@ def insert_link_card(page, frame, url: str) -> bool:
         # Never raise into the publish flow; try to leave the
         # hyperlink-only format behind before giving up.
         try:
-            if baseline is not None:
+            if baseline_sub is not None:
                 cleanup_extra()
         except Exception:
             pass
@@ -760,7 +800,7 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
             p for p in frame.locator(
                 ".se-section-text .se-text-paragraph"
             ).all_inner_texts()
-            if "link.coupang.com" in p and p.strip() == article["link"]
+            if "link.coupang.com" in p
         ]) == 1,
         "closing_note": any(
             x.get("kind") == "note" and x["text"] in section
