@@ -820,8 +820,13 @@ def verify_layout(article, observed, *, strict_bold=True):
                 actual.append(("text",text))
         else:
             raise RuntimeError("ISSUE_EDITOR_UNKNOWN_COMPONENT")
-    if actual != expected_layout(article):
-        raise RuntimeError("ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
+    expected = expected_layout(article)
+    if actual != expected:
+        # A link_card the editor dropped entirely is the accepted
+        # hyperlink-only fallback, not a layout failure.
+        without_card = [row for row in expected if row[0] != "link_card"]
+        if actual != without_card:
+            raise RuntimeError("ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
     wanted_links = {r["href"] for b in article["blocks"] if b["kind"]=="text"
                     for r in b["runs"] if r.get("href")}
     # A rendered OG card links to href; the fallback bare-URL paragraph is
