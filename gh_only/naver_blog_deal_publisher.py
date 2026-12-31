@@ -491,12 +491,18 @@ def insert_link_card(page, frame, url: str) -> bool:
                 return True
         return False
 
-    def url_paragraph_index():
+    def url_paragraph_indexes():
         paras = frame.locator(".se-section-text .se-text-paragraph")
-        for i, text in enumerate(paras.all_inner_texts()):
-            if text.strip() == url:
-                return i
-        return None
+        return [i for i, text in enumerate(paras.all_inner_texts())
+                if text.strip() == url]
+
+    # The standalone hyperlink paragraph above already has the URL as its
+    # exact text; only a SECOND such paragraph is the card attempt.
+    baseline = len(url_paragraph_indexes())
+
+    def url_paragraph_index():
+        indexes = url_paragraph_indexes()
+        return indexes[-1] if len(indexes) > baseline else None
 
     try:
         page.keyboard.press("Enter")
@@ -555,7 +561,7 @@ def insert_link_card(page, frame, url: str) -> bool:
             page.keyboard.press("End")
             page.keyboard.press("Enter")
             print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-            if wait_card(20):
+            if wait_card(36):
                 print("NAVER_LINK_CARD_INSERTED ok=True")
                 return True
         # No card appeared: remove the URL paragraph (scoped to the
