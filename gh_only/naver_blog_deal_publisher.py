@@ -512,7 +512,9 @@ def insert_link_card(page, frame, url: str) -> bool:
         if not last_para.count() or last_para.inner_text().strip():
             print("NAVER_LINK_CARD_SKIPPED no_empty_paragraph")
             return False
-        last_para.click(timeout=4000)
+        # Do NOT click the empty paragraph: the editor collapses empty
+        # paragraphs on click and focus falls back to the hyperlink
+        # paragraph above, so typed text would append to that URL.
         # 1) Synthetic paste: no clipboard permission needed. SmartEditor
         #    reads clipboardData from the paste event itself.
         pasted = frame.evaluate("""(url) => {
@@ -543,9 +545,6 @@ def insert_link_card(page, frame, url: str) -> bool:
                       + type(exc).__name__)
         if url_paragraph_index() is None and not card_ok():
             # 3) Plain typing into the empty paragraph.
-            last_para = frame.locator(
-                ".se-section-text .se-text-paragraph").last
-            last_para.click(timeout=4000)
             page.keyboard.type(url, delay=8)
             page.wait_for_timeout(500)
             print("NAVER_LINK_CARD_TYPED done")
@@ -574,6 +573,10 @@ def insert_link_card(page, frame, url: str) -> bool:
             page.keyboard.press("Shift+End")
             page.keyboard.press("Backspace")
             page.wait_for_timeout(400)
+        tail = frame.locator(
+            ".se-section-text .se-text-paragraph").all_inner_texts()[-4:]
+        print("NAVER_LINK_CARD_DIAG tail=" + str([
+            (len(t.strip()), t.strip() == url, url in t) for t in tail]))
         print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
         return False
     except Exception as exc:
