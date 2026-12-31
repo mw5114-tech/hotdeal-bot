@@ -451,3 +451,90 @@ class BrowserFixtureTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
+
+class LinkCardPublishSafetyTests(unittest.TestCase):
+    HREF = "https://link.coupang.com/a/abc123"
+
+    def article(self):
+        return {"title": "핫딜", "author": m.AUTHOR, "blocks": [
+            {"kind": "text", "text": "본문",
+             "runs": [{"text": "본문"}]},
+            {"kind": "text", "text": self.HREF,
+             "runs": [{"text": self.HREF, "href": self.HREF}]},
+            {"kind": "link_card", "href": self.HREF},
+        ]}
+
+    def test_duplicate_typed_url_tolerated(self):
+        # Card rendered + typed URL paragraph left behind (duplicate
+        # accepted per kim 2026-12-31) must not block the publish.
+        observed = [
+            {"kind": "text", "text": "본문\n" + self.HREF,
+             "links": [self.HREF], "bold": []},
+            {"kind": "text", "text": self.HREF,
+             "links": [self.HREF], "bold": []},
+            {"kind": "link_card", "text": "", "links": [self.HREF]},
+        ]
+        m.verify_layout(self.article(), observed)
+
+    def test_truncated_typed_url_tolerated(self):
+        observed = [
+            {"kind": "text",
+             "text": "본문\n" + self.HREF + "\n" + self.HREF[:-1],
+             "links": [self.HREF], "bold": []},
+            {"kind": "link_card", "text": "", "links": [self.HREF]},
+        ]
+        m.verify_layout(self.article(), observed)
+
+    def test_card_dropped_tolerated(self):
+        observed = [
+            {"kind": "text", "text": "본문\n" + self.HREF,
+             "links": [self.HREF], "bold": []},
+        ]
+        m.verify_layout(self.article(), observed)
+
+    def test_insert_link_card_never_raises(self):
+        try:
+            from gh_only.naver_blog_deal_publisher import (
+                insert_link_card)
+        except ModuleNotFoundError:
+            self.skipTest("publisher deps unavailable locally")
+
+        class Boom:
+            def press(self, *a, **k):
+                raise RuntimeError("keyboard gone")
+
+            def type(self, *a, **k):
+                raise RuntimeError("keyboard gone")
+
+        class Page:
+            keyboard = Boom()
+
+            def wait_for_timeout(self, ms):
+                pass
+
+        class Locator:
+            def all_inner_texts(self):
+                return [LinkCardPublishSafetyTests.HREF]
+
+            @property
+            def last(self):
+                return self
+
+            def count(self):
+                return 1
+
+            def inner_text(self):
+                return ""
+
+        class Frame:
+            def locator(self, sel):
+                return Locator()
+
+            def evaluate(self, js, arg=None):
+                if "se-oglink" in js or "oglink" in js:
+                    return {"cards": 0, "hrefs": []}
+                return [0, 1]
+
+        self.assertFalse(
+            insert_link_card(Page(), Frame(), self.HREF))
