@@ -467,42 +467,58 @@ def _insert_clean_standalone_url(page, frame, url: str) -> bool:
 def insert_link_card(page, frame, url: str) -> bool:
     """Best-effort Coupang product box (SmartEditor OG link card).
 
-    SmartEditor turns a bare URL alone in a paragraph into a native
-    se-oglink card (thumbnail + title + domain) once Enter follows it.
-    The async Clipboard API is unreliable in the Actions browser (no
-    clipboard permission on the main path), so deliver the URL three
-    ways, cheapest first: synthetic paste event with a DataTransfer,
-    real clipboard paste, then plain typing. Any failure removes the
-    URL paragraph again so the post keeps the hyperlink-only format;
-    never blocks publish.
+    Verified 2026-12-31 on published posts: typing the bare partner
+    URL in its own paragraph + Enter DOES convert to a native
+    se-oglink card (106915 queue, 106923 main), but conversion is
+    async and slower than the old 18s detection window, so those
+    runs logged FALLBACK while the card still landed in the post.
+    Direct DOM injection of se-oglink markup (106916, 106931) is
+    dropped by the editor serializer and never publishes. So: type
+    the URL, trigger with Enter, wait up to ~40s, and treat the URL
+    paragraph disappearing as conversion too. On failure remove the
+    extra URL paragraph; never blocks publish.
     """
-    def card_ok():
-        card = frame.locator(".se-module-oglink, .se-oglink, [class*='oglink']")
-        if not card.count():
-            return False
-        hrefs = card.first.locator("a[href]").evaluate_all(
-            "els => els.map(e => e.getAttribute('href'))")
-        return any(h and (h == url or "link.coupang.com" in h) for h in hrefs)
+    def card_state():
+        try:
+            return frame.evaluate("""() => {
+                const anchors = [...document.querySelectorAll(
+                    '.se-module-oglink a[href], .se-oglink a[href]')];
+                return {
+                    cards: document.querySelectorAll(
+                        '.se-component.se-oglink').length,
+                    hrefs: anchors.map(a => a.getAttribute('href')),
+                };
+            }""")
+        except Exception:
+            return {"cards": 0, "hrefs": []}
 
-    def wait_card(rounds):
-        for _ in range(rounds):
-            page.wait_for_timeout(500)
-            if card_ok():
-                return True
-        return False
+    def card_ok():
+        state = card_state()
+        return state["cards"] > 0 and any(
+            h and (h == url or "link.coupang.com" in h)
+            for h in state["hrefs"])
 
     def url_paragraph_indexes():
         paras = frame.locator(".se-section-text .se-text-paragraph")
         return [i for i, text in enumerate(paras.all_inner_texts())
                 if text.strip() == url]
 
-    # The standalone hyperlink paragraph above already has the URL as its
-    # exact text; only a SECOND such paragraph is the card attempt.
     baseline = len(url_paragraph_indexes())
 
-    def url_paragraph_index():
+    def extra_url_paragraph():
         indexes = url_paragraph_indexes()
         return indexes[-1] if len(indexes) > baseline else None
+
+    def wait_card(rounds):
+        for _ in range(rounds):
+            page.wait_for_timeout(500)
+            if card_ok():
+                return True
+            # Typed URL paragraph vanished: editor swapped it for
+            # the card component even if hrefs are not readable yet.
+            if extra_url_paragraph() is None and card_state()["cards"]:
+                return True
+        return False
 
     try:
         page.keyboard.press("Enter")
@@ -512,76 +528,46 @@ def insert_link_card(page, frame, url: str) -> bool:
         if not last_para.count() or last_para.inner_text().strip():
             print("NAVER_LINK_CARD_SKIPPED no_empty_paragraph")
             return False
-        # SmartEditor never converted a bare coupang URL into an OG
-        # card in Actions Chromium (paste, typing+Enter all failed,
-        # 2026-12-31; its OG fetcher likely cannot read the shortlink).
-        # Inject the native se-oglink component DOM directly after the
-        # last text component, with title/thumbnail read from the
-        # editor itself. If the serializer drops it, the post simply
-        # keeps the hyperlink-only format.
-        meta = frame.evaluate("""() => {
-            const titleEl = document.querySelector(
-                '.se-documentTitle .se-text-paragraph, '
-                + '.se-section-documentTitle .se-text-paragraph');
-            const img = document.querySelector(
-                '.se-component.se-image img');
-            return {title: titleEl ? titleEl.innerText.trim() : '',
-                    thumb: img ? img.src : ''};
-        }""")
-        title = (meta.get("title") or "쿠팡 상품정보").replace(
-            "[쿠팡🔥핫딜]", "").strip()
-        thumb = meta.get("thumb") or ""
-        import html as _html
-        esc = _html.escape
-        thumb_html = (
-            f'<a href="{esc(url, quote=True)}" '
-            f'class="se-oglink-thumbnail" target="_blank">'
-            f'<img src="{esc(thumb, quote=True)}" '
-            f'class="se-oglink-thumbnail-resource" alt=""></a>'
-        ) if thumb else ""
-        markup = (
-            '<div class="se-component se-oglink se-l-default">'
-            '<div class="se-component-content">'
-            '<div class="se-section se-section-oglink se-l-default">'
-            + thumb_html +
-            f'<a href="{esc(url, quote=True)}" class="se-oglink-info" '
-            'target="_blank"><div class="se-oglink-info-container">'
-            f'<strong class="se-oglink-title">{esc(title)}</strong>'
-            '<p class="se-oglink-summary">COUPANG</p>'
-            '<p class="se-oglink-url">link.coupang.com</p>'
-            '</div></a></div></div></div>'
-        )
-        inserted = frame.evaluate("""(markup) => {
-            const comps = [...document.querySelectorAll('.se-component')]
-                .filter(e => !e.classList.contains('se-documentTitle'));
-            const last = comps[comps.length - 1];
-            if (!last) return false;
-            last.insertAdjacentHTML('afterend', markup);
-            return true;
-        }""", markup)
+        # Do NOT click the empty paragraph: focus collapses back to
+        # the hyperlink paragraph above and typing would append there.
+        page.keyboard.type(url, delay=12)
         page.wait_for_timeout(800)
-        diag = frame.evaluate("""() => ({
-            oglink: document.querySelectorAll('.se-oglink').length,
-            globals: Object.keys(window).filter(
-                k => /smart|editor/i.test(k)).slice(0, 12)})""")
-        print("NAVER_LINK_CARD_DOM_INSERT inserted=" + str(inserted)
-              + " thumb=" + str(bool(thumb)) + " diag=" + str(diag))
-        if inserted and card_ok():
+        print("NAVER_LINK_CARD_TYPED url_para="
+              + str(extra_url_paragraph()))
+        if wait_card(8):
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
-        print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
-        return False
-        tail = frame.locator(
-            ".se-section-text .se-text-paragraph").all_inner_texts()[-4:]
-        print("NAVER_LINK_CARD_DIAG tail=" + str([
-            (len(t.strip()), t.strip() == url, url in t) for t in tail]))
+        idx = extra_url_paragraph()
+        if idx is not None:
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            paras.nth(idx).click(timeout=4000)
+            page.keyboard.press("End")
+            page.keyboard.press("Enter")
+            print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
+            if wait_card(80):
+                print("NAVER_LINK_CARD_INSERTED ok=True")
+                return True
+        print("NAVER_LINK_CARD_DIAG state=" + str(card_state()))
+        # No card: remove extra URL paragraphs beyond the original
+        # hyperlink one, keep the old format.
+        for _ in range(4):
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            texts = paras.all_inner_texts()
+            extra = [i for i, t in enumerate(texts)
+                     if "link.coupang.com" in t]
+            if len(extra) <= baseline:
+                break
+            paras.nth(extra[-1]).click(timeout=4000)
+            page.keyboard.press("Home")
+            page.keyboard.press("Shift+End")
+            page.keyboard.press("Backspace")
+            page.wait_for_timeout(400)
         print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
         return False
     except Exception as exc:
         print("NAVER_LINK_CARD_FALLBACK error=" + type(exc).__name__
               + " detail=" + str(exc)[:160].replace(chr(10), " "))
         return False
-
 
 def _diagnose_link_toolbar(page, frame, url: str):
     candidates = frame.locator("button").evaluate_all(
