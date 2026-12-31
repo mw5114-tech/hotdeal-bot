@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "yoojaesuk-sbs-daesang-1231",
-    "run_id": "52869117121",
-    "claimed_at": "2026-12-31T00:19:30.251413+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -400,6 +396,11 @@
       "id": "hotdeal-106871-1231",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224537670531"
+    },
+    {
+      "id": "yoojaesuk-sbs-daesang-1231",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224537671756"
     }
   ]
 }
