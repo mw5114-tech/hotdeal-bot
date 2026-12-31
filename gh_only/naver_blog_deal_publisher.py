@@ -560,8 +560,12 @@ def insert_link_card(page, frame, url: str) -> bool:
             return true;
         }""", markup)
         page.wait_for_timeout(800)
+        diag = frame.evaluate("""() => ({
+            oglink: document.querySelectorAll('.se-oglink').length,
+            globals: Object.keys(window).filter(
+                k => /smart|editor/i.test(k)).slice(0, 12)})""")
         print("NAVER_LINK_CARD_DOM_INSERT inserted=" + str(inserted)
-              + " thumb=" + str(bool(thumb)))
+              + " thumb=" + str(bool(thumb)) + " diag=" + str(diag))
         if inserted and card_ok():
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
