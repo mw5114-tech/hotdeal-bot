@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106922,
+  "last_scanned_id": 106923,
   "pending": [
-    {
-      "id": 106921,
-      "source_message_id": 106921,
-      "source_post_url": "https://t.me/jirum/106921",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/YBdZ7te",
-      "title": "오뚜기 고소한 참기름, 320ml, 2개",
-      "source_text": "[쿠팡] 👍대박 9,980원 (35.9% 할인)\n오뚜기 고소한 참기름, 320ml, 2개\n📌 가격 현황\n- 정상가: 15,570원\n- 할인: 5,590원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/YBdZ7te\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9980,
-      "posted_at_utc": "2026-12-31T02:53:49+00:00"
-    },
     {
       "id": 106922,
       "source_message_id": 106922,
@@ -21,6 +11,16 @@
       "source_text": "[쿠팡] 👍대박 8,230원 (31.4% 할인)\n질러 클래식 육포, 30g, 5개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 3,770원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/U3xL3di\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "sale_price_krw": 8230,
       "posted_at_utc": "2026-12-31T02:55:44+00:00"
+    },
+    {
+      "id": 106923,
+      "source_message_id": 106923,
+      "source_post_url": "https://t.me/jirum/106923",
+      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/qSabk83",
+      "title": "[FM코리아/쿠팡] ☆특가",
+      "source_text": "[FM코리아/쿠팡] ☆특가 13,200원\n태양의식후비법W차 500ml x 24개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/qSabk83\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "sale_price_krw": 13200,
+      "posted_at_utc": "2026-12-31T02:57:26+00:00"
     }
   ],
   "published": {
@@ -12509,16 +12509,16 @@
           "6시간 동일 상품 중복 및 발행 여부 확인"
         ]
       }
+    },
+    "106921": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "52889951201",
+      "claimed_at": "2026-12-31T02:56:15.577713+00:00",
+      "source_post_url": "https://t.me/jirum/106921",
+      "at": "2026-12-31T02:58:49.220169+00:00"
     }
   },
-  "in_flight": {
-    "id": 106921,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52889951201",
-    "at": "2026-12-31T02:56:15.577713+00:00",
-    "product_id": "35031",
-    "item_id": "4625070"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
