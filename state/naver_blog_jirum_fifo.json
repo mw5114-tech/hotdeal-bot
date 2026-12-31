@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107086,
-  "pending": [
-    {
-      "id": 107083,
-      "source_message_id": 107083,
-      "source_post_url": "https://t.me/jirum/107083",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/7f3bkra",
-      "title": "[뽐뿌/롯데온] 👍대박",
-      "source_text": "[뽐뿌/롯데온] 👍대박 6,900원\n마운틴벨리 반집업 긴팔 워크웨어 티셔츠 1+1\n📌 가격 흐름\n- 평소 가격: 9,900원 안팎\n- 평소보다 30% 쌈\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/7f3bkra\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 제휴마케팅이 포함된 광고로, 구매 시 일정액의 커미션을 지급받습니다.",
-      "sale_price_krw": 6900,
-      "posted_at_utc": "2026-12-31T15:16:29+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106378": {
       "url": "https://blog.naver.com/mw5114/224535590621",
@@ -5164,6 +5153,11 @@
     "107079": {
       "reason": "STALE_OR_UNKNOWN_TIMESTAMP",
       "at": "2026-12-31T15:17:46.076510+00:00"
+    },
+    "107083": {
+      "reason": "SOURCE_NON_COUPANG_DESTINATION",
+      "attempts": 1,
+      "at": "2026-12-31T15:17:59.389197+00:00"
     }
   },
   "in_flight": null,
