@@ -808,8 +808,12 @@ def verify_layout(article, observed, *, strict_bold=True):
             if text in card_hrefs:
                 # Card creation failed; bare URL paragraph is the
                 # accepted hyperlink-only fallback for a link_card block.
+                # If a real card already rendered, a leftover bare URL
+                # row is a duplicate to ignore, not a layout failure
+                # that should block the publish.
                 card_hrefs.remove(text)
-                actual.append(("link_card",""))
+                if ("link_card","") not in actual:
+                    actual.append(("link_card",""))
                 continue
             bold.extend(row.get("bold",[]))
             if not text:
