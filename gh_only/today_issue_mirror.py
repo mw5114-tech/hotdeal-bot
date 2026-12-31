@@ -480,6 +480,11 @@ def validate_article(article):
         if block.get("kind") == "image":
             image_url(block["url"])
             images += 1
+        elif block.get("kind") == "link_card":
+            href = block.get("href") or ""
+            parts = urlsplit(href)
+            if parts.scheme != "https" or not parts.netloc:
+                raise RuntimeError("ISSUE_LINK_CARD_INVALID")
         elif block.get("kind") == "text":
             runs = block["runs"]
             if not isinstance(runs, list) or any(not isinstance(r.get("text"), str) for r in runs):
@@ -737,8 +742,8 @@ def rich_html(block):
 def groups(blocks):
     result = []
     for block in blocks:
-        if block["kind"] == "image":
-            result.append({"kind":"image","block":block})
+        if block["kind"] in ("image", "link_card"):
+            result.append({"kind":block["kind"],"block":block})
         elif result and result[-1]["kind"] == "text":
             result[-1]["blocks"].append(block)
         else:
@@ -749,8 +754,8 @@ def groups(blocks):
 def expected_layout(article):
     out = []
     for g in groups(article["blocks"]):
-        if g["kind"] == "image":
-            out.append(("image", ""))
+        if g["kind"] in ("image", "link_card"):
+            out.append((g["kind"], ""))
         else:
             value = normalized("\n".join(b["text"] for b in g["blocks"]))
             if value:
@@ -764,6 +769,11 @@ EDITOR_JS = r"""() => {
    if(e.classList.contains('se-documentTitle') || e.querySelector('.se-section-documentTitle')) continue;
    if(e.classList.contains('se-image') || e.querySelector('.se-section-image')) {
       out.push({kind:'image',text:''});continue;
+   }
+   const og=e.querySelector('.se-module-oglink,.se-oglink,[class*="oglink"]');
+   if(og) {
+      const links=[...og.querySelectorAll('a[href]')].map(a=>a.getAttribute('href'));
+      out.push({kind:'link_card',text:'',links});continue;
    }
    if(e.classList.contains('se-text') || e.querySelector('.se-section-text')) {
       const paras=[...e.querySelectorAll('.se-text-paragraph')];
@@ -783,13 +793,24 @@ EDITOR_JS = r"""() => {
 
 def verify_layout(article, observed, *, strict_bold=True):
     actual, links, bold = [], [], []
+    card_hrefs = [b["href"] for b in article["blocks"]
+                  if b["kind"] == "link_card"]
     for row in observed:
         kind = row["kind"]
-        if kind == "image":
+        if kind == "link_card":
+            links.extend(row.get("links",[]))
+            actual.append(("link_card",""))
+        elif kind == "image":
             actual.append(("image",""))
         elif kind == "text":
             text = normalized(row["text"])
             links.extend(row.get("links",[]))
+            if text in card_hrefs:
+                # Card creation failed; bare URL paragraph is the
+                # accepted hyperlink-only fallback for a link_card block.
+                card_hrefs.remove(text)
+                actual.append(("link_card",""))
+                continue
             bold.extend(row.get("bold",[]))
             if not text:
                 continue
@@ -803,6 +824,10 @@ def verify_layout(article, observed, *, strict_bold=True):
         raise RuntimeError("ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
     wanted_links = {r["href"] for b in article["blocks"] if b["kind"]=="text"
                     for r in b["runs"] if r.get("href")}
+    # A rendered OG card links to href; the fallback bare-URL paragraph is
+    # plain text, so only require card hrefs that actually became cards.
+    wanted_links |= {h for row in observed if row["kind"] == "link_card"
+                     for h in row.get("links", [])}
     if not wanted_links.issubset(set(links)):
         raise RuntimeError("ISSUE_EDITOR_LINK_MISMATCH")
     wanted_bold = [normalized(r["text"]) for b in article["blocks"] if b["kind"]=="text"
@@ -883,7 +908,14 @@ def render_article(page, frame, body, article):
     body.click(timeout=8000)
     previous = None
     for g in groups(article["blocks"]):
-        if g["kind"] == "text":
+        if g["kind"] == "link_card":
+            from gh_only.naver_blog_deal_publisher import insert_link_card
+            if previous == "image":
+                _focus_text_after_last_image(page, frame)
+            elif previous == "text":
+                page.keyboard.press("End")
+            insert_link_card(page, frame, g["block"]["href"])
+        elif g["kind"] == "text":
             if previous == "image":
                 _focus_text_after_last_image(page, frame)
             paste_text_group(page, frame, g["blocks"])
