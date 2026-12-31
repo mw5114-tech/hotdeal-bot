@@ -575,6 +575,25 @@ def insert_link_card(page, frame, url: str) -> bool:
             if selected == target:
                 page.wait_for_timeout(400)
                 remaining = len(coupang_paragraph_indexes())
+                if remaining > baseline_sub:
+                    # Selection deletion is ignored by the editor
+                    # model; remove the paragraph node and notify
+                    # the editable so the serializer syncs.
+                    frame.evaluate("""(idx) => {
+                        const paras = [...document.querySelectorAll(
+                            '.se-section-text .se-text-paragraph')];
+                        const para = paras[idx];
+                        if (!para) return;
+                        const editable = para.closest(
+                            '[contenteditable="true"]');
+                        para.remove();
+                        if (editable) {
+                            editable.dispatchEvent(new InputEvent(
+                                'input', {bubbles: true}));
+                        }
+                    }""", target)
+                    page.wait_for_timeout(400)
+                    remaining = len(coupang_paragraph_indexes())
                 print("NAVER_LINK_CARD_CLEANUP target=" + str(target)
                       + " remaining_coupang_paras=" + str(remaining))
                 continue
