@@ -475,8 +475,13 @@ def insert_link_card(page, frame, url: str) -> bool:
     Direct DOM injection of se-oglink markup (106916, 106931) is
     dropped by the editor serializer and never publishes. So: type
     the URL, trigger with Enter, wait up to ~40s, and treat the URL
-    paragraph disappearing as conversion too. On failure remove the
-    extra URL paragraph; never blocks publish.
+    paragraph disappearing as conversion too.
+
+    Publish-safety contract (audited 2026-12-31): this must NEVER
+    block or corrupt the post. Every failure path removes only the
+    extra typed URL paragraph(s) beyond the pre-existing hyperlink
+    paragraph count, keeps the hyperlink-only format, and returns
+    False instead of raising.
     """
     def card_state():
         try:
@@ -503,11 +508,30 @@ def insert_link_card(page, frame, url: str) -> bool:
         return [i for i, text in enumerate(paras.all_inner_texts())
                 if text.strip() == url]
 
-    baseline = len(url_paragraph_indexes())
+    baseline = None
 
     def extra_url_paragraph():
         indexes = url_paragraph_indexes()
         return indexes[-1] if len(indexes) > baseline else None
+
+    def cleanup_extra():
+        """Delete typed URL paragraphs beyond the baseline count.
+
+        Only exact-URL paragraphs are touched and the first
+        `baseline` of them (the original hyperlink) are never
+        deleted, so the hyperlink-only format always survives.
+        Best effort: failures here are swallowed by the caller.
+        """
+        for _ in range(4):
+            indexes = url_paragraph_indexes()
+            if len(indexes) <= baseline:
+                return
+            paras = frame.locator(".se-section-text .se-text-paragraph")
+            paras.nth(indexes[-1]).click(timeout=4000)
+            page.keyboard.press("Home")
+            page.keyboard.press("Shift+End")
+            page.keyboard.press("Backspace")
+            page.wait_for_timeout(400)
 
     def wait_card(rounds):
         for _ in range(rounds):
@@ -521,6 +545,9 @@ def insert_link_card(page, frame, url: str) -> bool:
         return False
 
     try:
+        # Baseline inside the try: if the editor frame is not
+        # readable we skip the card before typing anything.
+        baseline = len(url_paragraph_indexes())
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
         page.wait_for_timeout(500)
@@ -534,37 +561,35 @@ def insert_link_card(page, frame, url: str) -> bool:
         page.wait_for_timeout(800)
         print("NAVER_LINK_CARD_TYPED url_para="
               + str(extra_url_paragraph()))
-        if wait_card(8):
+        converted = wait_card(8)
+        if not converted:
+            idx = extra_url_paragraph()
+            if idx is not None:
+                paras = frame.locator(".se-section-text .se-text-paragraph")
+                paras.nth(idx).click(timeout=4000)
+                page.keyboard.press("End")
+                page.keyboard.press("Enter")
+                print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
+                converted = wait_card(80)
+        if converted:
+            # Card landed but the typed paragraph may still sit next
+            # to it; a leftover duplicate URL paragraph would fail
+            # the format verification and block the publish.
+            cleanup_extra()
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
-        idx = extra_url_paragraph()
-        if idx is not None:
-            paras = frame.locator(".se-section-text .se-text-paragraph")
-            paras.nth(idx).click(timeout=4000)
-            page.keyboard.press("End")
-            page.keyboard.press("Enter")
-            print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-            if wait_card(80):
-                print("NAVER_LINK_CARD_INSERTED ok=True")
-                return True
         print("NAVER_LINK_CARD_DIAG state=" + str(card_state()))
-        # No card: remove extra URL paragraphs beyond the original
-        # hyperlink one, keep the old format.
-        for _ in range(4):
-            paras = frame.locator(".se-section-text .se-text-paragraph")
-            texts = paras.all_inner_texts()
-            extra = [i for i, t in enumerate(texts)
-                     if "link.coupang.com" in t]
-            if len(extra) <= baseline:
-                break
-            paras.nth(extra[-1]).click(timeout=4000)
-            page.keyboard.press("Home")
-            page.keyboard.press("Shift+End")
-            page.keyboard.press("Backspace")
-            page.wait_for_timeout(400)
+        cleanup_extra()
         print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
         return False
     except Exception as exc:
+        # Never raise into the publish flow; try to leave the
+        # hyperlink-only format behind before giving up.
+        try:
+            if baseline is not None:
+                cleanup_extra()
+        except Exception:
+            pass
         print("NAVER_LINK_CARD_FALLBACK error=" + type(exc).__name__
               + " detail=" + str(exc)[:160].replace(chr(10), " "))
         return False
