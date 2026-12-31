@@ -464,6 +464,56 @@ def _insert_clean_standalone_url(page, frame, url: str) -> bool:
     )
 
 
+def insert_link_card(page, frame, url: str) -> bool:
+    """Best-effort Coupang product box (SmartEditor OG link card).
+
+    Pasting a bare URL into its own empty paragraph makes SmartEditor
+    build a native se-oglink card (thumbnail + title + domain) pointing at
+    the URL. Any failure removes the pasted URL paragraph again so the
+    post keeps the previous hyperlink-only format; never blocks publish.
+    """
+    try:
+        page.keyboard.press("Enter")
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(500)
+        last_para = frame.locator(".se-section-text .se-text-paragraph").last
+        if not last_para.count() or last_para.inner_text().strip():
+            print("NAVER_LINK_CARD_SKIPPED no_empty_paragraph")
+            return False
+        frame.evaluate("""async (url) => {
+            await navigator.clipboard.write([new ClipboardItem({
+              'text/plain': new Blob([url], {type: 'text/plain'})
+            })]);
+        }""", url)
+        page.keyboard.press("ControlOrMeta+V")
+        card = frame.locator(".se-module-oglink, .se-oglink, [class*='oglink']")
+        for _ in range(16):
+            page.wait_for_timeout(500)
+            if card.count():
+                hrefs = card.first.locator("a[href]").evaluate_all(
+                    "els => els.map(e => e.getAttribute('href'))")
+                ok = any(h and (h == url or "link.coupang.com" in h)
+                         for h in hrefs)
+                print("NAVER_LINK_CARD_INSERTED ok=" + str(ok))
+                return bool(ok)
+        # No card appeared: remove the pasted URL paragraph (scoped to the
+        # paragraph whose exact text is the URL) and keep the old format.
+        paras = frame.locator(".se-section-text .se-text-paragraph")
+        for i, text in enumerate(paras.all_inner_texts()):
+            if text.strip() == url:
+                paras.nth(i).click(timeout=4000)
+                page.keyboard.press("Home")
+                page.keyboard.press("Shift+End")
+                page.keyboard.press("Backspace")
+                page.wait_for_timeout(400)
+                break
+        print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
+        return False
+    except Exception as exc:
+        print("NAVER_LINK_CARD_FALLBACK error=" + type(exc).__name__)
+        return False
+
+
 def _diagnose_link_toolbar(page, frame, url: str):
     candidates = frame.locator("button").evaluate_all(
         """els => els.filter(b => /link|링크|연결|url/i.test(
@@ -608,9 +658,19 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         raise RuntimeError("NAVER_AFFILIATE_CTA_NOT_LAST")
     if not _insert_clean_standalone_url(page, frame, article["link"]):
         raise RuntimeError("NAVER_STANDALONE_LINK_NOT_VERIFIED")
+    # Coupang product box below the hyperlink (kim 2026-12-31). Best
+    # effort: on failure the post keeps the hyperlink-only format.
+    insert_link_card(page, frame, article["link"])
     bold_applied = _bold_existing_labels(page, frame, blocks)
     page.wait_for_timeout(550)
-    section = "\n".join(frame.locator(".se-section-text").all_inner_texts())
+    section = frame.evaluate("""() => {
+        const clone = document.querySelector('.se-main-container')?.cloneNode(true);
+        if (!clone) return '';
+        clone.querySelectorAll(
+          ".se-module-oglink, .se-oglink, [class*='oglink']"
+        ).forEach(e => e.remove());
+        return clone.innerText || '';
+    }""")
     conditions = {
         "affiliate_anchor": _affiliate_anchors(
             frame, article["link"], article["link"]
@@ -622,7 +682,8 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         "no_duplicate_link_fragments": len([
             p for p in frame.locator(
                 ".se-section-text .se-text-paragraph"
-            ).all_inner_texts() if "link.coupang.com" in p
+            ).all_inner_texts()
+            if "link.coupang.com" in p and p.strip() == article["link"]
         ]) == 1,
         "closing_note": any(
             x.get("kind") == "note" and x["text"] in section
