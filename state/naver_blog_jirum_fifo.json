@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106891,
-  "pending": [
-    {
-      "id": 106891,
-      "source_message_id": 106891,
-      "source_post_url": "https://t.me/jirum/106891",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/bZ29kjJ",
-      "title": "고기듬뿍 양념 소불고기 (냉장), 500g, 1개",
-      "source_text": "[쿠팡] ☆특가 10,320원 (14.0% 할인)\n고기듬뿍 양념 소불고기 (냉장), 500g, 1개\n📌 가격 현황\n- 정상가: 12,000원\n- 할인: 1,680원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/bZ29kjJ\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 10320,
-      "posted_at_utc": "2026-12-31T01:37:32+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4217,6 +4206,12 @@
       "at": "2026-12-31T01:33:05.392558+00:00",
       "product_id": "9182530967",
       "item_id": "17056510770"
+    },
+    "106891": {
+      "url": "https://blog.naver.com/mw5114/224537785463",
+      "at": "2026-12-31T01:40:03.504305+00:00",
+      "product_id": "7158225439",
+      "item_id": "18010092405"
     }
   },
   "skipped": {
@@ -12176,14 +12171,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106891,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52880157199",
-    "at": "2026-12-31T01:39:15.149864+00:00",
-    "product_id": "7158225439",
-    "item_id": "18010092405"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
