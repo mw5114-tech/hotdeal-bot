@@ -640,15 +640,17 @@ def insert_link_card(page, frame, url: str) -> bool:
                       + str(len(typed_text)))
         print("NAVER_LINK_CARD_TYPED url_para="
               + str(extra_url_paragraph()))
-        # Trigger conversion with a plain keyboard Enter while the
-        # cursor is still at the end of the typed URL. Clicking the
-        # typed paragraph first collapses focus to the hyperlink
-        # paragraph above and leaves a truncated duplicate behind
-        # (106923, 106934); the clean conversions (106915) used
-        # keyboard Enter only.
-        page.keyboard.press("Enter")
-        print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-        converted = wait_card(80)
+        # Let the editor auto-convert first: pressing Enter (or
+        # clicking) while conversion is in flight leaves the typed
+        # URL paragraph behind as a duplicate/truncated link
+        # (106923, 106934 retries). Clean conversion (106915)
+        # consumed the typed paragraph. Only if auto-conversion
+        # does not happen within ~25s, trigger with keyboard Enter.
+        converted = wait_card(50)
+        if not converted:
+            page.keyboard.press("Enter")
+            print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
+            converted = wait_card(50)
         if converted:
             # Card landed but the typed paragraph may still sit next
             # to it; a leftover duplicate URL paragraph would fail
