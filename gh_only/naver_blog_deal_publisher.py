@@ -669,7 +669,7 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         clone.querySelectorAll(
           ".se-module-oglink, .se-oglink, [class*='oglink']"
         ).forEach(e => e.remove());
-        return clone.innerText || '';
+        return clone.textContent || '';
     }""")
     conditions = {
         "affiliate_anchor": _affiliate_anchors(
