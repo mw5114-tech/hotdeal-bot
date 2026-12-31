@@ -3,16 +3,6 @@
   "last_scanned_id": 106947,
   "pending": [
     {
-      "id": 106945,
-      "source_message_id": 106945,
-      "source_post_url": "https://t.me/jirum/106945",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/fh9EMmG",
-      "title": "[FM코리아/쿠팡] ☆특가",
-      "source_text": "[FM코리아/쿠팡] ☆특가 5,280원\n오뚜기 매콤달콤 비빔장, 500g, 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/fh9EMmG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5280,
-      "posted_at_utc": "2026-12-31T05:07:32+00:00"
-    },
-    {
       "id": 106947,
       "source_message_id": 106947,
       "source_post_url": "https://t.me/jirum/106947",
@@ -4329,6 +4319,12 @@
       "at": "2026-12-31T05:01:30.123200+00:00",
       "product_id": "27521132",
       "item_id": "105888919"
+    },
+    "106945": {
+      "url": "https://blog.naver.com/mw5114/224538061262",
+      "at": "2026-12-31T05:09:52.106776+00:00",
+      "product_id": "9039188782",
+      "item_id": "26519769073"
     }
   },
   "skipped": {
@@ -12655,14 +12651,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106945,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52906229238",
-    "at": "2026-12-31T05:08:30.401880+00:00",
-    "product_id": "9039188782",
-    "item_id": "26519769073"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
