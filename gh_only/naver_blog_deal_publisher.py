@@ -554,6 +554,9 @@ def insert_link_card(page, frame, url: str) -> bool:
                     '.se-section-text .se-text-paragraph')];
                 const para = paras[idx];
                 if (!para) return -1;
+                const editable = para.closest('[contenteditable="true"]')
+                    || document.querySelector('[contenteditable="true"]');
+                if (editable) editable.focus();
                 const range = document.createRange();
                 range.selectNodeContents(para);
                 const sel = window.getSelection();
@@ -562,11 +565,19 @@ def insert_link_card(page, frame, url: str) -> bool:
                 const el = sel.anchorNode && (sel.anchorNode.nodeType === 1
                     ? sel.anchorNode : sel.anchorNode.parentElement);
                 const owner = el && el.closest('.se-text-paragraph');
-                return owner ? paras.indexOf(owner) : -1;
+                if (!owner || paras.indexOf(owner) !== idx) return -1;
+                // SmartEditor ignores a bare Backspace after a
+                // programmatic selection (106934 retry); execCommand
+                // delete goes through its input handling.
+                document.execCommand('delete', false, null);
+                return idx;
             }""", target)
             if selected == target:
                 page.keyboard.press("Backspace")
                 page.wait_for_timeout(400)
+                remaining = len(coupang_paragraph_indexes())
+                print("NAVER_LINK_CARD_CLEANUP target=" + str(target)
+                      + " remaining_coupang_paras=" + str(remaining))
                 continue
             paras.nth(target).click(timeout=4000)
             page.keyboard.press("End")
