@@ -573,7 +573,6 @@ def insert_link_card(page, frame, url: str) -> bool:
                 return idx;
             }""", target)
             if selected == target:
-                page.keyboard.press("Backspace")
                 page.wait_for_timeout(400)
                 remaining = len(coupang_paragraph_indexes())
                 print("NAVER_LINK_CARD_CLEANUP target=" + str(target)
@@ -641,16 +640,15 @@ def insert_link_card(page, frame, url: str) -> bool:
                       + str(len(typed_text)))
         print("NAVER_LINK_CARD_TYPED url_para="
               + str(extra_url_paragraph()))
-        converted = wait_card(8)
-        if not converted:
-            idx = extra_url_paragraph()
-            if idx is not None:
-                paras = frame.locator(".se-section-text .se-text-paragraph")
-                paras.nth(idx).click(timeout=4000)
-                page.keyboard.press("End")
-                page.keyboard.press("Enter")
-                print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-                converted = wait_card(80)
+        # Trigger conversion with a plain keyboard Enter while the
+        # cursor is still at the end of the typed URL. Clicking the
+        # typed paragraph first collapses focus to the hyperlink
+        # paragraph above and leaves a truncated duplicate behind
+        # (106923, 106934); the clean conversions (106915) used
+        # keyboard Enter only.
+        page.keyboard.press("Enter")
+        print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
+        converted = wait_card(80)
         if converted:
             # Card landed but the typed paragraph may still sit next
             # to it; a leftover duplicate URL paragraph would fail
