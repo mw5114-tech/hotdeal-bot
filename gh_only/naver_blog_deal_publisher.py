@@ -497,10 +497,14 @@ def insert_link_card(page, frame, url: str) -> bool:
         except Exception:
             return {"cards": 0, "hrefs": []}
 
+    baseline_cards = [0]
+
     def card_ok():
         state = card_state()
+        if state["cards"] > baseline_cards[0]:
+            return True
         return state["cards"] > 0 and any(
-            h and (h == url or "link.coupang.com" in h)
+            h and (h == url or "coupang" in h)
             for h in state["hrefs"])
 
     def url_paragraph_indexes():
@@ -540,6 +544,30 @@ def insert_link_card(page, frame, url: str) -> bool:
             target = indexes[-1]
             paras = frame.locator(".se-section-text .se-text-paragraph")
             text = paras.nth(target).inner_text().strip()
+            # Do NOT click the paragraph: focus collapses back to
+            # the hyperlink paragraph above (2026-12-31, 106934:
+            # cleanup deleted the original hyperlink and blocked
+            # the publish). Select the target paragraph contents
+            # via the Selection API instead.
+            selected = frame.evaluate("""(idx) => {
+                const paras = [...document.querySelectorAll(
+                    '.se-section-text .se-text-paragraph')];
+                const para = paras[idx];
+                if (!para) return -1;
+                const range = document.createRange();
+                range.selectNodeContents(para);
+                const sel = window.getSelection();
+                sel.removeAllRanges();
+                sel.addRange(range);
+                const el = sel.anchorNode && (sel.anchorNode.nodeType === 1
+                    ? sel.anchorNode : sel.anchorNode.parentElement);
+                const owner = el && el.closest('.se-text-paragraph');
+                return owner ? paras.indexOf(owner) : -1;
+            }""", target)
+            if selected == target:
+                page.keyboard.press("Backspace")
+                page.wait_for_timeout(400)
+                continue
             paras.nth(target).click(timeout=4000)
             page.keyboard.press("End")
             cursor_para = frame.evaluate("""() => {
@@ -576,6 +604,7 @@ def insert_link_card(page, frame, url: str) -> bool:
         # readable we skip the card before typing anything.
         baseline = len(url_paragraph_indexes())
         baseline_sub = len(coupang_paragraph_indexes())
+        baseline_cards[0] = card_state()["cards"]
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
         page.wait_for_timeout(500)
