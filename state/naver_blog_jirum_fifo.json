@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 106898,
-  "pending": [
-    {
-      "id": 106898,
-      "source_message_id": 106898,
-      "source_post_url": "https://t.me/jirum/106898",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/aCTHNcd",
-      "title": "[어미새/쿠팡] ☆특가",
-      "source_text": "[어미새/쿠팡] ☆특가 3,890원\n아빠새) 붙이는 키재기 동물스티커\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/aCTHNcd\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3890,
-      "posted_at_utc": "2026-12-31T01:49:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "103385": {
       "url": "https://blog.naver.com/mw5114/224524943740",
@@ -4235,6 +4224,12 @@
       "at": "2026-12-31T01:42:45.798209+00:00",
       "product_id": "8096731489",
       "item_id": "22892350664"
+    },
+    "106898": {
+      "url": "https://blog.naver.com/mw5114/224537801352",
+      "at": "2026-12-31T01:51:03.574121+00:00",
+      "product_id": "9167408654",
+      "item_id": "27012656199"
     }
   },
   "skipped": {
@@ -12335,14 +12330,7 @@
       }
     }
   },
-  "in_flight": {
-    "id": 106898,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52881453110",
-    "at": "2026-12-31T01:50:15.907564+00:00",
-    "product_id": "9167408654",
-    "item_id": "27012656199"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
