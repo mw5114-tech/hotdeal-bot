@@ -512,12 +512,13 @@ def insert_link_card(page, frame, url: str) -> bool:
         if not last_para.count() or last_para.inner_text().strip():
             print("NAVER_LINK_CARD_SKIPPED no_empty_paragraph")
             return False
-        # Do NOT click the empty paragraph: the editor collapses empty
-        # paragraphs on click and focus falls back to the hyperlink
-        # paragraph above, so typed text would append to that URL.
-        # Paste a native se-oglink component as text/html: SmartEditor
-        # converts its own component markup on paste (typing a bare URL
-        # and Enter did NOT convert in Actions Chromium, 2026-12-31).
+        # SmartEditor never converted a bare coupang URL into an OG
+        # card in Actions Chromium (paste, typing+Enter all failed,
+        # 2026-12-31; its OG fetcher likely cannot read the shortlink).
+        # Inject the native se-oglink component DOM directly after the
+        # last text component, with title/thumbnail read from the
+        # editor itself. If the serializer drops it, the post simply
+        # keeps the hyperlink-only format.
         meta = frame.evaluate("""() => {
             const titleEl = document.querySelector(
                 '.se-documentTitle .se-text-paragraph, '
@@ -550,49 +551,22 @@ def insert_link_card(page, frame, url: str) -> bool:
             '<p class="se-oglink-url">link.coupang.com</p>'
             '</div></a></div></div></div>'
         )
-        try:
-            frame.evaluate("""async ({markup, plain}) => {
-                await navigator.clipboard.write([new ClipboardItem({
-                  'text/html': new Blob([markup], {type: 'text/html'}),
-                  'text/plain': new Blob([plain], {type: 'text/plain'})
-                })]);
-            }""", {"markup": markup, "plain": url})
-            page.keyboard.press("ControlOrMeta+V")
-            page.wait_for_timeout(1200)
-            print("NAVER_LINK_CARD_HTML_PASTE done thumb=" + str(bool(thumb)))
-        except Exception as exc:
-            print("NAVER_LINK_CARD_HTML_PASTE failed=" + type(exc).__name__)
-        if card_ok() or wait_card(10):
+        inserted = frame.evaluate("""(markup) => {
+            const comps = [...document.querySelectorAll('.se-component')]
+                .filter(e => !e.classList.contains('se-documentTitle'));
+            const last = comps[comps.length - 1];
+            if (!last) return false;
+            last.insertAdjacentHTML('afterend', markup);
+            return true;
+        }""", markup)
+        page.wait_for_timeout(800)
+        print("NAVER_LINK_CARD_DOM_INSERT inserted=" + str(inserted)
+              + " thumb=" + str(bool(thumb)))
+        if inserted and card_ok():
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
-        # Fallback: type the URL and Enter (may convert on some builds).
-        if url_paragraph_index() is None:
-            page.keyboard.type(url, delay=12)
-            page.wait_for_timeout(800)
-        idx = url_paragraph_index()
-        if idx is not None:
-            paras = frame.locator(".se-section-text .se-text-paragraph")
-            paras.nth(idx).click(timeout=4000)
-            page.keyboard.press("End")
-            page.keyboard.press("Enter")
-            print("NAVER_LINK_CARD_ENTER_TRIGGER sent")
-            if wait_card(20):
-                print("NAVER_LINK_CARD_INSERTED ok=True")
-                return True
-        # No card: remove every extra link.coupang paragraph beyond the
-        # original hyperlink one, keep the old format.
-        for _ in range(4):
-            paras = frame.locator(".se-section-text .se-text-paragraph")
-            texts = paras.all_inner_texts()
-            extra = [i for i, t in enumerate(texts)
-                     if "link.coupang.com" in t]
-            if len(extra) <= baseline:
-                break
-            paras.nth(extra[-1]).click(timeout=4000)
-            page.keyboard.press("Home")
-            page.keyboard.press("Shift+End")
-            page.keyboard.press("Backspace")
-            page.wait_for_timeout(400)
+        print("NAVER_LINK_CARD_FALLBACK hyperlink_only")
+        return False
         tail = frame.locator(
             ".se-section-text .se-text-paragraph").all_inner_texts()[-4:]
         print("NAVER_LINK_CARD_DIAG tail=" + str([
