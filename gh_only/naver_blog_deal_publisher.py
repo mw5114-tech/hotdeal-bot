@@ -5,6 +5,7 @@ publish. Upload a verified local product image before the submit button.
 """
 from __future__ import annotations
 
+import time
 from pathlib import Path
 
 from naver_blog_one_shot import (
@@ -525,107 +526,71 @@ def insert_link_card(page, frame, url: str) -> bool:
         return indexes[-1] if len(indexes) > baseline else None
 
     def cleanup_extra():
-        """Delete typed URL paragraphs beyond the baseline count.
+        """Best-effort removal of the typed URL paragraph.
 
-        The typed paragraph can survive conversion in truncated
-        form (2026-12-31, 106923: visible text missing the last
-        character, href intact), so match any paragraph containing
-        link.coupang.com, not only exact-URL ones. The first
-        `baseline_sub` such paragraphs (the original hyperlink)
-        are never deleted. Deletion is char-by-char from the end
-        after verifying the cursor really is in the target
-        paragraph, so a failed selection can never eat the
-        original hyperlink instead.
+        Duplicate hyperlink paragraphs are accepted (kim decision
+        2026-12-31: keep the card, tolerate the duplicate), so this
+        cleanup must be conservative: Selection-API delete only, at
+        most two attempts, every failure isolated. No paragraph
+        clicks (focus collapse deleted the original hyperlink,
+        106934), no DOM node removal (serializer restores it and
+        can desync the editor model), no backspace loops.
         """
-        for _ in range(4):
-            indexes = coupang_paragraph_indexes()
-            if len(indexes) <= baseline_sub:
-                return
-            target = indexes[-1]
-            paras = frame.locator(".se-section-text .se-text-paragraph")
-            text = paras.nth(target).inner_text().strip()
-            # Do NOT click the paragraph: focus collapses back to
-            # the hyperlink paragraph above (2026-12-31, 106934:
-            # cleanup deleted the original hyperlink and blocked
-            # the publish). Select the target paragraph contents
-            # via the Selection API instead.
-            selected = frame.evaluate("""(idx) => {
-                const paras = [...document.querySelectorAll(
-                    '.se-section-text .se-text-paragraph')];
-                const para = paras[idx];
-                if (!para) return -1;
-                const editable = para.closest('[contenteditable="true"]')
-                    || document.querySelector('[contenteditable="true"]');
-                if (editable) editable.focus();
-                const range = document.createRange();
-                range.selectNodeContents(para);
-                const sel = window.getSelection();
-                sel.removeAllRanges();
-                sel.addRange(range);
-                const el = sel.anchorNode && (sel.anchorNode.nodeType === 1
-                    ? sel.anchorNode : sel.anchorNode.parentElement);
-                const owner = el && el.closest('.se-text-paragraph');
-                if (!owner || paras.indexOf(owner) !== idx) return -1;
-                // SmartEditor ignores a bare Backspace after a
-                // programmatic selection (106934 retry); execCommand
-                // delete goes through its input handling.
-                document.execCommand('delete', false, null);
-                return idx;
-            }""", target)
-            if selected == target:
+        for _ in range(2):
+            try:
+                indexes = coupang_paragraph_indexes()
+                if baseline_sub is None or len(indexes) <= baseline_sub:
+                    return
+                target = indexes[-1]
+                selected = frame.evaluate("""(idx) => {
+                    const paras = [...document.querySelectorAll(
+                        '.se-section-text .se-text-paragraph')];
+                    const para = paras[idx];
+                    if (!para) return -1;
+                    const editable = para.closest(
+                        '[contenteditable="true"]')
+                        || document.querySelector(
+                            '[contenteditable="true"]');
+                    if (editable) editable.focus();
+                    const range = document.createRange();
+                    range.selectNodeContents(para);
+                    const sel = window.getSelection();
+                    sel.removeAllRanges();
+                    sel.addRange(range);
+                    const el = sel.anchorNode && (
+                        sel.anchorNode.nodeType === 1
+                        ? sel.anchorNode : sel.anchorNode.parentElement);
+                    const owner = el && el.closest('.se-text-paragraph');
+                    if (!owner || paras.indexOf(owner) !== idx) return -1;
+                    document.execCommand('delete', false, null);
+                    return idx;
+                }""", target)
                 page.wait_for_timeout(400)
                 remaining = len(coupang_paragraph_indexes())
-                if remaining > baseline_sub:
-                    # Selection deletion is ignored by the editor
-                    # model; remove the paragraph node and notify
-                    # the editable so the serializer syncs.
-                    frame.evaluate("""(idx) => {
-                        const paras = [...document.querySelectorAll(
-                            '.se-section-text .se-text-paragraph')];
-                        const para = paras[idx];
-                        if (!para) return;
-                        const editable = para.closest(
-                            '[contenteditable="true"]');
-                        para.remove();
-                        if (editable) {
-                            editable.dispatchEvent(new InputEvent(
-                                'input', {bubbles: true}));
-                        }
-                    }""", target)
-                    page.wait_for_timeout(400)
-                    remaining = len(coupang_paragraph_indexes())
                 print("NAVER_LINK_CARD_CLEANUP target=" + str(target)
+                      + " selected=" + str(selected)
                       + " remaining_coupang_paras=" + str(remaining))
-                continue
-            paras.nth(target).click(timeout=4000)
-            page.keyboard.press("End")
-            cursor_para = frame.evaluate("""() => {
-                const sel = window.getSelection();
-                if (!sel || !sel.anchorNode) return -1;
-                const el = sel.anchorNode.nodeType === 1
-                    ? sel.anchorNode : sel.anchorNode.parentElement;
-                const para = el && el.closest('.se-text-paragraph');
-                if (!para) return -1;
-                return [...document.querySelectorAll(
-                    '.se-section-text .se-text-paragraph')].indexOf(para);
-            }""")
-            if cursor_para != target:
-                print("NAVER_LINK_CARD_CLEANUP_SKIPPED cursor="
-                      + str(cursor_para) + " target=" + str(target))
+                if remaining <= baseline_sub:
+                    return
+            except Exception as exc:
+                print("NAVER_LINK_CARD_CLEANUP_SKIPPED error="
+                      + type(exc).__name__)
                 return
-            for _ in range(len(text) + 1):
-                page.keyboard.press("Backspace")
-            page.wait_for_timeout(400)
+
+    deadline = time.monotonic() + 45
 
     def wait_card(rounds):
         for _ in range(rounds):
-            page.wait_for_timeout(500)
-            if card_ok():
-                return True
-            # Typed URL paragraph vanished: editor swapped it for
-            # the card component even if hrefs are not readable yet.
-            if extra_url_paragraph() is None and card_state()["cards"]:
-                return True
+            if time.monotonic() >= deadline:
+                return False
+            try:
+                page.wait_for_timeout(500)
+                if card_ok():
+                    return True
+                if extra_url_paragraph() is None and card_state()["cards"]:
+                    return True
+            except Exception:
+                return False
         return False
 
     try:
@@ -634,6 +599,23 @@ def insert_link_card(page, frame, url: str) -> bool:
         baseline = len(url_paragraph_indexes())
         baseline_sub = len(coupang_paragraph_indexes())
         baseline_cards[0] = card_state()["cards"]
+        # Only type when the cursor really sits in the last text
+        # paragraph (the hyperlink paragraph in main flow, the last
+        # text paragraph in queue flow); otherwise typing could
+        # corrupt an earlier paragraph. Skip the card instead.
+        cursor = frame.evaluate("""() => {
+            const paras = [...document.querySelectorAll(
+                '.se-section-text .se-text-paragraph')];
+            const sel = window.getSelection();
+            if (!sel || !sel.anchorNode) return [-1, paras.length];
+            const el = sel.anchorNode.nodeType === 1
+                ? sel.anchorNode : sel.anchorNode.parentElement;
+            const para = el && el.closest('.se-text-paragraph');
+            return [para ? paras.indexOf(para) : -1, paras.length];
+        }""")
+        if cursor[0] < 0 or cursor[0] != cursor[1] - 1:
+            print("NAVER_LINK_CARD_SKIPPED cursor=" + str(cursor))
+            return False
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
         page.wait_for_timeout(500)
@@ -839,7 +821,11 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         raise RuntimeError("NAVER_STANDALONE_LINK_NOT_VERIFIED")
     # Coupang product box below the hyperlink (kim 2026-12-31). Best
     # effort: on failure the post keeps the hyperlink-only format.
-    insert_link_card(page, frame, article["link"])
+    try:
+        insert_link_card(page, frame, article["link"])
+    except Exception as exc:  # card must never block the publish
+        print("NAVER_LINK_CARD_FALLBACK callsite_error="
+              + type(exc).__name__)
     bold_applied = _bold_existing_labels(page, frame, blocks)
     page.wait_for_timeout(550)
     # Paragraph texts are the verified editor content; the OG link card is
@@ -848,19 +834,21 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         frame.locator(".se-text-paragraph").all_inner_texts()
     )
     conditions = {
+        # Duplicate hyperlink paragraphs from card typing are
+        # accepted (kim 2026-12-31); require presence, not uniqueness.
         "affiliate_anchor": _affiliate_anchors(
             frame, article["link"], article["link"]
-        )["count"] == 1,
+        )["count"] >= 1,
         "disclosure": blocks[0]["text"] in section,
         "sale": price_label in section,
         "cta_label_once": section.count(cta_label) == 1,
-        "full_link_once": section.count(article["link"]) == 1,
-        "no_duplicate_link_fragments": len([
+        "full_link_present": section.count(article["link"]) >= 1,
+        "link_paragraph_present": len([
             p for p in frame.locator(
                 ".se-section-text .se-text-paragraph"
             ).all_inner_texts()
             if "link.coupang.com" in p
-        ]) == 1,
+        ]) >= 1,
         "closing_note": any(
             x.get("kind") == "note" and x["text"] in section
             for x in blocks
@@ -930,8 +918,9 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
         print("NAVER_PARAGRAPH_DIAGNOSTIC " + str(snippets))
     _editor_layout(frame, "FINAL")
     if not all((conditions["disclosure"], conditions["sale"],
-                conditions["cta_label_once"], conditions["full_link_once"],
-                conditions["no_duplicate_link_fragments"],
+                conditions["cta_label_once"],
+                conditions["full_link_present"],
+                conditions["link_paragraph_present"],
                 conditions["closing_note"],
                 conditions["photo_between"], conditions["chart_order"])):
         raise RuntimeError("NAVER_FORMAT_STRUCTURE_NOT_VERIFIED")
