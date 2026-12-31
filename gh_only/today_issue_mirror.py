@@ -830,7 +830,41 @@ def verify_layout(article, observed, *, strict_bold=True):
         # hyperlink-only fallback, not a layout failure.
         without_card = [row for row in expected if row[0] != "link_card"]
         if actual != without_card:
-            raise RuntimeError("ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
+            # Duplicate hyperlink paragraphs left by card typing are
+            # accepted (kim 2026-12-31: keep the card, tolerate the
+            # duplicate). Strip typed-URL lines beyond the first
+            # occurrence, plus truncated typed lines, and recompare.
+            hrefs = [b["href"] for b in article["blocks"]
+                     if b["kind"] == "link_card"]
+            seen = set()
+            stripped = []
+            for kind, text in actual:
+                if kind != "text" or not hrefs:
+                    stripped.append((kind, text))
+                    continue
+                kept = []
+                for line in text.split("\n"):
+                    if line in hrefs:
+                        if line in seen:
+                            continue
+                        seen.add(line)
+                    elif ("link.coupang.com" in line and any(
+                            h.startswith(line) for h in hrefs)):
+                        continue  # truncated typed URL line
+                    kept.append(line)
+                if kept:
+                    stripped.append((kind, "\n".join(kept)))
+            # A fallback URL row plus a real card can also produce
+            # two link_card rows; collapse duplicates.
+            collapsed = []
+            for row in stripped:
+                if row[0] == "link_card" and collapsed and \
+                        collapsed[-1][0] == "link_card":
+                    continue
+                collapsed.append(row)
+            if collapsed != expected and collapsed != without_card:
+                raise RuntimeError(
+                    "ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
     wanted_links = {r["href"] for b in article["blocks"] if b["kind"]=="text"
                     for r in b["runs"] if r.get("href")}
     # A rendered OG card links to href; the fallback bare-URL paragraph is
@@ -918,12 +952,19 @@ def render_article(page, frame, body, article):
     previous = None
     for g in groups(article["blocks"]):
         if g["kind"] == "link_card":
-            from gh_only.naver_blog_deal_publisher import insert_link_card
-            if previous == "image":
-                _focus_text_after_last_image(page, frame)
-            elif previous == "text":
-                page.keyboard.press("End")
-            insert_link_card(page, frame, g["block"]["href"])
+            # Product box is best-effort: any failure here (focus,
+            # typing, conversion) must never block the publish.
+            try:
+                from gh_only.naver_blog_deal_publisher import (
+                    insert_link_card)
+                if previous == "image":
+                    _focus_text_after_last_image(page, frame)
+                elif previous == "text":
+                    page.keyboard.press("End")
+                insert_link_card(page, frame, g["block"]["href"])
+            except Exception as exc:
+                print("ISSUE_LINK_CARD_SKIPPED error="
+                      + type(exc).__name__)
         elif g["kind"] == "text":
             if previous == "image":
                 _focus_text_after_last_image(page, frame)
