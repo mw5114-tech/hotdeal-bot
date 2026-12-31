@@ -515,44 +515,15 @@ def insert_link_card(page, frame, url: str) -> bool:
         # Do NOT click the empty paragraph: the editor collapses empty
         # paragraphs on click and focus falls back to the hyperlink
         # paragraph above, so typed text would append to that URL.
-        # 1) Synthetic paste: no clipboard permission needed. SmartEditor
-        #    reads clipboardData from the paste event itself.
-        pasted = frame.evaluate("""(url) => {
-            const target = document.activeElement;
-            if (!target) return 'no_active_element';
-            const dt = new DataTransfer();
-            dt.setData('text/plain', url);
-            const ev = new ClipboardEvent('paste', {
-                bubbles: true, cancelable: true, clipboardData: dt});
-            target.dispatchEvent(ev);
-            return ev.defaultPrevented ? 'handled' : 'dispatched';
-        }""", url)
-        print("NAVER_LINK_CARD_SYNTHETIC_PASTE " + str(pasted))
-        page.wait_for_timeout(700)
-        if url_paragraph_index() is None and not card_ok():
-            # 2) Real clipboard paste (permission granted on both paths).
-            try:
-                frame.evaluate("""async (url) => {
-                    await navigator.clipboard.write([new ClipboardItem({
-                      'text/plain': new Blob([url], {type: 'text/plain'})
-                    })]);
-                }""", url)
-                page.keyboard.press("ControlOrMeta+V")
-                page.wait_for_timeout(700)
-                print("NAVER_LINK_CARD_CLIPBOARD_PASTE done")
-            except Exception as exc:
-                print("NAVER_LINK_CARD_CLIPBOARD_PASTE failed="
-                      + type(exc).__name__)
-        if url_paragraph_index() is None and not card_ok():
-            # 3) Plain typing into the empty paragraph.
-            page.keyboard.type(url, delay=8)
-            page.wait_for_timeout(500)
-            print("NAVER_LINK_CARD_TYPED done")
+        # Type the URL like a user would; SmartEditor fetches OG data
+        # and swaps in the card when Enter follows a bare URL. (Paste
+        # routes double-inserted or never inserted in Actions Chromium.)
+        page.keyboard.type(url, delay=12)
+        page.wait_for_timeout(800)
+        print("NAVER_LINK_CARD_TYPED url_para=" + str(url_paragraph_index()))
         if card_ok() or wait_card(4):
             print("NAVER_LINK_CARD_INSERTED ok=True")
             return True
-        # URL is sitting as text: Enter right after it is what makes
-        # SmartEditor fetch the OG data and swap in the card.
         idx = url_paragraph_index()
         if idx is not None:
             paras = frame.locator(".se-section-text .se-text-paragraph")
@@ -563,12 +534,16 @@ def insert_link_card(page, frame, url: str) -> bool:
             if wait_card(36):
                 print("NAVER_LINK_CARD_INSERTED ok=True")
                 return True
-        # No card appeared: remove the URL paragraph (scoped to the
-        # paragraph whose exact text is the URL) and keep the old format.
-        idx = url_paragraph_index()
-        if idx is not None:
+        # No card: remove every extra link.coupang paragraph beyond the
+        # original hyperlink one, keep the old format.
+        for _ in range(4):
             paras = frame.locator(".se-section-text .se-text-paragraph")
-            paras.nth(idx).click(timeout=4000)
+            texts = paras.all_inner_texts()
+            extra = [i for i, t in enumerate(texts)
+                     if "link.coupang.com" in t]
+            if len(extra) <= baseline:
+                break
+            paras.nth(extra[-1]).click(timeout=4000)
             page.keyboard.press("Home")
             page.keyboard.press("Shift+End")
             page.keyboard.press("Backspace")
