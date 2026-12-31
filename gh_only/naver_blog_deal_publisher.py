@@ -663,14 +663,11 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
     insert_link_card(page, frame, article["link"])
     bold_applied = _bold_existing_labels(page, frame, blocks)
     page.wait_for_timeout(550)
-    section = frame.evaluate("""() => {
-        const clone = document.querySelector('.se-main-container')?.cloneNode(true);
-        if (!clone) return '';
-        clone.querySelectorAll(
-          ".se-module-oglink, .se-oglink, [class*='oglink']"
-        ).forEach(e => e.remove());
-        return clone.textContent || '';
-    }""")
+    # Paragraph texts are the verified editor content; the OG link card is
+    # a separate component, so it never pollutes these counts.
+    section = "\n".join(
+        frame.locator(".se-text-paragraph").all_inner_texts()
+    )
     conditions = {
         "affiliate_anchor": _affiliate_anchors(
             frame, article["link"], article["link"]
