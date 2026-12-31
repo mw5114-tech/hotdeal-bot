@@ -1,17 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 106917,
+  "last_scanned_id": 106918,
   "pending": [
-    {
-      "id": 106914,
-      "source_message_id": 106914,
-      "source_post_url": "https://t.me/jirum/106914",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Kcod3fG",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 3,880원\n오뚜기 토마토 케찹 500g 2개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Kcod3fG\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3880,
-      "posted_at_utc": "2026-12-31T02:30:00+00:00"
-    },
     {
       "id": 106915,
       "source_message_id": 106915,
@@ -12422,16 +12412,16 @@
       "claimed_at": "2026-12-31T02:46:14.069521+00:00",
       "source_post_url": "https://t.me/jirum/106913",
       "at": "2026-12-31T02:48:18.239892+00:00"
+    },
+    "106914": {
+      "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
+      "claimed_run_id": "52889014871",
+      "claimed_at": "2026-12-31T02:48:37.649044+00:00",
+      "source_post_url": "https://t.me/jirum/106914",
+      "at": "2026-12-31T02:51:11.337638+00:00"
     }
   },
-  "in_flight": {
-    "id": 106914,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52889014871",
-    "at": "2026-12-31T02:48:37.649044+00:00",
-    "product_id": "7851779690",
-    "item_id": "21403183257"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
