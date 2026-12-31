@@ -614,8 +614,34 @@ def insert_link_card(page, frame, url: str) -> bool:
             return [para ? paras.indexOf(para) : -1, paras.length];
         }""")
         if cursor[0] < 0 or cursor[0] != cursor[1] - 1:
-            print("NAVER_LINK_CARD_SKIPPED cursor=" + str(cursor))
-            return False
+            # Queue flow paste can leave no selection; recover by
+            # clicking the last paragraph (the hyperlink paragraph)
+            # and moving to its end, then re-verify before typing.
+            try:
+                frame.locator(
+                    ".se-section-text .se-text-paragraph"
+                ).last.click(timeout=4000)
+                page.keyboard.press("End")
+                page.wait_for_timeout(300)
+                cursor = frame.evaluate("""() => {
+                    const paras = [...document.querySelectorAll(
+                        '.se-section-text .se-text-paragraph')];
+                    const sel = window.getSelection();
+                    if (!sel || !sel.anchorNode)
+                        return [-1, paras.length];
+                    const el = sel.anchorNode.nodeType === 1
+                        ? sel.anchorNode
+                        : sel.anchorNode.parentElement;
+                    const para = el && el.closest('.se-text-paragraph');
+                    return [para ? paras.indexOf(para) : -1,
+                            paras.length];
+                }""")
+            except Exception:
+                cursor = [-1, cursor[1]]
+            if cursor[0] < 0 or cursor[0] != cursor[1] - 1:
+                print("NAVER_LINK_CARD_SKIPPED cursor=" + str(cursor))
+                return False
+            print("NAVER_LINK_CARD_CURSOR_RECOVERED")
         page.keyboard.press("Enter")
         page.keyboard.press("Enter")
         page.wait_for_timeout(500)
