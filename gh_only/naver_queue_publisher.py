@@ -54,6 +54,13 @@ ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$")
 MAX_IMAGE_SIZE = 2_500_000
 MAX_IMAGES = 12
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+HOTDEAL_SOURCE_RE = re.compile(r"^hotdeal-(\d+)(?:-|$)")
+
+
+def source_key(ident):
+    """Dedup key: hotdeal packages dedup by source_id regardless of suffix."""
+    m = HOTDEAL_SOURCE_RE.match(str(ident))
+    return "hotdeal-" + m.group(1) if m else str(ident)
 
 
 def validate_queue_state(state):
@@ -122,7 +129,8 @@ class QueueStore:
                 return claim
             if state.get("inflight"):
                 raise RuntimeError("QUEUE_ALREADY_CLAIMED_OR_STATE_CHANGED")
-            if any(r.get("id") == ident for r in state["receipts"]):
+            if any(source_key(r.get("id")) == source_key(ident)
+                   for r in state["receipts"]):
                 raise RuntimeError("QUEUE_ALREADY_PUBLISHED")
             state["inflight"] = claim
             self.write(state, sha, "state: claim naver queue package before final publish [skip ci]")
@@ -326,8 +334,13 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
     state, _ = retry_state(store.read, "queue_read_initial_state")
     if state.get("inflight"):
         raise RuntimeError("QUEUE_UNCERTAIN_PREVIOUS_PUBLICATION_MANUAL_REVIEW")
-    done = {r["id"] for r in state["receipts"]}
-    pending = [p for p in packages if p.stem not in done]
+    done = {source_key(r["id"]) for r in state["receipts"]}
+    pending = []
+    for p in packages:
+        if source_key(p.stem) in done:
+            print(f"QUEUE_SKIP_DUPLICATE_SOURCE id={p.stem}")
+        else:
+            pending.append(p)
     print(f"QUEUE_PENDING={len(pending)}")
     if not pending:
         print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
