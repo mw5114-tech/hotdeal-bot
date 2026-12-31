@@ -95,6 +95,25 @@ class QueuePublisherTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 q.load_package(path)
 
+    def test_link_card_block(self):
+        path = self.write_pkg("card.json", {
+            "title": "핫딜", "board": "오늘의 핫딜",
+            "blocks": [
+                {"kind": "text", "text": "본문"},
+                {"kind": "link_card",
+                 "href": "https://link.coupang.com/a/abc123"},
+            ]})
+        _, article = q.load_package(path)
+        self.assertEqual(article["blocks"][1],
+                         {"kind": "link_card",
+                          "href": "https://link.coupang.com/a/abc123"})
+        bad = self.write_pkg("card2.json", {
+            "title": "핫딜",
+            "blocks": [{"kind": "text", "text": "본문"},
+                       {"kind": "link_card", "href": "http://x.example"}]})
+        with self.assertRaises(RuntimeError):
+            q.load_package(bad)
+
     def test_state_validation(self):
         q.validate_queue_state({"schema": 1, "inflight": None, "receipts": []})
         q.validate_queue_state({"schema": 1, "inflight": {"id": "a-1"},
