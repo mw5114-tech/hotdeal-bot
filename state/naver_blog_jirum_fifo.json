@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107096,
-  "pending": [
-    {
-      "id": 107096,
-      "source_message_id": 107096,
-      "source_post_url": "https://t.me/jirum/107096",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/skGxSLP",
-      "title": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제 18g",
-      "source_text": "[쿠팡] ❤️초대박 4,140원 (44.0% 할인)\n에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제 18g\n📌 가격 현황\n- 정상가: 7,390원\n- 할인: 3,250원\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/skGxSLP\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 4140,
-      "posted_at_utc": "2026-12-31T15:40:55+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106378": {
       "url": "https://blog.naver.com/mw5114/224535590621",
@@ -751,6 +740,12 @@
       "at": "2026-12-31T15:41:48.547000+00:00",
       "product_id": "6539171735",
       "item_id": "14552092902"
+    },
+    "107096": {
+      "url": "https://blog.naver.com/mw5114/224538799448",
+      "at": "2026-12-31T15:43:38.717152+00:00",
+      "product_id": "9785357177",
+      "item_id": "29297027447"
     }
   },
   "skipped": {
@@ -5177,14 +5172,7 @@
       "at": "2026-12-31T15:17:59.389197+00:00"
     }
   },
-  "in_flight": {
-    "id": 107096,
-    "status": "REVIEW_REQUIRED",
-    "run_id": "52992367117",
-    "at": "2026-12-31T15:42:18.356551+00:00",
-    "product_id": "9785357177",
-    "item_id": "29297027447"
-  },
+  "in_flight": null,
   "style_test_once_20261109": {
     "status": "PUBLISHED",
     "source_id": 95498,
