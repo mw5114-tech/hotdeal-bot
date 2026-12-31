@@ -18,7 +18,8 @@ Queue package format (queue/<id>.json, id = filename stem):
         {"kind": "image", "file": "queue/assets/<id>-1.jpg"},
         {"kind": "image", "data_base64": "<base64 jpeg/png/webp>"},
         {"kind": "text", "text": "..."},
-        {"kind": "text", "text": "...", "bold": true}
+        {"kind": "text", "text": "...", "bold": true},
+        {"kind": "link_card", "href": "https://link.coupang.com/a/..."}
       ]
     }
 Image files must be committed under queue/assets/ (jpg/png/webp, <=2.5MB),
@@ -201,6 +202,14 @@ def load_package(path: Path):
                     raise RuntimeError("QUEUE_LINK_INVALID")
                 run["href"] = href
             blocks.append({"kind": "text", "text": text, "runs": [run]})
+        elif block.get("kind") == "link_card":
+            # Coupang product box: SmartEditor OG link card for href.
+            href = block.get("href")
+            if (not isinstance(href, str)
+                    or not href.startswith("https://")
+                    or len(href) > 500):
+                raise RuntimeError("QUEUE_LINK_CARD_INVALID")
+            blocks.append({"kind": "link_card", "href": href})
         else:
             raise RuntimeError("QUEUE_UNKNOWN_BLOCK")
     if total == 0:
