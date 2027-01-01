@@ -119,7 +119,8 @@ def parse_item_photo(html: str, identity: dict, telegram_title: str) -> dict:
             "image_match_basis": "EXACT_LOWCHART_PRODUCT_ID_AND_ITEM_ID"}
 
 
-def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=None) -> dict:
+def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=None,
+                                  browser_fetcher=None) -> dict:
     pid, iid = identity.get("product_id"), identity.get("item_id")
     if identity.get("status") != "EXACT_ITEM_IDENTIFIED":
         return {"status": "LOWCHART_ITEM_UNRESOLVED", "og_image": None}
@@ -161,6 +162,27 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
                 return {"status": "LOWCHART_UNEXPECTED_RESPONSE", "og_image": None}
             content = resp.read(MAX_HTML_BYTES + 1)
     except error.HTTPError as exc:
+        # Cloudflare challenge 403s hit every plain-HTTP request from
+        # GitHub runners (2027-01-01). One real-browser attempt for the
+        # same exact public page; failure keeps the existing handoff.
+        if exc.code == 403 and not (exc.headers or {}).get("Retry-After"):
+            fetcher = browser_fetcher
+            if fetcher is None and production_fetch:
+                from gh_only.lowchart_browser_page import fetch_page_html
+                fetcher = fetch_page_html
+            if fetcher is not None:
+                try:
+                    browser_html = fetcher(pid, iid)
+                except Exception:
+                    browser_html = None
+                if browser_html:
+                    if production_fetch:
+                        from gh_only.lowchart_pacing import store_page
+                        store_page(pid, iid, browser_html)
+                    result = _photo_result_from_html(
+                        browser_html, identity, telegram_title, url)
+                    result["read_via_browser_fallback"] = True
+                    return result
         diagnostics = diagnose_denial(exc, "photo", None if response_seen else observation)
         return {**diagnostics, "status": ("LOWCHART_ITEM_PAGE_NOT_FOUND" if exc.code in (404, 410)
                            else "LOWCHART_IMAGE_PAGE_REQUEST_ERROR"),
@@ -225,7 +247,8 @@ def _photo_result_from_html(html: str, identity: dict, telegram_title: str,
 
 
 def lookup_exact_item_photo(identity: dict, telegram_title: str,
-                            opener=None, *, sleeper=None, ready=None) -> dict:
+                            opener=None, *, sleeper=None, ready=None,
+                            browser_fetcher=None) -> dict:
     """Only retry a public exact-item 403, bounded by four total attempts."""
     delays = ((0, 7, 14, 21)
               if os.getenv("JIRUM_LOWCHART_403_RETRY_ENABLED") == "true"
@@ -251,7 +274,8 @@ def lookup_exact_item_photo(identity: dict, telegram_title: str,
         elif delay:
             sleeper(delay)
         result = _lookup_exact_item_photo_once(
-            identity, telegram_title, opener=opener)
+            identity, telegram_title, opener=opener,
+            browser_fetcher=browser_fetcher)
         if result.get("http_status") != 403:
             return result
         if result.get("retry_after_seconds"):
