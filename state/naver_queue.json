@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107491",
-    "run_id": "53219161985",
-    "claimed_at": "2027-01-01T23:55:01.680689+00:00"
-  },
+  "inflight": null,
   "receipts": [
-    {
-      "id": "leejungjae-building-1225",
-      "status": "PUBLISHED",
-      "url": "https://blog.naver.com/mw5114/224530731889"
-    },
     {
       "id": "seo-inyoung-wedding-1226",
       "status": "PUBLISHED",
@@ -1005,6 +996,11 @@
       "id": "gwansesa-ai-1225",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540133083"
+    },
+    {
+      "id": "hotdeal-107491",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540135487"
     }
   ]
 }
