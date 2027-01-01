@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "gwansesa-ai-1225",
-    "run_id": "53218740445",
-    "claimed_at": "2027-01-01T23:51:26.237100+00:00"
-  },
+  "inflight": null,
   "receipts": [
-    {
-      "id": "leejiyoung-etoos-1225",
-      "status": "PUBLISHED",
-      "url": "https://blog.naver.com/mw5114/224530416508"
-    },
     {
       "id": "leejungjae-building-1225",
       "status": "PUBLISHED",
@@ -1005,6 +996,11 @@
       "id": "hotdeal-107490",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540131333"
+    },
+    {
+      "id": "gwansesa-ai-1225",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540133083"
     }
   ]
 }
