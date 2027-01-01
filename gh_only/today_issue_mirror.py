@@ -845,6 +845,10 @@ def verify_layout(article, observed, *, strict_bold=True):
                 kept = []
                 for line in text.split("\n"):
                     if line in hrefs:
+                        # A real card rendered: the typed URL line is
+                        # the accepted duplicate, wherever it merged.
+                        if ("link_card", "") in actual:
+                            continue
                         if line in seen:
                             continue
                         seen.add(line)
