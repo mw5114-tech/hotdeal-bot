@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107176,
-  "pending": [
-    {
-      "id": 107176,
-      "source_message_id": 107176,
-      "source_post_url": "https://t.me/jirum/107176",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/DKUFkEB",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 15,190원\n동동동 북치고 랄랄라 노래하고\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/DKUFkEB\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 15190,
-      "posted_at_utc": "2027-01-01T01:08:39+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106378": {
       "url": "https://blog.naver.com/mw5114/224535590621",
@@ -6174,6 +6163,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "[쿠팡🔥핫딜] 코카콜라 오리지널, 1.8L, 8개",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n코카콜라 오리지널, 1.8L, 8개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 14,970원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jWEZGzdGvY",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107176": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2027-01-01T01:10:21.847299+00:00",
+      "source_post_url": "https://t.me/jirum/107176",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107176,
+        "source_post_url": "https://t.me/jirum/107176",
+        "posted_at_utc": "2027-01-01T01:08:39+00:00",
+        "fresh_until_utc": "2027-01-01T02:08:39+00:00",
+        "recorded_at_utc": "2027-01-01T01:10:21.847250+00:00",
+        "run_id": "53066968218",
+        "reason": "LOWCHART_HTTP_403",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "345580240",
+        "item_id": "1097526494",
+        "vendor_item_id": "5619750200",
+        "product_name": "동동동 북치고 랄랄라 노래하고, 블루래빗",
+        "product_name_source": "source_link_selected_title",
+        "lowchart_item_url": "https://www.lowchart.com/345580240-1097526494",
+        "source_identity_hint": {
+          "product_id": "345580240",
+          "item_id": "1097526494",
+          "vendor_item_id": "5619750200"
+        },
+        "source_sale_price_krw": 15190,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jWFHAD42NM",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 동동동 북치고 랄랄라 노래하고, 블루래빗",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n동동동 북치고 랄랄라 노래하고, 블루래빗\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 15,190원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jWFHAD42NM",
         "media_to_add": [
           "product_photo",
           "price_graph"
