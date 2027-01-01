@@ -154,7 +154,14 @@ def lowchart_candidates(link, title, pid, vendor=None):
         return max(1, min(cap, int((deadline - time.monotonic()) * 1000)))
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
-        page = browser.new_page(locale="ko-KR")
+        # Same ordinary Windows Chrome profile as the exact-item
+        # browser fallback; default headless UA is needlessly distinct.
+        from gh_only.lowchart_browser_page import WINDOWS_CHROME_UA
+        ctx = browser.new_context(
+            locale="ko-KR", timezone_id="Asia/Seoul",
+            viewport={"width": 1180, "height": 950},
+            user_agent=WINDOWS_CHROME_UA)
+        page = ctx.new_page()
         page.route("**/*", lambda r: r.abort() if (
             r.request.is_navigation_request() and
             urlsplit(r.request.url).hostname not in ("www.lowchart.com", "lowchart.com")
