@@ -26,7 +26,7 @@ MAX_CHART_BYTES = 2_500_000
 # Hard caps so one product can never stall the batch: navigation plus a
 # bounded wait for a managed challenge to clear, then give up to handoff.
 NAV_TIMEOUT_MS = 25_000
-CHALLENGE_WAIT_SECONDS = 35.0
+CHALLENGE_WAIT_SECONDS = 20.0
 CHART_WAIT_SECONDS = 8.0
 WINDOWS_CHROME_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -40,6 +40,11 @@ _CHALLENGE_MARKERS = (
     "attention required",
 )
 _chart_png_cache: dict[tuple[str, str], bytes] = {}
+# One persistent challenge failure means this runner's IP is challenged;
+# retrying the browser for every product in the same run would only add
+# delay before the Muse handoff. Trip a per-process breaker instead and
+# let the next run (new runner/IP) test again.
+_browser_challenged = False
 
 
 def enabled() -> bool:
@@ -72,7 +77,9 @@ def _store_chart_png(product_id: str, item_id: str, data) -> None:
 
 
 def reset_for_tests() -> None:
+    global _browser_challenged
     _chart_png_cache.clear()
+    _browser_challenged = False
 
 
 def fetch_page_html(product_id: str, item_id: str, *,
@@ -83,7 +90,7 @@ def fetch_page_html(product_id: str, item_id: str, *,
     Never raises: every failure degrades to the caller's existing
     403/handoff behaviour.
     """
-    if not enabled():
+    if not enabled() or _browser_challenged:
         return None
     if not (isinstance(product_id, str) and isinstance(item_id, str)
             and re.fullmatch(r"\d{5,18}", product_id)
@@ -171,6 +178,8 @@ def fetch_page_html(product_id: str, item_id: str, *,
                     record_response(observation, 200 if ok else status,
                                     getattr(response, "headers", None))
                 if not ok:
+                    if is_challenge_page(html, title):
+                        globals()["_browser_challenged"] = True
                     print("LOWCHART_BROWSER_PAGE_FAILED " + str({
                         "product_id": product_id, "item_id": item_id,
                         "http_status": status,
