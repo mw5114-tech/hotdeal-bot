@@ -163,7 +163,7 @@ def parse_reference(html: str, source_url: str, product_id: str, item_id: str,
 
 
 def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
-                    deal_price: int, opener=None) -> dict:
+                    deal_price: int, opener=None, browser_fetcher=None) -> dict:
     url = build_url(product_id, item_id)
     from gh_only.lowchart_denial_diagnostics import (cooldown_remaining, diagnose_denial,
         begin_request, record_response)
@@ -197,6 +197,27 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
             host=urlsplit(response.geturl()).hostname
             body=response.read(MAX_BODY + 1)
     except error.HTTPError as exc:
+        # Same Cloudflare challenge fallback as the photo reader: one
+        # real-browser attempt, then the existing 403 behaviour.
+        if exc.code == 403 and not (exc.headers or {}).get("Retry-After"):
+            fetcher = browser_fetcher
+            if fetcher is None and opener is None:
+                from gh_only.lowchart_browser_page import fetch_page_html
+                fetcher = lambda p, i: fetch_page_html(p, i, operation="price")
+            if fetcher is not None:
+                try:
+                    browser_html = fetcher(product_id, item_id)
+                except Exception:
+                    browser_html = None
+                if browser_html:
+                    if opener is None:
+                        from gh_only.lowchart_pacing import store_page
+                        store_page(product_id, item_id, browser_html)
+                    return {"http_status": 200,
+                            "read_via_browser_fallback": True,
+                            **parse_reference(browser_html, url, product_id,
+                                              item_id, expected_tokens,
+                                              deal_price)}
         diagnostics = diagnose_denial(exc, "price", None if response_seen else observation)
         return {**diagnostics, "provider": "lowchart", "http_status": exc.code,
                 "reason": "HTTP_ERROR", "usable_historical_reference": False}
@@ -218,7 +239,8 @@ def _fetch_one_once(product_id: str, item_id: str, expected_tokens: tuple[str, .
 
 
 def fetch_one(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
-              deal_price: int, opener=None, *, sleeper=None, ready=None) -> dict:
+              deal_price: int, opener=None, *, sleeper=None, ready=None,
+              browser_fetcher=None) -> dict:
     """Bounded recovery for transient 403 from the exact public item page.
 
     A 200 is accepted only if the existing strict parser verifies this
@@ -250,7 +272,8 @@ def fetch_one(product_id: str, item_id: str, expected_tokens: tuple[str, ...],
         elif delay:
             sleeper(delay)
         result = _fetch_one_once(product_id, item_id, expected_tokens,
-                                 deal_price, opener=opener)
+                                 deal_price, opener=opener,
+                                 browser_fetcher=browser_fetcher)
         if result.get("http_status") != 403:
             return result
         if result.get("retry_after_seconds"):
