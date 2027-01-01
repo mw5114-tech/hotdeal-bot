@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107171",
-    "run_id": "53066264569",
-    "claimed_at": "2027-01-01T01:03:48.126148+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -570,6 +566,11 @@
       "id": "tzuyu-solo-letter-0101",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224539049338"
+    },
+    {
+      "id": "hotdeal-107171",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224539069843"
     }
   ]
 }
