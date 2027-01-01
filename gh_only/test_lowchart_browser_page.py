@@ -140,7 +140,22 @@ class BrowserPageTests(unittest.TestCase):
                 [CHALLENGE_HTML, CHALLENGE_HTML], self.clock_state),
             clock=lambda: self.clock_state[0])
         self.assertIsNone(html)
-        self.assertLessEqual(self.clock_state[0], 60.0)
+        self.assertLessEqual(self.clock_state[0], 30.0)
+
+    def test_challenge_failure_trips_breaker_for_this_process(self):
+        first = browser_page.fetch_page_html(
+            PID, IID,
+            playwright_factory=factory_for(
+                [CHALLENGE_HTML, CHALLENGE_HTML], self.clock_state),
+            clock=lambda: self.clock_state[0])
+        self.assertIsNone(first)
+        # Second product in the same run must not pay the wait again.
+        second = browser_page.fetch_page_html(
+            PID, IID,
+            playwright_factory=factory_for(
+                [PRODUCT_HTML], self.clock_state),
+            clock=lambda: self.clock_state[0])
+        self.assertIsNone(second)
 
     def test_kill_switch_disables_browser(self):
         with patch.dict(os.environ,
