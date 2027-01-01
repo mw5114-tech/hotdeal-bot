@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107343",
-    "run_id": "53163581674",
-    "claimed_at": "2027-01-01T16:09:51.602863+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -890,6 +886,11 @@
       "id": "hotdeal-107342",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224539599287"
+    },
+    {
+      "id": "hotdeal-107343",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224539949016"
     }
   ]
 }
