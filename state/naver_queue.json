@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "gs25-milktea-0101",
-    "run_id": "53112313077",
-    "claimed_at": "2027-01-01T08:22:04.570898+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -840,6 +836,11 @@
       "id": "hotdeal-107305",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224539508633"
+    },
+    {
+      "id": "gs25-milktea-0101",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224539509874"
     }
   ]
 }
