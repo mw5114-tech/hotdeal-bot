@@ -863,6 +863,10 @@ def verify_layout(article, observed, *, strict_bold=True):
                     continue
                 collapsed.append(row)
             if collapsed != expected and collapsed != without_card:
+                print("LAYOUT_DIAG expected=" + repr(
+                    [(k, t[:40]) for k, t in expected]), flush=True)
+                print("LAYOUT_DIAG actual=" + repr(
+                    [(k, t[:40]) for k, t in collapsed]), flush=True)
                 raise RuntimeError(
                     "ISSUE_EDITOR_TEXT_OR_PHOTO_ORDER_MISMATCH")
     wanted_links = {r["href"] for b in article["blocks"] if b["kind"]=="text"
