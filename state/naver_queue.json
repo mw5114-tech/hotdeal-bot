@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107490",
-    "run_id": "53218475513",
-    "claimed_at": "2027-01-01T23:48:47.354846+00:00"
-  },
+  "inflight": null,
   "receipts": [
-    {
-      "id": "gwansesa-ai-1225",
-      "status": "PUBLISHED",
-      "url": "https://blog.naver.com/mw5114/224530111169"
-    },
     {
       "id": "leejiyoung-etoos-1225",
       "status": "PUBLISHED",
@@ -1005,6 +996,11 @@
       "id": "2026-12-24-kimsong",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540127672"
+    },
+    {
+      "id": "hotdeal-107490",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540131333"
     }
   ]
 }
