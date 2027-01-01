@@ -836,7 +836,14 @@ def verify_layout(article, observed, *, strict_bold=True):
             # occurrence, plus truncated typed lines, and recompare.
             hrefs = [b["href"] for b in article["blocks"]
                      if b["kind"] == "link_card"]
-            seen = set()
+            seen = []
+            expected_href_lines = {}
+            for _k, _t in expected:
+                if _k == "text":
+                    for _line in _t.split("\n"):
+                        if _line in hrefs:
+                            expected_href_lines[_line] = (
+                                expected_href_lines.get(_line, 0) + 1)
             stripped = []
             for kind, text in actual:
                 if kind != "text" or not hrefs:
@@ -845,13 +852,13 @@ def verify_layout(article, observed, *, strict_bold=True):
                 kept = []
                 for line in text.split("\n"):
                     if line in hrefs:
-                        # A real card rendered: the typed URL line is
-                        # the accepted duplicate, wherever it merged.
-                        if ("link_card", "") in actual:
+                        # Typed URL lines beyond the count the article
+                        # itself expects are the accepted duplicate
+                        # (kim 2026-12-31), wherever they merged.
+                        if seen.count(line) >= expected_href_lines.get(
+                                line, 0):
                             continue
-                        if line in seen:
-                            continue
-                        seen.add(line)
+                        seen.append(line)
                     elif ("link.coupang.com" in line and any(
                             h.startswith(line) for h in hrefs)):
                         continue  # truncated typed URL line
