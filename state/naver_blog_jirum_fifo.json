@@ -3,17 +3,6 @@
   "last_scanned_id": 107479,
   "pending": [
     {
-      "id": 107477,
-      "source_message_id": 107477,
-      "source_post_url": "https://t.me/jirum/107477",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/uXgBE4F",
-      "title": "[FM코리아/쿠팡] ☆특가",
-      "source_text": "[FM코리아/쿠팡] ☆특가 5,230원\n롯데카스타드 오리지널, 138g, 3개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/uXgBE4F\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 5230,
-      "posted_at_utc": "2027-01-01T16:21:26+00:00",
-      "identity_prepare_failure_count": 1
-    },
-    {
       "id": 107478,
       "source_message_id": 107478,
       "source_post_url": "https://t.me/jirum/107478",
@@ -8911,6 +8900,11 @@
           "6시간 동일 상품 중복 및 발행 여부 확인"
         ]
       }
+    },
+    "107477": {
+      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
+      "attempts": 2,
+      "at": "2027-01-01T16:22:25.015236+00:00"
     }
   },
   "in_flight": null,
