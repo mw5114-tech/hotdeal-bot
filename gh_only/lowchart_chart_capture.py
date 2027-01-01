@@ -170,6 +170,26 @@ def capture_chart_image(browser, identity: dict | None, folder: Path,
         path = folder / f"jirum_{source_id}_lowchart_chart.png"
         # Never inherit a prior run's local artifact on a failed new attempt.
         path.unlink(missing_ok=True)
+        # If the browser page fallback already kept the native PNG while
+        # loading this exact page, reuse it instead of a second load
+        # that could hit the same Cloudflare challenge again.
+        try:
+            from gh_only.lowchart_browser_page import cached_chart_png
+            cached_png = cached_chart_png(*keys)
+        except Exception:
+            cached_png = None
+        if cached_png:
+            quality = _inspect_native_png(cached_png)
+            if quality is not None:
+                path.write_bytes(cached_png)
+                print("LOWCHART_NATIVE_CHART_VERIFIED " + str({
+                    "source_id": source_id,
+                    "product_id": keys[0], "item_id": keys[1],
+                    "bytes": len(cached_png), "exact_item": True,
+                    "source": "browser_page_cache",
+                    **quality,
+                }))
+                return path
         ctx = browser.new_context(
             locale="ko-KR", viewport={"width": 1180, "height": 950},
             device_scale_factor=1,
