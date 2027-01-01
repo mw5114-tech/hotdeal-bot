@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107482,
-  "pending": [
-    {
-      "id": 107482,
-      "source_message_id": 107482,
-      "source_post_url": "https://t.me/jirum/107482",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/KJUeppu",
-      "title": "[어미새/쿠팡] ☆특가",
-      "source_text": "[어미새/쿠팡] ☆특가 7,960원\n비첸향 포크플로스 110g\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/KJUeppu\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 7960,
-      "posted_at_utc": "2027-01-01T16:45:26+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106781": {
       "url": "https://blog.naver.com/mw5114/224537255140",
@@ -8987,6 +8976,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "[쿠팡🔥핫딜] 켄트 오리지널 초극세모 칫솔, 6개입, 1세트",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n켄트 오리지널 초극세모 칫솔, 6개입, 1세트\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 7,570원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jXJzKn33SK",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107482": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2027-01-01T16:46:49.582014+00:00",
+      "source_post_url": "https://t.me/jirum/107482",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107482,
+        "source_post_url": "https://t.me/jirum/107482",
+        "posted_at_utc": "2027-01-01T16:45:26+00:00",
+        "fresh_until_utc": "2027-01-01T17:45:26+00:00",
+        "recorded_at_utc": "2027-01-01T16:46:49.581980+00:00",
+        "run_id": "53168151759",
+        "reason": "LOWCHART_HTTP_403",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "6274104433",
+        "item_id": "25289392398",
+        "vendor_item_id": "92284844532",
+        "product_name": "비첸향 포크플로스, 1개, 110g",
+        "product_name_source": "source_link_selected_title",
+        "lowchart_item_url": "https://www.lowchart.com/6274104433-25289392398",
+        "source_identity_hint": {
+          "product_id": "6274104433",
+          "item_id": "25289392398",
+          "vendor_item_id": "92284844532"
+        },
+        "source_sale_price_krw": 7960,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jXKCF8Xxv2",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 비첸향 포크플로스, 1개, 110g",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n비첸향 포크플로스, 1개, 110g\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 7,960원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jXKCF8Xxv2",
         "media_to_add": [
           "product_photo",
           "price_graph"
