@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107388,
-  "pending": [
-    {
-      "id": 107387,
-      "source_message_id": 107387,
-      "source_post_url": "https://t.me/jirum/107387",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/iJob3wp",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 9,500원\n아로마티카 수딩 알로에 베라 젤, 500ml, 1개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/iJob3wp\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 9500,
-      "posted_at_utc": "2027-01-01T11:27:11+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106759": {
       "url": "https://blog.naver.com/mw5114/224537140271",
@@ -8542,6 +8531,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "[쿠팡🔥핫딜] 오뚜기 고소한 골드 마요네스, 300g, 2개",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n오뚜기 고소한 골드 마요네스, 300g, 2개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 4,880원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jXmELDFkrc",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107387": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2027-01-01T11:28:47.444332+00:00",
+      "source_post_url": "https://t.me/jirum/107387",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107387,
+        "source_post_url": "https://t.me/jirum/107387",
+        "posted_at_utc": "2027-01-01T11:27:11+00:00",
+        "fresh_until_utc": "2027-01-01T12:27:11+00:00",
+        "recorded_at_utc": "2027-01-01T11:28:47.444262+00:00",
+        "run_id": "53131949550",
+        "reason": "LOWCHART_HTTP_403",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "6593720921",
+        "item_id": "3597893666",
+        "vendor_item_id": "4813047997",
+        "product_name": "아로마티카 수딩 알로에 베라 젤, 500ml, 1개",
+        "product_name_source": "source_link_selected_title",
+        "lowchart_item_url": "https://www.lowchart.com/6593720921-3597893666",
+        "source_identity_hint": {
+          "product_id": "6593720921",
+          "item_id": "3597893666",
+          "vendor_item_id": "4813047997"
+        },
+        "source_sale_price_krw": 9500,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jXnTAUyhrM",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 아로마티카 수딩 알로에 베라 젤, 500ml, 1개",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n아로마티카 수딩 알로에 베라 젤, 500ml, 1개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 9,500원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jXnTAUyhrM",
         "media_to_add": [
           "product_photo",
           "price_graph"
