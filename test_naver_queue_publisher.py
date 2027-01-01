@@ -114,6 +114,23 @@ class QueuePublisherTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             q.load_package(bad)
 
+    def test_hotdeal_thumbnail_validation(self):
+        # Normal: disclosure text, then product photo.
+        q.validate_hotdeal_thumbnail({"board": "오늘의 핫딜", "blocks": [
+            {"kind": "text"}, {"kind": "image"}, {"kind": "image"}]})
+        # Photo-only (no chart) is fine.
+        q.validate_hotdeal_thumbnail({"board": "오늘의 핫딜", "blocks": [
+            {"kind": "text"}, {"kind": "image"}]})
+        # Chart-only late image (107190/107191 style) is rejected.
+        with self.assertRaises(RuntimeError):
+            q.validate_hotdeal_thumbnail({"board": "오늘의 핫딜", "blocks": [
+                {"kind": "text"}, {"kind": "text"}, {"kind": "text"},
+                {"kind": "image"}]})
+        # Other boards are unaffected.
+        q.validate_hotdeal_thumbnail({"board": "오늘의 이슈", "blocks": [
+            {"kind": "text"}]})
+
+
     def test_state_validation(self):
         q.validate_queue_state({"schema": 1, "inflight": None, "receipts": []})
         q.validate_queue_state({"schema": 1, "inflight": {"id": "a-1"},
