@@ -284,6 +284,19 @@ def resolve_base64_image(value):
     return Path(handle.name)
 
 
+def validate_hotdeal_thumbnail(article):
+    """Hotdeal posts need the product photo up front: Naver uses the first
+    image as the list thumbnail, so a package whose only image is the price
+    chart (or with no early image) publishes with a missing/odd thumbnail.
+    Normal format is disclosure text, then product photo. Applied only to
+    the pending package at publish time, not in check mode, so already
+    published packages retained in queue/ do not fail validation."""
+    if article.get("board") != "오늘의 핫딜":
+        return
+    if not any(b["kind"] == "image" for b in article["blocks"][:2]):
+        raise RuntimeError("QUEUE_HOTDEAL_PRODUCT_PHOTO_MISSING")
+
+
 def attach_image_hashes(article):
     for block in article["blocks"]:
         if block["kind"] == "image":
@@ -346,6 +359,7 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
         print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
         return
     ident, article = load_package(pending[0])
+    validate_hotdeal_thumbnail(article)
     attach_image_hashes(article)
     from gh_only import naver_daily_quota as quota
     from playwright.sync_api import sync_playwright
