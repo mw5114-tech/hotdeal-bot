@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107251",
-    "run_id": "53089721892",
-    "claimed_at": "2027-01-01T04:41:47.826593+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "2026-12-24-kimsong",
@@ -735,6 +731,11 @@
       "id": "ryujin-accident-0101",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224539289139"
+    },
+    {
+      "id": "hotdeal-107251",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224539292611"
     }
   ]
 }
