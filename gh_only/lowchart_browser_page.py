@@ -114,8 +114,13 @@ def fetch_page_html(product_id: str, item_id: str, *,
             try:
                 ctx = browser.new_context(
                     locale="ko-KR",
+                    timezone_id="Asia/Seoul",
                     viewport={"width": 1180, "height": 950},
                     user_agent=WINDOWS_CHROME_UA,
+                    extra_http_headers={
+                        "Accept-Language":
+                            "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+                    },
                 )
                 page = ctx.new_page()
 
