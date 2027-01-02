@@ -178,6 +178,96 @@ class QueuePublisherTests(unittest.TestCase):
         with mock.patch.object(q, "QueueStore", side_effect=AssertionError):
             q.run("check")
 
+    # --- publish_pending: one run drains the whole backlog (2027-01-02) ---
+    class FakeStore:
+        def __init__(self):
+            self.claimed = []
+            self.finished = []
+        def claim(self, ident):
+            self.claimed.append(ident)
+            return {"id": ident}
+        def finish(self, ident, url):
+            self.finished.append((ident, url))
+        def read(self):
+            return {"schema": 1, "inflight": None, "receipts": []}, "sha"
+
+    def test_publish_pending_drains_all_in_order(self):
+        paths = []
+        for name in ("hotdeal-1", "hotdeal-2", "hotdeal-3"):
+            paths.append(self.write_pkg(name + ".json", {
+                "title": name,
+                "blocks": [{"kind": "text", "text": "본문"}]}))
+        store = self.FakeStore()
+        urls = iter(["https://blog.naver.com/mw5114/224540000001",
+                     "https://blog.naver.com/mw5114/224540000002",
+                     "https://blog.naver.com/mw5114/224540000003"])
+        def fake_publish(browser, article, claim, category=None):
+            claim()
+            return next(urls)
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.publish_pending(
+                object(), paths, store, None, RuntimeError)
+        self.assertEqual(published, ["hotdeal-1", "hotdeal-2", "hotdeal-3"])
+        self.assertEqual(remaining, 0)
+        self.assertEqual(store.claimed, published)
+        self.assertEqual([i for i, _ in store.finished], published)
+
+    def test_publish_pending_skips_same_source_duplicate(self):
+        paths = []
+        for name in ("hotdeal-7", "hotdeal-7-retrigger"):
+            paths.append(self.write_pkg(name + ".json", {
+                "title": name,
+                "blocks": [{"kind": "text", "text": "본문"}]}))
+        store = self.FakeStore()
+        def fake_publish(browser, article, claim, category=None):
+            claim()
+            return "https://blog.naver.com/mw5114/224540000007"
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.publish_pending(
+                object(), paths, store, None, RuntimeError)
+        self.assertEqual(published, ["hotdeal-7"])
+        self.assertEqual(remaining, 0)
+
+    def test_publish_pending_quota_stops_cleanly(self):
+        class QuotaReached(Exception):
+            pass
+        paths = []
+        for name in ("hotdeal-8", "hotdeal-9"):
+            paths.append(self.write_pkg(name + ".json", {
+                "title": name,
+                "blocks": [{"kind": "text", "text": "본문"}]}))
+        store = self.FakeStore()
+        calls = []
+        def fake_publish(browser, article, claim, category=None):
+            calls.append(article["title"])
+            if len(calls) == 1:
+                claim()
+                return "https://blog.naver.com/mw5114/224540000008"
+            raise QuotaReached()
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.publish_pending(
+                object(), paths, store, None, QuotaReached)
+        self.assertEqual(published, ["hotdeal-8"])
+        self.assertEqual(remaining, 1)
+
+    def test_publish_pending_time_budget(self):
+        paths = []
+        for name in ("hotdeal-10", "hotdeal-11", "hotdeal-12"):
+            paths.append(self.write_pkg(name + ".json", {
+                "title": name,
+                "blocks": [{"kind": "text", "text": "본문"}]}))
+        store = self.FakeStore()
+        ticks = iter([0, 1000])  # start, then budget already exceeded
+        def fake_publish(browser, article, claim, category=None):
+            claim()
+            return "https://blog.naver.com/mw5114/224540000010"
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.publish_pending(
+                object(), paths, store, None, RuntimeError,
+                max_seconds=480, clock=lambda: next(ticks))
+        self.assertEqual(published, ["hotdeal-10"])
+        self.assertEqual(remaining, 2)
+
 
 if __name__ == "__main__":
     unittest.main()
