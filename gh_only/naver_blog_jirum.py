@@ -44,34 +44,63 @@ BATCH_COMMIT_VISIBILITY_READS = 12
 BATCH_COMMIT_VISIBILITY_SLEEP_SECONDS = 1
 
 
-def naver_title(title: str) -> str:
-    """Fit long hotdeal headlines safely under SmartEditor title input limits.
+# SEO title (kim 2027-01-02): product name first so a product-name search
+# matches the front of the title, then the 쿠팡 핫딜 search terms, keeping
+# any trailing [NN%할인] badge last:
+#   "클릭유 1A등급 우유, 950ml, 8개 쿠팡 핫딜 [38%할인]"
+#   "상품명 쿠팡 핫딜 특가"            (no verified discount)
+NAVER_SEO_TITLE_RE = re.compile(
+    r" 쿠팡 (?:핫딜|골드박스)(?: 특가)?"
+    r"(?: \[[0-9]{1,3}%할인\]| \[유사상품가 대비 [0-9]{1,3}%↓\])?$"
+)
 
-    Preserve the [쿠팡🔥핫딜] prefix and trailing [NN%할인] where possible.
+
+def naver_title(title: str) -> str:
+    """Rewrite a hotdeal headline product-first and fit the 88-unit limit.
+
+    Accepts the legacy "[쿠팡🔥핫딜] 상품명 [NN%할인]" form, the goldbox
+    variant, and an already-SEO title (idempotent). The product name leads,
+    "쿠팡 핫딜" follows it, and a trailing discount badge stays last.
     Use UTF-16 code units since emoji occupy two units in browser editors.
     """
-    prefix = "[쿠팡🔥핫딜] "
-    if not isinstance(title, str) or not title.startswith(prefix):
+    if not isinstance(title, str) or not title.strip():
         raise ValueError("NAVER_TITLE_PREFIX_INVALID")
     original = re.sub(r"\s+", " ", title).strip()
-    match = re.search(r"( \[[0-9]{1,3}%할인\])$", original)
+    keyword = "쿠팡 핫딜"
+    for prefix, word in (("[쿠팡🔥핫딜] ", "쿠팡 핫딜"),
+                         ("[쿠팡🎁골드박스] ", "쿠팡 골드박스")):
+        if original.startswith(prefix):
+            keyword = word
+            original = original[len(prefix):].strip()
+            break
+    match = re.search(
+        r"( \[[0-9]{1,3}%할인\]| \[유사상품가 대비 [0-9]{1,3}%↓\])$",
+        original)
     suffix = match.group(1) if match else ""
-    product = original[len(prefix):len(original) - len(suffix) if suffix else None]
-    if not product.strip():
+    product = original[:len(original) - len(suffix) if suffix else None].strip()
+    # Strip an existing SEO tail so re-running never duplicates it.
+    tail = re.search(r" 쿠팡 (?:핫딜|골드박스)(?: 특가)?$", product)
+    if tail:
+        keyword = tail.group(0).strip().removesuffix(" 특가")
+        product = product[:tail.start()].strip()
+    if not product:
         raise ValueError("NAVER_TITLE_PRODUCT_MISSING")
+    tail_text = f" {keyword}" + ("" if suffix else " 특가") + suffix
+
     def units(value: str) -> int:
         return len(value.encode("utf-16-le")) // 2
-    if units(original) <= NAVER_TITLE_MAX_UTF16_UNITS:
-        return original
-    budget = NAVER_TITLE_MAX_UTF16_UNITS - units(prefix) - units(suffix) - 1
+
+    if units(product + tail_text) <= NAVER_TITLE_MAX_UTF16_UNITS:
+        return product + tail_text
+    budget = NAVER_TITLE_MAX_UTF16_UNITS - units(tail_text) - 1
     if budget < 8:
         raise ValueError("NAVER_TITLE_INSUFFICIENT_BUDGET")
     out = ""
-    for ch in product.strip():
+    for ch in product:
         if units(out + ch) > budget:
             break
         out += ch
-    shortened = (prefix + out.rstrip() + "…" + suffix).strip()
+    shortened = out.rstrip(" ,") + "…" + tail_text
     if units(shortened) > NAVER_TITLE_MAX_UTF16_UNITS:
         raise ValueError("NAVER_TITLE_SIZE_EXCEEDED")
     return shortened
