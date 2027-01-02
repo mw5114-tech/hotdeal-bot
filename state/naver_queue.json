@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hyeonhok-choi-0102",
-    "run_id": "53247646946",
-    "claimed_at": "2027-01-02T04:26:41.914858+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "kangsora-danggeun-1227",
@@ -1280,6 +1276,11 @@
       "id": "hotdeal-107608",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540389740"
+    },
+    {
+      "id": "hyeonhok-choi-0102",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540390158"
     }
   ]
 }
