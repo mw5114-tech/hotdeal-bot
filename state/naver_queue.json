@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "cu-red-sheep-dessert-0103",
-    "run_id": "53321325799",
-    "claimed_at": "2027-01-02T16:01:14.816127+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "kangsora-danggeun-1227",
@@ -1340,6 +1336,11 @@
       "id": "hotdeal-107632",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540487927"
+    },
+    {
+      "id": "cu-red-sheep-dessert-0103",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224541046841"
     }
   ]
 }
