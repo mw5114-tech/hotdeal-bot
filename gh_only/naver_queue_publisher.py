@@ -359,11 +359,11 @@ def record_confirmed_receipt(ident, url):
         print("::warning::QUEUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
 
 
-# Workflow timeout is 15min including setup (~1min). Stop starting a new
+# Workflow timeout is 30min including setup (~1min). Stop starting a new
 # package after this many seconds of publishing so a long backlog cannot
 # be killed mid-publish (which would strand an inflight claim); packages
 # not started stay queued and the next push/retrigger drains them.
-MAX_PUBLISH_SECONDS = 480
+MAX_PUBLISH_SECONDS = 1200
 
 
 def publish_pending(browser, pending, store, category, quota_reached,
@@ -485,7 +485,7 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
         print(f"QUEUE_CHECK_ONLY packages={len(packages)} NO_NAVER_NO_STATE_WRITE")
         return
     if (os.getenv("GITHUB_ACTIONS") != "true"
-            or os.getenv("GITHUB_EVENT_NAME") not in {"push", "workflow_dispatch"}
+            or os.getenv("GITHUB_EVENT_NAME") not in {"push", "workflow_dispatch", "schedule"}
             or os.getenv("GITHUB_REF") != "refs/heads/main"
             or os.getenv("GITHUB_RUN_ATTEMPT") != "1"):
         raise RuntimeError("QUEUE_PUBLISH_ONLY_MAIN_PUSH_OR_DISPATCH")

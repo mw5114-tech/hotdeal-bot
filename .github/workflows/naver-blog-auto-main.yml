@@ -209,6 +209,80 @@ jobs:
         if: always() && !cancelled() && env.NAVER_LOWCHART_MUSE_HANDOFF_ENABLED != 'true'
         run: python -m gh_only.lowchart_deferred naver
 
+  # kim 2027-01-03: Oracle presses this workflow when a Coupang deal
+  # appears; the SAME run must collect and publish to Naver with no
+  # VM polling and no extra dispatch hop. naver-blog-fifo above scans
+  # and records fresh drafts (direct-draft mode); this job then runs
+  # the Actions collector (deal1 photo + chart + OCR average, quota
+  # 100, 60m expiry, source_id dedup) and drains the queue publisher
+  # oldest-first in one browser, adopting packages pushed mid-run.
+  # Same concurrency group as the scan/queue jobs: publishing stays
+  # strictly serial, and because everything is state-based a pending
+  # run replaced by a newer Oracle press loses nothing -- the
+  # surviving run scans, collects and drains the whole backlog.
+  hotdeal-collect-publish:
+    needs: naver-blog-fifo
+    if: always() && github.ref == 'refs/heads/main' && github.run_attempt == 1 && inputs.smoke_test != true && needs.naver-blog-fifo.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: naver-blog-jirum-state-and-publisher
+      cancel-in-progress: false
+    env:
+      GH_STATE_TOKEN: ${{ github.token }}
+      NAVER_BLOG_STORAGE_STATE_JSON: ${{ secrets.NAVER_BLOG_STORAGE_STATE_JSON }}
+      QUEUE_MODE: publish
+      QUEUE_RECEIPT_DIR: naver-queue-receipts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore Chromium and pip caches
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            ~/.cache/pip
+          key: hotdeal-collect-publish-playwright-1.64.1-ocr-v1
+      - name: Install collector and publisher deps
+        run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0 rapidocr-onnxruntime
+          python -m playwright install --only-shell chromium
+          python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(headless=True); b.close(); p.stop()' || python -m playwright install --with-deps --only-shell chromium
+      - name: Collect fresh drafts into queue packages
+        id: collect
+        run: python -m gh_only.hotdeal_actions_collect
+      - name: Commit packages and collect state
+        if: steps.collect.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add queue state/hotdeal_actions_collect.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'hotdeal: actions collect packages [skip ci]'
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main || { git rebase --abort; sleep 5; }
+          done
+          git push origin HEAD:main
+      - name: Publish queue oldest-first without delay
+        if: steps.collect.outputs.dispatch_queue == 'true'
+        run: python -m gh_only.naver_queue_publisher publish
+      - name: Preserve confirmed receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naver-queue-confirmed-${{ github.run_id }}
+          path: naver-queue-receipts/*.json
+          if-no-files-found: ignore
+          retention-days: 14
+
   lowchart-retry-timer:
     needs: naver-blog-fifo
     if: always() && !cancelled() && needs.naver-blog-fifo.outputs.lowchart_retry_due != ''
