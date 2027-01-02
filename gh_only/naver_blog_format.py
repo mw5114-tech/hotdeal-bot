@@ -69,11 +69,29 @@ def build_blocks(draft: dict, verified: dict, source: dict,
     ):
         raise ValueError("NAVER_FORMAT_COMPARISON_INVALID")
 
+    # SEO copy (kim 2027-01-02): photo caption and an intro sentence repeat
+    # the product name with 쿠팡 핫딜/특가 search terms near the top, where
+    # Naver weighs them most, without inventing any price claim.
+    if basis == "fallcent_similar_search_current":
+        intro = (f"{product} 쿠팡 핫딜 특가 정보입니다. "
+                 "유사 상품 표시가와 비교한 가격 차이를 아래에서 확인해 보세요.")
+    elif (type(discount) is int and 1 <= discount <= 95
+          and comparison is not None and pct_basis):
+        intro = (f"{product} 쿠팡 핫딜 특가 정보입니다. "
+                 f"비교 기준가와 오늘 특가를 비교하면 약 {discount}% 할인된 가격입니다.")
+    elif comparison is not None:
+        intro = (f"{product} 쿠팡 핫딜 특가 정보입니다. "
+                 "비교 기준가와 오늘 특가를 함께 비교해 보세요.")
+    else:
+        intro = (f"{product} 쿠팡 핫딜 특가 정보입니다. "
+                 "오늘 특가 가격과 상품 옵션을 확인해 보세요.")
     blocks = [
         _block(DISCLOSURE, kind="disclosure"),
         {"type": "image", "kind": "hero_photo"},
+        _block(f"▲ {product} 상품 사진", kind="photo_caption"),
         _block("🛍️ 실시간 쿠팡 핫딜", label="🛍️ 실시간 쿠팡 핫딜", kind="heading"),
         _block(product, kind="product"),
+        _block(intro, kind="seo_intro"),
     ]
 
     # Do not represent Fallcent HIGH or Naver search as a usual price.
@@ -214,6 +232,9 @@ def build_blocks(draft: dict, verified: dict, source: dict,
     # Show one short, readable clickable label; never put the 100+ character
     # AFFSDP URL into public visible text. Store the full verified URL only as
     # structured metadata for Naver's native hyperlink editor.
+    blocks.append(_block(
+        f"{product} 구매 전 쿠팡 상세페이지에서 최종 가격과 옵션, "
+        "배송 조건을 확인해 주세요.", kind="seo_closing"))
     blocks.append({
         **_block("📦 쿠팡에서 상품정보 더보기",
                  label="📦 쿠팡에서 상품정보 더보기", kind="affiliate_link"),
@@ -295,6 +316,12 @@ def add_price_chart_block(blocks: list[dict]) -> bool:
     for index, block in enumerate(blocks):
         if block.get("kind") == "source_basis":
             blocks.insert(index + 1, {"type": "image", "kind": "price_chart"})
+            product = next((b["text"] for b in blocks
+                            if b.get("kind") == "product"), "")
+            if product:
+                blocks.insert(index + 2, _block(
+                    f"▲ {product} 쿠팡 가격 변동 그래프",
+                    kind="chart_caption"))
             return True
     return False
 
