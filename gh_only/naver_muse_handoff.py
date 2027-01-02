@@ -116,15 +116,20 @@ def build_receipt(row, exc):
         expires = None
     ready = bool(link and product and price and source_fresh(row))
     title = naver_title("[쿠팡🔥핫딜] " + (product or "상품명 확인 필요"))
+    shown = product or "[정확한 상품명 확인 필요]"
     body = "\n\n".join([
         DISCLOSURE,
         "[상품 사진 삽입]",
+        f"▲ {shown} 상품 사진",
         "🛍️ 실시간 쿠팡 핫딜",
-        product or "[정확한 상품명 확인 필요]",
+        shown,
+        f"{shown} 쿠팡 핫딜 특가 정보입니다. 오늘 특가 가격과 상품 옵션을 확인해 보세요.",
         "💸 평소 판매가 : 확인되지 않음",
         "🔥 오늘 특가 : " + (f"약 {price:,}원 (원본 게시 시점)" if price else "확인 필요"),
         "※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.",
         "[가격 그래프 삽입]",
+        f"▲ {shown} 쿠팡 가격 변동 그래프",
+        f"{shown} 구매 전 쿠팡 상세페이지에서 최종 가격과 옵션, 배송 조건을 확인해 주세요.",
         "📦 쿠팡에서 상품정보 더보기\n" + (link or "[공식 파트너스 링크 확인 필요]"),
     ])
     return {
@@ -164,8 +169,8 @@ def emit(receipt, folder):
                 "source_post_url", "posted_at_utc", "fresh_until_utc",
                 "source_sale_price_krw", "affiliate_link_status", "affiliate_link"):
         print("NAVER_MUSE_" + key.upper() + " " + str(receipt[key] if receipt[key] is not None else "UNAVAILABLE"))
-    print("NAVER_MUSE_TITLE_PREFIX 쿠팡🔥핫딜")
-    print("NAVER_MUSE_TITLE_PRODUCT " + receipt["title"].removeprefix("[쿠팡🔥핫딜] "))
+    print("NAVER_MUSE_TITLE_FORMAT 상품명 쿠팡 핫딜")
+    print("NAVER_MUSE_TITLE_PRODUCT " + str(receipt.get("product_name") or receipt["title"]))
     print("NAVER_MUSE_BODY_BEGIN")
     print(receipt["body"].replace("[상품 사진 삽입]", "(상품 사진 삽입)")
                        .replace("[가격 그래프 삽입]", "(가격 그래프 삽입)")
