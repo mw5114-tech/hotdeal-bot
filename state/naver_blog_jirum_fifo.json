@@ -3,42 +3,6 @@
   "last_scanned_id": 107552,
   "pending": [],
   "published": {
-    "106901": {
-      "url": "https://blog.naver.com/mw5114/224537812589",
-      "at": "2026-12-31T01:58:57.861398+00:00",
-      "product_id": "6612343792",
-      "item_id": "14999500549"
-    },
-    "106907": {
-      "url": "https://blog.naver.com/mw5114/224537842838",
-      "at": "2026-12-31T02:19:01.785123+00:00",
-      "product_id": "7871994095",
-      "item_id": "21507156410"
-    },
-    "106909": {
-      "url": "https://blog.naver.com/mw5114/224537847478",
-      "at": "2026-12-31T02:22:03.892388+00:00",
-      "product_id": "7679545441",
-      "item_id": "9450614"
-    },
-    "106910": {
-      "url": "https://blog.naver.com/mw5114/224537850395",
-      "at": "2026-12-31T02:24:00.937354+00:00",
-      "product_id": "4322537129",
-      "item_id": "17905523937"
-    },
-    "106911": {
-      "url": "https://blog.naver.com/mw5114/224537852229",
-      "at": "2026-12-31T02:25:15.481902+00:00",
-      "product_id": "1023003",
-      "item_id": "18016958617"
-    },
-    "106912": {
-      "url": "https://blog.naver.com/mw5114/224537854312",
-      "at": "2026-12-31T02:26:38.259082+00:00",
-      "product_id": "428791",
-      "item_id": "19712038275"
-    },
     "106917": {
       "url": "https://blog.naver.com/mw5114/224537890133",
       "at": "2026-12-31T02:52:35.821173+00:00",
@@ -444,16 +408,6 @@
       "claimed_at": "2026-12-22T18:49:21.169129+00:00",
       "source_post_url": "https://t.me/jirum/104097",
       "at": "2026-12-22T18:50:34.403183+00:00"
-    },
-    "106900": {
-      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
-      "attempts": 2,
-      "at": "2026-12-31T01:57:50.754077+00:00"
-    },
-    "106908": {
-      "reason": "SOURCE_EXACT_ITEM_UNRESOLVED",
-      "attempts": 2,
-      "at": "2026-12-31T02:19:52.408508+00:00"
     },
     "106913": {
       "reason": "PUBLISH_OUTCOME_UNCONFIRMED_NO_AUTORETRY",
@@ -9815,5 +9769,5 @@
     "detected_at": "2026-12-09T16:48:02.668160+00:00",
     "reason": "AUTH_REQUIRED"
   },
-  "archived_through_id": 106898
+  "archived_through_id": 106912
 }
