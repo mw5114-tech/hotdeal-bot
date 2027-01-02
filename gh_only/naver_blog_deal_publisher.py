@@ -5,6 +5,7 @@ publish. Upload a verified local product image before the submit button.
 """
 from __future__ import annotations
 
+import html
 import time
 from pathlib import Path
 
@@ -239,6 +240,50 @@ def _write_styled_block(page, item: dict) -> None:
     page.wait_for_timeout(550)
     page.keyboard.type(content[1:], delay=22)
     page.wait_for_timeout(260)
+
+
+def _write_caption_block(page, frame, item: dict) -> None:
+    """Write an SEO caption muted and centered: 11px gray, HTML paste.
+
+    SmartEditor ONE keeps pasted font-size (snapped to its size steps;
+    11px is the smallest) and text color. Styling is best-effort
+    decoration: if the paste path fails before any text lands, fall back
+    to plain typing so the caption text itself never blocks publishing.
+    """
+    content = item["text"]
+    size = item.get("font_size") or 11
+    color = item.get("color") or "#999999"
+    markup = (f'<p style="text-align:center">'
+              f'<span style="color:{color};font-size:{size}px">'
+              f'{html.escape(content)}</span></p>')
+    try:
+        frame.evaluate("""async ({markup, plain}) => {
+            await navigator.clipboard.write([new ClipboardItem({
+              'text/html': new Blob([markup], {type: 'text/html'}),
+              'text/plain': new Blob([plain], {type: 'text/plain'})
+            })]);
+        }""", {"markup": markup, "plain": content})
+        page.keyboard.press("ControlOrMeta+V")
+        page.wait_for_timeout(700)
+    except Exception as exc:
+        print("NAVER_CAPTION_PASTE_FALLBACK " + type(exc).__name__)
+    landed = frame.locator(".se-section-text .se-text-paragraph").filter(
+        has_text=content)
+    if landed.count() == 0:
+        # Nothing inserted: plain typing keeps the caption text intact.
+        _write_styled_block(page, item)
+        print("NAVER_CAPTION_STYLE_FALLBACK_TYPED " + str(item.get("kind")))
+        return
+    try:
+        style = landed.first.evaluate("""e => {
+            const span = e.querySelector('span') || e;
+            const cs = getComputedStyle(span);
+            return {fontSize: cs.fontSize, color: cs.color,
+                    textAlign: getComputedStyle(e).textAlign};
+        }""")
+        print("NAVER_CAPTION_STYLE " + str(item.get("kind")) + " " + str(style))
+    except Exception:
+        print("NAVER_CAPTION_STYLE_UNVERIFIED " + str(item.get("kind")))
 
 
 def _bold_existing_labels(page, frame, blocks: list[dict]) -> int:
@@ -828,7 +873,10 @@ def render_readable_blocks(page, frame, body_element, article: dict) -> None:
             continue
         if item.get("type") != "text":
             raise RuntimeError("NAVER_UNEXPECTED_BLOCK_TYPE")
-        _write_styled_block(page, item)
+        if item.get("kind") in ("photo_caption", "chart_caption"):
+            _write_caption_block(page, frame, item)
+        else:
+            _write_styled_block(page, item)
         written.append(item["text"])
         page.wait_for_timeout(90)
 

@@ -19,6 +19,8 @@ Queue package format (queue/<id>.json, id = filename stem):
         {"kind": "image", "data_base64": "<base64 jpeg/png/webp>"},
         {"kind": "text", "text": "..."},
         {"kind": "text", "text": "...", "bold": true},
+        {"kind": "text", "text": "▲ 상품 사진", "font_size": 11,
+         "color": "#999999", "align": "center"},
         {"kind": "link_card", "href": "https://link.coupang.com/a/..."}
       ]
     }
@@ -216,6 +218,25 @@ def load_package(path: Path):
                 run["bold"] = True
             if block.get("underline") is True:
                 run["underline"] = True
+            # Muted SEO captions (kim 2027-01-02): only SmartEditor's
+            # smallest size steps and a plain hex gray/color pass through,
+            # never arbitrary style strings from a package.
+            font_size = block.get("font_size")
+            if font_size is not None:
+                if font_size not in (11, 13):
+                    raise RuntimeError("QUEUE_FONT_SIZE_INVALID")
+                run["font_size"] = font_size
+            color = block.get("color")
+            if color is not None:
+                if not isinstance(color, str) or not re.fullmatch(
+                        r"#[0-9a-fA-F]{6}", color):
+                    raise RuntimeError("QUEUE_COLOR_INVALID")
+                run["color"] = color.lower()
+            align = block.get("align")
+            if align is not None:
+                if align != "center":
+                    raise RuntimeError("QUEUE_ALIGN_INVALID")
+                run["align"] = align
             href = block.get("href")
             if href is not None:
                 if not isinstance(href, str) or not href.startswith("https://"):

@@ -31,12 +31,25 @@ def price_line(value: int | None) -> str:
     return f"약 {value:,}원" if type(value) is int and value > 0 else "확인되지 않음"
 
 
+# SEO photo/chart captions stay in the body text for search, but render
+# muted and centered like a Tistory photo caption (kim 2027-01-02):
+# smallest SmartEditor size, mid gray.
+CAPTION_FONT_SIZE = 11
+CAPTION_COLOR = "#999999"
+CAPTION_KINDS = {"photo_caption", "chart_caption"}
+
+
 def _block(text: str, *, label: str = "", kind: str = "text") -> dict:
     if not isinstance(text, str) or not text.strip() or len(text) > 1000:
         raise ValueError("NAVER_FORMAT_EMPTY_OR_LONG_BLOCK")
     if label and not text.startswith(label):
         raise ValueError("NAVER_FORMAT_LABEL_MISMATCH")
-    return {"type": "text", "text": text, "bold_prefix": label, "kind": kind}
+    block = {"type": "text", "text": text, "bold_prefix": label, "kind": kind}
+    if kind in CAPTION_KINDS:
+        block["font_size"] = CAPTION_FONT_SIZE
+        block["color"] = CAPTION_COLOR
+        block["align"] = "center"
+    return block
 
 
 def build_blocks(draft: dict, verified: dict, source: dict,

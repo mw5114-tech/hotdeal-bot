@@ -730,12 +730,26 @@ def rich_html(block):
         for attr, tag in (("bold","strong"),("italic","em"),("underline","u"),("strike","s")):
             if run.get(attr):
                 t = f"<{tag}>{t}</{tag}>"
+        # Muted SEO captions: SmartEditor keeps pasted size/color; only
+        # allowlisted values are emitted, anything else is dropped.
+        size = run.get("font_size")
+        color = run.get("color")
+        styles = []
+        if size in (11, 13):
+            styles.append(f"font-size:{size}px")
+        if isinstance(color, str) and re.fullmatch(r"#[0-9a-fA-F]{6}", color):
+            styles.append(f"color:{color.lower()}")
+        if styles:
+            t = '<span style="' + ";".join(styles) + '">' + t + "</span>"
         if run.get("href"):
             href = urlsplit(run["href"])
             if href.scheme not in {"http","https"} or not href.netloc:
                 raise RuntimeError("ISSUE_LINK_INVALID")
             t = '<a href="' + html.escape(run["href"], quote=True) + '">' + t + "</a>"
         result.append(t)
+    # Centered caption paragraphs (Tistory-style photo captions).
+    if any(run.get("align") == "center" for run in block["runs"]):
+        return '<p style="text-align:center">' + "".join(result) + "</p>"
     return "<p>" + "".join(result) + "</p>"
 
 

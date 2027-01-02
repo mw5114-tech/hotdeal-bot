@@ -41,12 +41,27 @@ class QueuePublisherTests(unittest.TestCase):
                 {"kind": "image", "file": "queue/assets/a-1.jpg"},
                 {"kind": "text", "text": "본문입니다."},
                 {"kind": "text", "text": "굵게", "bold": True},
+                {"kind": "text", "text": "▲ 상품 사진",
+                 "font_size": 11, "color": "#999999", "align": "center"},
             ],
         })
         ident, article = q.load_package(path)
         self.assertEqual(ident, "2026-12-24-test")
         self.assertEqual(article["blocks"][1]["runs"], [{"text": "본문입니다."}])
         self.assertTrue(article["blocks"][2]["runs"][0]["bold"])
+        self.assertEqual(article["blocks"][3]["runs"][0]["font_size"], 11)
+        self.assertEqual(article["blocks"][3]["runs"][0]["color"], "#999999")
+        self.assertEqual(article["blocks"][3]["runs"][0]["align"], "center")
+        for bad_style in ({"font_size": 38}, {"font_size": "11px"},
+                          {"color": "red"}, {"color": "#99999"},
+                          {"color": "#999999;position:fixed"},
+                          {"align": "right"}, {"align": "center;position:fixed"}):
+            bad = self.write_pkg("badstyle.json", {
+                "title": "제목",
+                "blocks": [{"kind": "text", "text": "본문", **bad_style}],
+            })
+            with self.assertRaises(RuntimeError):
+                q.load_package(bad)
         q.attach_image_hashes(article)
         self.assertEqual(len(article["blocks"][0]["sha256"]), 64)
 

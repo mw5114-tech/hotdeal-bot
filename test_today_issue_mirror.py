@@ -354,6 +354,17 @@ class LogicTests(unittest.TestCase):
         ]}
         m.validate_article(article)
         self.assertEqual(m.rich_html(article["blocks"][0]),"<p>첫 문단 <strong>강조</strong></p>")
+        caption={"kind":"text","text":"▲ 상품 사진","runs":[
+            {"text":"▲ 상품 사진","font_size":11,"color":"#999999",
+             "align":"center"}]}
+        self.assertEqual(
+            m.rich_html(caption),
+            '<p style="text-align:center"><span style="font-size:11px;'
+            'color:#999999">▲ 상품 사진</span></p>')
+        # Non-allowlisted style values are dropped, never emitted raw.
+        evil={"kind":"text","text":"x","runs":[
+            {"text":"x","font_size":38,"color":"red;position:fixed"}]}
+        self.assertEqual(m.rich_html(evil),"<p>x</p>")
         good=[{"kind":"text","text":"첫 문단 강조","bold":["강조"]},
               {"kind":"image","text":""},{"kind":"text","text":"다음 문단"}]
         m.verify_layout(article,good)

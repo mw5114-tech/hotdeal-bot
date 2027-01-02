@@ -203,6 +203,13 @@ class FormattingTests(unittest.TestCase):
         self.assertEqual(blocks[chart + 1]["kind"], "chart_caption")
         self.assertIn("▲ 샘플 상품 10개 쿠팡 가격 변동 그래프",
                       blocks[chart + 1]["text"])
+        # Captions render muted (kim 2027-01-02): 11px gray, while the
+        # search text itself stays in the plain body.
+        for caption in (blocks[2], blocks[chart + 1]):
+            self.assertEqual(caption["font_size"], 11)
+            self.assertEqual(caption["color"], "#999999")
+            self.assertEqual(caption["align"], "center")
+        self.assertNotIn("font_size", blocks[3])
 
     def test_manual_test_notice(self):
         d,v,s = row()
