@@ -1,18 +1,7 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
   "last_scanned_id": 107633,
-  "pending": [
-    {
-      "id": 107632,
-      "source_message_id": 107632,
-      "source_post_url": "https://t.me/jirum/107632",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/Gmy8giU",
-      "title": "[아카라이브/쿠팡] ☆특가",
-      "source_text": "[아카라이브/쿠팡] ☆특가 3,480원\n풀무원자연건면 로스팅 서울 짜장 99g, 4개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/Gmy8giU\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 3480,
-      "posted_at_utc": "2027-01-02T05:52:32+00:00"
-    }
-  ],
+  "pending": [],
   "published": {
     "106954": {
       "url": "https://blog.naver.com/mw5114/224538135493",
@@ -11170,6 +11159,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "오뚜기 간편 미역국 5개입, 47.5g, 2개 쿠팡 핫딜 특가",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n▲ 오뚜기 간편 미역국 5개입, 47.5g, 2개 상품 사진\n\n🛍️ 실시간 쿠팡 핫딜\n\n오뚜기 간편 미역국 5개입, 47.5g, 2개\n\n오뚜기 간편 미역국 5개입, 47.5g, 2개 쿠팡 핫딜 특가 정보입니다. 오늘 특가 가격과 상품 옵션을 확인해 보세요.\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 4,480원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n▲ 오뚜기 간편 미역국 5개입, 47.5g, 2개 쿠팡 가격 변동 그래프\n\n오뚜기 간편 미역국 5개입, 47.5g, 2개 구매 전 쿠팡 상세페이지에서 최종 가격과 옵션, 배송 조건을 확인해 주세요.\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jYEfg0eIKG",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107632": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2027-01-02T05:54:00.797496+00:00",
+      "source_post_url": "https://t.me/jirum/107632",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107632,
+        "source_post_url": "https://t.me/jirum/107632",
+        "posted_at_utc": "2027-01-02T05:52:32+00:00",
+        "fresh_until_utc": "2027-01-02T06:52:32+00:00",
+        "recorded_at_utc": "2027-01-02T05:54:00.797410+00:00",
+        "run_id": "53256692986",
+        "reason": "LOWCHART_SKIPPED_DIRECT_DRAFT",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "7905263489",
+        "item_id": "21676713667",
+        "vendor_item_id": "88727118295",
+        "product_name": "풀무원자연건면 로스팅 서울 짜장 99g, 4개",
+        "product_name_source": "verified_lowchart_title",
+        "lowchart_item_url": "https://www.lowchart.com/7905263489-21676713667",
+        "source_identity_hint": {
+          "product_id": "7905263489",
+          "item_id": "21676713667",
+          "vendor_item_id": "88727118295"
+        },
+        "source_sale_price_krw": 3480,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jYESm7FSLI",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "풀무원자연건면 로스팅 서울 짜장 99g, 4개 쿠팡 핫딜 특가",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n▲ 풀무원자연건면 로스팅 서울 짜장 99g, 4개 상품 사진\n\n🛍️ 실시간 쿠팡 핫딜\n\n풀무원자연건면 로스팅 서울 짜장 99g, 4개\n\n풀무원자연건면 로스팅 서울 짜장 99g, 4개 쿠팡 핫딜 특가 정보입니다. 오늘 특가 가격과 상품 옵션을 확인해 보세요.\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 3,480원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n▲ 풀무원자연건면 로스팅 서울 짜장 99g, 4개 쿠팡 가격 변동 그래프\n\n풀무원자연건면 로스팅 서울 짜장 99g, 4개 구매 전 쿠팡 상세페이지에서 최종 가격과 옵션, 배송 조건을 확인해 주세요.\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jYESm7FSLI",
         "media_to_add": [
           "product_photo",
           "price_graph"
