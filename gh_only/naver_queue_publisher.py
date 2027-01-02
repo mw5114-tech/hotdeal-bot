@@ -26,9 +26,13 @@ Image files must be committed under queue/assets/ (jpg/png/webp, <=2.5MB),
 or embedded as data_base64 in the package (same format/size limits) for
 writers whose tooling can only push UTF-8 text. Embedded images are decoded
 to a temp file after the same PIL format verification; URLs are never fetched.
-One unprocessed package is published per run, oldest filename first.
-An inflight claim blocks further runs until a human confirms the outcome;
-uncertain publications are never retried automatically.
+All unprocessed packages in the checkout are published in one run, oldest
+filename first, reusing one browser (kim 2027-01-02: one-per-run plus a
+150s receipt wait in the watcher made backlogs drain ~3min per deal).
+A time budget stops starting new packages before the workflow timeout;
+the remainder stays queued for the next triggered run. An inflight claim
+blocks further runs until a human confirms the outcome; uncertain
+publications are never retried automatically.
 """
 from __future__ import annotations
 
@@ -40,6 +44,7 @@ import json
 import os
 import re
 import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib import error, request
@@ -326,6 +331,53 @@ def record_confirmed_receipt(ident, url):
         print("::warning::QUEUE_RECEIPT_ARTIFACT_WRITE_FAILED", flush=True)
 
 
+# Workflow timeout is 15min including setup (~1min). Stop starting a new
+# package after this many seconds of publishing so a long backlog cannot
+# be killed mid-publish (which would strand an inflight claim); packages
+# not started stay queued and the next push/retrigger drains them.
+MAX_PUBLISH_SECONDS = 480
+
+
+def publish_pending(browser, pending, store, category, quota_reached,
+                    done=(), max_seconds=MAX_PUBLISH_SECONDS,
+                    clock=time.monotonic):
+    """Publish pending packages oldest-first in this run. Returns
+    (published_ids, remaining_count). Quota stops the loop cleanly;
+    any other publish failure propagates with its inflight claim left
+    in place, exactly as the old one-per-run code behaved."""
+    done = set(done)
+    published = []
+    started = clock()
+    for index, path in enumerate(pending):
+        if source_key(path.stem) in done:
+            print(f"QUEUE_SKIP_DUPLICATE_SOURCE id={path.stem}")
+            continue
+        if published and clock() - started > max_seconds:
+            remaining = len(pending) - index
+            print(f"QUEUE_REMAINING={remaining} (time budget; next run drains)")
+            return published, remaining
+        ident, article = load_package(path)
+        validate_hotdeal_thumbnail(article)
+        attach_image_hashes(article)
+        try:
+            url = publish_article(
+                browser, article, lambda ident=ident: store.claim(ident),
+                category=category or article.get("board", CATEGORY))
+        except quota_reached:
+            latest, _ = retry_state(store.read, "queue_read_after_quota")
+            if latest.get("inflight"):
+                raise
+            # Keep the rest queued for a later day; never discard.
+            print("QUEUE_DAILY_QUOTA_REACHED_KEPT_FOR_LATER")
+            return published, len(pending) - index
+        record_confirmed_receipt(ident, url)
+        store.finish(ident, url)
+        done.add(source_key(ident))
+        published.append(ident)
+        print(f"QUEUE_PUBLISHED id={ident} {url}", flush=True)
+    return published, 0
+
+
 def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
     global QUEUE_DIR
     if queue_dir is not None:
@@ -358,30 +410,17 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
     if not pending:
         print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
         return
-    ident, article = load_package(pending[0])
-    validate_hotdeal_thumbnail(article)
-    attach_image_hashes(article)
     from gh_only import naver_daily_quota as quota
     from playwright.sync_api import sync_playwright
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
-            try:
-                url = publish_article(browser, article, lambda: store.claim(ident), category=category or article.get('board', CATEGORY))
-            except quota.NaverDailyQuotaReached:
-                latest, _ = retry_state(store.read, "queue_read_after_quota")
-                if latest.get("inflight"):
-                    raise
-                # Keep the package queued for a later day; never discard.
-                print("QUEUE_DAILY_QUOTA_REACHED_KEPT_FOR_LATER")
-                return
+            published, remaining = publish_pending(
+                browser, pending, store, category,
+                quota.NaverDailyQuotaReached, done=done)
         finally:
             browser.close()
-    record_confirmed_receipt(ident, url)
-    store.finish(ident, url)
-    print(f"QUEUE_PUBLISHED id={ident} {url}")
-    if len(pending) > 1:
-        print(f"QUEUE_REMAINING={len(pending) - 1} (one per run; dispatch again)")
+    print(f"QUEUE_RUN_COMPLETE published={len(published)} remaining={remaining}")
 
 
 def main():
