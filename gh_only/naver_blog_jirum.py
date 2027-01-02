@@ -21,7 +21,7 @@ from urllib.parse import parse_qs, urlsplit
 from gh_only import jirum_manual_queue as old
 from gh_only import lowchart_deferred as retry_queue
 from gh_only import naver_muse_handoff as muse_handoff
-from gh_only.default_deal_automation import enrich_deal, UnresolvedSourceIdentity
+from gh_only.default_deal_automation import enrich_deal, resolve_source, UnresolvedSourceIdentity
 from gh_only.pipeline import fetch_public_html, enrich_posts
 
 STATE_PATH = "state/naver_blog_jirum_fifo.json"
@@ -526,6 +526,23 @@ def make_article(source: dict, output: Path, *, tag: str,
     elif not source_fresh(source):
         raise RuntimeError("SOURCE_EXPIRED_OR_UNTIMED")
     output.mkdir(parents=True, exist_ok=True)
+    if not manual_test_replay and muse_handoff.direct_draft_enabled():
+        # Resolve only the Coupang product/item identity (shortlink hops or
+        # deal1 storefront, neither touches Lowchart), then hand off the
+        # unpublished draft at once. No Lowchart photo/history/chart request,
+        # no Naver editor, no submit claim. build_receipt issues the
+        # official Partners link exactly as in the Lowchart-failure path.
+        identity = resolve_source(source)
+        if identity.get("status") == "EXACT_ITEM_IDENTIFIED":
+            raise muse_handoff.LowchartHandoff(
+                source["source_message_id"], identity,
+                "LOWCHART_SKIPPED_DIRECT_DRAFT",
+                identity.get("link_product_title"))
+        if identity.get("status") == "EXACT_ITEM_ID_MISSING":
+            raise muse_handoff.LowchartHandoff(
+                source["source_message_id"], identity,
+                "EXACT_ITEM_ID_REQUIRED")
+        raise UnresolvedSourceIdentity(source["source_message_id"], identity)
     draft = enrich_deal(source, output, owner_tag=tag)
     if draft.get("product_identity", {}).get("status") != "EXACT_ITEM_IDENTIFIED":
         raise UnresolvedSourceIdentity(source["source_message_id"], draft.get("product_identity"))
