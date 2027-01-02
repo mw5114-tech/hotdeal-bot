@@ -1,0 +1,31 @@
+[Unit]
+Description=Authorized Lowchart exact item HTTPS relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/lowchart-relay
+EnvironmentFile=/etc/lowchart-relay/relay.env
+ExecStart=/usr/bin/python3 -B -m gh_only.lowchart_oracle_server
+DynamicUser=yes
+LoadCredential=cert:/etc/lowchart-relay/fullchain.pem
+LoadCredential=key:/etc/lowchart-relay/privkey.pem
+Environment=LOWCHART_TLS_CERT=%d/cert LOWCHART_TLS_KEY=%d/key
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+MemoryMax=128M
+TasksMax=4
+CPUQuota=40%
+Restart=on-failure
+RestartSec=15
+StandardOutput=journal
+StandardError=journal
+LogRateLimitIntervalSec=30s
+LogRateLimitBurst=60
+
+[Install]
+WantedBy=multi-user.target

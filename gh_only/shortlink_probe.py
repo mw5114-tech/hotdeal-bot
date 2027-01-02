@@ -12,11 +12,7 @@ from urllib.parse import urljoin, urlsplit
 
 from gh_only.pipeline import identify_url
 from gh_only.partner_api import safe_link
-
-
-class StopRedirect(request.HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        return None
+from gh_only.stop_redirect import StopRedirect
 
 
 def one_hop(link: str, opener=None) -> dict:

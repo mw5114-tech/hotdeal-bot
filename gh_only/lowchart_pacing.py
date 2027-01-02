@@ -64,7 +64,7 @@ def wait_for_slot(*, sleeper=None, clock=None, rand=None) -> float:
     return delay
 
 
-def store_page(product_id: str, item_id: str, html: str, *, clock=None) -> None:
+def store_page(product_id: str, item_id: str, html: str, *, clock=None, max_entries=None) -> None:
     """Remember one verified 200 exact-item page for in-process reuse."""
     if not (isinstance(product_id, str) and isinstance(item_id, str)
             and isinstance(html, str) and html):
@@ -72,6 +72,9 @@ def store_page(product_id: str, item_id: str, html: str, *, clock=None) -> None:
     clock = clock or time.monotonic
     with _LOCK:
         _page_cache[(product_id, item_id)] = (clock(), html)
+        if max_entries is not None and len(_page_cache) > max_entries:
+            oldest = min(_page_cache, key=lambda key: _page_cache[key][0])
+            del _page_cache[oldest]
 
 
 def cached_page(product_id: str, item_id: str, *, clock=None,

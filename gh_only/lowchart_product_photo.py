@@ -19,8 +19,12 @@ from urllib.parse import urlsplit
 
 from gh_only.default_deal_format import normalized_product_name, same_named_option
 from gh_only.lowchart_price_reference import build_url, TITLE_PRICE_SUFFIX
-from gh_only.shortlink_probe import StopRedirect
+from gh_only.stop_redirect import StopRedirect
 
+PAGE_HEADERS = {
+    "Accept": "text/html", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+}
 MAX_HTML_BYTES = 1_800_000
 MAX_PHOTO_BYTES = 2_500_000
 IMAGE_HOST = re.compile(r"(?:thumbnail\d*|image)\.coupangcdn\.com\Z", re.I)
@@ -145,10 +149,7 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
         wait_for_slot()
     production_fetch = opener is None
     opener = opener or request.build_opener(StopRedirect()).open
-    req = request.Request(url, headers={
-        "Accept": "text/html", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-        "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
-    })
+    req = request.Request(url, headers=PAGE_HEADERS)
     observation = begin_request("photo", pid, iid)
     response_seen = False
     try:
@@ -191,8 +192,12 @@ def _lookup_exact_item_photo_once(identity: dict, telegram_title: str, opener=No
     except Exception as exc:
         if not response_seen:
             record_response(observation, None, error_type=type(exc).__name__)
-        return {"status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR",
-                "error_type": type(exc).__name__, "og_image": None}
+        result = {"status": "LOWCHART_IMAGE_PAGE_REQUEST_ERROR",
+                  "error_type": type(exc).__name__, "og_image": None}
+        if (isinstance(exc, error.URLError)
+                and os.getenv("JIRUM_LOWCHART_ORACLE_RELAY_ENABLED") == "true"):
+            result["transport_error"] = type(exc.reason).__name__
+        return result
     if len(content) > MAX_HTML_BYTES:
         return {"status": "LOWCHART_PAGE_TOO_LARGE", "og_image": None}
     html = content.decode("utf-8", "replace")

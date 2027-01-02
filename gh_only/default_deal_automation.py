@@ -356,6 +356,7 @@ def enrich_deal(deal: dict, output_dir: Path,
             return None
         return {**cached["history"], "shared_from_verified_sibling": True}
 
+    relay_chart = None
     if cached is not None:
         og = cached_og(cached)
     else:
@@ -364,6 +365,12 @@ def enrich_deal(deal: dict, output_dir: Path,
               else {"status": "UNRESOLVED_COUPANG_ITEM", "og_title": None,
                     "og_url": None, "og_image": None})
         if muse_handoff.enabled() and using_public_lowchart and identity.get("status") == "EXACT_ITEM_IDENTIFIED":
+            if cache_first and os.getenv("JIRUM_LOWCHART_ORACLE_RELAY_ENABLED") == "true":
+                from gh_only.lowchart_oracle_relay import lookup
+                relayed = lookup(og, identity, fallback_title, get_title_tokens(fallback_title),
+                                 sale, source_id)
+                if relayed is not None:
+                    og, relay_chart = relayed
             failure = muse_handoff.failure_reason(og)
             if failure:
                 raise muse_handoff.LowchartHandoff(source_id, identity, failure,
@@ -540,6 +547,12 @@ def enrich_deal(deal: dict, output_dir: Path,
         }
     elif matching and eligible_cdn:
         photo = photo_downloader(og["og_image"], output_dir, source_id)
+        if relay_chart is not None and photo.get("status") == "IMAGE_SAVED":
+            from gh_only.lowchart_shared_bundle import _photo_quality
+            path = output_dir / photo["saved_name"]
+            if not _photo_quality(path.read_bytes(), path.suffix):
+                path.unlink()
+                photo = {"status": "LOWCHART_IMAGE_CONTENT_INVALID", "saved_name": None}
     if (muse_handoff.enabled() and using_public_lowchart and cached is None
             and not lowchart_unlisted and photo.get("status") != "IMAGE_SAVED"
             and identity.get("status") == "EXACT_ITEM_IDENTIFIED"):
@@ -576,7 +589,11 @@ def enrich_deal(deal: dict, output_dir: Path,
             source_photo = output_dir / photo["saved_name"]
             # Capture original chart while a runner has Lowchart access.
             # The publisher later consumes the same verified local file.
-            native_chart = prepare_native_chart(identity, output_dir, source_id)
+            if relay_chart is None:
+                native_chart = prepare_native_chart(identity, output_dir, source_id)
+            else:
+                native_chart = output_dir / f"jirum_{source_id}_lowchart_chart.png"
+                native_chart.write_bytes(relay_chart)
             if (muse_handoff.enabled() and os.getenv("JIRUM_LOWCHART_CHART_IMAGE_ENABLED") == "true"
                     and native_chart is None):
                 raise muse_handoff.LowchartHandoff(source_id, identity, "LOWCHART_CHART_UNAVAILABLE", og_title)
