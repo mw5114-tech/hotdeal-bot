@@ -1,6 +1,6 @@
 {
   "schema": "naver-blog-jirum-fifo-v1",
-  "last_scanned_id": 107815,
+  "last_scanned_id": 107817,
   "pending": [],
   "published": {},
   "skipped": {
@@ -11111,6 +11111,10 @@
           "6시간 동일 상품 중복 및 발행 여부 확인"
         ]
       }
+    },
+    "107816": {
+      "reason": "PRICE_NOT_FOUND",
+      "at": "2027-01-02T16:37:33.461075+00:00"
     }
   },
   "in_flight": null,
