@@ -3,6 +3,8 @@ import base64
 import json
 import os
 import re
+from pathlib import Path
+import ssl
 import subprocess
 import sys
 from urllib import request
@@ -96,6 +98,14 @@ def decode(data, result):
     return photo, png
 
 
+def relay_opener():
+    certificate = Path(__file__).with_name("lowchart_relay_cert.crt")
+    context = ssl.create_default_context(cafile=str(certificate) if certificate.is_file() else None)
+    context.hostname_checks_common_name = False
+    return request.build_opener(request.ProxyHandler({}), StopRedirect(),
+                                request.HTTPSHandler(context=context))
+
+
 def _exchange(body):
     endpoint = os.environ["ORACLE_LOWCHART_RELAY_URL"]
     secret = os.environ["ORACLE_LOWCHART_RELAY_SECRET"]
@@ -107,7 +117,7 @@ def _exchange(body):
     req = request.Request(endpoint, body, headers={
         "Content-Type": "application/json", "Authorization": "Bearer " + secret,
     })
-    opener = request.build_opener(request.ProxyHandler({}), StopRedirect())
+    opener = relay_opener()
     with opener.open(req, timeout=25) as response:
         if response.status != 200 or response.geturl() != endpoint:
             raise ValueError
@@ -175,3 +185,4 @@ if __name__ == "__main__":
         sys.stdout.buffer.write(_exchange(sys.stdin.buffer.read(MAX_REQUEST + 1)))
     except Exception:
         sys.exit(1)
+
