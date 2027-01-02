@@ -1,10 +1,6 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107539",
-    "run_id": "53232611878",
-    "claimed_at": "2027-01-02T01:59:26.824964+00:00"
-  },
+  "inflight": null,
   "receipts": [
     {
       "id": "kangsora-danggeun-1227",
@@ -1110,6 +1106,11 @@
       "id": "hotdeal-107535",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540243676"
+    },
+    {
+      "id": "hotdeal-107539",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540245182"
     }
   ]
 }
