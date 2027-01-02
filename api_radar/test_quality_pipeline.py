@@ -660,7 +660,8 @@ class PublisherTests(TestCase):
             article = publisher.compose_article(
                 product, history, signal, file,
                 "https://link.coupang.com/a/Abcd12345")
-            self.assertTrue(article["title"].startswith("[쿠팡🔥핫딜]"))
+            self.assertTrue(article["title"].startswith("오뚜기 참기름 1개"))
+            self.assertIn("쿠팡 핫딜", article["title"])
             self.assertIn("쿠팡 파트너스 활동", article["body"])
             self.assertIn("공식 정가가 아닙니다", article["body"])
             self.assertNotIn("실사용 후기", article["body"])

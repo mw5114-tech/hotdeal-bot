@@ -124,7 +124,8 @@ class PublishV2Tests(TestCase):
             photo = Path(td) / "p.jpg"
             photo.write_bytes(b"JPEG" + b"0"*1200)
             article = drop_publisher.compose_drop_article(event, offer, photo, ISSUED)
-            self.assertTrue(article["title"].startswith("[쿠팡🔥핫딜]"))
+            self.assertTrue(article["title"].startswith("생활용품 정품 고급 필터 세트"))
+            self.assertIn("쿠팡 핫딜", article["title"])
             self.assertIn("관측가 중앙값", article["body"])
             self.assertIn("하루 전 대비", article["body"])
             self.assertIn("공식 정가 대비 할인율이 아닙니다", article["body"])
