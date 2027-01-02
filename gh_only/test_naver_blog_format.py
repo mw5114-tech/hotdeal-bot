@@ -182,6 +182,28 @@ class FormattingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "LINK_TARGET"):
             validate_blocks(broken, URL)
 
+    def test_seo_caption_intro_and_closing_repeat_product_name(self):
+        blocks, body = self.format()
+        kinds = [x.get("kind") for x in blocks]
+        self.assertEqual(blocks[2]["kind"], "photo_caption")
+        self.assertIn("▲ 샘플 상품 10개 상품 사진", body)
+        self.assertIn(
+            "샘플 상품 10개 쿠팡 핫딜 특가 정보입니다. "
+            "비교 기준가와 오늘 특가를 비교하면 약 25% 할인된 가격입니다.", body)
+        self.assertIn(
+            "샘플 상품 10개 구매 전 쿠팡 상세페이지에서 최종 가격과 옵션, "
+            "배송 조건을 확인해 주세요.", body)
+        self.assertLess(kinds.index("seo_intro"), kinds.index("reference"))
+        self.assertEqual(kinds[-2], "seo_closing")
+        from gh_only.naver_blog_format import add_price_chart_block
+        self.assertTrue(add_price_chart_block(blocks))
+        validate_blocks(blocks, URL)
+        chart = next(i for i, x in enumerate(blocks)
+                     if x.get("kind") == "price_chart")
+        self.assertEqual(blocks[chart + 1]["kind"], "chart_caption")
+        self.assertIn("▲ 샘플 상품 10개 쿠팡 가격 변동 그래프",
+                      blocks[chart + 1]["text"])
+
     def test_manual_test_notice(self):
         d,v,s = row()
         blocks = build_blocks(d,v,s,manual_test_replay=True)
