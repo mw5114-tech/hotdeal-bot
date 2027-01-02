@@ -1,0 +1,66 @@
+name: NAVER BLOG | 핫딜 수집 (Actions 본선)
+
+# kim 2027-01-02: main-path migration. Draft commits wake the collector
+# immediately (no VM polling, VM may sleep); the 00:00 KST schedule
+# resumes fresh drafts after the daily 100 quota resets at midnight.
+# The collector writes queue/hotdeal-<id>.json packages and dispatches
+# the existing queue publisher (GITHUB_TOKEN pushes do not trigger push
+# workflows, but workflow_dispatch does). Its own commits touch only
+# queue/** and state/hotdeal_actions_collect.json, neither of which is
+# in the push paths below, so there is no trigger loop.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 15 * * *'  # 00:00 KST
+  push:
+    branches: [main]
+    paths:
+      - 'state/naver_blog_jirum_fifo.json'
+      - 'gh_only/hotdeal_actions_collect.py'
+      - 'test_hotdeal_actions_collect.py'
+      - '.github/workflows/hotdeal-actions-collect.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: hotdeal-actions-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install OCR deps
+        run: pip install --quiet --disable-pip-version-check pillow rapidocr-onnxruntime
+      - name: Unit tests
+        run: python -m unittest -v test_hotdeal_actions_collect.py
+      - name: Collect fresh drafts into queue packages
+        id: collect
+        run: python -m gh_only.hotdeal_actions_collect
+      - name: Commit packages and collect state
+        if: steps.collect.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add queue state/hotdeal_actions_collect.json
+          git commit -m 'hotdeal: actions collect packages'
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+          done
+          git push origin HEAD:main
+      - name: Dispatch queue publisher
+        if: steps.collect.outputs.dispatch_queue == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run naver-queue-publish.yml --ref main -f mode=publish
