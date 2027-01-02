@@ -268,6 +268,60 @@ class QueuePublisherTests(unittest.TestCase):
         self.assertEqual(published, ["hotdeal-10"])
         self.assertEqual(remaining, 2)
 
+    # --- drain_with_remote: mid-run pushes join the same run (2027-01-02) ---
+    def test_drain_adopts_midrun_packages(self):
+        first = [self.write_pkg("hotdeal-20.json", {
+            "title": "hotdeal-20", "blocks": [{"kind": "text", "text": "본문"}]})]
+        second = [self.write_pkg("hotdeal-21.json", {
+            "title": "hotdeal-21", "blocks": [{"kind": "text", "text": "본문"}]})]
+        store = self.FakeStore()
+        batches = iter([second, []])
+        urls = iter(["https://blog.naver.com/mw5114/224540000020",
+                     "https://blog.naver.com/mw5114/224540000021"])
+        def fake_publish(browser, article, claim, category=None):
+            claim()
+            return next(urls)
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.drain_with_remote(
+                object(), first, store, None, RuntimeError,
+                fetch_new=lambda store, known, done: next(batches))
+        self.assertEqual(published, ["hotdeal-20", "hotdeal-21"])
+        self.assertEqual(remaining, 0)
+
+    def test_drain_remote_fetch_failure_keeps_result(self):
+        first = [self.write_pkg("hotdeal-22.json", {
+            "title": "hotdeal-22", "blocks": [{"kind": "text", "text": "본문"}]})]
+        store = self.FakeStore()
+        def fake_publish(browser, article, claim, category=None):
+            claim()
+            return "https://blog.naver.com/mw5114/224540000022"
+        def boom(store, known, done):
+            raise RuntimeError("api down")
+        with mock.patch.object(q, "publish_article", fake_publish):
+            published, remaining = q.drain_with_remote(
+                object(), first, store, None, RuntimeError, fetch_new=boom)
+        self.assertEqual(published, ["hotdeal-22"])
+        self.assertEqual(remaining, 0)
+
+    def test_fetch_remote_new_packages_filters_known_and_done(self):
+        class FakeApiStore:
+            def api_path(self, path, method="GET", payload=None, raw=False):
+                if path == "queue?ref=main":
+                    return [
+                        {"name": "hotdeal-30.json", "type": "file"},
+                        {"name": "hotdeal-31.json", "type": "file"},
+                        {"name": "hotdeal-32.json", "type": "file"},
+                        {"name": "README.md", "type": "file"},
+                        {"name": "assets", "type": "dir"},
+                    ]
+                return json.dumps({"title": "새 글", "blocks": [
+                    {"kind": "text", "text": "본문"}]},
+                    ensure_ascii=False).encode()
+        fresh = q.fetch_remote_new_packages(
+            FakeApiStore(), known_stems={"hotdeal-30"}, done={"hotdeal-31"})
+        self.assertEqual([p.stem for p in fresh], ["hotdeal-32"])
+        self.assertTrue(fresh[0].is_file())
+
 
 if __name__ == "__main__":
     unittest.main()
