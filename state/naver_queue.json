@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "announcer-noh-0102",
-    "run_id": "53222198686",
-    "claimed_at": "2027-01-02T00:22:22.679763+00:00"
-  },
+  "inflight": null,
   "receipts": [
-    {
-      "id": "kimminseok-sinsa-1226",
-      "status": "PUBLISHED",
-      "url": "https://blog.naver.com/mw5114/224531765244"
-    },
     {
       "id": "kimyounghee-daesang-1227",
       "status": "PUBLISHED",
@@ -1005,6 +996,11 @@
       "id": "hotdeal-107493",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540155757"
+    },
+    {
+      "id": "announcer-noh-0102",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540157479"
     }
   ]
 }
