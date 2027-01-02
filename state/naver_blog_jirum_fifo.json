@@ -3,16 +3,6 @@
   "last_scanned_id": 107607,
   "pending": [
     {
-      "id": 107601,
-      "source_message_id": 107601,
-      "source_post_url": "https://t.me/jirum/107601",
-      "original_purchase_url": "https://hotdeal-site.deal1.workers.dev/c/ZXHto5L",
-      "title": "[쿠팡] ☆특가",
-      "source_text": "[쿠팡] ☆특가 16,950원\n롯데 밀키스 500ml 20개\n📦 특가 바로가기\nhttps://hotdeal-site.deal1.workers.dev/c/ZXHto5L\n📋 실시간 핫딜 모아보기\nhttps://hotdeal-site.deal1.workers.dev/?from=tg\n※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "sale_price_krw": 16950,
-      "posted_at_utc": "2027-01-02T04:08:50+00:00"
-    },
-    {
       "id": 107602,
       "source_message_id": 107602,
       "source_post_url": "https://t.me/jirum/107602",
@@ -10594,6 +10584,53 @@
         "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
         "title": "[쿠팡🔥핫딜] 곰곰 핫케익 믹스, 1kg, 2개",
         "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n곰곰 핫케익 믹스, 1kg, 2개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 4,900원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jYxSqiomrI",
+        "media_to_add": [
+          "product_photo",
+          "price_graph"
+        ],
+        "manual_completion_required": true,
+        "manual_requirements": [
+          "정확한 상품명·옵션·현재 판매가 확인",
+          "사진 및 실제 가격 그래프 추가",
+          "평균가·할인율은 확인된 자료만 사용",
+          "6시간 동일 상품 중복 및 발행 여부 확인"
+        ]
+      }
+    },
+    "107601": {
+      "reason": "LOWCHART_MUSE_DRAFT_NO_AUTORETRY",
+      "at": "2027-01-02T04:16:10.093454+00:00",
+      "source_post_url": "https://t.me/jirum/107601",
+      "muse_handoff": {
+        "schema": "naver-muse-handoff-v1",
+        "status": "MUSE_DRAFT_READY_NO_POST",
+        "source_id": 107601,
+        "source_post_url": "https://t.me/jirum/107601",
+        "posted_at_utc": "2027-01-02T04:08:50+00:00",
+        "fresh_until_utc": "2027-01-02T05:08:50+00:00",
+        "recorded_at_utc": "2027-01-02T04:16:10.093415+00:00",
+        "run_id": "53246809723",
+        "reason": "LOWCHART_SKIPPED_DIRECT_DRAFT",
+        "publish_attempted": false,
+        "automatic_retry": false,
+        "product_id": "9413398517",
+        "item_id": "2462020855",
+        "vendor_item_id": "70455506889",
+        "product_name": "밀키스 랜덤발송, 500ml, 20개",
+        "product_name_source": "verified_lowchart_title",
+        "lowchart_item_url": "https://www.lowchart.com/9413398517-2462020855",
+        "source_identity_hint": {
+          "product_id": "9413398517",
+          "item_id": "2462020855",
+          "vendor_item_id": "70455506889"
+        },
+        "source_sale_price_krw": 16950,
+        "reference_price_krw": null,
+        "discount_pct": null,
+        "affiliate_link": "https://link.coupang.com/a/jYxSRV9UDA",
+        "affiliate_link_status": "OFFICIAL_COUPANG_PARTNERS_API",
+        "title": "[쿠팡🔥핫딜] 밀키스 랜덤발송, 500ml, 20개",
+        "body": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[상품 사진 삽입]\n\n🛍️ 실시간 쿠팡 핫딜\n\n밀키스 랜덤발송, 500ml, 20개\n\n💸 평소 판매가 : 확인되지 않음\n\n🔥 오늘 특가 : 약 16,950원 (원본 게시 시점)\n\n※ 실시간 핫딜 특성상 준비된 재고가 소진되면 가격이 원래대로 인상되거나 품절될 수 있습니다. 구매 전 가격과 옵션을 확인해 주세요.\n\n[가격 그래프 삽입]\n\n📦 쿠팡에서 상품정보 더보기\nhttps://link.coupang.com/a/jYxSRV9UDA",
         "media_to_add": [
           "product_photo",
           "price_graph"
