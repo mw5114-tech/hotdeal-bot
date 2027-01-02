@@ -153,7 +153,7 @@ class QueueStore:
             if any(r.get("id") == ident for r in state["receipts"]):
                 raise RuntimeError("QUEUE_PUBLISH_RECEIPT_CONFLICT")
             state["inflight"] = None
-            state["receipts"] = (state["receipts"] + [expected])[-200:]
+            state["receipts"] = (state["receipts"] + [expected])[-5000:]  # keep receipts: trimming republishes old queue packages
             self.write(state, sha, "state: checkpoint naver queue package [skip ci]")
 
         return retry_state(commit_finish, "queue_checkpoint")
