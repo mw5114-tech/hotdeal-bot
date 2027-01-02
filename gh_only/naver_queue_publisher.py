@@ -29,10 +29,13 @@ to a temp file after the same PIL format verification; URLs are never fetched.
 All unprocessed packages in the checkout are published in one run, oldest
 filename first, reusing one browser (kim 2027-01-02: one-per-run plus a
 150s receipt wait in the watcher made backlogs drain ~3min per deal).
-A time budget stops starting new packages before the workflow timeout;
-the remainder stays queued for the next triggered run. An inflight claim
-blocks further runs until a human confirms the outcome; uncertain
-publications are never retried automatically.
+Packages pushed while a run is publishing are fetched from GitHub and
+drained by the same run/browser instead of paying a second workflow
+setup (kim 2027-01-02 delay patch). A time budget stops starting new
+packages before the workflow timeout; the remainder stays queued for
+the next triggered run. An inflight claim blocks further runs until a
+human confirms the outcome; uncertain publications are never retried
+automatically.
 """
 from __future__ import annotations
 
@@ -96,17 +99,21 @@ class QueueStore:
             raise RuntimeError("QUEUE_STATE_AUTH_REQUIRED")
 
     def api(self, method, payload=None):
+        return self.api_path(self.state_path, method, payload)
+
+    def api_path(self, path, method="GET", payload=None, raw=False):
         req = request.Request(
-            f"https://api.github.com/repos/{REPO}/contents/{self.state_path}",
+            f"https://api.github.com/repos/{REPO}/contents/{path}",
             method=method, data=None if payload is None else json.dumps(payload).encode(),
             headers={"Authorization": "Bearer " + self.token,
-                     "Accept": "application/vnd.github+json",
+                     "Accept": ("application/vnd.github.raw+json" if raw
+                                else "application/vnd.github+json"),
                      "X-GitHub-Api-Version": "2022-11-28",
                      "Content-Type": "application/json", "Cache-Control": "no-cache",
                      "User-Agent": "NaverQueuePublisher/1.0"},
         )
         with request.urlopen(req, timeout=20) as res:
-            return json.load(res)
+            return res.read() if raw else json.load(res)
 
     def read(self):
         obj = self.api("GET")
@@ -340,14 +347,15 @@ MAX_PUBLISH_SECONDS = 480
 
 def publish_pending(browser, pending, store, category, quota_reached,
                     done=(), max_seconds=MAX_PUBLISH_SECONDS,
-                    clock=time.monotonic):
+                    clock=time.monotonic, started=None):
     """Publish pending packages oldest-first in this run. Returns
     (published_ids, remaining_count). Quota stops the loop cleanly;
     any other publish failure propagates with its inflight claim left
-    in place, exactly as the old one-per-run code behaved."""
+    in place, exactly as the old one-per-run code behaved. `started`
+    lets drain_with_remote share one time budget across batches."""
     done = set(done)
     published = []
-    started = clock()
+    started = clock() if started is None else started
     for index, path in enumerate(pending):
         if source_key(path.stem) in done:
             print(f"QUEUE_SKIP_DUPLICATE_SOURCE id={path.stem}")
@@ -376,6 +384,71 @@ def publish_pending(browser, pending, store, category, quota_reached,
         published.append(ident)
         print(f"QUEUE_PUBLISHED id={ident} {url}", flush=True)
     return published, 0
+
+
+def fetch_remote_new_packages(store, known_stems, done=()):
+    """Packages pushed after this run's checkout: list the queue dir on
+    main via the Contents API and download only stems we have not seen
+    and whose source is not already published. Returns sorted Paths
+    written into QUEUE_DIR. Any API failure raises; the caller treats
+    it as 'no new packages' so a finished drain never fails on this."""
+    if QUEUE_DIR.name not in {"queue", "review-queue"}:
+        return []
+    listing = store.api_path(f"{QUEUE_DIR.name}?ref=main")
+    if not isinstance(listing, list):
+        return []
+    done = set(done)
+    fresh = []
+    for entry in listing:
+        name = entry.get("name") or ""
+        if entry.get("type") != "file" or not name.endswith(".json"):
+            continue
+        stem = name[:-5]
+        if stem in known_stems or source_key(stem) in done:
+            continue
+        if not ID_RE.fullmatch(stem):
+            continue
+        # Raw media type: package JSON with embedded images can exceed
+        # the 1MB Contents API content limit.
+        data = store.api_path(f"{QUEUE_DIR.name}/{name}?ref=main", raw=True)
+        path = QUEUE_DIR / name
+        path.write_bytes(data)
+        fresh.append(path)
+    return sorted(fresh)
+
+
+def drain_with_remote(browser, pending, store, category, quota_reached,
+                      done=(), max_seconds=MAX_PUBLISH_SECONDS,
+                      clock=time.monotonic, fetch_new=None):
+    """Publish pending, then keep adopting packages pushed mid-run into
+    the same browser/run until none are left or the time budget is hit.
+    Returns (published_ids, remaining_count)."""
+    if fetch_new is None:
+        fetch_new = fetch_remote_new_packages
+    done = set(done)
+    known = {p.stem for p in queue_packages()} | {p.stem for p in pending}
+    started = clock()
+    published_all = []
+    while True:
+        published, remaining = publish_pending(
+            browser, pending, store, category, quota_reached, done=done,
+            max_seconds=max_seconds, clock=clock, started=started)
+        published_all.extend(published)
+        done.update(source_key(i) for i in published)
+        if remaining:
+            return published_all, remaining
+        if clock() - started > max_seconds:
+            return published_all, 0
+        try:
+            pending = fetch_new(store, known, done)
+        except Exception as exc:  # never fail a completed drain on this
+            print(f"::warning::QUEUE_REMOTE_FETCH_FAILED {type(exc).__name__}",
+                  flush=True)
+            return published_all, 0
+        if not pending:
+            return published_all, 0
+        known.update(p.stem for p in pending)
+        print(f"QUEUE_ADOPTED_MIDRUN={len(pending)}", flush=True)
 
 
 def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
@@ -408,14 +481,23 @@ def run(mode, queue_dir=None, state_path=STATE_PATH, category=None):
             pending.append(p)
     print(f"QUEUE_PENDING={len(pending)}")
     if not pending:
-        print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
-        return
+        # Race: a package pushed after checkout triggered this run but
+        # is not in it. Adopt it here instead of a second setup.
+        try:
+            pending = fetch_remote_new_packages(
+                store, {p.stem for p in packages}, done)
+        except Exception:
+            pending = []
+        if not pending:
+            print("QUEUE_RUN_COMPLETE_NO_NEW_PACKAGE")
+            return
+        print(f"QUEUE_ADOPTED_MIDRUN={len(pending)}")
     from gh_only import naver_daily_quota as quota
     from playwright.sync_api import sync_playwright
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
-            published, remaining = publish_pending(
+            published, remaining = drain_with_remote(
                 browser, pending, store, category,
                 quota.NaverDailyQuotaReached, done=done)
         finally:
