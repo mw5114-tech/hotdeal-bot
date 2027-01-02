@@ -1,0 +1,105 @@
+name: NAVER BLOG | 상품 리뷰 큐 발행 (review-queue/ 패키지)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'publish = 큐 미처리 1개 발행 / check = 패키지 검증만'
+        type: choice
+        default: publish
+        options:
+          - publish
+          - check
+  push:
+    branches: [main]
+    paths:
+      - 'review-queue/**'
+      - '.github/workflows/naver-review-publish.yml'
+      - 'gh_only/naver_queue_publisher.py'
+      - 'test_naver_queue_publisher.py'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # Code pushes run synthetic tests only: no site access, secrets or posting.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore reusable Chromium binary
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: headless-shell-linux-x64-playwright-1.64.1-v1
+      - name: Install headless Chromium quickly (recover only if required)
+        run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --only-shell chromium
+          if python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(headless=True); b.close(); p.stop()'; then
+            echo "NAVER_BROWSER_FASTPATH_READY"
+          else
+            echo "NAVER_BROWSER_MISSING_DEPS_USING_SAFE_FALLBACK"
+            python -m playwright install --with-deps --only-shell chromium
+          fi
+      - run: python -m unittest -v test_naver_queue_publisher.py
+
+  publish-queue:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    # Same Naver publishing lock and daily quota as the hotdeal writer and
+    # the today-issue mirror.
+    concurrency:
+      group: naver-blog-jirum-state-and-publisher
+      cancel-in-progress: false
+    env:
+      GH_STATE_TOKEN: ${{ github.token }}
+      NAVER_BLOG_STORAGE_STATE_JSON: ${{ (github.event_name == 'push' || inputs.mode == 'publish') && secrets.NAVER_BLOG_STORAGE_STATE_JSON || '' }}
+      QUEUE_MODE: ${{ github.event_name == 'push' && 'publish' || inputs.mode }}
+      QUEUE_RECEIPT_DIR: naver-review-receipts
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore reusable Chromium binary
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: headless-shell-linux-x64-playwright-1.64.1-v1
+      - name: Install headless Chromium quickly (recover only if required)
+        run: |
+          python -m pip install --disable-pip-version-check --quiet playwright==1.64.1 Pillow==11.3.0
+          python -m playwright install --only-shell chromium
+          if python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(headless=True); b.close(); p.stop()'; then
+            echo "NAVER_BROWSER_FASTPATH_READY"
+          else
+            echo "NAVER_BROWSER_MISSING_DEPS_USING_SAFE_FALLBACK"
+            python -m playwright install --with-deps --only-shell chromium
+          fi
+      - run: python -m unittest -v test_naver_queue_publisher.py
+      - name: Publish oldest pending queue package
+        run: python -m gh_only.naver_queue_publisher "$QUEUE_MODE" --queue-dir review-queue --state-path state/naver_review_queue.json --category "상품 리뷰"
+      - name: Preserve confirmed receipts even when state checkpoint fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naver-review-confirmed-${{ github.run_id }}
+          path: naver-review-receipts/*.json
+          if-no-files-found: ignore
+          retention-days: 14
