@@ -899,11 +899,17 @@ class NaverQueueTests(unittest.TestCase):
         title = "[쿠팡🔥핫딜] " + ("테팔 인덕션 매직핸즈 스테인리스 프라이팬 22cm + " * 6) + "[30%할인]"
         actual = naver_title(title)
         self.assertLessEqual(len(actual.encode("utf-16-le")) // 2, NAVER_TITLE_MAX_UTF16_UNITS)
-        self.assertTrue(actual.startswith("[쿠팡🔥핫딜] "))
+        self.assertTrue(actual.startswith("테팔 인덕션"))
+        self.assertIn(" 쿠팡 핫딜 [30%할인]", actual)
         self.assertTrue(actual.endswith("[30%할인]"))
         self.assertIn("…", actual)
         self.assertEqual(naver_title("[쿠팡🔥핫딜] 짧은 상품 [25%할인]"),
-                         "[쿠팡🔥핫딜] 짧은 상품 [25%할인]")
+                         "짧은 상품 쿠팡 핫딜 [25%할인]")
+        self.assertEqual(naver_title("[쿠팡🔥핫딜] 짧은 상품"),
+                         "짧은 상품 쿠팡 핫딜 특가")
+        # Idempotent on an already-SEO title.
+        self.assertEqual(naver_title("짧은 상품 쿠팡 핫딜 [25%할인]"),
+                         "짧은 상품 쿠팡 핫딜 [25%할인]")
 
     def test_long_title_with_emoji_stays_within_utf16_limit(self):
         original = "[쿠팡🔥핫딜] " + "📱🥘" * 55 + " [20%할인]"
