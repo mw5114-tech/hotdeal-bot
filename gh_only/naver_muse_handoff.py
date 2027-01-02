@@ -12,6 +12,20 @@ def enabled():
     return os.getenv("NAVER_LOWCHART_MUSE_HANDOFF_ENABLED") == "true"
 
 
+def direct_draft_enabled():
+    """Skip Lowchart collection and hand off a draft immediately.
+
+    Owner decision 2027-01-02: GitHub runner IPs are Cloudflare-challenged
+    by Lowchart, so main publishing cannot succeed and every Lowchart
+    attempt only delays the Muse draft. Default ON while handoff mode is
+    on; set NAVER_LOWCHART_SKIP_DIRECT_DRAFT_ENABLED=false in the main
+    workflow env to restore the Lowchart collection / main publish path
+    once Lowchart access recovers.
+    """
+    return enabled() and os.getenv(
+        "NAVER_LOWCHART_SKIP_DIRECT_DRAFT_ENABLED", "true") == "true"
+
+
 class LowchartHandoff(RuntimeError):
     """No Naver editor or submit has been attempted for this source."""
     def __init__(self, source_id, identity, reason, title=None):
