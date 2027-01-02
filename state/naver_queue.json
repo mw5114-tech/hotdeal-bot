@@ -1,16 +1,7 @@
 {
   "schema": 1,
-  "inflight": {
-    "id": "hotdeal-107494",
-    "run_id": "53222603049",
-    "claimed_at": "2027-01-02T00:26:28.999390+00:00"
-  },
+  "inflight": null,
   "receipts": [
-    {
-      "id": "kimyounghee-daesang-1227",
-      "status": "PUBLISHED",
-      "url": "https://blog.naver.com/mw5114/224532173491"
-    },
     {
       "id": "kangsora-danggeun-1227",
       "status": "PUBLISHED",
@@ -1005,6 +996,11 @@
       "id": "announcer-noh-0102",
       "status": "PUBLISHED",
       "url": "https://blog.naver.com/mw5114/224540157479"
+    },
+    {
+      "id": "hotdeal-107494",
+      "status": "PUBLISHED",
+      "url": "https://blog.naver.com/mw5114/224540160700"
     }
   ]
 }
