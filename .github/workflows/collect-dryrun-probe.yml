@@ -1,0 +1,225 @@
+name: Collect dry-run probe (no publish)
+# 2027-01-02 kim approved: verify GitHub Actions IP can collect
+# deal1->influencer photo, chart, OCR average. No publishing/state writes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/collect-dryrun-probe.yml
+permissions:
+  contents: read
+concurrency:
+  group: collect-dryrun-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install OCR deps
+        run: |
+          time pip install --quiet pillow rapidocr-onnxruntime
+          python -c "import PIL, rapidocr_onnxruntime; print('deps ok')"
+      - name: Run collect probe
+        run: |
+          cat > /tmp/probe.py <<'PYEOF'
+          #!/usr/bin/env python3
+          """Dry-run probe (2027-01-02 kim): can GitHub Actions IP collect
+          deal1->influencer product photo, chart.lowchart chart, OCR average?
+          No publishing, no state writes. Prints JSON lines per route."""
+          import html, io, json, re, sys, time, urllib.error, urllib.request
+          from pathlib import Path
+
+          UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+          HEADERS = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+                     "Accept": "text/html,application/xhtml+xml,image/*,*/*;q=0.8"}
+          CDN_RE = re.compile(r"https://(?:thumbnail\d*|image)\.coupangcdn\.com/\S+?\.(?:jpe?g|png|webp)", re.I)
+          SIDS = ["107615", "107625", "107619", "107606", "107610"]
+
+          def fetch(url, headers=None, timeout=20):
+              t0 = time.time()
+              req = urllib.request.Request(url, headers=headers or HEADERS)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout) as r:
+                      data = r.read()
+                      return {"ok": True, "status": r.status, "bytes": len(data),
+                              "final_url": r.geturl().split("?")[0][:160], "sec": round(time.time()-t0, 2)}, data
+              except urllib.error.HTTPError as e:
+                  return {"ok": False, "status": e.code, "error": str(e)[:120],
+                          "sec": round(time.time()-t0, 2)}, b""
+              except Exception as e:
+                  return {"ok": False, "status": None, "error": f"{type(e).__name__}: {e}"[:160],
+                          "sec": round(time.time()-t0, 2)}, b""
+
+          def img_info(data):
+              try:
+                  from PIL import Image
+                  with Image.open(io.BytesIO(data)) as im:
+                      return {"format": im.format, "w": im.width, "h": im.height}
+              except Exception as e:
+                  return {"format": None, "error": str(e)[:80]}
+
+          def upgrade(url):
+              return re.sub(r"/remote/\d+x\d+ex/", "/remote/1000x1000ex/", url)
+
+          # --- OCR code copied from exec hotdeal_auto_publish.py (label + estimate) ---
+          def ocr_label(chart_bytes):
+              import tempfile, os
+              from rapidocr_onnxruntime import RapidOCR
+              from PIL import Image
+              with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
+                  f.write(chart_bytes); path = f.name
+              try:
+                  im = Image.open(path).convert("RGB"); w, h = im.size
+                  crop = im.crop((int(w*0.815), 0, w, h))
+                  crop.resize((crop.width*2, crop.height*2)).save(path + ".crop.png")
+                  res, _ = RapidOCR()(path + ".crop.png")
+                  best = None
+                  for box, text, score in res or []:
+                      m = re.search(r"([\d,]{4,})", text)
+                      if not m: continue
+                      xs = [p[0]/2 + w*0.815 for p in box]; ys = [p[1]/2 for p in box]
+                      region = im.crop((int(min(xs)), int(min(ys)), int(max(xs)), int(max(ys))))
+                      px = list(region.getdata())
+                      gray = sum(1 for r,g,b in px if 90<r<190 and abs(r-g)<18 and abs(g-b)<18)
+                      black = sum(1 for r,g,b in px if r<80 and g<80 and b<80)
+                      red = sum(1 for r,g,b in px if r>150 and r>g+40 and r>b+40)
+                      blue = sum(1 for r,g,b in px if b>120 and b>r+40)
+                      if gray > 300 and gray > black and red == 0 and blue < gray // 4:
+                          val = int(m.group(1).replace(",", ""))
+                          if best is None or gray > best[1]: best = (val, gray)
+                  return best[0] if best else None
+              finally:
+                  for p in (path, path + ".crop.png"):
+                      try: os.unlink(p)
+                      except OSError: pass
+
+          def ocr_estimate(chart_bytes):
+              import tempfile, os
+              from rapidocr_onnxruntime import RapidOCR
+              from PIL import Image
+              with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
+                  f.write(chart_bytes); path = f.name
+              try:
+                  im = Image.open(path).convert("RGB"); w, h = im.size
+                  crop = im.crop((0, 0, int(w*0.16), h)).resize((int(w*0.16)*2, h*2))
+                  crop.save(path + ".left.png")
+                  res, _ = RapidOCR()(path + ".left.png")
+                  ticks = []
+                  for box, text, score in res or []:
+                      ys = [p[1]/2 for p in box]; cy = sum(ys)/len(ys)
+                      if cy < 50: continue
+                      m = re.search(r"([\d,]{3,})", text)
+                      if not m: continue
+                      val = int(m.group(1).replace(",", ""))
+                      if val >= 100: ticks.append((cy, val))
+                  ticks.sort(); clean = []
+                  for cy, val in ticks:
+                      if clean and (abs(cy - clean[-1][0]) < 10 or val >= clean[-1][1]): continue
+                      clean.append((cy, val))
+                  if len(clean) < 3: return None
+                  px = im.load()
+                  segs = [(int(w*0.08), int(w*0.18)), (int(w*0.80), int(w*0.90))]
+                  seg_w = sum(b-a for a, b in segs)
+                  best_y, best_cnt = None, 0
+                  for y in range(int(h*0.05), int(h*0.92)):
+                      cnt = 0
+                      for a, b in segs:
+                          for x in range(a, b):
+                              r, g, bl = px[x, y]
+                              if 110 < r < 150 and abs(r-g) < 18 and abs(g-bl) < 18: cnt += 1
+                      if cnt > best_cnt: best_y, best_cnt = y, cnt
+                  if best_y is None or best_cnt < seg_w * 0.45: return None
+                  n = len(clean)
+                  sy = sum(c[0] for c in clean); sv = sum(c[1] for c in clean)
+                  syy = sum(c[0]**2 for c in clean); syv = sum(c[0]*c[1] for c in clean)
+                  den = n*syy - sy*sy
+                  if den == 0: return None
+                  b = (n*syv - sy*sv) / den; a = (sv - b*sy) / n
+                  if b >= 0: return None
+                  est = a + b*best_y
+                  return int(round(est/100.0))*100 if est > 0 else None
+              finally:
+                  for p in (path, path + ".left.png"):
+                      try: os.unlink(p)
+                      except OSError: pass
+
+          def main():
+              state = json.loads(Path("state/naver_blog_jirum_fifo.json").read_text(encoding="utf-8"))
+              skipped = state.get("skipped", {})
+              summary = []
+              for sid in SIDS:
+                  h = (skipped.get(sid) or {}).get("muse_handoff") or {}
+                  pid, iid, vid = str(h.get("product_id") or ""), str(h.get("item_id") or ""), str(h.get("vendor_item_id") or "")
+                  out = {"sid": sid, "name": h.get("product_name"), "pid": pid}
+                  # 1) lowchart page
+                  r, raw = fetch(f"https://www.lowchart.com/{pid}-{iid}")
+                  r["challenge"] = b"Just a moment" in raw[:2000]
+                  out["lowchart_page"] = r
+                  # 2) coupang page direct
+                  r, raw = fetch(f"https://www.coupang.com/vp/products/{pid}?itemId={iid}&vendorItemId={vid}")
+                  page = raw.decode("utf-8", "ignore")
+                  r["cdn_cands"] = len(CDN_RE.findall(page))
+                  og = re.search(r'property="og:image"[^>]*content="([^"]+)"', page)
+                  r["og_image"] = bool(og)
+                  out["coupang_page"] = r
+                  # 3) deal1 -> influencer exact photo
+                  deal = {}
+                  r, raw = fetch(f"https://t.me/s/jirum/{sid}")
+                  deal["telegram"] = r
+                  tg = raw.decode("utf-8", "ignore")
+                  i = tg.find(f'data-post="jirum/{sid}"')
+                  if i >= 0: tg = tg[i:i+12000]
+                  m = re.search(r"https://hotdeal-site\.deal1\.workers\.dev/c/[A-Za-z0-9_-]+", tg)
+                  deal["deal1_link"] = bool(m)
+                  if m:
+                      r, raw = fetch(m.group(0), headers={"User-Agent": UA})
+                      deal["influencer"] = r
+                      page = raw.decode("utf-8", "ignore").replace('\\"', '"')
+                      deal["exact_pid_hits"] = len(re.findall(rf'"productId":{pid}\b', page))
+                      photo = None
+                      for pm in re.finditer(rf'"productId":{pid}\b', page):
+                          seg = page[pm.start():pm.start()+6000]
+                          rm = re.search(r'"rawImage":"(image/[^"]+)"', seg)
+                          if rm:
+                              deal["raw_image"] = rm.group(1)[:120]
+                              url = upgrade(f"https://thumbnail.coupangcdn.com/thumbnails/remote/212x212ex/{rm.group(1)}")
+                              r2, data = fetch(url)
+                              r2.update(img_info(data))
+                              deal["photo_1000"] = r2
+                              if r2.get("ok"): photo = data
+                              break
+                      deal["photo_ok"] = bool(photo)
+                  out["deal1"] = deal
+                  # 4) chart + OCR
+                  r, data = fetch(f"https://chart.lowchart.com/{pid}-{iid}.png")
+                  r.update(img_info(data))
+                  out["chart"] = r
+                  if r.get("ok") and data:
+                      t0 = time.time()
+                      try: avg = ocr_label(data)
+                      except Exception as e: avg = f"ERR {type(e).__name__}: {e}"[:120]
+                      out["ocr_label"] = {"avg": avg, "sec": round(time.time()-t0, 2)}
+                      t0 = time.time()
+                      try: est = ocr_estimate(data)
+                      except Exception as e: est = f"ERR {type(e).__name__}: {e}"[:120]
+                      out["ocr_estimate"] = {"avg": est, "sec": round(time.time()-t0, 2)}
+                  print("PROBE " + json.dumps(out, ensure_ascii=False), flush=True)
+                  summary.append(out)
+              ok_photo = sum(1 for s in summary if (s.get("deal1") or {}).get("photo_ok"))
+              ok_chart = sum(1 for s in summary if (s.get("chart") or {}).get("ok"))
+              ok_ocr = sum(1 for s in summary if isinstance((s.get("ocr_label") or {}).get("avg"), int)
+                           or isinstance((s.get("ocr_estimate") or {}).get("avg"), int))
+              print(f"PROBE_SUMMARY photo={ok_photo}/{len(summary)} chart={ok_chart}/{len(summary)} ocr_avg={ok_ocr}/{len(summary)}")
+
+          if __name__ == "__main__":
+              main()
+          PYEOF
+          time python /tmp/probe.py
