@@ -964,8 +964,10 @@ def submit_one(article: dict, session_json: str, *, publish: bool) -> str | None
     from gh_only.coupang_partners_api import issued_link_url
 
     state = safely_parse_state(session_json)
+    from gh_only.naver_blog_jirum import NAVER_SEO_TITLE_RE
     if not isinstance(article.get("title"), str) or not (
-        article["title"].startswith(("[쿠팡🔥핫딜] ", "[쿠팡🎁골드박스] "))
+        NAVER_SEO_TITLE_RE.search(article["title"])
+        or article["title"].startswith(("[쿠팡🔥핫딜] ", "[쿠팡🎁골드박스] "))
         or (not publish and article["title"] == "[자동화 테스트] 네이버 블로그 글쓰기 연결 확인")
     ):
         raise RuntimeError("NAVER_DEAL_TITLE_INVALID")
